@@ -1658,3 +1658,6 @@ session drive: 111 closed, avg -0.10R, 62% won
 daily bias: 138 closed, avg -0.05R, 67% won
 big move: 115 closed, avg +0.14R, 76% won
 Earning trust: none yet (needs 15+ closed and a positive average)
+
+## 2026-11-28 22:00:57 UTC
+👀 Bitcoin day: WATCH at 59,270.20. Big move likely, direction unknown. hourly volatility is unusually compressed (3th percentile): squeezes often end in a burst (untested here)
