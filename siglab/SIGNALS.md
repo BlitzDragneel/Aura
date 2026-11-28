@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-28 23:30 UTC
+Updated 2026-11-28 23:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -98,7 +98,7 @@ Updated 2026-11-28 23:30 UTC
 | XAUUSD S1 | 13 | 0.39 | 1.63 | 0.769 | PAPER |
 | XAUUSD S2 | 13 | -0.225 | -0.98 | 0.538 | PAPER |
 | XAUUSD S3 | 11 | -0.187 | -0.92 | 0.636 | PAPER |
-| XAUUSD S4 | 12 | 0.122 | 0.47 | 0.667 | PAPER |
+| XAUUSD S4 | 13 | 0.124 | 0.52 | 0.692 | PAPER |
 | XAUUSD S5 | 9 | 0.045 | 0.2 | 0.778 | PAPER |
 | XAUUSD S6 | 10 | -0.054 | -0.23 | 0.7 | PAPER |
 | XAUUSD S7 | 6 | 0.276 | 0.94 | 0.833 | PAPER |
@@ -141,7 +141,7 @@ Updated 2026-11-28 23:30 UTC
 - 28 Nov 02:45 XAUUSD buy S2 @ 3673.0 SL 3659.47 → closed SL -1.01R. Stopped out after 220 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 103 closed, avg +0.13R, 77% won.
 - 28 Nov 02:15 LINKUSD buy S4 @ 9.374 SL 9.2713 → closed SL -1.05R. Stopped out after 50 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 91 closed, avg -0.10R, 62% won.
 - 28 Nov 02:15 XRPUSD sell S3 @ 0.9549 SL 0.964186 → closed TP3 +0.92R. TP3 after 211 min (best 1.5R, worst -0.0R). Lesson so far: stretch fade with the trend: 55 closed, avg +0.16R, 74% won.
-- 28 Nov 01:45 XAUUSD sell S4 @ 3665.4 SL 3679.31 → open
+- 28 Nov 01:45 XAUUSD sell S4 @ 3665.4 SL 3679.31 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 85 closed, avg -0.32R, 51% won.
 - 28 Nov 01:30 XRPUSD buy S2 @ 0.9518 SL 0.942393 → closed SL -1.06R. Stopped out after 256 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 63 closed, avg -0.40R, 44% won.
 - 28 Nov 01:30 XAUUSD buy S1 @ 3663.4 SL 3649.49 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 168 closed, avg +0.21R, 77% won.
 - 28 Nov 01:15 BNBUSD buy S2 @ 555.91 SL 551.66 → closed SL -1.08R. Stopped out after 263 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 62 closed, avg -0.39R, 45% won.
