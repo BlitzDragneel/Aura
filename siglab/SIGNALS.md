@@ -1,11 +1,11 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-28 19:01 UTC
+Updated 2026-11-28 19:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 13 | 0.417 | 1.93 | 0.846 | PAPER |
-| ADAUSD S2 | 12 | -0.139 | -0.55 | 0.583 | PAPER |
+| ADAUSD S2 | 13 | -0.048 | -0.19 | 0.615 | PAPER |
 | ADAUSD S3 | 10 | 0.049 | 0.19 | 0.7 | PAPER |
 | ADAUSD S4 | 14 | -0.191 | -0.86 | 0.571 | PAPER |
 | ADAUSD S5 | 6 | 0.306 | 1.04 | 0.833 | PAPER |
@@ -124,7 +124,7 @@ Updated 2026-11-28 19:01 UTC
 - 28 Nov 05:15 SOLUSD sell S2 @ 71.33 SL 71.958 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 65 closed, avg -0.39R, 45% won.
 - 28 Nov 05:15 ETHUSD sell S2 @ 1657.52 SL 1669.76 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 102 closed, avg +0.13R, 76% won.
 - 28 Nov 03:30 ADAUSD buy S3 @ 0.1471 SL 0.145393 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 97 closed, avg -0.27R, 54% won.
-- 28 Nov 03:30 ADAUSD sell S2 @ 0.1471 SL 0.148807 → open
+- 28 Nov 03:30 ADAUSD sell S2 @ 0.1471 SL 0.148807 → closed TP3 +1.04R. TP3 after 938 min (best 1.7R, worst -0.5R). Lesson so far: breakout with the trend: 106 closed, avg +0.11R, 76% won.
 - 28 Nov 03:30 DOGEUSD buy S3 @ 0.05737 SL 0.056723 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 53 closed, avg +0.18R, 76% won.
 - 28 Nov 03:30 DOGEUSD sell S2 @ 0.05737 SL 0.058017 → closed TP3 +0.86R. TP3 after 436 min (best 1.5R, worst -0.6R). Lesson so far: breakout against the trend: 68 closed, avg -0.38R, 46% won.
 - 28 Nov 03:15 LINKUSD buy S3 @ 9.269 SL 9.1648 → closed SL -1.05R. Stopped out after 113 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 54 closed, avg +0.18R, 76% won.
