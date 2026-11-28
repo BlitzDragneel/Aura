@@ -1647,3 +1647,14 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 Why: Stopped out after 411 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 175 closed, avg +0.23R, 78% won.
 
 🔁 Learning: trend pullback with the trend is now back to normal.
+
+## 2026-11-28 21:01:08 UTC
+📊 Signal Lab, end of day: 1056 paper signals closed so far, avg -0.03R, 5 open.
+trend pullback: 178 closed, avg +0.22R, 77% won
+breakout: 176 closed, avg -0.07R, 64% won
+stretch fade: 157 closed, avg -0.11R, 61% won
+fib pullback: 181 closed, avg -0.22R, 55% won
+session drive: 111 closed, avg -0.10R, 62% won
+daily bias: 138 closed, avg -0.05R, 67% won
+big move: 115 closed, avg +0.14R, 76% won
+Earning trust: none yet (needs 15+ closed and a positive average)
