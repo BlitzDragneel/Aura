@@ -1708,3 +1708,13 @@ Market now: trend down, volatility normal, London session
 ⚡ Bitcoin: BIG MOVE under way right now (moved -744.50 in the last hour, twice its normal hourly range), price ~58795.7
 Market now: trend down, volatility normal, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-11-29 08:45:48 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 10.25) while price moved -0.10% in 4h → SELL near 3,660.90, stop 3,663.27, target 3,656.16, 4h max.
+
+🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 10.09) while price moved -0.27% in 4h → SELL near 43.74, stop 43.80, target 43.62, 4h max.
+
+## 2026-11-29 08:45:53 UTC
+⚡ Silver: BIG MOVE under way right now (moved -0.16 in the last hour, twice its normal hourly range), price ~43.74
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.44R). Logged and scored anyway.
