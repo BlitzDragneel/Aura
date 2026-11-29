@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 01:15 UTC
+Updated 2026-11-29 01:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-11-29 01:15 UTC
 
 ## Latest signals
 
+- 29 Nov 01:30 XAUUSD buy S4 @ 3663.5 SL 3656.17 → open
 - 29 Nov 01:00 LTCUSD buy S2 @ 43.87 SL 43.586 → open
 - 29 Nov 00:30 SUIUSD sell S1 @ 0.6523 SL 0.657093 → open
 - 29 Nov 00:30 LTCUSD sell S1 @ 43.64 SL 43.926 → closed SL -1.09R. Stopped out after 32 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 178 closed, avg +0.22R, 77% won.
@@ -171,4 +172,3 @@ Updated 2026-11-29 01:15 UTC
 - 28 Nov 01:15 BTCUSD buy S2 @ 60038.7 SL 59491.1 → closed SL -1.02R. Stopped out after 352 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 67 closed, avg -0.37R, 46% won.
 - 28 Nov 01:00 LTCUSD buy S4 @ 44.78 SL 44.262 → closed SL -1.05R. Stopped out after 248 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 92 closed, avg -0.11R, 61% won.
 - 28 Nov 01:00 AVAXUSD sell S1 @ 6.607 SL 6.6754 → closed TP3 +1.02R. TP3 after 286 min (best 1.7R, worst -0.7R). Lesson so far: trend pullback with the trend: 169 closed, avg +0.21R, 77% won.
-- 28 Nov 01:00 ETHUSD sell S1 @ 1660.65 SL 1678.37 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 171 closed, avg +0.22R, 77% won.
