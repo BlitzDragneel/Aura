@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 06:00 UTC
+Updated 2026-11-29 06:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -52,7 +52,7 @@ Updated 2026-11-29 06:00 UTC
 | LINKUSD S4 | 14 | -0.344 | -1.7 | 0.5 | PAPER |
 | LINKUSD S5 | 8 | -0.066 | -0.21 | 0.625 | PAPER |
 | LINKUSD S6 | 10 | -0.17 | -0.87 | 0.7 | PAPER |
-| LINKUSD S7 | 10 | 0.138 | 0.47 | 0.7 | PAPER |
+| LINKUSD S7 | 11 | 0.13 | 0.49 | 0.727 | PAPER |
 | LTCUSD S1 | 15 | 0.072 | 0.3 | 0.667 | PROMISING |
 | LTCUSD S2 | 14 | -0.258 | -1.27 | 0.571 | PAPER |
 | LTCUSD S3 | 13 | -0.295 | -1.28 | 0.538 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-11-29 06:00 UTC
 
 ## Latest signals
 
-- 29 Nov 06:00 LINKUSD buy S7 @ 9.28 SL 9.2179 → open
+- 29 Nov 06:00 LINKUSD buy S7 @ 9.28 SL 9.2179 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 52 closed, avg -0.01R, 65% won.
 - 29 Nov 06:00 SOLUSD buy S2 @ 70.86 SL 70.449 → open
 - 29 Nov 06:00 ETHUSD buy S2 @ 1651.2 SL 1643.3 → open
 - 29 Nov 04:15 XAUUSD buy S1 @ 3664.9 SL 3657.57 → open
