@@ -1754,3 +1754,8 @@ Earning trust: LTCUSD S1 (PROMISING, 15 closed, +0.07R)
 
 ## 2026-11-29 21:30:57 UTC
 👀 Bitcoin day: WATCH at 59,684.30. Big move likely, direction unknown. scout: 51% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-11-29 21:45:54 UTC
+⚡ Gold: BIG MOVE under way right now (moved -12.60 in the last hour, twice its normal hourly range), price ~3663.7
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.21R). Logged and scored anyway.

@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 21:30 UTC
+Updated 2026-11-29 21:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-11-29 21:30 UTC
 
 ## Latest signals
 
+- 29 Nov 21:45 XAUUSD sell S7 @ 3663.7 SL 3671.03 → open
 - 29 Nov 13:30 SUIUSD buy S7 @ 0.6596 SL 0.654086 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 54 closed, avg -0.04R, 65% won.
 - 29 Nov 13:30 SUIUSD sell S3 @ 0.6596 SL 0.665114 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 59 closed, avg +0.15R, 75% won.
 - 29 Nov 13:30 LTCUSD buy S7 @ 43.8 SL 43.458 → closed TP3 +0.98R. TP3 after 286 min (best 2.0R, worst -0.3R). Lesson so far: big move against the trend: 56 closed, avg -0.03R, 66% won.
@@ -171,4 +172,3 @@ Updated 2026-11-29 21:30 UTC
 - 29 Nov 00:15 XRPUSD buy S4 @ 0.9382 SL 0.932793 → closed SL -1.10R. Stopped out after 250 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 92 closed, avg -0.29R, 53% won.
 - 29 Nov 00:15 XRPUSD sell S1 @ 0.9382 SL 0.943607 → closed TP3 +1.31R. TP3 after 475 min (best 2.0R, worst -0.5R). Lesson so far: trend pullback with the trend: 186 closed, avg +0.17R, 74% won.
 - 29 Nov 00:15 SOLUSD buy S4 @ 70.34 SL 69.862 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 87 closed, avg -0.30R, 52% won.
-- 29 Nov 00:15 SOLUSD sell S1 @ 70.34 SL 70.818 → closed SL -1.09R. Stopped out after 337 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 183 closed, avg +0.19R, 75% won.
