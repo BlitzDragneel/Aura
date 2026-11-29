@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 07:45 UTC
+Updated 2026-11-29 08:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Updated 2026-11-29 07:45 UTC
 | DOGEUSD S6 | 10 | -0.041 | -0.24 | 0.8 | PAPER |
 | DOGEUSD S7 | 8 | 0.007 | 0.03 | 0.75 | PAPER |
 | ETHUSD S1 | 15 | -0.08 | -0.4 | 0.667 | PAPER |
-| ETHUSD S2 | 13 | -0.196 | -0.96 | 0.615 | PAPER |
+| ETHUSD S2 | 14 | -0.18 | -0.95 | 0.643 | PAPER |
 | ETHUSD S3 | 12 | -0.114 | -0.42 | 0.583 | PAPER |
 | ETHUSD S4 | 14 | -0.042 | -0.19 | 0.643 | PAPER |
 | ETHUSD S5 | 9 | -0.15 | -0.5 | 0.556 | PAPER |
@@ -68,7 +68,7 @@ Updated 2026-11-29 07:45 UTC
 | NAS100 S6 | 4 | -0.254 | -0.57 | 0.5 | PAPER |
 | NAS100 S7 | 3 | 0.488 | 0.5 | 0.667 | PAPER |
 | SOLUSD S1 | 14 | 0.128 | 0.57 | 0.714 | PAPER |
-| SOLUSD S2 | 13 | 0.177 | 0.84 | 0.769 | PAPER |
+| SOLUSD S2 | 14 | 0.172 | 0.88 | 0.786 | PAPER |
 | SOLUSD S3 | 9 | -0.33 | -1.42 | 0.556 | PAPER |
 | SOLUSD S4 | 14 | 0.09 | 0.49 | 0.786 | PAPER |
 | SOLUSD S5 | 9 | -0.214 | -0.73 | 0.556 | PAPER |
@@ -115,8 +115,8 @@ Updated 2026-11-29 07:45 UTC
 - 29 Nov 07:00 ADAUSD sell S2 @ 0.1438 SL 0.144707 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 107 closed, avg +0.12R, 76% won.
 - 29 Nov 06:30 SUIUSD buy S4 @ 0.6532 SL 0.64885 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 94 closed, avg -0.31R, 52% won.
 - 29 Nov 06:00 LINKUSD buy S7 @ 9.28 SL 9.2179 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 52 closed, avg -0.01R, 65% won.
-- 29 Nov 06:00 SOLUSD buy S2 @ 70.86 SL 70.449 → open
-- 29 Nov 06:00 ETHUSD buy S2 @ 1651.2 SL 1643.3 → open
+- 29 Nov 06:00 SOLUSD buy S2 @ 70.86 SL 70.449 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 71 closed, avg -0.34R, 48% won.
+- 29 Nov 06:00 ETHUSD buy S2 @ 1651.2 SL 1643.3 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 71 closed, avg -0.34R, 48% won.
 - 29 Nov 04:15 XAUUSD buy S1 @ 3664.9 SL 3657.57 → open
 - 29 Nov 04:00 LINKUSD sell S3 @ 9.128 SL 9.182 → closed SL -1.10R. Stopped out after 81 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). Lesson so far: stretch fade with the trend: 56 closed, avg +0.17R, 75% won.
 - 29 Nov 03:45 XRPUSD sell S2 @ 0.9347 SL 0.940007 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 107 closed, avg +0.12R, 76% won.
