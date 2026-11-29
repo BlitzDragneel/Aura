@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 11:15 UTC
+Updated 2026-11-29 11:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -108,7 +108,7 @@ Updated 2026-11-29 11:15 UTC
 | XRPUSD S4 | 14 | -0.474 | -2.07 | 0.357 | PAPER |
 | XRPUSD S5 | 8 | -0.065 | -0.21 | 0.625 | PAPER |
 | XRPUSD S6 | 10 | -0.084 | -0.29 | 0.6 | PAPER |
-| XRPUSD S7 | 6 | -0.039 | -0.18 | 0.833 | PAPER |
+| XRPUSD S7 | 7 | 0.064 | 0.31 | 0.857 | PAPER |
 
 ## Latest signals
 
@@ -119,7 +119,7 @@ Updated 2026-11-29 11:15 UTC
 - 29 Nov 08:30 AVAXUSD sell S2 @ 6.353 SL 6.3891 → closed TP3 +1.53R. TP3 after 107 min (best 2.6R, worst -0.7R). Lesson so far: breakout with the trend: 113 closed, avg +0.12R, 76% won.
 - 29 Nov 08:30 DOGEUSD sell S7 @ 0.05598 SL 0.056292 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 64 closed, avg +0.27R, 86% won.
 - 29 Nov 08:30 DOGEUSD sell S2 @ 0.05598 SL 0.056292 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 110 closed, avg +0.12R, 76% won.
-- 29 Nov 08:30 XRPUSD sell S7 @ 0.9224 SL 0.926807 → open
+- 29 Nov 08:30 XRPUSD sell S7 @ 0.9224 SL 0.926807 → closed TP2+BE +0.68R. Reached TP2 then came back to the entry (best 2.0R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 69 closed, avg +0.32R, 87% won.
 - 29 Nov 08:30 XRPUSD buy S3 @ 0.9224 SL 0.917993 → closed SL -1.13R. Stopped out after 62 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 107 closed, avg -0.25R, 55% won.
 - 29 Nov 08:30 BNBUSD sell S7 @ 547.18 SL 549.15 → closed TP3 +1.24R. TP3 after 94 min (best 2.8R, worst -0.5R). Lesson so far: big move with the trend: 66 closed, avg +0.27R, 86% won.
 - 29 Nov 08:30 BNBUSD buy S3 @ 547.18 SL 545.21 → closed TP1+BE -0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 103 closed, avg -0.26R, 54% won.
