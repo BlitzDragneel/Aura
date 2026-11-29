@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 07:30 UTC
+Updated 2026-11-29 07:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@ Updated 2026-11-29 07:30 UTC
 | SUIUSD S1 | 13 | 0.132 | 0.62 | 0.769 | PAPER |
 | SUIUSD S2 | 13 | -0.02 | -0.08 | 0.615 | PAPER |
 | SUIUSD S3 | 12 | -0.168 | -0.69 | 0.583 | PAPER |
-| SUIUSD S4 | 13 | -0.205 | -1.03 | 0.615 | PAPER |
+| SUIUSD S4 | 14 | -0.186 | -1.0 | 0.643 | PAPER |
 | SUIUSD S5 | 8 | -0.018 | -0.06 | 0.625 | PAPER |
 | SUIUSD S6 | 10 | -0.198 | -0.81 | 0.6 | PAPER |
 | SUIUSD S7 | 9 | 0.221 | 0.8 | 0.778 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-11-29 07:30 UTC
 ## Latest signals
 
 - 29 Nov 07:00 ADAUSD sell S2 @ 0.1438 SL 0.144707 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 107 closed, avg +0.12R, 76% won.
-- 29 Nov 06:30 SUIUSD buy S4 @ 0.6532 SL 0.64885 → open
+- 29 Nov 06:30 SUIUSD buy S4 @ 0.6532 SL 0.64885 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 94 closed, avg -0.31R, 52% won.
 - 29 Nov 06:00 LINKUSD buy S7 @ 9.28 SL 9.2179 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 52 closed, avg -0.01R, 65% won.
 - 29 Nov 06:00 SOLUSD buy S2 @ 70.86 SL 70.449 → open
 - 29 Nov 06:00 ETHUSD buy S2 @ 1651.2 SL 1643.3 → open
