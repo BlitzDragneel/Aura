@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 03:01 UTC
+Updated 2026-11-29 03:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -46,7 +46,7 @@ Updated 2026-11-29 03:01 UTC
 | ETHUSD S5 | 9 | -0.15 | -0.5 | 0.556 | PAPER |
 | ETHUSD S6 | 10 | 0.212 | 0.8 | 0.8 | PAPER |
 | ETHUSD S7 | 11 | 0.192 | 0.9 | 0.818 | PAPER |
-| LINKUSD S1 | 13 | 0.267 | 1.36 | 0.846 | PAPER |
+| LINKUSD S1 | 14 | 0.169 | 0.82 | 0.786 | PAPER |
 | LINKUSD S2 | 13 | 0.244 | 1.26 | 0.846 | PAPER |
 | LINKUSD S3 | 10 | -0.586 | -2.35 | 0.3 | PAPER |
 | LINKUSD S4 | 14 | -0.344 | -1.7 | 0.5 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-11-29 03:01 UTC
 
 - 29 Nov 02:45 LINKUSD buy S2 @ 9.073 SL 9.0197 → open
 - 29 Nov 02:15 LTCUSD buy S4 @ 43.85 SL 43.569 → open
-- 29 Nov 02:15 LINKUSD sell S1 @ 9.028 SL 9.0813 → open
+- 29 Nov 02:15 LINKUSD sell S1 @ 9.028 SL 9.0813 → closed SL -1.10R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 181 closed, avg +0.20R, 76% won.
 - 29 Nov 02:15 XAUUSD buy S2 @ 3666.3 SL 3658.97 → open
 - 29 Nov 02:00 XAGUSD sell S4 @ 43.79 SL 43.97 → open
 - 29 Nov 02:00 XAGUSD buy S1 @ 43.79 SL 43.61 → open
