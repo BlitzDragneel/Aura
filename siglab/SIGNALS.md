@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 05:15 UTC
+Updated 2026-11-29 05:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@ Updated 2026-11-29 05:15 UTC
 | ETHUSD S7 | 11 | 0.192 | 0.9 | 0.818 | PAPER |
 | LINKUSD S1 | 14 | 0.169 | 0.82 | 0.786 | PAPER |
 | LINKUSD S2 | 14 | 0.231 | 1.29 | 0.857 | PAPER |
-| LINKUSD S3 | 10 | -0.586 | -2.35 | 0.3 | PAPER |
+| LINKUSD S3 | 11 | -0.633 | -2.75 | 0.273 | PAPER |
 | LINKUSD S4 | 14 | -0.344 | -1.7 | 0.5 | PAPER |
 | LINKUSD S5 | 8 | -0.066 | -0.21 | 0.625 | PAPER |
 | LINKUSD S6 | 10 | -0.17 | -0.87 | 0.7 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-11-29 05:15 UTC
 ## Latest signals
 
 - 29 Nov 04:15 XAUUSD buy S1 @ 3664.9 SL 3657.57 → open
-- 29 Nov 04:00 LINKUSD sell S3 @ 9.128 SL 9.182 → open
+- 29 Nov 04:00 LINKUSD sell S3 @ 9.128 SL 9.182 → closed SL -1.10R. Stopped out after 81 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). Lesson so far: stretch fade with the trend: 56 closed, avg +0.17R, 75% won.
 - 29 Nov 03:45 XRPUSD sell S2 @ 0.9347 SL 0.940007 → open
 - 29 Nov 02:45 LINKUSD buy S2 @ 9.073 SL 9.0197 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 70 closed, avg -0.35R, 47% won.
 - 29 Nov 02:15 LTCUSD buy S4 @ 43.85 SL 43.569 → closed SL -1.09R. Stopped out after 120 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 91 closed, avg -0.28R, 54% won.
