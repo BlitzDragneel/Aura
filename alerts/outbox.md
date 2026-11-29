@@ -1724,3 +1724,10 @@ Market now: trend up, volatility low, London session
 
 ## 2026-11-29 10:30:56 UTC
 🧪 Gold watch-list paper trade closed (target): +0.09% after costs
+
+## 2026-11-29 11:01:02 UTC
+🌅 OMEGA morning read
+Bitcoin 58,484.80 | 1h trend flat | vol quiet | typical day range 2.84% | big 4h move chance 42% | day WATCH · swing WAIT · hold WAIT
+Gold 3,658.70 | 1h trend flat | vol quiet | typical day range 1.55% | big 4h move chance 2% | day WATCH · swing WATCH · hold WAIT
+Silver 43.78 | 1h trend flat | vol quiet | typical day range 3.2% | big 4h move chance 28% | day WATCH · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
