@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 18:01 UTC
+Updated 2026-11-29 18:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -90,7 +90,7 @@ Updated 2026-11-29 18:01 UTC
 | US30 S7 | 4 | 0.367 | 0.77 | 0.75 | PAPER |
 | XAGUSD S1 | 14 | 0.035 | 0.16 | 0.714 | PAPER |
 | XAGUSD S2 | 14 | -0.303 | -1.5 | 0.571 | PAPER |
-| XAGUSD S3 | 13 | 0.219 | 1.18 | 0.846 | PAPER |
+| XAGUSD S3 | 14 | 0.29 | 1.56 | 0.857 | PAPER |
 | XAGUSD S4 | 15 | -0.368 | -2.26 | 0.467 | PAPER |
 | XAGUSD S5 | 6 | -0.056 | -0.17 | 0.667 | PAPER |
 | XAGUSD S6 | 10 | -0.118 | -0.74 | 0.8 | PAPER |
@@ -138,7 +138,7 @@ Updated 2026-11-29 18:01 UTC
 - 29 Nov 08:30 BTCUSD sell S7 @ 58795.7 SL 58989.68 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 63 closed, avg +0.27R, 86% won.
 - 29 Nov 08:30 BTCUSD buy S3 @ 58795.7 SL 58601.72 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 106 closed, avg -0.25R, 55% won.
 - 29 Nov 08:30 BTCUSD sell S2 @ 58795.7 SL 58989.68 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 109 closed, avg +0.12R, 76% won.
-- 29 Nov 08:30 XAGUSD buy S3 @ 43.78 SL 43.6 → open
+- 29 Nov 08:30 XAGUSD buy S3 @ 43.78 SL 43.6 → closed TP3 +1.21R. TP3 after 583 min (best 2.3R, worst -0.5R). Lesson so far: stretch fade with the trend: 63 closed, avg +0.13R, 75% won.
 - 29 Nov 07:00 ADAUSD sell S2 @ 0.1438 SL 0.144707 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 107 closed, avg +0.12R, 76% won.
 - 29 Nov 06:30 SUIUSD buy S4 @ 0.6532 SL 0.64885 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 94 closed, avg -0.31R, 52% won.
 - 29 Nov 06:00 LINKUSD buy S7 @ 9.28 SL 9.2179 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 52 closed, avg -0.01R, 65% won.
