@@ -1751,3 +1751,6 @@ session drive: 111 closed, avg -0.10R, 62% won
 daily bias: 138 closed, avg -0.05R, 67% won
 big move: 127 closed, avg +0.17R, 78% won
 Earning trust: LTCUSD S1 (PROMISING, 15 closed, +0.07R)
+
+## 2026-11-29 21:30:57 UTC
+👀 Bitcoin day: WATCH at 59,684.30. Big move likely, direction unknown. scout: 51% chance of a big move in 4 h (top of its range; direction unknown)
