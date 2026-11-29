@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 04:01 UTC
+Updated 2026-11-29 04:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Updated 2026-11-29 04:01 UTC
 | LTCUSD S1 | 15 | 0.072 | 0.3 | 0.667 | PROMISING |
 | LTCUSD S2 | 14 | -0.258 | -1.27 | 0.571 | PAPER |
 | LTCUSD S3 | 13 | -0.295 | -1.28 | 0.538 | PAPER |
-| LTCUSD S4 | 14 | -0.253 | -1.06 | 0.5 | PAPER |
+| LTCUSD S4 | 15 | -0.309 | -1.35 | 0.467 | PAPER |
 | LTCUSD S5 | 9 | -0.084 | -0.32 | 0.667 | PAPER |
 | LTCUSD S6 | 10 | -0.093 | -0.34 | 0.6 | PAPER |
 | LTCUSD S7 | 7 | 0.528 | 3.54 | 1.0 | PAPER |
@@ -112,10 +112,11 @@ Updated 2026-11-29 04:01 UTC
 
 ## Latest signals
 
+- 29 Nov 04:15 XAUUSD buy S1 @ 3664.9 SL 3657.57 → open
 - 29 Nov 04:00 LINKUSD sell S3 @ 9.128 SL 9.182 → open
 - 29 Nov 03:45 XRPUSD sell S2 @ 0.9347 SL 0.940007 → open
 - 29 Nov 02:45 LINKUSD buy S2 @ 9.073 SL 9.0197 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 70 closed, avg -0.35R, 47% won.
-- 29 Nov 02:15 LTCUSD buy S4 @ 43.85 SL 43.569 → open
+- 29 Nov 02:15 LTCUSD buy S4 @ 43.85 SL 43.569 → closed SL -1.09R. Stopped out after 120 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 91 closed, avg -0.28R, 54% won.
 - 29 Nov 02:15 LINKUSD sell S1 @ 9.028 SL 9.0813 → closed SL -1.10R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 181 closed, avg +0.20R, 76% won.
 - 29 Nov 02:15 XAUUSD buy S2 @ 3666.3 SL 3658.97 → open
 - 29 Nov 02:00 XAGUSD sell S4 @ 43.79 SL 43.97 → open
@@ -171,4 +172,3 @@ Updated 2026-11-29 04:01 UTC
 - 28 Nov 02:45 XAGUSD buy S2 @ 44.05 SL 43.739 → closed SL -1.09R. Stopped out after 650 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 104 closed, avg +0.12R, 76% won.
 - 28 Nov 02:45 XAUUSD buy S2 @ 3673.0 SL 3659.47 → closed SL -1.01R. Stopped out after 220 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 103 closed, avg +0.13R, 77% won.
 - 28 Nov 02:15 LINKUSD buy S4 @ 9.374 SL 9.2713 → closed SL -1.05R. Stopped out after 50 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 91 closed, avg -0.10R, 62% won.
-- 28 Nov 02:15 XRPUSD sell S3 @ 0.9549 SL 0.964186 → closed TP3 +0.92R. TP3 after 211 min (best 1.5R, worst -0.0R). Lesson so far: stretch fade with the trend: 55 closed, avg +0.16R, 74% won.

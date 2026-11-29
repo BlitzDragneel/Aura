@@ -1694,3 +1694,8 @@ Market now: trend up, volatility low, Asia session
 ⚡ Gold: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~3666.3
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-11-29 04:16:06 UTC
+⚡ Gold: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~3664.9
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
