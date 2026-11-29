@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 02:16 UTC
+Updated 2026-11-29 02:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -14,14 +14,14 @@ Updated 2026-11-29 02:16 UTC
 | AVAXUSD S1 | 14 | 0.055 | 0.22 | 0.643 | PAPER |
 | AVAXUSD S2 | 13 | 0.051 | 0.22 | 0.692 | PAPER |
 | AVAXUSD S3 | 13 | -0.019 | -0.09 | 0.692 | PAPER |
-| AVAXUSD S4 | 13 | -0.177 | -0.73 | 0.538 | PAPER |
+| AVAXUSD S4 | 14 | -0.139 | -0.61 | 0.571 | PAPER |
 | AVAXUSD S5 | 8 | -0.412 | -1.65 | 0.5 | PAPER |
 | AVAXUSD S6 | 10 | 0.045 | 0.17 | 0.7 | PAPER |
 | AVAXUSD S7 | 9 | -0.145 | -0.61 | 0.667 | PAPER |
 | BNBUSD S1 | 14 | -0.002 | -0.01 | 0.643 | PAPER |
 | BNBUSD S2 | 13 | -0.095 | -0.39 | 0.615 | PAPER |
 | BNBUSD S3 | 11 | -0.284 | -0.98 | 0.455 | PAPER |
-| BNBUSD S4 | 14 | -0.603 | -3.38 | 0.357 | PAPER |
+| BNBUSD S4 | 15 | -0.536 | -2.99 | 0.4 | PAPER |
 | BNBUSD S5 | 7 | -0.202 | -0.61 | 0.571 | PAPER |
 | BNBUSD S6 | 10 | 0.109 | 0.38 | 0.7 | PAPER |
 | BNBUSD S7 | 10 | -0.088 | -0.36 | 0.7 | PAPER |
@@ -70,7 +70,7 @@ Updated 2026-11-29 02:16 UTC
 | SOLUSD S1 | 13 | 0.221 | 1.01 | 0.769 | PAPER |
 | SOLUSD S2 | 13 | 0.177 | 0.84 | 0.769 | PAPER |
 | SOLUSD S3 | 9 | -0.33 | -1.42 | 0.556 | PAPER |
-| SOLUSD S4 | 13 | 0.089 | 0.45 | 0.769 | PAPER |
+| SOLUSD S4 | 14 | 0.09 | 0.49 | 0.786 | PAPER |
 | SOLUSD S5 | 9 | -0.214 | -0.73 | 0.556 | PAPER |
 | SOLUSD S6 | 10 | -0.433 | -1.61 | 0.4 | PAPER |
 | SOLUSD S7 | 9 | -0.054 | -0.21 | 0.667 | PAPER |
@@ -121,20 +121,20 @@ Updated 2026-11-29 02:16 UTC
 - 29 Nov 01:00 LTCUSD buy S2 @ 43.87 SL 43.586 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 69 closed, avg -0.36R, 46% won.
 - 29 Nov 00:30 SUIUSD sell S1 @ 0.6523 SL 0.657093 → open
 - 29 Nov 00:30 LTCUSD sell S1 @ 43.64 SL 43.926 → closed SL -1.09R. Stopped out after 32 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 178 closed, avg +0.22R, 77% won.
-- 29 Nov 00:30 AVAXUSD buy S4 @ 6.429 SL 6.3906 → open
+- 29 Nov 00:30 AVAXUSD buy S4 @ 6.429 SL 6.3906 → closed TP2+BE +0.36R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 87 closed, avg -0.30R, 52% won.
 - 29 Nov 00:30 AVAXUSD sell S1 @ 6.429 SL 6.4674 → closed SL -1.10R. Stopped out after 95 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 179 closed, avg +0.21R, 76% won.
 - 29 Nov 00:30 ADAUSD buy S4 @ 0.1448 SL 0.143807 → open
 - 29 Nov 00:30 ADAUSD sell S1 @ 0.1448 SL 0.145793 → open
 - 29 Nov 00:30 DOGEUSD buy S4 @ 0.05637 SL 0.056031 → open
 - 29 Nov 00:30 DOGEUSD sell S1 @ 0.05637 SL 0.056709 → open
-- 29 Nov 00:30 BNBUSD buy S4 @ 550.39 SL 548.06 → open
+- 29 Nov 00:30 BNBUSD buy S4 @ 550.39 SL 548.06 → closed TP2+BE +0.40R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 87 closed, avg -0.30R, 52% won.
 - 29 Nov 00:30 BNBUSD sell S1 @ 550.39 SL 552.72 → closed SL -1.14R. Stopped out after 96 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Lesson so far: trend pullback with the trend: 179 closed, avg +0.21R, 76% won.
 - 29 Nov 00:30 ETHUSD buy S4 @ 1639.69 SL 1629.97 → open
 - 29 Nov 00:30 XAGUSD sell S2 @ 43.76 SL 43.94 → open
 - 29 Nov 00:15 LINKUSD buy S4 @ 9.027 SL 8.9753 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 86 closed, avg -0.31R, 51% won.
 - 29 Nov 00:15 XRPUSD buy S4 @ 0.9382 SL 0.932793 → open
 - 29 Nov 00:15 XRPUSD sell S1 @ 0.9382 SL 0.943607 → open
-- 29 Nov 00:15 SOLUSD buy S4 @ 70.34 SL 69.862 → open
+- 29 Nov 00:15 SOLUSD buy S4 @ 70.34 SL 69.862 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 87 closed, avg -0.30R, 52% won.
 - 29 Nov 00:15 SOLUSD sell S1 @ 70.34 SL 70.818 → open
 - 29 Nov 00:15 ETHUSD sell S1 @ 1644.73 SL 1654.45 → open
 - 29 Nov 00:15 BTCUSD buy S4 @ 59257.9 SL 58973.38 → open
