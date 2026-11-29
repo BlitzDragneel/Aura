@@ -1,13 +1,13 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 06:45 UTC
+Updated 2026-11-29 07:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 13 | 0.417 | 1.93 | 0.846 | PAPER |
 | ADAUSD S2 | 13 | -0.048 | -0.19 | 0.615 | PAPER |
 | ADAUSD S3 | 10 | 0.049 | 0.19 | 0.7 | PAPER |
-| ADAUSD S4 | 14 | -0.191 | -0.86 | 0.571 | PAPER |
+| ADAUSD S4 | 15 | -0.25 | -1.17 | 0.533 | PAPER |
 | ADAUSD S5 | 6 | 0.306 | 1.04 | 0.833 | PAPER |
 | ADAUSD S6 | 10 | -0.285 | -1.35 | 0.6 | PAPER |
 | ADAUSD S7 | 8 | 0.443 | 1.71 | 0.875 | PAPER |
@@ -112,6 +112,7 @@ Updated 2026-11-29 06:45 UTC
 
 ## Latest signals
 
+- 29 Nov 07:00 ADAUSD sell S2 @ 0.1438 SL 0.144707 → open
 - 29 Nov 06:30 SUIUSD buy S4 @ 0.6532 SL 0.64885 → open
 - 29 Nov 06:00 LINKUSD buy S7 @ 9.28 SL 9.2179 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 52 closed, avg -0.01R, 65% won.
 - 29 Nov 06:00 SOLUSD buy S2 @ 70.86 SL 70.449 → open
@@ -131,7 +132,7 @@ Updated 2026-11-29 06:45 UTC
 - 29 Nov 00:30 LTCUSD sell S1 @ 43.64 SL 43.926 → closed SL -1.09R. Stopped out after 32 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 178 closed, avg +0.22R, 77% won.
 - 29 Nov 00:30 AVAXUSD buy S4 @ 6.429 SL 6.3906 → closed TP2+BE +0.36R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 87 closed, avg -0.30R, 52% won.
 - 29 Nov 00:30 AVAXUSD sell S1 @ 6.429 SL 6.4674 → closed SL -1.10R. Stopped out after 95 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 179 closed, avg +0.21R, 76% won.
-- 29 Nov 00:30 ADAUSD buy S4 @ 0.1448 SL 0.143807 → open
+- 29 Nov 00:30 ADAUSD buy S4 @ 0.1448 SL 0.143807 → closed SL -1.08R. Stopped out after 375 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 93 closed, avg -0.30R, 53% won.
 - 29 Nov 00:30 ADAUSD sell S1 @ 0.1448 SL 0.145793 → open
 - 29 Nov 00:30 DOGEUSD buy S4 @ 0.05637 SL 0.056031 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 90 closed, avg -0.28R, 53% won.
 - 29 Nov 00:30 DOGEUSD sell S1 @ 0.05637 SL 0.056709 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 182 closed, avg +0.19R, 75% won.
@@ -171,4 +172,3 @@ Updated 2026-11-29 06:45 UTC
 - 28 Nov 02:45 XRPUSD buy S4 @ 0.9496 SL 0.940314 → closed SL -1.06R. Stopped out after 263 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 82 closed, avg -0.31R, 51% won.
 - 28 Nov 02:45 XRPUSD sell S1 @ 0.9496 SL 0.958886 → closed TP3 +0.91R. TP3 after 484 min (best 1.5R, worst -0.3R). Lesson so far: trend pullback with the trend: 174 closed, avg +0.23R, 78% won.
 - 28 Nov 02:45 BNBUSD buy S4 @ 555.13 SL 550.89 → closed SL -1.08R. Stopped out after 181 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 80 closed, avg -0.32R, 51% won.
-- 28 Nov 02:45 BTCUSD sell S1 @ 59960.0 SL 60507.3 → closed TP3 +0.84R. TP3 after 263 min (best 1.5R, worst -0.2R). Lesson so far: trend pullback with the trend: 172 closed, avg +0.22R, 77% won.
