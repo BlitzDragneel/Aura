@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 03:30 UTC
+Updated 2026-11-29 03:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Updated 2026-11-29 03:30 UTC
 | ETHUSD S6 | 10 | 0.212 | 0.8 | 0.8 | PAPER |
 | ETHUSD S7 | 11 | 0.192 | 0.9 | 0.818 | PAPER |
 | LINKUSD S1 | 14 | 0.169 | 0.82 | 0.786 | PAPER |
-| LINKUSD S2 | 13 | 0.244 | 1.26 | 0.846 | PAPER |
+| LINKUSD S2 | 14 | 0.231 | 1.29 | 0.857 | PAPER |
 | LINKUSD S3 | 10 | -0.586 | -2.35 | 0.3 | PAPER |
 | LINKUSD S4 | 14 | -0.344 | -1.7 | 0.5 | PAPER |
 | LINKUSD S5 | 8 | -0.066 | -0.21 | 0.625 | PAPER |
@@ -98,7 +98,7 @@ Updated 2026-11-29 03:30 UTC
 | XAUUSD S1 | 13 | 0.39 | 1.63 | 0.769 | PAPER |
 | XAUUSD S2 | 13 | -0.225 | -0.98 | 0.538 | PAPER |
 | XAUUSD S3 | 12 | -0.163 | -0.87 | 0.667 | PAPER |
-| XAUUSD S4 | 13 | 0.124 | 0.52 | 0.692 | PAPER |
+| XAUUSD S4 | 14 | 0.124 | 0.56 | 0.714 | PAPER |
 | XAUUSD S5 | 9 | 0.045 | 0.2 | 0.778 | PAPER |
 | XAUUSD S6 | 10 | -0.054 | -0.23 | 0.7 | PAPER |
 | XAUUSD S7 | 6 | 0.276 | 0.94 | 0.833 | PAPER |
@@ -112,13 +112,14 @@ Updated 2026-11-29 03:30 UTC
 
 ## Latest signals
 
-- 29 Nov 02:45 LINKUSD buy S2 @ 9.073 SL 9.0197 → open
+- 29 Nov 03:45 XRPUSD sell S2 @ 0.9347 SL 0.940007 → open
+- 29 Nov 02:45 LINKUSD buy S2 @ 9.073 SL 9.0197 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 70 closed, avg -0.35R, 47% won.
 - 29 Nov 02:15 LTCUSD buy S4 @ 43.85 SL 43.569 → open
 - 29 Nov 02:15 LINKUSD sell S1 @ 9.028 SL 9.0813 → closed SL -1.10R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 181 closed, avg +0.20R, 76% won.
 - 29 Nov 02:15 XAUUSD buy S2 @ 3666.3 SL 3658.97 → open
 - 29 Nov 02:00 XAGUSD sell S4 @ 43.79 SL 43.97 → open
 - 29 Nov 02:00 XAGUSD buy S1 @ 43.79 SL 43.61 → open
-- 29 Nov 01:30 XAUUSD buy S4 @ 3663.5 SL 3656.17 → open
+- 29 Nov 01:30 XAUUSD buy S4 @ 3663.5 SL 3656.17 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 97 closed, avg -0.12R, 60% won.
 - 29 Nov 01:00 LTCUSD buy S2 @ 43.87 SL 43.586 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 69 closed, avg -0.36R, 46% won.
 - 29 Nov 00:30 SUIUSD sell S1 @ 0.6523 SL 0.657093 → open
 - 29 Nov 00:30 LTCUSD sell S1 @ 43.64 SL 43.926 → closed SL -1.09R. Stopped out after 32 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 178 closed, avg +0.22R, 77% won.
@@ -171,4 +172,3 @@ Updated 2026-11-29 03:30 UTC
 - 28 Nov 02:15 LINKUSD buy S4 @ 9.374 SL 9.2713 → closed SL -1.05R. Stopped out after 50 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 91 closed, avg -0.10R, 62% won.
 - 28 Nov 02:15 XRPUSD sell S3 @ 0.9549 SL 0.964186 → closed TP3 +0.92R. TP3 after 211 min (best 1.5R, worst -0.0R). Lesson so far: stretch fade with the trend: 55 closed, avg +0.16R, 74% won.
 - 28 Nov 01:45 XAUUSD sell S4 @ 3665.4 SL 3679.31 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 85 closed, avg -0.32R, 51% won.
-- 28 Nov 01:30 XRPUSD buy S2 @ 0.9518 SL 0.942393 → closed SL -1.06R. Stopped out after 256 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 63 closed, avg -0.40R, 44% won.
