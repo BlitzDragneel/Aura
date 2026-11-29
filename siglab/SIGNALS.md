@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-28 23:45 UTC
+Updated 2026-11-29 00:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Updated 2026-11-28 23:45 UTC
 | ETHUSD S1 | 14 | -0.007 | -0.03 | 0.714 | PAPER |
 | ETHUSD S2 | 13 | -0.196 | -0.96 | 0.615 | PAPER |
 | ETHUSD S3 | 12 | -0.114 | -0.42 | 0.583 | PAPER |
-| ETHUSD S4 | 13 | -0.105 | -0.46 | 0.615 | PAPER |
+| ETHUSD S4 | 14 | -0.042 | -0.19 | 0.643 | PAPER |
 | ETHUSD S5 | 9 | -0.15 | -0.5 | 0.556 | PAPER |
 | ETHUSD S6 | 10 | 0.212 | 0.8 | 0.8 | PAPER |
 | ETHUSD S7 | 11 | 0.192 | 0.9 | 0.818 | PAPER |
@@ -91,7 +91,7 @@ Updated 2026-11-28 23:45 UTC
 | XAGUSD S1 | 13 | 0.036 | 0.16 | 0.692 | PAPER |
 | XAGUSD S2 | 13 | -0.237 | -1.15 | 0.615 | PAPER |
 | XAGUSD S3 | 12 | 0.178 | 0.91 | 0.833 | PAPER |
-| XAGUSD S4 | 13 | -0.4 | -2.14 | 0.538 | PAPER |
+| XAGUSD S4 | 14 | -0.391 | -2.25 | 0.5 | PAPER |
 | XAGUSD S5 | 6 | -0.056 | -0.17 | 0.667 | PAPER |
 | XAGUSD S6 | 10 | -0.118 | -0.74 | 0.8 | PAPER |
 | XAGUSD S7 | 6 | -0.027 | -0.08 | 0.667 | PAPER |
@@ -112,6 +112,7 @@ Updated 2026-11-28 23:45 UTC
 
 ## Latest signals
 
+- 29 Nov 00:00 XAUUSD sell S3 @ 3665.3 SL 3672.63 → open
 - 28 Nov 13:45 XAUUSD buy S3 @ 3659.7 SL 3652.38 → open
 - 28 Nov 13:00 LINKUSD sell S1 @ 9.156 SL 9.2187 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 177 closed, avg +0.22R, 77% won.
 - 28 Nov 12:00 LTCUSD buy S1 @ 44.06 SL 43.64 → closed SL -1.06R. Stopped out after 101 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 175 closed, avg +0.23R, 78% won.
@@ -159,8 +160,8 @@ Updated 2026-11-28 23:45 UTC
 - 28 Nov 00:00 ADAUSD sell S4 @ 0.1482 SL 0.149979 → closed TP3 +1.14R. TP3 after 346 min (best 1.8R, worst -0.3R). Lesson so far: fib pullback against the trend: 80 closed, avg -0.32R, 51% won.
 - 28 Nov 00:00 DOGEUSD buy S1 @ 0.0577 SL 0.057022 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 167 closed, avg +0.21R, 77% won.
 - 28 Nov 00:00 SOLUSD sell S4 @ 71.62 SL 72.406 → closed TP3 +0.91R. TP3 after 817 min (best 1.5R, worst -0.8R). Lesson so far: fib pullback against the trend: 84 closed, avg -0.33R, 50% won.
-- 28 Nov 00:00 ETHUSD sell S4 @ 1661.74 SL 1679.46 → open
-- 28 Nov 00:00 XAGUSD buy S4 @ 43.89 SL 43.534 → open
+- 28 Nov 00:00 ETHUSD sell S4 @ 1661.74 SL 1679.46 → closed TP2+timeout +0.77R. Closed at the 24-hour limit (TP2+timeout); the move stalled (best 1.6R, worst -0.6R). Lesson so far: fib pullback with the trend: 95 closed, avg -0.12R, 60% won.
+- 28 Nov 00:00 XAGUSD buy S4 @ 43.89 SL 43.534 → closed timeout -0.27R. Closed at the 24-hour limit (timeout); the move stalled (best 0.5R, worst -0.6R). Lesson so far: fib pullback with the trend: 95 closed, avg -0.12R, 60% won.
 - 27 Nov 15:00 LTCUSD sell S7 @ 43.33 SL 43.748 → closed TP2+BE +0.41R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 51 closed, avg -0.02R, 65% won.
 - 27 Nov 14:45 SUIUSD sell S7 @ 0.6704 SL 0.676393 → closed TP3 +1.10R. TP3 after 7 min (best 2.1R, worst -0.1R). Lesson so far: big move against the trend: 49 closed, avg -0.08R, 63% won.
 - 27 Nov 14:45 ADAUSD sell S7 @ 0.1488 SL 0.150093 → closed TP3 +1.43R. TP3 after 15 min (best 2.5R, worst -0.1R). Lesson so far: big move against the trend: 49 closed, avg -0.08R, 63% won.
@@ -171,4 +172,3 @@ Updated 2026-11-28 23:45 UTC
 - 27 Nov 07:30 BTCUSD buy S5 @ 61812.2 SL 61427.09 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 71 closed, avg -0.05R, 63% won.
 - 27 Nov 07:30 XAUUSD buy S5 @ 3665.8 SL 3650.66 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 72 closed, avg -0.04R, 64% won.
 - 27 Nov 07:00 SUIUSD buy S6 @ 0.6838 SL 0.678029 → closed TP2+BE +0.46R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 93 closed, avg +0.09R, 77% won.
-- 27 Nov 07:00 LTCUSD buy S6 @ 44.27 SL 43.901 → closed TP2+BE +0.50R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 93 closed, avg +0.09R, 77% won.
