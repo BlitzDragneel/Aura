@@ -1661,3 +1661,12 @@ Earning trust: none yet (needs 15+ closed and a positive average)
 
 ## 2026-11-28 22:00:57 UTC
 👀 Bitcoin day: WATCH at 59,270.20. Big move likely, direction unknown. hourly volatility is unusually compressed (3th percentile): squeezes often end in a burst (untested here)
+
+## 2026-11-29 00:16:02 UTC
+⚡ Bitcoin: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~59257.9
+Market now: trend down, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
+
+⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~59257.9
+Market now: trend down, volatility low, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.22R). Logged and scored anyway.
