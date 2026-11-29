@@ -1718,3 +1718,6 @@ Market now: trend down, volatility normal, London session
 ⚡ Silver: BIG MOVE under way right now (moved -0.16 in the last hour, twice its normal hourly range), price ~43.74
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.44R). Logged and scored anyway.
+
+## 2026-11-29 09:30:55 UTC
+🧪 Silver watch-list paper trade closed (stop): -0.22% after costs

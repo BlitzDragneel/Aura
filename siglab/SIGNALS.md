@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 09:15 UTC
+Updated 2026-11-29 09:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -33,12 +33,12 @@ Updated 2026-11-29 09:15 UTC
 | BTCUSD S6 | 10 | 0.349 | 1.89 | 0.9 | PAPER |
 | BTCUSD S7 | 10 | 0.234 | 0.97 | 0.8 | PAPER |
 | DOGEUSD S1 | 14 | 0.405 | 2.66 | 0.929 | PAPER |
-| DOGEUSD S2 | 13 | -0.091 | -0.38 | 0.615 | PAPER |
+| DOGEUSD S2 | 14 | -0.078 | -0.36 | 0.643 | PAPER |
 | DOGEUSD S3 | 13 | 0.14 | 0.56 | 0.692 | PAPER |
 | DOGEUSD S4 | 14 | -0.339 | -1.64 | 0.5 | PAPER |
 | DOGEUSD S5 | 9 | -0.189 | -0.64 | 0.556 | PAPER |
 | DOGEUSD S6 | 10 | -0.041 | -0.24 | 0.8 | PAPER |
-| DOGEUSD S7 | 8 | 0.007 | 0.03 | 0.75 | PAPER |
+| DOGEUSD S7 | 9 | 0.016 | 0.07 | 0.778 | PAPER |
 | ETHUSD S1 | 15 | -0.08 | -0.4 | 0.667 | PAPER |
 | ETHUSD S2 | 14 | -0.18 | -0.95 | 0.643 | PAPER |
 | ETHUSD S3 | 13 | -0.104 | -0.41 | 0.615 | PAPER |
@@ -73,7 +73,7 @@ Updated 2026-11-29 09:15 UTC
 | SOLUSD S4 | 14 | 0.09 | 0.49 | 0.786 | PAPER |
 | SOLUSD S5 | 9 | -0.214 | -0.73 | 0.556 | PAPER |
 | SOLUSD S6 | 10 | -0.433 | -1.61 | 0.4 | PAPER |
-| SOLUSD S7 | 9 | -0.054 | -0.21 | 0.667 | PAPER |
+| SOLUSD S7 | 10 | -0.04 | -0.17 | 0.7 | PAPER |
 | SUIUSD S1 | 14 | 0.223 | 1.02 | 0.786 | PAPER |
 | SUIUSD S2 | 13 | -0.02 | -0.08 | 0.615 | PAPER |
 | SUIUSD S3 | 12 | -0.168 | -0.69 | 0.583 | PAPER |
@@ -117,14 +117,14 @@ Updated 2026-11-29 09:15 UTC
 - 29 Nov 08:30 AVAXUSD sell S7 @ 6.353 SL 6.3891 → open
 - 29 Nov 08:30 AVAXUSD buy S3 @ 6.353 SL 6.3169 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 103 closed, avg -0.26R, 54% won.
 - 29 Nov 08:30 AVAXUSD sell S2 @ 6.353 SL 6.3891 → open
-- 29 Nov 08:30 DOGEUSD sell S7 @ 0.05598 SL 0.056292 → open
-- 29 Nov 08:30 DOGEUSD sell S2 @ 0.05598 SL 0.056292 → open
+- 29 Nov 08:30 DOGEUSD sell S7 @ 0.05598 SL 0.056292 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 64 closed, avg +0.27R, 86% won.
+- 29 Nov 08:30 DOGEUSD sell S2 @ 0.05598 SL 0.056292 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 110 closed, avg +0.12R, 76% won.
 - 29 Nov 08:30 XRPUSD sell S7 @ 0.9224 SL 0.926807 → open
 - 29 Nov 08:30 XRPUSD buy S3 @ 0.9224 SL 0.917993 → open
 - 29 Nov 08:30 BNBUSD sell S7 @ 547.18 SL 549.15 → open
 - 29 Nov 08:30 BNBUSD buy S3 @ 547.18 SL 545.21 → closed TP1+BE -0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 103 closed, avg -0.26R, 54% won.
 - 29 Nov 08:30 BNBUSD sell S2 @ 547.18 SL 549.15 → open
-- 29 Nov 08:30 SOLUSD sell S7 @ 69.96 SL 70.351 → open
+- 29 Nov 08:30 SOLUSD sell S7 @ 69.96 SL 70.351 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 64 closed, avg +0.27R, 86% won.
 - 29 Nov 08:30 ETHUSD sell S7 @ 1626.23 SL 1633.12 → open
 - 29 Nov 08:30 ETHUSD buy S3 @ 1626.23 SL 1619.34 → closed TP1+BE +0.01R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 103 closed, avg -0.26R, 54% won.
 - 29 Nov 08:30 BTCUSD sell S7 @ 58795.7 SL 58989.68 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 63 closed, avg +0.27R, 86% won.
