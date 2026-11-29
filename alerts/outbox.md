@@ -1737,3 +1737,6 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 ## 2026-11-29 15:15:56 UTC
 👀 Bitcoin day: WATCH at 59,844.50. Big move likely, direction unknown. scout: 40% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-11-29 16:15:52 UTC
+👀 Bitcoin day: WATCH at 59,860.00. Big move likely, direction unknown. scout: 39% chance of a big move in 4 h (top of its range; direction unknown)
