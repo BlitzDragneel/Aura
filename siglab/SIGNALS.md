@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 01:01 UTC
+Updated 2026-11-29 01:12 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -53,7 +53,7 @@ Updated 2026-11-29 01:01 UTC
 | LINKUSD S5 | 8 | -0.066 | -0.21 | 0.625 | PAPER |
 | LINKUSD S6 | 10 | -0.17 | -0.87 | 0.7 | PAPER |
 | LINKUSD S7 | 10 | 0.138 | 0.47 | 0.7 | PAPER |
-| LTCUSD S1 | 14 | 0.154 | 0.64 | 0.714 | PAPER |
+| LTCUSD S1 | 15 | 0.072 | 0.3 | 0.667 | PROMISING |
 | LTCUSD S2 | 13 | -0.288 | -1.33 | 0.538 | PAPER |
 | LTCUSD S3 | 13 | -0.295 | -1.28 | 0.538 | PAPER |
 | LTCUSD S4 | 14 | -0.253 | -1.06 | 0.5 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-11-29 01:01 UTC
 
 - 29 Nov 01:00 LTCUSD buy S2 @ 43.87 SL 43.586 → open
 - 29 Nov 00:30 SUIUSD sell S1 @ 0.6523 SL 0.657093 → open
-- 29 Nov 00:30 LTCUSD sell S1 @ 43.64 SL 43.926 → open
+- 29 Nov 00:30 LTCUSD sell S1 @ 43.64 SL 43.926 → closed SL -1.09R. Stopped out after 32 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 178 closed, avg +0.22R, 77% won.
 - 29 Nov 00:30 AVAXUSD buy S4 @ 6.429 SL 6.3906 → open
 - 29 Nov 00:30 AVAXUSD sell S1 @ 6.429 SL 6.4674 → open
 - 29 Nov 00:30 ADAUSD buy S4 @ 0.1448 SL 0.143807 → open
