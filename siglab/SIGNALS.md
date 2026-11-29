@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 22:15 UTC
+Updated 2026-11-29 22:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -101,7 +101,7 @@ Updated 2026-11-29 22:15 UTC
 | XAUUSD S4 | 14 | 0.124 | 0.56 | 0.714 | PAPER |
 | XAUUSD S5 | 9 | 0.045 | 0.2 | 0.778 | PAPER |
 | XAUUSD S6 | 10 | -0.054 | -0.23 | 0.7 | PAPER |
-| XAUUSD S7 | 6 | 0.276 | 0.94 | 0.833 | PAPER |
+| XAUUSD S7 | 7 | 0.249 | 1.0 | 0.857 | PAPER |
 | XRPUSD S1 | 14 | 0.483 | 2.4 | 0.857 | PAPER |
 | XRPUSD S2 | 14 | -0.014 | -0.07 | 0.714 | PAPER |
 | XRPUSD S3 | 14 | -0.081 | -0.35 | 0.643 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-11-29 22:15 UTC
 
 ## Latest signals
 
-- 29 Nov 21:45 XAUUSD sell S7 @ 3663.7 SL 3671.03 → open
+- 29 Nov 21:45 XAUUSD sell S7 @ 3663.7 SL 3671.03 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 57 closed, avg -0.01R, 67% won.
 - 29 Nov 13:30 SUIUSD buy S7 @ 0.6596 SL 0.654086 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 54 closed, avg -0.04R, 65% won.
 - 29 Nov 13:30 SUIUSD sell S3 @ 0.6596 SL 0.665114 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 59 closed, avg +0.15R, 75% won.
 - 29 Nov 13:30 LTCUSD buy S7 @ 43.8 SL 43.458 → closed TP3 +0.98R. TP3 after 286 min (best 2.0R, worst -0.3R). Lesson so far: big move against the trend: 56 closed, avg -0.03R, 66% won.
