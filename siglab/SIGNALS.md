@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-29 18:15 UTC
+Updated 2026-11-29 18:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -59,7 +59,7 @@ Updated 2026-11-29 18:15 UTC
 | LTCUSD S4 | 15 | -0.309 | -1.35 | 0.467 | PAPER |
 | LTCUSD S5 | 9 | -0.084 | -0.32 | 0.667 | PAPER |
 | LTCUSD S6 | 10 | -0.093 | -0.34 | 0.6 | PAPER |
-| LTCUSD S7 | 7 | 0.528 | 3.54 | 1.0 | PAPER |
+| LTCUSD S7 | 8 | 0.585 | 4.14 | 1.0 | PAPER |
 | NAS100 S1 | 4 | 0.603 | 2.89 | 1.0 | PAPER |
 | NAS100 S2 | 3 | 0.065 | 1.66 | 0.667 | PAPER |
 | NAS100 S3 | 3 | 0.427 | 1.09 | 0.667 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-11-29 18:15 UTC
 
 - 29 Nov 13:30 SUIUSD buy S7 @ 0.6596 SL 0.654086 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 54 closed, avg -0.04R, 65% won.
 - 29 Nov 13:30 SUIUSD sell S3 @ 0.6596 SL 0.665114 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 59 closed, avg +0.15R, 75% won.
-- 29 Nov 13:30 LTCUSD buy S7 @ 43.8 SL 43.458 → open
+- 29 Nov 13:30 LTCUSD buy S7 @ 43.8 SL 43.458 → closed TP3 +0.98R. TP3 after 286 min (best 2.0R, worst -0.3R). Lesson so far: big move against the trend: 56 closed, avg -0.03R, 66% won.
 - 29 Nov 13:30 LTCUSD sell S3 @ 43.8 SL 44.142 → closed SL -1.08R. Stopped out after 62 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade with the trend: 61 closed, avg +0.15R, 75% won.
 - 29 Nov 13:30 ADAUSD buy S7 @ 0.1446 SL 0.143393 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 54 closed, avg -0.04R, 65% won.
 - 29 Nov 13:30 ADAUSD sell S3 @ 0.1446 SL 0.145807 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 61 closed, avg +0.15R, 75% won.
