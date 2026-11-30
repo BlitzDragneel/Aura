@@ -3,28 +3,28 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-11-30T09:45:43.122054+00:00",
+ "asof": "2026-11-30T10:01:01.182659+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3661.2,
-  "bar": "2026-11-30T09:30:00+00:00",
+  "price": 3657.6,
+  "bar": "2026-11-30T09:45:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 3661.2,
-    "ma20": 3664.965,
-    "ma50": 3672.6780000000003,
-    "slope_atr": -0.53,
-    "bar": "2026-11-30T09:30:00+00:00"
+    "close": 3657.6,
+    "ma20": 3663.8549999999996,
+    "ma50": 3672.4440000000004,
+    "slope_atr": -0.63,
+    "bar": "2026-11-30T09:45:00+00:00"
    },
    "1h": {
     "state": "flat",
-    "close": 3659.8,
-    "ma20": 3673.0299999999997,
-    "ma50": 3666.906,
-    "slope_atr": 0.07,
-    "bar": "2026-11-30T08:00:00+00:00"
+    "close": 3657.6,
+    "ma20": 3672.415,
+    "ma50": 3666.73,
+    "slope_atr": -0.01,
+    "bar": "2026-11-30T09:00:00+00:00"
    },
    "4h": {
     "state": "flat",
@@ -44,9 +44,9 @@
    }
   },
   "volatility": {
-   "atr1h_pct": 0.528,
-   "atr1h_pctile": 74.3,
-   "atr1h": 19.307142857142903,
+   "atr1h_pct": 0.527,
+   "atr1h_pctile": 73.7,
+   "atr1h": 19.278571428571468,
    "rv20d_ann_pct": 33.0,
    "rv20d_pctile": 82.1,
    "day_range_pct_median": 1.55,
@@ -55,7 +55,7 @@
   },
   "session": {
    "name": "London",
-   "utc_hour": 9,
+   "utc_hour": 10,
    "weekday": "Monday",
    "weekend": false,
    "cme_break": false,
@@ -65,43 +65,43 @@
    "24h": {
     "high": 3711.1,
     "low": 3652.0,
-    "to_high_pct": 1.4,
-    "to_low_pct": 0.21,
-    "to_high_atr": 2.7,
-    "to_low_atr": 0.4,
-    "position": 0.13
+    "to_high_pct": 1.46,
+    "to_low_pct": 0.15,
+    "to_high_atr": 2.8,
+    "to_low_atr": 0.3,
+    "position": 0.09
    },
    "7d": {
     "high": 3711.1,
     "low": 3434.1,
-    "to_high_pct": 1.4,
-    "to_low_pct": 6.57,
-    "to_high_atr": 2.7,
-    "to_low_atr": 11.7,
+    "to_high_pct": 1.46,
+    "to_low_pct": 6.51,
+    "to_high_atr": 2.8,
+    "to_low_atr": 11.6,
     "position": 0.81
    },
    "30d": {
     "high": 4156.2,
     "low": 3434.1,
-    "to_high_pct": 13.56,
-    "to_low_pct": 6.57,
-    "to_high_atr": 25.7,
-    "to_low_atr": 11.7,
+    "to_high_pct": 13.63,
+    "to_low_pct": 6.51,
+    "to_high_atr": 25.9,
+    "to_low_atr": 11.6,
     "position": 0.31
    }
   },
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.97,
   "spot": {
-   "price": 3653.3055,
-   "bid": 3652.988,
-   "ask": 3653.623,
-   "spread": 0.635,
-   "age_s": 1,
+   "price": 3650.32,
+   "bid": 3650.001,
+   "ask": 3650.639,
+   "spread": 0.638,
+   "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.216
+   "perp_premium_pct": 0.199
   },
   "funding": {
    "rate": 0.0,
@@ -112,11 +112,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.121,
+    "p_big_move": 0.119,
     "flag": false,
     "detail": {
-     "p_up_move": 0.076,
-     "p_down_move": 0.045
+     "p_up_move": 0.067,
+     "p_down_move": 0.052
     },
     "trained_to": "2024-12-31",
     "label": "own scout on PAXG/USDT spot hourly (24/7 gold-backed token, a proxy); validation AUC 0.67/0.71 (up/down); UNTESTED as a trading signal",
@@ -125,11 +125,11 @@
    "swing": {
     "horizon": "24 h",
     "skill_ok": true,
-    "p_big_move": 0.095,
+    "p_big_move": 0.106,
     "flag": false,
     "detail": {
-     "p_up_move": 0.081,
-     "p_down_move": 0.014
+     "p_up_move": 0.091,
+     "p_down_move": 0.016
     },
     "trained_to": "2024-12-31",
     "label": "own scout on PAXG/USDT spot hourly (24/7 gold-backed token, a proxy); validation AUC 0.61/0.64 (up/down); UNTESTED as a trading signal",
@@ -176,34 +176,34 @@
  "recent_calls": [],
  "forward": {
   "day": {
-   "scored": 348,
+   "scored": 349,
    "big_move_rate": 0.158,
    "watch_readings": 121,
    "big_move_rate_when_watch": 0.14,
    "big_move_rate_otherwise": 0.167,
-   "scout_brier": 0.1315,
+   "scout_brier": 0.1311,
    "enough": true,
-   "text": "348 readings scored; big moves followed 16% of them, 14% after a WATCH (121 WATCH readings)"
+   "text": "349 readings scored; big moves followed 16% of them, 14% after a WATCH (121 WATCH readings)"
   },
   "swing": {
-   "scored": 328,
-   "big_move_rate": 0.341,
-   "watch_readings": 198,
-   "big_move_rate_when_watch": 0.354,
+   "scored": 329,
+   "big_move_rate": 0.34,
+   "watch_readings": 199,
+   "big_move_rate_when_watch": 0.352,
    "big_move_rate_otherwise": 0.323,
-   "scout_brier": 0.2976,
+   "scout_brier": 0.2967,
    "enough": true,
-   "text": "328 readings scored; big moves followed 34% of them, 35% after a WATCH (198 WATCH readings)"
+   "text": "329 readings scored; big moves followed 34% of them, 35% after a WATCH (199 WATCH readings)"
   },
   "hold": {
-   "scored": 177,
-   "big_move_rate": 0.446,
+   "scored": 178,
+   "big_move_rate": 0.444,
    "watch_readings": 0,
    "big_move_rate_when_watch": null,
-   "big_move_rate_otherwise": 0.446,
+   "big_move_rate_otherwise": 0.444,
    "scout_brier": null,
    "enough": false,
-   "text": "177 readings scored; big moves followed 45% of them - too few to judge yet"
+   "text": "178 readings scored; big moves followed 44% of them - too few to judge yet"
   },
   "calls": {
    "closed": 0,
@@ -227,21 +227,21 @@
     "brief. Day rules were searched on PAXG 2020\u201323 (hourly correlation with GC 0.984) and checked on GC 1h 2026.",
     "Not available: Dukascopy (not attempted); BLS calendars answer 403, so CPI/NFP/PPI were skipped. FOMC dates come from",
     "No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.",
-    "My own record: 348 readings scored; big moves followed 16% of them, 14% after a WATCH (121 WATCH readings)."
+    "My own record: 349 readings scored; big moves followed 16% of them, 14% after a WATCH (121 WATCH readings)."
    ]
   },
   {
    "title": "Swing trades (1-20 days)",
    "lines": [
     "No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.",
-    "My own record: 328 readings scored; big moves followed 34% of them, 35% after a WATCH (198 WATCH readings)."
+    "My own record: 329 readings scored; big moves followed 34% of them, 35% after a WATCH (199 WATCH readings)."
    ]
   },
   {
    "title": "Holding (weeks-months)",
    "lines": [
     "No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.",
-    "My own record: 177 readings scored; big moves followed 45% of them - too few to judge yet."
+    "My own record: 178 readings scored; big moves followed 44% of them - too few to judge yet."
    ]
   },
   {
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3661.2; volatility regime normal (hourly ATR 0.528% of price, 74.3th percentile).",
-    "Spot XAUUSD 3653.31; the perpetual trades +0.22% from spot."
+    "Price 3657.6; volatility regime normal (hourly ATR 0.527% of price, 73.7th percentile).",
+    "Spot XAUUSD 3650.32; the perpetual trades +0.20% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 1431,
+ "runs": 1432,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
