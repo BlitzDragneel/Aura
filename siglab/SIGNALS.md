@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 21:01 UTC
+Updated 2026-11-30 21:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Updated 2026-11-30 21:01 UTC
 | AVAXUSD S7 | 10 | 0.022 | 0.08 | 0.7 | PAPER |
 | BNBUSD S1 | 15 | 0.033 | 0.14 | 0.667 | PROMISING |
 | BNBUSD S2 | 14 | 0.0 | 0.0 | 0.643 | PAPER |
-| BNBUSD S3 | 12 | -0.264 | -1.0 | 0.417 | PAPER |
+| BNBUSD S3 | 13 | -0.195 | -0.77 | 0.462 | PAPER |
 | BNBUSD S4 | 16 | -0.5 | -2.92 | 0.438 | PAPER |
 | BNBUSD S5 | 8 | -0.168 | -0.58 | 0.625 | PAPER |
 | BNBUSD S6 | 11 | 0.163 | 0.62 | 0.727 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-11-30 21:01 UTC
 
 ## Latest signals
 
-- 30 Nov 20:30 BNBUSD buy S3 @ 544.37 SL 540.39 → open
+- 30 Nov 20:30 BNBUSD buy S3 @ 544.37 SL 540.39 → closed TP3 +0.63R. TP3 after 33 min (best 1.1R, worst -0.0R). Lesson so far: stretch fade against the trend: 111 closed, avg -0.23R, 56% won.
 - 30 Nov 14:15 SUIUSD buy S3 @ 0.6444 SL 0.63705 → closed TP3 +0.57R. TP3 after 15 min (best 1.0R, worst -0.3R). Lesson so far: stretch fade against the trend: 109 closed, avg -0.25R, 55% won.
 - 30 Nov 14:15 AVAXUSD buy S3 @ 6.32 SL 6.2517 → closed TP3 +0.53R. TP3 after 15 min (best 1.2R, worst -0.3R). Lesson so far: stretch fade against the trend: 109 closed, avg -0.25R, 55% won.
 - 30 Nov 14:00 LTCUSD sell S5 @ 42.87 SL 43.264 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 79 closed, avg -0.07R, 62% won.
