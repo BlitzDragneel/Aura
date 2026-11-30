@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 15:30 UTC
+Updated 2026-11-30 15:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Updated 2026-11-30 15:30 UTC
 | SOLUSD S2 | 15 | 0.09 | 0.45 | 0.733 | PROMISING |
 | SOLUSD S3 | 10 | -0.284 | -1.33 | 0.6 | PAPER |
 | SOLUSD S4 | 15 | 0.088 | 0.52 | 0.8 | PROMISING |
-| SOLUSD S5 | 9 | -0.214 | -0.73 | 0.556 | PAPER |
+| SOLUSD S5 | 10 | -0.177 | -0.67 | 0.6 | PAPER |
 | SOLUSD S6 | 11 | -0.325 | -1.22 | 0.455 | PAPER |
 | SOLUSD S7 | 10 | -0.04 | -0.17 | 0.7 | PAPER |
 | SUIUSD S1 | 15 | 0.138 | 0.63 | 0.733 | PROMISING |
@@ -119,7 +119,7 @@ Updated 2026-11-30 15:30 UTC
 - 30 Nov 14:00 AVAXUSD sell S2 @ 6.345 SL 6.4133 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 117 closed, avg +0.14R, 76% won.
 - 30 Nov 14:00 ADAUSD sell S5 @ 0.1426 SL 0.144093 → closed SL -1.06R. Stopped out after 31 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Lesson so far: session drive with the trend: 81 closed, avg -0.06R, 63% won.
 - 30 Nov 14:00 DOGEUSD sell S5 @ 0.05789 SL 0.058482 → open
-- 30 Nov 14:00 SOLUSD sell S5 @ 70.61 SL 71.337 → open
+- 30 Nov 14:00 SOLUSD sell S5 @ 70.61 SL 71.337 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 39 closed, avg -0.09R, 67% won.
 - 30 Nov 14:00 ETHUSD sell S2 @ 1638.71 SL 1657.1 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 79 closed, avg -0.35R, 48% won.
 - 30 Nov 14:00 XAGUSD sell S5 @ 43.3 SL 43.759 → closed TP3 +0.44R. TP3 after 19 min (best 1.0R, worst -0.0R). Lesson so far: session drive with the trend: 79 closed, avg -0.07R, 62% won.
 - 30 Nov 13:45 XAGUSD buy S3 @ 43.37 SL 42.902 → closed SL -1.06R. Stopped out after 34 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade with the trend: 66 closed, avg +0.15R, 76% won.
