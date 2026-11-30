@@ -3,7 +3,7 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-11-30T04:15:11.596389+00:00",
+ "asof": "2026-11-30T04:16:32.468538+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 1.39,
   "spot": {
-   "price": 44.37205,
-   "bid": 44.3455,
-   "ask": 44.3986,
-   "spread": 0.0531,
+   "price": 44.364000000000004,
+   "bid": 44.3362,
+   "ask": 44.3918,
+   "spread": 0.0556,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.176
+   "perp_premium_pct": 0.194
   },
   "funding": {
-   "rate": 9.521477664e-07,
+   "rate": 2.4697949696e-06,
    "next_time": 1796025600000,
    "source": "okx-swap"
   },
@@ -257,7 +257,7 @@
    "title": "Right now",
    "lines": [
     "Price 44.45; volatility regime normal (hourly ATR 0.744% of price, 45.9th percentile).",
-    "Spot XAGUSD 44.37; the perpetual trades +0.18% from spot."
+    "Spot XAGUSD 44.36; the perpetual trades +0.19% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 1408,
+ "runs": 1409,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
