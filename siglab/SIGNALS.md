@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 00:45 UTC
+Updated 2026-11-30 01:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -98,7 +98,7 @@ Updated 2026-11-30 00:45 UTC
 | XAUUSD S1 | 14 | 0.289 | 1.18 | 0.714 | PAPER |
 | XAUUSD S2 | 14 | -0.282 | -1.29 | 0.5 | PAPER |
 | XAUUSD S3 | 14 | -0.087 | -0.52 | 0.714 | PAPER |
-| XAUUSD S4 | 14 | 0.124 | 0.56 | 0.714 | PAPER |
+| XAUUSD S4 | 15 | 0.174 | 0.81 | 0.733 | PROMISING |
 | XAUUSD S5 | 9 | 0.045 | 0.2 | 0.778 | PAPER |
 | XAUUSD S6 | 10 | -0.054 | -0.23 | 0.7 | PAPER |
 | XAUUSD S7 | 8 | 0.09 | 0.34 | 0.75 | PAPER |
@@ -112,7 +112,8 @@ Updated 2026-11-30 00:45 UTC
 
 ## Latest signals
 
-- 30 Nov 00:45 XAUUSD buy S4 @ 3679.6 SL 3669.91 → open
+- 30 Nov 01:00 XAGUSD buy S1 @ 44.64 SL 44.406 → open
+- 30 Nov 00:45 XAUUSD buy S4 @ 3679.6 SL 3669.91 → closed TP3 +0.87R. TP3 after 13 min (best 1.8R, worst -0.4R). Lesson so far: fib pullback with the trend: 99 closed, avg -0.12R, 60% won.
 - 30 Nov 00:30 LINKUSD sell S1 @ 9.114 SL 9.2305 → open
 - 30 Nov 00:30 AVAXUSD sell S1 @ 6.37 SL 6.4503 → open
 - 30 Nov 00:30 XRPUSD sell S1 @ 0.936 SL 0.9462 → open
@@ -171,4 +172,3 @@ Updated 2026-11-30 00:45 UTC
 - 29 Nov 00:30 ADAUSD buy S4 @ 0.1448 SL 0.143807 → closed SL -1.08R. Stopped out after 375 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 93 closed, avg -0.30R, 53% won.
 - 29 Nov 00:30 ADAUSD sell S1 @ 0.1448 SL 0.145793 → closed TP3 +1.61R. TP3 after 472 min (best 4.4R, worst -0.4R). Lesson so far: trend pullback with the trend: 187 closed, avg +0.17R, 74% won.
 - 29 Nov 00:30 DOGEUSD buy S4 @ 0.05637 SL 0.056031 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 90 closed, avg -0.28R, 53% won.
-- 29 Nov 00:30 DOGEUSD sell S1 @ 0.05637 SL 0.056709 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 182 closed, avg +0.19R, 75% won.
