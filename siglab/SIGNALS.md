@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 22:15 UTC
+Updated 2026-11-30 22:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Updated 2026-11-30 22:15 UTC
 | AVAXUSD S6 | 11 | 0.08 | 0.32 | 0.727 | PAPER |
 | AVAXUSD S7 | 10 | 0.022 | 0.08 | 0.7 | PAPER |
 | BNBUSD S1 | 15 | 0.033 | 0.14 | 0.667 | PROMISING |
-| BNBUSD S2 | 14 | 0.0 | 0.0 | 0.643 | PAPER |
+| BNBUSD S2 | 15 | 0.018 | 0.08 | 0.667 | PROMISING |
 | BNBUSD S3 | 13 | -0.195 | -0.77 | 0.462 | PAPER |
 | BNBUSD S4 | 16 | -0.5 | -2.92 | 0.438 | PAPER |
 | BNBUSD S5 | 8 | -0.168 | -0.58 | 0.625 | PAPER |
@@ -54,7 +54,7 @@ Updated 2026-11-30 22:15 UTC
 | LINKUSD S6 | 11 | -0.109 | -0.58 | 0.727 | PAPER |
 | LINKUSD S7 | 11 | 0.13 | 0.49 | 0.727 | PAPER |
 | LTCUSD S1 | 16 | 0.076 | 0.34 | 0.688 | PROMISING |
-| LTCUSD S2 | 14 | -0.258 | -1.27 | 0.571 | PAPER |
+| LTCUSD S2 | 15 | -0.236 | -1.24 | 0.6 | PAPER |
 | LTCUSD S3 | 14 | -0.35 | -1.59 | 0.5 | PAPER |
 | LTCUSD S4 | 16 | -0.284 | -1.32 | 0.5 | PAPER |
 | LTCUSD S5 | 10 | -0.058 | -0.25 | 0.7 | PAPER |
@@ -69,7 +69,7 @@ Updated 2026-11-30 22:15 UTC
 | NAS100 S7 | 3 | 0.488 | 0.5 | 0.667 | PAPER |
 | SOLUSD S1 | 15 | 0.158 | 0.75 | 0.733 | PROMISING |
 | SOLUSD S2 | 15 | 0.09 | 0.45 | 0.733 | PROMISING |
-| SOLUSD S3 | 10 | -0.284 | -1.33 | 0.6 | PAPER |
+| SOLUSD S3 | 11 | -0.354 | -1.73 | 0.545 | PAPER |
 | SOLUSD S4 | 15 | 0.088 | 0.52 | 0.8 | PROMISING |
 | SOLUSD S5 | 10 | -0.177 | -0.67 | 0.6 | PAPER |
 | SOLUSD S6 | 11 | -0.325 | -1.22 | 0.455 | PAPER |
@@ -113,13 +113,13 @@ Updated 2026-11-30 22:15 UTC
 ## Latest signals
 
 - 30 Nov 22:15 LTCUSD sell S3 @ 43.77 SL 44.265 → open
-- 30 Nov 22:15 LTCUSD buy S2 @ 43.77 SL 43.275 → open
+- 30 Nov 22:15 LTCUSD buy S2 @ 43.77 SL 43.275 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 81 closed, avg -0.33R, 49% won.
 - 30 Nov 22:15 LINKUSD sell S3 @ 9.188 SL 9.2849 → open
 - 30 Nov 22:15 ADAUSD sell S3 @ 0.1458 SL 0.147486 → open
 - 30 Nov 22:15 DOGEUSD sell S3 @ 0.05872 SL 0.059421 → open
 - 30 Nov 22:15 XRPUSD sell S3 @ 0.9396 SL 0.948721 → open
-- 30 Nov 22:15 BNBUSD buy S2 @ 553.13 SL 549.11 → open
-- 30 Nov 22:00 SOLUSD sell S3 @ 71.42 SL 72.17 → open
+- 30 Nov 22:15 BNBUSD buy S2 @ 553.13 SL 549.11 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 81 closed, avg -0.33R, 49% won.
+- 30 Nov 22:00 SOLUSD sell S3 @ 71.42 SL 72.17 → closed SL -1.06R. Stopped out after 17 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 67 closed, avg +0.13R, 75% won.
 - 30 Nov 20:30 BNBUSD buy S3 @ 544.37 SL 540.39 → closed TP3 +0.63R. TP3 after 33 min (best 1.1R, worst -0.0R). Lesson so far: stretch fade against the trend: 111 closed, avg -0.23R, 56% won.
 - 30 Nov 14:15 SUIUSD buy S3 @ 0.6444 SL 0.63705 → closed TP3 +0.57R. TP3 after 15 min (best 1.0R, worst -0.3R). Lesson so far: stretch fade against the trend: 109 closed, avg -0.25R, 55% won.
 - 30 Nov 14:15 AVAXUSD buy S3 @ 6.32 SL 6.2517 → closed TP3 +0.53R. TP3 after 15 min (best 1.2R, worst -0.3R). Lesson so far: stretch fade against the trend: 109 closed, avg -0.25R, 55% won.
