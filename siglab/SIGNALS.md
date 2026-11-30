@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 03:15 UTC
+Updated 2026-11-30 03:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -95,7 +95,7 @@ Updated 2026-11-30 03:15 UTC
 | XAGUSD S5 | 6 | -0.056 | -0.17 | 0.667 | PAPER |
 | XAGUSD S6 | 10 | -0.118 | -0.74 | 0.8 | PAPER |
 | XAGUSD S7 | 8 | -0.311 | -0.98 | 0.5 | PAPER |
-| XAUUSD S1 | 14 | 0.289 | 1.18 | 0.714 | PAPER |
+| XAUUSD S1 | 15 | 0.274 | 1.2 | 0.733 | PROMISING |
 | XAUUSD S2 | 14 | -0.282 | -1.29 | 0.5 | PAPER |
 | XAUUSD S3 | 14 | -0.087 | -0.52 | 0.714 | PAPER |
 | XAUUSD S4 | 15 | 0.174 | 0.81 | 0.733 | PROMISING |
@@ -112,7 +112,7 @@ Updated 2026-11-30 03:15 UTC
 
 ## Latest signals
 
-- 30 Nov 03:15 XAUUSD buy S1 @ 3679.2 SL 3664.86 → open
+- 30 Nov 03:15 XAUUSD buy S1 @ 3679.2 SL 3664.86 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 201 closed, avg +0.17R, 75% won.
 - 30 Nov 02:30 DOGEUSD buy S1 @ 0.05742 SL 0.056669 → open
 - 30 Nov 02:30 BTCUSD buy S4 @ 60071.8 SL 59423.16 → open
 - 30 Nov 02:00 BNBUSD buy S1 @ 553.91 SL 548.78 → closed TP3 +0.52R. TP3 after 50 min (best 1.1R, worst -0.2R). Lesson so far: trend pullback with the trend: 197 closed, avg +0.17R, 75% won.
