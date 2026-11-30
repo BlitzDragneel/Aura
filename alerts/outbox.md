@@ -1802,3 +1802,16 @@ Market now: trend up, volatility high, Asia session
 ⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3655.7
 Market now: trend up, volatility high, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.38R). Logged and scored anyway.
+
+## 2026-11-30 07:31:06 UTC
+⚡ Gold: SESSION DRIVE right now (London open drive), price ~3668.3
+Market now: trend up, volatility high, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~59866.3
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.39R). Logged and scored anyway.
+
+⚡ Bitcoin: SESSION DRIVE right now (London open drive), price ~59866.3
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
