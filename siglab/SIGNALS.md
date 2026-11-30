@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 14:01 UTC
+Updated 2026-11-30 14:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-11-30 14:01 UTC
 
 ## Latest signals
 
+- 30 Nov 14:15 SUIUSD buy S3 @ 0.6444 SL 0.63705 → open
+- 30 Nov 14:15 AVAXUSD buy S3 @ 6.32 SL 6.2517 → open
 - 30 Nov 14:00 LTCUSD sell S5 @ 42.87 SL 43.264 → open
 - 30 Nov 14:00 LINKUSD sell S5 @ 9.027 SL 9.1181 → open
 - 30 Nov 14:00 AVAXUSD sell S2 @ 6.345 SL 6.4133 → open
@@ -170,5 +172,3 @@ Updated 2026-11-30 14:01 UTC
 - 30 Nov 01:45 SOLUSD buy S4 @ 71.12 SL 70.239 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 100 closed, avg -0.11R, 60% won.
 - 30 Nov 01:45 ETHUSD buy S4 @ 1651.22 SL 1631.92 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.
 - 30 Nov 01:45 ETHUSD sell S1 @ 1651.22 SL 1670.52 → closed SL -1.05R. Stopped out after 54 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 196 closed, avg +0.18R, 75% won.
-- 30 Nov 01:30 LTCUSD sell S1 @ 43.53 SL 44.012 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 192 closed, avg +0.18R, 74% won.
-- 30 Nov 01:15 ADAUSD buy S2 @ 0.1448 SL 0.142957 → closed SL -1.04R. Stopped out after 23 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 74 closed, avg -0.34R, 49% won.

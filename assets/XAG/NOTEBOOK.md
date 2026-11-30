@@ -36,8 +36,8 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 43.3; volatility regime active (hourly ATR 1.059% of price, 78.0th percentile).
-- Spot XAGUSD 43.16; the perpetual trades +0.33% from spot.
+- Price 43.02; volatility regime active (hourly ATR 1.059% of price, 78.0th percentile).
+- Spot XAGUSD 42.90; the perpetual trades +0.27% from spot.
 
 ## My calls so far
 
