@@ -1835,3 +1835,14 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Silver: SESSION DRIVE right now (New York open drive), price ~43.3
 Market now: trend down, volatility high, New York session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-11-30 21:01:10 UTC
+📊 Signal Lab, end of day: 1197 paper signals closed so far, avg -0.02R, 1 open.
+trend pullback: 204 closed, avg +0.17R, 74% won
+breakout: 200 closed, avg -0.05R, 66% won
+stretch fade: 178 closed, avg -0.10R, 63% won
+fib pullback: 210 closed, avg -0.18R, 59% won
+session drive: 124 closed, avg -0.08R, 64% won
+daily bias: 151 closed, avg -0.01R, 70% won
+big move: 130 closed, avg +0.15R, 77% won
+Earning trust: ADAUSD S1 (PROMISING, 15 closed, +0.40R), AVAXUSD S1 (PROMISING, 15 closed, +0.06R), AVAXUSD S2 (PROMISING, 15 closed, +0.16R), AVAXUSD S3 (PROMISING, 15 closed, +0.02R), BNBUSD S1 (PROMISING, 15 closed, +0.03R), BTCUSD S1 (PROMISING, 15 closed, +0.17R), DOGEUSD S1 (PROMISING, 15 closed, +0.40R), LINKUSD S1 (PROMISING, 15 closed, +0.17R), LINKUSD S2 (PROMISING, 15 closed, +0.15R), LTCUSD S1 (PROMISING, 16 closed, +0.08R), SOLUSD S1 (PROMISING, 15 closed, +0.16R), SOLUSD S2 (PROMISING, 15 closed, +0.09R), SOLUSD S4 (PROMISING, 15 closed, +0.09R), SUIUSD S1 (PROMISING, 15 closed, +0.14R), SUIUSD S2 (PROMISING, 15 closed, +0.11R), XAGUSD S1 (PROMISING, 15 closed, +0.07R), XAGUSD S3 (PROMISING, 15 closed, +0.20R), XAUUSD S1 (PROMISING, 15 closed, +0.27R), XAUUSD S4 (PROMISING, 15 closed, +0.17R), XRPUSD S1 (PROMISING, 15 closed, +0.46R), XRPUSD S2 (PROMISING, 15 closed, +0.01R)
