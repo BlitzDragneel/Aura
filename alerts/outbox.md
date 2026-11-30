@@ -1820,3 +1820,10 @@ Market now: trend up, volatility normal, London session
 ⚡ Silver: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~43.9
 Market now: trend up, volatility high, London session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.39R). Logged and scored anyway.
+
+## 2026-11-30 11:01:02 UTC
+🌅 OMEGA morning read
+Bitcoin 59,665.00 | 1h trend flat | vol normal | typical day range 2.84% | big 4h move chance 31% | day WAIT · swing WAIT · hold WAIT
+Gold 3,668.30 | 1h trend flat | vol active | typical day range 1.55% | big 4h move chance 18% | day WAIT · swing WAIT · hold WAIT
+Silver 44.16 | 1h trend flat | vol active | typical day range 3.2% | big 4h move chance 38% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
