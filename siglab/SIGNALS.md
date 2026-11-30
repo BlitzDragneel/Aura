@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 02:00 UTC
+Updated 2026-11-30 02:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -105,7 +105,7 @@ Updated 2026-11-30 02:00 UTC
 | XRPUSD S1 | 15 | 0.458 | 2.43 | 0.867 | PROMISING |
 | XRPUSD S2 | 14 | -0.014 | -0.07 | 0.714 | PAPER |
 | XRPUSD S3 | 14 | -0.081 | -0.35 | 0.643 | PAPER |
-| XRPUSD S4 | 14 | -0.474 | -2.07 | 0.357 | PAPER |
+| XRPUSD S4 | 15 | -0.439 | -2.03 | 0.4 | PAPER |
 | XRPUSD S5 | 8 | -0.065 | -0.21 | 0.625 | PAPER |
 | XRPUSD S6 | 10 | -0.084 | -0.29 | 0.6 | PAPER |
 | XRPUSD S7 | 7 | 0.064 | 0.31 | 0.857 | PAPER |
@@ -123,7 +123,7 @@ Updated 2026-11-30 02:00 UTC
 - 30 Nov 01:45 ADAUSD buy S4 @ 0.1434 SL 0.141557 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.
 - 30 Nov 01:45 ADAUSD sell S1 @ 0.1434 SL 0.145243 → open
 - 30 Nov 01:45 DOGEUSD buy S4 @ 0.05718 SL 0.056444 → open
-- 30 Nov 01:45 XRPUSD buy S4 @ 0.9331 SL 0.922943 → open
+- 30 Nov 01:45 XRPUSD buy S4 @ 0.9331 SL 0.922943 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 104 closed, avg -0.27R, 56% won.
 - 30 Nov 01:45 BNBUSD buy S4 @ 553.43 SL 548.39 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 100 closed, avg -0.11R, 60% won.
 - 30 Nov 01:45 SOLUSD buy S4 @ 71.12 SL 70.239 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 100 closed, avg -0.11R, 60% won.
 - 30 Nov 01:45 ETHUSD buy S4 @ 1651.22 SL 1631.92 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.
