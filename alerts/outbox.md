@@ -1792,3 +1792,8 @@ Market now: trend up, volatility high, Asia session
 ⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~60071.8
 Market now: trend up, volatility high, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.18R). Logged and scored anyway.
+
+## 2026-11-30 03:15:55 UTC
+⚡ Gold: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~3679.2
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
