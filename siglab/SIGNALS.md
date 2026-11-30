@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 06:01 UTC
+Updated 2026-11-30 06:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -96,7 +96,7 @@ Updated 2026-11-30 06:01 UTC
 | XAGUSD S6 | 10 | -0.118 | -0.74 | 0.8 | PAPER |
 | XAGUSD S7 | 8 | -0.311 | -0.98 | 0.5 | PAPER |
 | XAUUSD S1 | 15 | 0.274 | 1.2 | 0.733 | PROMISING |
-| XAUUSD S2 | 14 | -0.282 | -1.29 | 0.5 | PAPER |
+| XAUUSD S2 | 15 | -0.331 | -1.58 | 0.467 | PAPER |
 | XAUUSD S3 | 14 | -0.087 | -0.52 | 0.714 | PAPER |
 | XAUUSD S4 | 15 | 0.174 | 0.81 | 0.733 | PROMISING |
 | XAUUSD S5 | 9 | 0.045 | 0.2 | 0.778 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-11-30 06:01 UTC
 
 ## Latest signals
 
-- 30 Nov 05:45 XAUUSD sell S2 @ 3655.7 SL 3671.09 → open
+- 30 Nov 05:45 XAUUSD sell S2 @ 3655.7 SL 3671.09 → closed SL -1.01R. Stopped out after 21 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 75 closed, avg -0.35R, 48% won.
 - 30 Nov 03:15 XAUUSD buy S1 @ 3679.2 SL 3664.86 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 201 closed, avg +0.17R, 75% won.
 - 30 Nov 02:30 DOGEUSD buy S1 @ 0.05742 SL 0.056669 → closed TP2+BE +0.28R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 202 closed, avg +0.17R, 75% won.
 - 30 Nov 02:30 BTCUSD buy S4 @ 60071.8 SL 59423.16 → closed TP2+BE +0.25R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 103 closed, avg -0.10R, 61% won.
