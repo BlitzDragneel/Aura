@@ -15,29 +15,29 @@ Built automatically from the research findings, the approved rules and my own fo
 - BLS calendars returned 403, so CPI/NFP were skipped. FOMC dates are from federalreserve.gov.
 - | Plan | md5 | Var. | Discovery best | Luck (95th pct) | Validation | Final | Verdict |
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 341 readings scored; big moves followed 16% of them, 13% after a WATCH (128 WATCH readings).
+- My own record: 342 readings scored; big moves followed 15% of them, 13% after a WATCH (128 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 321 readings scored; big moves followed 39% of them, 20% after a WATCH (91 WATCH readings).
+- My own record: 322 readings scored; big moves followed 39% of them, 20% after a WATCH (91 WATCH readings).
 
 ## Holding (weeks-months)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 170 readings scored; big moves followed 55% of them - too few to judge yet.
+- My own record: 171 readings scored; big moves followed 55% of them - too few to judge yet.
 
 ## Habits I measure myself
 
-- Over the last 20 days the busiest session was Asia (average hourly move 0.47%) and the quietest London (0.29%).
-- At weekends, while spot is closed, the perpetual moves 47% as much per hour as on weekdays: weekend prices are thin and less reliable.
+- Over the last 20 days the busiest session was Asia (average hourly move 0.46%) and the quietest London (0.28%).
+- At weekends, while spot is closed, the perpetual moves 48% as much per hour as on weekdays: weekend prices are thin and less reliable.
 - A typical day ranges 3.2% from low to high (last 60 days); 45% of those days closed higher.
 - Over the last 30 days the price moved -10.0% (a fact, not a forecast).
 
 ## Right now
 
-- Price 44.04; volatility regime normal (hourly ATR 0.672% of price, 37.2th percentile).
-- Spot XAGUSD 43.94; the perpetual trades +0.22% from spot.
+- Price 44.21; volatility regime normal (hourly ATR 0.714% of price, 42.2th percentile).
+- Spot XAGUSD 44.09; the perpetual trades +0.26% from spot.
 
 ## My calls so far
 
