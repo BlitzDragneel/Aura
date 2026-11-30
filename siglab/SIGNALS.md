@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 07:00 UTC
+Updated 2026-11-30 07:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -74,7 +74,7 @@ Updated 2026-11-30 07:00 UTC
 | SOLUSD S5 | 9 | -0.214 | -0.73 | 0.556 | PAPER |
 | SOLUSD S6 | 10 | -0.433 | -1.61 | 0.4 | PAPER |
 | SOLUSD S7 | 10 | -0.04 | -0.17 | 0.7 | PAPER |
-| SUIUSD S1 | 14 | 0.223 | 1.02 | 0.786 | PAPER |
+| SUIUSD S1 | 15 | 0.138 | 0.63 | 0.733 | PROMISING |
 | SUIUSD S2 | 14 | 0.084 | 0.33 | 0.643 | PAPER |
 | SUIUSD S3 | 13 | -0.14 | -0.63 | 0.615 | PAPER |
 | SUIUSD S4 | 15 | -0.17 | -0.97 | 0.667 | PAPER |
@@ -133,7 +133,7 @@ Updated 2026-11-30 07:00 UTC
 - 30 Nov 02:00 SOLUSD buy S1 @ 71.25 SL 70.369 → closed TP3 +0.58R. TP3 after 73 min (best 1.0R, worst -0.3R). Lesson so far: trend pullback with the trend: 200 closed, avg +0.17R, 74% won.
 - 30 Nov 02:00 BTCUSD buy S1 @ 59903.5 SL 59254.86 → closed TP3 +0.57R. TP3 after 50 min (best 1.1R, worst -0.2R). Lesson so far: trend pullback with the trend: 197 closed, avg +0.17R, 75% won.
 - 30 Nov 01:45 SUIUSD buy S4 @ 0.6534 SL 0.645236 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.
-- 30 Nov 01:45 SUIUSD sell S1 @ 0.6534 SL 0.661564 → open
+- 30 Nov 01:45 SUIUSD sell S1 @ 0.6534 SL 0.661564 → closed SL -1.05R. Stopped out after 315 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 203 closed, avg +0.17R, 75% won.
 - 30 Nov 01:45 LTCUSD buy S4 @ 43.39 SL 42.908 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.
 - 30 Nov 01:45 LINKUSD buy S4 @ 9.098 SL 8.9848 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.
 - 30 Nov 01:45 AVAXUSD buy S4 @ 6.361 SL 6.2826 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.
