@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 13:31 UTC
+Updated 2026-11-30 13:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-11-30 13:31 UTC
 
 ## Latest signals
 
+- 30 Nov 13:45 XAGUSD buy S3 @ 43.37 SL 42.902 → open
 - 30 Nov 12:00 SUIUSD sell S2 @ 0.6506 SL 0.65835 → open
 - 30 Nov 12:00 SOLUSD sell S2 @ 70.98 SL 71.739 → closed SL -1.06R. Stopped out after 52 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 77 closed, avg -0.35R, 48% won.
 - 30 Nov 10:30 DOGEUSD buy S2 @ 0.05821 SL 0.057571 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 115 closed, avg +0.15R, 76% won.
@@ -171,4 +172,3 @@ Updated 2026-11-30 13:31 UTC
 - 30 Nov 00:00 XAGUSD buy S7 @ 44.44 SL 44.241 → closed SL -1.16R. Stopped out after 0 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 70 closed, avg +0.32R, 87% won.
 - 30 Nov 00:00 XAGUSD buy S4 @ 44.44 SL 44.241 → closed SL -1.16R. Stopped out after 0 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 98 closed, avg -0.11R, 60% won.
 - 30 Nov 00:00 XAUUSD buy S7 @ 3700.8 SL 3691.11 → closed SL -1.02R. Stopped out after 0 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 70 closed, avg +0.32R, 87% won.
-- 30 Nov 00:00 XAUUSD sell S3 @ 3700.8 SL 3710.49 → closed TP3 +0.56R. TP3 after 0 min (best 1.2R, worst -0.2R). Lesson so far: stretch fade against the trend: 108 closed, avg -0.25R, 55% won.
