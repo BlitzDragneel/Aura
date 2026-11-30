@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 12:45 UTC
+Updated 2026-11-30 13:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -47,11 +47,11 @@ Updated 2026-11-30 12:45 UTC
 | ETHUSD S6 | 11 | 0.268 | 1.09 | 0.818 | PAPER |
 | ETHUSD S7 | 12 | 0.304 | 1.36 | 0.833 | PAPER |
 | LINKUSD S1 | 15 | 0.165 | 0.86 | 0.8 | PROMISING |
-| LINKUSD S2 | 14 | 0.231 | 1.29 | 0.857 | PAPER |
+| LINKUSD S2 | 15 | 0.146 | 0.78 | 0.8 | PROMISING |
 | LINKUSD S3 | 11 | -0.633 | -2.75 | 0.273 | PAPER |
 | LINKUSD S4 | 15 | -0.318 | -1.67 | 0.533 | PAPER |
 | LINKUSD S5 | 8 | -0.066 | -0.21 | 0.625 | PAPER |
-| LINKUSD S6 | 10 | -0.17 | -0.87 | 0.7 | PAPER |
+| LINKUSD S6 | 11 | -0.109 | -0.58 | 0.727 | PAPER |
 | LINKUSD S7 | 11 | 0.13 | 0.49 | 0.727 | PAPER |
 | LTCUSD S1 | 16 | 0.076 | 0.34 | 0.688 | PROMISING |
 | LTCUSD S2 | 14 | -0.258 | -1.27 | 0.571 | PAPER |
@@ -68,7 +68,7 @@ Updated 2026-11-30 12:45 UTC
 | NAS100 S6 | 4 | -0.254 | -0.57 | 0.5 | PAPER |
 | NAS100 S7 | 3 | 0.488 | 0.5 | 0.667 | PAPER |
 | SOLUSD S1 | 15 | 0.158 | 0.75 | 0.733 | PROMISING |
-| SOLUSD S2 | 14 | 0.172 | 0.88 | 0.786 | PAPER |
+| SOLUSD S2 | 15 | 0.09 | 0.45 | 0.733 | PROMISING |
 | SOLUSD S3 | 10 | -0.284 | -1.33 | 0.6 | PAPER |
 | SOLUSD S4 | 15 | 0.088 | 0.52 | 0.8 | PROMISING |
 | SOLUSD S5 | 9 | -0.214 | -0.73 | 0.556 | PAPER |
@@ -113,10 +113,10 @@ Updated 2026-11-30 12:45 UTC
 ## Latest signals
 
 - 30 Nov 12:00 SUIUSD sell S2 @ 0.6506 SL 0.65835 → open
-- 30 Nov 12:00 SOLUSD sell S2 @ 70.98 SL 71.739 → open
+- 30 Nov 12:00 SOLUSD sell S2 @ 70.98 SL 71.739 → closed SL -1.06R. Stopped out after 52 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 77 closed, avg -0.35R, 48% won.
 - 30 Nov 10:30 DOGEUSD buy S2 @ 0.05821 SL 0.057571 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 115 closed, avg +0.15R, 76% won.
 - 30 Nov 09:45 XAGUSD sell S2 @ 43.9 SL 44.336 → open
-- 30 Nov 09:15 LINKUSD sell S2 @ 9.016 SL 9.1219 → open
+- 30 Nov 09:15 LINKUSD sell S2 @ 9.016 SL 9.1219 → closed SL -1.05R. Stopped out after 217 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: breakout with the trend: 116 closed, avg +0.14R, 77% won.
 - 30 Nov 09:15 XRPUSD sell S2 @ 0.9359 SL 0.945721 → open
 - 30 Nov 09:15 ETHUSD buy S3 @ 1652.0 SL 1633.66 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 65 closed, avg +0.15R, 75% won.
 - 30 Nov 07:45 BTCUSD buy S3 @ 59611.7 SL 58999.59 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 64 closed, avg +0.15R, 75% won.
@@ -130,7 +130,7 @@ Updated 2026-11-30 12:45 UTC
 - 30 Nov 07:30 XAUUSD buy S5 @ 3668.3 SL 3649.71 → closed SL -1.01R. Stopped out after 277 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 77 closed, avg -0.07R, 62% won.
 - 30 Nov 07:00 SUIUSD sell S6 @ 0.661 SL 0.669064 → closed TP3 +0.94R. TP3 after 308 min (best 1.7R, worst -0.1R). Lesson so far: daily bias with the trend: 101 closed, avg +0.10R, 78% won.
 - 30 Nov 07:00 LTCUSD sell S6 @ 43.61 SL 44.076 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 98 closed, avg +0.09R, 78% won.
-- 30 Nov 07:00 LINKUSD sell S6 @ 9.123 SL 9.231 → open
+- 30 Nov 07:00 LINKUSD sell S6 @ 9.123 SL 9.231 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 102 closed, avg +0.11R, 78% won.
 - 30 Nov 07:00 AVAXUSD sell S6 @ 6.442 SL 6.5209 → closed TP2+BE +0.43R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 98 closed, avg +0.09R, 78% won.
 - 30 Nov 07:00 ADAUSD sell S6 @ 0.1447 SL 0.146514 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 96 closed, avg +0.10R, 78% won.
 - 30 Nov 07:00 DOGEUSD buy S6 @ 0.05787 SL 0.057185 → closed TP2+BE +0.32R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 100 closed, avg +0.10R, 78% won.
