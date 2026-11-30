@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 00:31 UTC
+Updated 2026-11-30 00:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-11-30 00:31 UTC
 
 ## Latest signals
 
+- 30 Nov 00:45 XAUUSD buy S4 @ 3679.6 SL 3669.91 → open
 - 30 Nov 00:30 LINKUSD sell S1 @ 9.114 SL 9.2305 → open
 - 30 Nov 00:30 AVAXUSD sell S1 @ 6.37 SL 6.4503 → open
 - 30 Nov 00:30 XRPUSD sell S1 @ 0.936 SL 0.9462 → open
@@ -171,4 +172,3 @@ Updated 2026-11-30 00:31 UTC
 - 29 Nov 00:30 ADAUSD sell S1 @ 0.1448 SL 0.145793 → closed TP3 +1.61R. TP3 after 472 min (best 4.4R, worst -0.4R). Lesson so far: trend pullback with the trend: 187 closed, avg +0.17R, 74% won.
 - 29 Nov 00:30 DOGEUSD buy S4 @ 0.05637 SL 0.056031 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 90 closed, avg -0.28R, 53% won.
 - 29 Nov 00:30 DOGEUSD sell S1 @ 0.05637 SL 0.056709 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 182 closed, avg +0.19R, 75% won.
-- 29 Nov 00:30 BNBUSD buy S4 @ 550.39 SL 548.06 → closed TP2+BE +0.40R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 87 closed, avg -0.30R, 52% won.
