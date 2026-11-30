@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 13:15 UTC
+Updated 2026-11-30 13:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@ Updated 2026-11-30 13:15 UTC
 | US30 S6 | 4 | 0.48 | 0.45 | 0.5 | PAPER |
 | US30 S7 | 4 | 0.367 | 0.77 | 0.75 | PAPER |
 | XAGUSD S1 | 15 | 0.073 | 0.36 | 0.733 | PROMISING |
-| XAGUSD S2 | 14 | -0.303 | -1.5 | 0.571 | PAPER |
+| XAGUSD S2 | 15 | -0.251 | -1.29 | 0.6 | PAPER |
 | XAGUSD S3 | 14 | 0.29 | 1.56 | 0.857 | PAPER |
 | XAGUSD S4 | 16 | -0.417 | -2.6 | 0.438 | PAPER |
 | XAGUSD S5 | 6 | -0.056 | -0.17 | 0.667 | PAPER |
@@ -115,7 +115,7 @@ Updated 2026-11-30 13:15 UTC
 - 30 Nov 12:00 SUIUSD sell S2 @ 0.6506 SL 0.65835 → open
 - 30 Nov 12:00 SOLUSD sell S2 @ 70.98 SL 71.739 → closed SL -1.06R. Stopped out after 52 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 77 closed, avg -0.35R, 48% won.
 - 30 Nov 10:30 DOGEUSD buy S2 @ 0.05821 SL 0.057571 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 115 closed, avg +0.15R, 76% won.
-- 30 Nov 09:45 XAGUSD sell S2 @ 43.9 SL 44.336 → open
+- 30 Nov 09:45 XAGUSD sell S2 @ 43.9 SL 44.336 → closed TP3 +0.48R. TP3 after 220 min (best 0.9R, worst -0.6R). Lesson so far: breakout against the trend: 78 closed, avg -0.36R, 47% won.
 - 30 Nov 09:15 LINKUSD sell S2 @ 9.016 SL 9.1219 → closed SL -1.05R. Stopped out after 217 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: breakout with the trend: 116 closed, avg +0.14R, 77% won.
 - 30 Nov 09:15 XRPUSD sell S2 @ 0.9359 SL 0.945721 → open
 - 30 Nov 09:15 ETHUSD buy S3 @ 1652.0 SL 1633.66 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 65 closed, avg +0.15R, 75% won.
