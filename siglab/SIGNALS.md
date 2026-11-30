@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 14:15 UTC
+Updated 2026-11-30 14:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -12,8 +12,8 @@ Updated 2026-11-30 14:15 UTC
 | ADAUSD S6 | 11 | -0.247 | -1.27 | 0.636 | PAPER |
 | ADAUSD S7 | 9 | 0.405 | 1.75 | 0.889 | PAPER |
 | AVAXUSD S1 | 15 | 0.059 | 0.25 | 0.667 | PROMISING |
-| AVAXUSD S2 | 14 | 0.156 | 0.64 | 0.714 | PAPER |
-| AVAXUSD S3 | 14 | -0.015 | -0.07 | 0.714 | PAPER |
+| AVAXUSD S2 | 15 | 0.157 | 0.69 | 0.733 | PROMISING |
+| AVAXUSD S3 | 15 | 0.021 | 0.11 | 0.733 | PROMISING |
 | AVAXUSD S4 | 15 | -0.126 | -0.59 | 0.6 | PAPER |
 | AVAXUSD S5 | 9 | -0.32 | -1.34 | 0.556 | PAPER |
 | AVAXUSD S6 | 11 | 0.08 | 0.32 | 0.727 | PAPER |
@@ -40,7 +40,7 @@ Updated 2026-11-30 14:15 UTC
 | DOGEUSD S6 | 11 | -0.008 | -0.05 | 0.818 | PAPER |
 | DOGEUSD S7 | 9 | 0.016 | 0.07 | 0.778 | PAPER |
 | ETHUSD S1 | 16 | -0.141 | -0.72 | 0.625 | PAPER |
-| ETHUSD S2 | 14 | -0.18 | -0.95 | 0.643 | PAPER |
+| ETHUSD S2 | 15 | -0.158 | -0.89 | 0.667 | PAPER |
 | ETHUSD S3 | 14 | -0.094 | -0.41 | 0.643 | PAPER |
 | ETHUSD S4 | 16 | -0.013 | -0.07 | 0.688 | PAPER |
 | ETHUSD S5 | 10 | -0.052 | -0.18 | 0.6 | PAPER |
@@ -57,7 +57,7 @@ Updated 2026-11-30 14:15 UTC
 | LTCUSD S2 | 14 | -0.258 | -1.27 | 0.571 | PAPER |
 | LTCUSD S3 | 14 | -0.35 | -1.59 | 0.5 | PAPER |
 | LTCUSD S4 | 16 | -0.284 | -1.32 | 0.5 | PAPER |
-| LTCUSD S5 | 9 | -0.084 | -0.32 | 0.667 | PAPER |
+| LTCUSD S5 | 10 | -0.058 | -0.25 | 0.7 | PAPER |
 | LTCUSD S6 | 11 | -0.041 | -0.16 | 0.636 | PAPER |
 | LTCUSD S7 | 8 | 0.585 | 4.14 | 1.0 | PAPER |
 | NAS100 S1 | 4 | 0.603 | 2.89 | 1.0 | PAPER |
@@ -75,8 +75,8 @@ Updated 2026-11-30 14:15 UTC
 | SOLUSD S6 | 11 | -0.325 | -1.22 | 0.455 | PAPER |
 | SOLUSD S7 | 10 | -0.04 | -0.17 | 0.7 | PAPER |
 | SUIUSD S1 | 15 | 0.138 | 0.63 | 0.733 | PROMISING |
-| SUIUSD S2 | 14 | 0.084 | 0.33 | 0.643 | PAPER |
-| SUIUSD S3 | 13 | -0.14 | -0.63 | 0.615 | PAPER |
+| SUIUSD S2 | 15 | 0.11 | 0.46 | 0.667 | PROMISING |
+| SUIUSD S3 | 14 | -0.089 | -0.42 | 0.643 | PAPER |
 | SUIUSD S4 | 15 | -0.17 | -0.97 | 0.667 | PAPER |
 | SUIUSD S5 | 9 | 0.092 | 0.3 | 0.667 | PAPER |
 | SUIUSD S6 | 11 | -0.095 | -0.39 | 0.636 | PAPER |
@@ -90,9 +90,9 @@ Updated 2026-11-30 14:15 UTC
 | US30 S7 | 4 | 0.367 | 0.77 | 0.75 | PAPER |
 | XAGUSD S1 | 15 | 0.073 | 0.36 | 0.733 | PROMISING |
 | XAGUSD S2 | 15 | -0.251 | -1.29 | 0.6 | PAPER |
-| XAGUSD S3 | 14 | 0.29 | 1.56 | 0.857 | PAPER |
+| XAGUSD S3 | 15 | 0.199 | 1.02 | 0.8 | PROMISING |
 | XAGUSD S4 | 16 | -0.417 | -2.6 | 0.438 | PAPER |
-| XAGUSD S5 | 6 | -0.056 | -0.17 | 0.667 | PAPER |
+| XAGUSD S5 | 7 | 0.015 | 0.05 | 0.714 | PAPER |
 | XAGUSD S6 | 11 | -0.205 | -1.22 | 0.727 | PAPER |
 | XAGUSD S7 | 8 | -0.311 | -0.98 | 0.5 | PAPER |
 | XAUUSD S1 | 15 | 0.274 | 1.2 | 0.733 | PROMISING |
@@ -112,18 +112,18 @@ Updated 2026-11-30 14:15 UTC
 
 ## Latest signals
 
-- 30 Nov 14:15 SUIUSD buy S3 @ 0.6444 SL 0.63705 → open
-- 30 Nov 14:15 AVAXUSD buy S3 @ 6.32 SL 6.2517 → open
-- 30 Nov 14:00 LTCUSD sell S5 @ 42.87 SL 43.264 → open
+- 30 Nov 14:15 SUIUSD buy S3 @ 0.6444 SL 0.63705 → closed TP3 +0.57R. TP3 after 15 min (best 1.0R, worst -0.3R). Lesson so far: stretch fade against the trend: 109 closed, avg -0.25R, 55% won.
+- 30 Nov 14:15 AVAXUSD buy S3 @ 6.32 SL 6.2517 → closed TP3 +0.53R. TP3 after 15 min (best 1.2R, worst -0.3R). Lesson so far: stretch fade against the trend: 109 closed, avg -0.25R, 55% won.
+- 30 Nov 14:00 LTCUSD sell S5 @ 42.87 SL 43.264 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 79 closed, avg -0.07R, 62% won.
 - 30 Nov 14:00 LINKUSD sell S5 @ 9.027 SL 9.1181 → open
-- 30 Nov 14:00 AVAXUSD sell S2 @ 6.345 SL 6.4133 → open
+- 30 Nov 14:00 AVAXUSD sell S2 @ 6.345 SL 6.4133 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 117 closed, avg +0.14R, 76% won.
 - 30 Nov 14:00 ADAUSD sell S5 @ 0.1426 SL 0.144093 → open
 - 30 Nov 14:00 DOGEUSD sell S5 @ 0.05789 SL 0.058482 → open
 - 30 Nov 14:00 SOLUSD sell S5 @ 70.61 SL 71.337 → open
-- 30 Nov 14:00 ETHUSD sell S2 @ 1638.71 SL 1657.1 → open
-- 30 Nov 14:00 XAGUSD sell S5 @ 43.3 SL 43.759 → open
-- 30 Nov 13:45 XAGUSD buy S3 @ 43.37 SL 42.902 → open
-- 30 Nov 12:00 SUIUSD sell S2 @ 0.6506 SL 0.65835 → open
+- 30 Nov 14:00 ETHUSD sell S2 @ 1638.71 SL 1657.1 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 79 closed, avg -0.35R, 48% won.
+- 30 Nov 14:00 XAGUSD sell S5 @ 43.3 SL 43.759 → closed TP3 +0.44R. TP3 after 19 min (best 1.0R, worst -0.0R). Lesson so far: session drive with the trend: 79 closed, avg -0.07R, 62% won.
+- 30 Nov 13:45 XAGUSD buy S3 @ 43.37 SL 42.902 → closed SL -1.06R. Stopped out after 34 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade with the trend: 66 closed, avg +0.15R, 76% won.
+- 30 Nov 12:00 SUIUSD sell S2 @ 0.6506 SL 0.65835 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 117 closed, avg +0.14R, 76% won.
 - 30 Nov 12:00 SOLUSD sell S2 @ 70.98 SL 71.739 → closed SL -1.06R. Stopped out after 52 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 77 closed, avg -0.35R, 48% won.
 - 30 Nov 10:30 DOGEUSD buy S2 @ 0.05821 SL 0.057571 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 115 closed, avg +0.15R, 76% won.
 - 30 Nov 09:45 XAGUSD sell S2 @ 43.9 SL 44.336 → closed TP3 +0.48R. TP3 after 220 min (best 0.9R, worst -0.6R). Lesson so far: breakout against the trend: 78 closed, avg -0.36R, 47% won.
