@@ -1782,3 +1782,8 @@ Market now: trend up, volatility high, Asia session
 ⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~44.64
 Market now: trend up, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
+
+## 2026-11-30 02:01:05 UTC
+⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~59903.5
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
