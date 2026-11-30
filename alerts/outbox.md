@@ -1830,3 +1830,8 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 ## 2026-11-30 13:01:09 UTC
 👀 Silver day: WATCH at 43.79. Big move likely, direction unknown. scout: 51% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-11-30 14:01:12 UTC
+⚡ Silver: SESSION DRIVE right now (New York open drive), price ~43.3
+Market now: trend down, volatility high, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).

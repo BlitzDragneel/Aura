@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 13:45 UTC
+Updated 2026-11-30 14:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,14 @@ Updated 2026-11-30 13:45 UTC
 
 ## Latest signals
 
+- 30 Nov 14:00 LTCUSD sell S5 @ 42.87 SL 43.264 → open
+- 30 Nov 14:00 LINKUSD sell S5 @ 9.027 SL 9.1181 → open
+- 30 Nov 14:00 AVAXUSD sell S2 @ 6.345 SL 6.4133 → open
+- 30 Nov 14:00 ADAUSD sell S5 @ 0.1426 SL 0.144093 → open
+- 30 Nov 14:00 DOGEUSD sell S5 @ 0.05789 SL 0.058482 → open
+- 30 Nov 14:00 SOLUSD sell S5 @ 70.61 SL 71.337 → open
+- 30 Nov 14:00 ETHUSD sell S2 @ 1638.71 SL 1657.1 → open
+- 30 Nov 14:00 XAGUSD sell S5 @ 43.3 SL 43.759 → open
 - 30 Nov 13:45 XAGUSD buy S3 @ 43.37 SL 42.902 → open
 - 30 Nov 12:00 SUIUSD sell S2 @ 0.6506 SL 0.65835 → open
 - 30 Nov 12:00 SOLUSD sell S2 @ 70.98 SL 71.739 → closed SL -1.06R. Stopped out after 52 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 77 closed, avg -0.35R, 48% won.
@@ -164,11 +172,3 @@ Updated 2026-11-30 13:45 UTC
 - 30 Nov 01:45 ETHUSD sell S1 @ 1651.22 SL 1670.52 → closed SL -1.05R. Stopped out after 54 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 196 closed, avg +0.18R, 75% won.
 - 30 Nov 01:30 LTCUSD sell S1 @ 43.53 SL 44.012 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 192 closed, avg +0.18R, 74% won.
 - 30 Nov 01:15 ADAUSD buy S2 @ 0.1448 SL 0.142957 → closed SL -1.04R. Stopped out after 23 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 74 closed, avg -0.34R, 49% won.
-- 30 Nov 01:00 XAGUSD buy S1 @ 44.64 SL 44.406 → closed TP3 +0.59R. TP3 after 0 min (best 1.2R, worst -0.7R). Lesson so far: trend pullback with the trend: 191 closed, avg +0.18R, 74% won.
-- 30 Nov 00:45 XAUUSD buy S4 @ 3679.6 SL 3669.91 → closed TP3 +0.87R. TP3 after 13 min (best 1.8R, worst -0.4R). Lesson so far: fib pullback with the trend: 99 closed, avg -0.12R, 60% won.
-- 30 Nov 00:30 LINKUSD sell S1 @ 9.114 SL 9.2305 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 192 closed, avg +0.18R, 74% won.
-- 30 Nov 00:30 AVAXUSD sell S1 @ 6.37 SL 6.4503 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 192 closed, avg +0.18R, 74% won.
-- 30 Nov 00:30 XRPUSD sell S1 @ 0.936 SL 0.9462 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 192 closed, avg +0.18R, 74% won.
-- 30 Nov 00:00 XAGUSD buy S7 @ 44.44 SL 44.241 → closed SL -1.16R. Stopped out after 0 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 70 closed, avg +0.32R, 87% won.
-- 30 Nov 00:00 XAGUSD buy S4 @ 44.44 SL 44.241 → closed SL -1.16R. Stopped out after 0 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 98 closed, avg -0.11R, 60% won.
-- 30 Nov 00:00 XAUUSD buy S7 @ 3700.8 SL 3691.11 → closed SL -1.02R. Stopped out after 0 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 70 closed, avg +0.32R, 87% won.
