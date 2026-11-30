@@ -1759,3 +1759,16 @@ Earning trust: LTCUSD S1 (PROMISING, 15 closed, +0.07R)
 ⚡ Gold: BIG MOVE under way right now (moved -12.60 in the last hour, twice its normal hourly range), price ~3663.7
 Market now: trend up, volatility high, late session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.21R). Logged and scored anyway.
+
+## 2026-11-30 00:01:12 UTC
+⚡ Gold: BIG MOVE under way right now (moved +35.80 in the last hour, twice its normal hourly range), price ~3700.8
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.
+
+⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~44.44
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.19R). Logged and scored anyway.
+
+⚡ Silver: BIG MOVE under way right now (moved +0.48 in the last hour, twice its normal hourly range), price ~44.44
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
