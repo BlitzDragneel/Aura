@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 21:46 UTC
+Updated 2026-11-30 22:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-11-30 21:46 UTC
 
 ## Latest signals
 
+- 30 Nov 22:00 SOLUSD sell S3 @ 71.42 SL 72.17 → open
 - 30 Nov 20:30 BNBUSD buy S3 @ 544.37 SL 540.39 → closed TP3 +0.63R. TP3 after 33 min (best 1.1R, worst -0.0R). Lesson so far: stretch fade against the trend: 111 closed, avg -0.23R, 56% won.
 - 30 Nov 14:15 SUIUSD buy S3 @ 0.6444 SL 0.63705 → closed TP3 +0.57R. TP3 after 15 min (best 1.0R, worst -0.3R). Lesson so far: stretch fade against the trend: 109 closed, avg -0.25R, 55% won.
 - 30 Nov 14:15 AVAXUSD buy S3 @ 6.32 SL 6.2517 → closed TP3 +0.53R. TP3 after 15 min (best 1.2R, worst -0.3R). Lesson so far: stretch fade against the trend: 109 closed, avg -0.25R, 55% won.
@@ -171,4 +172,3 @@ Updated 2026-11-30 21:46 UTC
 - 30 Nov 01:45 XRPUSD buy S4 @ 0.9331 SL 0.922943 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 104 closed, avg -0.27R, 56% won.
 - 30 Nov 01:45 BNBUSD buy S4 @ 553.43 SL 548.39 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 100 closed, avg -0.11R, 60% won.
 - 30 Nov 01:45 SOLUSD buy S4 @ 71.12 SL 70.239 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 100 closed, avg -0.11R, 60% won.
-- 30 Nov 01:45 ETHUSD buy S4 @ 1651.22 SL 1631.92 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.
