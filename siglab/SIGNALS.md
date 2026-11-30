@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 09:15 UTC
+Updated 2026-11-30 09:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Updated 2026-11-30 09:15 UTC
 | DOGEUSD S7 | 9 | 0.016 | 0.07 | 0.778 | PAPER |
 | ETHUSD S1 | 16 | -0.141 | -0.72 | 0.625 | PAPER |
 | ETHUSD S2 | 14 | -0.18 | -0.95 | 0.643 | PAPER |
-| ETHUSD S3 | 13 | -0.104 | -0.41 | 0.615 | PAPER |
+| ETHUSD S3 | 14 | -0.094 | -0.41 | 0.643 | PAPER |
 | ETHUSD S4 | 16 | -0.013 | -0.07 | 0.688 | PAPER |
 | ETHUSD S5 | 9 | -0.15 | -0.5 | 0.556 | PAPER |
 | ETHUSD S6 | 10 | 0.212 | 0.8 | 0.8 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-11-30 09:15 UTC
 
 - 30 Nov 09:15 LINKUSD sell S2 @ 9.016 SL 9.1219 → open
 - 30 Nov 09:15 XRPUSD sell S2 @ 0.9359 SL 0.945721 → open
-- 30 Nov 09:15 ETHUSD buy S3 @ 1652.0 SL 1633.66 → open
+- 30 Nov 09:15 ETHUSD buy S3 @ 1652.0 SL 1633.66 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 65 closed, avg +0.15R, 75% won.
 - 30 Nov 07:45 BTCUSD buy S3 @ 59611.7 SL 58999.59 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 64 closed, avg +0.15R, 75% won.
 - 30 Nov 07:30 SUIUSD sell S5 @ 0.6595 SL 0.667564 → open
 - 30 Nov 07:30 AVAXUSD sell S5 @ 6.43 SL 6.5089 → open
