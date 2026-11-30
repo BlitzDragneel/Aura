@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 01:01 UTC
+Updated 2026-11-30 01:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -88,7 +88,7 @@ Updated 2026-11-30 01:01 UTC
 | US30 S5 | 4 | 0.233 | 0.28 | 0.5 | PAPER |
 | US30 S6 | 4 | 0.48 | 0.45 | 0.5 | PAPER |
 | US30 S7 | 4 | 0.367 | 0.77 | 0.75 | PAPER |
-| XAGUSD S1 | 14 | 0.035 | 0.16 | 0.714 | PAPER |
+| XAGUSD S1 | 15 | 0.073 | 0.36 | 0.733 | PROMISING |
 | XAGUSD S2 | 14 | -0.303 | -1.5 | 0.571 | PAPER |
 | XAGUSD S3 | 14 | 0.29 | 1.56 | 0.857 | PAPER |
 | XAGUSD S4 | 16 | -0.417 | -2.6 | 0.438 | PAPER |
@@ -112,7 +112,8 @@ Updated 2026-11-30 01:01 UTC
 
 ## Latest signals
 
-- 30 Nov 01:00 XAGUSD buy S1 @ 44.64 SL 44.406 → open
+- 30 Nov 01:15 ADAUSD buy S2 @ 0.1448 SL 0.142957 → open
+- 30 Nov 01:00 XAGUSD buy S1 @ 44.64 SL 44.406 → closed TP3 +0.59R. TP3 after 0 min (best 1.2R, worst -0.7R). Lesson so far: trend pullback with the trend: 191 closed, avg +0.18R, 74% won.
 - 30 Nov 00:45 XAUUSD buy S4 @ 3679.6 SL 3669.91 → closed TP3 +0.87R. TP3 after 13 min (best 1.8R, worst -0.4R). Lesson so far: fib pullback with the trend: 99 closed, avg -0.12R, 60% won.
 - 30 Nov 00:30 LINKUSD sell S1 @ 9.114 SL 9.2305 → open
 - 30 Nov 00:30 AVAXUSD sell S1 @ 6.37 SL 6.4503 → open
@@ -171,4 +172,3 @@ Updated 2026-11-30 01:01 UTC
 - 29 Nov 00:30 AVAXUSD sell S1 @ 6.429 SL 6.4674 → closed SL -1.10R. Stopped out after 95 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 179 closed, avg +0.21R, 76% won.
 - 29 Nov 00:30 ADAUSD buy S4 @ 0.1448 SL 0.143807 → closed SL -1.08R. Stopped out after 375 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 93 closed, avg -0.30R, 53% won.
 - 29 Nov 00:30 ADAUSD sell S1 @ 0.1448 SL 0.145793 → closed TP3 +1.61R. TP3 after 472 min (best 4.4R, worst -0.4R). Lesson so far: trend pullback with the trend: 187 closed, avg +0.17R, 74% won.
-- 29 Nov 00:30 DOGEUSD buy S4 @ 0.05637 SL 0.056031 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 90 closed, avg -0.28R, 53% won.
