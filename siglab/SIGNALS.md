@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 11:30 UTC
+Updated 2026-11-30 11:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Updated 2026-11-30 11:30 UTC
 | BTCUSD S6 | 11 | 0.384 | 2.26 | 0.909 | PAPER |
 | BTCUSD S7 | 10 | 0.234 | 0.97 | 0.8 | PAPER |
 | DOGEUSD S1 | 15 | 0.397 | 2.8 | 0.933 | PROMISING |
-| DOGEUSD S2 | 14 | -0.078 | -0.36 | 0.643 | PAPER |
+| DOGEUSD S2 | 15 | -0.068 | -0.33 | 0.667 | PAPER |
 | DOGEUSD S3 | 14 | 0.137 | 0.6 | 0.714 | PAPER |
 | DOGEUSD S4 | 15 | -0.273 | -1.34 | 0.533 | PAPER |
 | DOGEUSD S5 | 9 | -0.189 | -0.64 | 0.556 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-11-30 11:30 UTC
 
 ## Latest signals
 
-- 30 Nov 10:30 DOGEUSD buy S2 @ 0.05821 SL 0.057571 → open
+- 30 Nov 10:30 DOGEUSD buy S2 @ 0.05821 SL 0.057571 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 115 closed, avg +0.15R, 76% won.
 - 30 Nov 09:45 XAGUSD sell S2 @ 43.9 SL 44.336 → open
 - 30 Nov 09:15 LINKUSD sell S2 @ 9.016 SL 9.1219 → open
 - 30 Nov 09:15 XRPUSD sell S2 @ 0.9359 SL 0.945721 → open
