@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 02:15 UTC
+Updated 2026-11-30 02:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-11-30 02:15 UTC
 
 ## Latest signals
 
+- 30 Nov 02:30 DOGEUSD buy S1 @ 0.05742 SL 0.056669 → open
+- 30 Nov 02:30 BTCUSD buy S4 @ 60071.8 SL 59423.16 → open
 - 30 Nov 02:00 BNBUSD buy S1 @ 553.91 SL 548.78 → open
 - 30 Nov 02:00 SOLUSD buy S1 @ 71.25 SL 70.369 → open
 - 30 Nov 02:00 BTCUSD buy S1 @ 59903.5 SL 59254.86 → open
@@ -170,5 +172,3 @@ Updated 2026-11-30 02:15 UTC
 - 29 Nov 07:00 ADAUSD sell S2 @ 0.1438 SL 0.144707 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 107 closed, avg +0.12R, 76% won.
 - 29 Nov 06:30 SUIUSD buy S4 @ 0.6532 SL 0.64885 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 94 closed, avg -0.31R, 52% won.
 - 29 Nov 06:00 LINKUSD buy S7 @ 9.28 SL 9.2179 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 52 closed, avg -0.01R, 65% won.
-- 29 Nov 06:00 SOLUSD buy S2 @ 70.86 SL 70.449 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 71 closed, avg -0.34R, 48% won.
-- 29 Nov 06:00 ETHUSD buy S2 @ 1651.2 SL 1643.3 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 71 closed, avg -0.34R, 48% won.
