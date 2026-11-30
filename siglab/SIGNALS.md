@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 00:01 UTC
+Updated 2026-11-30 00:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -91,17 +91,17 @@ Updated 2026-11-30 00:01 UTC
 | XAGUSD S1 | 14 | 0.035 | 0.16 | 0.714 | PAPER |
 | XAGUSD S2 | 14 | -0.303 | -1.5 | 0.571 | PAPER |
 | XAGUSD S3 | 14 | 0.29 | 1.56 | 0.857 | PAPER |
-| XAGUSD S4 | 15 | -0.368 | -2.26 | 0.467 | PAPER |
+| XAGUSD S4 | 16 | -0.417 | -2.6 | 0.438 | PAPER |
 | XAGUSD S5 | 6 | -0.056 | -0.17 | 0.667 | PAPER |
 | XAGUSD S6 | 10 | -0.118 | -0.74 | 0.8 | PAPER |
-| XAGUSD S7 | 7 | -0.19 | -0.56 | 0.571 | PAPER |
+| XAGUSD S7 | 8 | -0.311 | -0.98 | 0.5 | PAPER |
 | XAUUSD S1 | 14 | 0.289 | 1.18 | 0.714 | PAPER |
 | XAUUSD S2 | 14 | -0.282 | -1.29 | 0.5 | PAPER |
-| XAUUSD S3 | 13 | -0.137 | -0.79 | 0.692 | PAPER |
+| XAUUSD S3 | 14 | -0.087 | -0.52 | 0.714 | PAPER |
 | XAUUSD S4 | 14 | 0.124 | 0.56 | 0.714 | PAPER |
 | XAUUSD S5 | 9 | 0.045 | 0.2 | 0.778 | PAPER |
 | XAUUSD S6 | 10 | -0.054 | -0.23 | 0.7 | PAPER |
-| XAUUSD S7 | 7 | 0.249 | 1.0 | 0.857 | PAPER |
+| XAUUSD S7 | 8 | 0.09 | 0.34 | 0.75 | PAPER |
 | XRPUSD S1 | 14 | 0.483 | 2.4 | 0.857 | PAPER |
 | XRPUSD S2 | 14 | -0.014 | -0.07 | 0.714 | PAPER |
 | XRPUSD S3 | 14 | -0.081 | -0.35 | 0.643 | PAPER |
@@ -112,10 +112,10 @@ Updated 2026-11-30 00:01 UTC
 
 ## Latest signals
 
-- 30 Nov 00:00 XAGUSD buy S7 @ 44.44 SL 44.241 → open
-- 30 Nov 00:00 XAGUSD buy S4 @ 44.44 SL 44.241 → open
-- 30 Nov 00:00 XAUUSD buy S7 @ 3700.8 SL 3691.11 → open
-- 30 Nov 00:00 XAUUSD sell S3 @ 3700.8 SL 3710.49 → open
+- 30 Nov 00:00 XAGUSD buy S7 @ 44.44 SL 44.241 → closed SL -1.16R. Stopped out after 0 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 70 closed, avg +0.32R, 87% won.
+- 30 Nov 00:00 XAGUSD buy S4 @ 44.44 SL 44.241 → closed SL -1.16R. Stopped out after 0 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 98 closed, avg -0.11R, 60% won.
+- 30 Nov 00:00 XAUUSD buy S7 @ 3700.8 SL 3691.11 → closed SL -1.02R. Stopped out after 0 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 70 closed, avg +0.32R, 87% won.
+- 30 Nov 00:00 XAUUSD sell S3 @ 3700.8 SL 3710.49 → closed TP3 +0.56R. TP3 after 0 min (best 1.2R, worst -0.2R). Lesson so far: stretch fade against the trend: 108 closed, avg -0.25R, 55% won.
 - 29 Nov 21:45 XAUUSD sell S7 @ 3663.7 SL 3671.03 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 57 closed, avg -0.01R, 67% won.
 - 29 Nov 13:30 SUIUSD buy S7 @ 0.6596 SL 0.654086 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 54 closed, avg -0.04R, 65% won.
 - 29 Nov 13:30 SUIUSD sell S3 @ 0.6596 SL 0.665114 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 59 closed, avg +0.15R, 75% won.
