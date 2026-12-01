@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 21:00 UTC
+Updated 2026-12-01 21:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Updated 2026-12-01 21:00 UTC
 | BNBUSD S4 | 17 | -0.431 | -2.46 | 0.471 | PAPER |
 | BNBUSD S5 | 8 | -0.168 | -0.58 | 0.625 | PAPER |
 | BNBUSD S6 | 12 | 0.155 | 0.64 | 0.75 | PAPER |
-| BNBUSD S7 | 11 | 0.033 | 0.13 | 0.727 | PAPER |
+| BNBUSD S7 | 12 | -0.06 | -0.24 | 0.667 | PAPER |
 | BTCUSD S1 | 16 | 0.091 | 0.44 | 0.688 | PROMISING |
 | BTCUSD S2 | 16 | -0.011 | -0.06 | 0.688 | PAPER |
 | BTCUSD S3 | 14 | -0.225 | -1.13 | 0.571 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-01 21:00 UTC
 
 ## Latest signals
 
-- 01 Dec 21:00 BNBUSD buy S7 @ 571.95 SL 567.85 → open
+- 01 Dec 21:00 BNBUSD buy S7 @ 571.95 SL 567.85 → closed SL -1.08R. Stopped out after 5 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 76 closed, avg +0.27R, 86% won.
 - 01 Dec 16:00 XAUUSD sell S7 @ 3612.4 SL 3634.75 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 75 closed, avg +0.28R, 85% won.
 - 01 Dec 15:00 BTCUSD buy S1 @ 61066.6 SL 60560.24 → closed SL -1.02R. Stopped out after 14 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). Lesson so far: trend pullback with the trend: 215 closed, avg +0.15R, 74% won.
 - 01 Dec 15:00 XAUUSD buy S1 @ 3658.2 SL 3636.56 → closed SL -1.01R. Stopped out after 6 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.2R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 215 closed, avg +0.15R, 74% won.
