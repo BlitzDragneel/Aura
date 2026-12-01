@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 01:31 UTC
+Updated 2026-12-01 01:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -88,7 +88,7 @@ Updated 2026-12-01 01:31 UTC
 | US30 S5 | 4 | 0.233 | 0.28 | 0.5 | PAPER |
 | US30 S6 | 4 | 0.48 | 0.45 | 0.5 | PAPER |
 | US30 S7 | 4 | 0.367 | 0.77 | 0.75 | PAPER |
-| XAGUSD S1 | 15 | 0.073 | 0.36 | 0.733 | PROMISING |
+| XAGUSD S1 | 16 | -0.0 | -0.0 | 0.688 | PAPER |
 | XAGUSD S2 | 16 | -0.304 | -1.6 | 0.562 | PAPER |
 | XAGUSD S3 | 16 | 0.222 | 1.21 | 0.812 | PROMISING |
 | XAGUSD S4 | 17 | -0.457 | -2.93 | 0.412 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-01 01:31 UTC
 
 - 01 Dec 01:30 LTCUSD sell S1 @ 43.58 SL 44.091 → open
 - 01 Dec 01:30 LINKUSD sell S1 @ 9.142 SL 9.2414 → open
-- 01 Dec 01:30 XAGUSD sell S1 @ 42.68 SL 43.01 → open
+- 01 Dec 01:30 XAGUSD sell S1 @ 42.68 SL 43.01 → closed SL -1.09R. Stopped out after 4 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 204 closed, avg +0.17R, 74% won.
 - 01 Dec 01:15 DOGEUSD buy S4 @ 0.05939 SL 0.058659 → open
 - 01 Dec 01:15 XAGUSD sell S3 @ 43.48 SL 43.81 → closed TP3 +0.56R. TP3 after 6 min (best 1.4R, worst -0.0R). Lesson so far: stretch fade with the trend: 70 closed, avg +0.08R, 71% won.
 - 01 Dec 01:15 XAUUSD sell S4 @ 3629.0 SL 3645.77 → closed TP3 +0.56R. TP3 after 7 min (best 1.1R, worst -0.0R). Lesson so far: fib pullback with the trend: 105 closed, avg -0.11R, 61% won.

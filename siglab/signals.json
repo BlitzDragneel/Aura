@@ -48125,7 +48125,7 @@
     42.302
    ],
    "R": 0.33,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -48134,7 +48134,15 @@
    "day": "2026-12-01",
    "grade_at_issue": "PROMISING",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 42.68,
+   "outcome": "SL",
+   "R_ladder": -1.091,
+   "R_tp1": -1.091,
+   "pips": -36.0,
+   "closed_ms": 1796088840000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 4 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 204 closed, avg +0.17R, 74% won."
   },
   {
    "id": "LINKUSD-S1-1796088600000",
@@ -48876,12 +48884,12 @@
     "grade": "PAPER"
    },
    "XAGUSD S1": {
-    "n": 15,
-    "avg_R": 0.073,
-    "t": 0.36,
-    "win": 0.733,
-    "total_R": 1.09,
-    "grade": "PROMISING"
+    "n": 16,
+    "avg_R": -0.0,
+    "t": -0.0,
+    "win": 0.688,
+    "total_R": -0.0,
+    "grade": "PAPER"
    },
    "XAGUSD S2": {
     "n": 16,
@@ -49046,11 +49054,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 204,
-    "avg_R": 0.168,
-    "t": 2.98,
-    "win": 0.745,
-    "total_R": 34.26
+    "n": 205,
+    "avg_R": 0.162,
+    "t": 2.86,
+    "win": 0.741,
+    "total_R": 33.17
    },
    "S2": {
     "n": 204,
@@ -49096,21 +49104,21 @@
    }
   },
   "all": {
-   "n": 1212,
-   "avg_R": -0.022,
-   "t": -0.98,
+   "n": 1213,
+   "avg_R": -0.023,
+   "t": -1.02,
    "win": 0.669,
-   "total_R": -27.14
+   "total_R": -28.23
   },
-  "open": 16
+  "open": 15
  },
  "record_by_context": {
   "S1 | Asia": {
-   "n": 171,
-   "avg_R": 0.179,
-   "t": 2.85,
-   "win": 0.737,
-   "total_R": 30.66
+   "n": 172,
+   "avg_R": 0.172,
+   "t": 2.73,
+   "win": 0.733,
+   "total_R": 29.57
   },
   "S1 | London": {
    "n": 17,
@@ -49148,18 +49156,18 @@
    "total_R": 2.76
   },
   "S1 | normal": {
-   "n": 87,
-   "avg_R": 0.188,
-   "t": 1.99,
-   "win": 0.701,
-   "total_R": 16.38
+   "n": 88,
+   "avg_R": 0.174,
+   "t": 1.83,
+   "win": 0.693,
+   "total_R": 15.29
   },
   "S1 | vol high": {
-   "n": 26,
-   "avg_R": -0.027,
-   "t": -0.19,
-   "win": 0.692,
-   "total_R": -0.7
+   "n": 27,
+   "avg_R": -0.066,
+   "t": -0.46,
+   "win": 0.667,
+   "total_R": -1.79
   },
   "S1 | vol low": {
    "n": 49,
@@ -49176,11 +49184,11 @@
    "total_R": 24.56
   },
   "S1 | with trend": {
-   "n": 204,
-   "avg_R": 0.168,
-   "t": 2.98,
-   "win": 0.745,
-   "total_R": 34.26
+   "n": 205,
+   "avg_R": 0.162,
+   "t": 2.86,
+   "win": 0.741,
+   "total_R": 33.17
   },
   "S2 | Asia": {
    "n": 147,
