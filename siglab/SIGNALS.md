@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 04:15 UTC
+Updated 2026-12-01 04:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Updated 2026-12-01 04:15 UTC
 | BNBUSD S6 | 11 | 0.163 | 0.62 | 0.727 | PAPER |
 | BNBUSD S7 | 11 | 0.033 | 0.13 | 0.727 | PAPER |
 | BTCUSD S1 | 15 | 0.165 | 0.8 | 0.733 | PROMISING |
-| BTCUSD S2 | 15 | -0.016 | -0.08 | 0.667 | PAPER |
+| BTCUSD S2 | 16 | -0.011 | -0.06 | 0.688 | PAPER |
 | BTCUSD S3 | 13 | -0.164 | -0.8 | 0.615 | PAPER |
 | BTCUSD S4 | 17 | -0.017 | -0.1 | 0.706 | PAPER |
 | BTCUSD S5 | 8 | -0.099 | -0.34 | 0.625 | PAPER |
@@ -130,7 +130,7 @@ Updated 2026-12-01 04:15 UTC
 - 01 Dec 02:30 ETHUSD sell S3 @ 1688.79 SL 1707.99 → closed SL -1.05R. Stopped out after 88 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 118 closed, avg -0.23R, 56% won.
 - 01 Dec 02:30 ETHUSD buy S2 @ 1688.79 SL 1669.59 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 122 closed, avg +0.13R, 76% won.
 - 01 Dec 02:30 BTCUSD sell S3 @ 60366.1 SL 60981.57 → open
-- 01 Dec 02:30 BTCUSD buy S2 @ 60366.1 SL 59750.63 → open
+- 01 Dec 02:30 BTCUSD buy S2 @ 60366.1 SL 59750.63 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 84 closed, avg -0.32R, 51% won.
 - 01 Dec 02:15 ADAUSD buy S2 @ 0.1493 SL 0.147464 → closed TP3 +0.59R. TP3 after 5 min (best 1.3R, worst -0.0R). Lesson so far: breakout with the trend: 121 closed, avg +0.13R, 76% won.
 - 01 Dec 01:30 LTCUSD sell S1 @ 43.58 SL 44.091 → closed SL -1.05R. Stopped out after 50 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 206 closed, avg +0.16R, 74% won.
 - 01 Dec 01:30 LINKUSD sell S1 @ 9.142 SL 9.2414 → closed SL -1.05R. Stopped out after 45 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 206 closed, avg +0.16R, 74% won.
