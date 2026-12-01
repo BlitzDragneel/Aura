@@ -1900,3 +1900,8 @@ Bitcoin 61,271.40 | 1h trend flat | vol normal | typical day range 3.04% | big 4
 Gold 3,659.70 | 1h trend flat | vol normal | typical day range 1.55% | big 4h move chance 14% | day WAIT · swing WAIT · hold WAIT
 Silver 44.19 | 1h trend flat | vol normal | typical day range 3.24% | big 4h move chance 22% | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-01 14:01:10 UTC
+⚡ Bitcoin: SESSION DRIVE right now (New York open drive), price ~60629.6
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
