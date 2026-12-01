@@ -15,17 +15,17 @@ Built automatically from the research findings, the approved rules and my own fo
 - brief. Day rules were searched on PAXG 2020–23 (hourly correlation with GC 0.984) and checked on GC 1h 2026.
 - Not available: Dukascopy (not attempted); BLS calendars answer 403, so CPI/NFP/PPI were skipped. FOMC dates come from
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 369 readings scored; big moves followed 15% of them, 14% after a WATCH (121 WATCH readings).
+- My own record: 370 readings scored; big moves followed 15% of them, 14% after a WATCH (121 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 349 readings scored; big moves followed 34% of them, 34% after a WATCH (212 WATCH readings).
+- My own record: 350 readings scored; big moves followed 33% of them, 34% after a WATCH (212 WATCH readings).
 
 ## Holding (weeks-months)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 198 readings scored; big moves followed 40% of them - too few to judge yet.
+- My own record: 199 readings scored; big moves followed 40% of them - too few to judge yet.
 
 ## Habits I measure myself
 
@@ -36,8 +36,8 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 3646.6; volatility regime normal (hourly ATR 0.465% of price, 55.1th percentile).
-- Spot XAUUSD 3642.05; the perpetual trades +0.12% from spot.
+- Price 3653.0; volatility regime normal (hourly ATR 0.477% of price, 58.6th percentile).
+- Spot XAUUSD 3647.10; the perpetual trades +0.16% from spot.
 
 ## My calls so far
 
