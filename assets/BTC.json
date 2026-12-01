@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-01T03:30:52.248844+00:00",
+ "asof": "2026-12-01T03:45:43.016936+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 60368.9,
-  "bar": "2026-12-01T03:15:00+00:00",
+  "price": 60529.1,
+  "bar": "2026-12-01T03:30:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 60368.9,
-    "ma20": 59660.65,
-    "ma50": 59035.282,
+    "close": 60529.1,
+    "ma20": 59739.225,
+    "ma50": 59068.982,
     "slope_atr": 1.11,
-    "bar": "2026-12-01T03:15:00+00:00"
+    "bar": "2026-12-01T03:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.65,
   "funding": {
-   "rate": 2.21279002934e-05,
+   "rate": 2.65392032088e-05,
    "next_time": 1796112000000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.197,
+    "p_big_move": 0.225,
     "flag": false,
     "detail": {
-     "p_up_move": 0.115,
-     "p_down_move": 0.082
+     "p_up_move": 0.122,
+     "p_down_move": 0.103
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -252,7 +252,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 60368.9; volatility regime normal (hourly ATR 1.051% of price, 74.1th percentile).",
+    "Price 60529.1; volatility regime normal (hourly ATR 1.051% of price, 74.1th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -263,6 +263,6 @@
    ]
   }
  ],
- "runs": 1503,
+ "runs": 1504,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
