@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 00:15 UTC
+Updated 2026-12-01 00:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-01 00:15 UTC
 
 ## Latest signals
 
+- 01 Dec 00:30 LTCUSD buy S4 @ 43.59 SL 43.061 → open
+- 01 Dec 00:30 XRPUSD sell S1 @ 0.9353 SL 0.944864 → open
+- 01 Dec 00:30 ETHUSD buy S4 @ 1654.15 SL 1634.0 → open
 - 01 Dec 00:15 LINKUSD buy S4 @ 9.182 SL 9.079 → open
 - 01 Dec 00:15 XRPUSD buy S4 @ 0.9399 SL 0.930336 → open
 - 01 Dec 00:15 XAGUSD sell S2 @ 42.97 SL 43.306 → open
@@ -169,6 +172,3 @@ Updated 2026-12-01 00:15 UTC
 - 30 Nov 07:00 XAGUSD buy S6 @ 44.35 SL 43.94 → closed SL -1.07R. Stopped out after 162 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: daily bias with the trend: 97 closed, avg +0.10R, 78% won.
 - 30 Nov 07:00 XAUUSD buy S6 @ 3663.8 SL 3645.21 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 95 closed, avg +0.10R, 78% won.
 - 30 Nov 05:45 XAUUSD sell S2 @ 3655.7 SL 3671.09 → closed SL -1.01R. Stopped out after 21 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 75 closed, avg -0.35R, 48% won.
-- 30 Nov 03:15 XAUUSD buy S1 @ 3679.2 SL 3664.86 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 201 closed, avg +0.17R, 75% won.
-- 30 Nov 02:30 DOGEUSD buy S1 @ 0.05742 SL 0.056669 → closed TP2+BE +0.28R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 202 closed, avg +0.17R, 75% won.
-- 30 Nov 02:30 BTCUSD buy S4 @ 60071.8 SL 59423.16 → closed TP2+BE +0.25R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 103 closed, avg -0.10R, 61% won.
