@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 03:01 UTC
+Updated 2026-12-01 03:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Updated 2026-12-01 03:01 UTC
 | BTCUSD S6 | 11 | 0.384 | 2.26 | 0.909 | PAPER |
 | BTCUSD S7 | 10 | 0.234 | 0.97 | 0.8 | PAPER |
 | DOGEUSD S1 | 15 | 0.397 | 2.8 | 0.933 | PROMISING |
-| DOGEUSD S2 | 15 | -0.068 | -0.33 | 0.667 | PAPER |
+| DOGEUSD S2 | 16 | -0.044 | -0.23 | 0.688 | PAPER |
 | DOGEUSD S3 | 15 | 0.058 | 0.25 | 0.667 | PROMISING |
 | DOGEUSD S4 | 16 | -0.211 | -1.05 | 0.562 | PAPER |
 | DOGEUSD S5 | 10 | -0.127 | -0.46 | 0.6 | PAPER |
@@ -121,7 +121,7 @@ Updated 2026-12-01 03:01 UTC
 - 01 Dec 02:30 AVAXUSD buy S2 @ 6.665 SL 6.5874 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 124 closed, avg +0.13R, 77% won.
 - 01 Dec 02:30 ADAUSD buy S7 @ 0.1511 SL 0.149264 → closed TP2+BE +0.21R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 72 closed, avg +0.28R, 85% won.
 - 01 Dec 02:30 ADAUSD sell S3 @ 0.1511 SL 0.152936 → open
-- 01 Dec 02:30 DOGEUSD buy S2 @ 0.0603 SL 0.059587 → open
+- 01 Dec 02:30 DOGEUSD buy S2 @ 0.0603 SL 0.059587 → closed TP2+BE +0.32R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 128 closed, avg +0.13R, 77% won.
 - 01 Dec 02:30 XRPUSD buy S2 @ 0.9527 SL 0.943621 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 83 closed, avg -0.32R, 51% won.
 - 01 Dec 02:30 BNBUSD sell S3 @ 560.59 SL 564.7 → open
 - 01 Dec 02:30 BNBUSD buy S2 @ 560.59 SL 556.48 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 122 closed, avg +0.13R, 76% won.
