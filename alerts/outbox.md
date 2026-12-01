@@ -1874,3 +1874,8 @@ Market now: trend down, volatility high, Asia session
 ⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~43.48
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
+
+## 2026-12-01 01:31:12 UTC
+⚡ Silver: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~42.68
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
