@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-01T15:16:01.727771+00:00",
+ "asof": "2026-12-01T15:30:59.617939+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3627.6,
-  "bar": "2026-12-01T15:00:00+00:00",
+  "price": 3624.1,
+  "bar": "2026-12-01T15:15:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 3627.6,
-    "ma20": 3659.575,
-    "ma50": 3651.438,
-    "slope_atr": -0.35,
-    "bar": "2026-12-01T15:00:00+00:00"
+    "close": 3624.1,
+    "ma20": 3657.7699999999995,
+    "ma50": 3651.488,
+    "slope_atr": -0.42,
+    "bar": "2026-12-01T15:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -2.01,
   "spot": {
-   "price": 3620.5,
-   "bid": 3620.181,
-   "ask": 3620.819,
+   "price": 3615.83,
+   "bid": 3615.511,
+   "ask": 3616.149,
    "spread": 0.638,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.196
+   "perp_premium_pct": 0.229
   },
   "funding": {
-   "rate": 0.0001016549357198,
+   "rate": 0.0001113516467092,
    "next_time": 1796140800000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3627.6; volatility regime active (hourly ATR 0.592% of price, 87.4th percentile).",
-    "Spot XAUUSD 3620.50; the perpetual trades +0.20% from spot."
+    "Price 3624.1; volatility regime active (hourly ATR 0.592% of price, 87.4th percentile).",
+    "Spot XAUUSD 3615.83; the perpetual trades +0.23% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 1551,
+ "runs": 1552,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
