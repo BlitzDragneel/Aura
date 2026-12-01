@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 00:45 UTC
+Updated 2026-12-01 01:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Updated 2026-12-01 00:45 UTC
 | LTCUSD S1 | 16 | 0.076 | 0.34 | 0.688 | PROMISING |
 | LTCUSD S2 | 15 | -0.236 | -1.24 | 0.6 | PAPER |
 | LTCUSD S3 | 14 | -0.35 | -1.59 | 0.5 | PAPER |
-| LTCUSD S4 | 16 | -0.284 | -1.32 | 0.5 | PAPER |
+| LTCUSD S4 | 17 | -0.263 | -1.29 | 0.529 | PAPER |
 | LTCUSD S5 | 10 | -0.058 | -0.25 | 0.7 | PAPER |
 | LTCUSD S6 | 11 | -0.041 | -0.16 | 0.636 | PAPER |
 | LTCUSD S7 | 8 | 0.585 | 4.14 | 1.0 | PAPER |
@@ -112,11 +112,13 @@ Updated 2026-12-01 00:45 UTC
 
 ## Latest signals
 
+- 01 Dec 01:00 SUIUSD buy S4 @ 0.6659 SL 0.657443 → open
+- 01 Dec 01:00 AVAXUSD buy S4 @ 6.548 SL 6.4694 → open
 - 01 Dec 00:45 BNBUSD buy S4 @ 553.46 SL 549.26 → open
 - 01 Dec 00:45 SOLUSD buy S4 @ 72.11 SL 71.286 → open
 - 01 Dec 00:45 BTCUSD buy S4 @ 59425.4 SL 58790.32 → open
 - 01 Dec 00:45 XAGUSD sell S4 @ 43.04 SL 43.376 → open
-- 01 Dec 00:30 LTCUSD buy S4 @ 43.59 SL 43.061 → open
+- 01 Dec 00:30 LTCUSD buy S4 @ 43.59 SL 43.061 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 105 closed, avg -0.26R, 56% won.
 - 01 Dec 00:30 XRPUSD sell S1 @ 0.9353 SL 0.944864 → open
 - 01 Dec 00:30 ETHUSD buy S4 @ 1654.15 SL 1634.0 → open
 - 01 Dec 00:15 LINKUSD buy S4 @ 9.182 SL 9.079 → open
@@ -170,5 +172,3 @@ Updated 2026-12-01 00:45 UTC
 - 30 Nov 07:00 DOGEUSD buy S6 @ 0.05787 SL 0.057185 → closed TP2+BE +0.32R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 100 closed, avg +0.10R, 78% won.
 - 30 Nov 07:00 XRPUSD sell S6 @ 0.9473 SL 0.957471 → closed TP3 +0.74R. TP3 after 135 min (best 1.3R, worst -0.1R). Lesson so far: daily bias against the trend: 43 closed, avg -0.38R, 44% won.
 - 30 Nov 07:00 BNBUSD sell S6 @ 556.55 SL 561.71 → closed TP3 +0.71R. TP3 after 307 min (best 1.2R, worst -0.0R). Lesson so far: daily bias against the trend: 47 closed, avg -0.28R, 49% won.
-- 30 Nov 07:00 SOLUSD sell S6 @ 72.02 SL 72.861 → closed TP3 +0.76R. TP3 after 295 min (best 1.2R, worst -0.1R). Lesson so far: daily bias against the trend: 46 closed, avg -0.30R, 48% won.
-- 30 Nov 07:00 ETHUSD sell S6 @ 1672.7 SL 1691.92 → closed TP3 +0.83R. TP3 after 175 min (best 1.3R, worst -0.1R). Lesson so far: daily bias against the trend: 45 closed, avg -0.33R, 47% won.
