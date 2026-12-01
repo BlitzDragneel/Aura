@@ -1905,3 +1905,12 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Bitcoin: SESSION DRIVE right now (New York open drive), price ~60629.6
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+## 2026-12-01 15:01:12 UTC
+⚡ Gold: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~3658.2
+Market now: trend up, volatility high, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~61066.6
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.

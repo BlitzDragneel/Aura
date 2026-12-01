@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 14:45 UTC
+Updated 2026-12-01 15:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-01 14:45 UTC
 
 ## Latest signals
 
+- 01 Dec 15:00 BTCUSD buy S1 @ 61066.6 SL 60560.24 → open
+- 01 Dec 15:00 XAUUSD buy S1 @ 3658.2 SL 3636.56 → open
 - 01 Dec 14:00 SUIUSD sell S5 @ 0.6766 SL 0.683536 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 42 closed, avg -0.09R, 67% won.
 - 01 Dec 14:00 AVAXUSD sell S5 @ 6.582 SL 6.6379 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 42 closed, avg -0.09R, 67% won.
 - 01 Dec 14:00 DOGEUSD sell S5 @ 0.05901 SL 0.059538 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 42 closed, avg -0.09R, 67% won.
@@ -170,5 +172,3 @@ Updated 2026-12-01 14:45 UTC
 - 01 Dec 01:30 XAGUSD sell S1 @ 42.68 SL 43.01 → closed SL -1.09R. Stopped out after 4 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 204 closed, avg +0.17R, 74% won.
 - 01 Dec 01:15 DOGEUSD buy S4 @ 0.05939 SL 0.058659 → closed TP3 +0.72R. TP3 after 65 min (best 1.7R, worst -0.5R). Lesson so far: fib pullback with the trend: 106 closed, avg -0.10R, 61% won.
 - 01 Dec 01:15 XAGUSD sell S3 @ 43.48 SL 43.81 → closed TP3 +0.56R. TP3 after 6 min (best 1.4R, worst -0.0R). Lesson so far: stretch fade with the trend: 70 closed, avg +0.08R, 71% won.
-- 01 Dec 01:15 XAUUSD sell S4 @ 3629.0 SL 3645.77 → closed TP3 +0.56R. TP3 after 7 min (best 1.1R, worst -0.0R). Lesson so far: fib pullback with the trend: 105 closed, avg -0.11R, 61% won.
-- 01 Dec 01:00 SUIUSD buy S4 @ 0.6659 SL 0.657443 → closed TP3 +0.61R. TP3 after 77 min (best 1.1R, worst -0.4R). Lesson so far: fib pullback with the trend: 106 closed, avg -0.10R, 61% won.
