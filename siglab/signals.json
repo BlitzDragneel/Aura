@@ -49261,14 +49261,22 @@
     1722.7
    ],
    "R": 17.294,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-01",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 1697.29,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.054,
+   "R_tp1": 0.277,
+   "pips": 9.3,
+   "closed_ms": 1796109540000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 103 closed, avg +0.11R, 79% won."
   },
   {
    "id": "SOLUSD-S6-1796108400000",
@@ -49672,6 +49680,165 @@
    ],
    "day": "2026-12-01",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XAUUSD-S5-1796110200000",
+   "symbol": "XAUUSD",
+   "setup": "S5",
+   "side": "sell",
+   "why": "London open drive",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "normal",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1796110200000,
+   "ref_price": 3645.1,
+   "stop": 3662.54,
+   "targets": [
+    3640.74,
+    3635.95,
+    3623.97
+   ],
+   "R": 17.436,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-01",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "XAGUSD-S5-1796110200000",
+   "symbol": "XAGUSD",
+   "setup": "S5",
+   "side": "sell",
+   "why": "London open drive",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "normal",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1796110200000,
+   "ref_price": 43.67,
+   "stop": 44.055,
+   "targets": [
+    43.574,
+    43.47,
+    43.29
+   ],
+   "R": 0.385,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-01",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "XRPUSD-S5-1796110200000",
+   "symbol": "XRPUSD",
+   "setup": "S5",
+   "side": "buy",
+   "why": "London open drive",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1796110200000,
+   "ref_price": 0.9544,
+   "stop": 0.946143,
+   "targets": [
+    0.958099,
+    0.9607,
+    0.966199
+   ],
+   "R": 0.0082571,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-01",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "LTCUSD-S5-1796110200000",
+   "symbol": "LTCUSD",
+   "setup": "S5",
+   "side": "sell",
+   "why": "London open drive",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "London",
+    "with_trend": false
+   },
+   "logged_ms": 1796110200000,
+   "ref_price": 43.39,
+   "stop": 43.856,
+   "targets": [
+    43.09,
+    42.97,
+    42.792
+   ],
+   "R": 0.4664,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-01",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "SUIUSD-S1-1796110200000",
+   "symbol": "SUIUSD",
+   "setup": "S1",
+   "side": "buy",
+   "why": "uptrend, price closed back above its short average after a dip",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1796110200000,
+   "ref_price": 0.6767,
+   "stop": 0.6685,
+   "targets": [
+    0.679742,
+    0.682399,
+    0.689402
+   ],
+   "R": 0.0082,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-01",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -49999,11 +50166,11 @@
     "grade": "PAPER"
    },
    "ETHUSD S6": {
-    "n": 11,
-    "avg_R": 0.268,
-    "t": 1.09,
-    "win": 0.818,
-    "total_R": 2.95,
+    "n": 12,
+    "avg_R": 0.25,
+    "t": 1.11,
+    "win": 0.833,
+    "total_R": 3.0,
     "grade": "PAPER"
    },
    "ETHUSD S7": {
@@ -50556,11 +50723,11 @@
     "total_R": -9.73
    },
    "S6": {
-    "n": 151,
-    "avg_R": -0.007,
+    "n": 152,
+    "avg_R": -0.006,
     "t": -0.1,
-    "win": 0.695,
-    "total_R": -1.01
+    "win": 0.697,
+    "total_R": -0.95
    },
    "S7": {
     "n": 133,
@@ -50571,13 +50738,13 @@
    }
   },
   "all": {
-   "n": 1245,
+   "n": 1246,
    "avg_R": -0.024,
-   "t": -1.08,
+   "t": -1.07,
    "win": 0.67,
-   "total_R": -30.07
+   "total_R": -30.01
   },
-  "open": 22
+  "open": 26
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -50980,11 +51147,11 @@
    "total_R": -6.94
   },
   "S6 | Asia": {
-   "n": 151,
-   "avg_R": -0.007,
+   "n": 152,
+   "avg_R": -0.006,
    "t": -0.1,
-   "win": 0.695,
-   "total_R": -1.01
+   "win": 0.697,
+   "total_R": -0.95
   },
   "S6 | against trend": {
    "n": 48,
@@ -50994,11 +51161,11 @@
    "total_R": -12.51
   },
   "S6 | compressed": {
-   "n": 73,
+   "n": 74,
    "avg_R": 0.046,
    "t": 0.45,
-   "win": 0.685,
-   "total_R": 3.33
+   "win": 0.689,
+   "total_R": 3.38
   },
   "S6 | expanding": {
    "n": 7,
@@ -51029,18 +51196,18 @@
    "total_R": 5.06
   },
   "S6 | vol normal": {
-   "n": 114,
+   "n": 115,
    "avg_R": -0.023,
-   "t": -0.34,
-   "win": 0.702,
-   "total_R": -2.66
+   "t": -0.33,
+   "win": 0.704,
+   "total_R": -2.6
   },
   "S6 | with trend": {
-   "n": 103,
-   "avg_R": 0.112,
+   "n": 104,
+   "avg_R": 0.111,
    "t": 1.53,
-   "win": 0.786,
-   "total_R": 11.5
+   "win": 0.788,
+   "total_R": 11.56
   },
   "S7 | Asia": {
    "n": 35,
