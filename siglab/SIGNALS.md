@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 11:00 UTC
+Updated 2026-12-01 11:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-01 11:00 UTC
 
 ## Latest signals
 
+- 01 Dec 11:15 DOGEUSD buy S1 @ 0.05927 SL 0.058656 → open
 - 01 Dec 08:45 ETHUSD buy S1 @ 1700.7 SL 1683.98 → closed TP2+BE +0.32R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 211 closed, avg +0.14R, 74% won.
 - 01 Dec 07:45 SOLUSD buy S1 @ 73.2 SL 72.457 → open
 - 01 Dec 07:30 SUIUSD buy S1 @ 0.6767 SL 0.6685 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 209 closed, avg +0.14R, 73% won.
@@ -171,4 +172,3 @@ Updated 2026-12-01 11:00 UTC
 - 01 Dec 00:45 BTCUSD buy S4 @ 59425.4 SL 58790.32 → closed TP3 +0.60R. TP3 after 94 min (best 1.1R, worst -0.3R). Lesson so far: fib pullback against the trend: 107 closed, avg -0.26R, 57% won.
 - 01 Dec 00:45 XAGUSD sell S4 @ 43.04 SL 43.376 → closed SL -1.09R. Stopped out after 20 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 104 closed, avg -0.10R, 62% won.
 - 01 Dec 00:30 LTCUSD buy S4 @ 43.59 SL 43.061 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 105 closed, avg -0.26R, 56% won.
-- 01 Dec 00:30 XRPUSD sell S1 @ 0.9353 SL 0.944864 → closed SL -1.06R. Stopped out after 100 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 205 closed, avg +0.16R, 74% won.
