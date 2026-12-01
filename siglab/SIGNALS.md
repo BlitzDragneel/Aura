@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 03:45 UTC
+Updated 2026-12-01 04:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Updated 2026-12-01 03:45 UTC
 | DOGEUSD S7 | 9 | 0.016 | 0.07 | 0.778 | PAPER |
 | ETHUSD S1 | 16 | -0.141 | -0.72 | 0.625 | PAPER |
 | ETHUSD S2 | 16 | -0.146 | -0.87 | 0.688 | PAPER |
-| ETHUSD S3 | 14 | -0.094 | -0.41 | 0.643 | PAPER |
+| ETHUSD S3 | 15 | -0.158 | -0.7 | 0.6 | PAPER |
 | ETHUSD S4 | 17 | -0.01 | -0.06 | 0.706 | PAPER |
 | ETHUSD S5 | 10 | -0.052 | -0.18 | 0.6 | PAPER |
 | ETHUSD S6 | 11 | 0.268 | 1.09 | 0.818 | PAPER |
@@ -127,7 +127,7 @@ Updated 2026-12-01 03:45 UTC
 - 01 Dec 02:30 BNBUSD buy S2 @ 560.59 SL 556.48 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 122 closed, avg +0.13R, 76% won.
 - 01 Dec 02:30 SOLUSD buy S7 @ 73.65 SL 72.86 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 72 closed, avg +0.28R, 85% won.
 - 01 Dec 02:30 SOLUSD buy S2 @ 73.65 SL 72.86 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 124 closed, avg +0.13R, 77% won.
-- 01 Dec 02:30 ETHUSD sell S3 @ 1688.79 SL 1707.99 → open
+- 01 Dec 02:30 ETHUSD sell S3 @ 1688.79 SL 1707.99 → closed SL -1.05R. Stopped out after 88 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 118 closed, avg -0.23R, 56% won.
 - 01 Dec 02:30 ETHUSD buy S2 @ 1688.79 SL 1669.59 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 122 closed, avg +0.13R, 76% won.
 - 01 Dec 02:30 BTCUSD sell S3 @ 60366.1 SL 60981.57 → open
 - 01 Dec 02:30 BTCUSD buy S2 @ 60366.1 SL 59750.63 → open
