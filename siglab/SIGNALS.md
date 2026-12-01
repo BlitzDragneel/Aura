@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 08:30 UTC
+Updated 2026-12-01 08:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -92,7 +92,7 @@ Updated 2026-12-01 08:30 UTC
 | XAGUSD S2 | 16 | -0.304 | -1.6 | 0.562 | PAPER |
 | XAGUSD S3 | 16 | 0.222 | 1.21 | 0.812 | PROMISING |
 | XAGUSD S4 | 17 | -0.457 | -2.93 | 0.412 | PAPER |
-| XAGUSD S5 | 7 | 0.015 | 0.05 | 0.714 | PAPER |
+| XAGUSD S5 | 8 | -0.122 | -0.42 | 0.625 | PAPER |
 | XAGUSD S6 | 12 | -0.173 | -1.1 | 0.75 | PAPER |
 | XAGUSD S7 | 8 | -0.311 | -0.98 | 0.5 | PAPER |
 | XAUUSD S1 | 15 | 0.274 | 1.2 | 0.733 | PROMISING |
@@ -112,11 +112,12 @@ Updated 2026-12-01 08:30 UTC
 
 ## Latest signals
 
+- 01 Dec 08:45 ETHUSD buy S1 @ 1700.7 SL 1683.98 → open
 - 01 Dec 07:45 SOLUSD buy S1 @ 73.2 SL 72.457 → open
 - 01 Dec 07:30 SUIUSD buy S1 @ 0.6767 SL 0.6685 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 209 closed, avg +0.14R, 73% won.
 - 01 Dec 07:30 LTCUSD sell S5 @ 43.39 SL 43.856 → open
 - 01 Dec 07:30 XRPUSD buy S5 @ 0.9544 SL 0.946143 → open
-- 01 Dec 07:30 XAGUSD sell S5 @ 43.67 SL 44.055 → open
+- 01 Dec 07:30 XAGUSD sell S5 @ 43.67 SL 44.055 → closed SL -1.08R. Stopped out after 65 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.2R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 83 closed, avg -0.08R, 61% won.
 - 01 Dec 07:30 XAUUSD sell S5 @ 3645.1 SL 3662.54 → open
 - 01 Dec 07:15 AVAXUSD buy S1 @ 6.63 SL 6.5589 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 208 closed, avg +0.14R, 73% won.
 - 01 Dec 07:15 ADAUSD sell S4 @ 0.1505 SL 0.152307 → open
@@ -171,4 +172,3 @@ Updated 2026-12-01 08:30 UTC
 - 01 Dec 00:45 XAGUSD sell S4 @ 43.04 SL 43.376 → closed SL -1.09R. Stopped out after 20 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 104 closed, avg -0.10R, 62% won.
 - 01 Dec 00:30 LTCUSD buy S4 @ 43.59 SL 43.061 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 105 closed, avg -0.26R, 56% won.
 - 01 Dec 00:30 XRPUSD sell S1 @ 0.9353 SL 0.944864 → closed SL -1.06R. Stopped out after 100 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 205 closed, avg +0.16R, 74% won.
-- 01 Dec 00:30 ETHUSD buy S4 @ 1654.15 SL 1634.0 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 106 closed, avg -0.26R, 57% won.
