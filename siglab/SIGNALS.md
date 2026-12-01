@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 14:31 UTC
+Updated 2026-12-01 14:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Updated 2026-12-01 14:31 UTC
 | ETHUSD S2 | 16 | -0.146 | -0.87 | 0.688 | PAPER |
 | ETHUSD S3 | 15 | -0.158 | -0.7 | 0.6 | PAPER |
 | ETHUSD S4 | 17 | -0.01 | -0.06 | 0.706 | PAPER |
-| ETHUSD S5 | 10 | -0.052 | -0.18 | 0.6 | PAPER |
+| ETHUSD S5 | 11 | -0.016 | -0.06 | 0.636 | PAPER |
 | ETHUSD S6 | 12 | 0.25 | 1.11 | 0.833 | PAPER |
 | ETHUSD S7 | 12 | 0.304 | 1.36 | 0.833 | PAPER |
 | LINKUSD S1 | 16 | 0.089 | 0.45 | 0.75 | PROMISING |
@@ -116,7 +116,7 @@ Updated 2026-12-01 14:31 UTC
 - 01 Dec 14:00 AVAXUSD sell S5 @ 6.582 SL 6.6379 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 42 closed, avg -0.09R, 67% won.
 - 01 Dec 14:00 DOGEUSD sell S5 @ 0.05901 SL 0.059538 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 42 closed, avg -0.09R, 67% won.
 - 01 Dec 14:00 SOLUSD sell S5 @ 73.2 SL 73.824 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 42 closed, avg -0.09R, 67% won.
-- 01 Dec 14:00 ETHUSD sell S5 @ 1703.29 SL 1719.66 → open
+- 01 Dec 14:00 ETHUSD sell S5 @ 1703.29 SL 1719.66 → closed TP2+BE +0.34R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 47 closed, avg -0.07R, 70% won.
 - 01 Dec 14:00 BTCUSD sell S5 @ 60629.6 SL 61079.28 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 42 closed, avg -0.09R, 67% won.
 - 01 Dec 11:15 DOGEUSD buy S1 @ 0.05927 SL 0.058656 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 212 closed, avg +0.14R, 74% won.
 - 01 Dec 08:45 ETHUSD buy S1 @ 1700.7 SL 1683.98 → closed TP2+BE +0.32R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 211 closed, avg +0.14R, 74% won.
