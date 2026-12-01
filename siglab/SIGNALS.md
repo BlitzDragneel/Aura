@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 11:15 UTC
+Updated 2026-12-01 11:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -57,7 +57,7 @@ Updated 2026-12-01 11:15 UTC
 | LTCUSD S2 | 16 | -0.287 | -1.55 | 0.562 | PAPER |
 | LTCUSD S3 | 16 | -0.367 | -1.85 | 0.5 | PAPER |
 | LTCUSD S4 | 17 | -0.263 | -1.29 | 0.529 | PAPER |
-| LTCUSD S5 | 10 | -0.058 | -0.25 | 0.7 | PAPER |
+| LTCUSD S5 | 11 | -0.149 | -0.64 | 0.636 | PAPER |
 | LTCUSD S6 | 11 | -0.041 | -0.16 | 0.636 | PAPER |
 | LTCUSD S7 | 8 | 0.585 | 4.14 | 1.0 | PAPER |
 | NAS100 S1 | 4 | 0.603 | 2.89 | 1.0 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-01 11:15 UTC
 - 01 Dec 08:45 ETHUSD buy S1 @ 1700.7 SL 1683.98 → closed TP2+BE +0.32R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 211 closed, avg +0.14R, 74% won.
 - 01 Dec 07:45 SOLUSD buy S1 @ 73.2 SL 72.457 → open
 - 01 Dec 07:30 SUIUSD buy S1 @ 0.6767 SL 0.6685 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 209 closed, avg +0.14R, 73% won.
-- 01 Dec 07:30 LTCUSD sell S5 @ 43.39 SL 43.856 → open
+- 01 Dec 07:30 LTCUSD sell S5 @ 43.39 SL 43.856 → closed SL -1.05R. Stopped out after 240 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 41 closed, avg -0.07R, 68% won.
 - 01 Dec 07:30 XRPUSD buy S5 @ 0.9544 SL 0.946143 → open
 - 01 Dec 07:30 XAGUSD sell S5 @ 43.67 SL 44.055 → closed SL -1.08R. Stopped out after 65 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.2R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 83 closed, avg -0.08R, 61% won.
 - 01 Dec 07:30 XAUUSD sell S5 @ 3645.1 SL 3662.54 → closed SL -1.01R. Stopped out after 94 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 84 closed, avg -0.10R, 61% won.

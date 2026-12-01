@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-01T11:15:41.148147+00:00",
+ "asof": "2026-12-01T11:30:54.165047+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 61273.1,
-  "bar": "2026-12-01T11:00:00+00:00",
+  "price": 61292.9,
+  "bar": "2026-12-01T11:15:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 61273.1,
-    "ma20": 60817.354999999996,
-    "ma50": 60320.43600000001,
-    "slope_atr": 0.78,
-    "bar": "2026-12-01T11:00:00+00:00"
+    "close": 61292.9,
+    "ma20": 60865.67999999999,
+    "ma50": 60360.176,
+    "slope_atr": 0.88,
+    "bar": "2026-12-01T11:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.65,
   "funding": {
-   "rate": 5.88251686875e-05,
+   "rate": 6.20945451239e-05,
    "next_time": 1796140800000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.326,
+    "p_big_move": 0.288,
     "flag": false,
     "detail": {
-     "p_up_move": 0.15,
-     "p_down_move": 0.175
+     "p_up_move": 0.141,
+     "p_down_move": 0.147
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -252,7 +252,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 61273.1; volatility regime normal (hourly ATR 0.836% of price, 39.1th percentile).",
+    "Price 61292.9; volatility regime normal (hourly ATR 0.836% of price, 39.1th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -263,6 +263,6 @@
    ]
   }
  ],
- "runs": 1535,
+ "runs": 1536,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
