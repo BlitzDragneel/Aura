@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 05:45 UTC
+Updated 2026-12-01 05:59 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Updated 2026-12-01 05:45 UTC
 | LINKUSD S6 | 11 | -0.109 | -0.58 | 0.727 | PAPER |
 | LINKUSD S7 | 12 | 0.123 | 0.52 | 0.75 | PAPER |
 | LTCUSD S1 | 17 | 0.01 | 0.04 | 0.647 | PROMISING |
-| LTCUSD S2 | 15 | -0.236 | -1.24 | 0.6 | PAPER |
+| LTCUSD S2 | 16 | -0.287 | -1.55 | 0.562 | PAPER |
 | LTCUSD S3 | 15 | -0.397 | -1.89 | 0.467 | PAPER |
 | LTCUSD S4 | 17 | -0.263 | -1.29 | 0.529 | PAPER |
 | LTCUSD S5 | 10 | -0.058 | -0.25 | 0.7 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-01 05:45 UTC
 ## Latest signals
 
 - 01 Dec 02:30 SUIUSD buy S2 @ 0.6793 SL 0.671171 → closed TP2+BE +0.26R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 124 closed, avg +0.13R, 77% won.
-- 01 Dec 02:30 LTCUSD buy S2 @ 44.2 SL 43.709 → open
+- 01 Dec 02:30 LTCUSD buy S2 @ 44.2 SL 43.709 → closed SL -1.05R. Stopped out after 201 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 85 closed, avg -0.31R, 52% won.
 - 01 Dec 02:30 LINKUSD buy S7 @ 9.348 SL 9.2499 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 72 closed, avg +0.28R, 85% won.
 - 01 Dec 02:30 LINKUSD sell S3 @ 9.348 SL 9.4461 → closed SL -1.06R. Stopped out after 74 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 116 closed, avg -0.22R, 57% won.
 - 01 Dec 02:30 LINKUSD buy S2 @ 9.348 SL 9.2499 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 124 closed, avg +0.13R, 77% won.
