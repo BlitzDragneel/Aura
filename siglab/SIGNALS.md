@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 06:01 UTC
+Updated 2026-12-01 06:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-01 06:01 UTC
 
 ## Latest signals
 
+- 01 Dec 06:15 LTCUSD buy S3 @ 43.58 SL 43.101 → open
+- 01 Dec 06:15 DOGEUSD buy S3 @ 0.05931 SL 0.058593 → open
 - 01 Dec 02:30 SUIUSD buy S2 @ 0.6793 SL 0.671171 → closed TP2+BE +0.26R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 124 closed, avg +0.13R, 77% won.
 - 01 Dec 02:30 LTCUSD buy S2 @ 44.2 SL 43.709 → closed SL -1.05R. Stopped out after 201 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 85 closed, avg -0.31R, 52% won.
 - 01 Dec 02:30 LINKUSD buy S7 @ 9.348 SL 9.2499 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 72 closed, avg +0.28R, 85% won.
@@ -170,5 +172,3 @@ Updated 2026-12-01 06:01 UTC
 - 30 Nov 14:00 AVAXUSD sell S2 @ 6.345 SL 6.4133 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 117 closed, avg +0.14R, 76% won.
 - 30 Nov 14:00 ADAUSD sell S5 @ 0.1426 SL 0.144093 → closed SL -1.06R. Stopped out after 31 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Lesson so far: session drive with the trend: 81 closed, avg -0.06R, 63% won.
 - 30 Nov 14:00 DOGEUSD sell S5 @ 0.05789 SL 0.058482 → closed TP2+BE +0.44R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 40 closed, avg -0.08R, 68% won.
-- 30 Nov 14:00 SOLUSD sell S5 @ 70.61 SL 71.337 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 39 closed, avg -0.09R, 67% won.
-- 30 Nov 14:00 ETHUSD sell S2 @ 1638.71 SL 1657.1 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 79 closed, avg -0.35R, 48% won.
