@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-11-30 23:45 UTC
+Updated 2026-12-01 00:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-11-30 23:45 UTC
 
 ## Latest signals
 
+- 01 Dec 00:00 SUIUSD sell S3 @ 0.6701 SL 0.678657 → open
+- 01 Dec 00:00 SOLUSD sell S3 @ 72.51 SL 73.334 → open
+- 01 Dec 00:00 XAUUSD sell S2 @ 3626.3 SL 3642.66 → open
 - 30 Nov 22:15 LTCUSD sell S3 @ 43.77 SL 44.265 → open
 - 30 Nov 22:15 LTCUSD buy S2 @ 43.77 SL 43.275 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 81 closed, avg -0.33R, 49% won.
 - 30 Nov 22:15 LINKUSD sell S3 @ 9.188 SL 9.2849 → closed SL -1.06R. Stopped out after 62 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Lesson so far: stretch fade with the trend: 68 closed, avg +0.11R, 74% won.
@@ -169,6 +172,3 @@ Updated 2026-11-30 23:45 UTC
 - 30 Nov 02:00 SOLUSD buy S1 @ 71.25 SL 70.369 → closed TP3 +0.58R. TP3 after 73 min (best 1.0R, worst -0.3R). Lesson so far: trend pullback with the trend: 200 closed, avg +0.17R, 74% won.
 - 30 Nov 02:00 BTCUSD buy S1 @ 59903.5 SL 59254.86 → closed TP3 +0.57R. TP3 after 50 min (best 1.1R, worst -0.2R). Lesson so far: trend pullback with the trend: 197 closed, avg +0.17R, 75% won.
 - 30 Nov 01:45 SUIUSD buy S4 @ 0.6534 SL 0.645236 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.
-- 30 Nov 01:45 SUIUSD sell S1 @ 0.6534 SL 0.661564 → closed SL -1.05R. Stopped out after 315 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 203 closed, avg +0.17R, 75% won.
-- 30 Nov 01:45 LTCUSD buy S4 @ 43.39 SL 42.908 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.
-- 30 Nov 01:45 LINKUSD buy S4 @ 9.098 SL 8.9848 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.

@@ -1846,3 +1846,8 @@ session drive: 124 closed, avg -0.08R, 64% won
 daily bias: 151 closed, avg -0.01R, 70% won
 big move: 130 closed, avg +0.15R, 77% won
 Earning trust: ADAUSD S1 (PROMISING, 15 closed, +0.40R), AVAXUSD S1 (PROMISING, 15 closed, +0.06R), AVAXUSD S2 (PROMISING, 15 closed, +0.16R), AVAXUSD S3 (PROMISING, 15 closed, +0.02R), BNBUSD S1 (PROMISING, 15 closed, +0.03R), BTCUSD S1 (PROMISING, 15 closed, +0.17R), DOGEUSD S1 (PROMISING, 15 closed, +0.40R), LINKUSD S1 (PROMISING, 15 closed, +0.17R), LINKUSD S2 (PROMISING, 15 closed, +0.15R), LTCUSD S1 (PROMISING, 16 closed, +0.08R), SOLUSD S1 (PROMISING, 15 closed, +0.16R), SOLUSD S2 (PROMISING, 15 closed, +0.09R), SOLUSD S4 (PROMISING, 15 closed, +0.09R), SUIUSD S1 (PROMISING, 15 closed, +0.14R), SUIUSD S2 (PROMISING, 15 closed, +0.11R), XAGUSD S1 (PROMISING, 15 closed, +0.07R), XAGUSD S3 (PROMISING, 15 closed, +0.20R), XAUUSD S1 (PROMISING, 15 closed, +0.27R), XAUUSD S4 (PROMISING, 15 closed, +0.17R), XRPUSD S1 (PROMISING, 15 closed, +0.46R), XRPUSD S2 (PROMISING, 15 closed, +0.01R)
+
+## 2026-12-01 00:01:07 UTC
+⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3626.3
+Market now: trend down, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
