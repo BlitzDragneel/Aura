@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-01T23:01:00.682786+00:00",
+ "asof": "2026-12-01T23:15:48.843527+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3612.3,
-  "bar": "2026-12-01T22:45:00+00:00",
+  "price": 3612.7,
+  "bar": "2026-12-01T23:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 3612.3,
-    "ma20": 3615.2049999999995,
-    "ma50": 3631.6220000000003,
-    "slope_atr": 0.01,
-    "bar": "2026-12-01T22:45:00+00:00"
+    "close": 3612.7,
+    "ma20": 3615.62,
+    "ma50": 3630.7059999999997,
+    "slope_atr": 0.14,
+    "bar": "2026-12-01T23:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,17 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -2.01,
   "spot": {
-   "price": 3606.15,
-   "bid": 3605.833,
-   "ask": 3606.467,
+   "price": 3606.675,
+   "bid": 3606.358,
+   "ask": 3606.992,
    "spread": 0.634,
-   "age_s": 3660,
-   "stale": true,
-   "note": "market closed or feed paused",
-   "source": "swissquote"
+   "age_s": 1,
+   "stale": false,
+   "note": null,
+   "source": "swissquote",
+   "perp_premium_pct": 0.167
   },
   "funding": {
-   "rate": 0.0001515751648781,
+   "rate": 0.0001483698343767,
    "next_time": 1796169600000,
    "source": "okx-swap"
   },
@@ -255,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3612.3; volatility regime normal (hourly ATR 0.489% of price, 58.8th percentile).",
-    "Spot XAUUSD 3606.15 (stale: market closed)."
+    "Price 3612.7; volatility regime normal (hourly ATR 0.489% of price, 58.8th percentile).",
+    "Spot XAUUSD 3606.68; the perpetual trades +0.17% from spot."
    ]
   },
   {
@@ -266,6 +267,6 @@
    ]
   }
  ],
- "runs": 1582,
+ "runs": 1583,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
