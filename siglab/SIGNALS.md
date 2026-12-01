@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 08:01 UTC
+Updated 2026-12-01 08:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -11,12 +11,12 @@ Updated 2026-12-01 08:01 UTC
 | ADAUSD S5 | 7 | 0.111 | 0.35 | 0.714 | PAPER |
 | ADAUSD S6 | 11 | -0.247 | -1.27 | 0.636 | PAPER |
 | ADAUSD S7 | 10 | 0.386 | 1.85 | 0.9 | PAPER |
-| AVAXUSD S1 | 15 | 0.059 | 0.25 | 0.667 | PROMISING |
+| AVAXUSD S1 | 16 | 0.06 | 0.28 | 0.688 | PROMISING |
 | AVAXUSD S2 | 16 | 0.15 | 0.71 | 0.75 | PROMISING |
-| AVAXUSD S3 | 15 | 0.021 | 0.11 | 0.733 | PROMISING |
+| AVAXUSD S3 | 16 | 0.044 | 0.24 | 0.75 | PROMISING |
 | AVAXUSD S4 | 16 | -0.079 | -0.39 | 0.625 | PAPER |
 | AVAXUSD S5 | 9 | -0.32 | -1.34 | 0.556 | PAPER |
-| AVAXUSD S6 | 11 | 0.08 | 0.32 | 0.727 | PAPER |
+| AVAXUSD S6 | 12 | 0.078 | 0.35 | 0.75 | PAPER |
 | AVAXUSD S7 | 10 | 0.022 | 0.08 | 0.7 | PAPER |
 | BNBUSD S1 | 15 | 0.033 | 0.14 | 0.667 | PROMISING |
 | BNBUSD S2 | 16 | 0.02 | 0.09 | 0.688 | PROMISING |
@@ -51,7 +51,7 @@ Updated 2026-12-01 08:01 UTC
 | LINKUSD S3 | 13 | -0.698 | -3.53 | 0.231 | PAPER |
 | LINKUSD S4 | 16 | -0.254 | -1.34 | 0.562 | PAPER |
 | LINKUSD S5 | 9 | -0.176 | -0.6 | 0.556 | PAPER |
-| LINKUSD S6 | 11 | -0.109 | -0.58 | 0.727 | PAPER |
+| LINKUSD S6 | 12 | -0.094 | -0.55 | 0.75 | PAPER |
 | LINKUSD S7 | 12 | 0.123 | 0.52 | 0.75 | PAPER |
 | LTCUSD S1 | 17 | 0.01 | 0.04 | 0.647 | PROMISING |
 | LTCUSD S2 | 16 | -0.287 | -1.55 | 0.562 | PAPER |
@@ -72,7 +72,7 @@ Updated 2026-12-01 08:01 UTC
 | SOLUSD S3 | 12 | -0.312 | -1.63 | 0.583 | PAPER |
 | SOLUSD S4 | 16 | 0.123 | 0.76 | 0.812 | PROMISING |
 | SOLUSD S5 | 10 | -0.177 | -0.67 | 0.6 | PAPER |
-| SOLUSD S6 | 11 | -0.325 | -1.22 | 0.455 | PAPER |
+| SOLUSD S6 | 12 | -0.291 | -1.19 | 0.5 | PAPER |
 | SOLUSD S7 | 11 | -0.031 | -0.15 | 0.727 | PAPER |
 | SUIUSD S1 | 15 | 0.138 | 0.63 | 0.733 | PROMISING |
 | SUIUSD S2 | 16 | 0.12 | 0.54 | 0.688 | PROMISING |
@@ -118,19 +118,19 @@ Updated 2026-12-01 08:01 UTC
 - 01 Dec 07:30 XRPUSD buy S5 @ 0.9544 SL 0.946143 → open
 - 01 Dec 07:30 XAGUSD sell S5 @ 43.67 SL 44.055 → open
 - 01 Dec 07:30 XAUUSD sell S5 @ 3645.1 SL 3662.54 → open
-- 01 Dec 07:15 AVAXUSD buy S1 @ 6.63 SL 6.5589 → open
+- 01 Dec 07:15 AVAXUSD buy S1 @ 6.63 SL 6.5589 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 208 closed, avg +0.14R, 73% won.
 - 01 Dec 07:15 ADAUSD sell S4 @ 0.1505 SL 0.152307 → open
 - 01 Dec 07:00 SUIUSD buy S6 @ 0.676 SL 0.6678 → open
 - 01 Dec 07:00 LTCUSD sell S6 @ 43.49 SL 43.956 → open
-- 01 Dec 07:00 LINKUSD buy S6 @ 9.338 SL 9.2405 → open
-- 01 Dec 07:00 AVAXUSD buy S6 @ 6.624 SL 6.5529 → open
+- 01 Dec 07:00 LINKUSD buy S6 @ 9.338 SL 9.2405 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 106 closed, avg +0.11R, 79% won.
+- 01 Dec 07:00 AVAXUSD buy S6 @ 6.624 SL 6.5529 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 106 closed, avg +0.11R, 79% won.
 - 01 Dec 07:00 ADAUSD buy S6 @ 0.1505 SL 0.148693 → open
 - 01 Dec 07:00 ADAUSD buy S1 @ 0.1505 SL 0.148693 → open
 - 01 Dec 07:00 DOGEUSD buy S6 @ 0.05922 SL 0.058519 → open
 - 01 Dec 07:00 XRPUSD buy S6 @ 0.9513 SL 0.943043 → open
 - 01 Dec 07:00 BNBUSD buy S6 @ 561.81 SL 557.84 → open
 - 01 Dec 07:00 BNBUSD buy S1 @ 561.81 SL 557.84 → open
-- 01 Dec 07:00 SOLUSD buy S6 @ 73.07 SL 72.327 → open
+- 01 Dec 07:00 SOLUSD buy S6 @ 73.07 SL 72.327 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 106 closed, avg +0.11R, 79% won.
 - 01 Dec 07:00 ETHUSD buy S6 @ 1697.29 SL 1680.0 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 103 closed, avg +0.11R, 79% won.
 - 01 Dec 07:00 BTCUSD buy S6 @ 60561.7 SL 60019.27 → open
 - 01 Dec 07:00 XAGUSD sell S6 @ 43.9 SL 44.285 → closed TP2+BE +0.18R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 104 closed, avg +0.11R, 79% won.
@@ -142,7 +142,7 @@ Updated 2026-12-01 08:01 UTC
 - 01 Dec 02:30 LINKUSD buy S7 @ 9.348 SL 9.2499 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 72 closed, avg +0.28R, 85% won.
 - 01 Dec 02:30 LINKUSD sell S3 @ 9.348 SL 9.4461 → closed SL -1.06R. Stopped out after 74 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 116 closed, avg -0.22R, 57% won.
 - 01 Dec 02:30 LINKUSD buy S2 @ 9.348 SL 9.2499 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 124 closed, avg +0.13R, 77% won.
-- 01 Dec 02:30 AVAXUSD sell S3 @ 6.665 SL 6.7426 → open
+- 01 Dec 02:30 AVAXUSD sell S3 @ 6.665 SL 6.7426 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 119 closed, avg -0.24R, 56% won.
 - 01 Dec 02:30 AVAXUSD buy S2 @ 6.665 SL 6.5874 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 124 closed, avg +0.13R, 77% won.
 - 01 Dec 02:30 ADAUSD buy S7 @ 0.1511 SL 0.149264 → closed TP2+BE +0.21R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 72 closed, avg +0.28R, 85% won.
 - 01 Dec 02:30 ADAUSD sell S3 @ 0.1511 SL 0.152936 → open
