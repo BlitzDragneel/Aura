@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 09:15 UTC
+Updated 2026-12-01 09:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -39,7 +39,7 @@ Updated 2026-12-01 09:15 UTC
 | DOGEUSD S5 | 10 | -0.127 | -0.46 | 0.6 | PAPER |
 | DOGEUSD S6 | 11 | -0.008 | -0.05 | 0.818 | PAPER |
 | DOGEUSD S7 | 9 | 0.016 | 0.07 | 0.778 | PAPER |
-| ETHUSD S1 | 16 | -0.141 | -0.72 | 0.625 | PAPER |
+| ETHUSD S1 | 17 | -0.114 | -0.61 | 0.647 | PAPER |
 | ETHUSD S2 | 16 | -0.146 | -0.87 | 0.688 | PAPER |
 | ETHUSD S3 | 15 | -0.158 | -0.7 | 0.6 | PAPER |
 | ETHUSD S4 | 17 | -0.01 | -0.06 | 0.706 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-01 09:15 UTC
 
 ## Latest signals
 
-- 01 Dec 08:45 ETHUSD buy S1 @ 1700.7 SL 1683.98 → open
+- 01 Dec 08:45 ETHUSD buy S1 @ 1700.7 SL 1683.98 → closed TP2+BE +0.32R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 211 closed, avg +0.14R, 74% won.
 - 01 Dec 07:45 SOLUSD buy S1 @ 73.2 SL 72.457 → open
 - 01 Dec 07:30 SUIUSD buy S1 @ 0.6767 SL 0.6685 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 209 closed, avg +0.14R, 73% won.
 - 01 Dec 07:30 LTCUSD sell S5 @ 43.39 SL 43.856 → open
