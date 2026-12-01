@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 09:45 UTC
+Updated 2026-12-01 10:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Updated 2026-12-01 09:45 UTC
 | LINKUSD S7 | 12 | 0.123 | 0.52 | 0.75 | PAPER |
 | LTCUSD S1 | 17 | 0.01 | 0.04 | 0.647 | PROMISING |
 | LTCUSD S2 | 16 | -0.287 | -1.55 | 0.562 | PAPER |
-| LTCUSD S3 | 15 | -0.397 | -1.89 | 0.467 | PAPER |
+| LTCUSD S3 | 16 | -0.367 | -1.85 | 0.5 | PAPER |
 | LTCUSD S4 | 17 | -0.263 | -1.29 | 0.529 | PAPER |
 | LTCUSD S5 | 10 | -0.058 | -0.25 | 0.7 | PAPER |
 | LTCUSD S6 | 11 | -0.041 | -0.16 | 0.636 | PAPER |
@@ -136,7 +136,7 @@ Updated 2026-12-01 09:45 UTC
 - 01 Dec 07:00 BTCUSD buy S6 @ 60561.7 SL 60019.27 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 109 closed, avg +0.11R, 80% won.
 - 01 Dec 07:00 XAGUSD sell S6 @ 43.9 SL 44.285 → closed TP2+BE +0.18R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 104 closed, avg +0.11R, 79% won.
 - 01 Dec 07:00 XAUUSD sell S6 @ 3653.0 SL 3670.44 → closed TP2+BE +0.25R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 104 closed, avg +0.11R, 79% won.
-- 01 Dec 06:15 LTCUSD buy S3 @ 43.58 SL 43.101 → open
+- 01 Dec 06:15 LTCUSD buy S3 @ 43.58 SL 43.101 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 74 closed, avg +0.04R, 69% won.
 - 01 Dec 06:15 DOGEUSD buy S3 @ 0.05931 SL 0.058593 → open
 - 01 Dec 02:30 SUIUSD buy S2 @ 0.6793 SL 0.671171 → closed TP2+BE +0.26R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 124 closed, avg +0.13R, 77% won.
 - 01 Dec 02:30 LTCUSD buy S2 @ 44.2 SL 43.709 → closed SL -1.05R. Stopped out after 201 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 85 closed, avg -0.31R, 52% won.
