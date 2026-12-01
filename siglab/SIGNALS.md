@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 00:01 UTC
+Updated 2026-12-01 00:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,10 @@ Updated 2026-12-01 00:01 UTC
 
 ## Latest signals
 
+- 01 Dec 00:15 LINKUSD buy S4 @ 9.182 SL 9.079 → open
+- 01 Dec 00:15 XRPUSD buy S4 @ 0.9399 SL 0.930336 → open
+- 01 Dec 00:15 XAGUSD sell S2 @ 42.97 SL 43.306 → open
+- 01 Dec 00:15 XAUUSD buy S3 @ 3619.1 SL 3602.74 → open
 - 01 Dec 00:00 SUIUSD sell S3 @ 0.6701 SL 0.678657 → open
 - 01 Dec 00:00 SOLUSD sell S3 @ 72.51 SL 73.334 → open
 - 01 Dec 00:00 XAUUSD sell S2 @ 3626.3 SL 3642.66 → open
@@ -168,7 +172,3 @@ Updated 2026-12-01 00:01 UTC
 - 30 Nov 03:15 XAUUSD buy S1 @ 3679.2 SL 3664.86 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 201 closed, avg +0.17R, 75% won.
 - 30 Nov 02:30 DOGEUSD buy S1 @ 0.05742 SL 0.056669 → closed TP2+BE +0.28R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 202 closed, avg +0.17R, 75% won.
 - 30 Nov 02:30 BTCUSD buy S4 @ 60071.8 SL 59423.16 → closed TP2+BE +0.25R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 103 closed, avg -0.10R, 61% won.
-- 30 Nov 02:00 BNBUSD buy S1 @ 553.91 SL 548.78 → closed TP3 +0.52R. TP3 after 50 min (best 1.1R, worst -0.2R). Lesson so far: trend pullback with the trend: 197 closed, avg +0.17R, 75% won.
-- 30 Nov 02:00 SOLUSD buy S1 @ 71.25 SL 70.369 → closed TP3 +0.58R. TP3 after 73 min (best 1.0R, worst -0.3R). Lesson so far: trend pullback with the trend: 200 closed, avg +0.17R, 74% won.
-- 30 Nov 02:00 BTCUSD buy S1 @ 59903.5 SL 59254.86 → closed TP3 +0.57R. TP3 after 50 min (best 1.1R, worst -0.2R). Lesson so far: trend pullback with the trend: 197 closed, avg +0.17R, 75% won.
-- 30 Nov 01:45 SUIUSD buy S4 @ 0.6534 SL 0.645236 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 98 closed, avg -0.28R, 53% won.
