@@ -1865,3 +1865,12 @@ Market now: trend down, volatility high, Asia session
 ⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~59425.4
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.21R). Logged and scored anyway.
+
+## 2026-12-01 01:16:05 UTC
+⚡ Gold: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~3629.0
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.17R). Logged and scored anyway.
+
+⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~43.48
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
