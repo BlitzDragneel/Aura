@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 15:45 UTC
+Updated 2026-12-01 16:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-01 15:45 UTC
 
 ## Latest signals
 
+- 01 Dec 16:00 XAUUSD sell S7 @ 3612.4 SL 3634.75 → open
 - 01 Dec 15:00 BTCUSD buy S1 @ 61066.6 SL 60560.24 → closed SL -1.02R. Stopped out after 14 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). Lesson so far: trend pullback with the trend: 215 closed, avg +0.15R, 74% won.
 - 01 Dec 15:00 XAUUSD buy S1 @ 3658.2 SL 3636.56 → closed SL -1.01R. Stopped out after 6 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.2R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 215 closed, avg +0.15R, 74% won.
 - 01 Dec 14:00 SUIUSD sell S5 @ 0.6766 SL 0.683536 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 42 closed, avg -0.09R, 67% won.
@@ -171,4 +172,3 @@ Updated 2026-12-01 15:45 UTC
 - 01 Dec 01:30 LINKUSD sell S1 @ 9.142 SL 9.2414 → closed SL -1.05R. Stopped out after 45 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 206 closed, avg +0.16R, 74% won.
 - 01 Dec 01:30 XAGUSD sell S1 @ 42.68 SL 43.01 → closed SL -1.09R. Stopped out after 4 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 204 closed, avg +0.17R, 74% won.
 - 01 Dec 01:15 DOGEUSD buy S4 @ 0.05939 SL 0.058659 → closed TP3 +0.72R. TP3 after 65 min (best 1.7R, worst -0.5R). Lesson so far: fib pullback with the trend: 106 closed, avg -0.10R, 61% won.
-- 01 Dec 01:15 XAGUSD sell S3 @ 43.48 SL 43.81 → closed TP3 +0.56R. TP3 after 6 min (best 1.4R, worst -0.0R). Lesson so far: stretch fade with the trend: 70 closed, avg +0.08R, 71% won.

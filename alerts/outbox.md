@@ -1914,3 +1914,8 @@ Market now: trend up, volatility high, New York session
 ⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~61066.6
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
+
+## 2026-12-01 16:01:10 UTC
+⚡ Gold: BIG MOVE under way right now (moved -45.80 in the last hour, twice its normal hourly range), price ~3612.4
+Market now: trend down, volatility high, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.
