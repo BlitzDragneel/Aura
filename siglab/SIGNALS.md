@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 00:31 UTC
+Updated 2026-12-01 00:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,10 @@ Updated 2026-12-01 00:31 UTC
 
 ## Latest signals
 
+- 01 Dec 00:45 BNBUSD buy S4 @ 553.46 SL 549.26 → open
+- 01 Dec 00:45 SOLUSD buy S4 @ 72.11 SL 71.286 → open
+- 01 Dec 00:45 BTCUSD buy S4 @ 59425.4 SL 58790.32 → open
+- 01 Dec 00:45 XAGUSD sell S4 @ 43.04 SL 43.376 → open
 - 01 Dec 00:30 LTCUSD buy S4 @ 43.59 SL 43.061 → open
 - 01 Dec 00:30 XRPUSD sell S1 @ 0.9353 SL 0.944864 → open
 - 01 Dec 00:30 ETHUSD buy S4 @ 1654.15 SL 1634.0 → open
@@ -168,7 +172,3 @@ Updated 2026-12-01 00:31 UTC
 - 30 Nov 07:00 BNBUSD sell S6 @ 556.55 SL 561.71 → closed TP3 +0.71R. TP3 after 307 min (best 1.2R, worst -0.0R). Lesson so far: daily bias against the trend: 47 closed, avg -0.28R, 49% won.
 - 30 Nov 07:00 SOLUSD sell S6 @ 72.02 SL 72.861 → closed TP3 +0.76R. TP3 after 295 min (best 1.2R, worst -0.1R). Lesson so far: daily bias against the trend: 46 closed, avg -0.30R, 48% won.
 - 30 Nov 07:00 ETHUSD sell S6 @ 1672.7 SL 1691.92 → closed TP3 +0.83R. TP3 after 175 min (best 1.3R, worst -0.1R). Lesson so far: daily bias against the trend: 45 closed, avg -0.33R, 47% won.
-- 30 Nov 07:00 BTCUSD sell S6 @ 60053.4 SL 60665.51 → closed TP3 +0.74R. TP3 after 130 min (best 1.3R, worst -0.0R). Lesson so far: daily bias against the trend: 43 closed, avg -0.38R, 44% won.
-- 30 Nov 07:00 XAGUSD buy S6 @ 44.35 SL 43.94 → closed SL -1.07R. Stopped out after 162 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: daily bias with the trend: 97 closed, avg +0.10R, 78% won.
-- 30 Nov 07:00 XAUUSD buy S6 @ 3663.8 SL 3645.21 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 95 closed, avg +0.10R, 78% won.
-- 30 Nov 05:45 XAUUSD sell S2 @ 3655.7 SL 3671.09 → closed SL -1.01R. Stopped out after 21 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 75 closed, avg -0.35R, 48% won.
