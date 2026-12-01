@@ -1893,3 +1893,10 @@ Market now: trend down, volatility high, London session
 ⚡ Silver: SESSION DRIVE right now (London open drive), price ~43.67
 Market now: trend down, volatility high, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-01 11:00:56 UTC
+🌅 OMEGA morning read
+Bitcoin 61,271.40 | 1h trend flat | vol normal | typical day range 3.04% | big 4h move chance 28% | day WAIT · swing WAIT · hold WAIT
+Gold 3,659.70 | 1h trend flat | vol normal | typical day range 1.55% | big 4h move chance 14% | day WAIT · swing WAIT · hold WAIT
+Silver 44.19 | 1h trend flat | vol normal | typical day range 3.24% | big 4h move chance 22% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
