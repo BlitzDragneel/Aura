@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-02 00:30 UTC
+Updated 2026-12-02 00:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -90,7 +90,7 @@ Updated 2026-12-02 00:30 UTC
 | US30 S7 | 4 | 0.367 | 0.77 | 0.75 | PAPER |
 | XAGUSD S1 | 16 | -0.0 | -0.0 | 0.688 | PAPER |
 | XAGUSD S2 | 16 | -0.304 | -1.6 | 0.562 | PAPER |
-| XAGUSD S3 | 16 | 0.222 | 1.21 | 0.812 | PROMISING |
+| XAGUSD S3 | 17 | 0.211 | 1.22 | 0.824 | PROMISING |
 | XAGUSD S4 | 17 | -0.457 | -2.93 | 0.412 | PAPER |
 | XAGUSD S5 | 8 | -0.122 | -0.42 | 0.625 | PAPER |
 | XAGUSD S6 | 12 | -0.173 | -1.1 | 0.75 | PAPER |
@@ -112,11 +112,14 @@ Updated 2026-12-02 00:30 UTC
 
 ## Latest signals
 
+- 02 Dec 00:45 LTCUSD sell S4 @ 43.0 SL 43.416 → open
+- 02 Dec 00:45 XAUUSD buy S3 @ 3592.5 SL 3574.59 → open
+- 02 Dec 00:45 XAUUSD sell S2 @ 3592.5 SL 3610.41 → open
 - 02 Dec 00:15 BNBUSD buy S1 @ 566.65 SL 562.15 → open
 - 02 Dec 00:15 ETHUSD sell S4 @ 1663.17 SL 1679.96 → open
 - 02 Dec 00:15 XAGUSD sell S4 @ 43.07 SL 43.421 → open
 - 02 Dec 00:15 XAUUSD sell S4 @ 3602.6 SL 3620.51 → open
-- 02 Dec 00:00 XAGUSD buy S3 @ 43.0 SL 42.649 → open
+- 02 Dec 00:00 XAGUSD buy S3 @ 43.0 SL 42.649 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 121 closed, avg -0.23R, 56% won.
 - 02 Dec 00:00 XAGUSD sell S2 @ 43.0 SL 43.351 → open
 - 01 Dec 22:45 XRPUSD buy S3 @ 0.9431 SL 0.9351 → open
 - 01 Dec 21:00 BNBUSD buy S7 @ 571.95 SL 567.85 → closed SL -1.08R. Stopped out after 5 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 76 closed, avg +0.27R, 86% won.
@@ -169,6 +172,3 @@ Updated 2026-12-02 00:30 UTC
 - 01 Dec 02:30 XRPUSD buy S2 @ 0.9527 SL 0.943621 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 83 closed, avg -0.32R, 51% won.
 - 01 Dec 02:30 BNBUSD sell S3 @ 560.59 SL 564.7 → closed SL -1.08R. Stopped out after 73 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 116 closed, avg -0.22R, 57% won.
 - 01 Dec 02:30 BNBUSD buy S2 @ 560.59 SL 556.48 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 122 closed, avg +0.13R, 76% won.
-- 01 Dec 02:30 SOLUSD buy S7 @ 73.65 SL 72.86 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 72 closed, avg +0.28R, 85% won.
-- 01 Dec 02:30 SOLUSD buy S2 @ 73.65 SL 72.86 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 124 closed, avg +0.13R, 77% won.
-- 01 Dec 02:30 ETHUSD sell S3 @ 1688.79 SL 1707.99 → closed SL -1.05R. Stopped out after 88 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 118 closed, avg -0.23R, 56% won.

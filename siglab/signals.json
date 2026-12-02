@@ -50649,7 +50649,7 @@
     43.45
    ],
    "R": 0.3507,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -50658,7 +50658,15 @@
    "day": "2026-12-02",
    "grade_at_issue": "PROMISING",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 43.01,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.037,
+   "R_tp1": 0.277,
+   "pips": 1.3,
+   "closed_ms": 1796171520000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 121 closed, avg -0.23R, 56% won."
   },
   {
    "id": "XAUUSD-S4-1796170500000",
@@ -50787,6 +50795,101 @@
    ],
    "day": "2026-12-02",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XAUUSD-S2-1796172300000",
+   "symbol": "XAUUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796172300000,
+   "ref_price": 3592.5,
+   "stop": 3610.41,
+   "targets": [
+    3586.66,
+    3579.03,
+    3568.24
+   ],
+   "R": 17.907,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-02",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "XAUUSD-S3-1796172300000",
+   "symbol": "XAUUSD",
+   "setup": "S3",
+   "side": "buy",
+   "why": "stretched far below its 4-hour average",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1796172300000,
+   "ref_price": 3592.5,
+   "stop": 3574.59,
+   "targets": [
+    3598.61,
+    3604.07,
+    3610.28
+   ],
+   "R": 17.907,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-02",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "LTCUSD-S4-1796172300000",
+   "symbol": "LTCUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796172300000,
+   "ref_price": 43.0,
+   "stop": 43.416,
+   "targets": [
+    42.726,
+    42.54,
+    42.256
+   ],
+   "R": 0.4157,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-02",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -51482,11 +51585,11 @@
     "grade": "PAPER"
    },
    "XAGUSD S3": {
-    "n": 16,
-    "avg_R": 0.222,
-    "t": 1.21,
-    "win": 0.812,
-    "total_R": 3.55,
+    "n": 17,
+    "avg_R": 0.211,
+    "t": 1.22,
+    "win": 0.824,
+    "total_R": 3.59,
     "grade": "PROMISING"
    },
    "XAGUSD S4": {
@@ -51650,11 +51753,11 @@
     "total_R": -10.5
    },
    "S3": {
-    "n": 197,
-    "avg_R": -0.127,
+    "n": 198,
+    "avg_R": -0.126,
     "t": -2.3,
-    "win": 0.614,
-    "total_R": -25.07
+    "win": 0.616,
+    "total_R": -25.03
    },
    "S4": {
     "n": 223,
@@ -51686,13 +51789,13 @@
    }
   },
   "all": {
-   "n": 1285,
+   "n": 1286,
    "avg_R": -0.025,
    "t": -1.12,
    "win": 0.675,
-   "total_R": -31.58
+   "total_R": -31.54
   },
-  "open": 7
+  "open": 9
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -51878,18 +51981,18 @@
    "total_R": 6.57
   },
   "S3 | against trend": {
-   "n": 121,
-   "avg_R": -0.232,
-   "t": -3.5,
-   "win": 0.562,
-   "total_R": -28.07
+   "n": 122,
+   "avg_R": -0.23,
+   "t": -3.49,
+   "win": 0.566,
+   "total_R": -28.04
   },
   "S3 | compressed": {
-   "n": 55,
-   "avg_R": -0.277,
-   "t": -2.71,
-   "win": 0.527,
-   "total_R": -15.22
+   "n": 56,
+   "avg_R": -0.271,
+   "t": -2.7,
+   "win": 0.536,
+   "total_R": -15.18
   },
   "S3 | expanding": {
    "n": 46,
@@ -51899,11 +52002,11 @@
    "total_R": 3.36
   },
   "S3 | late": {
-   "n": 23,
-   "avg_R": 0.105,
-   "t": 0.65,
-   "win": 0.739,
-   "total_R": 2.42
+   "n": 24,
+   "avg_R": 0.102,
+   "t": 0.66,
+   "win": 0.75,
+   "total_R": 2.46
   },
   "S3 | normal": {
    "n": 96,
@@ -51920,11 +52023,11 @@
    "total_R": -5.08
   },
   "S3 | vol low": {
-   "n": 30,
-   "avg_R": -0.071,
+   "n": 31,
+   "avg_R": -0.068,
    "t": -0.46,
-   "win": 0.633,
-   "total_R": -2.13
+   "win": 0.645,
+   "total_R": -2.1
   },
   "S3 | vol normal": {
    "n": 115,
