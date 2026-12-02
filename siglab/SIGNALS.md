@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-02 02:15 UTC
+Updated 2026-12-02 02:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ Updated 2026-12-02 02:15 UTC
 | DOGEUSD S1 | 16 | 0.379 | 2.83 | 0.938 | PROMISING |
 | DOGEUSD S2 | 16 | -0.044 | -0.23 | 0.688 | PAPER |
 | DOGEUSD S3 | 16 | 0.06 | 0.28 | 0.688 | PROMISING |
-| DOGEUSD S4 | 16 | -0.211 | -1.05 | 0.562 | PAPER |
+| DOGEUSD S4 | 17 | -0.191 | -1.01 | 0.588 | PAPER |
 | DOGEUSD S5 | 11 | -0.107 | -0.43 | 0.636 | PAPER |
 | DOGEUSD S6 | 12 | 0.001 | 0.01 | 0.833 | PAPER |
 | DOGEUSD S7 | 9 | 0.016 | 0.07 | 0.778 | PAPER |
@@ -112,8 +112,10 @@ Updated 2026-12-02 02:15 UTC
 
 ## Latest signals
 
+- 02 Dec 02:30 LINKUSD sell S4 @ 8.902 SL 8.9927 → open
+- 02 Dec 02:30 DOGEUSD buy S1 @ 0.0587 SL 0.058168 → open
 - 02 Dec 01:15 SOLUSD sell S4 @ 72.26 SL 72.925 → open
-- 02 Dec 01:00 DOGEUSD sell S4 @ 0.05871 SL 0.059232 → open
+- 02 Dec 01:00 DOGEUSD sell S4 @ 0.05871 SL 0.059232 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 112 closed, avg -0.22R, 59% won.
 - 02 Dec 01:00 BNBUSD sell S4 @ 566.63 SL 571.25 → open
 - 02 Dec 00:45 LTCUSD sell S4 @ 43.0 SL 43.416 → open
 - 02 Dec 00:45 XAUUSD buy S3 @ 3592.5 SL 3574.59 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 122 closed, avg -0.23R, 57% won.
@@ -170,5 +172,3 @@ Updated 2026-12-02 02:15 UTC
 - 01 Dec 02:30 AVAXUSD sell S3 @ 6.665 SL 6.7426 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 119 closed, avg -0.24R, 56% won.
 - 01 Dec 02:30 AVAXUSD buy S2 @ 6.665 SL 6.5874 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 124 closed, avg +0.13R, 77% won.
 - 01 Dec 02:30 ADAUSD buy S7 @ 0.1511 SL 0.149264 → closed TP2+BE +0.21R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 72 closed, avg +0.28R, 85% won.
-- 01 Dec 02:30 ADAUSD sell S3 @ 0.1511 SL 0.152936 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 120 closed, avg -0.23R, 56% won.
-- 01 Dec 02:30 DOGEUSD buy S2 @ 0.0603 SL 0.059587 → closed TP2+BE +0.32R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 128 closed, avg +0.13R, 77% won.

@@ -50984,14 +50984,22 @@
     0.057692
    ],
    "R": 0.0005221,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-02",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 0.05871,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.137,
+   "R_tp1": 0.546,
+   "pips": 12.2,
+   "closed_ms": 1796178240000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 112 closed, avg -0.22R, 59% won."
   },
   {
    "id": "SOLUSD-S4-1796174100000",
@@ -51023,6 +51031,68 @@
    ],
    "day": "2026-12-02",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "DOGEUSD-S1-1796178600000",
+   "symbol": "DOGEUSD",
+   "setup": "S1",
+   "side": "buy",
+   "why": "uptrend, price closed back above its short average after a dip",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796178600000,
+   "ref_price": 0.0587,
+   "stop": 0.058168,
+   "targets": [
+    0.059,
+    0.05923,
+    0.05971
+   ],
+   "R": 0.0005321,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-02",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "LINKUSD-S4-1796178600000",
+   "symbol": "LINKUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796178600000,
+   "ref_price": 8.902,
+   "stop": 8.9927,
+   "targets": [
+    8.84,
+    8.7988,
+    8.7422
+   ],
+   "R": 0.09071,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-02",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -51278,11 +51348,11 @@
     "grade": "PROMISING"
    },
    "DOGEUSD S4": {
-    "n": 16,
-    "avg_R": -0.211,
-    "t": -1.05,
-    "win": 0.562,
-    "total_R": -3.38,
+    "n": 17,
+    "avg_R": -0.191,
+    "t": -1.01,
+    "win": 0.588,
+    "total_R": -3.24,
     "grade": "PAPER"
    },
    "DOGEUSD S5": {
@@ -51893,11 +51963,11 @@
     "total_R": -24.8
    },
    "S4": {
-    "n": 224,
-    "avg_R": -0.149,
-    "t": -2.94,
-    "win": 0.607,
-    "total_R": -33.29
+    "n": 225,
+    "avg_R": -0.147,
+    "t": -2.92,
+    "win": 0.609,
+    "total_R": -33.15
    },
    "S5": {
     "n": 134,
@@ -51922,13 +51992,13 @@
    }
   },
   "all": {
-   "n": 1291,
+   "n": 1292,
    "avg_R": -0.023,
-   "t": -1.06,
+   "t": -1.05,
    "win": 0.676,
-   "total_R": -29.76
+   "total_R": -29.63
   },
-  "open": 7
+  "open": 8
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -52177,11 +52247,11 @@
    "total_R": 3.14
   },
   "S4 | Asia": {
-   "n": 179,
-   "avg_R": -0.188,
-   "t": -3.34,
-   "win": 0.592,
-   "total_R": -33.64
+   "n": 180,
+   "avg_R": -0.186,
+   "t": -3.32,
+   "win": 0.594,
+   "total_R": -33.5
   },
   "S4 | London": {
    "n": 17,
@@ -52198,11 +52268,11 @@
    "total_R": -1.15
   },
   "S4 | against trend": {
-   "n": 112,
-   "avg_R": -0.221,
-   "t": -3.26,
-   "win": 0.589,
-   "total_R": -24.76
+   "n": 113,
+   "avg_R": -0.218,
+   "t": -3.24,
+   "win": 0.593,
+   "total_R": -24.63
   },
   "S4 | compressed": {
    "n": 96,
@@ -52226,11 +52296,11 @@
    "total_R": 3.23
   },
   "S4 | normal": {
-   "n": 116,
-   "avg_R": -0.192,
-   "t": -2.75,
-   "win": 0.595,
-   "total_R": -22.27
+   "n": 117,
+   "avg_R": -0.189,
+   "t": -2.73,
+   "win": 0.598,
+   "total_R": -22.13
   },
   "S4 | vol high": {
    "n": 46,
@@ -52247,11 +52317,11 @@
    "total_R": -10.51
   },
   "S4 | vol normal": {
-   "n": 131,
-   "avg_R": -0.209,
-   "t": -3.14,
-   "win": 0.573,
-   "total_R": -27.32
+   "n": 132,
+   "avg_R": -0.206,
+   "t": -3.13,
+   "win": 0.576,
+   "total_R": -27.18
   },
   "S4 | with trend": {
    "n": 111,
@@ -52482,12 +52552,12 @@
  "adapt": {
   "S4 against": {
    "state": "muted",
-   "n": 37,
-   "avg_R": -0.184,
-   "t": -1.81,
-   "win": 0.514,
-   "total_R": -6.8,
-   "signals": 112
+   "n": 38,
+   "avg_R": -0.175,
+   "t": -1.77,
+   "win": 0.526,
+   "total_R": -6.66,
+   "signals": 113
   },
   "S2 against": {
    "state": "muted",
