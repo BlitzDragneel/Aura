@@ -2053,3 +2053,6 @@ Market now: trend up, volatility normal, New York session
 ⚡ Gold: SESSION DRIVE right now (New York open drive), price ~3665.8
 Market now: trend down, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+## 2026-12-02 14:16:00 UTC
+🔁 Learning: session drive with the trend is now MUTED (no trade plans) after 92 live signals (20 separate moments) averaging -0.21R.
