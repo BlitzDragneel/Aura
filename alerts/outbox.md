@@ -1960,3 +1960,6 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3592.5
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-02 01:00:57 UTC
+📣 Bitcoin hold: CONFIRMED long at 59,834.10. rule btc_gold_invvol (grade B) called long at 2026-12-01T23:00 UTC

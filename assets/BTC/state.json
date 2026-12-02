@@ -21,13 +21,13 @@
 "direction": null
 },
 "hold": {
-"state": "TRIGGERED",
-"since": "2026-12-02T00:00:54.092423+00:00",
+"state": "CONFIRMED",
+"since": "2026-12-02T01:00:50.538547+00:00",
 "previous": "TRIGGERED",
 "reasons": [
 "rule btc_gold_invvol (grade B) called long at 2026-12-01T23:00 UTC"
 ],
-"plain": "A tested rule fired: a call is out, waiting for its entry.",
+"plain": "The call's entry filled: the trade is running (paper record unless the rule is testnet/live).",
 "direction": "long",
 "call": {
 "id": "btc_gold_invvol-PAXGUSDT-202612012300",
@@ -37,7 +37,7 @@
 "symbol": "PAXGUSDT",
 "side": "long",
 "entry_type": "market",
-"entry": 3594.09,
+"entry": 3595.25,
 "stop": null,
 "target": null,
 "valid_for_bars": 1,
@@ -57,9 +57,9 @@
 "note": "w=0.5695826019 gold leg",
 "research_only": true,
 "execution_allowed": false,
-"state": "TRIGGERED",
-"fill_time": null,
-"fill_price": null,
+"state": "CONFIRMED",
+"fill_time": "2026-12-02T00:00:00+00:00",
+"fill_price": 3595.25,
 "logged_at": "2026-12-02T00:00:59.244092+00:00"
 }
 }
@@ -73,7 +73,7 @@
 "symbol": "BTCUSDT",
 "side": "long",
 "entry_type": "market",
-"entry": 59672.8,
+"entry": 59672.9,
 "stop": null,
 "target": null,
 "valid_for_bars": 1,
@@ -93,9 +93,9 @@
 "note": "w=0.4304173981 BTC leg",
 "research_only": true,
 "execution_allowed": false,
-"state": "TRIGGERED",
-"fill_time": null,
-"fill_price": null,
+"state": "CONFIRMED",
+"fill_time": "2026-12-02T00:00:00+00:00",
+"fill_price": 59672.9,
 "logged_at": "2026-12-02T00:00:59.243988+00:00"
 },
 {
@@ -106,7 +106,7 @@
 "symbol": "PAXGUSDT",
 "side": "long",
 "entry_type": "market",
-"entry": 3594.09,
+"entry": 3595.25,
 "stop": null,
 "target": null,
 "valid_for_bars": 1,
@@ -126,22 +126,14 @@
 "note": "w=0.5695826019 gold leg",
 "research_only": true,
 "execution_allowed": false,
-"state": "TRIGGERED",
-"fill_time": null,
-"fill_price": null,
+"state": "CONFIRMED",
+"fill_time": "2026-12-02T00:00:00+00:00",
+"fill_price": 3595.25,
 "logged_at": "2026-12-02T00:00:59.244092+00:00"
 }
 ],
 "closed_calls": [],
 "pending": [
-{
-"t": "2026-11-25T00:00:00+00:00",
-"price": 59629.1,
-"horizon": "hold",
-"thr": 0.09403606149154871,
-"watch": false,
-"p": null
-},
 {
 "t": "2026-11-25T01:00:00+00:00",
 "price": 59238.9,
@@ -1281,14 +1273,6 @@
 {
 "t": "2026-12-01T00:00:00+00:00",
 "price": 59500.1,
-"horizon": "swing",
-"thr": 0.04213150181980487,
-"watch": false,
-"p": 0.28
-},
-{
-"t": "2026-12-01T00:00:00+00:00",
-"price": 59500.1,
 "horizon": "hold",
 "thr": 0.10532875454951218,
 "watch": false,
@@ -1601,14 +1585,6 @@
 {
 "t": "2026-12-01T20:00:00+00:00",
 "price": 60460.7,
-"horizon": "day",
-"thr": 0.01636553047800353,
-"watch": false,
-"p": 0.154
-},
-{
-"t": "2026-12-01T20:00:00+00:00",
-"price": 60460.7,
 "horizon": "swing",
 "thr": 0.03273106095600706,
 "watch": false,
@@ -1693,29 +1669,53 @@
 "thr": 0.08636263088040105,
 "watch": true,
 "p": null
+},
+{
+"t": "2026-12-02T00:00:00+00:00",
+"price": 59834.1,
+"horizon": "day",
+"thr": 0.016859473587326104,
+"watch": false,
+"p": 0.183
+},
+{
+"t": "2026-12-02T00:00:00+00:00",
+"price": 59834.1,
+"horizon": "swing",
+"thr": 0.03371894717465221,
+"watch": false,
+"p": 0.335
+},
+{
+"t": "2026-12-02T00:00:00+00:00",
+"price": 59834.1,
+"horizon": "hold",
+"thr": 0.08429736793663052,
+"watch": true,
+"p": null
 }
 ],
 "forward": {
 "day": {
-"n": 387,
+"n": 388,
 "big": 55,
 "watch_n": 86,
 "watch_big": 15,
-"brier": 49.985795000000046,
+"brier": 50.009511000000046,
 "brier_base": 0.0,
-"scout_n": 387
+"scout_n": 388
 },
 "swing": {
-"n": 367,
+"n": 368,
 "big": 54,
 "watch_n": 155,
 "watch_big": 22,
-"brier": 49.376341,
+"brier": 49.454741,
 "brier_base": 0.0,
-"scout_n": 367
+"scout_n": 368
 },
 "hold": {
-"n": 216,
+"n": 217,
 "big": 20,
 "watch_n": 0,
 "watch_big": 0,
@@ -1725,7 +1725,7 @@
 }
 },
 "calls_record": {},
-"runs": 1589,
+"runs": 1590,
 "created": "2026-11-15T06:42:30",
-"last_run": "2026-12-02T00:45:41.997957+00:00"
+"last_run": "2026-12-02T01:00:50.538547+00:00"
 }
