@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-02 15:30 UTC
+Updated 2026-12-02 15:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-02 15:30 UTC
 
 ## Latest signals
 
+- 02 Dec 15:45 XAUUSD buy S1 @ 3653.7 SL 3636.0 → open
 - 02 Dec 15:15 US30 buy S7 @ 51414.89 SL 51309.39 → closed SL -1.04R. Stopped out after 3 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 78 closed, avg +0.24R, 83% won.
 - 02 Dec 14:00 DOGEUSD buy S5 @ 0.05939 SL 0.058901 → closed SL -1.07R. Stopped out after 11 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 91 closed, avg -0.13R, 58% won.
 - 02 Dec 14:00 XAUUSD buy S5 @ 3665.8 SL 3648.09 → closed SL -1.01R. Stopped out after 86 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 51 closed, avg -0.12R, 67% won.
@@ -171,4 +172,3 @@ Updated 2026-12-02 15:30 UTC
 - 02 Dec 02:45 AVAXUSD sell S4 @ 6.495 SL 6.5595 → closed TP2+BE +0.50R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 116 closed, avg -0.21R, 60% won.
 - 02 Dec 02:45 AVAXUSD buy S1 @ 6.495 SL 6.4305 → closed SL -1.06R. Stopped out after 47 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 218 closed, avg +0.14R, 73% won.
 - 02 Dec 02:45 ADAUSD sell S4 @ 0.1478 SL 0.149457 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 115 closed, avg -0.21R, 60% won.
-- 02 Dec 02:45 DOGEUSD buy S2 @ 0.05899 SL 0.058458 → closed TP3 +1.09R. TP3 after 315 min (best 2.0R, worst -0.8R). Lesson so far: breakout with the trend: 131 closed, avg +0.14R, 78% won.

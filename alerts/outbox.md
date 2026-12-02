@@ -2064,3 +2064,8 @@ Market now: trend up, volatility high, New York session
 
 ## 2026-12-02 15:30:59 UTC
 🔁 Learning: session drive against the trend is now MUTED (no trade plans) after 52 live signals (17 separate moments) averaging -0.29R.
+
+## 2026-12-02 15:45:54 UTC
+⚡ Gold: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~3653.7
+Market now: trend up, volatility high, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
