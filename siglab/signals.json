@@ -53413,7 +53413,7 @@
     3709.49
    ],
    "R": 15.193,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -53422,7 +53422,15 @@
    "day": "2026-12-02",
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 3685.3,
+   "outcome": "SL",
+   "R_ladder": -1.013,
+   "R_tp1": -1.013,
+   "pips": -153.9,
+   "closed_ms": 1796219460000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 6 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 58 closed, avg -0.01R, 67% won."
   },
   {
    "id": "XAGUSD-S7-1796219100000",
@@ -53510,6 +53518,70 @@
     51193.13
    ],
    "R": 102.622,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-02",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "XAUUSD-S5-1796220000000",
+   "symbol": "XAUUSD",
+   "setup": "S5",
+   "side": "buy",
+   "why": "New York open drive",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "New York",
+    "with_trend": false
+   },
+   "logged_ms": 1796220000000,
+   "ref_price": 3665.8,
+   "stop": 3648.09,
+   "targets": [
+    3674.91,
+    3679.53,
+    3690.44
+   ],
+   "R": 17.714,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-02",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "DOGEUSD-S5-1796220000000",
+   "symbol": "DOGEUSD",
+   "setup": "S5",
+   "side": "buy",
+   "why": "New York open drive",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "New York",
+    "with_trend": true
+   },
+   "logged_ms": 1796220000000,
+   "ref_price": 0.05939,
+   "stop": 0.058901,
+   "targets": [
+    0.059734,
+    0.060036,
+    0.060398
+   ],
+   "R": 0.0004886,
    "status": "open",
    "target_odds": [
     60,
@@ -54301,11 +54373,11 @@
     "grade": "PAPER"
    },
    "XAUUSD S7": {
-    "n": 9,
-    "avg_R": 0.088,
-    "t": 0.37,
-    "win": 0.778,
-    "total_R": 0.79,
+    "n": 10,
+    "avg_R": -0.022,
+    "t": -0.09,
+    "win": 0.7,
+    "total_R": -0.22,
     "grade": "PAPER"
    },
    "XRPUSD S1": {
@@ -54409,21 +54481,21 @@
     "total_R": 8.79
    },
    "S7": {
-    "n": 135,
-    "avg_R": 0.141,
-    "t": 2.14,
-    "win": 0.77,
-    "total_R": 19.06
+    "n": 136,
+    "avg_R": 0.133,
+    "t": 2.01,
+    "win": 0.765,
+    "total_R": 18.05
    }
   },
   "all": {
-   "n": 1355,
+   "n": 1356,
    "avg_R": -0.024,
-   "t": -1.11,
-   "win": 0.674,
-   "total_R": -32.1
+   "t": -1.14,
+   "win": 0.673,
+   "total_R": -33.11
   },
-  "open": 6
+  "open": 7
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -54903,18 +54975,18 @@
    "total_R": 8.02
   },
   "S7 | New York": {
-   "n": 75,
-   "avg_R": 0.07,
-   "t": 0.71,
-   "win": 0.693,
-   "total_R": 5.23
+   "n": 76,
+   "avg_R": 0.056,
+   "t": 0.57,
+   "win": 0.684,
+   "total_R": 4.22
   },
   "S7 | against trend": {
-   "n": 58,
-   "avg_R": -0.012,
-   "t": -0.1,
-   "win": 0.672,
-   "total_R": -0.68
+   "n": 59,
+   "avg_R": -0.029,
+   "t": -0.26,
+   "win": 0.661,
+   "total_R": -1.69
   },
   "S7 | compressed": {
    "n": 4,
@@ -54938,11 +55010,11 @@
    "total_R": -3.41
   },
   "S7 | normal": {
-   "n": 69,
-   "avg_R": 0.299,
-   "t": 3.58,
-   "win": 0.855,
-   "total_R": 20.66
+   "n": 70,
+   "avg_R": 0.281,
+   "t": 3.32,
+   "win": 0.843,
+   "total_R": 19.65
   },
   "S7 | vol high": {
    "n": 67,
@@ -54959,11 +55031,11 @@
    "total_R": -1.17
   },
   "S7 | vol normal": {
-   "n": 67,
-   "avg_R": 0.139,
-   "t": 1.47,
-   "win": 0.761,
-   "total_R": 9.32
+   "n": 68,
+   "avg_R": 0.122,
+   "t": 1.29,
+   "win": 0.75,
+   "total_R": 8.3
   },
   "S7 | with trend": {
    "n": 77,

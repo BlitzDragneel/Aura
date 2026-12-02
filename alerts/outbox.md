@@ -2048,3 +2048,8 @@ Market now: trend down, volatility normal, New York session
 ⚡ Silver: BIG MOVE under way right now (moved +0.95 in the last hour, twice its normal hourly range), price ~44.88
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
+
+## 2026-12-02 14:01:12 UTC
+⚡ Gold: SESSION DRIVE right now (New York open drive), price ~3665.8
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
