@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-02T21:30:47.009072+00:00",
+ "asof": "2026-12-02T21:45:53.697879+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 59459.8,
-  "bar": "2026-12-02T21:15:00+00:00",
+  "price": 59183.9,
+  "bar": "2026-12-02T21:30:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 59459.8,
-    "ma20": 59586.009999999995,
-    "ma50": 59663.124,
-    "slope_atr": 0.07,
-    "bar": "2026-12-02T21:15:00+00:00"
+    "close": 59183.9,
+    "ma20": 59557.68500000001,
+    "ma50": 59648.0,
+    "slope_atr": -0.18,
+    "bar": "2026-12-02T21:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.15,
   "funding": {
-   "rate": 6.48652309587e-05,
+   "rate": 6.07086877518e-05,
    "next_time": 1796256000000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.228,
+    "p_big_move": 0.263,
     "flag": false,
     "detail": {
-     "p_up_move": 0.101,
-     "p_down_move": 0.127
+     "p_up_move": 0.121,
+     "p_down_move": 0.143
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -352,7 +352,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 59459.8; volatility regime quiet (hourly ATR 0.749% of price, 22.2th percentile).",
+    "Price 59183.9; volatility regime quiet (hourly ATR 0.749% of price, 22.2th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -363,6 +363,6 @@
    ]
   }
  ],
- "runs": 1673,
+ "runs": 1674,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
