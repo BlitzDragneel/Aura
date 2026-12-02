@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-02 09:15 UTC
+Updated 2026-12-02 09:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Updated 2026-12-02 09:15 UTC
 | DOGEUSD S6 | 13 | 0.039 | 0.28 | 0.846 | PAPER |
 | DOGEUSD S7 | 9 | 0.016 | 0.07 | 0.778 | PAPER |
 | ETHUSD S1 | 18 | -0.052 | -0.28 | 0.667 | PAPER |
-| ETHUSD S2 | 16 | -0.146 | -0.87 | 0.688 | PAPER |
+| ETHUSD S2 | 17 | -0.201 | -1.21 | 0.647 | PAPER |
 | ETHUSD S3 | 15 | -0.158 | -0.7 | 0.6 | PAPER |
 | ETHUSD S4 | 18 | -0.004 | -0.02 | 0.722 | PAPER |
 | ETHUSD S5 | 11 | -0.016 | -0.06 | 0.636 | PAPER |
@@ -115,7 +115,7 @@ Updated 2026-12-02 09:15 UTC
 - 02 Dec 08:15 XRPUSD buy S2 @ 0.9526 SL 0.946236 → closed SL -1.09R. Stopped out after 45 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: breakout with the trend: 133 closed, avg +0.14R, 78% won.
 - 02 Dec 08:15 SOLUSD sell S3 @ 73.3 SL 73.887 → open
 - 02 Dec 08:15 SOLUSD buy S2 @ 73.3 SL 72.713 → closed SL -1.07R. Stopped out after 46 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Lesson so far: breakout with the trend: 136 closed, avg +0.14R, 78% won.
-- 02 Dec 08:15 ETHUSD buy S2 @ 1686.64 SL 1673.6 → open
+- 02 Dec 08:15 ETHUSD buy S2 @ 1686.64 SL 1673.6 → closed SL -1.08R. Stopped out after 70 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 90 closed, avg -0.34R, 50% won.
 - 02 Dec 08:15 NAS100 buy S1 @ 27293.77 SL 27209.87 → open
 - 02 Dec 08:15 BTCUSD buy S2 @ 60340.6 SL 59914.54 → closed SL -1.02R. Stopped out after 52 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 89 closed, avg -0.33R, 51% won.
 - 02 Dec 07:30 LTCUSD sell S5 @ 42.49 SL 42.856 → closed SL -1.07R. Stopped out after 60 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Lesson so far: session drive with the trend: 89 closed, avg -0.13R, 58% won.
