@@ -2056,3 +2056,8 @@ Market now: trend down, volatility normal, New York session
 
 ## 2026-12-02 14:16:00 UTC
 🔁 Learning: session drive with the trend is now MUTED (no trade plans) after 92 live signals (20 separate moments) averaging -0.21R.
+
+## 2026-12-02 15:16:00 UTC
+⚡ Dow 30: BIG MOVE under way right now (moved +220.00 in the last hour, twice its normal hourly range), price ~51414.89
+Market now: trend up, volatility high, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
