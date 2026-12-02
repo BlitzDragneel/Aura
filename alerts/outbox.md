@@ -2029,3 +2029,8 @@ Bitcoin 59,623.50 | 1h trend flat | vol quiet | typical day range 3.04% | big 4h
 Gold 3,637.20 | 1h trend flat | vol normal | typical day range 1.55% | big 4h move chance 21% | day WAIT · swing WAIT · hold WAIT
 Silver 43.93 | 1h trend flat | vol normal | typical day range 3.24% | big 4h move chance 22% | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-02 12:31:06 UTC
+⚡ Nasdaq 100: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~27375.52
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.

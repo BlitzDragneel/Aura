@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-02T12:15:53.579208+00:00",
+ "asof": "2026-12-02T12:30:58.683131+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
   "price": 43.95,
-  "bar": "2026-12-02T12:00:00+00:00",
+  "bar": "2026-12-02T12:15:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
     "close": 43.95,
-    "ma20": 43.765,
-    "ma50": 43.297,
-    "slope_atr": 1.05,
-    "bar": "2026-12-02T12:00:00+00:00"
+    "ma20": 43.791,
+    "ma50": 43.316,
+    "slope_atr": 1.01,
+    "bar": "2026-12-02T12:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.05,
   "spot": {
-   "price": 43.87245,
-   "bid": 43.8518,
-   "ask": 43.8931,
-   "spread": 0.0413,
+   "price": 43.8695,
+   "bid": 43.8497,
+   "ask": 43.8893,
+   "spread": 0.0396,
    "age_s": 1,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.177
+   "perp_premium_pct": 0.183
   },
   "funding": {
-   "rate": 4.06210719653e-05,
+   "rate": 3.14379365199e-05,
    "next_time": 1796227200000,
    "source": "okx-swap"
   },
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 1636,
+ "runs": 1637,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
