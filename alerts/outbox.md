@@ -1981,3 +1981,8 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~59894.2
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2026-12-02 06:45:56 UTC
+⚡ Dow 30: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~50904.01
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.34R). Logged and scored anyway.

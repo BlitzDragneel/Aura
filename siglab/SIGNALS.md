@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-02 06:30 UTC
+Updated 2026-12-02 06:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-02 06:30 UTC
 
 ## Latest signals
 
+- 02 Dec 06:45 US30 sell S2 @ 50904.01 SL 51007.51 → open
 - 02 Dec 06:00 LTCUSD sell S1 @ 43.09 SL 43.444 → open
 - 02 Dec 06:00 XRPUSD buy S4 @ 0.9461 SL 0.93925 → open
 - 02 Dec 06:00 BTCUSD buy S4 @ 59894.2 SL 59454.86 → open
@@ -171,4 +172,3 @@ Updated 2026-12-02 06:30 UTC
 - 01 Dec 07:15 ADAUSD sell S4 @ 0.1505 SL 0.152307 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 111 closed, avg -0.22R, 59% won.
 - 01 Dec 07:00 SUIUSD buy S6 @ 0.676 SL 0.6678 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 109 closed, avg +0.11R, 80% won.
 - 01 Dec 07:00 LTCUSD sell S6 @ 43.49 SL 43.956 → closed TP3 +0.89R. TP3 after 421 min (best 1.4R, worst -0.8R). Lesson so far: daily bias against the trend: 48 closed, avg -0.26R, 50% won.
-- 01 Dec 07:00 LINKUSD buy S6 @ 9.338 SL 9.2405 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 106 closed, avg +0.11R, 79% won.
