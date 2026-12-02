@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-02 13:15 UTC
+Updated 2026-12-02 13:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-02 13:15 UTC
 
 ## Latest signals
 
+- 02 Dec 13:30 XAGUSD buy S1 @ 44.05 SL 43.666 → open
 - 02 Dec 12:30 NAS100 buy S2 @ 27375.52 SL 27292.79 → open
 - 02 Dec 08:15 XRPUSD buy S2 @ 0.9526 SL 0.946236 → closed SL -1.09R. Stopped out after 45 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: breakout with the trend: 133 closed, avg +0.14R, 78% won.
 - 02 Dec 08:15 SOLUSD sell S3 @ 73.3 SL 73.887 → closed TP3 +1.08R. TP3 after 89 min (best 1.9R, worst -0.2R). Lesson so far: stretch fade against the trend: 125 closed, avg -0.22R, 58% won.
@@ -171,4 +172,3 @@ Updated 2026-12-02 13:15 UTC
 - 02 Dec 02:30 LINKUSD sell S4 @ 8.902 SL 8.9927 → closed SL -1.06R. Stopped out after 331 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 112 closed, avg -0.06R, 63% won.
 - 02 Dec 02:30 DOGEUSD buy S1 @ 0.0587 SL 0.058168 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 217 closed, avg +0.14R, 73% won.
 - 02 Dec 01:15 SOLUSD sell S4 @ 72.26 SL 72.925 → closed SL -1.07R. Stopped out after 209 min. The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 117 closed, avg -0.20R, 61% won.
-- 02 Dec 01:00 DOGEUSD sell S4 @ 0.05871 SL 0.059232 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 112 closed, avg -0.22R, 59% won.

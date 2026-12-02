@@ -2034,3 +2034,8 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Nasdaq 100: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~27375.52
 Market now: trend up, volatility normal, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-02 13:31:03 UTC
+⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~44.05
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
