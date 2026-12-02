@@ -2039,3 +2039,12 @@ Market now: trend up, volatility normal, London session
 ⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~44.05
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
+
+## 2026-12-02 13:45:58 UTC
+⚡ Gold: BIG MOVE under way right now (moved +40.70 in the last hour, twice its normal hourly range), price ~3685.3
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.21R). Logged and scored anyway.
+
+⚡ Silver: BIG MOVE under way right now (moved +0.95 in the last hour, twice its normal hourly range), price ~44.88
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
