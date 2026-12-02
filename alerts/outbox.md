@@ -1995,3 +1995,16 @@ Market now: trend up, volatility low, London session
 ⚡ Dow 30: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~50962.15
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.17R). Logged and scored anyway.
+
+## 2026-12-02 07:31:08 UTC
+⚡ Silver: SESSION DRIVE right now (London open drive), price ~43.43
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Nasdaq 100: SESSION DRIVE right now (London open drive), price ~27213.04
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+⚡ Dow 30: SESSION DRIVE right now (London open drive), price ~50942.15
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
