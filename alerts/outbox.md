@@ -2008,3 +2008,14 @@ Market now: trend up, volatility normal, London session
 ⚡ Dow 30: SESSION DRIVE right now (London open drive), price ~50942.15
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-02 08:16:06 UTC
+⚡ Bitcoin: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~60340.6
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.35R). Logged and scored anyway.
+
+⚡ Nasdaq 100: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~27293.77
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+🔁 Learning: fib pullback with the trend is now MUTED (no trade plans) after 113 live signals (48 separate moments) averaging -0.15R.
