@@ -1946,3 +1946,12 @@ Market now: trend down, volatility low, late session
 ⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~43.0
 Market now: trend down, volatility low, late session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-02 00:15:53 UTC
+⚡ Gold: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~3602.6
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+⚡ Silver: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~43.07
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
