@@ -2019,3 +2019,6 @@ Market now: trend up, volatility normal, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
 
 🔁 Learning: fib pullback with the trend is now MUTED (no trade plans) after 113 live signals (48 separate moments) averaging -0.15R.
+
+## 2026-12-02 09:01:07 UTC
+🔁 Learning: fib pullback with the trend is now back to normal.
