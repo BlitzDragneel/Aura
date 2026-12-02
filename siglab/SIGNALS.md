@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-02 23:31 UTC
+Updated 2026-12-02 23:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -95,7 +95,7 @@ Updated 2026-12-02 23:31 UTC
 | XAGUSD S5 | 9 | -0.228 | -0.83 | 0.556 | PAPER |
 | XAGUSD S6 | 13 | -0.153 | -1.05 | 0.769 | PAPER |
 | XAGUSD S7 | 9 | -0.396 | -1.35 | 0.444 | PAPER |
-| XAUUSD S1 | 16 | 0.194 | 0.85 | 0.688 | PROMISING |
+| XAUUSD S1 | 17 | 0.208 | 0.97 | 0.706 | PROMISING |
 | XAUUSD S2 | 17 | -0.272 | -1.44 | 0.529 | PAPER |
 | XAUUSD S3 | 16 | -0.057 | -0.38 | 0.75 | PAPER |
 | XAUUSD S4 | 17 | 0.233 | 1.21 | 0.765 | PROMISING |
@@ -119,7 +119,7 @@ Updated 2026-12-02 23:31 UTC
 - 02 Dec 23:15 BNBUSD buy S3 @ 559.91 SL 556.62 → open
 - 02 Dec 23:15 ETHUSD buy S3 @ 1650.0 SL 1636.09 → closed SL -1.07R. Stopped out after 7 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 128 closed, avg -0.20R, 59% won.
 - 02 Dec 21:45 LINKUSD sell S2 @ 8.91 SL 8.9856 → closed TP3 +1.18R. TP3 after 97 min (best 1.8R, worst -0.5R). Lesson so far: breakout with the trend: 138 closed, avg +0.13R, 78% won.
-- 02 Dec 15:45 XAUUSD buy S1 @ 3653.7 SL 3636.0 → open
+- 02 Dec 15:45 XAUUSD buy S1 @ 3653.7 SL 3636.0 → closed TP2+BE +0.43R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 231 closed, avg +0.13R, 73% won.
 - 02 Dec 15:15 US30 buy S7 @ 51414.89 SL 51309.39 → closed SL -1.04R. Stopped out after 3 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 78 closed, avg +0.24R, 83% won.
 - 02 Dec 14:00 DOGEUSD buy S5 @ 0.05939 SL 0.058901 → closed SL -1.07R. Stopped out after 11 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 91 closed, avg -0.13R, 58% won.
 - 02 Dec 14:00 XAUUSD buy S5 @ 3665.8 SL 3648.09 → closed SL -1.01R. Stopped out after 86 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 51 closed, avg -0.12R, 67% won.
