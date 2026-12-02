@@ -1976,3 +1976,8 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Nasdaq 100: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~27303.52
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.17R). Logged and scored anyway.
+
+## 2026-12-02 06:01:04 UTC
+⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~59894.2
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
