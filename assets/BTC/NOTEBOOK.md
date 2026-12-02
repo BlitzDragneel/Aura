@@ -15,12 +15,12 @@ Built automatically from the research findings, the approved rules and my own fo
 - | Plan (md5) | Horizon | Var. | Best / chosen | Luck (real vs null p95) | 2024 | 2025–26 | Verdict |
 - | E86 handoff rules 15m (856f2ace) | day | 5 | breakout / compression / comp+conf / retest / failed auction, one config each | all below random-entry p95 | −12…−17, t −3…−9 | −13…−17, t −7…−11 (n 800–3,200); gross ≈ 0 | FAIL |
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 402 readings scored; big moves followed 14% of them, 17% after a WATCH (86 WATCH readings).
+- My own record: 403 readings scored; big moves followed 14% of them, 17% after a WATCH (86 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 382 readings scored; big moves followed 14% of them, 14% after a WATCH (155 WATCH readings).
+- My own record: 383 readings scored; big moves followed 14% of them, 14% after a WATCH (155 WATCH readings).
 
 ## Holding (weeks-months)
 
@@ -35,7 +35,7 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 59350.9; volatility regime quiet (hourly ATR 0.724% of price, 21.4th percentile).
+- Price 59671.8; volatility regime quiet (hourly ATR 0.759% of price, 24.1th percentile).
 - Bitcoin trades 24/7.
 
 ## My calls so far
