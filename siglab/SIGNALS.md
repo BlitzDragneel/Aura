@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-02 01:32 UTC
+Updated 2026-12-02 01:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -97,7 +97,7 @@ Updated 2026-12-02 01:32 UTC
 | XAGUSD S7 | 8 | -0.311 | -0.98 | 0.5 | PAPER |
 | XAUUSD S1 | 16 | 0.194 | 0.85 | 0.688 | PROMISING |
 | XAUUSD S2 | 17 | -0.272 | -1.44 | 0.529 | PAPER |
-| XAUUSD S3 | 15 | -0.067 | -0.43 | 0.733 | PAPER |
+| XAUUSD S3 | 16 | -0.057 | -0.38 | 0.75 | PAPER |
 | XAUUSD S4 | 16 | 0.198 | 0.98 | 0.75 | PROMISING |
 | XAUUSD S5 | 11 | -0.147 | -0.65 | 0.636 | PAPER |
 | XAUUSD S6 | 12 | -0.008 | -0.04 | 0.75 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-02 01:32 UTC
 - 02 Dec 01:00 DOGEUSD sell S4 @ 0.05871 SL 0.059232 → open
 - 02 Dec 01:00 BNBUSD sell S4 @ 566.63 SL 571.25 → open
 - 02 Dec 00:45 LTCUSD sell S4 @ 43.0 SL 43.416 → open
-- 02 Dec 00:45 XAUUSD buy S3 @ 3592.5 SL 3574.59 → open
+- 02 Dec 00:45 XAUUSD buy S3 @ 3592.5 SL 3574.59 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 122 closed, avg -0.23R, 57% won.
 - 02 Dec 00:45 XAUUSD sell S2 @ 3592.5 SL 3610.41 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 129 closed, avg +0.13R, 78% won.
 - 02 Dec 00:15 BNBUSD buy S1 @ 566.65 SL 562.15 → open
 - 02 Dec 00:15 ETHUSD sell S4 @ 1663.17 SL 1679.96 → open
