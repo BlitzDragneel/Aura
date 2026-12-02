@@ -2022,3 +2022,10 @@ Market now: trend up, volatility normal, London session
 
 ## 2026-12-02 09:01:07 UTC
 🔁 Learning: fib pullback with the trend is now back to normal.
+
+## 2026-12-02 11:01:03 UTC
+🌅 OMEGA morning read
+Bitcoin 59,623.50 | 1h trend flat | vol quiet | typical day range 3.04% | big 4h move chance 29% | day WAIT · swing WAIT · hold CONFIRMED
+Gold 3,637.20 | 1h trend flat | vol normal | typical day range 1.55% | big 4h move chance 21% | day WAIT · swing WAIT · hold WAIT
+Silver 43.93 | 1h trend flat | vol normal | typical day range 3.24% | big 4h move chance 22% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
