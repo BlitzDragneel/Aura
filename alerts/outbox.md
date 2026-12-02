@@ -1930,3 +1930,19 @@ session drive: 134 closed, avg -0.09R, 64% won
 daily bias: 164 closed, avg +0.01R, 72% won
 big move: 134 closed, avg +0.15R, 78% won
 Earning trust: ADAUSD S1 (PROMISING, 16 closed, +0.39R), AVAXUSD S1 (PROMISING, 16 closed, +0.06R), AVAXUSD S2 (PROMISING, 16 closed, +0.15R), AVAXUSD S3 (PROMISING, 16 closed, +0.04R), BNBUSD S1 (PROMISING, 16 closed, +0.04R), BNBUSD S2 (PROMISING, 16 closed, +0.02R), BTCUSD S1 (PROMISING, 16 closed, +0.09R), DOGEUSD S1 (PROMISING, 16 closed, +0.38R), DOGEUSD S3 (PROMISING, 16 closed, +0.06R), LINKUSD S1 (PROMISING, 16 closed, +0.09R), LINKUSD S2 (PROMISING, 16 closed, +0.14R), LTCUSD S1 (PROMISING, 17 closed, +0.01R), SOLUSD S1 (PROMISING, 16 closed, +0.17R), SOLUSD S2 (PROMISING, 16 closed, +0.09R), SOLUSD S4 (PROMISING, 16 closed, +0.12R), SUIUSD S1 (PROMISING, 16 closed, +0.13R), SUIUSD S2 (PROMISING, 16 closed, +0.12R), XAGUSD S3 (PROMISING, 16 closed, +0.22R), XAUUSD S1 (PROMISING, 16 closed, +0.19R), XAUUSD S4 (PROMISING, 16 closed, +0.20R), XRPUSD S1 (PROMISING, 16 closed, +0.36R), XRPUSD S2 (PROMISING, 16 closed, +0.02R)
+
+## 2026-12-02 00:01:04 UTC
+📣 Bitcoin hold: TRIGGERED long at 59,672.80. rule btc_gold_invvol (grade B) called long at 2026-12-01T23:00 UTC
+
+✅ Bitcoin CALL (btc_gold_invvol, grade B, paper): LONG entry 59672.8 stop None target None
+
+✅ Bitcoin CALL (btc_gold_invvol, grade B, paper): LONG entry 3594.09 stop None target None
+
+## 2026-12-02 00:01:09 UTC
+⚡ Silver: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~43.0
+Market now: trend down, volatility low, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~43.0
+Market now: trend down, volatility low, late session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).

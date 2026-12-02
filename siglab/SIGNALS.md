@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-01 23:45 UTC
+Updated 2026-12-02 00:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-01 23:45 UTC
 
 ## Latest signals
 
+- 02 Dec 00:00 XAGUSD buy S3 @ 43.0 SL 42.649 → open
+- 02 Dec 00:00 XAGUSD sell S2 @ 43.0 SL 43.351 → open
 - 01 Dec 22:45 XRPUSD buy S3 @ 0.9431 SL 0.9351 → open
 - 01 Dec 21:00 BNBUSD buy S7 @ 571.95 SL 567.85 → closed SL -1.08R. Stopped out after 5 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 76 closed, avg +0.27R, 86% won.
 - 01 Dec 16:00 XAUUSD sell S7 @ 3612.4 SL 3634.75 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 75 closed, avg +0.28R, 85% won.
@@ -170,5 +172,3 @@ Updated 2026-12-01 23:45 UTC
 - 01 Dec 02:30 BTCUSD sell S3 @ 60366.1 SL 60981.57 → closed SL -1.02R. Stopped out after 385 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade with the trend: 73 closed, avg +0.05R, 70% won.
 - 01 Dec 02:30 BTCUSD buy S2 @ 60366.1 SL 59750.63 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 84 closed, avg -0.32R, 51% won.
 - 01 Dec 02:15 ADAUSD buy S2 @ 0.1493 SL 0.147464 → closed TP3 +0.59R. TP3 after 5 min (best 1.3R, worst -0.0R). Lesson so far: breakout with the trend: 121 closed, avg +0.13R, 76% won.
-- 01 Dec 01:30 LTCUSD sell S1 @ 43.58 SL 44.091 → closed SL -1.05R. Stopped out after 50 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 206 closed, avg +0.16R, 74% won.
-- 01 Dec 01:30 LINKUSD sell S1 @ 9.142 SL 9.2414 → closed SL -1.05R. Stopped out after 45 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 206 closed, avg +0.16R, 74% won.
