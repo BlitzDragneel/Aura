@@ -3,28 +3,28 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-02T02:45:54.018760+00:00",
+ "asof": "2026-12-02T03:00:51.641111+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.72,
-  "bar": "2026-12-02T02:30:00+00:00",
+  "price": 42.54,
+  "bar": "2026-12-02T02:45:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 42.72,
-    "ma20": 42.9685,
-    "ma50": 43.1998,
+    "close": 42.54,
+    "ma20": 42.932,
+    "ma50": 43.1774,
     "slope_atr": -0.68,
-    "bar": "2026-12-02T02:30:00+00:00"
+    "bar": "2026-12-02T02:45:00+00:00"
    },
    "1h": {
     "state": "down",
-    "close": 42.68,
-    "ma20": 43.5865,
-    "ma50": 43.62219999999999,
-    "slope_atr": -0.26,
-    "bar": "2026-12-02T01:00:00+00:00"
+    "close": 42.54,
+    "ma20": 43.5185,
+    "ma50": 43.5802,
+    "slope_atr": -0.51,
+    "bar": "2026-12-02T02:00:00+00:00"
    },
    "4h": {
     "state": "flat",
@@ -44,9 +44,9 @@
    }
   },
   "volatility": {
-   "atr1h_pct": 0.845,
-   "atr1h_pctile": 48.4,
-   "atr1h": 0.3607142857142845,
+   "atr1h_pct": 0.875,
+   "atr1h_pctile": 53.3,
+   "atr1h": 0.37214285714285616,
    "rv20d_ann_pct": 59.1,
    "rv20d_pctile": 69.8,
    "day_range_pct_median": 3.24,
@@ -55,7 +55,7 @@
   },
   "session": {
    "name": "Asia",
-   "utc_hour": 2,
+   "utc_hour": 3,
    "weekday": "Wednesday",
    "weekend": false,
    "cme_break": false,
@@ -64,47 +64,47 @@
   "ranges": {
    "24h": {
     "high": 44.58,
-    "low": 42.55,
-    "to_high_pct": 4.45,
-    "to_low_pct": 0.31,
-    "to_high_atr": 5.3,
-    "to_low_atr": 0.4,
-    "position": 0.06
+    "low": 42.33,
+    "to_high_pct": 4.8,
+    "to_low_pct": 0.5,
+    "to_high_atr": 5.5,
+    "to_low_atr": 0.6,
+    "position": 0.09
    },
    "7d": {
     "high": 45.09,
     "low": 38.28,
-    "to_high_pct": 5.65,
-    "to_low_pct": 11.49,
-    "to_high_atr": 6.7,
-    "to_low_atr": 12.2,
-    "position": 0.65
+    "to_high_pct": 5.99,
+    "to_low_pct": 11.13,
+    "to_high_atr": 6.9,
+    "to_low_atr": 11.4,
+    "position": 0.63
    },
    "30d": {
     "high": 53.82,
     "low": 38.28,
-    "to_high_pct": 26.1,
-    "to_low_pct": 11.49,
-    "to_high_atr": 30.9,
-    "to_low_atr": 12.2,
-    "position": 0.28
+    "to_high_pct": 26.52,
+    "to_low_pct": 11.13,
+    "to_high_atr": 30.3,
+    "to_low_atr": 11.4,
+    "position": 0.27
    }
   },
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.05,
   "spot": {
-   "price": 42.631,
-   "bid": 42.6087,
-   "ask": 42.6533,
-   "spread": 0.0446,
+   "price": 42.4645,
+   "bid": 42.4427,
+   "ask": 42.4863,
+   "spread": 0.0436,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.209
+   "perp_premium_pct": 0.178
   },
   "funding": {
-   "rate": 8.89233429103e-05,
+   "rate": 8.54134701343e-05,
    "next_time": 1796198400000,
    "source": "okx-swap"
   },
@@ -112,11 +112,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.336,
+    "p_big_move": 0.34,
     "flag": false,
     "detail": {
-     "p_up_move": 0.217,
-     "p_down_move": 0.119
+     "p_up_move": 0.237,
+     "p_down_move": 0.103
     },
     "trained_to": "2025-12-31",
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.58/0.61 (up/down); UNTESTED as a trading signal",
@@ -125,11 +125,11 @@
    "swing": {
     "horizon": "24 h",
     "skill_ok": false,
-    "p_big_move": 0.231,
+    "p_big_move": 0.301,
     "flag": false,
     "detail": {
-     "p_up_move": 0.117,
-     "p_down_move": 0.115
+     "p_up_move": 0.178,
+     "p_down_move": 0.123
     },
     "trained_to": "2025-12-31",
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.54/0.49 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
@@ -176,34 +176,34 @@
  "recent_calls": [],
  "forward": {
   "day": {
-   "scored": 389,
-   "big_move_rate": 0.144,
+   "scored": 390,
+   "big_move_rate": 0.146,
    "watch_readings": 130,
    "big_move_rate_when_watch": 0.131,
-   "big_move_rate_otherwise": 0.151,
-   "scout_brier": 0.1373,
+   "big_move_rate_otherwise": 0.154,
+   "scout_brier": 0.1388,
    "enough": true,
-   "text": "389 readings scored; big moves followed 14% of them, 13% after a WATCH (130 WATCH readings)"
+   "text": "390 readings scored; big moves followed 15% of them, 13% after a WATCH (130 WATCH readings)"
   },
   "swing": {
-   "scored": 369,
-   "big_move_rate": 0.377,
+   "scored": 370,
+   "big_move_rate": 0.376,
    "watch_readings": 91,
    "big_move_rate_when_watch": 0.198,
-   "big_move_rate_otherwise": 0.435,
-   "scout_brier": 0.2917,
+   "big_move_rate_otherwise": 0.434,
+   "scout_brier": 0.2911,
    "enough": true,
-   "text": "369 readings scored; big moves followed 38% of them, 20% after a WATCH (91 WATCH readings)"
+   "text": "370 readings scored; big moves followed 38% of them, 20% after a WATCH (91 WATCH readings)"
   },
   "hold": {
-   "scored": 218,
-   "big_move_rate": 0.431,
+   "scored": 219,
+   "big_move_rate": 0.429,
    "watch_readings": 0,
    "big_move_rate_when_watch": null,
-   "big_move_rate_otherwise": 0.431,
+   "big_move_rate_otherwise": 0.429,
    "scout_brier": null,
    "enough": false,
-   "text": "218 readings scored; big moves followed 43% of them - too few to judge yet"
+   "text": "219 readings scored; big moves followed 43% of them - too few to judge yet"
   },
   "calls": {
    "closed": 0,
@@ -227,21 +227,21 @@
     "BLS calendars returned 403, so CPI/NFP were skipped. FOMC dates are from federalreserve.gov.",
     "| Plan | md5 | Var. | Discovery best | Luck (95th pct) | Validation | Final | Verdict |",
     "No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.",
-    "My own record: 389 readings scored; big moves followed 14% of them, 13% after a WATCH (130 WATCH readings)."
+    "My own record: 390 readings scored; big moves followed 15% of them, 13% after a WATCH (130 WATCH readings)."
    ]
   },
   {
    "title": "Swing trades (1-20 days)",
    "lines": [
     "No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.",
-    "My own record: 369 readings scored; big moves followed 38% of them, 20% after a WATCH (91 WATCH readings)."
+    "My own record: 370 readings scored; big moves followed 38% of them, 20% after a WATCH (91 WATCH readings)."
    ]
   },
   {
    "title": "Holding (weeks-months)",
    "lines": [
     "No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.",
-    "My own record: 218 readings scored; big moves followed 43% of them - too few to judge yet."
+    "My own record: 219 readings scored; big moves followed 43% of them - too few to judge yet."
    ]
   },
   {
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.72; volatility regime normal (hourly ATR 0.845% of price, 48.4th percentile).",
-    "Spot XAGUSD 42.63; the perpetual trades +0.21% from spot."
+    "Price 42.54; volatility regime normal (hourly ATR 0.875% of price, 53.3th percentile).",
+    "Spot XAGUSD 42.46; the perpetual trades +0.18% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 1598,
+ "runs": 1599,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
