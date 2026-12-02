@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-02T17:15:54.838163+00:00",
+ "asof": "2026-12-02T17:30:51.055451+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 44.22,
-  "bar": "2026-12-02T17:00:00+00:00",
+  "price": 44.33,
+  "bar": "2026-12-02T17:15:00+00:00",
   "trend": {
    "15m": {
-    "state": "flat",
-    "close": 44.22,
-    "ma20": 44.2835,
-    "ma50": 43.888999999999996,
+    "state": "up",
+    "close": 44.33,
+    "ma20": 44.302499999999995,
+    "ma50": 43.913000000000004,
     "slope_atr": 0.31,
-    "bar": "2026-12-02T17:00:00+00:00"
+    "bar": "2026-12-02T17:15:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.05,
   "spot": {
-   "price": 44.168000000000006,
-   "bid": 44.1467,
-   "ask": 44.1893,
-   "spread": 0.0426,
+   "price": 44.2745,
+   "bid": 44.2547,
+   "ask": 44.2943,
+   "spread": 0.0396,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.118
+   "perp_premium_pct": 0.125
   },
   "funding": {
-   "rate": 2.53595982932e-05,
+   "rate": 1.7552074544e-05,
    "next_time": 1796256000000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 44.22; volatility regime active (hourly ATR 1.138% of price, 83.7th percentile).",
-    "Spot XAGUSD 44.17; the perpetual trades +0.12% from spot."
+    "Price 44.33; volatility regime active (hourly ATR 1.138% of price, 83.7th percentile).",
+    "Spot XAGUSD 44.27; the perpetual trades +0.12% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 1656,
+ "runs": 1657,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
