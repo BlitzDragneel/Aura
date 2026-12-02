@@ -1986,3 +1986,12 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Dow 30: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~50904.01
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.34R). Logged and scored anyway.
+
+## 2026-12-02 07:16:03 UTC
+⚡ Dow 30: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~50962.15
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+⚡ Dow 30: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~50962.15
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.17R). Logged and scored anyway.
