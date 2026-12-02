@@ -1966,3 +1966,8 @@ Market now: trend down, volatility normal, Asia session
 
 ## 2026-12-02 01:15:56 UTC
 🔁 Learning: fib pullback with the trend is now back to normal.
+
+## 2026-12-02 02:46:01 UTC
+⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~59989.1
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
