@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-02 04:30 UTC
+Updated 2026-12-02 04:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Updated 2026-12-02 04:30 UTC
 | SOLUSD S1 | 17 | 0.098 | 0.49 | 0.706 | PROMISING |
 | SOLUSD S2 | 16 | 0.089 | 0.47 | 0.75 | PROMISING |
 | SOLUSD S3 | 12 | -0.312 | -1.63 | 0.583 | PAPER |
-| SOLUSD S4 | 16 | 0.123 | 0.76 | 0.812 | PROMISING |
+| SOLUSD S4 | 17 | 0.053 | 0.31 | 0.765 | PROMISING |
 | SOLUSD S5 | 11 | -0.15 | -0.63 | 0.636 | PAPER |
 | SOLUSD S6 | 12 | -0.291 | -1.19 | 0.5 | PAPER |
 | SOLUSD S7 | 11 | -0.031 | -0.15 | 0.727 | PAPER |
@@ -112,6 +112,10 @@ Updated 2026-12-02 04:30 UTC
 
 ## Latest signals
 
+- 02 Dec 04:45 SUIUSD buy S2 @ 0.6725 SL 0.664964 → open
+- 02 Dec 04:45 AVAXUSD buy S2 @ 6.512 SL 6.4457 → open
+- 02 Dec 04:45 ADAUSD buy S2 @ 0.149 SL 0.147271 → open
+- 02 Dec 04:45 BNBUSD buy S2 @ 568.99 SL 564.07 → open
 - 02 Dec 04:15 ADAUSD buy S1 @ 0.1479 SL 0.146171 → open
 - 02 Dec 04:00 SUIUSD sell S4 @ 0.6662 SL 0.673736 → open
 - 02 Dec 03:00 LINKUSD sell S1 @ 8.925 SL 9.0159 → open
@@ -127,7 +131,7 @@ Updated 2026-12-02 04:30 UTC
 - 02 Dec 02:45 BTCUSD buy S1 @ 59989.1 SL 59489.61 → open
 - 02 Dec 02:30 LINKUSD sell S4 @ 8.902 SL 8.9927 → open
 - 02 Dec 02:30 DOGEUSD buy S1 @ 0.0587 SL 0.058168 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 217 closed, avg +0.14R, 73% won.
-- 02 Dec 01:15 SOLUSD sell S4 @ 72.26 SL 72.925 → open
+- 02 Dec 01:15 SOLUSD sell S4 @ 72.26 SL 72.925 → closed SL -1.07R. Stopped out after 209 min. The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 117 closed, avg -0.20R, 61% won.
 - 02 Dec 01:00 DOGEUSD sell S4 @ 0.05871 SL 0.059232 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 112 closed, avg -0.22R, 59% won.
 - 02 Dec 01:00 BNBUSD sell S4 @ 566.63 SL 571.25 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 113 closed, avg -0.22R, 59% won.
 - 02 Dec 00:45 LTCUSD sell S4 @ 43.0 SL 43.416 → open
@@ -168,7 +172,3 @@ Updated 2026-12-02 04:30 UTC
 - 01 Dec 07:00 ADAUSD buy S1 @ 0.1505 SL 0.148693 → closed TP2+BE +0.30R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 212 closed, avg +0.14R, 74% won.
 - 01 Dec 07:00 DOGEUSD buy S6 @ 0.05922 SL 0.058519 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 113 closed, avg +0.11R, 80% won.
 - 01 Dec 07:00 XRPUSD buy S6 @ 0.9513 SL 0.943043 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 109 closed, avg +0.11R, 80% won.
-- 01 Dec 07:00 BNBUSD buy S6 @ 561.81 SL 557.84 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 109 closed, avg +0.11R, 80% won.
-- 01 Dec 07:00 BNBUSD buy S1 @ 561.81 SL 557.84 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 209 closed, avg +0.14R, 73% won.
-- 01 Dec 07:00 SOLUSD buy S6 @ 73.07 SL 72.327 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 106 closed, avg +0.11R, 79% won.
-- 01 Dec 07:00 ETHUSD buy S6 @ 1697.29 SL 1680.0 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 103 closed, avg +0.11R, 79% won.
