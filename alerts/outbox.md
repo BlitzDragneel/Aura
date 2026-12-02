@@ -1963,3 +1963,6 @@ Market now: trend down, volatility normal, Asia session
 
 ## 2026-12-02 01:00:57 UTC
 📣 Bitcoin hold: CONFIRMED long at 59,834.10. rule btc_gold_invvol (grade B) called long at 2026-12-01T23:00 UTC
+
+## 2026-12-02 01:15:56 UTC
+🔁 Learning: fib pullback with the trend is now back to normal.
