@@ -2069,3 +2069,14 @@ Market now: trend up, volatility high, New York session
 ⚡ Gold: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~3653.7
 Market now: trend up, volatility high, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+## 2026-12-02 21:01:09 UTC
+📊 Signal Lab, end of day: 1364 paper signals closed so far, avg -0.03R, 1 open.
+trend pullback: 231 closed, avg +0.13R, 73% won
+breakout: 229 closed, avg -0.06R, 66% won
+stretch fade: 205 closed, avg -0.11R, 63% won
+fib pullback: 238 closed, avg -0.14R, 61% won
+session drive: 144 closed, avg -0.14R, 60% won
+daily bias: 179 closed, avg +0.05R, 73% won
+big move: 138 closed, avg +0.12R, 75% won
+Earning trust: ADAUSD S1 (PROMISING, 17 closed, +0.38R), AVAXUSD S2 (PROMISING, 17 closed, +0.15R), AVAXUSD S3 (PROMISING, 16 closed, +0.04R), BNBUSD S1 (PROMISING, 17 closed, +0.04R), BNBUSD S2 (PROMISING, 17 closed, +0.05R), BTCUSD S1 (PROMISING, 17 closed, +0.09R), BTCUSD S4 (PROMISING, 18 closed, +0.02R), DOGEUSD S1 (PROMISING, 17 closed, +0.36R), DOGEUSD S2 (PROMISING, 17 closed, +0.02R), DOGEUSD S3 (PROMISING, 17 closed, +0.07R), LINKUSD S1 (PROMISING, 17 closed, +0.02R), LINKUSD S2 (PROMISING, 16 closed, +0.14R), LTCUSD S1 (PROMISING, 18 closed, +0.08R), SOLUSD S1 (PROMISING, 17 closed, +0.10R), SOLUSD S2 (PROMISING, 17 closed, +0.02R), SOLUSD S4 (PROMISING, 17 closed, +0.05R), SUIUSD S1 (PROMISING, 17 closed, +0.06R), SUIUSD S2 (PROMISING, 17 closed, +0.14R), XAGUSD S1 (PROMISING, 17 closed, +0.05R), XAGUSD S3 (PROMISING, 17 closed, +0.21R), XAUUSD S1 (PROMISING, 16 closed, +0.19R), XAUUSD S4 (PROMISING, 17 closed, +0.23R), XRPUSD S1 (PROMISING, 17 closed, +0.37R)
