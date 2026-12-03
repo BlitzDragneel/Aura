@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-03T14:15:47.988927+00:00",
+ "asof": "2026-12-03T14:30:55.160670+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 53129.2,
-  "bar": "2026-12-03T14:00:00+00:00",
+  "price": 52847.6,
+  "bar": "2026-12-03T14:15:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 53129.2,
-    "ma20": 52739.840000000004,
-    "ma50": 55778.49800000001,
-    "slope_atr": -1.13,
-    "bar": "2026-12-03T14:00:00+00:00"
+    "close": 52847.6,
+    "ma20": 52614.3,
+    "ma50": 55645.378,
+    "slope_atr": -1.03,
+    "bar": "2026-12-03T14:15:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.29,
   "funding": {
-   "rate": 1.49323931337e-05,
+   "rate": 1.22460108253e-05,
    "next_time": 1796313600000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.402,
-    "flag": true,
+    "p_big_move": 0.395,
+    "flag": false,
     "detail": {
-     "p_up_move": 0.138,
-     "p_down_move": 0.263
+     "p_up_move": 0.164,
+     "p_down_move": 0.23
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -131,7 +131,6 @@
    "since": "2026-12-03T09:45:43.602283+00:00",
    "previous": "WATCH",
    "reasons": [
-    "scout: 40% chance of a big move in 4 h (top of its range; direction unknown)",
     "hourly volatility is high (100th percentile of the last 3 weeks)",
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
@@ -355,7 +354,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 53129.2; volatility regime extreme (hourly ATR 2.288% of price, 99.8th percentile).",
+    "Price 52847.6; volatility regime extreme (hourly ATR 2.288% of price, 99.8th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -366,6 +365,6 @@
    ]
   }
  ],
- "runs": 1742,
+ "runs": 1743,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
