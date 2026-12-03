@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 09:45 UTC
+Updated 2026-12-03 10:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -92,7 +92,7 @@ Updated 2026-12-03 09:45 UTC
 | XAGUSD S2 | 18 | -0.29 | -1.58 | 0.556 | PAPER |
 | XAGUSD S3 | 18 | 0.206 | 1.27 | 0.833 | PROMISING |
 | XAGUSD S4 | 19 | -0.427 | -2.73 | 0.421 | PAPER |
-| XAGUSD S5 | 9 | -0.228 | -0.83 | 0.556 | PAPER |
+| XAGUSD S5 | 10 | -0.169 | -0.67 | 0.6 | PAPER |
 | XAGUSD S6 | 14 | -0.219 | -1.46 | 0.714 | PAPER |
 | XAGUSD S7 | 10 | -0.346 | -1.3 | 0.5 | PAPER |
 | XAUUSD S1 | 18 | 0.256 | 1.23 | 0.722 | PROMISING |
@@ -125,7 +125,7 @@ Updated 2026-12-03 09:45 UTC
 - 03 Dec 07:30 US30 sell S5 @ 50987.77 SL 51089.75 → open
 - 03 Dec 07:30 NAS100 sell S5 @ 27423.82 SL 27548.46 → open
 - 03 Dec 07:30 BTCUSD sell S5 @ 56283.2 SL 56899.46 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 92 closed, avg -0.14R, 58% won.
-- 03 Dec 07:30 XAGUSD sell S5 @ 45.82 SL 46.274 → open
+- 03 Dec 07:30 XAGUSD sell S5 @ 45.82 SL 46.274 → closed TP2+BE +0.37R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 53 closed, avg -0.12R, 66% won.
 - 03 Dec 07:30 XAUUSD sell S5 @ 3673.4 SL 3689.94 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 52 closed, avg -0.14R, 65% won.
 - 03 Dec 07:00 SUIUSD sell S6 @ 0.6348 SL 0.644043 → closed TP2+BE +0.40R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 133 closed, avg +0.14R, 80% won.
 - 03 Dec 07:00 LTCUSD sell S6 @ 40.34 SL 40.748 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 131 closed, avg +0.15R, 81% won.

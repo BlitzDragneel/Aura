@@ -2208,3 +2208,10 @@ Market now: trend up, volatility low, London session
 
 ## 2026-12-03 09:45:53 UTC
 🔁 Learning: session drive against the trend is now back to normal.
+
+## 2026-12-03 10:00:59 UTC
+👀 Bitcoin swing: WATCH at 52,994.90. Big move likely, direction unknown. scout: 60% chance of a big move in 24 h (top of its range; direction unknown)
+
+👀 Gold day: WATCH at 3,705.50. Big move likely, direction unknown. scout: 43% chance of a big move in 4 h (top of its range; direction unknown)
+
+👀 Silver day: WATCH at 45.99. Big move likely, direction unknown. scout: 48% chance of a big move in 4 h (top of its range; direction unknown)
