@@ -54967,7 +54967,7 @@
     3683.88
    ],
    "R": 15.35,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -54976,7 +54976,15 @@
    "day": "2026-12-03",
    "grade_at_issue": "PROMISING",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 3658.3,
+   "outcome": "TP3",
+   "R_ladder": 1.077,
+   "R_tp1": 0.533,
+   "pips": 166.3,
+   "closed_ms": 1796266380000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 68 min (best 1.8R, worst -0.5R). Lesson so far: trend pullback with the trend: 233 closed, avg +0.13R, 73% won."
   },
   {
    "id": "BTCUSD-S2-1796262300000",
@@ -55353,6 +55361,70 @@
     556.04
    ],
    "R": 3.419,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-03",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "BTCUSD-S1-1796266800000",
+   "symbol": "BTCUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796266800000,
+   "ref_price": 59292.2,
+   "stop": 59738.3,
+   "targets": [
+    59009.82,
+    58773.39,
+    58443.72
+   ],
+   "R": 446.1,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-03",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "SUIUSD-S1-1796266800000",
+   "symbol": "SUIUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796266800000,
+   "ref_price": 0.663,
+   "stop": 0.67065,
+   "targets": [
+    0.658701,
+    0.655801,
+    0.651204
+   ],
+   "R": 0.00765,
    "status": "open",
    "target_odds": [
     60,
@@ -56096,11 +56168,11 @@
     "grade": "PAPER"
    },
    "XAUUSD S1": {
-    "n": 17,
-    "avg_R": 0.208,
-    "t": 0.97,
-    "win": 0.706,
-    "total_R": 3.54,
+    "n": 18,
+    "avg_R": 0.256,
+    "t": 1.23,
+    "win": 0.722,
+    "total_R": 4.62,
     "grade": "PROMISING"
    },
    "XAUUSD S2": {
@@ -56210,11 +56282,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 233,
-    "avg_R": 0.133,
-    "t": 2.51,
-    "win": 0.73,
-    "total_R": 31.11
+    "n": 234,
+    "avg_R": 0.138,
+    "t": 2.59,
+    "win": 0.731,
+    "total_R": 32.18
    },
    "S2": {
     "n": 233,
@@ -56260,21 +56332,21 @@
    }
   },
   "all": {
-   "n": 1384,
-   "avg_R": -0.029,
-   "t": -1.35,
+   "n": 1385,
+   "avg_R": -0.028,
+   "t": -1.31,
    "win": 0.669,
-   "total_R": -39.78
+   "total_R": -38.7
   },
-  "open": 28
+  "open": 29
  },
  "record_by_context": {
   "S1 | Asia": {
-   "n": 189,
-   "avg_R": 0.142,
-   "t": 2.34,
-   "win": 0.72,
-   "total_R": 26.8
+   "n": 190,
+   "avg_R": 0.147,
+   "t": 2.43,
+   "win": 0.721,
+   "total_R": 27.88
   },
   "S1 | London": {
    "n": 24,
@@ -56291,11 +56363,11 @@
    "total_R": -2.43
   },
   "S1 | compressed": {
-   "n": 131,
-   "avg_R": 0.135,
-   "t": 2.03,
-   "win": 0.763,
-   "total_R": 17.73
+   "n": 132,
+   "avg_R": 0.143,
+   "t": 2.14,
+   "win": 0.765,
+   "total_R": 18.81
   },
   "S1 | expanding": {
    "n": 6,
@@ -56333,18 +56405,18 @@
    "total_R": 11.97
   },
   "S1 | vol normal": {
-   "n": 153,
-   "avg_R": 0.147,
-   "t": 2.26,
-   "win": 0.739,
-   "total_R": 22.55
+   "n": 154,
+   "avg_R": 0.153,
+   "t": 2.35,
+   "win": 0.74,
+   "total_R": 23.63
   },
   "S1 | with trend": {
-   "n": 233,
-   "avg_R": 0.133,
-   "t": 2.51,
-   "win": 0.73,
-   "total_R": 31.11
+   "n": 234,
+   "avg_R": 0.138,
+   "t": 2.59,
+   "win": 0.731,
+   "total_R": 32.18
   },
   "S2 | Asia": {
    "n": 167,

@@ -2137,3 +2137,8 @@ Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
 
 🔁 Learning: fib pullback with the trend is now MUTED (no trade plans) after 118 live signals (51 separate moments) averaging -0.17R.
+
+## 2026-12-03 03:01:06 UTC
+⚡ Bitcoin: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~59292.2
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
