@@ -53829,14 +53829,22 @@
     566.84
    ],
    "R": 3.289,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-02",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 559.91,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.118,
+   "R_tp1": 0.557,
+   "pips": 6.9,
+   "closed_ms": 1796260500000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 79 closed, avg +0.04R, 71% won."
   },
   {
    "id": "ADAUSD-S3-1796254200000",
@@ -54759,6 +54767,103 @@
    ],
    "day": "2026-12-03",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XAGUSD-S1-1796261400000",
+   "symbol": "XAGUSD",
+   "setup": "S1",
+   "side": "buy",
+   "why": "uptrend, price closed back above its short average after a dip",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796261400000,
+   "ref_price": 44.66,
+   "stop": 44.264,
+   "targets": [
+    44.864,
+    45.09,
+    45.31
+   ],
+   "R": 0.3957,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-03",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "NAS100-S1-1796261400000",
+   "symbol": "NAS100",
+   "setup": "S1",
+   "side": "buy",
+   "why": "uptrend, price closed back above its short average after a dip",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "expanding",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796261400000,
+   "ref_price": 27326.82,
+   "stop": 27190.48,
+   "targets": [
+    27396.08,
+    27465.48,
+    27532.42
+   ],
+   "R": 136.339,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-03",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "LTCUSD-S4-1796261400000",
+   "symbol": "LTCUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796261400000,
+   "ref_price": 41.68,
+   "stop": 42.021,
+   "targets": [
+    41.42,
+    41.23,
+    40.94
+   ],
+   "R": 0.3414,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-03",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -54894,11 +54999,11 @@
     "grade": "PROMISING"
    },
    "BNBUSD S3": {
-    "n": 14,
-    "avg_R": -0.259,
-    "t": -1.07,
-    "win": 0.429,
-    "total_R": -3.62,
+    "n": 15,
+    "avg_R": -0.233,
+    "t": -1.03,
+    "win": 0.467,
+    "total_R": -3.5,
     "grade": "PAPER"
    },
    "BNBUSD S4": {
@@ -55622,11 +55727,11 @@
     "total_R": -14.08
    },
    "S3": {
-    "n": 208,
-    "avg_R": -0.109,
-    "t": -2.03,
-    "win": 0.63,
-    "total_R": -22.6
+    "n": 209,
+    "avg_R": -0.108,
+    "t": -2.01,
+    "win": 0.632,
+    "total_R": -22.48
    },
    "S4": {
     "n": 239,
@@ -55658,13 +55763,13 @@
    }
   },
   "all": {
-   "n": 1372,
+   "n": 1373,
    "avg_R": -0.027,
    "t": -1.25,
-   "win": 0.671,
-   "total_R": -36.64
+   "win": 0.672,
+   "total_R": -36.52
   },
-  "open": 24
+  "open": 26
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -55871,18 +55976,18 @@
    "total_R": 3.36
   },
   "S3 | late": {
-   "n": 28,
-   "avg_R": 0.065,
-   "t": 0.47,
-   "win": 0.75,
-   "total_R": 1.82
+   "n": 29,
+   "avg_R": 0.067,
+   "t": 0.5,
+   "win": 0.759,
+   "total_R": 1.94
   },
   "S3 | normal": {
-   "n": 104,
-   "avg_R": -0.107,
-   "t": -1.4,
-   "win": 0.635,
-   "total_R": -11.08
+   "n": 105,
+   "avg_R": -0.104,
+   "t": -1.38,
+   "win": 0.638,
+   "total_R": -10.96
   },
   "S3 | vol high": {
    "n": 52,
@@ -55899,18 +56004,18 @@
    "total_R": -1.79
   },
   "S3 | vol normal": {
-   "n": 123,
-   "avg_R": -0.128,
-   "t": -1.77,
-   "win": 0.602,
-   "total_R": -15.72
+   "n": 124,
+   "avg_R": -0.126,
+   "t": -1.76,
+   "win": 0.605,
+   "total_R": -15.6
   },
   "S3 | with trend": {
-   "n": 79,
+   "n": 80,
    "avg_R": 0.044,
-   "t": 0.48,
-   "win": 0.709,
-   "total_R": 3.44
+   "t": 0.5,
+   "win": 0.713,
+   "total_R": 3.56
   },
   "S4 | Asia": {
    "n": 193,
