@@ -2162,3 +2162,11 @@ Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
 
 🔁 Learning: fib pullback with the trend is now back to normal.
+
+## 2026-12-03 06:15:50 UTC
+🧪 Silver watch-list paper trade closed (stop): -1.13% after costs
+
+## 2026-12-03 06:15:53 UTC
+⚡ Dow 30: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~51063.79
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.40R). Logged and scored anyway.
