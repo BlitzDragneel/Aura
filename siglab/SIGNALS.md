@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 04:15 UTC
+Updated 2026-12-03 04:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Updated 2026-12-03 04:15 UTC
 | BNBUSD S6 | 13 | 0.182 | 0.81 | 0.769 | PAPER |
 | BNBUSD S7 | 12 | -0.06 | -0.24 | 0.667 | PAPER |
 | BTCUSD S1 | 17 | 0.094 | 0.48 | 0.706 | PROMISING |
-| BTCUSD S2 | 17 | -0.07 | -0.37 | 0.647 | PAPER |
+| BTCUSD S2 | 18 | -0.123 | -0.67 | 0.611 | PAPER |
 | BTCUSD S3 | 14 | -0.225 | -1.13 | 0.571 | PAPER |
 | BTCUSD S4 | 19 | -0.039 | -0.23 | 0.684 | PAPER |
 | BTCUSD S5 | 9 | -0.076 | -0.3 | 0.667 | PAPER |
@@ -55,7 +55,7 @@ Updated 2026-12-03 04:15 UTC
 | LINKUSD S7 | 12 | 0.123 | 0.52 | 0.75 | PAPER |
 | LTCUSD S1 | 18 | 0.083 | 0.37 | 0.667 | PROMISING |
 | LTCUSD S2 | 18 | -0.374 | -2.14 | 0.5 | PAPER |
-| LTCUSD S3 | 17 | -0.338 | -1.79 | 0.529 | PAPER |
+| LTCUSD S3 | 18 | -0.293 | -1.6 | 0.556 | PAPER |
 | LTCUSD S4 | 18 | -0.186 | -0.9 | 0.556 | PAPER |
 | LTCUSD S5 | 12 | -0.226 | -1.0 | 0.583 | PAPER |
 | LTCUSD S6 | 13 | 0.045 | 0.2 | 0.692 | PAPER |
@@ -112,6 +112,7 @@ Updated 2026-12-03 04:15 UTC
 
 ## Latest signals
 
+- 03 Dec 04:30 US30 buy S1 @ 51121.79 SL 50983.0 → open
 - 03 Dec 04:00 US30 buy S4 @ 51083.77 SL 50944.41 → open
 - 03 Dec 03:00 SUIUSD sell S1 @ 0.663 SL 0.67065 → open
 - 03 Dec 03:00 BTCUSD sell S1 @ 59292.2 SL 59738.3 → open
@@ -126,7 +127,7 @@ Updated 2026-12-03 04:15 UTC
 - 03 Dec 02:00 ADAUSD sell S1 @ 0.1442 SL 0.145786 → closed SL -1.05R. Stopped out after 125 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 236 closed, avg +0.14R, 73% won.
 - 03 Dec 02:00 XAGUSD buy S7 @ 45.46 SL 44.979 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 79 closed, avg +0.22R, 82% won.
 - 03 Dec 01:45 ADAUSD sell S4 @ 0.1445 SL 0.14605 → open
-- 03 Dec 01:45 BTCUSD buy S2 @ 59528.6 SL 59094.27 → open
+- 03 Dec 01:45 BTCUSD buy S2 @ 59528.6 SL 59094.27 → closed SL -1.02R. Stopped out after 155 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 93 closed, avg -0.36R, 48% won.
 - 03 Dec 01:45 XAUUSD buy S1 @ 3658.2 SL 3642.85 → closed TP3 +1.08R. TP3 after 68 min (best 1.8R, worst -0.5R). Lesson so far: trend pullback with the trend: 233 closed, avg +0.13R, 73% won.
 - 03 Dec 01:30 LTCUSD sell S4 @ 41.68 SL 42.021 → open
 - 03 Dec 01:30 NAS100 buy S1 @ 27326.82 SL 27190.48 → closed TP3 +0.76R. TP3 after 137 min (best 1.4R, worst -0.1R). Lesson so far: trend pullback with the trend: 234 closed, avg +0.14R, 73% won.
@@ -143,7 +144,7 @@ Updated 2026-12-03 04:15 UTC
 - 03 Dec 00:30 BNBUSD sell S4 @ 560.71 SL 564.02 → closed SL -1.10R. Stopped out after 93 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 124 closed, avg -0.24R, 58% won.
 - 03 Dec 00:30 ETHUSD sell S4 @ 1655.62 SL 1669.98 → closed SL -1.07R. Stopped out after 96 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Lesson so far: fib pullback with the trend: 118 closed, avg -0.07R, 63% won.
 - 03 Dec 00:30 BTCUSD sell S4 @ 59172.6 SL 59594.01 → closed SL -1.02R. Stopped out after 75 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: fib pullback with the trend: 116 closed, avg -0.05R, 64% won.
-- 03 Dec 00:15 LTCUSD buy S3 @ 41.42 SL 41.087 → open
+- 03 Dec 00:15 LTCUSD buy S3 @ 41.42 SL 41.087 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 131 closed, avg -0.18R, 59% won.
 - 03 Dec 00:15 LTCUSD sell S2 @ 41.42 SL 41.753 → closed SL -1.07R. Stopped out after 47 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). Lesson so far: breakout with the trend: 139 closed, avg +0.14R, 78% won.
 - 03 Dec 00:15 ADAUSD buy S3 @ 0.1429 SL 0.141364 → closed TP3 +1.07R. TP3 after 212 min (best 1.8R, worst -0.1R). Lesson so far: stretch fade against the trend: 130 closed, avg -0.19R, 58% won.
 - 03 Dec 00:00 SUIUSD buy S3 @ 0.6584 SL 0.650943 → open
@@ -171,4 +172,3 @@ Updated 2026-12-03 04:15 UTC
 - 02 Dec 13:45 XAGUSD buy S7 @ 44.88 SL 44.496 → closed SL -1.08R. Stopped out after 20 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 77 closed, avg +0.26R, 84% won.
 - 02 Dec 13:45 XAUUSD buy S7 @ 3685.3 SL 3670.11 → closed SL -1.01R. Stopped out after 6 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 58 closed, avg -0.01R, 67% won.
 - 02 Dec 13:30 XAGUSD buy S1 @ 44.05 SL 43.666 → closed TP3 +0.81R. TP3 after 9 min (best 1.7R, worst -0.1R). Lesson so far: trend pullback with the trend: 230 closed, avg +0.12R, 73% won.
-- 02 Dec 12:30 NAS100 buy S2 @ 27375.52 SL 27292.79 → closed TP1+BE +0.31R. Reached TP1 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 137 closed, avg +0.13R, 77% won.

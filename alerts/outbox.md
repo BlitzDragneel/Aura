@@ -2147,3 +2147,8 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Dow 30: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~51083.77
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.17R). Logged and scored anyway.
+
+## 2026-12-03 04:31:24 UTC
+⚡ Dow 30: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~51121.79
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
