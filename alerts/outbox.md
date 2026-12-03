@@ -2093,3 +2093,8 @@ Market now: trend up, volatility low, late session
 ⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~44.32
 Market now: trend up, volatility low, late session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
+
+## 2026-12-03 00:31:02 UTC
+⚡ Bitcoin: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~59172.6
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.

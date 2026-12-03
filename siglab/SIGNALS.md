@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 00:15 UTC
+Updated 2026-12-03 00:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,11 @@ Updated 2026-12-03 00:15 UTC
 
 ## Latest signals
 
+- 03 Dec 00:30 LINKUSD sell S4 @ 8.864 SL 8.9441 → open
+- 03 Dec 00:30 XRPUSD sell S4 @ 0.9308 SL 0.937957 → open
+- 03 Dec 00:30 BNBUSD sell S4 @ 560.71 SL 564.02 → open
+- 03 Dec 00:30 ETHUSD sell S4 @ 1655.62 SL 1669.98 → open
+- 03 Dec 00:30 BTCUSD sell S4 @ 59172.6 SL 59594.01 → open
 - 03 Dec 00:15 LTCUSD buy S3 @ 41.42 SL 41.087 → open
 - 03 Dec 00:15 LTCUSD sell S2 @ 41.42 SL 41.753 → open
 - 03 Dec 00:15 ADAUSD buy S3 @ 0.1429 SL 0.141364 → open
@@ -167,8 +172,3 @@ Updated 2026-12-03 00:15 UTC
 - 02 Dec 07:00 XRPUSD buy S6 @ 0.9467 SL 0.940214 → closed TP2+BE +0.54R. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 122 closed, avg +0.12R, 80% won.
 - 02 Dec 07:00 BNBUSD buy S6 @ 567.24 SL 562.67 → closed TP2+BE +0.50R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 122 closed, avg +0.12R, 80% won.
 - 02 Dec 07:00 SOLUSD buy S6 @ 72.4 SL 71.821 → closed TP3 +1.13R. TP3 after 61 min (best 2.3R, worst -0.3R). Lesson so far: daily bias with the trend: 118 closed, avg +0.10R, 80% won.
-- 02 Dec 07:00 ETHUSD buy S6 @ 1667.46 SL 1654.86 → closed TP3 +1.16R. TP3 after 61 min (best 2.3R, worst -0.5R). Lesson so far: daily bias against the trend: 49 closed, avg -0.24R, 51% won.
-- 02 Dec 07:00 US30 buy S6 @ 50925.01 SL 50823.16 → closed TP3 +0.88R. TP3 after 88 min (best 1.2R, worst -0.0R). Lesson so far: daily bias with the trend: 121 closed, avg +0.11R, 80% won.
-- 02 Dec 07:00 NAS100 buy S6 @ 27264.77 SL 27177.2 → closed TP3 +2.07R. TP3 after 394 min (best 2.5R, worst -0.7R). Lesson so far: daily bias with the trend: 126 closed, avg +0.13R, 81% won.
-- 02 Dec 07:00 BTCUSD buy S6 @ 59862.8 SL 59447.38 → closed TP2+BE +0.58R. Reached TP2 then came back to the entry (best 2.1R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 50 closed, avg -0.21R, 52% won.
-- 02 Dec 07:00 XAGUSD sell S6 @ 43.55 SL 43.919 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 115 closed, avg +0.11R, 81% won.
