@@ -2152,3 +2152,6 @@ Market now: trend up, volatility low, Asia session
 ⚡ Dow 30: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~51121.79
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-03 04:45:49 UTC
+🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 15.22) while price moved +3.32% in 4h → BUY near 45.74, stop 45.26, target 46.70, 4h max.

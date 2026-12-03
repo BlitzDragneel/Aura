@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 04:31 UTC
+Updated 2026-12-03 04:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-03 04:31 UTC
 
 ## Latest signals
 
+- 03 Dec 04:45 BNBUSD sell S2 @ 559.44 SL 562.98 → open
+- 03 Dec 04:45 ETHUSD sell S2 @ 1653.0 SL 1667.62 → open
 - 03 Dec 04:30 US30 buy S1 @ 51121.79 SL 50983.0 → open
 - 03 Dec 04:00 US30 buy S4 @ 51083.77 SL 50944.41 → open
 - 03 Dec 03:00 SUIUSD sell S1 @ 0.663 SL 0.67065 → open
@@ -170,5 +172,3 @@ Updated 2026-12-03 04:31 UTC
 - 02 Dec 13:45 US30 sell S3 @ 51311.15 SL 51413.77 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 126 closed, avg -0.21R, 58% won.
 - 02 Dec 13:45 NAS100 sell S3 @ 27449.29 SL 27534.81 → closed TP3 +1.55R. TP3 after 50 min (best 2.0R, worst -0.0R). Lesson so far: stretch fade against the trend: 127 closed, avg -0.21R, 58% won.
 - 02 Dec 13:45 XAGUSD buy S7 @ 44.88 SL 44.496 → closed SL -1.08R. Stopped out after 20 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 77 closed, avg +0.26R, 84% won.
-- 02 Dec 13:45 XAUUSD buy S7 @ 3685.3 SL 3670.11 → closed SL -1.01R. Stopped out after 6 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 58 closed, avg -0.01R, 67% won.
-- 02 Dec 13:30 XAGUSD buy S1 @ 44.05 SL 43.666 → closed TP3 +0.81R. TP3 after 9 min (best 1.7R, worst -0.1R). Lesson so far: trend pullback with the trend: 230 closed, avg +0.12R, 73% won.
