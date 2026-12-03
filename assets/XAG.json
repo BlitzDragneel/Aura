@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-03T23:01:01.032141+00:00",
+ "asof": "2026-12-03T23:15:53.629816+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 46.08,
-  "bar": "2026-12-03T22:45:00+00:00",
+  "price": 45.93,
+  "bar": "2026-12-03T23:00:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 46.08,
-    "ma20": 46.257,
-    "ma50": 46.327200000000005,
-    "slope_atr": -0.67,
-    "bar": "2026-12-03T22:45:00+00:00"
+    "close": 45.93,
+    "ma20": 46.237,
+    "ma50": 46.3178,
+    "slope_atr": -0.72,
+    "bar": "2026-12-03T23:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,17 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 3.07,
   "spot": {
-   "price": 45.91355,
-   "bid": 45.8855,
-   "ask": 45.9416,
-   "spread": 0.0561,
-   "age_s": 3661,
-   "stale": true,
-   "note": "market closed or feed paused",
-   "source": "swissquote"
+   "price": 45.797,
+   "bid": 45.7687,
+   "ask": 45.8253,
+   "spread": 0.0566,
+   "age_s": 1,
+   "stale": false,
+   "note": null,
+   "source": "swissquote",
+   "perp_premium_pct": 0.29
   },
   "funding": {
-   "rate": 0.0001113532144354,
+   "rate": 0.0001078004928835,
    "next_time": 1796342400000,
    "source": "okx-swap"
   },
@@ -255,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 46.08; volatility regime normal (hourly ATR 1.077% of price, 74.5th percentile).",
-    "Spot XAGUSD 45.91 (stale: market closed)."
+    "Price 45.93; volatility regime normal (hourly ATR 1.077% of price, 74.5th percentile).",
+    "Spot XAGUSD 45.80; the perpetual trades +0.29% from spot."
    ]
   },
   {
@@ -266,6 +267,6 @@
    ]
   }
  ],
- "runs": 1778,
+ "runs": 1779,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
