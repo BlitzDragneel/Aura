@@ -3,7 +3,7 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-03T03:00:55.764178+00:00",
+ "asof": "2026-12-03T03:14:58.599538+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
@@ -93,15 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 3.07,
   "spot": {
-   "price": 45.7425,
-   "bid": 45.7207,
-   "ask": 45.7643,
-   "spread": 0.0436,
+   "price": 45.665499999999994,
+   "bid": 45.6457,
+   "ask": 45.6853,
+   "spread": 0.0396,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.06
+   "perp_premium_pct": 0.229
   },
   "funding": {
    "rate": 0.0,
@@ -112,27 +112,27 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.427,
+    "p_big_move": 0.409,
     "flag": false,
     "detail": {
-     "p_up_move": 0.259,
-     "p_down_move": 0.168
+     "p_up_move": 0.238,
+     "p_down_move": 0.171
     },
     "trained_to": "2025-12-31",
-    "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.58/0.61 (up/down); UNTESTED as a trading signal",
+    "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.57/0.61 (up/down); UNTESTED as a trading signal",
     "direction": "none: big-move risk only"
    },
    "swing": {
     "horizon": "24 h",
     "skill_ok": false,
-    "p_big_move": 0.445,
+    "p_big_move": 0.41,
     "flag": false,
     "detail": {
-     "p_up_move": 0.268,
-     "p_down_move": 0.177
+     "p_up_move": 0.305,
+     "p_down_move": 0.105
     },
     "trained_to": "2025-12-31",
-    "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.54/0.49 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
+    "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.55/0.47 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
     "direction": "none: big-move risk only"
    }
   }
@@ -257,7 +257,7 @@
    "title": "Right now",
    "lines": [
     "Price 45.77; volatility regime active (hourly ATR 1.142% of price, 84.0th percentile).",
-    "Spot XAGUSD 45.74; the perpetual trades +0.06% from spot."
+    "Spot XAGUSD 45.67; the perpetual trades +0.23% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 1696,
+ "runs": 1697,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

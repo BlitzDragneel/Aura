@@ -1,0 +1,95 @@
+{
+ "asset": "XAG",
+ "data": "SI=F silver futures hourly (CME hours)",
+ "features": [
+  "r1",
+  "r3",
+  "r6",
+  "r12",
+  "r24",
+  "r72",
+  "r168",
+  "r336",
+  "sig168",
+  "rz6",
+  "rz24",
+  "rz72",
+  "rz168",
+  "dist_ma12",
+  "slope_ma12",
+  "dist_ma24",
+  "slope_ma24",
+  "dist_ma72",
+  "slope_ma72",
+  "dist_ma200",
+  "slope_ma200",
+  "ma_cross_12_72",
+  "rsi14",
+  "rsi14_chg",
+  "atr_ratio",
+  "bb_pos",
+  "bb_width",
+  "range_pos72",
+  "vol_z24",
+  "vol_z1",
+  "close_pos",
+  "body",
+  "hour",
+  "dow"
+ ],
+ "tf": "1h",
+ "horizons": {
+  "day": 4,
+  "swing": 24
+ },
+ "discovery": [
+  "2024-06-01",
+  "2025-07-01"
+ ],
+ "validation": [
+  "2025-07-01",
+  "2026-01-01"
+ ],
+ "final_untouched_from": "2026-01-01",
+ "thresholds": {
+  "day_up_move": 0.29847483830191357,
+  "day_down_move": 0.277051777206904,
+  "swing_up_move": 0.48716544143841023,
+  "swing_down_move": 0.37743028878516055
+ },
+ "validation_scores": {
+  "day_up_move": {
+   "n_train": 5488,
+   "n_val": 2886,
+   "auc": 0.575,
+   "brier_skill": -0.0057
+  },
+  "day_down_move": {
+   "n_train": 5488,
+   "n_val": 2886,
+   "auc": 0.6101,
+   "brier_skill": -0.0023
+  },
+  "swing_up_move": {
+   "n_train": 5468,
+   "n_val": 2866,
+   "auc": 0.5471,
+   "brier_skill": -0.0481
+  },
+  "swing_down_move": {
+   "n_train": 5468,
+   "n_val": 2866,
+   "auc": 0.4741,
+   "brier_skill": -0.07
+  }
+ },
+ "base_rates": {
+  "day_up_move": 0.12641757192312283,
+  "day_down_move": 0.10719828100752059,
+  "swing_up_move": 0.18044752901759004,
+  "swing_down_move": 0.12348929041522078
+ },
+ "status": "UNTESTED as a trading signal: big-move risk only, never a direction",
+ "trained_to": "2025-12-31",
+ "trained_at": "2026-12-03T03:14:49"
+}
