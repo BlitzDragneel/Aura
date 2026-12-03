@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 02:31 UTC
+Updated 2026-12-03 02:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-03 02:31 UTC
 
 ## Latest signals
 
+- 03 Dec 02:45 BNBUSD sell S1 @ 561.4 SL 564.82 → open
+- 03 Dec 02:45 ETHUSD sell S1 @ 1660.51 SL 1674.94 → open
 - 03 Dec 02:30 LINKUSD sell S1 @ 8.894 SL 8.9734 → open
 - 03 Dec 02:30 AVAXUSD sell S1 @ 6.419 SL 6.4809 → open
 - 03 Dec 02:30 DOGEUSD sell S1 @ 0.05804 SL 0.058572 → open
@@ -170,5 +172,3 @@ Updated 2026-12-03 02:31 UTC
 - 02 Dec 08:15 XRPUSD buy S2 @ 0.9526 SL 0.946236 → closed SL -1.09R. Stopped out after 45 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: breakout with the trend: 133 closed, avg +0.14R, 78% won.
 - 02 Dec 08:15 SOLUSD sell S3 @ 73.3 SL 73.887 → closed TP3 +1.08R. TP3 after 89 min (best 1.9R, worst -0.2R). Lesson so far: stretch fade against the trend: 125 closed, avg -0.22R, 58% won.
 - 02 Dec 08:15 SOLUSD buy S2 @ 73.3 SL 72.713 → closed SL -1.07R. Stopped out after 46 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Lesson so far: breakout with the trend: 136 closed, avg +0.14R, 78% won.
-- 02 Dec 08:15 ETHUSD buy S2 @ 1686.64 SL 1673.6 → closed SL -1.08R. Stopped out after 70 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 90 closed, avg -0.34R, 50% won.
-- 02 Dec 08:15 NAS100 buy S1 @ 27293.77 SL 27209.87 → closed SL -1.02R. Stopped out after 122 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 228 closed, avg +0.12R, 73% won.
