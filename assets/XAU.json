@@ -3,7 +3,7 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-03T22:01:00.104209+00:00",
+ "asof": "2026-12-03T22:08:12.498378+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
@@ -97,7 +97,7 @@
    "bid": 3733.023,
    "ask": 3733.658,
    "spread": 0.635,
-   "age_s": 60,
+   "age_s": 492,
    "stale": false,
    "note": null,
    "source": "swissquote",
@@ -141,7 +141,7 @@
   "day": {
    "state": "WAIT",
    "since": "2026-12-03T22:01:00.104209+00:00",
-   "previous": "WATCH",
+   "previous": "WAIT",
    "reasons": [
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 1773,
+ "runs": 1774,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
