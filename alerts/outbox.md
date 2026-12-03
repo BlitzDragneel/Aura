@@ -2196,3 +2196,6 @@ Market now: trend up, volatility normal, London session
 ⚡ Dow 30: SESSION DRIVE right now (London open drive), price ~50987.77
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.29R). Logged and scored anyway.
+
+## 2026-12-03 09:00:54 UTC
+👀 Silver day: WATCH at 45.36. Big move likely, direction unknown. scout: 39% chance of a big move in 4 h (top of its range; direction unknown)

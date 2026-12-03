@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 08:45 UTC
+Updated 2026-12-03 09:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -65,7 +65,7 @@ Updated 2026-12-03 08:45 UTC
 | NAS100 S3 | 5 | 0.978 | 2.4 | 0.8 | PAPER |
 | NAS100 S4 | 6 | 0.042 | 0.15 | 0.5 | PAPER |
 | NAS100 S5 | 5 | -0.33 | -1.18 | 0.6 | PAPER |
-| NAS100 S6 | 5 | 0.211 | 0.36 | 0.6 | PAPER |
+| NAS100 S6 | 6 | 0.006 | 0.01 | 0.5 | PAPER |
 | NAS100 S7 | 3 | 0.488 | 0.5 | 0.667 | PAPER |
 | SOLUSD S1 | 18 | 0.144 | 0.75 | 0.722 | PROMISING |
 | SOLUSD S2 | 18 | 0.07 | 0.38 | 0.722 | PROMISING |
@@ -138,7 +138,7 @@ Updated 2026-12-03 08:45 UTC
 - 03 Dec 07:00 SOLUSD sell S6 @ 67.69 SL 68.592 → closed TP3 +0.79R. TP3 after 19 min (best 1.3R, worst -0.1R). Lesson so far: daily bias with the trend: 127 closed, avg +0.14R, 81% won.
 - 03 Dec 07:00 ETHUSD sell S6 @ 1595.01 SL 1614.7 → closed TP3 +0.89R. TP3 after 95 min (best 1.4R, worst -0.2R). Lesson so far: daily bias with the trend: 137 closed, avg +0.15R, 81% won.
 - 03 Dec 07:00 US30 buy S6 @ 51027.77 SL 50925.71 → open
-- 03 Dec 07:00 NAS100 buy S6 @ 27496.07 SL 27371.43 → open
+- 03 Dec 07:00 NAS100 buy S6 @ 27496.07 SL 27371.43 → closed SL -1.02R. Stopped out after 100 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: daily bias with the trend: 139 closed, avg +0.16R, 81% won.
 - 03 Dec 07:00 BTCUSD sell S6 @ 56960.9 SL 57577.16 → closed TP3 +0.96R. TP3 after 25 min (best 1.4R, worst -0.2R). Lesson so far: daily bias with the trend: 127 closed, avg +0.14R, 81% won.
 - 03 Dec 07:00 XAGUSD buy S6 @ 46.12 SL 45.666 → closed SL -1.07R. Stopped out after 50 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). Lesson so far: daily bias with the trend: 131 closed, avg +0.15R, 81% won.
 - 03 Dec 07:00 XAUUSD buy S6 @ 3687.9 SL 3671.36 → closed SL -1.01R. Stopped out after 20 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 127 closed, avg +0.14R, 81% won.
