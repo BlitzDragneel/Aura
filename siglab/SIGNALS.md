@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 00:01 UTC
+Updated 2026-12-03 00:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-03 00:01 UTC
 
 ## Latest signals
 
+- 03 Dec 00:15 LTCUSD buy S3 @ 41.42 SL 41.087 → open
+- 03 Dec 00:15 LTCUSD sell S2 @ 41.42 SL 41.753 → open
+- 03 Dec 00:15 ADAUSD buy S3 @ 0.1429 SL 0.141364 → open
 - 03 Dec 00:00 SUIUSD buy S3 @ 0.6584 SL 0.650943 → open
 - 03 Dec 00:00 AVAXUSD buy S3 @ 6.371 SL 6.3122 → open
 - 03 Dec 00:00 SOLUSD buy S3 @ 70.5 SL 69.846 → open
@@ -169,6 +172,3 @@ Updated 2026-12-03 00:01 UTC
 - 02 Dec 07:00 NAS100 buy S6 @ 27264.77 SL 27177.2 → closed TP3 +2.07R. TP3 after 394 min (best 2.5R, worst -0.7R). Lesson so far: daily bias with the trend: 126 closed, avg +0.13R, 81% won.
 - 02 Dec 07:00 BTCUSD buy S6 @ 59862.8 SL 59447.38 → closed TP2+BE +0.58R. Reached TP2 then came back to the entry (best 2.1R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 50 closed, avg -0.21R, 52% won.
 - 02 Dec 07:00 XAGUSD sell S6 @ 43.55 SL 43.919 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 115 closed, avg +0.11R, 81% won.
-- 02 Dec 07:00 XAUUSD sell S6 @ 3614.3 SL 3629.66 → closed SL -1.01R. Stopped out after 88 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 120 closed, avg +0.12R, 81% won.
-- 02 Dec 06:45 US30 sell S2 @ 50904.01 SL 51007.51 → closed SL -1.02R. Stopped out after 77 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 87 closed, avg -0.33R, 51% won.
-- 02 Dec 06:00 LTCUSD sell S1 @ 43.09 SL 43.444 → closed TP3 +1.32R. TP3 after 258 min (best 2.3R, worst -0.3R). Lesson so far: trend pullback with the trend: 228 closed, avg +0.12R, 73% won.
