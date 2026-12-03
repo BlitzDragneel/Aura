@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 10:31 UTC
+Updated 2026-12-03 10:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -85,7 +85,7 @@ Updated 2026-12-03 10:31 UTC
 | US30 S2 | 6 | -0.314 | -0.92 | 0.5 | PAPER |
 | US30 S3 | 6 | 0.131 | 2.52 | 0.833 | PAPER |
 | US30 S4 | 7 | -0.303 | -1.12 | 0.571 | PAPER |
-| US30 S5 | 5 | 0.359 | 0.54 | 0.6 | PAPER |
+| US30 S5 | 6 | 0.41 | 0.75 | 0.667 | PAPER |
 | US30 S6 | 6 | 0.296 | 0.4 | 0.5 | PAPER |
 | US30 S7 | 5 | 0.085 | 0.18 | 0.6 | PAPER |
 | XAGUSD S1 | 18 | 0.101 | 0.52 | 0.722 | PROMISING |
@@ -122,7 +122,7 @@ Updated 2026-12-03 10:31 UTC
 - 03 Dec 07:30 BNBUSD sell S5 @ 536.8 SL 541.73 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 92 closed, avg -0.14R, 58% won.
 - 03 Dec 07:30 SOLUSD sell S5 @ 66.57 SL 67.472 → closed TP3 +0.80R. TP3 after 129 min (best 2.0R, worst -0.9R). Lesson so far: session drive with the trend: 99 closed, avg -0.17R, 57% won.
 - 03 Dec 07:30 ETHUSD sell S5 @ 1580.14 SL 1599.83 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 92 closed, avg -0.14R, 58% won.
-- 03 Dec 07:30 US30 sell S5 @ 50987.77 SL 51089.75 → open
+- 03 Dec 07:30 US30 sell S5 @ 50987.77 SL 51089.75 → closed TP2+BE +0.67R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 55 closed, avg -0.10R, 67% won.
 - 03 Dec 07:30 NAS100 sell S5 @ 27423.82 SL 27548.46 → closed TP3 +0.84R. TP3 after 143 min (best 1.3R, worst -0.6R). Lesson so far: session drive against the trend: 54 closed, avg -0.12R, 67% won.
 - 03 Dec 07:30 BTCUSD sell S5 @ 56283.2 SL 56899.46 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 92 closed, avg -0.14R, 58% won.
 - 03 Dec 07:30 XAGUSD sell S5 @ 45.82 SL 46.274 → closed TP2+BE +0.37R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 53 closed, avg -0.12R, 66% won.
