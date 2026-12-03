@@ -2215,3 +2215,6 @@ Market now: trend up, volatility low, London session
 👀 Gold day: WATCH at 3,705.50. Big move likely, direction unknown. scout: 43% chance of a big move in 4 h (top of its range; direction unknown)
 
 👀 Silver day: WATCH at 45.99. Big move likely, direction unknown. scout: 48% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-03 10:15:55 UTC
+🧪 Gold watch-list paper trade closed (target): +0.85% after costs
