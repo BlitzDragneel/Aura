@@ -2230,3 +2230,6 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Nasdaq 100: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~27121.34
 Market now: trend up, volatility high, London session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.39R). Logged and scored anyway.
+
+## 2026-12-03 12:01:02 UTC
+👀 Gold day: WATCH at 3,744.80. Big move likely, direction unknown. hourly volatility is high (90th percentile of the last 3 weeks)
