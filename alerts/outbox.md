@@ -2142,3 +2142,8 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Bitcoin: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~59292.2
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
+
+## 2026-12-03 04:01:10 UTC
+⚡ Dow 30: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~51083.77
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.17R). Logged and scored anyway.
