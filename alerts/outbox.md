@@ -2155,3 +2155,10 @@ Market now: trend up, volatility low, Asia session
 
 ## 2026-12-03 04:45:49 UTC
 🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 15.22) while price moved +3.32% in 4h → BUY near 45.74, stop 45.26, target 46.70, 4h max.
+
+## 2026-12-03 05:31:17 UTC
+⚡ Bitcoin: BIG MOVE under way right now (moved -1664.90 in the last hour, twice its normal hourly range), price ~57510.5
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+🔁 Learning: fib pullback with the trend is now back to normal.
