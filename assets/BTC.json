@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-03T22:15:45.204472+00:00",
+ "asof": "2026-12-03T22:30:48.810902+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 53808.3,
-  "bar": "2026-12-03T22:00:00+00:00",
+  "price": 54270.3,
+  "bar": "2026-12-03T22:15:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 53808.3,
-    "ma20": 52561.875,
-    "ma50": 52836.49199999999,
-    "slope_atr": -0.18,
-    "bar": "2026-12-03T22:00:00+00:00"
+    "close": 54270.3,
+    "ma20": 52603.840000000004,
+    "ma50": 52862.0,
+    "slope_atr": -0.01,
+    "bar": "2026-12-03T22:15:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.29,
   "funding": {
-   "rate": 0.0001,
+   "rate": 9.30205450624e-05,
    "next_time": 1796342400000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.217,
+    "p_big_move": 0.211,
     "flag": false,
     "detail": {
-     "p_up_move": 0.093,
-     "p_down_move": 0.124
+     "p_up_move": 0.095,
+     "p_down_move": 0.116
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -354,7 +354,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 53808.3; volatility regime extreme (hourly ATR 3.099% of price, 99.8th percentile).",
+    "Price 54270.3; volatility regime extreme (hourly ATR 3.099% of price, 99.8th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -365,6 +365,6 @@
    ]
   }
  ],
- "runs": 1775,
+ "runs": 1776,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
