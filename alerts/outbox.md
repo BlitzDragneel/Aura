@@ -2175,3 +2175,24 @@ Market now: trend up, volatility low, Asia session
 ⚡ Gold: BIG MOVE under way right now (moved +31.30 in the last hour, twice its normal hourly range), price ~3688.1
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.
+
+## 2026-12-03 07:31:07 UTC
+⚡ Gold: SESSION DRIVE right now (London open drive), price ~3673.4
+Market now: trend up, volatility high, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.29R). Logged and scored anyway.
+
+⚡ Silver: SESSION DRIVE right now (London open drive), price ~45.82
+Market now: trend up, volatility high, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.29R). Logged and scored anyway.
+
+⚡ Bitcoin: SESSION DRIVE right now (London open drive), price ~56283.2
+Market now: trend down, volatility high, London session
+ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.21R). Logged and scored anyway.
+
+⚡ Nasdaq 100: SESSION DRIVE right now (London open drive), price ~27423.82
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.29R). Logged and scored anyway.
+
+⚡ Dow 30: SESSION DRIVE right now (London open drive), price ~50987.77
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.29R). Logged and scored anyway.
