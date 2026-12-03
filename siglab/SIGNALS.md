@@ -1,10 +1,10 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 04:01 UTC
+Updated 2026-12-03 04:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
-| ADAUSD S1 | 17 | 0.376 | 1.87 | 0.824 | PROMISING |
+| ADAUSD S1 | 18 | 0.296 | 1.44 | 0.778 | PROMISING |
 | ADAUSD S2 | 17 | -0.024 | -0.12 | 0.647 | PAPER |
 | ADAUSD S3 | 14 | 0.059 | 0.28 | 0.714 | PAPER |
 | ADAUSD S4 | 18 | -0.191 | -1.06 | 0.611 | PAPER |
@@ -123,7 +123,7 @@ Updated 2026-12-03 04:01 UTC
 - 03 Dec 02:15 XRPUSD sell S1 @ 0.9315 SL 0.938829 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 234 closed, avg +0.14R, 73% won.
 - 03 Dec 02:15 SOLUSD sell S1 @ 71.22 SL 71.91 → open
 - 03 Dec 02:00 LTCUSD sell S1 @ 41.77 SL 42.121 → open
-- 03 Dec 02:00 ADAUSD sell S1 @ 0.1442 SL 0.145786 → open
+- 03 Dec 02:00 ADAUSD sell S1 @ 0.1442 SL 0.145786 → closed SL -1.05R. Stopped out after 125 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 236 closed, avg +0.14R, 73% won.
 - 03 Dec 02:00 XAGUSD buy S7 @ 45.46 SL 44.979 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 79 closed, avg +0.22R, 82% won.
 - 03 Dec 01:45 ADAUSD sell S4 @ 0.1445 SL 0.14605 → open
 - 03 Dec 01:45 BTCUSD buy S2 @ 59528.6 SL 59094.27 → open
