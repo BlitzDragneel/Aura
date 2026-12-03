@@ -35,7 +35,7 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 51308.9; volatility regime extreme (hourly ATR 1.953% of price, 99.8th percentile).
+- Price 51832.7; volatility regime extreme (hourly ATR 1.953% of price, 99.8th percentile).
 - Bitcoin trades 24/7.
 
 ## My calls so far

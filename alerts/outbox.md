@@ -2233,3 +2233,8 @@ Market now: trend up, volatility high, London session
 
 ## 2026-12-03 12:01:02 UTC
 👀 Gold day: WATCH at 3,744.80. Big move likely, direction unknown. hourly volatility is high (90th percentile of the last 3 weeks)
+
+## 2026-12-03 12:31:04 UTC
+⚡ Dow 30: BIG MOVE under way right now (moved -270.00 in the last hour, twice its normal hourly range), price ~50669.77
+Market now: trend down, volatility high, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
