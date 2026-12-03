@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-03T20:01:02.257999+00:00",
+ "asof": "2026-12-03T20:15:57.516393+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 46.43,
-  "bar": "2026-12-03T19:45:00+00:00",
+  "price": 46.42,
+  "bar": "2026-12-03T20:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 46.43,
-    "ma20": 46.44,
-    "ma50": 46.2374,
-    "slope_atr": 0.47,
-    "bar": "2026-12-03T19:45:00+00:00"
+    "close": 46.42,
+    "ma20": 46.437,
+    "ma50": 46.2514,
+    "slope_atr": 0.33,
+    "bar": "2026-12-03T20:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -93,15 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 3.07,
   "spot": {
-   "price": 46.321,
-   "bid": 46.3007,
-   "ask": 46.3413,
-   "spread": 0.0406,
+   "price": 46.28725,
+   "bid": 46.2677,
+   "ask": 46.3068,
+   "spread": 0.0391,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.235
+   "perp_premium_pct": 0.287
   },
   "funding": {
    "rate": 0.0,
@@ -141,7 +141,7 @@
   "day": {
    "state": "WAIT",
    "since": "2026-12-03T20:01:02.257999+00:00",
-   "previous": "WATCH",
+   "previous": "WAIT",
    "reasons": [
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 46.43; volatility regime active (hourly ATR 1.329% of price, 89.7th percentile).",
-    "Spot XAGUSD 46.32; the perpetual trades +0.23% from spot."
+    "Price 46.42; volatility regime active (hourly ATR 1.329% of price, 89.7th percentile).",
+    "Spot XAGUSD 46.29; the perpetual trades +0.29% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 1765,
+ "runs": 1766,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
