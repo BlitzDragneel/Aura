@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 11:30 UTC
+Updated 2026-12-03 11:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-03 11:30 UTC
 
 ## Latest signals
 
+- 03 Dec 11:45 NAS100 sell S2 @ 27121.34 SL 27258.65 → open
 - 03 Dec 07:30 SUIUSD sell S5 @ 0.6285 SL 0.637743 → closed SL -1.04R. Stopped out after 73 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 96 closed, avg -0.14R, 58% won.
 - 03 Dec 07:30 LTCUSD sell S5 @ 40.18 SL 40.588 → closed SL -1.06R. Stopped out after 74 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 96 closed, avg -0.14R, 58% won.
 - 03 Dec 07:30 LINKUSD sell S5 @ 8.592 SL 8.6875 → closed TP3 +0.92R. TP3 after 125 min (best 1.5R, worst -0.4R). Lesson so far: session drive with the trend: 99 closed, avg -0.17R, 57% won.
@@ -171,4 +172,3 @@ Updated 2026-12-03 11:30 UTC
 - 03 Dec 04:45 BNBUSD sell S2 @ 559.44 SL 562.98 → closed TP3 +1.00R. TP3 after 35 min (best 1.8R, worst -0.0R). Lesson so far: breakout with the trend: 140 closed, avg +0.13R, 77% won.
 - 03 Dec 04:45 ETHUSD sell S2 @ 1653.0 SL 1667.62 → closed TP3 +1.02R. TP3 after 37 min (best 1.8R, worst -0.0R). Lesson so far: breakout with the trend: 140 closed, avg +0.13R, 77% won.
 - 03 Dec 04:30 US30 buy S1 @ 51121.79 SL 50983.0 → closed SL -1.01R. Stopped out after 169 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 246 closed, avg +0.17R, 74% won.
-- 03 Dec 04:00 US30 buy S4 @ 51083.77 SL 50944.41 → closed SL -1.01R. Stopped out after 358 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 126 closed, avg -0.03R, 64% won.
