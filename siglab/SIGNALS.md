@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 13:01 UTC
+Updated 2026-12-03 13:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -87,7 +87,7 @@ Updated 2026-12-03 13:01 UTC
 | US30 S4 | 7 | -0.303 | -1.12 | 0.571 | PAPER |
 | US30 S5 | 6 | 0.41 | 0.75 | 0.667 | PAPER |
 | US30 S6 | 6 | 0.296 | 0.4 | 0.5 | PAPER |
-| US30 S7 | 5 | 0.085 | 0.18 | 0.6 | PAPER |
+| US30 S7 | 6 | -0.099 | -0.23 | 0.5 | PAPER |
 | XAGUSD S1 | 18 | 0.101 | 0.52 | 0.722 | PROMISING |
 | XAGUSD S2 | 18 | -0.29 | -1.58 | 0.556 | PAPER |
 | XAGUSD S3 | 18 | 0.206 | 1.27 | 0.833 | PROMISING |
@@ -112,7 +112,7 @@ Updated 2026-12-03 13:01 UTC
 
 ## Latest signals
 
-- 03 Dec 12:30 US30 sell S7 @ 50669.77 SL 50771.11 → open
+- 03 Dec 12:30 US30 sell S7 @ 50669.77 SL 50771.11 → closed SL -1.02R. Stopped out after 34 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 92 closed, avg +0.30R, 85% won.
 - 03 Dec 11:45 NAS100 sell S2 @ 27121.34 SL 27258.65 → open
 - 03 Dec 07:30 SUIUSD sell S5 @ 0.6285 SL 0.637743 → closed SL -1.04R. Stopped out after 73 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 96 closed, avg -0.14R, 58% won.
 - 03 Dec 07:30 LTCUSD sell S5 @ 40.18 SL 40.588 → closed SL -1.06R. Stopped out after 74 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 96 closed, avg -0.14R, 58% won.
