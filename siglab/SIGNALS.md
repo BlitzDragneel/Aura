@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 06:15 UTC
+Updated 2026-12-03 06:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Updated 2026-12-03 06:15 UTC
 | DOGEUSD S4 | 18 | -0.124 | -0.65 | 0.611 | PAPER |
 | DOGEUSD S5 | 12 | -0.187 | -0.78 | 0.583 | PAPER |
 | DOGEUSD S6 | 13 | 0.039 | 0.28 | 0.846 | PAPER |
-| DOGEUSD S7 | 9 | 0.016 | 0.07 | 0.778 | PAPER |
+| DOGEUSD S7 | 10 | 0.122 | 0.55 | 0.8 | PAPER |
 | ETHUSD S1 | 19 | 0.006 | 0.03 | 0.684 | PROMISING |
 | ETHUSD S2 | 18 | -0.133 | -0.78 | 0.667 | PAPER |
 | ETHUSD S3 | 17 | -0.266 | -1.26 | 0.529 | PAPER |
@@ -52,14 +52,14 @@ Updated 2026-12-03 06:15 UTC
 | LINKUSD S4 | 18 | -0.226 | -1.19 | 0.556 | PAPER |
 | LINKUSD S5 | 10 | -0.266 | -0.95 | 0.5 | PAPER |
 | LINKUSD S6 | 13 | -0.169 | -0.97 | 0.692 | PAPER |
-| LINKUSD S7 | 12 | 0.123 | 0.52 | 0.75 | PAPER |
+| LINKUSD S7 | 13 | 0.158 | 0.71 | 0.769 | PAPER |
 | LTCUSD S1 | 19 | 0.141 | 0.65 | 0.684 | PROMISING |
 | LTCUSD S2 | 18 | -0.374 | -2.14 | 0.5 | PAPER |
 | LTCUSD S3 | 18 | -0.293 | -1.6 | 0.556 | PAPER |
 | LTCUSD S4 | 19 | -0.109 | -0.52 | 0.579 | PAPER |
 | LTCUSD S5 | 12 | -0.226 | -1.0 | 0.583 | PAPER |
 | LTCUSD S6 | 13 | 0.045 | 0.2 | 0.692 | PAPER |
-| LTCUSD S7 | 8 | 0.585 | 4.14 | 1.0 | PAPER |
+| LTCUSD S7 | 9 | 0.673 | 4.41 | 1.0 | PAPER |
 | NAS100 S1 | 6 | 0.359 | 1.17 | 0.833 | PAPER |
 | NAS100 S2 | 4 | 0.127 | 1.87 | 0.75 | PAPER |
 | NAS100 S3 | 5 | 0.978 | 2.4 | 0.8 | PAPER |
@@ -114,13 +114,13 @@ Updated 2026-12-03 06:15 UTC
 
 - 03 Dec 06:15 US30 sell S2 @ 51063.79 SL 51167.86 → open
 - 03 Dec 05:30 SUIUSD sell S7 @ 0.6429 SL 0.650414 → closed TP3 +1.02R. TP3 after 28 min (best 1.6R, worst -0.5R). Lesson so far: big move with the trend: 81 closed, avg +0.22R, 83% won.
-- 03 Dec 05:30 LTCUSD sell S7 @ 40.63 SL 40.959 → open
-- 03 Dec 05:30 LINKUSD sell S7 @ 8.69 SL 8.7684 → open
+- 03 Dec 05:30 LTCUSD sell S7 @ 40.63 SL 40.959 → closed TP3 +1.38R. TP3 after 47 min (best 2.3R, worst -0.7R). Lesson so far: big move with the trend: 88 closed, avg +0.27R, 84% won.
+- 03 Dec 05:30 LINKUSD sell S7 @ 8.69 SL 8.7684 → closed TP2+BE +0.57R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 88 closed, avg +0.27R, 84% won.
 - 03 Dec 05:30 LINKUSD buy S3 @ 8.69 SL 8.6116 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 142 closed, avg -0.17R, 59% won.
 - 03 Dec 05:30 AVAXUSD sell S7 @ 6.219 SL 6.2834 → closed TP3 +0.97R. TP3 after 30 min (best 1.5R, worst -0.5R). Lesson so far: big move with the trend: 81 closed, avg +0.22R, 83% won.
 - 03 Dec 05:30 ADAUSD sell S7 @ 0.1415 SL 0.143107 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 80 closed, avg +0.22R, 82% won.
 - 03 Dec 05:30 ADAUSD sell S2 @ 0.1415 SL 0.143107 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 148 closed, avg +0.18R, 78% won.
-- 03 Dec 05:30 DOGEUSD sell S7 @ 0.05639 SL 0.056905 → open
+- 03 Dec 05:30 DOGEUSD sell S7 @ 0.05639 SL 0.056905 → closed TP3 +1.08R. TP3 after 47 min (best 1.9R, worst -0.8R). Lesson so far: big move with the trend: 88 closed, avg +0.27R, 84% won.
 - 03 Dec 05:30 DOGEUSD buy S3 @ 0.05639 SL 0.055875 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 142 closed, avg -0.17R, 59% won.
 - 03 Dec 05:30 XRPUSD sell S7 @ 0.9057 SL 0.913243 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 81 closed, avg +0.22R, 83% won.
 - 03 Dec 05:30 BNBUSD sell S7 @ 547.76 SL 551.31 → closed TP3 +1.02R. TP3 after 27 min (best 1.5R, worst -0.9R). Lesson so far: big move with the trend: 81 closed, avg +0.22R, 83% won.
