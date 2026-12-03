@@ -2199,3 +2199,12 @@ Market now: trend up, volatility low, London session
 
 ## 2026-12-03 09:00:54 UTC
 👀 Silver day: WATCH at 45.36. Big move likely, direction unknown. scout: 39% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-03 09:45:47 UTC
+👀 Bitcoin day: WATCH at 53,879.30. Big move likely, direction unknown. scout: 50% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-03 09:45:49 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 11.48) while price moved +0.68% in 4h → BUY near 3,681.50, stop 3,665.17, target 3,714.16, 4h max.
+
+## 2026-12-03 09:45:53 UTC
+🔁 Learning: session drive against the trend is now back to normal.
