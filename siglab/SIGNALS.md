@@ -1,16 +1,16 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 05:31 UTC
+Updated 2026-12-03 05:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 18 | 0.296 | 1.44 | 0.778 | PROMISING |
-| ADAUSD S2 | 17 | -0.024 | -0.12 | 0.647 | PAPER |
+| ADAUSD S2 | 18 | -0.016 | -0.08 | 0.667 | PAPER |
 | ADAUSD S3 | 15 | 0.09 | 0.46 | 0.733 | PROMISING |
 | ADAUSD S4 | 19 | -0.175 | -1.02 | 0.632 | PAPER |
 | ADAUSD S5 | 7 | 0.111 | 0.35 | 0.714 | PAPER |
 | ADAUSD S6 | 13 | -0.145 | -0.82 | 0.692 | PAPER |
-| ADAUSD S7 | 10 | 0.386 | 1.85 | 0.9 | PAPER |
+| ADAUSD S7 | 11 | 0.36 | 1.89 | 0.909 | PAPER |
 | AVAXUSD S1 | 18 | 0.047 | 0.23 | 0.667 | PROMISING |
 | AVAXUSD S2 | 18 | 0.191 | 0.99 | 0.778 | PROMISING |
 | AVAXUSD S3 | 18 | 0.113 | 0.67 | 0.778 | PROMISING |
@@ -34,7 +34,7 @@ Updated 2026-12-03 05:31 UTC
 | BTCUSD S7 | 10 | 0.234 | 0.97 | 0.8 | PAPER |
 | DOGEUSD S1 | 18 | 0.403 | 3.2 | 0.944 | PROMISING |
 | DOGEUSD S2 | 18 | 0.081 | 0.43 | 0.722 | PROMISING |
-| DOGEUSD S3 | 17 | 0.065 | 0.32 | 0.706 | PROMISING |
+| DOGEUSD S3 | 18 | 0.07 | 0.37 | 0.722 | PROMISING |
 | DOGEUSD S4 | 18 | -0.124 | -0.65 | 0.611 | PAPER |
 | DOGEUSD S5 | 12 | -0.187 | -0.78 | 0.583 | PAPER |
 | DOGEUSD S6 | 13 | 0.039 | 0.28 | 0.846 | PAPER |
@@ -48,7 +48,7 @@ Updated 2026-12-03 05:31 UTC
 | ETHUSD S7 | 12 | 0.304 | 1.36 | 0.833 | PAPER |
 | LINKUSD S1 | 18 | 0.081 | 0.42 | 0.722 | PROMISING |
 | LINKUSD S2 | 18 | 0.253 | 1.46 | 0.833 | PROMISING |
-| LINKUSD S3 | 14 | -0.617 | -3.07 | 0.286 | PAPER |
+| LINKUSD S3 | 15 | -0.569 | -2.95 | 0.333 | PAPER |
 | LINKUSD S4 | 18 | -0.226 | -1.19 | 0.556 | PAPER |
 | LINKUSD S5 | 10 | -0.266 | -0.95 | 0.5 | PAPER |
 | LINKUSD S6 | 13 | -0.169 | -0.97 | 0.692 | PAPER |
@@ -115,12 +115,12 @@ Updated 2026-12-03 05:31 UTC
 - 03 Dec 05:30 SUIUSD sell S7 @ 0.6429 SL 0.650414 → open
 - 03 Dec 05:30 LTCUSD sell S7 @ 40.63 SL 40.959 → open
 - 03 Dec 05:30 LINKUSD sell S7 @ 8.69 SL 8.7684 → open
-- 03 Dec 05:30 LINKUSD buy S3 @ 8.69 SL 8.6116 → open
+- 03 Dec 05:30 LINKUSD buy S3 @ 8.69 SL 8.6116 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 142 closed, avg -0.17R, 59% won.
 - 03 Dec 05:30 AVAXUSD sell S7 @ 6.219 SL 6.2834 → open
-- 03 Dec 05:30 ADAUSD sell S7 @ 0.1415 SL 0.143107 → open
-- 03 Dec 05:30 ADAUSD sell S2 @ 0.1415 SL 0.143107 → open
+- 03 Dec 05:30 ADAUSD sell S7 @ 0.1415 SL 0.143107 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 80 closed, avg +0.22R, 82% won.
+- 03 Dec 05:30 ADAUSD sell S2 @ 0.1415 SL 0.143107 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 148 closed, avg +0.18R, 78% won.
 - 03 Dec 05:30 DOGEUSD sell S7 @ 0.05639 SL 0.056905 → open
-- 03 Dec 05:30 DOGEUSD buy S3 @ 0.05639 SL 0.055875 → open
+- 03 Dec 05:30 DOGEUSD buy S3 @ 0.05639 SL 0.055875 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 142 closed, avg -0.17R, 59% won.
 - 03 Dec 05:30 XRPUSD sell S7 @ 0.9057 SL 0.913243 → open
 - 03 Dec 05:30 BNBUSD sell S7 @ 547.76 SL 551.31 → open
 - 03 Dec 05:30 SOLUSD sell S7 @ 68.88 SL 69.578 → open
