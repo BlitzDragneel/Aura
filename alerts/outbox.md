@@ -2238,3 +2238,14 @@ Market now: trend up, volatility high, London session
 ⚡ Dow 30: BIG MOVE under way right now (moved -270.00 in the last hour, twice its normal hourly range), price ~50669.77
 Market now: trend down, volatility high, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-03 21:01:07 UTC
+📊 Signal Lab, end of day: 1476 paper signals closed so far, avg -0.00R, 0 open.
+trend pullback: 247 closed, avg +0.16R, 74% won
+breakout: 245 closed, avg -0.03R, 67% won
+stretch fade: 226 closed, avg -0.08R, 64% won
+fib pullback: 253 closed, avg -0.14R, 60% won
+session drive: 159 closed, avg -0.13R, 61% won
+daily bias: 194 closed, avg +0.06R, 73% won
+big move: 152 closed, avg +0.16R, 77% won
+Earning trust: ADAUSD S1 (PROMISING, 18 closed, +0.30R), ADAUSD S3 (PROMISING, 15 closed, +0.09R), AVAXUSD S1 (PROMISING, 18 closed, +0.05R), AVAXUSD S2 (PROMISING, 18 closed, +0.19R), AVAXUSD S3 (PROMISING, 18 closed, +0.11R), AVAXUSD S4 (PROMISING, 18 closed, +0.01R), BNBUSD S1 (PROMISING, 18 closed, +0.09R), BNBUSD S2 (PROMISING, 18 closed, +0.10R), BTCUSD S1 (PROMISING, 18 closed, +0.16R), DOGEUSD S1 (PROMISING, 18 closed, +0.40R), DOGEUSD S2 (PROMISING, 18 closed, +0.08R), DOGEUSD S3 (PROMISING, 18 closed, +0.07R), ETHUSD S1 (PROMISING, 19 closed, +0.01R), LINKUSD S1 (PROMISING, 18 closed, +0.08R), LINKUSD S2 (PROMISING, 18 closed, +0.25R), LTCUSD S1 (PROMISING, 19 closed, +0.14R), SOLUSD S1 (PROMISING, 18 closed, +0.14R), SOLUSD S2 (PROMISING, 18 closed, +0.07R), SUIUSD S1 (PROMISING, 18 closed, +0.11R), SUIUSD S2 (PROMISING, 18 closed, +0.19R), SUIUSD S3 (PROMISING, 17 closed, +0.02R), XAGUSD S1 (PROMISING, 18 closed, +0.10R), XAGUSD S3 (PROMISING, 18 closed, +0.21R), XAUUSD S1 (PROMISING, 18 closed, +0.26R), XAUUSD S4 (PROMISING, 18 closed, +0.16R), XRPUSD S1 (PROMISING, 18 closed, +0.36R), XRPUSD S2 (PROMISING, 18 closed, +0.01R)
