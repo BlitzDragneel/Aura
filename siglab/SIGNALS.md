@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-03 06:30 UTC
+Updated 2026-12-03 06:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -83,7 +83,7 @@ Updated 2026-12-03 06:30 UTC
 | SUIUSD S7 | 11 | 0.28 | 1.19 | 0.818 | PAPER |
 | US30 S1 | 4 | -0.084 | -0.14 | 0.5 | PAPER |
 | US30 S2 | 5 | -0.399 | -0.99 | 0.4 | PAPER |
-| US30 S3 | 5 | 0.117 | 1.91 | 0.8 | PAPER |
+| US30 S3 | 6 | 0.131 | 2.52 | 0.833 | PAPER |
 | US30 S4 | 6 | -0.185 | -0.64 | 0.667 | PAPER |
 | US30 S5 | 5 | 0.359 | 0.54 | 0.6 | PAPER |
 | US30 S6 | 5 | 0.559 | 0.67 | 0.6 | PAPER |
@@ -112,6 +112,7 @@ Updated 2026-12-03 06:30 UTC
 
 ## Latest signals
 
+- 03 Dec 06:45 XAUUSD buy S7 @ 3688.1 SL 3673.91 → open
 - 03 Dec 06:15 US30 sell S2 @ 51063.79 SL 51167.86 → open
 - 03 Dec 05:30 SUIUSD sell S7 @ 0.6429 SL 0.650414 → closed TP3 +1.02R. TP3 after 28 min (best 1.6R, worst -0.5R). Lesson so far: big move with the trend: 81 closed, avg +0.22R, 83% won.
 - 03 Dec 05:30 LTCUSD sell S7 @ 40.63 SL 40.959 → closed TP3 +1.38R. TP3 after 47 min (best 2.3R, worst -0.7R). Lesson so far: big move with the trend: 88 closed, avg +0.27R, 84% won.
@@ -171,4 +172,3 @@ Updated 2026-12-03 06:30 UTC
 - 03 Dec 00:30 BNBUSD sell S4 @ 560.71 SL 564.02 → closed SL -1.10R. Stopped out after 93 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 124 closed, avg -0.24R, 58% won.
 - 03 Dec 00:30 ETHUSD sell S4 @ 1655.62 SL 1669.98 → closed SL -1.07R. Stopped out after 96 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Lesson so far: fib pullback with the trend: 118 closed, avg -0.07R, 63% won.
 - 03 Dec 00:30 BTCUSD sell S4 @ 59172.6 SL 59594.01 → closed SL -1.02R. Stopped out after 75 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: fib pullback with the trend: 116 closed, avg -0.05R, 64% won.
-- 03 Dec 00:15 LTCUSD buy S3 @ 41.42 SL 41.087 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 131 closed, avg -0.18R, 59% won.
