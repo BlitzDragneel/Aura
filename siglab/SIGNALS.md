@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 00:46 UTC
+Updated 2026-12-04 01:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,10 @@ Updated 2026-12-04 00:46 UTC
 
 ## Latest signals
 
+- 04 Dec 01:00 LTCUSD sell S1 @ 40.2 SL 41.006 → open
+- 04 Dec 01:00 XRPUSD sell S4 @ 0.8633 SL 0.8824 → open
+- 04 Dec 01:00 BTCUSD sell S1 @ 52863.4 SL 54324.87 → open
+- 04 Dec 01:00 XAUUSD buy S1 @ 3748.9 SL 3727.39 → open
 - 04 Dec 00:45 NAS100 buy S4 @ 27600.68 SL 27437.68 → open
 - 04 Dec 00:15 XAGUSD sell S4 @ 45.98 SL 46.456 → open
 - 04 Dec 00:00 SUIUSD buy S4 @ 0.65 SL 0.63255 → open
@@ -168,7 +172,3 @@ Updated 2026-12-04 00:46 UTC
 - 03 Dec 05:30 ADAUSD sell S7 @ 0.1415 SL 0.143107 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 80 closed, avg +0.22R, 82% won.
 - 03 Dec 05:30 ADAUSD sell S2 @ 0.1415 SL 0.143107 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 148 closed, avg +0.18R, 78% won.
 - 03 Dec 05:30 DOGEUSD sell S7 @ 0.05639 SL 0.056905 → closed TP3 +1.08R. TP3 after 47 min (best 1.9R, worst -0.8R). Lesson so far: big move with the trend: 88 closed, avg +0.27R, 84% won.
-- 03 Dec 05:30 DOGEUSD buy S3 @ 0.05639 SL 0.055875 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 142 closed, avg -0.17R, 59% won.
-- 03 Dec 05:30 XRPUSD sell S7 @ 0.9057 SL 0.913243 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 81 closed, avg +0.22R, 83% won.
-- 03 Dec 05:30 BNBUSD sell S7 @ 547.76 SL 551.31 → closed TP3 +1.02R. TP3 after 27 min (best 1.5R, worst -0.9R). Lesson so far: big move with the trend: 81 closed, avg +0.22R, 83% won.
-- 03 Dec 05:30 SOLUSD sell S7 @ 68.88 SL 69.578 → closed TP3 +0.91R. TP3 after 26 min (best 1.5R, worst -0.5R). Lesson so far: big move with the trend: 81 closed, avg +0.22R, 83% won.
