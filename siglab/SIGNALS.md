@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 23:15 UTC
+Updated 2026-12-04 23:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Updated 2026-12-04 23:15 UTC
 | BTCUSD S4 | 20 | -0.012 | -0.07 | 0.7 | PAPER |
 | BTCUSD S5 | 10 | -0.051 | -0.22 | 0.7 | PAPER |
 | BTCUSD S6 | 15 | 0.399 | 3.01 | 0.933 | PROMISING |
-| BTCUSD S7 | 11 | 0.321 | 1.36 | 0.818 | PAPER |
+| BTCUSD S7 | 12 | 0.21 | 0.87 | 0.75 | PAPER |
 | DOGEUSD S1 | 19 | 0.418 | 3.49 | 0.947 | PROMISING |
 | DOGEUSD S2 | 19 | 0.023 | 0.12 | 0.684 | PROMISING |
 | DOGEUSD S3 | 19 | 0.097 | 0.54 | 0.737 | PROMISING |
@@ -112,7 +112,7 @@ Updated 2026-12-04 23:15 UTC
 
 ## Latest signals
 
-- 04 Dec 23:15 BTCUSD sell S7 @ 43789.1 SL 45131.53 → open
+- 04 Dec 23:15 BTCUSD sell S7 @ 43789.1 SL 45131.53 → closed SL -1.01R. Stopped out after 2 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 103 closed, avg +0.32R, 84% won.
 - 04 Dec 23:00 SUIUSD sell S7 @ 0.5489 SL 0.568257 → closed TP3 +0.83R. TP3 after 7 min (best 1.9R, worst -0.2R). Lesson so far: big move with the trend: 95 closed, avg +0.28R, 83% won.
 - 04 Dec 23:00 SUIUSD buy S3 @ 0.5489 SL 0.529543 → closed SL -1.02R. Stopped out after 6 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 153 closed, avg -0.15R, 61% won.
 - 04 Dec 23:00 AVAXUSD sell S7 @ 5.405 SL 5.5606 → closed TP3 +0.86R. TP3 after 7 min (best 1.8R, worst -0.3R). Lesson so far: big move with the trend: 95 closed, avg +0.28R, 83% won.
