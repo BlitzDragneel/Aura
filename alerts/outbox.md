@@ -2249,3 +2249,11 @@ session drive: 159 closed, avg -0.13R, 61% won
 daily bias: 194 closed, avg +0.06R, 73% won
 big move: 152 closed, avg +0.16R, 77% won
 Earning trust: ADAUSD S1 (PROMISING, 18 closed, +0.30R), ADAUSD S3 (PROMISING, 15 closed, +0.09R), AVAXUSD S1 (PROMISING, 18 closed, +0.05R), AVAXUSD S2 (PROMISING, 18 closed, +0.19R), AVAXUSD S3 (PROMISING, 18 closed, +0.11R), AVAXUSD S4 (PROMISING, 18 closed, +0.01R), BNBUSD S1 (PROMISING, 18 closed, +0.09R), BNBUSD S2 (PROMISING, 18 closed, +0.10R), BTCUSD S1 (PROMISING, 18 closed, +0.16R), DOGEUSD S1 (PROMISING, 18 closed, +0.40R), DOGEUSD S2 (PROMISING, 18 closed, +0.08R), DOGEUSD S3 (PROMISING, 18 closed, +0.07R), ETHUSD S1 (PROMISING, 19 closed, +0.01R), LINKUSD S1 (PROMISING, 18 closed, +0.08R), LINKUSD S2 (PROMISING, 18 closed, +0.25R), LTCUSD S1 (PROMISING, 19 closed, +0.14R), SOLUSD S1 (PROMISING, 18 closed, +0.14R), SOLUSD S2 (PROMISING, 18 closed, +0.07R), SUIUSD S1 (PROMISING, 18 closed, +0.11R), SUIUSD S2 (PROMISING, 18 closed, +0.19R), SUIUSD S3 (PROMISING, 17 closed, +0.02R), XAGUSD S1 (PROMISING, 18 closed, +0.10R), XAGUSD S3 (PROMISING, 18 closed, +0.21R), XAUUSD S1 (PROMISING, 18 closed, +0.26R), XAUUSD S4 (PROMISING, 18 closed, +0.16R), XRPUSD S1 (PROMISING, 18 closed, +0.36R), XRPUSD S2 (PROMISING, 18 closed, +0.01R)
+
+## 2026-12-04 00:01:00 UTC
+👀 Gold swing: WATCH at 3,735.50. Big move likely, direction unknown. daily volatility is high (88th percentile)
+
+## 2026-12-04 00:01:05 UTC
+⚡ Nasdaq 100: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~27592.91
+Market now: trend up, volatility normal, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
