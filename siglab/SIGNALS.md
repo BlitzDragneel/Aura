@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 20:30 UTC
+Updated 2026-12-04 20:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Updated 2026-12-04 20:30 UTC
 | BTCUSD S7 | 11 | 0.321 | 1.36 | 0.818 | PAPER |
 | DOGEUSD S1 | 19 | 0.418 | 3.49 | 0.947 | PROMISING |
 | DOGEUSD S2 | 19 | 0.023 | 0.12 | 0.684 | PROMISING |
-| DOGEUSD S3 | 18 | 0.07 | 0.37 | 0.722 | PROMISING |
+| DOGEUSD S3 | 19 | 0.097 | 0.54 | 0.737 | PROMISING |
 | DOGEUSD S4 | 19 | -0.096 | -0.52 | 0.632 | PAPER |
 | DOGEUSD S5 | 13 | -0.092 | -0.38 | 0.615 | PAPER |
 | DOGEUSD S6 | 15 | 0.092 | 0.73 | 0.867 | PROMISING |
@@ -48,14 +48,14 @@ Updated 2026-12-04 20:30 UTC
 | ETHUSD S7 | 13 | 0.361 | 1.69 | 0.846 | PAPER |
 | LINKUSD S1 | 19 | 0.094 | 0.51 | 0.737 | PROMISING |
 | LINKUSD S2 | 19 | 0.185 | 1.04 | 0.789 | PROMISING |
-| LINKUSD S3 | 15 | -0.569 | -2.95 | 0.333 | PAPER |
+| LINKUSD S3 | 16 | -0.499 | -2.58 | 0.375 | PAPER |
 | LINKUSD S4 | 19 | -0.196 | -1.08 | 0.579 | PAPER |
 | LINKUSD S5 | 12 | -0.046 | -0.17 | 0.583 | PAPER |
 | LINKUSD S6 | 15 | -0.052 | -0.3 | 0.733 | PAPER |
-| LINKUSD S7 | 13 | 0.158 | 0.71 | 0.769 | PAPER |
+| LINKUSD S7 | 14 | 0.073 | 0.33 | 0.714 | PAPER |
 | LTCUSD S1 | 20 | 0.14 | 0.68 | 0.7 | PROMISING |
 | LTCUSD S2 | 19 | -0.409 | -2.42 | 0.474 | PAPER |
-| LTCUSD S3 | 18 | -0.293 | -1.6 | 0.556 | PAPER |
+| LTCUSD S3 | 19 | -0.251 | -1.41 | 0.579 | PAPER |
 | LTCUSD S4 | 20 | -0.062 | -0.3 | 0.6 | PAPER |
 | LTCUSD S5 | 14 | -0.257 | -1.26 | 0.571 | PAPER |
 | LTCUSD S6 | 15 | 0.085 | 0.43 | 0.733 | PROMISING |
@@ -69,7 +69,7 @@ Updated 2026-12-04 20:30 UTC
 | NAS100 S7 | 4 | 0.366 | 0.52 | 0.5 | PAPER |
 | SOLUSD S1 | 19 | 0.141 | 0.77 | 0.737 | PROMISING |
 | SOLUSD S2 | 19 | 0.08 | 0.46 | 0.737 | PROMISING |
-| SOLUSD S3 | 14 | -0.155 | -0.78 | 0.643 | PAPER |
+| SOLUSD S3 | 15 | -0.111 | -0.59 | 0.667 | PAPER |
 | SOLUSD S4 | 19 | 0.025 | 0.15 | 0.737 | PROMISING |
 | SOLUSD S5 | 12 | -0.071 | -0.3 | 0.667 | PAPER |
 | SOLUSD S6 | 15 | -0.081 | -0.35 | 0.6 | PAPER |
@@ -112,11 +112,11 @@ Updated 2026-12-04 20:30 UTC
 
 ## Latest signals
 
-- 04 Dec 20:30 LTCUSD buy S3 @ 37.19 SL 36.574 → open
-- 04 Dec 20:30 LINKUSD sell S7 @ 8.021 SL 8.154 → open
-- 04 Dec 20:30 LINKUSD buy S3 @ 8.021 SL 7.888 → open
-- 04 Dec 20:30 DOGEUSD buy S3 @ 0.05283 SL 0.051811 → open
-- 04 Dec 20:30 SOLUSD buy S3 @ 60.61 SL 59.306 → open
+- 04 Dec 20:30 LTCUSD buy S3 @ 37.19 SL 36.574 → closed TP3 +0.50R. TP3 after 5 min (best 0.8R, worst -0.3R). Lesson so far: stretch fade against the trend: 149 closed, avg -0.17R, 60% won.
+- 04 Dec 20:30 LINKUSD sell S7 @ 8.021 SL 8.154 → closed SL -1.04R. Stopped out after 5 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 93 closed, avg +0.28R, 84% won.
+- 04 Dec 20:30 LINKUSD buy S3 @ 8.021 SL 7.888 → closed TP3 +0.54R. TP3 after 4 min (best 1.0R, worst -0.2R). Lesson so far: stretch fade against the trend: 149 closed, avg -0.17R, 60% won.
+- 04 Dec 20:30 DOGEUSD buy S3 @ 0.05283 SL 0.051811 → closed TP3 +0.59R. TP3 after 5 min (best 1.0R, worst -0.2R). Lesson so far: stretch fade against the trend: 149 closed, avg -0.17R, 60% won.
+- 04 Dec 20:30 SOLUSD buy S3 @ 60.61 SL 59.306 → closed TP3 +0.50R. TP3 after 4 min (best 0.9R, worst -0.2R). Lesson so far: stretch fade against the trend: 149 closed, avg -0.17R, 60% won.
 - 04 Dec 19:00 BTCUSD buy S3 @ 48975.0 SL 47842.99 → closed TP2+BE +0.23R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 148 closed, avg -0.17R, 60% won.
 - 04 Dec 17:45 XRPUSD buy S3 @ 0.7816 SL 0.765793 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 147 closed, avg -0.17R, 60% won.
 - 04 Dec 15:00 US30 sell S2 @ 51097.39 SL 51231.89 → closed SL -1.08R. Stopped out after 18 min. The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 99 closed, avg -0.33R, 50% won.
