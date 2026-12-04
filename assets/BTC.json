@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-04T19:41:02.175161+00:00",
+ "asof": "2026-12-04T19:45:41.541259+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 49455.3,
-  "bar": "2026-12-04T19:15:00+00:00",
+  "price": 49153.3,
+  "bar": "2026-12-04T19:30:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 49455.3,
-    "ma20": 50482.725,
-    "ma50": 50980.124,
-    "slope_atr": -1.2,
-    "bar": "2026-12-04T19:15:00+00:00"
+    "close": 49153.3,
+    "ma20": 50375.395000000004,
+    "ma50": 50942.47,
+    "slope_atr": -1.16,
+    "bar": "2026-12-04T19:30:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.279,
+    "p_big_move": 0.278,
     "flag": false,
     "detail": {
-     "p_up_move": 0.076,
-     "p_down_move": 0.203
+     "p_up_move": 0.093,
+     "p_down_move": 0.184
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -355,7 +355,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 49455.3; volatility regime extreme (hourly ATR 2.311% of price, 95.7th percentile).",
+    "Price 49153.3; volatility regime extreme (hourly ATR 2.311% of price, 95.7th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -366,6 +366,6 @@
    ]
   }
  ],
- "runs": 1862,
+ "runs": 1863,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
