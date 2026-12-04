@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 22:30 UTC
+Updated 2026-12-04 22:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-04 22:30 UTC
 
 ## Latest signals
 
+- 04 Dec 22:45 LTCUSD sell S7 @ 36.21 SL 36.824 → open
 - 04 Dec 20:30 LTCUSD buy S3 @ 37.19 SL 36.574 → closed TP3 +0.50R. TP3 after 5 min (best 0.8R, worst -0.3R). Lesson so far: stretch fade against the trend: 149 closed, avg -0.17R, 60% won.
 - 04 Dec 20:30 LINKUSD sell S7 @ 8.021 SL 8.154 → closed SL -1.04R. Stopped out after 5 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 93 closed, avg +0.28R, 84% won.
 - 04 Dec 20:30 LINKUSD buy S3 @ 8.021 SL 7.888 → closed TP3 +0.54R. TP3 after 4 min (best 1.0R, worst -0.2R). Lesson so far: stretch fade against the trend: 149 closed, avg -0.17R, 60% won.
@@ -171,4 +172,3 @@ Updated 2026-12-04 22:30 UTC
 - 04 Dec 02:45 XAGUSD buy S3 @ 45.0 SL 44.56 → closed SL -1.07R. Stopped out after 36 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 83 closed, avg +0.06R, 71% won.
 - 04 Dec 02:45 XAUUSD sell S2 @ 3714.5 SL 3735.96 → closed TP3 +0.73R. TP3 after 109 min (best 1.1R, worst -0.2R). Lesson so far: breakout against the trend: 98 closed, avg -0.34R, 49% won.
 - 04 Dec 02:30 US30 buy S1 @ 51130.78 SL 51006.64 → closed SL -1.02R. Stopped out after 21 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 251 closed, avg +0.15R, 73% won.
-- 04 Dec 02:15 DOGEUSD sell S1 @ 0.05668 SL 0.057973 → closed TP3 +0.70R. TP3 after 221 min (best 1.2R, worst -0.1R). Lesson so far: trend pullback with the trend: 258 closed, avg +0.15R, 74% won.
