@@ -2356,3 +2356,6 @@ Bitcoin 51,237.10 | 1h trend down | vol extreme | typical day range 3.26% | big 
 Gold 3,653.50 | 1h trend flat | vol normal | typical day range 1.67% | big 4h move chance 26% | day WAIT · swing WATCH · hold WAIT
 Silver 43.57 | 1h trend flat | vol normal | typical day range 3.4% | big 4h move chance 34% | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-04 11:31:00 UTC
+🔁 Learning: session drive with the trend is now MUTED (no trade plans) after 107 live signals (22 separate moments) averaging -0.20R.

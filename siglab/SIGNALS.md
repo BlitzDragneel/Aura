@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 11:15 UTC
+Updated 2026-12-04 11:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -92,7 +92,7 @@ Updated 2026-12-04 11:15 UTC
 | XAGUSD S2 | 19 | -0.231 | -1.26 | 0.579 | PAPER |
 | XAGUSD S3 | 19 | 0.139 | 0.83 | 0.789 | PROMISING |
 | XAGUSD S4 | 20 | -0.402 | -2.67 | 0.45 | PAPER |
-| XAGUSD S5 | 10 | -0.169 | -0.67 | 0.6 | PAPER |
+| XAGUSD S5 | 11 | -0.25 | -1.03 | 0.545 | PAPER |
 | XAGUSD S6 | 15 | -0.198 | -1.4 | 0.733 | PAPER |
 | XAGUSD S7 | 11 | -0.306 | -1.25 | 0.545 | PAPER |
 | XAUUSD S1 | 19 | 0.19 | 0.92 | 0.684 | PROMISING |
@@ -112,12 +112,13 @@ Updated 2026-12-04 11:15 UTC
 
 ## Latest signals
 
+- 04 Dec 11:30 US30 sell S3 @ 51220.78 SL 51323.22 → open
 - 04 Dec 08:00 BNBUSD sell S2 @ 502.64 SL 511.53 → closed TP2+BE +0.34R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 158 closed, avg +0.13R, 75% won.
 - 04 Dec 08:00 BTCUSD sell S2 @ 50586.0 SL 51806.11 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 158 closed, avg +0.13R, 75% won.
 - 04 Dec 07:30 LTCUSD sell S5 @ 39.47 SL 40.14 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 103 closed, avg -0.15R, 57% won.
 - 04 Dec 07:30 AVAXUSD sell S5 @ 6.112 SL 6.2306 → closed TP2+BE +0.40R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 105 closed, avg -0.14R, 58% won.
 - 04 Dec 07:30 XRPUSD sell S5 @ 0.8398 SL 0.856979 → closed TP3 +0.87R. TP3 after 146 min (best 1.6R, worst -0.2R). Lesson so far: session drive with the trend: 104 closed, avg -0.14R, 58% won.
-- 04 Dec 07:30 XAGUSD sell S5 @ 43.31 SL 43.746 → open
+- 04 Dec 07:30 XAGUSD sell S5 @ 43.31 SL 43.746 → closed SL -1.07R. Stopped out after 230 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: session drive with the trend: 106 closed, avg -0.13R, 58% won.
 - 04 Dec 07:30 XAUUSD sell S5 @ 3648.2 SL 3666.63 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 56 closed, avg -0.08R, 68% won.
 - 04 Dec 07:00 SUIUSD sell S6 @ 0.6441 SL 0.658371 → closed TP2+BE +0.37R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 148 closed, avg +0.15R, 81% won.
 - 04 Dec 07:00 LTCUSD sell S6 @ 39.77 SL 40.44 → closed TP2+BE +0.52R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 148 closed, avg +0.15R, 81% won.
@@ -171,4 +172,3 @@ Updated 2026-12-04 11:15 UTC
 - 04 Dec 01:00 XAUUSD buy S1 @ 3748.9 SL 3727.39 → closed SL -1.01R. Stopped out after 90 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 250 closed, avg +0.16R, 74% won.
 - 04 Dec 00:45 NAS100 buy S4 @ 27600.68 SL 27437.68 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 127 closed, avg -0.03R, 64% won.
 - 04 Dec 00:15 XAGUSD sell S4 @ 45.98 SL 46.456 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 128 closed, avg -0.23R, 59% won.
-- 04 Dec 00:00 SUIUSD buy S4 @ 0.65 SL 0.63255 → closed TP3 +0.44R. TP3 after 68 min (best 0.7R, worst -0.0R). Lesson so far: fib pullback against the trend: 127 closed, avg -0.24R, 58% won.
