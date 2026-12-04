@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 19:45 UTC
+Updated 2026-12-04 20:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Updated 2026-12-04 19:45 UTC
 | BNBUSD S7 | 13 | 0.023 | 0.09 | 0.692 | PAPER |
 | BTCUSD S1 | 19 | 0.152 | 0.83 | 0.737 | PROMISING |
 | BTCUSD S2 | 19 | -0.11 | -0.63 | 0.632 | PAPER |
-| BTCUSD S3 | 15 | -0.278 | -1.45 | 0.533 | PAPER |
+| BTCUSD S3 | 16 | -0.246 | -1.35 | 0.562 | PAPER |
 | BTCUSD S4 | 20 | -0.012 | -0.07 | 0.7 | PAPER |
 | BTCUSD S5 | 10 | -0.051 | -0.22 | 0.7 | PAPER |
 | BTCUSD S6 | 15 | 0.399 | 3.01 | 0.933 | PROMISING |
@@ -112,7 +112,7 @@ Updated 2026-12-04 19:45 UTC
 
 ## Latest signals
 
-- 04 Dec 19:00 BTCUSD buy S3 @ 48975.0 SL 47842.99 → open
+- 04 Dec 19:00 BTCUSD buy S3 @ 48975.0 SL 47842.99 → closed TP2+BE +0.23R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 148 closed, avg -0.17R, 60% won.
 - 04 Dec 17:45 XRPUSD buy S3 @ 0.7816 SL 0.765793 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 147 closed, avg -0.17R, 60% won.
 - 04 Dec 15:00 US30 sell S2 @ 51097.39 SL 51231.89 → closed SL -1.08R. Stopped out after 18 min. The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 99 closed, avg -0.33R, 50% won.
 - 04 Dec 14:00 SUIUSD sell S5 @ 0.6364 SL 0.649136 → closed TP3 +1.07R. TP3 after 107 min (best 1.6R, worst -0.3R). Lesson so far: session drive with the trend: 108 closed, avg -0.12R, 58% won.
