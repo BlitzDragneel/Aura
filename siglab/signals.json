@@ -58634,7 +58634,7 @@
     3785.87
    ],
    "R": 21.507,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -58643,7 +58643,15 @@
    "day": "2026-12-04",
    "grade_at_issue": "PROMISING",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 3748.7,
+   "outcome": "SL",
+   "R_ladder": -1.009,
+   "R_tp1": -1.009,
+   "pips": -215.1,
+   "closed_ms": 1796351400000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 90 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 250 closed, avg +0.16R, 74% won."
   },
   {
    "id": "BTCUSD-S1-1796346000000",
@@ -59019,7 +59027,7 @@
     45.022
    ],
    "R": 0.44,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -59028,7 +59036,15 @@
    "day": "2026-12-04",
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 45.6,
+   "outcome": "TP3",
+   "R_ladder": 0.836,
+   "R_tp1": 0.419,
+   "pips": 35.9,
+   "closed_ms": 1796351880000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 23 min (best 1.3R, worst -0.0R). Lesson so far: breakout against the trend: 96 closed, avg -0.35R, 49% won."
   },
   {
    "id": "DOGEUSD-S1-1796350500000",
@@ -59093,6 +59109,231 @@
    "grade_at_issue": "PAPER",
    "sent": true,
    "plan_sent": false
+  },
+  {
+   "id": "XAUUSD-S2-1796352300000",
+   "symbol": "XAUUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1796352300000,
+   "ref_price": 3714.5,
+   "stop": 3735.96,
+   "targets": [
+    3707.31,
+    3698.94,
+    3689.94
+   ],
+   "R": 21.464,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "XAGUSD-S3-1796352300000",
+   "symbol": "XAGUSD",
+   "setup": "S3",
+   "side": "buy",
+   "why": "stretched far below its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796352300000,
+   "ref_price": 45.0,
+   "stop": 44.56,
+   "targets": [
+    45.264,
+    45.51,
+    45.884
+   ],
+   "R": 0.44,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "NAS100-S2-1796352300000",
+   "symbol": "NAS100",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1796352300000,
+   "ref_price": 27296.16,
+   "stop": 27447.45,
+   "targets": [
+    27219.0,
+    27165.6,
+    27082.54
+   ],
+   "R": 151.286,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "NAS100-S3-1796352300000",
+   "symbol": "NAS100",
+   "setup": "S3",
+   "side": "buy",
+   "why": "stretched far below its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796352300000,
+   "ref_price": 27296.16,
+   "stop": 27144.87,
+   "targets": [
+    27352.29,
+    27418.1,
+    27529.14
+   ],
+   "R": 151.286,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "NAS100-S7-1796352300000",
+   "symbol": "NAS100",
+   "setup": "S7",
+   "side": "sell",
+   "why": "moved -333.00 in the last hour, twice its normal hourly range",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1796352300000,
+   "ref_price": 27296.16,
+   "stop": 27447.45,
+   "targets": [
+    27219.0,
+    27165.6,
+    27082.54
+   ],
+   "R": 151.286,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "SOLUSD-S2-1796352300000",
+   "symbol": "SOLUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796352300000,
+   "ref_price": 67.94,
+   "stop": 69.602,
+   "targets": [
+    67.396,
+    67.061,
+    66.05
+   ],
+   "R": 1.6621,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "SUIUSD-S1-1796352300000",
+   "symbol": "SUIUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796352300000,
+   "ref_price": 0.6487,
+   "stop": 0.666171,
+   "targets": [
+    0.643197,
+    0.638235,
+    0.629604
+   ],
+   "R": 0.0174714,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -59780,11 +60021,11 @@
     "grade": "PROMISING"
    },
    "XAGUSD S2": {
-    "n": 18,
-    "avg_R": -0.29,
-    "t": -1.58,
-    "win": 0.556,
-    "total_R": -5.22,
+    "n": 19,
+    "avg_R": -0.231,
+    "t": -1.26,
+    "win": 0.579,
+    "total_R": -4.38,
     "grade": "PAPER"
    },
    "XAGUSD S3": {
@@ -59828,11 +60069,11 @@
     "grade": "PAPER"
    },
    "XAUUSD S1": {
-    "n": 18,
-    "avg_R": 0.256,
-    "t": 1.23,
-    "win": 0.722,
-    "total_R": 4.62,
+    "n": 19,
+    "avg_R": 0.19,
+    "t": 0.92,
+    "win": 0.684,
+    "total_R": 3.61,
     "grade": "PROMISING"
    },
    "XAUUSD S2": {
@@ -59942,18 +60183,18 @@
   },
   "by_setup": {
    "S1": {
-    "n": 250,
-    "avg_R": 0.159,
-    "t": 3.07,
-    "win": 0.736,
-    "total_R": 39.66
+    "n": 251,
+    "avg_R": 0.154,
+    "t": 2.98,
+    "win": 0.733,
+    "total_R": 38.65
    },
    "S2": {
-    "n": 245,
-    "avg_R": -0.03,
-    "t": -0.59,
-    "win": 0.669,
-    "total_R": -7.3
+    "n": 246,
+    "avg_R": -0.026,
+    "t": -0.52,
+    "win": 0.671,
+    "total_R": -6.47
    },
    "S3": {
     "n": 226,
@@ -59992,21 +60233,21 @@
    }
   },
   "all": {
-   "n": 1488,
+   "n": 1490,
    "avg_R": -0.004,
    "t": -0.19,
    "win": 0.679,
-   "total_R": -5.68
+   "total_R": -5.85
   },
-  "open": 16
+  "open": 21
  },
  "record_by_context": {
   "S1 | Asia": {
-   "n": 205,
-   "avg_R": 0.172,
-   "t": 2.94,
-   "win": 0.727,
-   "total_R": 35.21
+   "n": 206,
+   "avg_R": 0.166,
+   "t": 2.84,
+   "win": 0.723,
+   "total_R": 34.21
   },
   "S1 | London": {
    "n": 24,
@@ -60023,11 +60264,11 @@
    "total_R": -2.43
   },
   "S1 | compressed": {
-   "n": 138,
-   "avg_R": 0.139,
-   "t": 2.12,
-   "win": 0.761,
-   "total_R": 19.21
+   "n": 139,
+   "avg_R": 0.131,
+   "t": 1.99,
+   "win": 0.755,
+   "total_R": 18.2
   },
   "S1 | expanding": {
    "n": 7,
@@ -60065,25 +60306,25 @@
    "total_R": 10.96
   },
   "S1 | vol normal": {
-   "n": 168,
-   "avg_R": 0.191,
-   "t": 3.04,
-   "win": 0.75,
-   "total_R": 32.04
+   "n": 169,
+   "avg_R": 0.184,
+   "t": 2.92,
+   "win": 0.746,
+   "total_R": 31.03
   },
   "S1 | with trend": {
-   "n": 250,
-   "avg_R": 0.159,
-   "t": 3.07,
-   "win": 0.736,
-   "total_R": 39.66
+   "n": 251,
+   "avg_R": 0.154,
+   "t": 2.98,
+   "win": 0.733,
+   "total_R": 38.65
   },
   "S2 | Asia": {
-   "n": 178,
-   "avg_R": 0.031,
-   "t": 0.54,
-   "win": 0.713,
-   "total_R": 5.49
+   "n": 179,
+   "avg_R": 0.035,
+   "t": 0.62,
+   "win": 0.715,
+   "total_R": 6.33
   },
   "S2 | London": {
    "n": 45,
@@ -60100,11 +60341,11 @@
    "total_R": -5.33
   },
   "S2 | against trend": {
-   "n": 96,
-   "avg_R": -0.354,
-   "t": -4.73,
-   "win": 0.49,
-   "total_R": -34.01
+   "n": 97,
+   "avg_R": -0.342,
+   "t": -4.55,
+   "win": 0.495,
+   "total_R": -33.17
   },
   "S2 | compressed": {
    "n": 120,
@@ -60128,11 +60369,11 @@
    "total_R": 0.15
   },
   "S2 | normal": {
-   "n": 110,
-   "avg_R": -0.029,
-   "t": -0.4,
-   "win": 0.691,
-   "total_R": -3.17
+   "n": 111,
+   "avg_R": -0.021,
+   "t": -0.29,
+   "win": 0.694,
+   "total_R": -2.33
   },
   "S2 | vol high": {
    "n": 36,
@@ -60149,11 +60390,11 @@
    "total_R": -8.7
   },
   "S2 | vol normal": {
-   "n": 156,
-   "avg_R": 0.008,
-   "t": 0.13,
-   "win": 0.673,
-   "total_R": 1.29
+   "n": 157,
+   "avg_R": 0.014,
+   "t": 0.21,
+   "win": 0.675,
+   "total_R": 2.13
   },
   "S2 | with trend": {
    "n": 149,
@@ -60561,12 +60802,12 @@
   },
   "S2 against": {
    "state": "muted",
-   "n": 52,
-   "avg_R": -0.369,
-   "t": -3.76,
-   "win": 0.423,
-   "total_R": -19.19,
-   "signals": 96
+   "n": 53,
+   "avg_R": -0.346,
+   "t": -3.5,
+   "win": 0.434,
+   "total_R": -18.36,
+   "signals": 97
   },
   "S5 with": {
    "state": "muted",
