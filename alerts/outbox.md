@@ -2359,3 +2359,8 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 ## 2026-12-04 11:31:00 UTC
 🔁 Learning: session drive with the trend is now MUTED (no trade plans) after 107 live signals (22 separate moments) averaging -0.20R.
+
+## 2026-12-04 13:45:55 UTC
+⚡ Gold: BIG MOVE under way right now (moved +60.80 in the last hour, twice its normal hourly range), price ~3718.0
+Market now: trend down, volatility high, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.21R). Logged and scored anyway.
