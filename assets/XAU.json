@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-04T21:15:41.371726+00:00",
+ "asof": "2026-12-04T21:30:53.901972+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3790.4,
-  "bar": "2026-12-04T21:00:00+00:00",
+  "price": 3789.9,
+  "bar": "2026-12-04T21:15:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 3790.4,
-    "ma20": 3777.85,
-    "ma50": 3719.8959999999997,
-    "slope_atr": 1.6,
-    "bar": "2026-12-04T21:00:00+00:00"
+    "close": 3789.9,
+    "ma20": 3779.435,
+    "ma50": 3722.706,
+    "slope_atr": 1.43,
+    "bar": "2026-12-04T21:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -94,15 +94,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 2.4,
   "spot": {
-   "price": 3783.205,
-   "bid": 3782.886,
-   "ask": 3783.524,
-   "spread": 0.638,
+   "price": 3784.975,
+   "bid": 3784.658,
+   "ask": 3785.292,
+   "spread": 0.634,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.19
+   "perp_premium_pct": 0.13
   },
   "funding": {
    "rate": 0.0,
@@ -258,9 +258,9 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3790.4; volatility regime active (hourly ATR 0.624% of price, 84.2th percentile).",
+    "Price 3789.9; volatility regime active (hourly ATR 0.624% of price, 84.2th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
-    "Spot XAUUSD 3783.20; the perpetual trades +0.19% from spot."
+    "Spot XAUUSD 3784.97; the perpetual trades +0.13% from spot."
    ]
   },
   {
@@ -270,6 +270,6 @@
    ]
   }
  ],
- "runs": 1869,
+ "runs": 1870,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
