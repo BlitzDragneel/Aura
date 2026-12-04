@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 09:45 UTC
+Updated 2026-12-04 10:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@ Updated 2026-12-04 09:45 UTC
 | XRPUSD S2 | 19 | -0.046 | -0.26 | 0.684 | PAPER |
 | XRPUSD S3 | 17 | -0.185 | -0.9 | 0.588 | PAPER |
 | XRPUSD S4 | 19 | -0.248 | -1.29 | 0.526 | PAPER |
-| XRPUSD S5 | 12 | -0.183 | -0.77 | 0.583 | PAPER |
+| XRPUSD S5 | 13 | -0.102 | -0.44 | 0.615 | PAPER |
 | XRPUSD S6 | 15 | 0.117 | 0.55 | 0.733 | PROMISING |
 | XRPUSD S7 | 8 | 0.072 | 0.4 | 0.875 | PAPER |
 
@@ -116,7 +116,7 @@ Updated 2026-12-04 09:45 UTC
 - 04 Dec 08:00 BTCUSD sell S2 @ 50586.0 SL 51806.11 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 158 closed, avg +0.13R, 75% won.
 - 04 Dec 07:30 LTCUSD sell S5 @ 39.47 SL 40.14 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 103 closed, avg -0.15R, 57% won.
 - 04 Dec 07:30 AVAXUSD sell S5 @ 6.112 SL 6.2306 → open
-- 04 Dec 07:30 XRPUSD sell S5 @ 0.8398 SL 0.856979 → open
+- 04 Dec 07:30 XRPUSD sell S5 @ 0.8398 SL 0.856979 → closed TP3 +0.87R. TP3 after 146 min (best 1.6R, worst -0.2R). Lesson so far: session drive with the trend: 104 closed, avg -0.14R, 58% won.
 - 04 Dec 07:30 XAGUSD sell S5 @ 43.31 SL 43.746 → open
 - 04 Dec 07:30 XAUUSD sell S5 @ 3648.2 SL 3666.63 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 56 closed, avg -0.08R, 68% won.
 - 04 Dec 07:00 SUIUSD sell S6 @ 0.6441 SL 0.658371 → open

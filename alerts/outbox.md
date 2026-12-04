@@ -2346,3 +2346,6 @@ Market now: trend down, volatility normal, London session
 ⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~50586.0
 Market now: trend down, volatility high, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-04 10:01:05 UTC
+🔁 Learning: session drive with the trend is now back to normal.
