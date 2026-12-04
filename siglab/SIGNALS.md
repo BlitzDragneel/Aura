@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 03:30 UTC
+Updated 2026-12-04 03:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -94,7 +94,7 @@ Updated 2026-12-04 03:30 UTC
 | XAGUSD S4 | 20 | -0.402 | -2.67 | 0.45 | PAPER |
 | XAGUSD S5 | 10 | -0.169 | -0.67 | 0.6 | PAPER |
 | XAGUSD S6 | 14 | -0.219 | -1.46 | 0.714 | PAPER |
-| XAGUSD S7 | 10 | -0.346 | -1.3 | 0.5 | PAPER |
+| XAGUSD S7 | 11 | -0.306 | -1.25 | 0.545 | PAPER |
 | XAUUSD S1 | 19 | 0.19 | 0.92 | 0.684 | PROMISING |
 | XAUUSD S2 | 18 | -0.313 | -1.71 | 0.5 | PAPER |
 | XAUUSD S3 | 17 | -0.043 | -0.31 | 0.765 | PAPER |
@@ -112,7 +112,8 @@ Updated 2026-12-04 03:30 UTC
 
 ## Latest signals
 
-- 04 Dec 03:00 XAGUSD sell S7 @ 44.79 SL 45.254 → open
+- 04 Dec 03:45 LINKUSD sell S4 @ 8.605 SL 8.7818 → open
+- 04 Dec 03:00 XAGUSD sell S7 @ 44.79 SL 45.254 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 60 closed, avg -0.03R, 65% won.
 - 04 Dec 03:00 XAUUSD buy S3 @ 3704.4 SL 3683.06 → open
 - 04 Dec 02:45 SUIUSD sell S1 @ 0.6487 SL 0.666171 → open
 - 04 Dec 02:45 SOLUSD sell S2 @ 67.94 SL 69.602 → open
@@ -171,4 +172,3 @@ Updated 2026-12-04 03:30 UTC
 - 03 Dec 07:00 LINKUSD sell S6 @ 8.652 SL 8.7475 → closed TP3 +0.94R. TP3 after 124 min (best 1.6R, worst -0.2R). Lesson so far: daily bias with the trend: 140 closed, avg +0.15R, 81% won.
 - 03 Dec 07:00 AVAXUSD sell S6 @ 6.164 SL 6.2444 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 133 closed, avg +0.14R, 80% won.
 - 03 Dec 07:00 ADAUSD sell S6 @ 0.141 SL 0.142864 → closed TP2+BE +0.38R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 133 closed, avg +0.14R, 80% won.
-- 03 Dec 07:00 DOGEUSD sell S6 @ 0.05608 SL 0.056695 → closed TP2+BE +0.46R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 137 closed, avg +0.15R, 81% won.
