@@ -2325,3 +2325,8 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Nasdaq 100: BIG MOVE under way right now (moved -333.00 in the last hour, twice its normal hourly range), price ~27296.16
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+
+## 2026-12-04 03:01:02 UTC
+⚡ Silver: BIG MOVE under way right now (moved -0.98 in the last hour, twice its normal hourly range), price ~44.79
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.44R). Logged and scored anyway.
