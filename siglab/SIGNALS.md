@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 17:30 UTC
+Updated 2026-12-04 17:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Updated 2026-12-04 17:30 UTC
 | ADAUSD S2 | 19 | -0.07 | -0.37 | 0.632 | PAPER |
 | ADAUSD S3 | 15 | 0.09 | 0.46 | 0.733 | PROMISING |
 | ADAUSD S4 | 20 | -0.155 | -0.95 | 0.65 | PAPER |
-| ADAUSD S5 | 8 | -0.033 | -0.11 | 0.625 | PAPER |
+| ADAUSD S5 | 9 | 0.107 | 0.35 | 0.667 | PAPER |
 | ADAUSD S6 | 15 | -0.072 | -0.45 | 0.733 | PAPER |
 | ADAUSD S7 | 11 | 0.36 | 1.89 | 0.909 | PAPER |
 | AVAXUSD S1 | 19 | 0.079 | 0.39 | 0.684 | PROMISING |
@@ -50,7 +50,7 @@ Updated 2026-12-04 17:30 UTC
 | LINKUSD S2 | 19 | 0.185 | 1.04 | 0.789 | PROMISING |
 | LINKUSD S3 | 15 | -0.569 | -2.95 | 0.333 | PAPER |
 | LINKUSD S4 | 19 | -0.196 | -1.08 | 0.579 | PAPER |
-| LINKUSD S5 | 11 | -0.157 | -0.57 | 0.545 | PAPER |
+| LINKUSD S5 | 12 | -0.046 | -0.17 | 0.583 | PAPER |
 | LINKUSD S6 | 15 | -0.052 | -0.3 | 0.733 | PAPER |
 | LINKUSD S7 | 13 | 0.158 | 0.71 | 0.769 | PAPER |
 | LTCUSD S1 | 20 | 0.14 | 0.68 | 0.7 | PROMISING |
@@ -112,10 +112,11 @@ Updated 2026-12-04 17:30 UTC
 
 ## Latest signals
 
+- 04 Dec 17:45 XRPUSD buy S3 @ 0.7816 SL 0.765793 → open
 - 04 Dec 15:00 US30 sell S2 @ 51097.39 SL 51231.89 → closed SL -1.08R. Stopped out after 18 min. The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 99 closed, avg -0.33R, 50% won.
 - 04 Dec 14:00 SUIUSD sell S5 @ 0.6364 SL 0.649136 → closed TP3 +1.07R. TP3 after 107 min (best 1.6R, worst -0.3R). Lesson so far: session drive with the trend: 108 closed, avg -0.12R, 58% won.
-- 04 Dec 14:00 LINKUSD sell S5 @ 8.506 SL 8.6302 → open
-- 04 Dec 14:00 ADAUSD sell S5 @ 0.1394 SL 0.1418 → open
+- 04 Dec 14:00 LINKUSD sell S5 @ 8.506 SL 8.6302 → closed TP3 +1.17R. TP3 after 217 min (best 1.9R, worst -0.4R). Lesson so far: session drive with the trend: 109 closed, avg -0.11R, 59% won.
+- 04 Dec 14:00 ADAUSD sell S5 @ 0.1394 SL 0.1418 → closed TP3 +1.22R. TP3 after 218 min (best 1.7R, worst -0.3R). Lesson so far: session drive with the trend: 109 closed, avg -0.11R, 59% won.
 - 04 Dec 14:00 US30 buy S5 @ 51345.78 SL 51233.21 → closed TP1+BE +2.01R. Reached TP1 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 107 closed, avg -0.14R, 58% won.
 - 04 Dec 14:00 NAS100 buy S5 @ 27190.18 SL 27035.23 → closed SL +0.92R. Stopped out after 0 min. The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 57 closed, avg -0.08R, 68% won.
 - 04 Dec 13:45 XAUUSD buy S7 @ 3718.0 SL 3699.44 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 61 closed, avg -0.03R, 66% won.
@@ -171,4 +172,3 @@ Updated 2026-12-04 17:30 UTC
 - 04 Dec 01:30 XAGUSD buy S1 @ 46.12 SL 45.676 → closed SL -1.07R. Stopped out after 36 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 249 closed, avg +0.16R, 74% won.
 - 04 Dec 01:30 XAUUSD buy S4 @ 3751.5 SL 3729.99 → closed SL -1.01R. Stopped out after 43 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 128 closed, avg -0.03R, 64% won.
 - 04 Dec 01:15 LTCUSD sell S4 @ 40.46 SL 41.266 → closed TP3 +0.83R. TP3 after 280 min (best 1.3R, worst -0.0R). Lesson so far: fib pullback with the trend: 132 closed, avg -0.03R, 64% won.
-- 04 Dec 01:15 SOLUSD sell S4 @ 69.5 SL 71.116 → closed TP3 +0.64R. TP3 after 183 min (best 1.2R, worst -0.0R). Lesson so far: fib pullback with the trend: 130 closed, avg -0.04R, 64% won.
