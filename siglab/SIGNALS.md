@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 05:30 UTC
+Updated 2026-12-04 05:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-04 05:30 UTC
 
 ## Latest signals
 
+- 04 Dec 05:45 ETHUSD sell S2 @ 1568.16 SL 1597.8 → open
 - 04 Dec 05:00 BNBUSD buy S3 @ 506.75 SL 497.59 → open
 - 04 Dec 03:45 LINKUSD sell S4 @ 8.605 SL 8.7818 → open
 - 04 Dec 03:00 XAGUSD sell S7 @ 44.79 SL 45.254 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 60 closed, avg -0.03R, 65% won.
@@ -171,4 +172,3 @@ Updated 2026-12-04 05:30 UTC
 - 03 Dec 07:00 SUIUSD sell S6 @ 0.6348 SL 0.644043 → closed TP2+BE +0.40R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 133 closed, avg +0.14R, 80% won.
 - 03 Dec 07:00 LTCUSD sell S6 @ 40.34 SL 40.748 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 131 closed, avg +0.15R, 81% won.
 - 03 Dec 07:00 LINKUSD sell S6 @ 8.652 SL 8.7475 → closed TP3 +0.94R. TP3 after 124 min (best 1.6R, worst -0.2R). Lesson so far: daily bias with the trend: 140 closed, avg +0.15R, 81% won.
-- 03 Dec 07:00 AVAXUSD sell S6 @ 6.164 SL 6.2444 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 133 closed, avg +0.14R, 80% won.
