@@ -61058,7 +61058,7 @@
     51524.43
    ],
    "R": 112.571,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -61067,7 +61067,15 @@
    "day": "2026-12-04",
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 51255.6015625,
+   "outcome": "TP1+BE",
+   "R_ladder": 2.012,
+   "R_tp1": 6.216,
+   "pips": 45.1,
+   "closed_ms": 1796394600000,
+   "source": "yahoo-YM=F-1m minus basis 51.4",
+   "review": "Reached TP1 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 107 closed, avg -0.14R, 58% won."
   },
   {
    "id": "ADAUSD-S5-1796392800000",
@@ -61816,11 +61824,11 @@
     "grade": "PAPER"
    },
    "US30 S5": {
-    "n": 6,
-    "avg_R": 0.41,
-    "t": 0.75,
-    "win": 0.667,
-    "total_R": 2.46,
+    "n": 7,
+    "avg_R": 0.639,
+    "t": 1.24,
+    "win": 0.714,
+    "total_R": 4.47,
     "grade": "PAPER"
    },
    "US30 S6": {
@@ -62038,11 +62046,11 @@
     "total_R": -31.16
    },
    "S5": {
-    "n": 165,
-    "avg_R": -0.113,
-    "t": -1.79,
-    "win": 0.618,
-    "total_R": -18.57
+    "n": 166,
+    "avg_R": -0.1,
+    "t": -1.57,
+    "win": 0.62,
+    "total_R": -16.56
    },
    "S6": {
     "n": 209,
@@ -62060,13 +62068,13 @@
    }
   },
   "all": {
-   "n": 1550,
-   "avg_R": -0.0,
-   "t": -0.02,
+   "n": 1551,
+   "avg_R": 0.001,
+   "t": 0.04,
    "win": 0.681,
-   "total_R": -0.69
+   "total_R": 1.32
   },
-  "open": 4
+  "open": 3
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -62406,11 +62414,11 @@
    "total_R": -12.81
   },
   "S5 | New York": {
-   "n": 44,
-   "avg_R": -0.131,
-   "t": -0.99,
-   "win": 0.591,
-   "total_R": -5.76
+   "n": 45,
+   "avg_R": -0.083,
+   "t": -0.61,
+   "win": 0.6,
+   "total_R": -3.75
   },
   "S5 | against trend": {
    "n": 58,
@@ -62434,11 +62442,11 @@
    "total_R": -5.16
   },
   "S5 | normal": {
-   "n": 66,
-   "avg_R": -0.306,
-   "t": -3.05,
-   "win": 0.485,
-   "total_R": -20.19
+   "n": 67,
+   "avg_R": -0.271,
+   "t": -2.59,
+   "win": 0.493,
+   "total_R": -18.18
   },
   "S5 | vol high": {
    "n": 35,
@@ -62455,18 +62463,18 @@
    "total_R": -9.36
   },
   "S5 | vol normal": {
-   "n": 106,
-   "avg_R": -0.007,
-   "t": -0.1,
-   "win": 0.698,
-   "total_R": -0.79
+   "n": 107,
+   "avg_R": 0.011,
+   "t": 0.15,
+   "win": 0.701,
+   "total_R": 1.22
   },
   "S5 | with trend": {
-   "n": 107,
-   "avg_R": -0.139,
-   "t": -1.68,
-   "win": 0.579,
-   "total_R": -14.88
+   "n": 108,
+   "avg_R": -0.119,
+   "t": -1.41,
+   "win": 0.583,
+   "total_R": -12.87
   },
   "S6 | Asia": {
    "n": 209,
@@ -62644,15 +62652,6 @@
    "win": 0.8,
    "total_R": 2.45,
    "signals": 156
-  },
-  "S5 with": {
-   "state": "muted",
-   "n": 22,
-   "avg_R": -0.195,
-   "t": -1.68,
-   "win": 0.455,
-   "total_R": -4.28,
-   "signals": 107
   }
  },
  "adapt_log": [
@@ -62946,6 +62945,12 @@
    "n": 22,
    "avg_R": -0.195,
    "t": -1.68
+  },
+  {
+   "ms": 1796395559558,
+   "cell": "S5 with",
+   "frm": "muted",
+   "to": null
   }
  ]
 }

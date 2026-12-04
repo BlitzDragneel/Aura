@@ -2373,3 +2373,6 @@ Market now: trend down, volatility normal, New York session
 ⚡ Dow 30: SESSION DRIVE right now (New York open drive), price ~51345.78
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.20R). Logged and scored anyway.
+
+## 2026-12-04 14:45:59 UTC
+🔁 Learning: session drive with the trend is now back to normal.
