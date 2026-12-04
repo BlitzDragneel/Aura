@@ -60127,14 +60127,22 @@
     49732.3
    ],
    "R": 1217.743,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-04",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 51449.1,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.121,
+   "R_tp1": 0.379,
+   "pips": 147.0,
+   "closed_ms": 1796369220000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 142 closed, avg +0.15R, 80% won."
   },
   {
    "id": "NAS100-S6-1796367600000",
@@ -60507,6 +60515,165 @@
    ],
    "day": "2026-12-04",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "XAUUSD-S5-1796369400000",
+   "symbol": "XAUUSD",
+   "setup": "S5",
+   "side": "sell",
+   "why": "London open drive",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "London",
+    "with_trend": false
+   },
+   "logged_ms": 1796369400000,
+   "ref_price": 3648.2,
+   "stop": 3666.63,
+   "targets": [
+    3641.25,
+    3632.59,
+    3621.98
+   ],
+   "R": 18.429,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "XAGUSD-S5-1796369400000",
+   "symbol": "XAGUSD",
+   "setup": "S5",
+   "side": "sell",
+   "why": "London open drive",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1796369400000,
+   "ref_price": 43.31,
+   "stop": 43.746,
+   "targets": [
+    43.09,
+    42.89,
+    42.64
+   ],
+   "R": 0.4364,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "XRPUSD-S5-1796369400000",
+   "symbol": "XRPUSD",
+   "setup": "S5",
+   "side": "sell",
+   "why": "London open drive",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "normal",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1796369400000,
+   "ref_price": 0.8398,
+   "stop": 0.856979,
+   "targets": [
+    0.832396,
+    0.826796,
+    0.814513
+   ],
+   "R": 0.0171786,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "AVAXUSD-S5-1796369400000",
+   "symbol": "AVAXUSD",
+   "setup": "S5",
+   "side": "sell",
+   "why": "London open drive",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1796369400000,
+   "ref_price": 6.112,
+   "stop": 6.2306,
+   "targets": [
+    6.0566,
+    6.011,
+    5.9446
+   ],
+   "R": 0.11864,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "LTCUSD-S5-1796369400000",
+   "symbol": "LTCUSD",
+   "setup": "S5",
+   "side": "sell",
+   "why": "London open drive",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1796369400000,
+   "ref_price": 39.47,
+   "stop": 40.14,
+   "targets": [
+    39.06,
+    38.74,
+    38.438
+   ],
+   "R": 0.67,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-04",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -60722,12 +60889,12 @@
     "grade": "PAPER"
    },
    "BTCUSD S6": {
-    "n": 14,
-    "avg_R": 0.419,
-    "t": 2.97,
-    "win": 0.929,
-    "total_R": 5.87,
-    "grade": "PAPER"
+    "n": 15,
+    "avg_R": 0.399,
+    "t": 3.01,
+    "win": 0.933,
+    "total_R": 5.99,
+    "grade": "PROMISING"
    },
    "BTCUSD S7": {
     "n": 11,
@@ -61391,11 +61558,11 @@
     "total_R": -19.97
    },
    "S6": {
-    "n": 194,
+    "n": 195,
     "avg_R": 0.058,
-    "t": 1.03,
-    "win": 0.732,
-    "total_R": 11.21
+    "t": 1.04,
+    "win": 0.733,
+    "total_R": 11.33
    },
    "S7": {
     "n": 154,
@@ -61406,13 +61573,13 @@
    }
   },
   "all": {
-   "n": 1524,
+   "n": 1525,
    "avg_R": -0.005,
    "t": -0.27,
    "win": 0.677,
-   "total_R": -8.37
+   "total_R": -8.25
   },
-  "open": 16
+  "open": 20
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -61815,11 +61982,11 @@
    "total_R": -15.25
   },
   "S6 | Asia": {
-   "n": 194,
+   "n": 195,
    "avg_R": 0.058,
-   "t": 1.03,
-   "win": 0.732,
-   "total_R": 11.21
+   "t": 1.04,
+   "win": 0.733,
+   "total_R": 11.33
   },
   "S6 | against trend": {
    "n": 52,
@@ -61829,11 +61996,11 @@
    "total_R": -9.48
   },
   "S6 | compressed": {
-   "n": 87,
-   "avg_R": 0.071,
-   "t": 0.78,
-   "win": 0.713,
-   "total_R": 6.22
+   "n": 88,
+   "avg_R": 0.072,
+   "t": 0.79,
+   "win": 0.716,
+   "total_R": 6.34
   },
   "S6 | expanding": {
    "n": 13,
@@ -61850,11 +62017,11 @@
    "total_R": 3.34
   },
   "S6 | vol high": {
-   "n": 24,
-   "avg_R": 0.151,
-   "t": 1.21,
-   "win": 0.833,
-   "total_R": 3.64
+   "n": 25,
+   "avg_R": 0.15,
+   "t": 1.25,
+   "win": 0.84,
+   "total_R": 3.76
   },
   "S6 | vol low": {
    "n": 29,
@@ -61871,11 +62038,11 @@
    "total_R": 2.66
   },
   "S6 | with trend": {
-   "n": 142,
+   "n": 143,
    "avg_R": 0.146,
-   "t": 2.39,
-   "win": 0.803,
-   "total_R": 20.69
+   "t": 2.41,
+   "win": 0.804,
+   "total_R": 20.81
   },
   "S7 | Asia": {
    "n": 50,
@@ -61981,6 +62148,15 @@
    "win": 0.434,
    "total_R": -18.67,
    "signals": 99
+  },
+  "S6 with": {
+   "state": "earned",
+   "n": 15,
+   "avg_R": 0.144,
+   "t": 1.59,
+   "win": 0.8,
+   "total_R": 2.15,
+   "signals": 143
   },
   "S5 with": {
    "state": "muted",
@@ -62259,6 +62435,15 @@
    "cell": "S4 with",
    "frm": "muted",
    "to": null
+  },
+  {
+   "ms": 1796369455884,
+   "cell": "S6 with",
+   "frm": null,
+   "to": "earned",
+   "n": 15,
+   "avg_R": 0.144,
+   "t": 1.59
   }
  ]
 }

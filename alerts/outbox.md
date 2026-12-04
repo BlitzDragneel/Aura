@@ -2330,3 +2330,14 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Silver: BIG MOVE under way right now (moved -0.98 in the last hour, twice its normal hourly range), price ~44.79
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.44R). Logged and scored anyway.
+
+## 2026-12-04 07:30:55 UTC
+⚡ Gold: SESSION DRIVE right now (London open drive), price ~3648.2
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+⚡ Silver: SESSION DRIVE right now (London open drive), price ~43.31
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.21R). Logged and scored anyway.
+
+🔁 Learning: daily bias with the trend is now EARNED (trade plans sent again, tagged) after 143 live signals (15 separate moments) averaging +0.14R.
