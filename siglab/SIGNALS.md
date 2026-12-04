@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 18:45 UTC
+Updated 2026-12-04 19:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-04 18:45 UTC
 
 ## Latest signals
 
+- 04 Dec 19:00 BTCUSD buy S3 @ 48975.0 SL 47842.99 → open
 - 04 Dec 17:45 XRPUSD buy S3 @ 0.7816 SL 0.765793 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 147 closed, avg -0.17R, 60% won.
 - 04 Dec 15:00 US30 sell S2 @ 51097.39 SL 51231.89 → closed SL -1.08R. Stopped out after 18 min. The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 99 closed, avg -0.33R, 50% won.
 - 04 Dec 14:00 SUIUSD sell S5 @ 0.6364 SL 0.649136 → closed TP3 +1.07R. TP3 after 107 min (best 1.6R, worst -0.3R). Lesson so far: session drive with the trend: 108 closed, avg -0.12R, 58% won.
@@ -171,4 +172,3 @@ Updated 2026-12-04 18:45 UTC
 - 04 Dec 01:30 US30 sell S4 @ 51133.78 SL 51263.57 → closed TP3 +1.02R. TP3 after 89 min (best 1.6R, worst -0.1R). Lesson so far: fib pullback against the trend: 131 closed, avg -0.22R, 60% won.
 - 04 Dec 01:30 XAGUSD buy S1 @ 46.12 SL 45.676 → closed SL -1.07R. Stopped out after 36 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 249 closed, avg +0.16R, 74% won.
 - 04 Dec 01:30 XAUUSD buy S4 @ 3751.5 SL 3729.99 → closed SL -1.01R. Stopped out after 43 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 128 closed, avg -0.03R, 64% won.
-- 04 Dec 01:15 LTCUSD sell S4 @ 40.46 SL 41.266 → closed TP3 +0.83R. TP3 after 280 min (best 1.3R, worst -0.0R). Lesson so far: fib pullback with the trend: 132 closed, avg -0.03R, 64% won.
