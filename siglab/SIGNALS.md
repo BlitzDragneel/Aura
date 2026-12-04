@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 00:15 UTC
+Updated 2026-12-04 00:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Updated 2026-12-04 00:15 UTC
 | AVAXUSD S1 | 18 | 0.047 | 0.23 | 0.667 | PROMISING |
 | AVAXUSD S2 | 18 | 0.191 | 0.99 | 0.778 | PROMISING |
 | AVAXUSD S3 | 18 | 0.113 | 0.67 | 0.778 | PROMISING |
-| AVAXUSD S4 | 18 | 0.011 | 0.06 | 0.667 | PROMISING |
+| AVAXUSD S4 | 19 | 0.03 | 0.16 | 0.684 | PROMISING |
 | AVAXUSD S5 | 12 | -0.406 | -2.03 | 0.5 | PAPER |
 | AVAXUSD S6 | 14 | 0.124 | 0.64 | 0.786 | PAPER |
 | AVAXUSD S7 | 11 | 0.109 | 0.42 | 0.727 | PAPER |
@@ -35,7 +35,7 @@ Updated 2026-12-04 00:15 UTC
 | DOGEUSD S1 | 18 | 0.403 | 3.2 | 0.944 | PROMISING |
 | DOGEUSD S2 | 18 | 0.081 | 0.43 | 0.722 | PROMISING |
 | DOGEUSD S3 | 18 | 0.07 | 0.37 | 0.722 | PROMISING |
-| DOGEUSD S4 | 18 | -0.124 | -0.65 | 0.611 | PAPER |
+| DOGEUSD S4 | 19 | -0.096 | -0.52 | 0.632 | PAPER |
 | DOGEUSD S5 | 13 | -0.092 | -0.38 | 0.615 | PAPER |
 | DOGEUSD S6 | 14 | 0.069 | 0.51 | 0.857 | PAPER |
 | DOGEUSD S7 | 10 | 0.122 | 0.55 | 0.8 | PAPER |
@@ -115,11 +115,11 @@ Updated 2026-12-04 00:15 UTC
 - 04 Dec 00:15 XAGUSD sell S4 @ 45.98 SL 46.456 → open
 - 04 Dec 00:00 SUIUSD buy S4 @ 0.65 SL 0.63255 → open
 - 04 Dec 00:00 LINKUSD sell S1 @ 8.593 SL 8.7756 → open
-- 04 Dec 00:00 AVAXUSD buy S4 @ 6.233 SL 6.0869 → open
+- 04 Dec 00:00 AVAXUSD buy S4 @ 6.233 SL 6.0869 → closed TP3 +0.37R. TP3 after 29 min (best 0.6R, worst -0.1R). Lesson so far: fib pullback against the trend: 125 closed, avg -0.25R, 58% won.
 - 04 Dec 00:00 AVAXUSD sell S1 @ 6.233 SL 6.3791 → open
 - 04 Dec 00:00 ADAUSD buy S4 @ 0.1406 SL 0.137179 → open
 - 04 Dec 00:00 ADAUSD sell S1 @ 0.1406 SL 0.144021 → open
-- 04 Dec 00:00 DOGEUSD buy S4 @ 0.05639 SL 0.055154 → open
+- 04 Dec 00:00 DOGEUSD buy S4 @ 0.05639 SL 0.055154 → closed TP3 +0.42R. TP3 after 27 min (best 0.7R, worst -0.0R). Lesson so far: fib pullback against the trend: 125 closed, avg -0.25R, 58% won.
 - 04 Dec 00:00 BNBUSD buy S4 @ 519.0 SL 509.01 → open
 - 04 Dec 00:00 BNBUSD sell S1 @ 519.0 SL 528.99 → open
 - 04 Dec 00:00 SOLUSD sell S1 @ 68.74 SL 70.399 → open
