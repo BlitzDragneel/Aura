@@ -2349,3 +2349,10 @@ Market now: trend down, volatility high, London session
 
 ## 2026-12-04 10:01:05 UTC
 🔁 Learning: session drive with the trend is now back to normal.
+
+## 2026-12-04 11:01:03 UTC
+🌅 OMEGA morning read
+Bitcoin 51,237.10 | 1h trend down | vol extreme | typical day range 3.26% | big 4h move chance 33% | day WATCH · swing WATCH · hold CONFIRMED
+Gold 3,653.50 | 1h trend flat | vol normal | typical day range 1.67% | big 4h move chance 26% | day WAIT · swing WATCH · hold WAIT
+Silver 43.57 | 1h trend flat | vol normal | typical day range 3.4% | big 4h move chance 34% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
