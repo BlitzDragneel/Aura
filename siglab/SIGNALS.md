@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 14:01 UTC
+Updated 2026-12-04 14:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -64,7 +64,7 @@ Updated 2026-12-04 14:01 UTC
 | NAS100 S2 | 6 | 0.178 | 1.97 | 0.667 | PAPER |
 | NAS100 S3 | 6 | 0.645 | 1.37 | 0.667 | PAPER |
 | NAS100 S4 | 7 | 0.048 | 0.2 | 0.571 | PAPER |
-| NAS100 S5 | 6 | -0.135 | -0.45 | 0.667 | PAPER |
+| NAS100 S5 | 7 | 0.016 | 0.05 | 0.714 | PAPER |
 | NAS100 S6 | 7 | 0.036 | 0.08 | 0.571 | PAPER |
 | NAS100 S7 | 4 | 0.366 | 0.52 | 0.5 | PAPER |
 | SOLUSD S1 | 19 | 0.141 | 0.77 | 0.737 | PROMISING |
@@ -116,7 +116,7 @@ Updated 2026-12-04 14:01 UTC
 - 04 Dec 14:00 LINKUSD sell S5 @ 8.506 SL 8.6302 → open
 - 04 Dec 14:00 ADAUSD sell S5 @ 0.1394 SL 0.1418 → open
 - 04 Dec 14:00 US30 buy S5 @ 51345.78 SL 51233.21 → open
-- 04 Dec 14:00 NAS100 buy S5 @ 27190.18 SL 27035.23 → open
+- 04 Dec 14:00 NAS100 buy S5 @ 27190.18 SL 27035.23 → closed SL +0.92R. Stopped out after 0 min. The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 57 closed, avg -0.08R, 68% won.
 - 04 Dec 13:45 XAUUSD buy S7 @ 3718.0 SL 3699.44 → open
 - 04 Dec 11:30 US30 sell S3 @ 51220.78 SL 51323.22 → closed SL -1.02R. Stopped out after 120 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 146 closed, avg -0.17R, 60% won.
 - 04 Dec 08:00 BNBUSD sell S2 @ 502.64 SL 511.53 → closed TP2+BE +0.34R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 158 closed, avg +0.13R, 75% won.
