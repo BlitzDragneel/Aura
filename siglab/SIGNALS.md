@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 04:00 UTC
+Updated 2026-12-04 04:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -18,7 +18,7 @@ Updated 2026-12-04 04:00 UTC
 | AVAXUSD S5 | 12 | -0.406 | -2.03 | 0.5 | PAPER |
 | AVAXUSD S6 | 14 | 0.124 | 0.64 | 0.786 | PAPER |
 | AVAXUSD S7 | 11 | 0.109 | 0.42 | 0.727 | PAPER |
-| BNBUSD S1 | 18 | 0.094 | 0.46 | 0.722 | PROMISING |
+| BNBUSD S1 | 19 | 0.118 | 0.61 | 0.737 | PROMISING |
 | BNBUSD S2 | 18 | 0.099 | 0.5 | 0.722 | PROMISING |
 | BNBUSD S3 | 16 | -0.287 | -1.31 | 0.438 | PAPER |
 | BNBUSD S4 | 20 | -0.407 | -2.59 | 0.5 | PAPER |
@@ -146,7 +146,7 @@ Updated 2026-12-04 04:00 UTC
 - 04 Dec 00:00 ADAUSD sell S1 @ 0.1406 SL 0.144021 → open
 - 04 Dec 00:00 DOGEUSD buy S4 @ 0.05639 SL 0.055154 → closed TP3 +0.42R. TP3 after 27 min (best 0.7R, worst -0.0R). Lesson so far: fib pullback against the trend: 125 closed, avg -0.25R, 58% won.
 - 04 Dec 00:00 BNBUSD buy S4 @ 519.0 SL 509.01 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 129 closed, avg -0.23R, 59% won.
-- 04 Dec 00:00 BNBUSD sell S1 @ 519.0 SL 528.99 → open
+- 04 Dec 00:00 BNBUSD sell S1 @ 519.0 SL 528.99 → closed TP3 +0.54R. TP3 after 252 min (best 0.9R, worst -0.7R). Lesson so far: trend pullback with the trend: 255 closed, avg +0.15R, 73% won.
 - 04 Dec 00:00 SOLUSD sell S1 @ 68.74 SL 70.399 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 251 closed, avg +0.15R, 73% won.
 - 04 Dec 00:00 ETHUSD sell S1 @ 1613.85 SL 1648.52 → open
 - 04 Dec 00:00 NAS100 buy S1 @ 27592.91 SL 27429.91 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 248 closed, avg +0.16R, 74% won.
