@@ -2376,3 +2376,8 @@ Market now: trend up, volatility normal, New York session
 
 ## 2026-12-04 14:45:59 UTC
 🔁 Learning: session drive with the trend is now back to normal.
+
+## 2026-12-04 15:01:15 UTC
+⚡ Dow 30: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~51097.39
+Market now: trend up, volatility high, New York session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.35R). Logged and scored anyway.
