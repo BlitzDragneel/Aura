@@ -2301,3 +2301,10 @@ Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.37R). Logged and scored anyway.
 
 🔁 Learning: fib pullback with the trend is now MUTED (no trade plans) after 129 live signals (54 separate moments) averaging -0.15R.
+
+## 2026-12-04 02:31:01 UTC
+⚡ Dow 30: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~51130.78
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+🔁 Learning: fib pullback with the trend is now back to normal.
