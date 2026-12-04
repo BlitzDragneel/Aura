@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 15:15 UTC
+Updated 2026-12-04 15:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -82,7 +82,7 @@ Updated 2026-12-04 15:15 UTC
 | SUIUSD S6 | 15 | 0.059 | 0.3 | 0.733 | PROMISING |
 | SUIUSD S7 | 11 | 0.28 | 1.19 | 0.818 | PAPER |
 | US30 S1 | 6 | -0.395 | -0.91 | 0.333 | PAPER |
-| US30 S2 | 6 | -0.314 | -0.92 | 0.5 | PAPER |
+| US30 S2 | 7 | -0.423 | -1.37 | 0.429 | PAPER |
 | US30 S3 | 7 | -0.034 | -0.2 | 0.714 | PAPER |
 | US30 S4 | 8 | -0.138 | -0.48 | 0.625 | PAPER |
 | US30 S5 | 7 | 0.639 | 1.24 | 0.714 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-04 15:15 UTC
 
 ## Latest signals
 
-- 04 Dec 15:00 US30 sell S2 @ 51097.39 SL 51231.89 → open
+- 04 Dec 15:00 US30 sell S2 @ 51097.39 SL 51231.89 → closed SL -1.08R. Stopped out after 18 min. The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 99 closed, avg -0.33R, 50% won.
 - 04 Dec 14:00 SUIUSD sell S5 @ 0.6364 SL 0.649136 → open
 - 04 Dec 14:00 LINKUSD sell S5 @ 8.506 SL 8.6302 → open
 - 04 Dec 14:00 ADAUSD sell S5 @ 0.1394 SL 0.1418 → open
