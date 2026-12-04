@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-04 14:15 UTC
+Updated 2026-12-04 14:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -101,7 +101,7 @@ Updated 2026-12-04 14:15 UTC
 | XAUUSD S4 | 19 | 0.102 | 0.53 | 0.684 | PROMISING |
 | XAUUSD S5 | 14 | -0.143 | -0.73 | 0.643 | PAPER |
 | XAUUSD S6 | 15 | -0.056 | -0.28 | 0.667 | PAPER |
-| XAUUSD S7 | 11 | -0.003 | -0.02 | 0.727 | PAPER |
+| XAUUSD S7 | 12 | 0.044 | 0.22 | 0.75 | PAPER |
 | XRPUSD S1 | 19 | 0.343 | 2.03 | 0.842 | PROMISING |
 | XRPUSD S2 | 19 | -0.046 | -0.26 | 0.684 | PAPER |
 | XRPUSD S3 | 17 | -0.185 | -0.9 | 0.588 | PAPER |
@@ -117,7 +117,7 @@ Updated 2026-12-04 14:15 UTC
 - 04 Dec 14:00 ADAUSD sell S5 @ 0.1394 SL 0.1418 → open
 - 04 Dec 14:00 US30 buy S5 @ 51345.78 SL 51233.21 → open
 - 04 Dec 14:00 NAS100 buy S5 @ 27190.18 SL 27035.23 → closed SL +0.92R. Stopped out after 0 min. The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 57 closed, avg -0.08R, 68% won.
-- 04 Dec 13:45 XAUUSD buy S7 @ 3718.0 SL 3699.44 → open
+- 04 Dec 13:45 XAUUSD buy S7 @ 3718.0 SL 3699.44 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 61 closed, avg -0.03R, 66% won.
 - 04 Dec 11:30 US30 sell S3 @ 51220.78 SL 51323.22 → closed SL -1.02R. Stopped out after 120 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 146 closed, avg -0.17R, 60% won.
 - 04 Dec 08:00 BNBUSD sell S2 @ 502.64 SL 511.53 → closed TP2+BE +0.34R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 158 closed, avg +0.13R, 75% won.
 - 04 Dec 08:00 BTCUSD sell S2 @ 50586.0 SL 51806.11 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 158 closed, avg +0.13R, 75% won.
