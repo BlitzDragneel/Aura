@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-04T11:30:52.073425+00:00",
+ "asof": "2026-12-04T11:45:56.768786+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 43.76,
-  "bar": "2026-12-04T11:15:00+00:00",
+  "price": 43.84,
+  "bar": "2026-12-04T11:30:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 43.76,
-    "ma20": 43.4735,
-    "ma50": 44.420199999999994,
-    "slope_atr": -0.04,
-    "bar": "2026-12-04T11:15:00+00:00"
+    "close": 43.84,
+    "ma20": 43.487,
+    "ma50": 44.3784,
+    "slope_atr": 0.24,
+    "bar": "2026-12-04T11:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 3.32,
   "spot": {
-   "price": 43.652,
-   "bid": 43.6317,
-   "ask": 43.6723,
-   "spread": 0.0406,
+   "price": 43.73505,
+   "bid": 43.715,
+   "ask": 43.7551,
+   "spread": 0.0401,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.247
+   "perp_premium_pct": 0.24
   },
   "funding": {
-   "rate": 0.0001802315846484,
+   "rate": 0.0001758179218839,
    "next_time": 1796400000000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 43.76; volatility regime normal (hourly ATR 0.967% of price, 58.6th percentile).",
-    "Spot XAGUSD 43.65; the perpetual trades +0.25% from spot."
+    "Price 43.84; volatility regime normal (hourly ATR 0.967% of price, 58.6th percentile).",
+    "Spot XAGUSD 43.74; the perpetual trades +0.24% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 1829,
+ "runs": 1830,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
