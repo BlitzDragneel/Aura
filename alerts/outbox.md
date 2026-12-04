@@ -2262,3 +2262,8 @@ Market now: trend up, volatility normal, late session
 ⚡ Silver: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~45.98
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.24R). Logged and scored anyway.
+
+## 2026-12-04 00:46:05 UTC
+⚡ Nasdaq 100: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~27600.68
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
