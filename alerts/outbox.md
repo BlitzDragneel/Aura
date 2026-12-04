@@ -2341,3 +2341,8 @@ Market now: trend down, volatility normal, London session
 ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.21R). Logged and scored anyway.
 
 🔁 Learning: daily bias with the trend is now EARNED (trade plans sent again, tagged) after 143 live signals (15 separate moments) averaging +0.14R.
+
+## 2026-12-04 08:01:09 UTC
+⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~50586.0
+Market now: trend down, volatility high, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
