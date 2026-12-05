@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-05 13:00 UTC
+Updated 2026-12-05 13:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -45,10 +45,10 @@ Updated 2026-12-05 13:00 UTC
 | ETHUSD S4 | 21 | -0.016 | -0.1 | 0.714 | PAPER |
 | ETHUSD S5 | 12 | -0.004 | -0.02 | 0.667 | PAPER |
 | ETHUSD S6 | 15 | 0.345 | 1.78 | 0.867 | PROMISING |
-| ETHUSD S7 | 14 | 0.396 | 1.97 | 0.857 | PAPER |
+| ETHUSD S7 | 15 | 0.381 | 2.03 | 0.867 | PROMISING |
 | LINKUSD S1 | 20 | 0.096 | 0.55 | 0.75 | PROMISING |
 | LINKUSD S2 | 20 | 0.182 | 1.08 | 0.8 | PROMISING |
-| LINKUSD S3 | 16 | -0.499 | -2.58 | 0.375 | PAPER |
+| LINKUSD S3 | 17 | -0.53 | -2.88 | 0.353 | PAPER |
 | LINKUSD S4 | 20 | -0.181 | -1.04 | 0.6 | PAPER |
 | LINKUSD S5 | 12 | -0.046 | -0.17 | 0.583 | PAPER |
 | LINKUSD S6 | 15 | -0.052 | -0.3 | 0.733 | PAPER |
@@ -116,10 +116,10 @@ Updated 2026-12-05 13:00 UTC
 - 05 Dec 13:00 AVAXUSD buy S3 @ 5.095 SL 4.9239 → open
 - 05 Dec 13:00 BNBUSD buy S3 @ 413.15 SL 400.62 → open
 - 05 Dec 13:00 SOLUSD sell S2 @ 53.9 SL 55.828 → open
-- 05 Dec 13:00 ETHUSD sell S7 @ 1281.04 SL 1326.02 → open
+- 05 Dec 13:00 ETHUSD sell S7 @ 1281.04 SL 1326.02 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 104 closed, avg +0.31R, 84% won.
 - 05 Dec 13:00 ETHUSD buy S3 @ 1281.04 SL 1236.06 → open
 - 05 Dec 13:00 XAGUSD buy S3 @ 45.89 SL 45.71 → open
-- 05 Dec 12:30 LINKUSD buy S3 @ 7.181 SL 6.9049 → open
+- 05 Dec 12:30 LINKUSD buy S3 @ 7.181 SL 6.9049 → closed SL -1.02R. Stopped out after 38 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.2R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade against the trend: 159 closed, avg -0.15R, 62% won.
 - 05 Dec 12:30 AVAXUSD sell S2 @ 5.227 SL 5.4277 → open
 - 05 Dec 11:00 LTCUSD sell S4 @ 33.59 SL 34.88 → closed TP3 +0.70R. TP3 after 92 min (best 1.0R, worst -0.1R). Lesson so far: fib pullback with the trend: 143 closed, avg -0.01R, 66% won.
 - 05 Dec 11:00 XRPUSD sell S1 @ 0.7477 SL 0.776564 → closed TP3 +0.84R. TP3 after 109 min (best 1.3R, worst -0.1R). Lesson so far: trend pullback with the trend: 272 closed, avg +0.16R, 75% won.
