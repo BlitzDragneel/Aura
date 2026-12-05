@@ -1,13 +1,13 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-05 07:30 UTC
+Updated 2026-12-05 07:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 19 | 0.299 | 1.54 | 0.789 | PROMISING |
 | ADAUSD S2 | 19 | -0.07 | -0.37 | 0.632 | PAPER |
 | ADAUSD S3 | 16 | 0.089 | 0.48 | 0.75 | PROMISING |
-| ADAUSD S4 | 20 | -0.155 | -0.95 | 0.65 | PAPER |
+| ADAUSD S4 | 21 | -0.196 | -1.22 | 0.619 | PAPER |
 | ADAUSD S5 | 9 | 0.107 | 0.35 | 0.667 | PAPER |
 | ADAUSD S6 | 15 | -0.072 | -0.45 | 0.733 | PAPER |
 | ADAUSD S7 | 12 | 0.4 | 2.25 | 0.917 | PAPER |
@@ -105,7 +105,7 @@ Updated 2026-12-05 07:30 UTC
 | XRPUSD S1 | 19 | 0.343 | 2.03 | 0.842 | PROMISING |
 | XRPUSD S2 | 19 | -0.046 | -0.26 | 0.684 | PAPER |
 | XRPUSD S3 | 18 | -0.171 | -0.89 | 0.611 | PAPER |
-| XRPUSD S4 | 19 | -0.248 | -1.29 | 0.526 | PAPER |
+| XRPUSD S4 | 20 | -0.216 | -1.17 | 0.55 | PAPER |
 | XRPUSD S5 | 13 | -0.102 | -0.44 | 0.615 | PAPER |
 | XRPUSD S6 | 15 | 0.117 | 0.55 | 0.733 | PROMISING |
 | XRPUSD S7 | 9 | 0.172 | 0.91 | 0.889 | PAPER |
@@ -117,14 +117,14 @@ Updated 2026-12-05 07:30 UTC
 - 05 Dec 06:00 LINKUSD sell S1 @ 7.444 SL 7.7141 → open
 - 05 Dec 06:00 AVAXUSD sell S1 @ 5.415 SL 5.6178 → open
 - 05 Dec 06:00 DOGEUSD sell S1 @ 0.04618 SL 0.048308 → open
-- 05 Dec 06:00 XRPUSD buy S4 @ 0.734 SL 0.705079 → open
+- 05 Dec 06:00 XRPUSD buy S4 @ 0.734 SL 0.705079 → closed TP3 +0.39R. TP3 after 90 min (best 0.6R, worst -0.1R). Lesson so far: fib pullback against the trend: 132 closed, avg -0.21R, 60% won.
 - 05 Dec 05:30 SUIUSD buy S2 @ 0.5679 SL 0.543107 → open
 - 05 Dec 05:00 SOLUSD sell S1 @ 56.93 SL 59.346 → open
 - 05 Dec 05:00 ETHUSD sell S1 @ 1401.29 SL 1448.89 → open
 - 05 Dec 04:45 BTCUSD sell S1 @ 44610.2 SL 46371.08 → open
 - 05 Dec 03:45 SUIUSD sell S1 @ 0.5527 SL 0.577264 → open
 - 05 Dec 03:45 LTCUSD sell S1 @ 34.04 SL 35.299 → open
-- 05 Dec 03:00 ADAUSD sell S4 @ 0.1185 SL 0.123471 → open
+- 05 Dec 03:00 ADAUSD sell S4 @ 0.1185 SL 0.123471 → closed SL -1.01R. Stopped out after 271 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 141 closed, avg -0.01R, 67% won.
 - 05 Dec 03:00 DOGEUSD sell S4 @ 0.04555 SL 0.047689 → open
 - 05 Dec 00:45 XAGUSD sell S4 @ 46.35 SL 46.876 → open
 - 05 Dec 00:30 XAGUSD buy S1 @ 46.32 SL 45.794 → open
