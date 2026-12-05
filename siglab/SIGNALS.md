@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-05 13:45 UTC
+Updated 2026-12-05 14:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Updated 2026-12-05 13:45 UTC
 | ADAUSD S6 | 15 | -0.072 | -0.45 | 0.733 | PAPER |
 | ADAUSD S7 | 12 | 0.4 | 2.25 | 0.917 | PAPER |
 | AVAXUSD S1 | 20 | 0.082 | 0.43 | 0.7 | PROMISING |
-| AVAXUSD S2 | 19 | 0.127 | 0.65 | 0.737 | PROMISING |
+| AVAXUSD S2 | 20 | 0.142 | 0.77 | 0.75 | PROMISING |
 | AVAXUSD S3 | 20 | 0.108 | 0.72 | 0.8 | PROMISING |
 | AVAXUSD S4 | 20 | 0.047 | 0.27 | 0.7 | PROMISING |
 | AVAXUSD S5 | 13 | -0.344 | -1.77 | 0.538 | PAPER |
@@ -76,7 +76,7 @@ Updated 2026-12-05 13:45 UTC
 | SOLUSD S7 | 13 | 0.111 | 0.55 | 0.769 | PAPER |
 | SUIUSD S1 | 20 | 0.113 | 0.63 | 0.75 | PROMISING |
 | SUIUSD S2 | 20 | 0.066 | 0.33 | 0.65 | PROMISING |
-| SUIUSD S3 | 18 | -0.041 | -0.22 | 0.667 | PAPER |
+| SUIUSD S3 | 19 | -0.014 | -0.08 | 0.684 | PAPER |
 | SUIUSD S4 | 20 | -0.077 | -0.49 | 0.7 | PAPER |
 | SUIUSD S5 | 12 | 0.082 | 0.32 | 0.667 | PAPER |
 | SUIUSD S6 | 15 | 0.059 | 0.3 | 0.733 | PROMISING |
@@ -90,7 +90,7 @@ Updated 2026-12-05 13:45 UTC
 | US30 S7 | 6 | -0.099 | -0.23 | 0.5 | PAPER |
 | XAGUSD S1 | 19 | 0.039 | 0.2 | 0.684 | PROMISING |
 | XAGUSD S2 | 19 | -0.231 | -1.26 | 0.579 | PAPER |
-| XAGUSD S3 | 19 | 0.139 | 0.83 | 0.789 | PROMISING |
+| XAGUSD S3 | 20 | 0.132 | 0.83 | 0.75 | PROMISING |
 | XAGUSD S4 | 21 | -0.379 | -2.61 | 0.476 | PAPER |
 | XAGUSD S5 | 11 | -0.25 | -1.03 | 0.545 | PAPER |
 | XAGUSD S6 | 15 | -0.198 | -1.4 | 0.733 | PAPER |
@@ -112,15 +112,15 @@ Updated 2026-12-05 13:45 UTC
 
 ## Latest signals
 
-- 05 Dec 13:00 SUIUSD buy S3 @ 0.5234 SL 0.503079 → open
+- 05 Dec 13:00 SUIUSD buy S3 @ 0.5234 SL 0.503079 → closed TP3 +0.47R. TP3 after 46 min (best 0.8R, worst -0.5R). Lesson so far: stretch fade against the trend: 163 closed, avg -0.15R, 62% won.
 - 05 Dec 13:00 AVAXUSD buy S3 @ 5.095 SL 4.9239 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 160 closed, avg -0.16R, 61% won.
 - 05 Dec 13:00 BNBUSD buy S3 @ 413.15 SL 400.62 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 161 closed, avg -0.16R, 62% won.
 - 05 Dec 13:00 SOLUSD sell S2 @ 53.9 SL 55.828 → open
 - 05 Dec 13:00 ETHUSD sell S7 @ 1281.04 SL 1326.02 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 104 closed, avg +0.31R, 84% won.
 - 05 Dec 13:00 ETHUSD buy S3 @ 1281.04 SL 1236.06 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 161 closed, avg -0.16R, 62% won.
-- 05 Dec 13:00 XAGUSD buy S3 @ 45.89 SL 45.71 → open
+- 05 Dec 13:00 XAGUSD buy S3 @ 45.89 SL 45.71 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 85 closed, avg +0.03R, 69% won.
 - 05 Dec 12:30 LINKUSD buy S3 @ 7.181 SL 6.9049 → closed SL -1.02R. Stopped out after 38 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.2R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade against the trend: 159 closed, avg -0.15R, 62% won.
-- 05 Dec 12:30 AVAXUSD sell S2 @ 5.227 SL 5.4277 → open
+- 05 Dec 12:30 AVAXUSD sell S2 @ 5.227 SL 5.4277 → closed TP2+BE +0.43R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 167 closed, avg +0.13R, 77% won.
 - 05 Dec 11:00 LTCUSD sell S4 @ 33.59 SL 34.88 → closed TP3 +0.70R. TP3 after 92 min (best 1.0R, worst -0.1R). Lesson so far: fib pullback with the trend: 143 closed, avg -0.01R, 66% won.
 - 05 Dec 11:00 XRPUSD sell S1 @ 0.7477 SL 0.776564 → closed TP3 +0.84R. TP3 after 109 min (best 1.3R, worst -0.1R). Lesson so far: trend pullback with the trend: 272 closed, avg +0.16R, 75% won.
 - 05 Dec 10:30 LTCUSD sell S2 @ 33.53 SL 34.782 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 160 closed, avg +0.13R, 76% won.
