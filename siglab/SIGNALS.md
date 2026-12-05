@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-05 02:45 UTC
+Updated 2026-12-05 03:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-05 02:45 UTC
 
 ## Latest signals
 
+- 05 Dec 03:00 ADAUSD sell S4 @ 0.1185 SL 0.123471 → open
+- 05 Dec 03:00 DOGEUSD sell S4 @ 0.04555 SL 0.047689 → open
 - 05 Dec 00:45 XAGUSD sell S4 @ 46.35 SL 46.876 → open
 - 05 Dec 00:30 XAGUSD buy S1 @ 46.32 SL 45.794 → open
 - 05 Dec 00:15 LTCUSD buy S3 @ 33.01 SL 31.852 → closed TP3 +0.40R. TP3 after 28 min (best 0.6R, worst -0.0R). Lesson so far: stretch fade against the trend: 156 closed, avg -0.15R, 62% won.
@@ -170,5 +172,3 @@ Updated 2026-12-05 02:45 UTC
 - 04 Dec 07:00 ETHUSD sell S6 @ 1554.67 SL 1584.54 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 146 closed, avg +0.15R, 81% won.
 - 04 Dec 07:00 US30 buy S6 @ 50964.78 SL 50861.92 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 52 closed, avg -0.18R, 54% won.
 - 04 Dec 07:00 NAS100 sell S6 @ 27019.91 SL 27177.71 → closed TP1+BE +0.21R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 146 closed, avg +0.15R, 81% won.
-- 04 Dec 07:00 BTCUSD sell S6 @ 51448.1 SL 52665.84 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 142 closed, avg +0.15R, 80% won.
-- 04 Dec 07:00 XAGUSD sell S6 @ 43.49 SL 43.926 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 144 closed, avg +0.14R, 81% won.
