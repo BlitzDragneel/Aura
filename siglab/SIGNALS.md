@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-05 13:15 UTC
+Updated 2026-12-05 13:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Updated 2026-12-05 13:15 UTC
 | ADAUSD S7 | 12 | 0.4 | 2.25 | 0.917 | PAPER |
 | AVAXUSD S1 | 20 | 0.082 | 0.43 | 0.7 | PROMISING |
 | AVAXUSD S2 | 19 | 0.127 | 0.65 | 0.737 | PROMISING |
-| AVAXUSD S3 | 19 | 0.11 | 0.7 | 0.789 | PROMISING |
+| AVAXUSD S3 | 20 | 0.108 | 0.72 | 0.8 | PROMISING |
 | AVAXUSD S4 | 20 | 0.047 | 0.27 | 0.7 | PROMISING |
 | AVAXUSD S5 | 13 | -0.344 | -1.77 | 0.538 | PAPER |
 | AVAXUSD S6 | 15 | 0.143 | 0.79 | 0.8 | PROMISING |
@@ -113,7 +113,7 @@ Updated 2026-12-05 13:15 UTC
 ## Latest signals
 
 - 05 Dec 13:00 SUIUSD buy S3 @ 0.5234 SL 0.503079 → open
-- 05 Dec 13:00 AVAXUSD buy S3 @ 5.095 SL 4.9239 → open
+- 05 Dec 13:00 AVAXUSD buy S3 @ 5.095 SL 4.9239 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 160 closed, avg -0.16R, 61% won.
 - 05 Dec 13:00 BNBUSD buy S3 @ 413.15 SL 400.62 → open
 - 05 Dec 13:00 SOLUSD sell S2 @ 53.9 SL 55.828 → open
 - 05 Dec 13:00 ETHUSD sell S7 @ 1281.04 SL 1326.02 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 104 closed, avg +0.31R, 84% won.
