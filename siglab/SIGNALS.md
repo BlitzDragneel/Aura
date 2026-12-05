@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-05 13:30 UTC
+Updated 2026-12-05 13:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Updated 2026-12-05 13:30 UTC
 | AVAXUSD S7 | 12 | 0.171 | 0.7 | 0.75 | PAPER |
 | BNBUSD S1 | 20 | 0.133 | 0.72 | 0.75 | PROMISING |
 | BNBUSD S2 | 20 | 0.113 | 0.64 | 0.75 | PROMISING |
-| BNBUSD S3 | 17 | -0.267 | -1.29 | 0.471 | PAPER |
+| BNBUSD S3 | 18 | -0.249 | -1.27 | 0.5 | PAPER |
 | BNBUSD S4 | 21 | -0.385 | -2.54 | 0.524 | PAPER |
 | BNBUSD S5 | 10 | -0.231 | -0.93 | 0.6 | PAPER |
 | BNBUSD S6 | 15 | 0.215 | 1.1 | 0.8 | PROMISING |
@@ -41,7 +41,7 @@ Updated 2026-12-05 13:30 UTC
 | DOGEUSD S7 | 11 | 0.177 | 0.85 | 0.818 | PAPER |
 | ETHUSD S1 | 21 | 0.044 | 0.26 | 0.714 | PROMISING |
 | ETHUSD S2 | 20 | -0.106 | -0.69 | 0.7 | PAPER |
-| ETHUSD S3 | 18 | -0.223 | -1.1 | 0.556 | PAPER |
+| ETHUSD S3 | 19 | -0.208 | -1.08 | 0.579 | PAPER |
 | ETHUSD S4 | 21 | -0.016 | -0.1 | 0.714 | PAPER |
 | ETHUSD S5 | 12 | -0.004 | -0.02 | 0.667 | PAPER |
 | ETHUSD S6 | 15 | 0.345 | 1.78 | 0.867 | PROMISING |
@@ -114,10 +114,10 @@ Updated 2026-12-05 13:30 UTC
 
 - 05 Dec 13:00 SUIUSD buy S3 @ 0.5234 SL 0.503079 → open
 - 05 Dec 13:00 AVAXUSD buy S3 @ 5.095 SL 4.9239 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 160 closed, avg -0.16R, 61% won.
-- 05 Dec 13:00 BNBUSD buy S3 @ 413.15 SL 400.62 → open
+- 05 Dec 13:00 BNBUSD buy S3 @ 413.15 SL 400.62 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 161 closed, avg -0.16R, 62% won.
 - 05 Dec 13:00 SOLUSD sell S2 @ 53.9 SL 55.828 → open
 - 05 Dec 13:00 ETHUSD sell S7 @ 1281.04 SL 1326.02 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 104 closed, avg +0.31R, 84% won.
-- 05 Dec 13:00 ETHUSD buy S3 @ 1281.04 SL 1236.06 → open
+- 05 Dec 13:00 ETHUSD buy S3 @ 1281.04 SL 1236.06 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 161 closed, avg -0.16R, 62% won.
 - 05 Dec 13:00 XAGUSD buy S3 @ 45.89 SL 45.71 → open
 - 05 Dec 12:30 LINKUSD buy S3 @ 7.181 SL 6.9049 → closed SL -1.02R. Stopped out after 38 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.2R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade against the trend: 159 closed, avg -0.15R, 62% won.
 - 05 Dec 12:30 AVAXUSD sell S2 @ 5.227 SL 5.4277 → open
