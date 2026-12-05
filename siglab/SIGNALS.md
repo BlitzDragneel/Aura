@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-05 17:30 UTC
+Updated 2026-12-05 17:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-05 17:30 UTC
 
 ## Latest signals
 
+- 05 Dec 17:45 ADAUSD sell S3 @ 0.1238 SL 0.12735 → open
 - 05 Dec 13:00 SUIUSD buy S3 @ 0.5234 SL 0.503079 → closed TP3 +0.47R. TP3 after 46 min (best 0.8R, worst -0.5R). Lesson so far: stretch fade against the trend: 163 closed, avg -0.15R, 62% won.
 - 05 Dec 13:00 AVAXUSD buy S3 @ 5.095 SL 4.9239 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 160 closed, avg -0.16R, 61% won.
 - 05 Dec 13:00 BNBUSD buy S3 @ 413.15 SL 400.62 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 161 closed, avg -0.16R, 62% won.
@@ -171,4 +172,3 @@ Updated 2026-12-05 17:30 UTC
 - 04 Dec 23:00 ADAUSD buy S3 @ 0.1219 SL 0.118114 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 153 closed, avg -0.15R, 61% won.
 - 04 Dec 23:00 DOGEUSD sell S7 @ 0.04737 SL 0.049026 → closed TP3 +0.73R. TP3 after 7 min (best 1.7R, worst -0.3R). Lesson so far: big move with the trend: 95 closed, avg +0.28R, 83% won.
 - 04 Dec 23:00 XRPUSD sell S7 @ 0.727 SL 0.748229 → closed TP3 +0.97R. TP3 after 7 min (best 2.0R, worst -0.1R). Lesson so far: big move with the trend: 95 closed, avg +0.28R, 83% won.
-- 04 Dec 23:00 BNBUSD sell S7 @ 432.19 SL 444.97 → closed TP3 +0.86R. TP3 after 7 min (best 1.5R, worst -0.2R). Lesson so far: big move with the trend: 95 closed, avg +0.28R, 83% won.
