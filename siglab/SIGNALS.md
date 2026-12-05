@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-05 02:15 UTC
+Updated 2026-12-05 02:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Updated 2026-12-05 02:15 UTC
 | ETHUSD S1 | 20 | 0.04 | 0.22 | 0.7 | PROMISING |
 | ETHUSD S2 | 19 | -0.119 | -0.74 | 0.684 | PAPER |
 | ETHUSD S3 | 18 | -0.223 | -1.1 | 0.556 | PAPER |
-| ETHUSD S4 | 20 | -0.035 | -0.21 | 0.7 | PAPER |
+| ETHUSD S4 | 21 | -0.016 | -0.1 | 0.714 | PAPER |
 | ETHUSD S5 | 12 | -0.004 | -0.02 | 0.667 | PAPER |
 | ETHUSD S6 | 15 | 0.345 | 1.78 | 0.867 | PROMISING |
 | ETHUSD S7 | 14 | 0.396 | 1.97 | 0.857 | PAPER |
@@ -118,7 +118,7 @@ Updated 2026-12-05 02:15 UTC
 - 05 Dec 00:15 AVAXUSD sell S4 @ 5.375 SL 5.5616 → closed TP2+BE +0.38R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 139 closed, avg -0.01R, 66% won.
 - 05 Dec 00:15 DOGEUSD buy S3 @ 0.04604 SL 0.044076 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 156 closed, avg -0.15R, 62% won.
 - 05 Dec 00:15 SOLUSD sell S4 @ 56.51 SL 58.817 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 138 closed, avg -0.01R, 66% won.
-- 05 Dec 00:15 ETHUSD sell S4 @ 1406.86 SL 1452.38 → open
+- 05 Dec 00:15 ETHUSD sell S4 @ 1406.86 SL 1452.38 → closed TP2+BE +0.36R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 140 closed, avg -0.01R, 66% won.
 - 05 Dec 00:00 SUIUSD sell S4 @ 0.5549 SL 0.577979 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 135 closed, avg -0.01R, 65% won.
 - 05 Dec 00:00 LINKUSD sell S4 @ 7.558 SL 7.799 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 135 closed, avg -0.01R, 65% won.
 - 05 Dec 00:00 BTCUSD sell S4 @ 45463.2 SL 47068.74 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 135 closed, avg -0.01R, 65% won.
