@@ -2439,3 +2439,8 @@ Market now: trend up, volatility low, London session
 
 ## 2026-12-05 10:00:55 UTC
 👀 Gold swing: WATCH at 3,791.90. Big move likely, direction unknown. daily volatility is high (87th percentile)
+
+## 2026-12-05 10:31:05 UTC
+⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~43629.3
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
