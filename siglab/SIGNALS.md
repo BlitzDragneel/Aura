@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-05 12:30 UTC
+Updated 2026-12-05 12:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Updated 2026-12-05 12:30 UTC
 | LTCUSD S1 | 21 | 0.151 | 0.77 | 0.714 | PROMISING |
 | LTCUSD S2 | 20 | -0.382 | -2.35 | 0.5 | PAPER |
 | LTCUSD S3 | 20 | -0.219 | -1.27 | 0.6 | PAPER |
-| LTCUSD S4 | 20 | -0.062 | -0.3 | 0.6 | PAPER |
+| LTCUSD S4 | 21 | -0.026 | -0.13 | 0.619 | PAPER |
 | LTCUSD S5 | 14 | -0.257 | -1.26 | 0.571 | PAPER |
 | LTCUSD S6 | 15 | 0.085 | 0.43 | 0.733 | PROMISING |
 | LTCUSD S7 | 10 | 0.736 | 4.9 | 1.0 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-05 12:30 UTC
 
 - 05 Dec 12:30 LINKUSD buy S3 @ 7.181 SL 6.9049 → open
 - 05 Dec 12:30 AVAXUSD sell S2 @ 5.227 SL 5.4277 → open
-- 05 Dec 11:00 LTCUSD sell S4 @ 33.59 SL 34.88 → open
+- 05 Dec 11:00 LTCUSD sell S4 @ 33.59 SL 34.88 → closed TP3 +0.70R. TP3 after 92 min (best 1.0R, worst -0.1R). Lesson so far: fib pullback with the trend: 143 closed, avg -0.01R, 66% won.
 - 05 Dec 11:00 XRPUSD sell S1 @ 0.7477 SL 0.776564 → open
 - 05 Dec 10:30 LTCUSD sell S2 @ 33.53 SL 34.782 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 160 closed, avg +0.13R, 76% won.
 - 05 Dec 10:30 LINKUSD sell S2 @ 7.434 SL 7.7069 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 160 closed, avg +0.13R, 76% won.
