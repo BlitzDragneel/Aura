@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-05 01:01 UTC
+Updated 2026-12-05 01:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Updated 2026-12-05 01:01 UTC
 | SOLUSD S1 | 19 | 0.141 | 0.77 | 0.737 | PROMISING |
 | SOLUSD S2 | 19 | 0.08 | 0.46 | 0.737 | PROMISING |
 | SOLUSD S3 | 15 | -0.111 | -0.59 | 0.667 | PAPER |
-| SOLUSD S4 | 19 | 0.025 | 0.15 | 0.737 | PROMISING |
+| SOLUSD S4 | 20 | 0.029 | 0.18 | 0.75 | PROMISING |
 | SOLUSD S5 | 12 | -0.071 | -0.3 | 0.667 | PAPER |
 | SOLUSD S6 | 15 | -0.081 | -0.35 | 0.6 | PAPER |
 | SOLUSD S7 | 13 | 0.111 | 0.55 | 0.769 | PAPER |
@@ -117,7 +117,7 @@ Updated 2026-12-05 01:01 UTC
 - 05 Dec 00:15 LTCUSD buy S3 @ 33.01 SL 31.852 → closed TP3 +0.40R. TP3 after 28 min (best 0.6R, worst -0.0R). Lesson so far: stretch fade against the trend: 156 closed, avg -0.15R, 62% won.
 - 05 Dec 00:15 AVAXUSD sell S4 @ 5.375 SL 5.5616 → open
 - 05 Dec 00:15 DOGEUSD buy S3 @ 0.04604 SL 0.044076 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 156 closed, avg -0.15R, 62% won.
-- 05 Dec 00:15 SOLUSD sell S4 @ 56.51 SL 58.817 → open
+- 05 Dec 00:15 SOLUSD sell S4 @ 56.51 SL 58.817 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 138 closed, avg -0.01R, 66% won.
 - 05 Dec 00:15 ETHUSD sell S4 @ 1406.86 SL 1452.38 → open
 - 05 Dec 00:00 SUIUSD sell S4 @ 0.5549 SL 0.577979 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 135 closed, avg -0.01R, 65% won.
 - 05 Dec 00:00 LINKUSD sell S4 @ 7.558 SL 7.799 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 135 closed, avg -0.01R, 65% won.
