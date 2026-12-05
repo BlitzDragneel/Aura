@@ -15,30 +15,30 @@ Built automatically from the research findings, the approved rules and my own fo
 - brief. Day rules were searched on PAXG 2020–23 (hourly correlation with GC 0.984) and checked on GC 1h 2026.
 - Not available: Dukascopy (not attempted); BLS calendars answer 403, so CPI/NFP/PPI were skipped. FOMC dates come from
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 458 readings scored; big moves followed 17% of them, 14% after a WATCH (132 WATCH readings).
+- My own record: 459 readings scored; big moves followed 17% of them, 14% after a WATCH (132 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 438 readings scored; big moves followed 32% of them, 34% after a WATCH (212 WATCH readings).
+- My own record: 439 readings scored; big moves followed 31% of them, 34% after a WATCH (213 WATCH readings).
 
 ## Holding (weeks-months)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 286 readings scored; big moves followed 31% of them - too few to judge yet.
+- My own record: 287 readings scored; big moves followed 31% of them - too few to judge yet.
 
 ## Habits I measure myself
 
 - Over the last 20 days the busiest session was New York (average hourly move 0.26%) and the quietest London (0.18%).
 - At weekends, while spot is closed, the perpetual moves 44% as much per hour as on weekdays: weekend prices are thin and less reliable.
-- A typical day ranges 1.7% from low to high (last 60 days); 42% of those days closed higher.
-- Over the last 30 days the price moved -5.3% (a fact, not a forecast).
+- A typical day ranges 1.8% from low to high (last 60 days); 43% of those days closed higher.
+- Over the last 30 days the price moved -7.0% (a fact, not a forecast).
 
 ## Right now
 
-- Price 3791.8; volatility regime active (hourly ATR 0.666% of price, 87.4th percentile).
+- Price 3787.8; volatility regime active (hourly ATR 0.697% of price, 89.1th percentile).
 - spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.
-- Spot XAUUSD 3794.91 (stale: market closed).
+- Spot XAUUSD 3794.92 (stale: market closed).
 
 ## My calls so far
 

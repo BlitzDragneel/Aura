@@ -2397,3 +2397,12 @@ Earning trust: ADAUSD S1 (PROMISING, 19 closed, +0.30R), ADAUSD S3 (PROMISING, 1
 ⚡ Bitcoin: BIG MOVE under way right now (moved -4568.20 in the last hour, twice its normal hourly range), price ~43789.1
 Market now: trend down, volatility high, late session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-05 00:01:12 UTC
+⚡ Gold: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~3787.8
+Market now: trend up, volatility normal, late session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.20R). Logged and scored anyway.
+
+⚡ Bitcoin: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~45463.2
+Market now: trend down, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
