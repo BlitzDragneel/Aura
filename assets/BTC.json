@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-05T14:30:42.674447+00:00",
+ "asof": "2026-12-05T14:45:41.296908+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 43549.8,
-  "bar": "2026-12-05T14:15:00+00:00",
+  "price": 42980.4,
+  "bar": "2026-12-05T14:30:00+00:00",
   "trend": {
    "15m": {
-    "state": "flat",
-    "close": 43549.8,
-    "ma20": 43216.78,
-    "ma50": 44066.193999999996,
-    "slope_atr": -0.63,
-    "bar": "2026-12-05T14:15:00+00:00"
+    "state": "down",
+    "close": 42980.4,
+    "ma20": 43140.18000000001,
+    "ma50": 44029.96800000001,
+    "slope_atr": -0.55,
+    "bar": "2026-12-05T14:30:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -13.94,
   "funding": {
-   "rate": 1.83319246976e-05,
+   "rate": 1.77198948479e-05,
    "next_time": 1796486400000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.243,
+    "p_big_move": 0.294,
     "flag": false,
     "detail": {
-     "p_up_move": 0.088,
-     "p_down_move": 0.155
+     "p_up_move": 0.141,
+     "p_down_move": 0.153
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -356,7 +356,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 43549.8; volatility regime extreme (hourly ATR 3.541% of price, 97.1th percentile).",
+    "Price 42980.4; volatility regime extreme (hourly ATR 3.541% of price, 97.1th percentile).",
     "Bitcoin trades 24/7; weekend liquidity is thinner."
    ]
   },
@@ -367,6 +367,6 @@
    ]
   }
  ],
- "runs": 1940,
+ "runs": 1941,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
