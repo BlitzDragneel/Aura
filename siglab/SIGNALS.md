@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-05 10:45 UTC
+Updated 2026-12-05 11:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-05 10:45 UTC
 
 ## Latest signals
 
+- 05 Dec 11:00 LTCUSD sell S4 @ 33.59 SL 34.88 → open
+- 05 Dec 11:00 XRPUSD sell S1 @ 0.7477 SL 0.776564 → open
 - 05 Dec 10:30 LTCUSD sell S2 @ 33.53 SL 34.782 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 160 closed, avg +0.13R, 76% won.
 - 05 Dec 10:30 LINKUSD sell S2 @ 7.434 SL 7.7069 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 160 closed, avg +0.13R, 76% won.
 - 05 Dec 10:30 ADAUSD sell S2 @ 0.1204 SL 0.125264 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 160 closed, avg +0.13R, 76% won.
@@ -170,5 +172,3 @@ Updated 2026-12-05 10:45 UTC
 - 04 Dec 20:30 DOGEUSD buy S3 @ 0.05283 SL 0.051811 → closed TP3 +0.59R. TP3 after 5 min (best 1.0R, worst -0.2R). Lesson so far: stretch fade against the trend: 149 closed, avg -0.17R, 60% won.
 - 04 Dec 20:30 SOLUSD buy S3 @ 60.61 SL 59.306 → closed TP3 +0.50R. TP3 after 4 min (best 0.9R, worst -0.2R). Lesson so far: stretch fade against the trend: 149 closed, avg -0.17R, 60% won.
 - 04 Dec 19:00 BTCUSD buy S3 @ 48975.0 SL 47842.99 → closed TP2+BE +0.23R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 148 closed, avg -0.17R, 60% won.
-- 04 Dec 17:45 XRPUSD buy S3 @ 0.7816 SL 0.765793 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 147 closed, avg -0.17R, 60% won.
-- 04 Dec 15:00 US30 sell S2 @ 51097.39 SL 51231.89 → closed SL -1.08R. Stopped out after 18 min. The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 99 closed, avg -0.33R, 50% won.
