@@ -2436,3 +2436,6 @@ Market now: trend up, volatility low, London session
 ⚡ Silver: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~46.2
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.37R). Logged and scored anyway.
+
+## 2026-12-05 10:00:55 UTC
+👀 Gold swing: WATCH at 3,791.90. Big move likely, direction unknown. daily volatility is high (87th percentile)
