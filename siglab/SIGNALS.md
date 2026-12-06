@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 05:01 UTC
+Updated 2026-12-06 05:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Updated 2026-12-06 05:01 UTC
 | DOGEUSD S6 | 15 | 0.092 | 0.73 | 0.867 | PROMISING |
 | DOGEUSD S7 | 11 | 0.177 | 0.85 | 0.818 | PAPER |
 | ETHUSD S1 | 21 | 0.044 | 0.26 | 0.714 | PROMISING |
-| ETHUSD S2 | 20 | -0.106 | -0.69 | 0.7 | PAPER |
+| ETHUSD S2 | 21 | -0.091 | -0.62 | 0.714 | PAPER |
 | ETHUSD S3 | 20 | -0.249 | -1.33 | 0.55 | PAPER |
 | ETHUSD S4 | 22 | -0.062 | -0.39 | 0.682 | PAPER |
 | ETHUSD S5 | 12 | -0.004 | -0.02 | 0.667 | PAPER |
@@ -122,7 +122,7 @@ Updated 2026-12-06 05:01 UTC
 - 06 Dec 03:15 AVAXUSD buy S2 @ 5.474 SL 5.347 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 103 closed, avg -0.34R, 48% won.
 - 06 Dec 03:15 BNBUSD sell S3 @ 438.49 SL 447.97 → open
 - 06 Dec 03:15 BNBUSD buy S2 @ 438.49 SL 429.01 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 103 closed, avg -0.34R, 48% won.
-- 06 Dec 03:15 ETHUSD buy S2 @ 1381.05 SL 1344.29 → open
+- 06 Dec 03:15 ETHUSD buy S2 @ 1381.05 SL 1344.29 → closed TP2+BE +0.21R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 107 closed, avg -0.33R, 50% won.
 - 06 Dec 03:15 BTCUSD buy S2 @ 44042.3 SL 42920.74 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 106 closed, avg -0.33R, 50% won.
 - 06 Dec 03:00 ETHUSD sell S3 @ 1368.81 SL 1405.57 → closed SL -1.03R. Stopped out after 30 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 86 closed, avg +0.03R, 69% won.
 - 06 Dec 02:30 ADAUSD buy S4 @ 0.1227 SL 0.1194 → open
