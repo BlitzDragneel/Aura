@@ -35,7 +35,7 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 46479.9; volatility regime active (hourly ATR 1.866% of price, 85.0th percentile).
+- Price 46624.1; volatility regime active (hourly ATR 1.866% of price, 85.0th percentile).
 - Bitcoin trades 24/7; weekend liquidity is thinner.
 
 ## My calls so far
