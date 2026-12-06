@@ -30,13 +30,13 @@ Built automatically from the research findings, the approved rules and my own fo
 ## Habits I measure myself
 
 - Over the last 20 days the busiest session was Asia (average hourly move 0.51%) and the quietest late US (0.32%).
-- At weekends, while spot is closed, the perpetual moves 36% as much per hour as on weekdays: weekend prices are thin and less reliable.
+- At weekends, while spot is closed, the perpetual moves 35% as much per hour as on weekdays: weekend prices are thin and less reliable.
 - A typical day ranges 3.5% from low to high (last 60 days); 43% of those days closed higher.
 - Over the last 30 days the price moved -11.0% (a fact, not a forecast).
 
 ## Right now
 
-- Price 46.24; volatility regime quiet (hourly ATR 0.317% of price, 8.4th percentile).
+- Price 46.25; volatility regime quiet (hourly ATR 0.314% of price, 8.0th percentile).
 - spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.
 - Spot XAGUSD 46.31 (stale: market closed).
 
