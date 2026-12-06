@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 23:15 UTC
+Updated 2026-12-06 23:23 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -90,11 +90,11 @@ Updated 2026-12-06 23:15 UTC
 | US30 S7 | 6 | -0.099 | -0.23 | 0.5 | PAPER |
 | XAGUSD S1 | 21 | 0.018 | 0.1 | 0.619 | PROMISING |
 | XAGUSD S2 | 21 | -0.173 | -1.02 | 0.619 | PAPER |
-| XAGUSD S3 | 20 | 0.132 | 0.83 | 0.75 | PROMISING |
+| XAGUSD S3 | 21 | 0.127 | 0.84 | 0.762 | PROMISING |
 | XAGUSD S4 | 22 | -0.414 | -2.9 | 0.455 | PAPER |
 | XAGUSD S5 | 11 | -0.25 | -1.03 | 0.545 | PAPER |
 | XAGUSD S6 | 15 | -0.198 | -1.4 | 0.733 | PAPER |
-| XAGUSD S7 | 11 | -0.306 | -1.25 | 0.545 | PAPER |
+| XAGUSD S7 | 12 | -0.249 | -1.08 | 0.583 | PAPER |
 | XAUUSD S1 | 21 | 0.174 | 0.93 | 0.667 | PROMISING |
 | XAUUSD S2 | 21 | -0.236 | -1.42 | 0.524 | PAPER |
 | XAUUSD S3 | 20 | -0.132 | -0.97 | 0.7 | PAPER |
@@ -112,8 +112,8 @@ Updated 2026-12-06 23:15 UTC
 
 ## Latest signals
 
-- 06 Dec 23:15 XAGUSD buy S7 @ 46.83 SL 46.65 → open
-- 06 Dec 23:15 XAGUSD sell S3 @ 46.83 SL 47.01 → open
+- 06 Dec 23:15 XAGUSD buy S7 @ 46.83 SL 46.65 → closed TP2+BE +0.38R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 106 closed, avg +0.31R, 84% won.
+- 06 Dec 23:15 XAGUSD sell S3 @ 46.83 SL 47.01 → closed TP1+BE +0.02R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 165 closed, avg -0.15R, 62% won.
 - 06 Dec 13:45 ETHUSD sell S1 @ 1413.89 SL 1436.89 → closed SL -1.04R. Stopped out after 47 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 286 closed, avg +0.12R, 72% won.
 - 06 Dec 12:45 SUIUSD sell S3 @ 0.5968 SL 0.605529 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 95 closed, avg -0.03R, 65% won.
 - 06 Dec 12:45 LINKUSD buy S7 @ 7.652 SL 7.5612 → closed SL -1.05R. Stopped out after 14 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 62 closed, avg -0.02R, 66% won.
