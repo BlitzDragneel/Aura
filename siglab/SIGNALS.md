@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 20:45 UTC
+Updated 2026-12-06 21:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -101,7 +101,7 @@ Updated 2026-12-06 20:45 UTC
 | XAUUSD S4 | 21 | 0.088 | 0.5 | 0.667 | PROMISING |
 | XAUUSD S5 | 14 | -0.143 | -0.73 | 0.643 | PAPER |
 | XAUUSD S6 | 15 | -0.056 | -0.28 | 0.667 | PAPER |
-| XAUUSD S7 | 12 | 0.044 | 0.22 | 0.75 | PAPER |
+| XAUUSD S7 | 13 | 0.066 | 0.35 | 0.769 | PAPER |
 | XRPUSD S1 | 21 | 0.301 | 1.79 | 0.81 | PROMISING |
 | XRPUSD S2 | 21 | -0.032 | -0.18 | 0.667 | PAPER |
 | XRPUSD S3 | 19 | -0.218 | -1.15 | 0.579 | PAPER |
@@ -131,7 +131,7 @@ Updated 2026-12-06 20:45 UTC
 - 06 Dec 12:30 XRPUSD buy S2 @ 0.761 SL 0.75125 → closed TP3 +1.22R. TP3 after 12 min (best 2.1R, worst -0.1R). Lesson so far: breakout against the trend: 112 closed, avg -0.31R, 52% won.
 - 06 Dec 11:00 SUIUSD buy S2 @ 0.5767 SL 0.567557 → closed TP3 +1.01R. TP3 after 91 min (best 1.9R, worst -0.1R). Lesson so far: breakout against the trend: 112 closed, avg -0.31R, 52% won.
 - 06 Dec 10:15 LINKUSD buy S2 @ 7.407 SL 7.3161 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 111 closed, avg -0.31R, 51% won.
-- 06 Dec 09:30 XAUUSD buy S7 @ 3800.2 SL 3792.6 → open
+- 06 Dec 09:30 XAUUSD buy S7 @ 3800.2 SL 3792.6 → closed TP2+BE +0.33R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 105 closed, avg +0.31R, 84% won.
 - 06 Dec 07:45 XAUUSD sell S3 @ 3794.7 SL 3802.29 → closed SL -1.03R. Stopped out after 509 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade against the trend: 164 closed, avg -0.15R, 62% won.
 - 06 Dec 07:45 XAUUSD buy S2 @ 3794.7 SL 3787.11 → open
 - 06 Dec 07:15 DOGEUSD buy S2 @ 0.04588 SL 0.045028 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 110 closed, avg -0.31R, 51% won.
