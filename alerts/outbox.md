@@ -2519,3 +2519,6 @@ Market now: trend up, volatility low, London session
 
 ## 2026-12-06 09:45:50 UTC
 🧪 Silver watch-list paper trade closed (time): -0.01% after costs
+
+## 2026-12-06 10:00:57 UTC
+👀 Silver day: WATCH at 46.28. Big move likely, direction unknown. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)
