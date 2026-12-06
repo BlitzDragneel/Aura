@@ -2470,3 +2470,16 @@ Earning trust: ADAUSD S1 (PROMISING, 20 closed, +0.30R), ADAUSD S3 (PROMISING, 1
 
 ## 2026-12-05 22:00:56 UTC
 👀 Gold day: WATCH at 3,794.80. Big move likely, direction unknown. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-06 00:01:09 UTC
+⚡ Gold: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~3793.3
+Market now: trend up, volatility low, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~46.13
+Market now: trend up, volatility low, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
+
+⚡ Silver: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~46.13
+Market now: trend up, volatility low, late session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
