@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 10:15 UTC
+Updated 2026-12-06 10:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Updated 2026-12-06 10:15 UTC
 | LINKUSD S7 | 14 | 0.073 | 0.33 | 0.714 | PAPER |
 | LTCUSD S1 | 22 | 0.098 | 0.5 | 0.682 | PROMISING |
 | LTCUSD S2 | 21 | -0.36 | -2.31 | 0.524 | PAPER |
-| LTCUSD S3 | 20 | -0.219 | -1.27 | 0.6 | PAPER |
+| LTCUSD S3 | 21 | -0.196 | -1.18 | 0.619 | PAPER |
 | LTCUSD S4 | 21 | -0.026 | -0.13 | 0.619 | PAPER |
 | LTCUSD S5 | 14 | -0.257 | -1.26 | 0.571 | PAPER |
 | LTCUSD S6 | 15 | 0.085 | 0.43 | 0.733 | PROMISING |
@@ -67,7 +67,7 @@ Updated 2026-12-06 10:15 UTC
 | NAS100 S5 | 7 | 0.016 | 0.05 | 0.714 | PAPER |
 | NAS100 S6 | 7 | 0.036 | 0.08 | 0.571 | PAPER |
 | NAS100 S7 | 4 | 0.366 | 0.52 | 0.5 | PAPER |
-| SOLUSD S1 | 20 | 0.14 | 0.81 | 0.75 | PROMISING |
+| SOLUSD S1 | 21 | 0.085 | 0.49 | 0.714 | PROMISING |
 | SOLUSD S2 | 21 | 0.053 | 0.32 | 0.714 | PROMISING |
 | SOLUSD S3 | 15 | -0.111 | -0.59 | 0.667 | PAPER |
 | SOLUSD S4 | 21 | -0.021 | -0.14 | 0.714 | PAPER |
@@ -118,13 +118,13 @@ Updated 2026-12-06 10:15 UTC
 - 06 Dec 07:45 XAUUSD buy S2 @ 3794.7 SL 3787.11 → open
 - 06 Dec 07:15 DOGEUSD buy S2 @ 0.04588 SL 0.045028 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 110 closed, avg -0.31R, 51% won.
 - 06 Dec 06:45 BNBUSD sell S1 @ 436.09 SL 443.89 → closed SL -1.03R. Stopped out after 196 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 279 closed, avg +0.15R, 74% won.
-- 06 Dec 06:45 SOLUSD sell S1 @ 58.55 SL 59.763 → open
+- 06 Dec 06:45 SOLUSD sell S1 @ 58.55 SL 59.763 → closed SL -1.03R. Stopped out after 212 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 1.0R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 280 closed, avg +0.15R, 74% won.
 - 06 Dec 05:45 LINKUSD sell S1 @ 7.368 SL 7.5168 → open
 - 06 Dec 04:45 SUIUSD sell S1 @ 0.5648 SL 0.579157 → open
 - 06 Dec 04:45 AVAXUSD sell S1 @ 5.428 SL 5.5447 → open
 - 06 Dec 04:45 XRPUSD sell S1 @ 0.7402 SL 0.75505 → open
 - 06 Dec 04:00 ADAUSD sell S1 @ 0.1221 SL 0.12475 → open
-- 06 Dec 03:30 LTCUSD sell S3 @ 33.21 SL 34.029 → open
+- 06 Dec 03:30 LTCUSD sell S3 @ 33.21 SL 34.029 → closed TP1+BE +0.26R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 89 closed, avg +0.03R, 68% won.
 - 06 Dec 03:30 BTCUSD sell S3 @ 44421.9 SL 45543.46 → open
 - 06 Dec 03:15 LTCUSD buy S2 @ 32.94 SL 32.121 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 105 closed, avg -0.33R, 50% won.
 - 06 Dec 03:15 AVAXUSD buy S2 @ 5.474 SL 5.347 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 103 closed, avg -0.34R, 48% won.
