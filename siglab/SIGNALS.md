@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 05:30 UTC
+Updated 2026-12-06 05:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-06 05:30 UTC
 
 ## Latest signals
 
+- 06 Dec 05:45 LINKUSD sell S1 @ 7.368 SL 7.5168 → open
 - 06 Dec 04:45 SUIUSD sell S1 @ 0.5648 SL 0.579157 → open
 - 06 Dec 04:45 AVAXUSD sell S1 @ 5.428 SL 5.5447 → open
 - 06 Dec 04:45 XRPUSD sell S1 @ 0.7402 SL 0.75505 → open
@@ -171,4 +172,3 @@ Updated 2026-12-06 05:30 UTC
 - 05 Dec 09:15 XAGUSD sell S2 @ 46.2 SL 46.429 → closed TP2+BE +0.38R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 102 closed, avg -0.35R, 48% won.
 - 05 Dec 08:00 XAUUSD buy S3 @ 3784.3 SL 3770.18 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 87 closed, avg +0.02R, 68% won.
 - 05 Dec 07:15 XAUUSD sell S2 @ 3788.7 SL 3803.22 → open
-- 05 Dec 06:15 XAUUSD buy S1 @ 3793.8 SL 3776.94 → open
