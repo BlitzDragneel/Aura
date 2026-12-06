@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 07:15 UTC
+Updated 2026-12-06 07:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -96,7 +96,7 @@ Updated 2026-12-06 07:15 UTC
 | XAGUSD S6 | 15 | -0.198 | -1.4 | 0.733 | PAPER |
 | XAGUSD S7 | 11 | -0.306 | -1.25 | 0.545 | PAPER |
 | XAUUSD S1 | 21 | 0.174 | 0.93 | 0.667 | PROMISING |
-| XAUUSD S2 | 19 | -0.259 | -1.43 | 0.526 | PAPER |
+| XAUUSD S2 | 20 | -0.265 | -1.54 | 0.5 | PAPER |
 | XAUUSD S3 | 19 | -0.085 | -0.63 | 0.737 | PAPER |
 | XAUUSD S4 | 21 | 0.088 | 0.5 | 0.667 | PROMISING |
 | XAUUSD S5 | 14 | -0.143 | -0.73 | 0.643 | PAPER |
