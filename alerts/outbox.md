@@ -2532,3 +2532,12 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 ## 2026-12-06 12:01:01 UTC
 👀 Silver day: WATCH at 46.32. Big move likely, direction unknown. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-06 12:45:57 UTC
+⚡ Silver: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~46.42
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+⚡ Bitcoin: BIG MOVE under way right now (moved +2012.10 in the last hour, twice its normal hourly range), price ~47132.2
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
