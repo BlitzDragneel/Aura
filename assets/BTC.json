@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-06T18:00:51.870506+00:00",
+ "asof": "2026-12-06T18:15:38.147009+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 46431.6,
-  "bar": "2026-12-06T17:45:00+00:00",
+  "price": 46338.2,
+  "bar": "2026-12-06T18:00:00+00:00",
   "trend": {
    "15m": {
-    "state": "up",
-    "close": 46431.6,
-    "ma20": 46420.22,
-    "ma50": 45265.876,
-    "slope_atr": 0.42,
-    "bar": "2026-12-06T17:45:00+00:00"
+    "state": "flat",
+    "close": 46338.2,
+    "ma20": 46404.71000000001,
+    "ma50": 45313.03999999999,
+    "slope_atr": 0.19,
+    "bar": "2026-12-06T18:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -5.29,
   "funding": {
-   "rate": -6.52937358975e-05,
+   "rate": -5.66785043256e-05,
    "next_time": 1796601600000,
    "source": "okx-swap"
   },
@@ -103,8 +103,8 @@
     "p_big_move": 0.13,
     "flag": false,
     "detail": {
-     "p_up_move": 0.059,
-     "p_down_move": 0.071
+     "p_up_move": 0.071,
+     "p_down_move": 0.06
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 46431.6; volatility regime active (hourly ATR 1.799% of price, 84.4th percentile).",
+    "Price 46338.2; volatility regime active (hourly ATR 1.799% of price, 84.4th percentile).",
     "Bitcoin trades 24/7; weekend liquidity is thinner."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 2054,
+ "runs": 2055,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
