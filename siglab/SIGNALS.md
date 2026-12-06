@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 11:15 UTC
+Updated 2026-12-06 11:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Updated 2026-12-06 11:15 UTC
 | ETHUSD S6 | 15 | 0.345 | 1.78 | 0.867 | PROMISING |
 | ETHUSD S7 | 15 | 0.381 | 2.03 | 0.867 | PROMISING |
 | LINKUSD S1 | 20 | 0.096 | 0.55 | 0.75 | PROMISING |
-| LINKUSD S2 | 20 | 0.182 | 1.08 | 0.8 | PROMISING |
+| LINKUSD S2 | 21 | 0.178 | 1.11 | 0.81 | PROMISING |
 | LINKUSD S3 | 17 | -0.53 | -2.88 | 0.353 | PAPER |
 | LINKUSD S4 | 20 | -0.181 | -1.04 | 0.6 | PAPER |
 | LINKUSD S5 | 12 | -0.046 | -0.17 | 0.583 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-06 11:15 UTC
 ## Latest signals
 
 - 06 Dec 11:00 SUIUSD buy S2 @ 0.5767 SL 0.567557 → open
-- 06 Dec 10:15 LINKUSD buy S2 @ 7.407 SL 7.3161 → open
+- 06 Dec 10:15 LINKUSD buy S2 @ 7.407 SL 7.3161 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 111 closed, avg -0.31R, 51% won.
 - 06 Dec 09:30 XAUUSD buy S7 @ 3800.2 SL 3792.6 → open
 - 06 Dec 07:45 XAUUSD sell S3 @ 3794.7 SL 3802.29 → open
 - 06 Dec 07:45 XAUUSD buy S2 @ 3794.7 SL 3787.11 → open
