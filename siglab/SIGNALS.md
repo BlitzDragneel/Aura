@@ -1,12 +1,12 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 08:01 UTC
+Updated 2026-12-06 08:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 20 | 0.304 | 1.65 | 0.8 | PROMISING |
 | ADAUSD S2 | 20 | -0.059 | -0.33 | 0.65 | PAPER |
-| ADAUSD S3 | 16 | 0.089 | 0.48 | 0.75 | PROMISING |
+| ADAUSD S3 | 17 | 0.121 | 0.68 | 0.765 | PROMISING |
 | ADAUSD S4 | 21 | -0.196 | -1.22 | 0.619 | PAPER |
 | ADAUSD S5 | 9 | 0.107 | 0.35 | 0.667 | PAPER |
 | ADAUSD S6 | 15 | -0.072 | -0.45 | 0.733 | PAPER |
@@ -33,7 +33,7 @@ Updated 2026-12-06 08:01 UTC
 | BTCUSD S6 | 15 | 0.399 | 3.01 | 0.933 | PROMISING |
 | BTCUSD S7 | 12 | 0.21 | 0.87 | 0.75 | PAPER |
 | DOGEUSD S1 | 20 | 0.432 | 3.77 | 0.95 | PROMISING |
-| DOGEUSD S2 | 20 | 0.039 | 0.22 | 0.7 | PROMISING |
+| DOGEUSD S2 | 21 | 0.042 | 0.25 | 0.714 | PROMISING |
 | DOGEUSD S3 | 20 | 0.096 | 0.56 | 0.75 | PROMISING |
 | DOGEUSD S4 | 21 | -0.12 | -0.7 | 0.619 | PAPER |
 | DOGEUSD S5 | 13 | -0.092 | -0.38 | 0.615 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-06 08:01 UTC
 
 - 06 Dec 07:45 XAUUSD sell S3 @ 3794.7 SL 3802.29 → open
 - 06 Dec 07:45 XAUUSD buy S2 @ 3794.7 SL 3787.11 → open
-- 06 Dec 07:15 DOGEUSD buy S2 @ 0.04588 SL 0.045028 → open
+- 06 Dec 07:15 DOGEUSD buy S2 @ 0.04588 SL 0.045028 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 110 closed, avg -0.31R, 51% won.
 - 06 Dec 06:45 BNBUSD sell S1 @ 436.09 SL 443.89 → open
 - 06 Dec 06:45 SOLUSD sell S1 @ 58.55 SL 59.763 → open
 - 06 Dec 05:45 LINKUSD sell S1 @ 7.368 SL 7.5168 → open
@@ -150,7 +150,7 @@ Updated 2026-12-06 08:01 UTC
 - 06 Dec 00:00 XAGUSD sell S4 @ 46.13 SL 46.316 → open
 - 06 Dec 00:00 XAGUSD buy S1 @ 46.13 SL 45.944 → closed TP1+BE -0.02R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 273 closed, avg +0.17R, 75% won.
 - 06 Dec 00:00 XAUUSD buy S1 @ 3793.3 SL 3785.71 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 277 closed, avg +0.15R, 74% won.
-- 05 Dec 17:45 ADAUSD sell S3 @ 0.1238 SL 0.12735 → open
+- 05 Dec 17:45 ADAUSD sell S3 @ 0.1238 SL 0.12735 → closed TP2+BE +0.63R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 88 closed, avg +0.02R, 68% won.
 - 05 Dec 13:00 SUIUSD buy S3 @ 0.5234 SL 0.503079 → closed TP3 +0.47R. TP3 after 46 min (best 0.8R, worst -0.5R). Lesson so far: stretch fade against the trend: 163 closed, avg -0.15R, 62% won.
 - 05 Dec 13:00 AVAXUSD buy S3 @ 5.095 SL 4.9239 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 160 closed, avg -0.16R, 61% won.
 - 05 Dec 13:00 BNBUSD buy S3 @ 413.15 SL 400.62 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 161 closed, avg -0.16R, 62% won.
