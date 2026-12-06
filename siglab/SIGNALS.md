@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 00:30 UTC
+Updated 2026-12-06 00:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -88,7 +88,7 @@ Updated 2026-12-06 00:30 UTC
 | US30 S5 | 7 | 0.639 | 1.24 | 0.714 | PAPER |
 | US30 S6 | 7 | 0.262 | 0.42 | 0.571 | PAPER |
 | US30 S7 | 6 | -0.099 | -0.23 | 0.5 | PAPER |
-| XAGUSD S1 | 19 | 0.039 | 0.2 | 0.684 | PROMISING |
+| XAGUSD S1 | 21 | 0.018 | 0.1 | 0.619 | PROMISING |
 | XAGUSD S2 | 20 | -0.2 | -1.13 | 0.6 | PAPER |
 | XAGUSD S3 | 20 | 0.132 | 0.83 | 0.75 | PROMISING |
 | XAGUSD S4 | 21 | -0.379 | -2.61 | 0.476 | PAPER |
@@ -112,6 +112,7 @@ Updated 2026-12-06 00:30 UTC
 
 ## Latest signals
 
+- 06 Dec 00:45 XAUUSD sell S4 @ 3794.1 SL 3801.69 → open
 - 06 Dec 00:15 LTCUSD sell S4 @ 32.37 SL 33.384 → open
 - 06 Dec 00:15 LINKUSD sell S4 @ 7.299 SL 7.5173 → open
 - 06 Dec 00:15 BNBUSD sell S4 @ 426.02 SL 438.01 → open
@@ -123,7 +124,7 @@ Updated 2026-12-06 00:30 UTC
 - 06 Dec 00:00 XRPUSD sell S4 @ 0.7375 SL 0.757743 → open
 - 06 Dec 00:00 ETHUSD sell S4 @ 1328.83 SL 1376.85 → open
 - 06 Dec 00:00 XAGUSD sell S4 @ 46.13 SL 46.316 → open
-- 06 Dec 00:00 XAGUSD buy S1 @ 46.13 SL 45.944 → open
+- 06 Dec 00:00 XAGUSD buy S1 @ 46.13 SL 45.944 → closed TP1+BE -0.02R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 273 closed, avg +0.17R, 75% won.
 - 06 Dec 00:00 XAUUSD buy S1 @ 3793.3 SL 3785.71 → open
 - 05 Dec 17:45 ADAUSD sell S3 @ 0.1238 SL 0.12735 → open
 - 05 Dec 13:00 SUIUSD buy S3 @ 0.5234 SL 0.503079 → closed TP3 +0.47R. TP3 after 46 min (best 0.8R, worst -0.5R). Lesson so far: stretch fade against the trend: 163 closed, avg -0.15R, 62% won.
@@ -166,9 +167,8 @@ Updated 2026-12-06 00:30 UTC
 - 05 Dec 03:00 ADAUSD sell S4 @ 0.1185 SL 0.123471 → closed SL -1.01R. Stopped out after 271 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 141 closed, avg -0.01R, 67% won.
 - 05 Dec 03:00 DOGEUSD sell S4 @ 0.04555 SL 0.047689 → closed TP2+BE +0.32R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 142 closed, avg -0.01R, 66% won.
 - 05 Dec 00:45 XAGUSD sell S4 @ 46.35 SL 46.876 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 134 closed, avg -0.21R, 60% won.
-- 05 Dec 00:30 XAGUSD buy S1 @ 46.32 SL 45.794 → open
+- 05 Dec 00:30 XAGUSD buy S1 @ 46.32 SL 45.794 → closed timeout -0.34R. Closed at the 24-hour limit (timeout); the move stalled (best 0.3R, worst -1.0R). Lesson so far: trend pullback with the trend: 273 closed, avg +0.17R, 75% won.
 - 05 Dec 00:15 LTCUSD buy S3 @ 33.01 SL 31.852 → closed TP3 +0.40R. TP3 after 28 min (best 0.6R, worst -0.0R). Lesson so far: stretch fade against the trend: 156 closed, avg -0.15R, 62% won.
 - 05 Dec 00:15 AVAXUSD sell S4 @ 5.375 SL 5.5616 → closed TP2+BE +0.38R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 139 closed, avg -0.01R, 66% won.
 - 05 Dec 00:15 DOGEUSD buy S3 @ 0.04604 SL 0.044076 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 156 closed, avg -0.15R, 62% won.
 - 05 Dec 00:15 SOLUSD sell S4 @ 56.51 SL 58.817 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 138 closed, avg -0.01R, 66% won.
-- 05 Dec 00:15 ETHUSD sell S4 @ 1406.86 SL 1452.38 → closed TP2+BE +0.36R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 140 closed, avg -0.01R, 66% won.
