@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 04:00 UTC
+Updated 2026-12-06 04:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Updated 2026-12-06 04:00 UTC
 | LINKUSD S6 | 15 | -0.052 | -0.3 | 0.733 | PAPER |
 | LINKUSD S7 | 14 | 0.073 | 0.33 | 0.714 | PAPER |
 | LTCUSD S1 | 22 | 0.098 | 0.5 | 0.682 | PROMISING |
-| LTCUSD S2 | 20 | -0.382 | -2.35 | 0.5 | PAPER |
+| LTCUSD S2 | 21 | -0.36 | -2.31 | 0.524 | PAPER |
 | LTCUSD S3 | 20 | -0.219 | -1.27 | 0.6 | PAPER |
 | LTCUSD S4 | 21 | -0.026 | -0.13 | 0.619 | PAPER |
 | LTCUSD S5 | 14 | -0.257 | -1.26 | 0.571 | PAPER |
@@ -115,7 +115,7 @@ Updated 2026-12-06 04:00 UTC
 - 06 Dec 04:00 ADAUSD sell S1 @ 0.1221 SL 0.12475 → open
 - 06 Dec 03:30 LTCUSD sell S3 @ 33.21 SL 34.029 → open
 - 06 Dec 03:30 BTCUSD sell S3 @ 44421.9 SL 45543.46 → open
-- 06 Dec 03:15 LTCUSD buy S2 @ 32.94 SL 32.121 → open
+- 06 Dec 03:15 LTCUSD buy S2 @ 32.94 SL 32.121 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 105 closed, avg -0.33R, 50% won.
 - 06 Dec 03:15 AVAXUSD buy S2 @ 5.474 SL 5.347 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 103 closed, avg -0.34R, 48% won.
 - 06 Dec 03:15 BNBUSD sell S3 @ 438.49 SL 447.97 → open
 - 06 Dec 03:15 BNBUSD buy S2 @ 438.49 SL 429.01 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 103 closed, avg -0.34R, 48% won.
