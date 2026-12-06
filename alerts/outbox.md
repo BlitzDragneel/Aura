@@ -2506,3 +2506,8 @@ Market now: trend down, volatility low, Asia session
 
 ## 2026-12-06 05:30:53 UTC
 🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 8.72) while price moved +0.28% in 4h → BUY near 46.26, stop 46.19, target 46.40, 4h max.
+
+## 2026-12-06 07:46:06 UTC
+⚡ Gold: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~3794.7
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
