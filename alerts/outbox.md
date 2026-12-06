@@ -2522,3 +2522,10 @@ Market now: trend up, volatility low, London session
 
 ## 2026-12-06 10:00:57 UTC
 👀 Silver day: WATCH at 46.28. Big move likely, direction unknown. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-06 11:00:56 UTC
+🌅 OMEGA morning read
+Bitcoin 44,921.00 | 1h trend flat | vol active | typical day range 3.34% | big 4h move chance 13% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,796.40 | 1h trend up | vol quiet | typical day range 1.67% | big 4h move chance 2% | day WATCH · swing WAIT · hold WAIT
+Silver 46.37 | 1h trend up | vol quiet | typical day range 3.47% | big 4h move chance 53% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.

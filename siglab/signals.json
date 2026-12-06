@@ -65098,14 +65098,22 @@
     0.11582
    ],
    "R": 0.00265,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-06",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 0.1221,
+   "outcome": "SL",
+   "R_ladder": -1.028,
+   "R_tp1": -1.028,
+   "pips": -223.0,
+   "closed_ms": 1796554320000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 412 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 281 closed, avg +0.14R, 73% won."
   },
   {
    "id": "XRPUSD-S1-1796532300000",
@@ -65191,14 +65199,22 @@
     0.533645
    ],
    "R": 0.0143571,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-06",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 0.5648,
+   "outcome": "SL",
+   "R_ladder": -1.024,
+   "R_tp1": -1.024,
+   "pips": -260.2,
+   "closed_ms": 1796554560000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 371 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 281 closed, avg +0.14R, 73% won."
   },
   {
    "id": "LINKUSD-S1-1796535900000",
@@ -65475,6 +65491,37 @@
    ],
    "day": "2026-12-06",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "SUIUSD-S2-1796554800000",
+   "symbol": "SUIUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": false
+   },
+   "logged_ms": 1796554800000,
+   "ref_price": 0.5767,
+   "stop": 0.567557,
+   "targets": [
+    0.580677,
+    0.584956,
+    0.592581
+   ],
+   "R": 0.0091429,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-06",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -65482,11 +65529,11 @@
  "record": {
   "by_setup_market": {
    "ADAUSD S1": {
-    "n": 20,
-    "avg_R": 0.304,
-    "t": 1.65,
-    "win": 0.8,
-    "total_R": 6.07,
+    "n": 21,
+    "avg_R": 0.24,
+    "t": 1.29,
+    "win": 0.762,
+    "total_R": 5.04,
     "grade": "PROMISING"
    },
    "ADAUSD S2": {
@@ -66042,11 +66089,11 @@
     "grade": "PAPER"
    },
    "SUIUSD S1": {
-    "n": 20,
-    "avg_R": 0.113,
-    "t": 0.63,
-    "win": 0.75,
-    "total_R": 2.26,
+    "n": 21,
+    "avg_R": 0.059,
+    "t": 0.33,
+    "win": 0.714,
+    "total_R": 1.23,
     "grade": "PROMISING"
    },
    "SUIUSD S2": {
@@ -66324,11 +66371,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 281,
-    "avg_R": 0.145,
-    "t": 3.05,
-    "win": 0.733,
-    "total_R": 40.65
+    "n": 283,
+    "avg_R": 0.136,
+    "t": 2.87,
+    "win": 0.728,
+    "total_R": 38.59
    },
    "S2": {
     "n": 280,
@@ -66374,21 +66421,21 @@
    }
   },
   "all": {
-   "n": 1650,
-   "avg_R": 0.003,
-   "t": 0.14,
-   "win": 0.684,
-   "total_R": 4.57
+   "n": 1652,
+   "avg_R": 0.002,
+   "t": 0.08,
+   "win": 0.683,
+   "total_R": 2.51
   },
-  "open": 16
+  "open": 15
  },
  "record_by_context": {
   "S1 | Asia": {
-   "n": 225,
-   "avg_R": 0.142,
-   "t": 2.58,
-   "win": 0.716,
-   "total_R": 31.91
+   "n": 227,
+   "avg_R": 0.132,
+   "t": 2.39,
+   "win": 0.709,
+   "total_R": 29.86
   },
   "S1 | London": {
    "n": 27,
@@ -66405,11 +66452,11 @@
    "total_R": -2.43
   },
   "S1 | compressed": {
-   "n": 161,
-   "avg_R": 0.109,
-   "t": 1.83,
-   "win": 0.745,
-   "total_R": 17.49
+   "n": 163,
+   "avg_R": 0.095,
+   "t": 1.59,
+   "win": 0.736,
+   "total_R": 15.44
   },
   "S1 | expanding": {
    "n": 7,
@@ -66440,11 +66487,11 @@
    "total_R": 2.28
   },
   "S1 | vol low": {
-   "n": 58,
-   "avg_R": 0.131,
-   "t": 1.17,
-   "win": 0.672,
-   "total_R": 7.58
+   "n": 60,
+   "avg_R": 0.092,
+   "t": 0.83,
+   "win": 0.65,
+   "total_R": 5.53
   },
   "S1 | vol normal": {
    "n": 175,
@@ -66454,11 +66501,11 @@
    "total_R": 30.78
   },
   "S1 | with trend": {
-   "n": 281,
-   "avg_R": 0.145,
-   "t": 3.05,
-   "win": 0.733,
-   "total_R": 40.65
+   "n": 283,
+   "avg_R": 0.136,
+   "t": 2.87,
+   "win": 0.728,
+   "total_R": 38.59
   },
   "S2 | Asia": {
    "n": 197,
