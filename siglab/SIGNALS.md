@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 13:15 UTC
+Updated 2026-12-06 13:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Updated 2026-12-06 13:15 UTC
 | ADAUSD S4 | 22 | -0.183 | -1.19 | 0.636 | PAPER |
 | ADAUSD S5 | 9 | 0.107 | 0.35 | 0.667 | PAPER |
 | ADAUSD S6 | 15 | -0.072 | -0.45 | 0.733 | PAPER |
-| ADAUSD S7 | 12 | 0.4 | 2.25 | 0.917 | PAPER |
+| ADAUSD S7 | 13 | 0.288 | 1.46 | 0.846 | PAPER |
 | AVAXUSD S1 | 21 | 0.029 | 0.15 | 0.667 | PROMISING |
 | AVAXUSD S2 | 21 | 0.139 | 0.79 | 0.762 | PROMISING |
 | AVAXUSD S3 | 20 | 0.108 | 0.72 | 0.8 | PROMISING |
@@ -117,7 +117,7 @@ Updated 2026-12-06 13:15 UTC
 - 06 Dec 12:45 LINKUSD sell S3 @ 7.652 SL 7.7428 → open
 - 06 Dec 12:45 AVAXUSD buy S7 @ 5.689 SL 5.6229 → closed SL -1.05R. Stopped out after 15 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 62 closed, avg -0.02R, 66% won.
 - 06 Dec 12:45 AVAXUSD sell S3 @ 5.689 SL 5.7551 → open
-- 06 Dec 12:45 ADAUSD buy S7 @ 0.1283 SL 0.1266 → open
+- 06 Dec 12:45 ADAUSD buy S7 @ 0.1283 SL 0.1266 → closed SL -1.04R. Stopped out after 41 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 66 closed, avg -0.08R, 62% won.
 - 06 Dec 12:45 ADAUSD sell S3 @ 0.1283 SL 0.13 → open
 - 06 Dec 12:45 DOGEUSD buy S7 @ 0.04895 SL 0.048274 → open
 - 06 Dec 12:45 XRPUSD buy S7 @ 0.7792 SL 0.76945 → open
