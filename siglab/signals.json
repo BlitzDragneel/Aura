@@ -68107,14 +68107,22 @@
     36.268
    ],
    "R": 0.5779,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-07",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 35.29,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.154,
+   "R_tp1": 0.534,
+   "pips": 25.2,
+   "closed_ms": 1796633880000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 300 closed, avg +0.13R, 73% won."
   },
   {
    "id": "XAUUSD-S6-1796626800000",
@@ -68405,14 +68413,22 @@
     0.04816
    ],
    "R": 0.0006686,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-07",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 0.05004,
+   "outcome": "SL",
+   "R_ladder": -1.046,
+   "R_tp1": -1.046,
+   "pips": -137.7,
+   "closed_ms": 1796633640000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 114 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 63 closed, avg -0.24R, 52% won."
   },
   {
    "id": "ADAUSD-S6-1796626800000",
@@ -69036,11 +69052,11 @@
     "grade": "PAPER"
    },
    "DOGEUSD S6": {
-    "n": 15,
-    "avg_R": 0.092,
-    "t": 0.73,
-    "win": 0.867,
-    "total_R": 1.38,
+    "n": 16,
+    "avg_R": 0.021,
+    "t": 0.15,
+    "win": 0.812,
+    "total_R": 0.34,
     "grade": "PROMISING"
    },
    "DOGEUSD S7": {
@@ -69164,11 +69180,11 @@
     "grade": "PAPER"
    },
    "LTCUSD S1": {
-    "n": 22,
-    "avg_R": 0.098,
-    "t": 0.5,
-    "win": 0.682,
-    "total_R": 2.15,
+    "n": 23,
+    "avg_R": 0.1,
+    "t": 0.54,
+    "win": 0.696,
+    "total_R": 2.3,
     "grade": "PROMISING"
    },
    "LTCUSD S2": {
@@ -69614,11 +69630,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 300,
+    "n": 301,
     "avg_R": 0.131,
-    "t": 2.84,
-    "win": 0.727,
-    "total_R": 39.23
+    "t": 2.85,
+    "win": 0.728,
+    "total_R": 39.38
    },
    "S2": {
     "n": 296,
@@ -69649,11 +69665,11 @@
     "total_R": -13.02
    },
    "S6": {
-    "n": 219,
-    "avg_R": 0.05,
-    "t": 0.98,
-    "win": 0.735,
-    "total_R": 11.06
+    "n": 220,
+    "avg_R": 0.046,
+    "t": 0.88,
+    "win": 0.732,
+    "total_R": 10.01
    },
    "S7": {
     "n": 178,
@@ -69664,21 +69680,21 @@
    }
   },
   "all": {
-   "n": 1739,
+   "n": 1741,
    "avg_R": -0.006,
-   "t": -0.31,
+   "t": -0.34,
    "win": 0.679,
-   "total_R": -10.29
+   "total_R": -11.18
   },
-  "open": 9
+  "open": 7
  },
  "record_by_context": {
   "S1 | Asia": {
-   "n": 241,
+   "n": 242,
    "avg_R": 0.123,
-   "t": 2.32,
-   "win": 0.71,
-   "total_R": 29.62
+   "t": 2.33,
+   "win": 0.711,
+   "total_R": 29.77
   },
   "S1 | London": {
    "n": 27,
@@ -69695,11 +69711,11 @@
    "total_R": -3.48
   },
   "S1 | compressed": {
-   "n": 174,
-   "avg_R": 0.095,
-   "t": 1.63,
-   "win": 0.73,
-   "total_R": 16.58
+   "n": 175,
+   "avg_R": 0.096,
+   "t": 1.65,
+   "win": 0.731,
+   "total_R": 16.73
   },
   "S1 | expanding": {
    "n": 7,
@@ -69737,18 +69753,18 @@
    "total_R": 4.93
   },
   "S1 | vol normal": {
-   "n": 182,
+   "n": 183,
    "avg_R": 0.175,
-   "t": 2.9,
-   "win": 0.742,
-   "total_R": 31.91
+   "t": 2.91,
+   "win": 0.743,
+   "total_R": 32.06
   },
   "S1 | with trend": {
-   "n": 300,
+   "n": 301,
    "avg_R": 0.131,
-   "t": 2.84,
-   "win": 0.727,
-   "total_R": 39.23
+   "t": 2.85,
+   "win": 0.728,
+   "total_R": 39.38
   },
   "S2 | Asia": {
    "n": 207,
@@ -70073,25 +70089,25 @@
    "total_R": -9.41
   },
   "S6 | Asia": {
-   "n": 219,
-   "avg_R": 0.05,
-   "t": 0.98,
-   "win": 0.735,
-   "total_R": 11.06
+   "n": 220,
+   "avg_R": 0.046,
+   "t": 0.88,
+   "win": 0.732,
+   "total_R": 10.01
   },
   "S6 | against trend": {
-   "n": 63,
-   "avg_R": -0.244,
-   "t": -2.31,
-   "win": 0.524,
-   "total_R": -15.4
+   "n": 64,
+   "avg_R": -0.257,
+   "t": -2.45,
+   "win": 0.516,
+   "total_R": -16.45
   },
   "S6 | compressed": {
-   "n": 104,
-   "avg_R": 0.054,
-   "t": 0.68,
-   "win": 0.721,
-   "total_R": 5.64
+   "n": 105,
+   "avg_R": 0.044,
+   "t": 0.55,
+   "win": 0.714,
+   "total_R": 4.6
   },
   "S6 | expanding": {
    "n": 13,
@@ -70115,11 +70131,11 @@
    "total_R": 7.91
   },
   "S6 | vol low": {
-   "n": 35,
-   "avg_R": 0.027,
-   "t": 0.16,
-   "win": 0.629,
-   "total_R": 0.94
+   "n": 36,
+   "avg_R": -0.003,
+   "t": -0.02,
+   "win": 0.611,
+   "total_R": -0.1
   },
   "S6 | vol normal": {
    "n": 147,
