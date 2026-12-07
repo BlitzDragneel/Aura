@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-07T19:33:53.091283+00:00",
+ "asof": "2026-12-07T19:45:55.222445+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 45.07,
-  "bar": "2026-12-07T19:15:00+00:00",
+  "price": 45.08,
+  "bar": "2026-12-07T19:30:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 45.07,
-    "ma20": 45.003,
-    "ma50": 45.4248,
-    "slope_atr": -0.2,
-    "bar": "2026-12-07T19:15:00+00:00"
+    "close": 45.08,
+    "ma20": 44.9975,
+    "ma50": 45.409,
+    "slope_atr": -0.15,
+    "bar": "2026-12-07T19:30:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 1.84,
   "spot": {
-   "price": 45.00425,
-   "bid": 44.9822,
-   "ask": 45.0263,
-   "spread": 0.0441,
-   "age_s": 0,
+   "price": 45.00255,
+   "bid": 44.98,
+   "ask": 45.0251,
+   "spread": 0.0451,
+   "age_s": 1,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.146
+   "perp_premium_pct": 0.172
   },
   "funding": {
-   "rate": 3.84515560463e-05,
+   "rate": 3.78736324897e-05,
    "next_time": 1796688000000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 45.07; volatility regime normal (hourly ATR 0.922% of price, 49.4th percentile).",
-    "Spot XAGUSD 45.00; the perpetual trades +0.15% from spot."
+    "Price 45.08; volatility regime normal (hourly ATR 0.922% of price, 49.4th percentile).",
+    "Spot XAGUSD 45.00; the perpetual trades +0.17% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2158,
+ "runs": 2159,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
