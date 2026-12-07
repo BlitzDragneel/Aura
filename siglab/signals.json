@@ -68098,14 +68098,22 @@
     3788.04
    ],
    "R": 17.257,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-07",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 3767.6,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.069,
+   "R_tp1": 0.231,
+   "pips": 12.0,
+   "closed_ms": 1796628000000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 53 closed, avg -0.18R, 55% won."
   },
   {
    "id": "XAGUSD-S6-1796626800000",
@@ -68480,6 +68488,101 @@
    ],
    "day": "2026-12-07",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XAUUSD-S5-1796628600000",
+   "symbol": "XAUUSD",
+   "setup": "S5",
+   "side": "buy",
+   "why": "London open drive",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": false
+   },
+   "logged_ms": 1796628600000,
+   "ref_price": 3771.9,
+   "stop": 3754.64,
+   "targets": [
+    3776.21,
+    3779.8,
+    3792.44
+   ],
+   "R": 17.257,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-07",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "SOLUSD-S5-1796628600000",
+   "symbol": "SOLUSD",
+   "setup": "S5",
+   "side": "buy",
+   "why": "London open drive",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1796628600000,
+   "ref_price": 61.96,
+   "stop": 61.092,
+   "targets": [
+    62.47,
+    62.936,
+    63.74
+   ],
+   "R": 0.8679,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-07",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "XRPUSD-S5-1796628600000",
+   "symbol": "XRPUSD",
+   "setup": "S5",
+   "side": "buy",
+   "why": "London open drive",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "normal",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1796628600000,
+   "ref_price": 0.7945,
+   "stop": 0.78455,
+   "targets": [
+    0.802142,
+    0.807564,
+    0.813604
+   ],
+   "R": 0.00995,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-07",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -69255,11 +69358,11 @@
     "grade": "PAPER"
    },
    "XAUUSD S6": {
-    "n": 15,
-    "avg_R": -0.056,
-    "t": -0.28,
-    "win": 0.667,
-    "total_R": -0.84,
+    "n": 16,
+    "avg_R": -0.048,
+    "t": -0.25,
+    "win": 0.688,
+    "total_R": -0.77,
     "grade": "PAPER"
    },
    "XAUUSD S7": {
@@ -69364,11 +69467,11 @@
     "total_R": -13.09
    },
    "S6": {
-    "n": 209,
-    "avg_R": 0.082,
+    "n": 210,
+    "avg_R": 0.081,
     "t": 1.55,
-    "win": 0.751,
-    "total_R": 17.04
+    "win": 0.752,
+    "total_R": 17.11
    },
    "S7": {
     "n": 178,
@@ -69379,13 +69482,13 @@
    }
   },
   "all": {
-   "n": 1723,
+   "n": 1724,
    "avg_R": -0.004,
    "t": -0.2,
    "win": 0.68,
-   "total_R": -6.65
+   "total_R": -6.58
   },
-  "open": 20
+  "open": 22
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -69788,18 +69891,18 @@
    "total_R": -9.41
   },
   "S6 | Asia": {
-   "n": 209,
-   "avg_R": 0.082,
+   "n": 210,
+   "avg_R": 0.081,
    "t": 1.55,
-   "win": 0.751,
-   "total_R": 17.04
+   "win": 0.752,
+   "total_R": 17.11
   },
   "S6 | against trend": {
-   "n": 53,
-   "avg_R": -0.178,
-   "t": -1.49,
-   "win": 0.547,
-   "total_R": -9.42
+   "n": 54,
+   "avg_R": -0.173,
+   "t": -1.48,
+   "win": 0.556,
+   "total_R": -9.35
   },
   "S6 | compressed": {
    "n": 98,
@@ -69816,18 +69919,18 @@
    "total_R": 1.66
   },
   "S6 | normal": {
-   "n": 98,
+   "n": 99,
    "avg_R": 0.059,
-   "t": 0.81,
-   "win": 0.755,
-   "total_R": 5.76
+   "t": 0.82,
+   "win": 0.758,
+   "total_R": 5.83
   },
   "S6 | vol high": {
-   "n": 35,
-   "avg_R": 0.223,
-   "t": 2.5,
-   "win": 0.886,
-   "total_R": 7.82
+   "n": 36,
+   "avg_R": 0.219,
+   "t": 2.52,
+   "win": 0.889,
+   "total_R": 7.89
   },
   "S6 | vol low": {
    "n": 29,
