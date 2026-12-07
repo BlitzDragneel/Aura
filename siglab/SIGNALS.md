@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 00:15 UTC
+Updated 2026-12-07 00:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-07 00:15 UTC
 
 ## Latest signals
 
+- 07 Dec 00:30 LINKUSD sell S1 @ 7.53 SL 7.6525 → open
+- 07 Dec 00:30 XAUUSD buy S7 @ 3826.9 SL 3819.2 → open
 - 07 Dec 00:15 SUIUSD buy S1 @ 0.5893 SL 0.579979 → open
 - 07 Dec 00:15 LTCUSD buy S2 @ 34.95 SL 34.335 → open
 - 07 Dec 00:15 AVAXUSD buy S1 @ 5.688 SL 5.6071 → open
@@ -170,5 +172,3 @@ Updated 2026-12-07 00:15 UTC
 - 06 Dec 03:00 ETHUSD sell S3 @ 1368.81 SL 1405.57 → closed SL -1.03R. Stopped out after 30 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 86 closed, avg +0.03R, 69% won.
 - 06 Dec 02:30 ADAUSD buy S4 @ 0.1227 SL 0.1194 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 137 closed, avg -0.20R, 61% won.
 - 06 Dec 02:00 SOLUSD sell S3 @ 58.85 SL 60.434 → closed SL -1.02R. Stopped out after 618 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.9R). Lesson so far: stretch fade with the trend: 90 closed, avg +0.03R, 69% won.
-- 06 Dec 01:30 SOLUSD buy S2 @ 57.98 SL 56.416 → closed TP3 +0.62R. TP3 after 78 min (best 1.1R, worst -0.0R). Lesson so far: breakout against the trend: 108 closed, avg -0.32R, 51% won.
-- 06 Dec 01:00 LTCUSD sell S1 @ 32.19 SL 33.123 → closed SL -1.02R. Stopped out after 129 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 275 closed, avg +0.16R, 74% won.

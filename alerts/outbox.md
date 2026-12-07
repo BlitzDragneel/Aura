@@ -2575,3 +2575,8 @@ Market now: trend up, volatility high, late session
 ⚡ Silver: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~47.23
 Market now: trend up, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-07 00:31:04 UTC
+⚡ Gold: BIG MOVE under way right now (moved +19.30 in the last hour, twice its normal hourly range), price ~3826.9
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.
