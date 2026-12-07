@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 12:01 UTC
+Updated 2026-12-07 12:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-07 12:01 UTC
 
 ## Latest signals
 
+- 07 Dec 12:15 LINKUSD buy S3 @ 7.55 SL 7.4519 → open
+- 07 Dec 12:15 AVAXUSD buy S3 @ 5.688 SL 5.6232 → open
 - 07 Dec 11:00 BNBUSD buy S3 @ 457.21 SL 451.8 → open
 - 07 Dec 08:45 SUIUSD buy S2 @ 0.6019 SL 0.594336 → closed SL -1.05R. Stopped out after 109 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 181 closed, avg +0.12R, 77% won.
 - 07 Dec 08:15 SOLUSD buy S2 @ 62.27 SL 61.414 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 181 closed, avg +0.12R, 77% won.
@@ -170,5 +172,3 @@ Updated 2026-12-07 12:01 UTC
 - 07 Dec 00:00 DOGEUSD buy S1 @ 0.04901 SL 0.04806 → closed TP3 +0.94R. TP3 after 408 min (best 1.5R, worst -0.4R). Lesson so far: trend pullback with the trend: 296 closed, avg +0.12R, 72% won.
 - 07 Dec 00:00 XRPUSD sell S4 @ 0.7695 SL 0.782321 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 139 closed, avg -0.21R, 60% won.
 - 07 Dec 00:00 BNBUSD sell S4 @ 458.22 SL 465.11 → closed SL -1.04R. Stopped out after 121 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 143 closed, avg -0.20R, 62% won.
-- 07 Dec 00:00 SOLUSD sell S4 @ 61.16 SL 62.204 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 142 closed, avg -0.20R, 61% won.
-- 07 Dec 00:00 ETHUSD sell S4 @ 1431.44 SL 1454.44 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 139 closed, avg -0.21R, 60% won.
