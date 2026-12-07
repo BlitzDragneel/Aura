@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 09:16 UTC
+Updated 2026-12-07 09:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@ Updated 2026-12-07 09:16 UTC
 | XRPUSD S2 | 22 | 0.013 | 0.07 | 0.682 | PROMISING |
 | XRPUSD S3 | 20 | -0.2 | -1.12 | 0.6 | PAPER |
 | XRPUSD S4 | 22 | -0.237 | -1.38 | 0.545 | PAPER |
-| XRPUSD S5 | 13 | -0.102 | -0.44 | 0.615 | PAPER |
+| XRPUSD S5 | 14 | -0.003 | -0.01 | 0.643 | PAPER |
 | XRPUSD S6 | 16 | 0.044 | 0.21 | 0.688 | PROMISING |
 | XRPUSD S7 | 10 | 0.05 | 0.24 | 0.8 | PAPER |
 
@@ -114,7 +114,7 @@ Updated 2026-12-07 09:16 UTC
 
 - 07 Dec 08:45 SUIUSD buy S2 @ 0.6019 SL 0.594336 → open
 - 07 Dec 08:15 SOLUSD buy S2 @ 62.27 SL 61.414 → open
-- 07 Dec 07:30 XRPUSD buy S5 @ 0.7945 SL 0.78455 → open
+- 07 Dec 07:30 XRPUSD buy S5 @ 0.7945 SL 0.78455 → closed TP3 +1.29R. TP3 after 120 min (best 2.0R, worst -0.6R). Lesson so far: session drive with the trend: 111 closed, avg -0.09R, 60% won.
 - 07 Dec 07:30 SOLUSD buy S5 @ 61.96 SL 61.092 → open
 - 07 Dec 07:30 XAUUSD buy S5 @ 3771.9 SL 3754.64 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 58 closed, avg -0.06R, 69% won.
 - 07 Dec 07:00 SUIUSD sell S6 @ 0.5958 SL 0.60335 → closed SL -1.05R. Stopped out after 96 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 59 closed, avg -0.19R, 56% won.
