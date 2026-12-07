@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 02:31 UTC
+Updated 2026-12-07 02:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@ Updated 2026-12-07 02:31 UTC
 | NAS100 S5 | 7 | 0.016 | 0.05 | 0.714 | PAPER |
 | NAS100 S6 | 7 | 0.036 | 0.08 | 0.571 | PAPER |
 | NAS100 S7 | 4 | 0.366 | 0.52 | 0.5 | PAPER |
-| SOLUSD S1 | 21 | 0.085 | 0.49 | 0.714 | PROMISING |
+| SOLUSD S1 | 22 | 0.086 | 0.52 | 0.727 | PROMISING |
 | SOLUSD S2 | 21 | 0.053 | 0.32 | 0.714 | PROMISING |
 | SOLUSD S3 | 16 | -0.168 | -0.9 | 0.625 | PAPER |
 | SOLUSD S4 | 22 | -0.013 | -0.09 | 0.727 | PAPER |
@@ -118,7 +118,7 @@ Updated 2026-12-07 02:31 UTC
 - 07 Dec 02:15 DOGEUSD buy S2 @ 0.04949 SL 0.048543 → open
 - 07 Dec 02:15 XRPUSD buy S2 @ 0.7792 SL 0.76625 → open
 - 07 Dec 02:15 BNBUSD buy S2 @ 462.82 SL 455.93 → open
-- 07 Dec 02:15 SOLUSD buy S1 @ 61.53 SL 60.479 → open
+- 07 Dec 02:15 SOLUSD buy S1 @ 61.53 SL 60.479 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 289 closed, avg +0.12R, 72% won.
 - 07 Dec 02:15 ETHUSD buy S2 @ 1455.68 SL 1431.64 → open
 - 07 Dec 02:15 BTCUSD buy S2 @ 46981.4 SL 46094.11 → open
 - 07 Dec 02:00 LTCUSD buy S4 @ 34.94 SL 34.296 → open
