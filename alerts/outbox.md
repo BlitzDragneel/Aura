@@ -2628,3 +2628,10 @@ Market now: trend up, volatility low, Asia session
 ⚡ Gold: SESSION DRIVE right now (London open drive), price ~3771.9
 Market now: trend down, volatility high, London session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+## 2026-12-07 11:01:04 UTC
+🌅 OMEGA morning read
+Bitcoin 47,589.10 | 1h trend up | vol active | typical day range 3.34% | big 4h move chance 26% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,773.90 | 1h trend flat | vol normal | typical day range 1.58% | big 4h move chance 25% | day WAIT · swing WAIT · hold WAIT
+Silver 45.78 | 1h trend flat | vol normal | typical day range 3.4% | big 4h move chance 31% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.

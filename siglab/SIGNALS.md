@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 10:45 UTC
+Updated 2026-12-07 11:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-07 10:45 UTC
 
 ## Latest signals
 
+- 07 Dec 11:00 BNBUSD buy S3 @ 457.21 SL 451.8 → open
 - 07 Dec 08:45 SUIUSD buy S2 @ 0.6019 SL 0.594336 → closed SL -1.05R. Stopped out after 109 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 181 closed, avg +0.12R, 77% won.
 - 07 Dec 08:15 SOLUSD buy S2 @ 62.27 SL 61.414 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 181 closed, avg +0.12R, 77% won.
 - 07 Dec 07:30 XRPUSD buy S5 @ 0.7945 SL 0.78455 → closed TP3 +1.29R. TP3 after 120 min (best 2.0R, worst -0.6R). Lesson so far: session drive with the trend: 111 closed, avg -0.09R, 60% won.
@@ -171,4 +172,3 @@ Updated 2026-12-07 10:45 UTC
 - 07 Dec 00:00 BNBUSD sell S4 @ 458.22 SL 465.11 → closed SL -1.04R. Stopped out after 121 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 143 closed, avg -0.20R, 62% won.
 - 07 Dec 00:00 SOLUSD sell S4 @ 61.16 SL 62.204 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 142 closed, avg -0.20R, 61% won.
 - 07 Dec 00:00 ETHUSD sell S4 @ 1431.44 SL 1454.44 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 139 closed, avg -0.21R, 60% won.
-- 07 Dec 00:00 XAGUSD buy S7 @ 46.98 SL 46.8 → closed TP3 +0.69R. TP3 after 5 min (best 1.5R, worst -0.1R). Lesson so far: big move with the trend: 107 closed, avg +0.31R, 84% won.
