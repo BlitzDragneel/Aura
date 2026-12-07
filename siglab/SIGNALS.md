@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 14:15 UTC
+Updated 2026-12-07 14:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -76,7 +76,7 @@ Updated 2026-12-07 14:15 UTC
 | SOLUSD S7 | 13 | 0.111 | 0.55 | 0.769 | PAPER |
 | SUIUSD S1 | 22 | 0.063 | 0.37 | 0.727 | PROMISING |
 | SUIUSD S2 | 22 | 0.059 | 0.3 | 0.636 | PROMISING |
-| SUIUSD S3 | 20 | -0.004 | -0.02 | 0.7 | PAPER |
+| SUIUSD S3 | 21 | -0.053 | -0.32 | 0.667 | PAPER |
 | SUIUSD S4 | 22 | -0.109 | -0.74 | 0.682 | PAPER |
 | SUIUSD S5 | 12 | 0.082 | 0.32 | 0.667 | PAPER |
 | SUIUSD S6 | 16 | -0.011 | -0.05 | 0.688 | PAPER |
@@ -119,7 +119,7 @@ Updated 2026-12-07 14:15 UTC
 - 07 Dec 14:00 ETHUSD sell S5 @ 1455.08 SL 1475.06 → open
 - 07 Dec 14:00 XAGUSD sell S5 @ 45.14 SL 45.584 → open
 - 07 Dec 13:15 DOGEUSD buy S3 @ 0.04901 SL 0.048323 → open
-- 07 Dec 12:30 SUIUSD buy S3 @ 0.586 SL 0.57825 → open
+- 07 Dec 12:30 SUIUSD buy S3 @ 0.586 SL 0.57825 → closed SL -1.04R. Stopped out after 117 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Lesson so far: stretch fade with the trend: 103 closed, avg -0.03R, 65% won.
 - 07 Dec 12:30 ETHUSD buy S3 @ 1465.37 SL 1445.32 → open
 - 07 Dec 12:15 LINKUSD buy S3 @ 7.55 SL 7.4519 → closed SL -1.05R. Stopped out after 59 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 101 closed, avg -0.01R, 66% won.
 - 07 Dec 12:15 AVAXUSD buy S3 @ 5.688 SL 5.6232 → closed SL -1.05R. Stopped out after 59 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 101 closed, avg -0.01R, 66% won.
