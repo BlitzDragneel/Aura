@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 07:45 UTC
+Updated 2026-12-07 08:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -16,14 +16,14 @@ Updated 2026-12-07 07:45 UTC
 | AVAXUSD S3 | 21 | 0.139 | 0.95 | 0.81 | PROMISING |
 | AVAXUSD S4 | 22 | 0.044 | 0.26 | 0.682 | PROMISING |
 | AVAXUSD S5 | 13 | -0.344 | -1.77 | 0.538 | PAPER |
-| AVAXUSD S6 | 15 | 0.143 | 0.79 | 0.8 | PROMISING |
+| AVAXUSD S6 | 16 | 0.141 | 0.83 | 0.812 | PROMISING |
 | AVAXUSD S7 | 13 | 0.077 | 0.32 | 0.692 | PAPER |
 | BNBUSD S1 | 22 | 0.08 | 0.46 | 0.727 | PROMISING |
 | BNBUSD S2 | 21 | 0.111 | 0.66 | 0.762 | PROMISING |
 | BNBUSD S3 | 19 | -0.29 | -1.53 | 0.474 | PAPER |
 | BNBUSD S4 | 23 | -0.441 | -3.07 | 0.478 | PAPER |
 | BNBUSD S5 | 10 | -0.231 | -0.93 | 0.6 | PAPER |
-| BNBUSD S6 | 15 | 0.215 | 1.1 | 0.8 | PROMISING |
+| BNBUSD S6 | 16 | 0.209 | 1.13 | 0.812 | PROMISING |
 | BNBUSD S7 | 15 | 0.007 | 0.03 | 0.667 | PROMISING |
 | BTCUSD S1 | 22 | 0.151 | 0.88 | 0.727 | PROMISING |
 | BTCUSD S2 | 22 | -0.063 | -0.41 | 0.682 | PAPER |
@@ -93,13 +93,13 @@ Updated 2026-12-07 07:45 UTC
 | XAGUSD S3 | 22 | 0.068 | 0.43 | 0.727 | PROMISING |
 | XAGUSD S4 | 23 | -0.446 | -3.18 | 0.435 | PAPER |
 | XAGUSD S5 | 11 | -0.25 | -1.03 | 0.545 | PAPER |
-| XAGUSD S6 | 15 | -0.198 | -1.4 | 0.733 | PAPER |
+| XAGUSD S6 | 16 | -0.184 | -1.38 | 0.75 | PAPER |
 | XAGUSD S7 | 13 | -0.176 | -0.79 | 0.615 | PAPER |
 | XAUUSD S1 | 22 | 0.17 | 0.95 | 0.682 | PROMISING |
 | XAUUSD S2 | 22 | -0.222 | -1.4 | 0.545 | PAPER |
 | XAUUSD S3 | 21 | -0.121 | -0.93 | 0.714 | PAPER |
 | XAUUSD S4 | 22 | 0.097 | 0.58 | 0.682 | PROMISING |
-| XAUUSD S5 | 14 | -0.143 | -0.73 | 0.643 | PAPER |
+| XAUUSD S5 | 15 | -0.129 | -0.71 | 0.667 | PAPER |
 | XAUUSD S6 | 16 | -0.048 | -0.25 | 0.688 | PAPER |
 | XAUUSD S7 | 14 | -0.012 | -0.07 | 0.714 | PAPER |
 | XRPUSD S1 | 22 | 0.294 | 1.84 | 0.818 | PROMISING |
@@ -114,19 +114,19 @@ Updated 2026-12-07 07:45 UTC
 
 - 07 Dec 07:30 XRPUSD buy S5 @ 0.7945 SL 0.78455 → open
 - 07 Dec 07:30 SOLUSD buy S5 @ 61.96 SL 61.092 → open
-- 07 Dec 07:30 XAUUSD buy S5 @ 3771.9 SL 3754.64 → open
+- 07 Dec 07:30 XAUUSD buy S5 @ 3771.9 SL 3754.64 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 58 closed, avg -0.06R, 69% won.
 - 07 Dec 07:00 SUIUSD sell S6 @ 0.5958 SL 0.60335 → open
 - 07 Dec 07:00 LTCUSD sell S6 @ 35.12 SL 35.698 → open
 - 07 Dec 07:00 LINKUSD sell S6 @ 7.632 SL 7.7239 → open
-- 07 Dec 07:00 AVAXUSD sell S6 @ 5.78 SL 5.8439 → open
+- 07 Dec 07:00 AVAXUSD sell S6 @ 5.78 SL 5.8439 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 54 closed, avg -0.17R, 56% won.
 - 07 Dec 07:00 ADAUSD sell S6 @ 0.1298 SL 0.131386 → open
 - 07 Dec 07:00 DOGEUSD sell S6 @ 0.05003 SL 0.050699 → open
 - 07 Dec 07:00 XRPUSD sell S6 @ 0.7919 SL 0.80185 → open
-- 07 Dec 07:00 BNBUSD sell S6 @ 463.78 SL 468.99 → open
+- 07 Dec 07:00 BNBUSD sell S6 @ 463.78 SL 468.99 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 54 closed, avg -0.17R, 56% won.
 - 07 Dec 07:00 SOLUSD sell S6 @ 61.73 SL 62.598 → open
 - 07 Dec 07:00 ETHUSD sell S6 @ 1488.99 SL 1508.09 → open
 - 07 Dec 07:00 BTCUSD sell S6 @ 48089.6 SL 48780.72 → open
-- 07 Dec 07:00 XAGUSD buy S6 @ 45.88 SL 45.484 → open
+- 07 Dec 07:00 XAGUSD buy S6 @ 45.88 SL 45.484 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 54 closed, avg -0.17R, 56% won.
 - 07 Dec 07:00 XAUUSD buy S6 @ 3767.5 SL 3750.24 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 53 closed, avg -0.18R, 55% won.
 - 07 Dec 06:45 LTCUSD buy S1 @ 35.29 SL 34.712 → open
 - 07 Dec 06:45 XRPUSD sell S3 @ 0.7948 SL 0.804321 → open
