@@ -2618,3 +2618,8 @@ Market now: trend up, volatility high, Asia session
 ⚡ Gold: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~3772.7
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+## 2026-12-07 07:01:03 UTC
+⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~48089.6
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
