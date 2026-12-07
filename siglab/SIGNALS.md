@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-06 23:45 UTC
+Updated 2026-12-07 00:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,14 @@ Updated 2026-12-06 23:45 UTC
 
 ## Latest signals
 
+- 07 Dec 00:00 SUIUSD sell S4 @ 0.5868 SL 0.596121 → open
+- 07 Dec 00:00 DOGEUSD buy S1 @ 0.04901 SL 0.04806 → open
+- 07 Dec 00:00 XRPUSD sell S4 @ 0.7695 SL 0.782321 → open
+- 07 Dec 00:00 BNBUSD sell S4 @ 458.22 SL 465.11 → open
+- 07 Dec 00:00 SOLUSD sell S4 @ 61.16 SL 62.204 → open
+- 07 Dec 00:00 ETHUSD sell S4 @ 1431.44 SL 1454.44 → open
+- 07 Dec 00:00 XAGUSD buy S7 @ 46.98 SL 46.8 → open
+- 07 Dec 00:00 XAGUSD sell S3 @ 46.98 SL 47.16 → open
 - 06 Dec 23:30 DOGEUSD buy S1 @ 0.04903 SL 0.04806 → open
 - 06 Dec 23:15 XAGUSD buy S7 @ 46.83 SL 46.65 → closed TP2+BE +0.38R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 106 closed, avg +0.31R, 84% won.
 - 06 Dec 23:15 XAGUSD sell S3 @ 46.83 SL 47.01 → closed TP1+BE +0.02R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 165 closed, avg -0.15R, 62% won.
@@ -164,11 +172,3 @@ Updated 2026-12-06 23:45 UTC
 - 06 Dec 00:15 LINKUSD sell S4 @ 7.299 SL 7.5173 → closed SL -1.02R. Stopped out after 736 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 153 closed, avg -0.06R, 63% won.
 - 06 Dec 00:15 BNBUSD sell S4 @ 426.02 SL 438.01 → closed SL -1.02R. Stopped out after 174 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 145 closed, avg -0.01R, 66% won.
 - 06 Dec 00:15 SOLUSD sell S4 @ 56.84 SL 58.504 → closed SL -1.02R. Stopped out after 102 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 144 closed, avg -0.01R, 67% won.
-- 06 Dec 00:15 BTCUSD sell S4 @ 43186.0 SL 44680.12 → closed SL -1.01R. Stopped out after 578 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 149 closed, avg -0.04R, 64% won.
-- 06 Dec 00:00 SUIUSD sell S4 @ 0.561 SL 0.580293 → closed SL -1.02R. Stopped out after 662 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 150 closed, avg -0.04R, 64% won.
-- 06 Dec 00:00 AVAXUSD sell S4 @ 5.353 SL 5.5174 → closed SL -1.02R. Stopped out after 210 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 147 closed, avg -0.03R, 65% won.
-- 06 Dec 00:00 DOGEUSD sell S4 @ 0.04454 SL 0.046054 → closed SL -1.02R. Stopped out after 451 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 148 closed, avg -0.03R, 65% won.
-- 06 Dec 00:00 XRPUSD sell S4 @ 0.7375 SL 0.757743 → closed SL -1.02R. Stopped out after 748 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 151 closed, avg -0.05R, 64% won.
-- 06 Dec 00:00 ETHUSD sell S4 @ 1328.83 SL 1376.85 → closed SL -1.02R. Stopped out after 187 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 145 closed, avg -0.01R, 66% won.
-- 06 Dec 00:00 XAGUSD sell S4 @ 46.13 SL 46.316 → closed SL -1.17R. Stopped out after 587 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 138 closed, avg -0.20R, 61% won.
-- 06 Dec 00:00 XAGUSD buy S1 @ 46.13 SL 45.944 → closed TP1+BE -0.02R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 273 closed, avg +0.17R, 75% won.

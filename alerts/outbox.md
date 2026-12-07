@@ -2561,3 +2561,12 @@ Market now: trend up, volatility normal, late session
 ⚡ Silver: BIG MOVE under way right now (moved +0.39 in the last hour, twice its normal hourly range), price ~46.83
 Market now: trend up, volatility normal, late session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
+
+## 2026-12-07 00:00:59 UTC
+⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~46.98
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Silver: BIG MOVE under way right now (moved +0.53 in the last hour, twice its normal hourly range), price ~46.98
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
