@@ -2593,3 +2593,8 @@ Market now: trend up, volatility high, Asia session
 ⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~46174.1
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2026-12-07 01:16:01 UTC
+⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3769.9
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.30R). Logged and scored anyway.
