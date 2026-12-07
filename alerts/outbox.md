@@ -2580,3 +2580,16 @@ Market now: trend up, volatility high, Asia session
 ⚡ Gold: BIG MOVE under way right now (moved +19.30 in the last hour, twice its normal hourly range), price ~3826.9
 Market now: trend up, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.
+
+## 2026-12-07 01:00:58 UTC
+⚡ Gold: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~3798.9
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~46.7
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~46174.1
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.

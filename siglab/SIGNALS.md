@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 00:45 UTC
+Updated 2026-12-07 01:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,10 @@ Updated 2026-12-07 00:45 UTC
 
 ## Latest signals
 
+- 07 Dec 01:00 AVAXUSD buy S4 @ 5.653 SL 5.5726 → open
+- 07 Dec 01:00 BTCUSD buy S4 @ 46174.1 SL 45309.09 → open
+- 07 Dec 01:00 XAGUSD buy S4 @ 46.7 SL 46.479 → open
+- 07 Dec 01:00 XAUUSD buy S4 @ 3798.9 SL 3789.21 → open
 - 07 Dec 00:30 LINKUSD sell S1 @ 7.53 SL 7.6525 → open
 - 07 Dec 00:30 XAUUSD buy S7 @ 3826.9 SL 3819.2 → closed SL -1.03R. Stopped out after 8 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 108 closed, avg +0.31R, 84% won.
 - 07 Dec 00:15 SUIUSD buy S1 @ 0.5893 SL 0.579979 → open
@@ -168,7 +172,3 @@ Updated 2026-12-07 00:45 UTC
 - 06 Dec 03:15 BNBUSD sell S3 @ 438.49 SL 447.97 → closed SL -1.03R. Stopped out after 553 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 1.0R). Lesson so far: stretch fade with the trend: 90 closed, avg +0.03R, 69% won.
 - 06 Dec 03:15 BNBUSD buy S2 @ 438.49 SL 429.01 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 103 closed, avg -0.34R, 48% won.
 - 06 Dec 03:15 ETHUSD buy S2 @ 1381.05 SL 1344.29 → closed TP2+BE +0.21R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 107 closed, avg -0.33R, 50% won.
-- 06 Dec 03:15 BTCUSD buy S2 @ 44042.3 SL 42920.74 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 106 closed, avg -0.33R, 50% won.
-- 06 Dec 03:00 ETHUSD sell S3 @ 1368.81 SL 1405.57 → closed SL -1.03R. Stopped out after 30 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 86 closed, avg +0.03R, 69% won.
-- 06 Dec 02:30 ADAUSD buy S4 @ 0.1227 SL 0.1194 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 137 closed, avg -0.20R, 61% won.
-- 06 Dec 02:00 SOLUSD sell S3 @ 58.85 SL 60.434 → closed SL -1.02R. Stopped out after 618 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.9R). Lesson so far: stretch fade with the trend: 90 closed, avg +0.03R, 69% won.
