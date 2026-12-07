@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 10:00 UTC
+Updated 2026-12-07 10:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Updated 2026-12-07 10:00 UTC
 | AVAXUSD S6 | 16 | 0.141 | 0.83 | 0.812 | PROMISING |
 | AVAXUSD S7 | 13 | 0.077 | 0.32 | 0.692 | PAPER |
 | BNBUSD S1 | 22 | 0.08 | 0.46 | 0.727 | PROMISING |
-| BNBUSD S2 | 21 | 0.111 | 0.66 | 0.762 | PROMISING |
+| BNBUSD S2 | 22 | 0.112 | 0.7 | 0.773 | PROMISING |
 | BNBUSD S3 | 19 | -0.29 | -1.53 | 0.474 | PAPER |
 | BNBUSD S4 | 23 | -0.441 | -3.07 | 0.478 | PAPER |
 | BNBUSD S5 | 10 | -0.231 | -0.93 | 0.6 | PAPER |
@@ -141,7 +141,7 @@ Updated 2026-12-07 10:00 UTC
 - 07 Dec 02:15 ADAUSD buy S1 @ 0.1294 SL 0.127286 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 290 closed, avg +0.12R, 72% won.
 - 07 Dec 02:15 DOGEUSD buy S2 @ 0.04949 SL 0.048543 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 173 closed, avg +0.12R, 76% won.
 - 07 Dec 02:15 XRPUSD buy S2 @ 0.7792 SL 0.76625 → closed TP3 +0.97R. TP3 after 375 min (best 1.7R, worst -0.5R). Lesson so far: breakout with the trend: 179 closed, avg +0.12R, 76% won.
-- 07 Dec 02:15 BNBUSD buy S2 @ 462.82 SL 455.93 → open
+- 07 Dec 02:15 BNBUSD buy S2 @ 462.82 SL 455.93 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 180 closed, avg +0.12R, 77% won.
 - 07 Dec 02:15 SOLUSD buy S1 @ 61.53 SL 60.479 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 289 closed, avg +0.12R, 72% won.
 - 07 Dec 02:15 ETHUSD buy S2 @ 1455.68 SL 1431.64 → closed TP3 +1.03R. TP3 after 267 min (best 1.8R, worst -0.2R). Lesson so far: breakout with the trend: 178 closed, avg +0.12R, 76% won.
 - 07 Dec 02:15 BTCUSD buy S2 @ 46981.4 SL 46094.11 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 173 closed, avg +0.12R, 76% won.
