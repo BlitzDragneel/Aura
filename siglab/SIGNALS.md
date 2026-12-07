@@ -1,10 +1,10 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 03:01 UTC
+Updated 2026-12-07 03:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
-| ADAUSD S1 | 21 | 0.24 | 1.29 | 0.762 | PROMISING |
+| ADAUSD S1 | 22 | 0.235 | 1.32 | 0.773 | PROMISING |
 | ADAUSD S2 | 21 | -0.032 | -0.18 | 0.667 | PAPER |
 | ADAUSD S3 | 18 | 0.153 | 0.9 | 0.778 | PROMISING |
 | ADAUSD S4 | 22 | -0.183 | -1.19 | 0.636 | PAPER |
@@ -12,7 +12,7 @@ Updated 2026-12-07 03:01 UTC
 | ADAUSD S6 | 15 | -0.072 | -0.45 | 0.733 | PAPER |
 | ADAUSD S7 | 13 | 0.288 | 1.46 | 0.846 | PAPER |
 | AVAXUSD S1 | 21 | 0.029 | 0.15 | 0.667 | PROMISING |
-| AVAXUSD S2 | 21 | 0.139 | 0.79 | 0.762 | PROMISING |
+| AVAXUSD S2 | 22 | 0.139 | 0.83 | 0.773 | PROMISING |
 | AVAXUSD S3 | 21 | 0.139 | 0.95 | 0.81 | PROMISING |
 | AVAXUSD S4 | 21 | -0.003 | -0.02 | 0.667 | PAPER |
 | AVAXUSD S5 | 13 | -0.344 | -1.77 | 0.538 | PAPER |
@@ -26,14 +26,14 @@ Updated 2026-12-07 03:01 UTC
 | BNBUSD S6 | 15 | 0.215 | 1.1 | 0.8 | PROMISING |
 | BNBUSD S7 | 15 | 0.007 | 0.03 | 0.667 | PROMISING |
 | BTCUSD S1 | 21 | 0.111 | 0.63 | 0.714 | PROMISING |
-| BTCUSD S2 | 21 | -0.073 | -0.45 | 0.667 | PAPER |
+| BTCUSD S2 | 22 | -0.063 | -0.41 | 0.682 | PAPER |
 | BTCUSD S3 | 18 | -0.331 | -1.93 | 0.5 | PAPER |
 | BTCUSD S4 | 22 | -0.051 | -0.33 | 0.682 | PAPER |
 | BTCUSD S5 | 10 | -0.051 | -0.22 | 0.7 | PAPER |
 | BTCUSD S6 | 15 | 0.399 | 3.01 | 0.933 | PROMISING |
 | BTCUSD S7 | 13 | 0.116 | 0.48 | 0.692 | PAPER |
 | DOGEUSD S1 | 20 | 0.432 | 3.77 | 0.95 | PROMISING |
-| DOGEUSD S2 | 21 | 0.042 | 0.25 | 0.714 | PROMISING |
+| DOGEUSD S2 | 22 | 0.046 | 0.28 | 0.727 | PROMISING |
 | DOGEUSD S3 | 21 | 0.042 | 0.24 | 0.714 | PROMISING |
 | DOGEUSD S4 | 21 | -0.12 | -0.7 | 0.619 | PAPER |
 | DOGEUSD S5 | 13 | -0.092 | -0.38 | 0.615 | PAPER |
@@ -47,7 +47,7 @@ Updated 2026-12-07 03:01 UTC
 | ETHUSD S6 | 15 | 0.345 | 1.78 | 0.867 | PROMISING |
 | ETHUSD S7 | 15 | 0.381 | 2.03 | 0.867 | PROMISING |
 | LINKUSD S1 | 22 | -0.007 | -0.04 | 0.682 | PAPER |
-| LINKUSD S2 | 21 | 0.178 | 1.11 | 0.81 | PROMISING |
+| LINKUSD S2 | 22 | 0.175 | 1.14 | 0.818 | PROMISING |
 | LINKUSD S3 | 18 | -0.461 | -2.47 | 0.389 | PAPER |
 | LINKUSD S4 | 21 | -0.221 | -1.3 | 0.571 | PAPER |
 | LINKUSD S5 | 12 | -0.046 | -0.17 | 0.583 | PAPER |
@@ -112,15 +112,15 @@ Updated 2026-12-07 03:01 UTC
 
 ## Latest signals
 
-- 07 Dec 02:15 LINKUSD buy S2 @ 7.62 SL 7.5021 → open
-- 07 Dec 02:15 AVAXUSD buy S2 @ 5.729 SL 5.6468 → open
-- 07 Dec 02:15 ADAUSD buy S1 @ 0.1294 SL 0.127286 → open
-- 07 Dec 02:15 DOGEUSD buy S2 @ 0.04949 SL 0.048543 → open
+- 07 Dec 02:15 LINKUSD buy S2 @ 7.62 SL 7.5021 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 173 closed, avg +0.12R, 76% won.
+- 07 Dec 02:15 AVAXUSD buy S2 @ 5.729 SL 5.6468 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 173 closed, avg +0.12R, 76% won.
+- 07 Dec 02:15 ADAUSD buy S1 @ 0.1294 SL 0.127286 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 290 closed, avg +0.12R, 72% won.
+- 07 Dec 02:15 DOGEUSD buy S2 @ 0.04949 SL 0.048543 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 173 closed, avg +0.12R, 76% won.
 - 07 Dec 02:15 XRPUSD buy S2 @ 0.7792 SL 0.76625 → open
 - 07 Dec 02:15 BNBUSD buy S2 @ 462.82 SL 455.93 → open
 - 07 Dec 02:15 SOLUSD buy S1 @ 61.53 SL 60.479 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 289 closed, avg +0.12R, 72% won.
 - 07 Dec 02:15 ETHUSD buy S2 @ 1455.68 SL 1431.64 → open
-- 07 Dec 02:15 BTCUSD buy S2 @ 46981.4 SL 46094.11 → open
+- 07 Dec 02:15 BTCUSD buy S2 @ 46981.4 SL 46094.11 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 173 closed, avg +0.12R, 76% won.
 - 07 Dec 02:00 LTCUSD buy S4 @ 34.94 SL 34.296 → open
 - 07 Dec 02:00 ETHUSD buy S1 @ 1445.01 SL 1420.97 → open
 - 07 Dec 02:00 BTCUSD buy S1 @ 46579.8 SL 45692.51 → open
