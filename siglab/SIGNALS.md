@@ -1,11 +1,11 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 05:31 UTC
+Updated 2026-12-07 05:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 22 | 0.235 | 1.32 | 0.773 | PROMISING |
-| ADAUSD S2 | 21 | -0.032 | -0.18 | 0.667 | PAPER |
+| ADAUSD S2 | 22 | -0.078 | -0.45 | 0.636 | PAPER |
 | ADAUSD S3 | 18 | 0.153 | 0.9 | 0.778 | PROMISING |
 | ADAUSD S4 | 23 | -0.137 | -0.89 | 0.652 | PAPER |
 | ADAUSD S5 | 9 | 0.107 | 0.35 | 0.667 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-07 05:31 UTC
 
 ## Latest signals
 
-- 07 Dec 05:30 ADAUSD buy S2 @ 0.1313 SL 0.1295 → open
+- 07 Dec 05:30 ADAUSD buy S2 @ 0.1313 SL 0.1295 → closed SL -1.05R. Stopped out after 14 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 177 closed, avg +0.12R, 77% won.
 - 07 Dec 02:15 LINKUSD buy S2 @ 7.62 SL 7.5021 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 173 closed, avg +0.12R, 76% won.
 - 07 Dec 02:15 AVAXUSD buy S2 @ 5.729 SL 5.6468 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 173 closed, avg +0.12R, 76% won.
 - 07 Dec 02:15 ADAUSD buy S1 @ 0.1294 SL 0.127286 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 290 closed, avg +0.12R, 72% won.
