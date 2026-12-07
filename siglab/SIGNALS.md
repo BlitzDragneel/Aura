@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 01:30 UTC
+Updated 2026-12-07 01:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Updated 2026-12-07 01:30 UTC
 | LINKUSD S6 | 15 | -0.052 | -0.3 | 0.733 | PAPER |
 | LINKUSD S7 | 15 | -0.002 | -0.01 | 0.667 | PAPER |
 | LTCUSD S1 | 22 | 0.098 | 0.5 | 0.682 | PROMISING |
-| LTCUSD S2 | 21 | -0.36 | -2.31 | 0.524 | PAPER |
+| LTCUSD S2 | 22 | -0.338 | -2.25 | 0.545 | PAPER |
 | LTCUSD S3 | 21 | -0.196 | -1.18 | 0.619 | PAPER |
 | LTCUSD S4 | 22 | -0.071 | -0.37 | 0.591 | PAPER |
 | LTCUSD S5 | 14 | -0.257 | -1.26 | 0.571 | PAPER |
@@ -124,7 +124,7 @@ Updated 2026-12-07 01:30 UTC
 - 07 Dec 00:30 LINKUSD sell S1 @ 7.53 SL 7.6525 → open
 - 07 Dec 00:30 XAUUSD buy S7 @ 3826.9 SL 3819.2 → closed SL -1.03R. Stopped out after 8 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 108 closed, avg +0.31R, 84% won.
 - 07 Dec 00:15 SUIUSD buy S1 @ 0.5893 SL 0.579979 → open
-- 07 Dec 00:15 LTCUSD buy S2 @ 34.95 SL 34.335 → open
+- 07 Dec 00:15 LTCUSD buy S2 @ 34.95 SL 34.335 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 172 closed, avg +0.12R, 76% won.
 - 07 Dec 00:15 AVAXUSD buy S1 @ 5.688 SL 5.6071 → open
 - 07 Dec 00:15 XRPUSD buy S1 @ 0.7742 SL 0.761379 → open
 - 07 Dec 00:15 BNBUSD buy S1 @ 459.62 SL 452.74 → open
