@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 00:31 UTC
+Updated 2026-12-07 00:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@ Updated 2026-12-07 00:31 UTC
 | US30 S6 | 7 | 0.262 | 0.42 | 0.571 | PAPER |
 | US30 S7 | 6 | -0.099 | -0.23 | 0.5 | PAPER |
 | XAGUSD S1 | 21 | 0.018 | 0.1 | 0.619 | PROMISING |
-| XAGUSD S2 | 21 | -0.173 | -1.02 | 0.619 | PAPER |
+| XAGUSD S2 | 22 | -0.218 | -1.29 | 0.591 | PAPER |
 | XAGUSD S3 | 22 | 0.068 | 0.43 | 0.727 | PROMISING |
 | XAGUSD S4 | 22 | -0.414 | -2.9 | 0.455 | PAPER |
 | XAGUSD S5 | 11 | -0.25 | -1.03 | 0.545 | PAPER |
@@ -101,7 +101,7 @@ Updated 2026-12-07 00:31 UTC
 | XAUUSD S4 | 21 | 0.088 | 0.5 | 0.667 | PROMISING |
 | XAUUSD S5 | 14 | -0.143 | -0.73 | 0.643 | PAPER |
 | XAUUSD S6 | 15 | -0.056 | -0.28 | 0.667 | PAPER |
-| XAUUSD S7 | 13 | 0.066 | 0.35 | 0.769 | PAPER |
+| XAUUSD S7 | 14 | -0.012 | -0.07 | 0.714 | PAPER |
 | XRPUSD S1 | 21 | 0.301 | 1.79 | 0.81 | PROMISING |
 | XRPUSD S2 | 21 | -0.032 | -0.18 | 0.667 | PAPER |
 | XRPUSD S3 | 19 | -0.218 | -1.15 | 0.579 | PAPER |
@@ -113,13 +113,13 @@ Updated 2026-12-07 00:31 UTC
 ## Latest signals
 
 - 07 Dec 00:30 LINKUSD sell S1 @ 7.53 SL 7.6525 → open
-- 07 Dec 00:30 XAUUSD buy S7 @ 3826.9 SL 3819.2 → open
+- 07 Dec 00:30 XAUUSD buy S7 @ 3826.9 SL 3819.2 → closed SL -1.03R. Stopped out after 8 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 108 closed, avg +0.31R, 84% won.
 - 07 Dec 00:15 SUIUSD buy S1 @ 0.5893 SL 0.579979 → open
 - 07 Dec 00:15 LTCUSD buy S2 @ 34.95 SL 34.335 → open
 - 07 Dec 00:15 AVAXUSD buy S1 @ 5.688 SL 5.6071 → open
 - 07 Dec 00:15 XRPUSD buy S1 @ 0.7742 SL 0.761379 → open
 - 07 Dec 00:15 BNBUSD buy S1 @ 459.62 SL 452.74 → open
-- 07 Dec 00:15 XAGUSD buy S2 @ 47.23 SL 47.05 → open
+- 07 Dec 00:15 XAGUSD buy S2 @ 47.23 SL 47.05 → closed SL -1.17R. Stopped out after 25 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout with the trend: 171 closed, avg +0.13R, 77% won.
 - 07 Dec 00:00 SUIUSD sell S4 @ 0.5868 SL 0.596121 → open
 - 07 Dec 00:00 DOGEUSD buy S1 @ 0.04901 SL 0.04806 → open
 - 07 Dec 00:00 XRPUSD sell S4 @ 0.7695 SL 0.782321 → open
