@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 16:15 UTC
+Updated 2026-12-07 16:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Updated 2026-12-07 16:15 UTC
 | BTCUSD S7 | 13 | 0.116 | 0.48 | 0.692 | PAPER |
 | DOGEUSD S1 | 22 | 0.48 | 4.4 | 0.955 | PROMISING |
 | DOGEUSD S2 | 22 | 0.046 | 0.28 | 0.727 | PROMISING |
-| DOGEUSD S3 | 21 | 0.042 | 0.24 | 0.714 | PROMISING |
+| DOGEUSD S3 | 22 | 0.069 | 0.41 | 0.727 | PROMISING |
 | DOGEUSD S4 | 22 | -0.071 | -0.42 | 0.636 | PAPER |
 | DOGEUSD S5 | 13 | -0.092 | -0.38 | 0.615 | PAPER |
 | DOGEUSD S6 | 16 | 0.021 | 0.15 | 0.812 | PROMISING |
@@ -118,7 +118,7 @@ Updated 2026-12-07 16:15 UTC
 - 07 Dec 14:00 AVAXUSD sell S5 @ 5.611 SL 5.6759 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 59 closed, avg -0.06R, 70% won.
 - 07 Dec 14:00 ETHUSD sell S5 @ 1455.08 SL 1475.06 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 59 closed, avg -0.06R, 70% won.
 - 07 Dec 14:00 XAGUSD sell S5 @ 45.14 SL 45.584 → closed TP2+BE +0.16R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 113 closed, avg -0.07R, 60% won.
-- 07 Dec 13:15 DOGEUSD buy S3 @ 0.04901 SL 0.048323 → open
+- 07 Dec 13:15 DOGEUSD buy S3 @ 0.04901 SL 0.048323 → closed TP2+BE +0.64R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 105 closed, avg -0.05R, 64% won.
 - 07 Dec 12:30 SUIUSD buy S3 @ 0.586 SL 0.57825 → closed SL -1.04R. Stopped out after 117 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Lesson so far: stretch fade with the trend: 103 closed, avg -0.03R, 65% won.
 - 07 Dec 12:30 ETHUSD buy S3 @ 1465.37 SL 1445.32 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Lesson so far: stretch fade with the trend: 104 closed, avg -0.04R, 64% won.
 - 07 Dec 12:15 LINKUSD buy S3 @ 7.55 SL 7.4519 → closed SL -1.05R. Stopped out after 59 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 101 closed, avg -0.01R, 66% won.
