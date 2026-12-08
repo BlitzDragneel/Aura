@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 05:01 UTC
+Updated 2026-12-08 05:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-08 05:01 UTC
 
 ## Latest signals
 
+- 08 Dec 05:15 LTCUSD sell S3 @ 36.12 SL 36.589 → open
+- 08 Dec 05:15 BNBUSD buy S2 @ 450.51 SL 446.07 → open
 - 08 Dec 04:30 ADAUSD buy S1 @ 0.1287 SL 0.127257 → open
 - 08 Dec 04:30 DOGEUSD buy S1 @ 0.04842 SL 0.047829 → open
 - 08 Dec 04:30 BTCUSD buy S1 @ 47127.5 SL 46457.6 → open
@@ -170,5 +172,3 @@ Updated 2026-12-08 05:01 UTC
 - 07 Dec 07:00 BTCUSD sell S6 @ 48089.6 SL 48780.72 → closed TP3 +1.52R. TP3 after 451 min (best 2.9R, worst -1.0R). Lesson so far: daily bias against the trend: 65 closed, avg -0.25R, 52% won.
 - 07 Dec 07:00 XAGUSD buy S6 @ 45.88 SL 45.484 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 54 closed, avg -0.17R, 56% won.
 - 07 Dec 07:00 XAUUSD buy S6 @ 3767.5 SL 3750.24 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 53 closed, avg -0.18R, 55% won.
-- 07 Dec 06:45 LTCUSD buy S1 @ 35.29 SL 34.712 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 300 closed, avg +0.13R, 73% won.
-- 07 Dec 06:45 XRPUSD sell S3 @ 0.7948 SL 0.804321 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 167 closed, avg -0.16R, 62% won.
