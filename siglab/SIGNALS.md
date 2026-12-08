@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 21:45 UTC
+Updated 2026-12-08 22:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Updated 2026-12-08 21:45 UTC
 | DOGEUSD S4 | 23 | -0.114 | -0.67 | 0.609 | PAPER |
 | DOGEUSD S5 | 13 | -0.092 | -0.38 | 0.615 | PAPER |
 | DOGEUSD S6 | 17 | 0.03 | 0.23 | 0.824 | PROMISING |
-| DOGEUSD S7 | 12 | 0.076 | 0.35 | 0.75 | PAPER |
+| DOGEUSD S7 | 13 | -0.012 | -0.05 | 0.692 | PAPER |
 | ETHUSD S1 | 24 | 0.045 | 0.28 | 0.708 | PROMISING |
 | ETHUSD S2 | 23 | -0.034 | -0.24 | 0.739 | PAPER |
 | ETHUSD S3 | 21 | -0.287 | -1.57 | 0.524 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-08 21:45 UTC
 
 - 08 Dec 18:15 SUIUSD buy S7 @ 0.5978 SL 0.591307 → closed SL -1.05R. Stopped out after 58 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). Lesson so far: big move with the trend: 112 closed, avg +0.29R, 83% won.
 - 08 Dec 18:15 ADAUSD buy S7 @ 0.1312 SL 0.129993 → closed SL -1.06R. Stopped out after 18 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). Lesson so far: big move with the trend: 111 closed, avg +0.30R, 84% won.
-- 08 Dec 18:15 DOGEUSD buy S7 @ 0.04914 SL 0.048644 → open
+- 08 Dec 18:15 DOGEUSD buy S7 @ 0.04914 SL 0.048644 → closed SL -1.06R. Stopped out after 225 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.9R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 70 closed, avg -0.13R, 59% won.
 - 08 Dec 18:15 SOLUSD buy S7 @ 60.87 SL 60.151 → closed SL -1.05R. Stopped out after 73 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 69 closed, avg -0.12R, 59% won.
 - 08 Dec 18:15 BTCUSD buy S7 @ 47535.2 SL 46996.4 → open
 - 08 Dec 15:15 BNBUSD sell S7 @ 439.07 SL 442.97 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 110 closed, avg +0.30R, 84% won.
