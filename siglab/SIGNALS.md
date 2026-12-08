@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 01:01 UTC
+Updated 2026-12-08 01:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Updated 2026-12-08 01:01 UTC
 | ADAUSD S6 | 16 | -0.133 | -0.82 | 0.688 | PAPER |
 | ADAUSD S7 | 13 | 0.288 | 1.46 | 0.846 | PAPER |
 | AVAXUSD S1 | 22 | 0.076 | 0.41 | 0.682 | PROMISING |
-| AVAXUSD S2 | 22 | 0.139 | 0.83 | 0.773 | PROMISING |
+| AVAXUSD S2 | 23 | 0.137 | 0.86 | 0.783 | PROMISING |
 | AVAXUSD S3 | 22 | 0.085 | 0.57 | 0.773 | PROMISING |
 | AVAXUSD S4 | 22 | 0.044 | 0.26 | 0.682 | PROMISING |
 | AVAXUSD S5 | 14 | -0.313 | -1.72 | 0.571 | PAPER |
@@ -119,7 +119,7 @@ Updated 2026-12-08 01:01 UTC
 - 08 Dec 00:30 BTCUSD sell S2 @ 47148.6 SL 47838.93 → open
 - 08 Dec 00:15 SUIUSD buy S1 @ 0.5923 SL 0.583971 → open
 - 08 Dec 00:00 LTCUSD buy S4 @ 35.02 SL 34.548 → open
-- 08 Dec 00:00 AVAXUSD sell S2 @ 5.568 SL 5.6305 → open
+- 08 Dec 00:00 AVAXUSD sell S2 @ 5.568 SL 5.6305 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 116 closed, avg -0.27R, 53% won.
 - 08 Dec 00:00 ADAUSD sell S2 @ 0.129 SL 0.130493 → open
 - 08 Dec 00:00 ETHUSD sell S2 @ 1442.19 SL 1462.46 → open
 - 08 Dec 00:00 XAGUSD buy S4 @ 45.41 SL 45.047 → closed TP1+BE +0.01R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 144 closed, avg -0.20R, 61% won.
