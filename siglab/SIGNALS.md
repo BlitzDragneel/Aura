@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 19:15 UTC
+Updated 2026-12-08 19:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -73,7 +73,7 @@ Updated 2026-12-08 19:15 UTC
 | SOLUSD S4 | 23 | -0.058 | -0.39 | 0.696 | PAPER |
 | SOLUSD S5 | 14 | -0.125 | -0.59 | 0.643 | PAPER |
 | SOLUSD S6 | 17 | -0.194 | -0.91 | 0.529 | PAPER |
-| SOLUSD S7 | 13 | 0.111 | 0.55 | 0.769 | PAPER |
+| SOLUSD S7 | 14 | 0.028 | 0.14 | 0.714 | PAPER |
 | SUIUSD S1 | 23 | 0.069 | 0.42 | 0.739 | PROMISING |
 | SUIUSD S2 | 23 | 0.01 | 0.05 | 0.609 | PROMISING |
 | SUIUSD S3 | 22 | 0.012 | 0.07 | 0.682 | PROMISING |
@@ -115,7 +115,7 @@ Updated 2026-12-08 19:15 UTC
 - 08 Dec 18:15 SUIUSD buy S7 @ 0.5978 SL 0.591307 → closed SL -1.05R. Stopped out after 58 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). Lesson so far: big move with the trend: 112 closed, avg +0.29R, 83% won.
 - 08 Dec 18:15 ADAUSD buy S7 @ 0.1312 SL 0.129993 → closed SL -1.06R. Stopped out after 18 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). Lesson so far: big move with the trend: 111 closed, avg +0.30R, 84% won.
 - 08 Dec 18:15 DOGEUSD buy S7 @ 0.04914 SL 0.048644 → open
-- 08 Dec 18:15 SOLUSD buy S7 @ 60.87 SL 60.151 → open
+- 08 Dec 18:15 SOLUSD buy S7 @ 60.87 SL 60.151 → closed SL -1.05R. Stopped out after 73 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 69 closed, avg -0.12R, 59% won.
 - 08 Dec 18:15 BTCUSD buy S7 @ 47535.2 SL 46996.4 → open
 - 08 Dec 15:15 BNBUSD sell S7 @ 439.07 SL 442.97 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 110 closed, avg +0.30R, 84% won.
 - 08 Dec 15:00 SUIUSD buy S3 @ 0.5843 SL 0.577707 → closed TP3 +1.37R. TP3 after 190 min (best 2.0R, worst -0.4R). Lesson so far: stretch fade with the trend: 106 closed, avg -0.04R, 64% won.
