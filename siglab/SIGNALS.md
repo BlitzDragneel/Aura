@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 11:01 UTC
+Updated 2026-12-08 11:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@ Updated 2026-12-08 11:01 UTC
 | XRPUSD S2 | 22 | 0.013 | 0.07 | 0.682 | PROMISING |
 | XRPUSD S3 | 20 | -0.2 | -1.12 | 0.6 | PAPER |
 | XRPUSD S4 | 23 | -0.223 | -1.35 | 0.565 | PAPER |
-| XRPUSD S5 | 14 | -0.003 | -0.01 | 0.643 | PAPER |
+| XRPUSD S5 | 15 | -0.073 | -0.31 | 0.6 | PAPER |
 | XRPUSD S6 | 16 | 0.044 | 0.21 | 0.688 | PROMISING |
 | XRPUSD S7 | 10 | 0.05 | 0.24 | 0.8 | PAPER |
 
@@ -122,7 +122,7 @@ Updated 2026-12-08 11:01 UTC
 - 08 Dec 07:30 LINKUSD sell S5 @ 7.395 SL 7.4646 → closed SL -1.06R. Stopped out after 81 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 114 closed, avg -0.07R, 60% won.
 - 08 Dec 07:30 AVAXUSD sell S5 @ 5.675 SL 5.7251 → closed SL -1.07R. Stopped out after 81 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 65 closed, avg -0.06R, 71% won.
 - 08 Dec 07:30 ADAUSD sell S5 @ 0.1286 SL 0.129807 → closed SL -1.07R. Stopped out after 81 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 65 closed, avg -0.06R, 71% won.
-- 08 Dec 07:30 XRPUSD sell S5 @ 0.7898 SL 0.798093 → open
+- 08 Dec 07:30 XRPUSD sell S5 @ 0.7898 SL 0.798093 → closed SL -1.06R. Stopped out after 212 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 70 closed, avg -0.11R, 67% won.
 - 08 Dec 07:30 BNBUSD sell S5 @ 449.4 SL 453.11 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 116 closed, avg -0.09R, 60% won.
 - 08 Dec 07:30 SOLUSD sell S5 @ 59.27 SL 59.915 → closed SL -1.05R. Stopped out after 81 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 114 closed, avg -0.07R, 60% won.
 - 08 Dec 07:30 ETHUSD sell S5 @ 1436.66 SL 1451.89 → closed SL -1.07R. Stopped out after 111 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 68 closed, avg -0.08R, 69% won.
