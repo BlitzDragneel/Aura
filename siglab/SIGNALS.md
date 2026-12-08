@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 02:15 UTC
+Updated 2026-12-08 02:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-08 02:15 UTC
 
 ## Latest signals
 
+- 08 Dec 02:30 AVAXUSD buy S1 @ 5.604 SL 5.5429 → open
 - 08 Dec 02:15 LTCUSD buy S2 @ 35.47 SL 35.027 → open
 - 08 Dec 02:15 AVAXUSD sell S4 @ 5.596 SL 5.6571 → open
 - 08 Dec 02:15 XRPUSD sell S4 @ 0.7884 SL 0.7993 → open
@@ -171,4 +172,3 @@ Updated 2026-12-08 02:15 UTC
 - 07 Dec 02:15 DOGEUSD buy S2 @ 0.04949 SL 0.048543 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 173 closed, avg +0.12R, 76% won.
 - 07 Dec 02:15 XRPUSD buy S2 @ 0.7792 SL 0.76625 → closed TP3 +0.97R. TP3 after 375 min (best 1.7R, worst -0.5R). Lesson so far: breakout with the trend: 179 closed, avg +0.12R, 76% won.
 - 07 Dec 02:15 BNBUSD buy S2 @ 462.82 SL 455.93 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 180 closed, avg +0.12R, 77% won.
-- 07 Dec 02:15 SOLUSD buy S1 @ 61.53 SL 60.479 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 289 closed, avg +0.12R, 72% won.
