@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 20:46 UTC
+Updated 2026-12-08 21:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@ Updated 2026-12-08 20:46 UTC
 | ETHUSD S7 | 15 | 0.381 | 2.03 | 0.867 | PROMISING |
 | LINKUSD S1 | 23 | -0.052 | -0.31 | 0.652 | PAPER |
 | LINKUSD S2 | 23 | 0.219 | 1.43 | 0.826 | PROMISING |
-| LINKUSD S3 | 19 | -0.491 | -2.74 | 0.368 | PAPER |
+| LINKUSD S3 | 20 | -0.435 | -2.42 | 0.4 | PAPER |
 | LINKUSD S4 | 23 | -0.134 | -0.81 | 0.609 | PAPER |
 | LINKUSD S5 | 14 | -0.107 | -0.44 | 0.571 | PAPER |
 | LINKUSD S6 | 17 | -0.1 | -0.61 | 0.706 | PAPER |
@@ -120,7 +120,7 @@ Updated 2026-12-08 20:46 UTC
 - 08 Dec 15:15 BNBUSD sell S7 @ 439.07 SL 442.97 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 110 closed, avg +0.30R, 84% won.
 - 08 Dec 15:00 SUIUSD buy S3 @ 0.5843 SL 0.577707 → closed TP3 +1.37R. TP3 after 190 min (best 2.0R, worst -0.4R). Lesson so far: stretch fade with the trend: 106 closed, avg -0.04R, 64% won.
 - 08 Dec 15:00 LINKUSD sell S7 @ 7.326 SL 7.3991 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 109 closed, avg +0.30R, 84% won.
-- 08 Dec 15:00 LINKUSD buy S3 @ 7.326 SL 7.2529 → open
+- 08 Dec 15:00 LINKUSD buy S3 @ 7.326 SL 7.2529 → closed TP2+BE +0.65R. Reached TP2 then came back to the entry (best 1.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 175 closed, avg -0.12R, 63% won.
 - 08 Dec 15:00 ADAUSD buy S3 @ 0.1283 SL 0.127086 → closed TP3 +1.27R. TP3 after 188 min (best 2.2R, worst -0.4R). Lesson so far: stretch fade with the trend: 106 closed, avg -0.04R, 64% won.
 - 08 Dec 15:00 DOGEUSD buy S3 @ 0.04799 SL 0.047491 → closed TP3 +1.49R. TP3 after 188 min (best 2.4R, worst -0.3R). Lesson so far: stretch fade with the trend: 106 closed, avg -0.04R, 64% won.
 - 08 Dec 15:00 BNBUSD buy S3 @ 438.75 SL 434.85 → closed TP3 +1.47R. TP3 after 186 min (best 2.3R, worst -0.6R). Lesson so far: stretch fade against the trend: 173 closed, avg -0.14R, 63% won.
