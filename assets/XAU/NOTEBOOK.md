@@ -15,29 +15,29 @@ Built automatically from the research findings, the approved rules and my own fo
 - brief. Day rules were searched on PAXG 2020–23 (hourly correlation with GC 0.984) and checked on GC 1h 2026.
 - Not available: Dukascopy (not attempted); BLS calendars answer 403, so CPI/NFP/PPI were skipped. FOMC dates come from
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 536 readings scored; big moves followed 15% of them, 12% after a WATCH (154 WATCH readings).
+- My own record: 537 readings scored; big moves followed 15% of them, 12% after a WATCH (154 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 516 readings scored; big moves followed 30% of them, 32% after a WATCH (260 WATCH readings).
+- My own record: 517 readings scored; big moves followed 30% of them, 32% after a WATCH (260 WATCH readings).
 
 ## Holding (weeks-months)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 364 readings scored; big moves followed 37% of them - too few to judge yet.
+- My own record: 365 readings scored; big moves followed 37% of them - too few to judge yet.
 
 ## Habits I measure myself
 
 - Over the last 20 days the busiest session was New York (average hourly move 0.26%) and the quietest late US (0.18%).
-- At weekends, while spot is closed, the perpetual moves 32% as much per hour as on weekdays: weekend prices are thin and less reliable.
+- At weekends, while spot is closed, the perpetual moves 33% as much per hour as on weekdays: weekend prices are thin and less reliable.
 - A typical day ranges 1.7% from low to high (last 60 days); 43% of those days closed higher.
 - Over the last 30 days the price moved -7.3% (a fact, not a forecast).
 
 ## Right now
 
-- Price 3783.7; volatility regime normal (hourly ATR 0.467% of price, 44.9th percentile).
-- Spot XAUUSD 3780.16; the perpetual trades +0.09% from spot.
+- Price 3782.5; volatility regime normal (hourly ATR 0.441% of price, 38.1th percentile).
+- Spot XAUUSD 3777.81; the perpetual trades +0.12% from spot.
 
 ## My calls so far
 
