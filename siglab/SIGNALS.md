@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 09:30 UTC
+Updated 2026-12-08 09:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@ Updated 2026-12-08 09:30 UTC
 | SUIUSD S1 | 23 | 0.069 | 0.42 | 0.739 | PROMISING |
 | SUIUSD S2 | 23 | 0.01 | 0.05 | 0.609 | PROMISING |
 | SUIUSD S3 | 21 | -0.053 | -0.32 | 0.667 | PAPER |
-| SUIUSD S4 | 22 | -0.109 | -0.74 | 0.682 | PAPER |
+| SUIUSD S4 | 23 | -0.15 | -1.02 | 0.652 | PAPER |
 | SUIUSD S5 | 14 | 0.115 | 0.52 | 0.714 | PAPER |
 | SUIUSD S6 | 17 | -0.072 | -0.37 | 0.647 | PAPER |
 | SUIUSD S7 | 12 | 0.326 | 1.48 | 0.833 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-08 09:30 UTC
 ## Latest signals
 
 - 08 Dec 09:30 SOLUSD buy S2 @ 60.25 SL 59.651 → open
-- 08 Dec 09:00 SUIUSD sell S4 @ 0.5935 SL 0.599564 → open
+- 08 Dec 09:00 SUIUSD sell S4 @ 0.5935 SL 0.599564 → closed SL -1.06R. Stopped out after 35 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 150 closed, avg -0.21R, 61% won.
 - 08 Dec 09:00 DOGEUSD buy S2 @ 0.04917 SL 0.048704 → open
 - 08 Dec 07:45 LTCUSD buy S1 @ 35.7 SL 35.282 → open
 - 08 Dec 07:30 SUIUSD sell S5 @ 0.5912 SL 0.59765 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 64 closed, avg -0.06R, 70% won.
