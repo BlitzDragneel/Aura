@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 07:30 UTC
+Updated 2026-12-08 07:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-08 07:30 UTC
 
 ## Latest signals
 
+- 08 Dec 07:45 LTCUSD buy S1 @ 35.7 SL 35.282 → open
 - 08 Dec 07:30 SUIUSD sell S5 @ 0.5912 SL 0.59765 → open
 - 08 Dec 07:30 LTCUSD sell S5 @ 35.67 SL 36.088 → open
 - 08 Dec 07:30 LINKUSD sell S5 @ 7.395 SL 7.4646 → open
@@ -171,4 +172,3 @@ Updated 2026-12-08 07:30 UTC
 - 08 Dec 00:00 ETHUSD sell S2 @ 1442.19 SL 1462.46 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 118 closed, avg -0.26R, 54% won.
 - 08 Dec 00:00 XAGUSD buy S4 @ 45.41 SL 45.047 → closed TP1+BE +0.01R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 144 closed, avg -0.20R, 61% won.
 - 07 Dec 14:00 SUIUSD sell S5 @ 0.5819 SL 0.589529 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 61 closed, avg -0.06R, 70% won.
-- 07 Dec 14:00 LTCUSD sell S5 @ 34.44 SL 34.979 → closed SL -1.04R. Stopped out after 63 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 61 closed, avg -0.06R, 70% won.

@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-08T07:30:54.278834+00:00",
+ "asof": "2026-12-08T07:45:54.042038+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 45.89,
-  "bar": "2026-12-08T07:15:00+00:00",
+  "price": 45.76,
+  "bar": "2026-12-08T07:30:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 45.89,
-    "ma20": 45.913,
-    "ma50": 45.6192,
-    "slope_atr": 0.26,
-    "bar": "2026-12-08T07:15:00+00:00"
+    "close": 45.76,
+    "ma20": 45.9075,
+    "ma50": 45.6326,
+    "slope_atr": 0.12,
+    "bar": "2026-12-08T07:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -3.34,
   "spot": {
-   "price": 45.82975,
-   "bid": 45.8062,
-   "ask": 45.8533,
-   "spread": 0.0471,
+   "price": 45.68300000000001,
+   "bid": 45.6632,
+   "ask": 45.7028,
+   "spread": 0.0396,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.131
+   "perp_premium_pct": 0.169
   },
   "funding": {
-   "rate": 5.7615786739e-05,
+   "rate": 5.330983142e-05,
    "next_time": 1796716800000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 45.89; volatility regime normal (hourly ATR 0.717% of price, 29.2th percentile).",
-    "Spot XAGUSD 45.83; the perpetual trades +0.13% from spot."
+    "Price 45.76; volatility regime normal (hourly ATR 0.717% of price, 29.2th percentile).",
+    "Spot XAGUSD 45.68; the perpetual trades +0.17% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2207,
+ "runs": 2208,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
