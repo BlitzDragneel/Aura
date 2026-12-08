@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 13:45 UTC
+Updated 2026-12-08 14:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-08 13:45 UTC
 
 ## Latest signals
 
+- 08 Dec 14:00 XAGUSD buy S5 @ 45.26 SL 44.913 → open
+- 08 Dec 14:00 XAUUSD buy S5 @ 3772.8 SL 3755.96 → open
 - 08 Dec 13:30 XAGUSD buy S3 @ 45.14 SL 44.812 → open
 - 08 Dec 13:30 XAUUSD buy S3 @ 3763.3 SL 3746.29 → open
 - 08 Dec 10:45 LINKUSD buy S4 @ 7.459 SL 7.3927 → closed TP2+BE +0.60R. Reached TP2 then came back to the entry (best 1.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 151 closed, avg -0.21R, 61% won.
@@ -170,5 +172,3 @@ Updated 2026-12-08 13:45 UTC
 - 08 Dec 00:45 XAGUSD sell S1 @ 45.37 SL 45.733 → closed TP2+BE +0.15R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 301 closed, avg +0.13R, 73% won.
 - 08 Dec 00:45 XAUUSD sell S2 @ 3771.6 SL 3788.51 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 183 closed, avg +0.12R, 76% won.
 - 08 Dec 00:45 XAUUSD sell S1 @ 3771.6 SL 3788.51 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 301 closed, avg +0.13R, 73% won.
-- 08 Dec 00:30 BTCUSD sell S2 @ 47148.6 SL 47838.93 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 117 closed, avg -0.27R, 54% won.
-- 08 Dec 00:15 SUIUSD buy S1 @ 0.5923 SL 0.583971 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 304 closed, avg +0.13R, 73% won.

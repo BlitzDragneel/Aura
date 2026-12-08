@@ -2742,3 +2742,12 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~45.14
 Market now: trend down, volatility high, New York session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-08 14:01:12 UTC
+⚡ Gold: SESSION DRIVE right now (New York open drive), price ~3772.8
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+⚡ Silver: SESSION DRIVE right now (New York open drive), price ~45.26
+Market now: trend down, volatility high, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
