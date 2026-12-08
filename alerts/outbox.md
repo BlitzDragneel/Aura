@@ -2687,3 +2687,6 @@ Market now: trend down, volatility high, Asia session
 ⚡ Gold: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~3776.1
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2026-12-08 01:45:49 UTC
+👀 Bitcoin day: WATCH at 46,891.40. Big move likely, direction unknown. scout: 33% chance of a big move in 4 h (top of its range; direction unknown)
