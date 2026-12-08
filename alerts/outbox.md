@@ -2713,3 +2713,10 @@ TP2 48352.38 (reached in 40% of similar moments in the last 3 days)
 TP3 48895.6 (reached in 20% of similar moments in the last 3 days)
 Setup: daily bias (with the 3-day drift)
 record of this setup here: 16 closed, avg +0.47R, 94% won
+
+## 2026-12-08 07:31:07 UTC
+⚡ Bitcoin: SESSION DRIVE right now (London open drive), price ~47448.5
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+🔁 Learning: daily bias with the trend is now back to normal.
