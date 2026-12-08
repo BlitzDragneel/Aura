@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 04:15 UTC
+Updated 2026-12-08 04:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-08 04:15 UTC
 
 ## Latest signals
 
+- 08 Dec 04:30 ADAUSD buy S1 @ 0.1287 SL 0.127257 → open
+- 08 Dec 04:30 DOGEUSD buy S1 @ 0.04842 SL 0.047829 → open
+- 08 Dec 04:30 BTCUSD buy S1 @ 47127.5 SL 46457.6 → open
 - 08 Dec 04:15 LINKUSD sell S1 @ 7.402 SL 7.4926 → open
 - 08 Dec 04:15 ETHUSD buy S1 @ 1438.84 SL 1419.67 → open
 - 08 Dec 02:45 ADAUSD sell S4 @ 0.1281 SL 0.129536 → open
@@ -169,6 +172,3 @@ Updated 2026-12-08 04:15 UTC
 - 07 Dec 07:00 XAUUSD buy S6 @ 3767.5 SL 3750.24 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 53 closed, avg -0.18R, 55% won.
 - 07 Dec 06:45 LTCUSD buy S1 @ 35.29 SL 34.712 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 300 closed, avg +0.13R, 73% won.
 - 07 Dec 06:45 XRPUSD sell S3 @ 0.7948 SL 0.804321 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 167 closed, avg -0.16R, 62% won.
-- 07 Dec 06:45 BTCUSD sell S3 @ 48246.6 SL 48935.56 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 168 closed, avg -0.16R, 62% won.
-- 07 Dec 06:30 XAUUSD sell S1 @ 3772.7 SL 3788.84 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 295 closed, avg +0.12R, 72% won.
-- 07 Dec 06:15 XAGUSD buy S1 @ 46.15 SL 45.781 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 298 closed, avg +0.13R, 72% won.
