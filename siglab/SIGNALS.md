@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 03:30 UTC
+Updated 2026-12-08 03:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -28,7 +28,7 @@ Updated 2026-12-08 03:30 UTC
 | BTCUSD S1 | 22 | 0.151 | 0.88 | 0.727 | PROMISING |
 | BTCUSD S2 | 23 | -0.054 | -0.36 | 0.696 | PAPER |
 | BTCUSD S3 | 19 | -0.304 | -1.85 | 0.526 | PAPER |
-| BTCUSD S4 | 23 | -0.004 | -0.03 | 0.696 | PAPER |
+| BTCUSD S4 | 24 | 0.002 | 0.02 | 0.708 | PROMISING |
 | BTCUSD S5 | 10 | -0.051 | -0.22 | 0.7 | PAPER |
 | BTCUSD S6 | 16 | 0.469 | 3.29 | 0.938 | PROMISING |
 | BTCUSD S7 | 13 | 0.116 | 0.48 | 0.692 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-08 03:30 UTC
 - 08 Dec 02:45 DOGEUSD sell S4 @ 0.04826 SL 0.048866 → open
 - 08 Dec 02:45 BNBUSD sell S4 @ 447.43 SL 452.33 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 163 closed, avg -0.05R, 63% won.
 - 08 Dec 02:45 SOLUSD sell S1 @ 59.27 SL 60.139 → open
-- 08 Dec 02:45 BTCUSD sell S4 @ 47062.6 SL 47740.79 → open
+- 08 Dec 02:45 BTCUSD sell S4 @ 47062.6 SL 47740.79 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 147 closed, avg -0.20R, 62% won.
 - 08 Dec 02:30 AVAXUSD buy S1 @ 5.604 SL 5.5429 → open
 - 08 Dec 02:15 LTCUSD buy S2 @ 35.47 SL 35.027 → open
 - 08 Dec 02:15 AVAXUSD sell S4 @ 5.596 SL 5.6571 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 145 closed, avg -0.20R, 61% won.
