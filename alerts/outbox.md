@@ -2734,3 +2734,6 @@ Bitcoin 47,542.50 | 1h trend up | vol normal | typical day range 3.34% | big 4h 
 Gold 3,784.60 | 1h trend flat | vol normal | typical day range 1.67% | big 4h move chance 13% | day WAIT · swing WAIT · hold WAIT
 Silver 45.66 | 1h trend flat | vol normal | typical day range 3.4% | big 4h move chance 28% | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-08 12:30:57 UTC
+👀 Bitcoin day: WATCH at 47,820.20. Big move likely, direction unknown. scout: 41% chance of a big move in 4 h (top of its range; direction unknown)
