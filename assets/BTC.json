@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-08T20:00:59.394853+00:00",
+ "asof": "2026-12-08T20:15:45.388290+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 47654.4,
-  "bar": "2026-12-08T19:45:00+00:00",
+  "price": 47713.7,
+  "bar": "2026-12-08T20:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 47654.4,
-    "ma20": 46966.295,
-    "ma50": 47341.16,
-    "slope_atr": 0.22,
-    "bar": "2026-12-08T19:45:00+00:00"
+    "close": 47713.7,
+    "ma20": 47015.7,
+    "ma50": 47345.25,
+    "slope_atr": 0.36,
+    "bar": "2026-12-08T20:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 2.13,
   "funding": {
-   "rate": 4.0965666431e-06,
+   "rate": 4.637840403e-07,
    "next_time": 1796774400000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.214,
+    "p_big_move": 0.218,
     "flag": false,
     "detail": {
-     "p_up_move": 0.123,
-     "p_down_move": 0.091
+     "p_up_move": 0.122,
+     "p_down_move": 0.096
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 47654.4; volatility regime normal (hourly ATR 1.205% of price, 63.6th percentile).",
+    "Price 47713.7; volatility regime normal (hourly ATR 1.205% of price, 63.6th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 2258,
+ "runs": 2259,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
