@@ -2690,3 +2690,8 @@ Market now: trend down, volatility high, Asia session
 
 ## 2026-12-08 01:45:49 UTC
 👀 Bitcoin day: WATCH at 46,891.40. Big move likely, direction unknown. scout: 33% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-08 02:45:54 UTC
+⚡ Bitcoin: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~47062.6
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
