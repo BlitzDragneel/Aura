@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 15:15 UTC
+Updated 2026-12-08 15:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -52,7 +52,7 @@ Updated 2026-12-08 15:15 UTC
 | LINKUSD S4 | 23 | -0.134 | -0.81 | 0.609 | PAPER |
 | LINKUSD S5 | 14 | -0.107 | -0.44 | 0.571 | PAPER |
 | LINKUSD S6 | 17 | -0.1 | -0.61 | 0.706 | PAPER |
-| LINKUSD S7 | 15 | -0.002 | -0.01 | 0.667 | PAPER |
+| LINKUSD S7 | 16 | 0.005 | 0.03 | 0.688 | PROMISING |
 | LTCUSD S1 | 24 | 0.052 | 0.28 | 0.667 | PROMISING |
 | LTCUSD S2 | 23 | -0.311 | -2.13 | 0.565 | PAPER |
 | LTCUSD S3 | 22 | -0.151 | -0.92 | 0.636 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-08 15:15 UTC
 
 - 08 Dec 15:15 BNBUSD sell S7 @ 439.07 SL 442.97 → open
 - 08 Dec 15:00 SUIUSD buy S3 @ 0.5843 SL 0.577707 → open
-- 08 Dec 15:00 LINKUSD sell S7 @ 7.326 SL 7.3991 → open
+- 08 Dec 15:00 LINKUSD sell S7 @ 7.326 SL 7.3991 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 109 closed, avg +0.30R, 84% won.
 - 08 Dec 15:00 LINKUSD buy S3 @ 7.326 SL 7.2529 → open
 - 08 Dec 15:00 ADAUSD buy S3 @ 0.1283 SL 0.127086 → open
 - 08 Dec 15:00 DOGEUSD buy S3 @ 0.04799 SL 0.047491 → open

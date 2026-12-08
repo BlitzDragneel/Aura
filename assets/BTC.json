@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-08T15:15:40.603605+00:00",
+ "asof": "2026-12-08T15:30:52.405711+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 46725.6,
-  "bar": "2026-12-08T15:00:00+00:00",
+  "price": 46670.1,
+  "bar": "2026-12-08T15:15:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 46725.6,
-    "ma20": 47533.42,
-    "ma50": 47447.27199999999,
-    "slope_atr": -0.5,
-    "bar": "2026-12-08T15:00:00+00:00"
+    "close": 46670.1,
+    "ma20": 47490.455,
+    "ma50": 47444.49,
+    "slope_atr": -0.58,
+    "bar": "2026-12-08T15:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 2.13,
   "funding": {
-   "rate": -1.00860320452e-05,
+   "rate": -8.1575679032e-06,
    "next_time": 1796745600000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.239,
+    "p_big_move": 0.232,
     "flag": false,
     "detail": {
-     "p_up_move": 0.112,
-     "p_down_move": 0.127
+     "p_up_move": 0.106,
+     "p_down_move": 0.126
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 46725.6; volatility regime normal (hourly ATR 1.123% of price, 61.9th percentile).",
+    "Price 46670.1; volatility regime normal (hourly ATR 1.123% of price, 61.9th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 2238,
+ "runs": 2239,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
