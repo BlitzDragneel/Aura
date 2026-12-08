@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-07 23:45 UTC
+Updated 2026-12-08 00:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,11 @@ Updated 2026-12-07 23:45 UTC
 
 ## Latest signals
 
+- 08 Dec 00:00 LTCUSD buy S4 @ 35.02 SL 34.548 → open
+- 08 Dec 00:00 AVAXUSD sell S2 @ 5.568 SL 5.6305 → open
+- 08 Dec 00:00 ADAUSD sell S2 @ 0.129 SL 0.130493 → open
+- 08 Dec 00:00 ETHUSD sell S2 @ 1442.19 SL 1462.46 → open
+- 08 Dec 00:00 XAGUSD buy S4 @ 45.41 SL 45.047 → open
 - 07 Dec 14:00 SUIUSD sell S5 @ 0.5819 SL 0.589529 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 61 closed, avg -0.06R, 70% won.
 - 07 Dec 14:00 LTCUSD sell S5 @ 34.44 SL 34.979 → closed SL -1.04R. Stopped out after 63 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 61 closed, avg -0.06R, 70% won.
 - 07 Dec 14:00 LINKUSD sell S5 @ 7.473 SL 7.5694 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 61 closed, avg -0.06R, 70% won.
@@ -167,8 +172,3 @@ Updated 2026-12-07 23:45 UTC
 - 07 Dec 01:15 XAUUSD sell S2 @ 3769.9 SL 3779.59 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 115 closed, avg -0.27R, 53% won.
 - 07 Dec 01:00 AVAXUSD buy S4 @ 5.653 SL 5.5726 → closed TP3 +1.05R. TP3 after 250 min (best 1.8R, worst -0.3R). Lesson so far: fib pullback with the trend: 159 closed, avg -0.06R, 63% won.
 - 07 Dec 01:00 BTCUSD buy S4 @ 46174.1 SL 45309.09 → closed TP3 +1.02R. TP3 after 226 min (best 1.7R, worst -0.4R). Lesson so far: fib pullback with the trend: 157 closed, avg -0.07R, 62% won.
-- 07 Dec 01:00 XAGUSD buy S4 @ 46.7 SL 46.479 → closed SL -1.14R. Stopped out after 0 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 154 closed, avg -0.07R, 62% won.
-- 07 Dec 01:00 XAUUSD buy S4 @ 3798.9 SL 3789.21 → closed TP2+BE +0.29R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 154 closed, avg -0.07R, 62% won.
-- 07 Dec 00:30 LINKUSD sell S1 @ 7.53 SL 7.6525 → closed SL -1.04R. Stopped out after 91 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 287 closed, avg +0.12R, 72% won.
-- 07 Dec 00:30 XAUUSD buy S7 @ 3826.9 SL 3819.2 → closed SL -1.03R. Stopped out after 8 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 108 closed, avg +0.31R, 84% won.
-- 07 Dec 00:15 SUIUSD buy S1 @ 0.5893 SL 0.579979 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 287 closed, avg +0.12R, 72% won.
