@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-08T17:30:55.715003+00:00",
+ "asof": "2026-12-08T17:45:47.269325+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3782.0,
-  "bar": "2026-12-08T17:15:00+00:00",
+  "price": 3774.5,
+  "bar": "2026-12-08T17:30:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 3782.0,
-    "ma20": 3778.005,
-    "ma50": 3781.7,
-    "slope_atr": -0.1,
-    "bar": "2026-12-08T17:15:00+00:00"
+    "close": 3774.5,
+    "ma20": 3778.075,
+    "ma50": 3781.5759999999996,
+    "slope_atr": -0.08,
+    "bar": "2026-12-08T17:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,15 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.93,
   "spot": {
-   "price": 3775.135,
-   "bid": 3774.816,
-   "ask": 3775.454,
-   "spread": 0.638,
+   "price": 3771.555,
+   "bid": 3771.238,
+   "ask": 3771.872,
+   "spread": 0.634,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.182
+   "perp_premium_pct": 0.078
   },
   "funding": {
    "rate": 0.0,
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3782.0; volatility regime normal (hourly ATR 0.427% of price, 35.8th percentile).",
-    "Spot XAUUSD 3775.14; the perpetual trades +0.18% from spot."
+    "Price 3774.5; volatility regime normal (hourly ATR 0.427% of price, 35.8th percentile).",
+    "Spot XAUUSD 3771.55; the perpetual trades +0.08% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2248,
+ "runs": 2249,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
