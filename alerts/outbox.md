@@ -2751,3 +2751,8 @@ Market now: trend down, volatility normal, New York session
 ⚡ Silver: SESSION DRIVE right now (New York open drive), price ~45.26
 Market now: trend down, volatility high, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+## 2026-12-08 18:16:02 UTC
+⚡ Bitcoin: BIG MOVE under way right now (moved +1123.70 in the last hour, twice its normal hourly range), price ~47535.2
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
