@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 17:00 UTC
+Updated 2026-12-08 17:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Updated 2026-12-08 17:00 UTC
 | ETHUSD S6 | 17 | 0.18 | 0.88 | 0.765 | PROMISING |
 | ETHUSD S7 | 15 | 0.381 | 2.03 | 0.867 | PROMISING |
 | LINKUSD S1 | 23 | -0.052 | -0.31 | 0.652 | PAPER |
-| LINKUSD S2 | 22 | 0.175 | 1.14 | 0.818 | PROMISING |
+| LINKUSD S2 | 23 | 0.219 | 1.43 | 0.826 | PROMISING |
 | LINKUSD S3 | 19 | -0.491 | -2.74 | 0.368 | PAPER |
 | LINKUSD S4 | 23 | -0.134 | -0.81 | 0.609 | PAPER |
 | LINKUSD S5 | 14 | -0.107 | -0.44 | 0.571 | PAPER |
@@ -122,7 +122,7 @@ Updated 2026-12-08 17:00 UTC
 - 08 Dec 15:00 SOLUSD buy S3 @ 58.88 SL 58.212 → open
 - 08 Dec 15:00 ETHUSD buy S3 @ 1416.01 SL 1399.65 → open
 - 08 Dec 15:00 BTCUSD buy S3 @ 46669.6 SL 46145.65 → open
-- 08 Dec 14:45 LINKUSD sell S2 @ 7.405 SL 7.4723 → open
+- 08 Dec 14:45 LINKUSD sell S2 @ 7.405 SL 7.4723 → closed TP3 +1.18R. TP3 after 145 min (best 2.2R, worst -0.0R). Lesson so far: breakout with the trend: 189 closed, avg +0.10R, 76% won.
 - 08 Dec 14:00 XAGUSD buy S5 @ 45.26 SL 44.913 → closed TP3 +0.70R. TP3 after 36 min (best 1.5R, worst -0.3R). Lesson so far: session drive against the trend: 71 closed, avg -0.12R, 66% won.
 - 08 Dec 14:00 XAUUSD buy S5 @ 3772.8 SL 3755.96 → closed TP3 +0.73R. TP3 after 36 min (best 1.9R, worst -0.2R). Lesson so far: session drive against the trend: 71 closed, avg -0.12R, 66% won.
 - 08 Dec 13:30 XAGUSD buy S3 @ 45.14 SL 44.812 → closed TP3 +0.74R. TP3 after 66 min (best 2.0R, worst -0.4R). Lesson so far: stretch fade against the trend: 172 closed, avg -0.14R, 63% won.
