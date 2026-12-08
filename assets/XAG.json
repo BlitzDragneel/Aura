@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-08T18:31:00.899536+00:00",
+ "asof": "2026-12-08T18:45:53.752267+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 45.24,
-  "bar": "2026-12-08T18:15:00+00:00",
+  "price": 45.22,
+  "bar": "2026-12-08T18:30:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 45.24,
-    "ma20": 45.213,
-    "ma50": 45.523,
-    "slope_atr": -0.32,
-    "bar": "2026-12-08T18:15:00+00:00"
+    "close": 45.22,
+    "ma20": 45.2155,
+    "ma50": 45.508,
+    "slope_atr": -0.23,
+    "bar": "2026-12-08T18:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -3.34,
   "spot": {
-   "price": 45.164,
-   "bid": 45.1437,
-   "ask": 45.1843,
-   "spread": 0.0406,
+   "price": 45.149,
+   "bid": 45.1297,
+   "ask": 45.1683,
+   "spread": 0.0386,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.168
+   "perp_premium_pct": 0.157
   },
   "funding": {
-   "rate": 9.79268524119e-05,
+   "rate": 9.37193781215e-05,
    "next_time": 1796774400000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 45.24; volatility regime normal (hourly ATR 0.724% of price, 30.7th percentile).",
-    "Spot XAGUSD 45.16; the perpetual trades +0.17% from spot."
+    "Price 45.22; volatility regime normal (hourly ATR 0.724% of price, 30.7th percentile).",
+    "Spot XAGUSD 45.15; the perpetual trades +0.16% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2252,
+ "runs": 2253,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

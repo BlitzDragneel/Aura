@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 18:31 UTC
+Updated 2026-12-08 18:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -10,7 +10,7 @@ Updated 2026-12-08 18:31 UTC
 | ADAUSD S4 | 24 | -0.175 | -1.15 | 0.625 | PAPER |
 | ADAUSD S5 | 10 | -0.011 | -0.04 | 0.6 | PAPER |
 | ADAUSD S6 | 17 | -0.116 | -0.76 | 0.706 | PAPER |
-| ADAUSD S7 | 13 | 0.288 | 1.46 | 0.846 | PAPER |
+| ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
 | AVAXUSD S1 | 23 | 0.131 | 0.71 | 0.696 | PROMISING |
 | AVAXUSD S2 | 23 | 0.137 | 0.86 | 0.783 | PROMISING |
 | AVAXUSD S3 | 23 | 0.085 | 0.59 | 0.783 | PROMISING |
@@ -113,7 +113,7 @@ Updated 2026-12-08 18:31 UTC
 ## Latest signals
 
 - 08 Dec 18:15 SUIUSD buy S7 @ 0.5978 SL 0.591307 → open
-- 08 Dec 18:15 ADAUSD buy S7 @ 0.1312 SL 0.129993 → open
+- 08 Dec 18:15 ADAUSD buy S7 @ 0.1312 SL 0.129993 → closed SL -1.06R. Stopped out after 18 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). Lesson so far: big move with the trend: 111 closed, avg +0.30R, 84% won.
 - 08 Dec 18:15 DOGEUSD buy S7 @ 0.04914 SL 0.048644 → open
 - 08 Dec 18:15 SOLUSD buy S7 @ 60.87 SL 60.151 → open
 - 08 Dec 18:15 BTCUSD buy S7 @ 47535.2 SL 46996.4 → open
