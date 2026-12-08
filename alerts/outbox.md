@@ -2737,3 +2737,8 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 ## 2026-12-08 12:30:57 UTC
 👀 Bitcoin day: WATCH at 47,820.20. Big move likely, direction unknown. scout: 41% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-08 13:31:04 UTC
+⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~45.14
+Market now: trend down, volatility high, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
