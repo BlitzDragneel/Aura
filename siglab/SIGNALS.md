@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 16:17 UTC
+Updated 2026-12-08 16:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Updated 2026-12-08 16:17 UTC
 | BNBUSD S4 | 24 | -0.418 | -3.01 | 0.5 | PAPER |
 | BNBUSD S5 | 11 | -0.199 | -0.88 | 0.636 | PAPER |
 | BNBUSD S6 | 17 | 0.133 | 0.71 | 0.765 | PROMISING |
-| BNBUSD S7 | 15 | 0.007 | 0.03 | 0.667 | PROMISING |
+| BNBUSD S7 | 16 | 0.014 | 0.07 | 0.688 | PROMISING |
 | BTCUSD S1 | 23 | 0.173 | 1.05 | 0.739 | PROMISING |
 | BTCUSD S2 | 23 | -0.054 | -0.36 | 0.696 | PAPER |
 | BTCUSD S3 | 19 | -0.304 | -1.85 | 0.526 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-08 16:17 UTC
 
 ## Latest signals
 
-- 08 Dec 15:15 BNBUSD sell S7 @ 439.07 SL 442.97 → open
+- 08 Dec 15:15 BNBUSD sell S7 @ 439.07 SL 442.97 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 110 closed, avg +0.30R, 84% won.
 - 08 Dec 15:00 SUIUSD buy S3 @ 0.5843 SL 0.577707 → open
 - 08 Dec 15:00 LINKUSD sell S7 @ 7.326 SL 7.3991 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 109 closed, avg +0.30R, 84% won.
 - 08 Dec 15:00 LINKUSD buy S3 @ 7.326 SL 7.2529 → open
