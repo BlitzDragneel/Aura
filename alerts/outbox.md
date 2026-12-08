@@ -2727,3 +2727,10 @@ Why: Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by
 
 ## 2026-12-08 10:45:58 UTC
 🔁 Learning: daily bias with the trend is now EARNED (trade plans sent again, tagged) after 164 live signals (16 separate moments) averaging +0.14R.
+
+## 2026-12-08 11:01:03 UTC
+🌅 OMEGA morning read
+Bitcoin 47,542.50 | 1h trend up | vol normal | typical day range 3.34% | big 4h move chance 32% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,784.60 | 1h trend flat | vol normal | typical day range 1.67% | big 4h move chance 13% | day WAIT · swing WAIT · hold WAIT
+Silver 45.66 | 1h trend flat | vol normal | typical day range 3.4% | big 4h move chance 28% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
