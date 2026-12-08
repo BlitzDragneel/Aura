@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 19:01 UTC
+Updated 2026-12-08 19:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -80,7 +80,7 @@ Updated 2026-12-08 19:01 UTC
 | SUIUSD S4 | 23 | -0.15 | -1.02 | 0.652 | PAPER |
 | SUIUSD S5 | 14 | 0.115 | 0.52 | 0.714 | PAPER |
 | SUIUSD S6 | 17 | -0.072 | -0.37 | 0.647 | PAPER |
-| SUIUSD S7 | 12 | 0.326 | 1.48 | 0.833 | PAPER |
+| SUIUSD S7 | 13 | 0.219 | 0.96 | 0.769 | PAPER |
 | US30 S1 | 6 | -0.395 | -0.91 | 0.333 | PAPER |
 | US30 S2 | 7 | -0.423 | -1.37 | 0.429 | PAPER |
 | US30 S3 | 7 | -0.034 | -0.2 | 0.714 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-08 19:01 UTC
 
 ## Latest signals
 
-- 08 Dec 18:15 SUIUSD buy S7 @ 0.5978 SL 0.591307 → open
+- 08 Dec 18:15 SUIUSD buy S7 @ 0.5978 SL 0.591307 → closed SL -1.05R. Stopped out after 58 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). Lesson so far: big move with the trend: 112 closed, avg +0.29R, 83% won.
 - 08 Dec 18:15 ADAUSD buy S7 @ 0.1312 SL 0.129993 → closed SL -1.06R. Stopped out after 18 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). Lesson so far: big move with the trend: 111 closed, avg +0.30R, 84% won.
 - 08 Dec 18:15 DOGEUSD buy S7 @ 0.04914 SL 0.048644 → open
 - 08 Dec 18:15 SOLUSD buy S7 @ 60.87 SL 60.151 → open
