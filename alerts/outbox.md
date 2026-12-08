@@ -2720,3 +2720,7 @@ Market now: trend up, volatility low, London session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
 
 🔁 Learning: daily bias with the trend is now back to normal.
+
+## 2026-12-08 10:01:10 UTC
+✅ Bitcoin BUY (daily bias) closed: TP1+BE, +0.22R (+120 pips)
+Why: Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 161 closed, avg +0.15R, 81% won.
