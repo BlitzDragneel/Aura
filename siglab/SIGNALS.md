@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 04:00 UTC
+Updated 2026-12-08 04:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-08 04:00 UTC
 
 ## Latest signals
 
+- 08 Dec 04:15 LINKUSD sell S1 @ 7.402 SL 7.4926 → open
+- 08 Dec 04:15 ETHUSD buy S1 @ 1438.84 SL 1419.67 → open
 - 08 Dec 02:45 ADAUSD sell S4 @ 0.1281 SL 0.129536 → open
 - 08 Dec 02:45 DOGEUSD sell S4 @ 0.04826 SL 0.048866 → open
 - 08 Dec 02:45 BNBUSD sell S4 @ 447.43 SL 452.33 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 163 closed, avg -0.05R, 63% won.
@@ -170,5 +172,3 @@ Updated 2026-12-08 04:00 UTC
 - 07 Dec 06:45 BTCUSD sell S3 @ 48246.6 SL 48935.56 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 168 closed, avg -0.16R, 62% won.
 - 07 Dec 06:30 XAUUSD sell S1 @ 3772.7 SL 3788.84 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 295 closed, avg +0.12R, 72% won.
 - 07 Dec 06:15 XAGUSD buy S1 @ 46.15 SL 45.781 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 298 closed, avg +0.13R, 72% won.
-- 07 Dec 05:30 ADAUSD buy S2 @ 0.1313 SL 0.1295 → closed SL -1.05R. Stopped out after 14 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 177 closed, avg +0.12R, 77% won.
-- 07 Dec 02:15 LINKUSD buy S2 @ 7.62 SL 7.5021 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 173 closed, avg +0.12R, 76% won.
