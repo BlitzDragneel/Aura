@@ -2656,3 +2656,11 @@ Earning trust: ADAUSD S1 (PROMISING, 22 closed, +0.23R), ADAUSD S3 (PROMISING, 1
 ⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~45.41
 Market now: trend down, volatility normal, late session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+
+## 2026-12-08 00:30:56 UTC
+👀 Bitcoin day: WATCH at 47,148.60. Big move likely, direction unknown. scout: 32% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-08 00:31:02 UTC
+⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~47148.6
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.29R). Logged and scored anyway.
