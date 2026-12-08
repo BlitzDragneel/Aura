@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-08 03:15 UTC
+Updated 2026-12-08 03:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -14,14 +14,14 @@ Updated 2026-12-08 03:15 UTC
 | AVAXUSD S1 | 22 | 0.076 | 0.41 | 0.682 | PROMISING |
 | AVAXUSD S2 | 23 | 0.137 | 0.86 | 0.783 | PROMISING |
 | AVAXUSD S3 | 22 | 0.085 | 0.57 | 0.773 | PROMISING |
-| AVAXUSD S4 | 22 | 0.044 | 0.26 | 0.682 | PROMISING |
+| AVAXUSD S4 | 23 | 0.047 | 0.28 | 0.696 | PROMISING |
 | AVAXUSD S5 | 14 | -0.313 | -1.72 | 0.571 | PAPER |
 | AVAXUSD S6 | 16 | 0.141 | 0.83 | 0.812 | PROMISING |
 | AVAXUSD S7 | 13 | 0.077 | 0.32 | 0.692 | PAPER |
 | BNBUSD S1 | 22 | 0.08 | 0.46 | 0.727 | PROMISING |
 | BNBUSD S2 | 22 | 0.112 | 0.7 | 0.773 | PROMISING |
 | BNBUSD S3 | 20 | -0.328 | -1.78 | 0.45 | PAPER |
-| BNBUSD S4 | 23 | -0.441 | -3.07 | 0.478 | PAPER |
+| BNBUSD S4 | 24 | -0.418 | -3.01 | 0.5 | PAPER |
 | BNBUSD S5 | 10 | -0.231 | -0.93 | 0.6 | PAPER |
 | BNBUSD S6 | 16 | 0.209 | 1.13 | 0.812 | PROMISING |
 | BNBUSD S7 | 15 | 0.007 | 0.03 | 0.667 | PROMISING |
@@ -105,7 +105,7 @@ Updated 2026-12-08 03:15 UTC
 | XRPUSD S1 | 22 | 0.294 | 1.84 | 0.818 | PROMISING |
 | XRPUSD S2 | 22 | 0.013 | 0.07 | 0.682 | PROMISING |
 | XRPUSD S3 | 20 | -0.2 | -1.12 | 0.6 | PAPER |
-| XRPUSD S4 | 22 | -0.237 | -1.38 | 0.545 | PAPER |
+| XRPUSD S4 | 23 | -0.223 | -1.35 | 0.565 | PAPER |
 | XRPUSD S5 | 14 | -0.003 | -0.01 | 0.643 | PAPER |
 | XRPUSD S6 | 16 | 0.044 | 0.21 | 0.688 | PROMISING |
 | XRPUSD S7 | 10 | 0.05 | 0.24 | 0.8 | PAPER |
@@ -114,13 +114,13 @@ Updated 2026-12-08 03:15 UTC
 
 - 08 Dec 02:45 ADAUSD sell S4 @ 0.1281 SL 0.129536 → open
 - 08 Dec 02:45 DOGEUSD sell S4 @ 0.04826 SL 0.048866 → open
-- 08 Dec 02:45 BNBUSD sell S4 @ 447.43 SL 452.33 → open
+- 08 Dec 02:45 BNBUSD sell S4 @ 447.43 SL 452.33 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 163 closed, avg -0.05R, 63% won.
 - 08 Dec 02:45 SOLUSD sell S1 @ 59.27 SL 60.139 → open
 - 08 Dec 02:45 BTCUSD sell S4 @ 47062.6 SL 47740.79 → open
 - 08 Dec 02:30 AVAXUSD buy S1 @ 5.604 SL 5.5429 → open
 - 08 Dec 02:15 LTCUSD buy S2 @ 35.47 SL 35.027 → open
-- 08 Dec 02:15 AVAXUSD sell S4 @ 5.596 SL 5.6571 → open
-- 08 Dec 02:15 XRPUSD sell S4 @ 0.7884 SL 0.7993 → open
+- 08 Dec 02:15 AVAXUSD sell S4 @ 5.596 SL 5.6571 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 145 closed, avg -0.20R, 61% won.
+- 08 Dec 02:15 XRPUSD sell S4 @ 0.7884 SL 0.7993 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 145 closed, avg -0.20R, 61% won.
 - 08 Dec 02:15 XRPUSD buy S1 @ 0.7884 SL 0.7775 → open
 - 08 Dec 01:30 SOLUSD sell S4 @ 59.07 SL 59.947 → open
 - 08 Dec 01:30 XAUUSD sell S4 @ 3776.1 SL 3793.31 → closed SL -1.01R. Stopped out after 36 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.2R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 162 closed, avg -0.04R, 64% won.
