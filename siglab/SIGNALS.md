@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 08:15 UTC
+Updated 2026-12-09 08:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -8,7 +8,7 @@ Updated 2026-12-09 08:15 UTC
 | ADAUSD S2 | 24 | -0.043 | -0.27 | 0.667 | PAPER |
 | ADAUSD S3 | 20 | 0.264 | 1.55 | 0.8 | PROMISING |
 | ADAUSD S4 | 25 | -0.165 | -1.12 | 0.64 | PAPER |
-| ADAUSD S5 | 10 | -0.011 | -0.04 | 0.6 | PAPER |
+| ADAUSD S5 | 11 | -0.107 | -0.37 | 0.545 | PAPER |
 | ADAUSD S6 | 17 | -0.116 | -0.76 | 0.706 | PAPER |
 | ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
 | AVAXUSD S1 | 24 | 0.13 | 0.73 | 0.708 | PROMISING |
@@ -120,7 +120,7 @@ Updated 2026-12-09 08:15 UTC
 - 09 Dec 07:30 LTCUSD buy S5 @ 34.91 SL 34.619 → open
 - 09 Dec 07:30 LINKUSD buy S5 @ 7.255 SL 7.1869 → open
 - 09 Dec 07:30 AVAXUSD buy S5 @ 5.693 SL 5.6469 → open
-- 09 Dec 07:30 ADAUSD buy S5 @ 0.1289 SL 0.127679 → open
+- 09 Dec 07:30 ADAUSD buy S5 @ 0.1289 SL 0.127679 → closed SL -1.06R. Stopped out after 53 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 76 closed, avg -0.10R, 67% won.
 - 09 Dec 07:30 DOGEUSD buy S5 @ 0.04882 SL 0.048391 → open
 - 09 Dec 07:30 XRPUSD buy S5 @ 0.7979 SL 0.790814 → open
 - 09 Dec 07:30 BNBUSD buy S5 @ 450.21 SL 446.62 → open
