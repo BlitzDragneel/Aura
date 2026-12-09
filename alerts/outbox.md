@@ -2900,3 +2900,11 @@ Market now: trend down, volatility normal, New York session
 ⚡ Dow 30: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~50679.55
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-09 15:01:08 UTC
+👀 Bitcoin day: WATCH at 50,539.60. Big move likely, direction unknown. scout: 45% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-09 15:01:12 UTC
+⚡ Dow 30: BIG MOVE under way right now (moved +359.00 in the last hour, twice its normal hourly range), price ~50944.94
+Market now: trend up, volatility high, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).

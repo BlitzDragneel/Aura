@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 14:45 UTC
+Updated 2026-12-09 15:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -61,7 +61,7 @@ Updated 2026-12-09 14:45 UTC
 | LTCUSD S6 | 18 | 0.119 | 0.59 | 0.722 | PROMISING |
 | LTCUSD S7 | 11 | 0.572 | 2.69 | 0.909 | PAPER |
 | NAS100 S1 | 8 | 0.16 | 0.57 | 0.75 | PAPER |
-| NAS100 S2 | 6 | 0.178 | 1.97 | 0.667 | PAPER |
+| NAS100 S2 | 7 | 0.152 | 1.89 | 0.571 | PAPER |
 | NAS100 S3 | 6 | 0.645 | 1.37 | 0.667 | PAPER |
 | NAS100 S4 | 8 | 0.057 | 0.28 | 0.625 | PAPER |
 | NAS100 S5 | 8 | 0.073 | 0.28 | 0.75 | PAPER |
@@ -82,7 +82,7 @@ Updated 2026-12-09 14:45 UTC
 | SUIUSD S6 | 18 | 0.008 | 0.04 | 0.667 | PROMISING |
 | SUIUSD S7 | 13 | 0.219 | 0.96 | 0.769 | PAPER |
 | US30 S1 | 7 | -0.215 | -0.53 | 0.429 | PAPER |
-| US30 S2 | 7 | -0.423 | -1.37 | 0.429 | PAPER |
+| US30 S2 | 8 | -0.405 | -1.51 | 0.375 | PAPER |
 | US30 S3 | 7 | -0.034 | -0.2 | 0.714 | PAPER |
 | US30 S4 | 9 | -0.106 | -0.41 | 0.667 | PAPER |
 | US30 S5 | 8 | 0.57 | 1.26 | 0.75 | PAPER |
@@ -112,11 +112,14 @@ Updated 2026-12-09 14:45 UTC
 
 ## Latest signals
 
+- 09 Dec 15:00 DOGEUSD buy S7 @ 0.05069 SL 0.050054 → open
+- 09 Dec 15:00 US30 buy S7 @ 50944.94 SL 50843.05 → open
+- 09 Dec 15:00 US30 sell S3 @ 50944.94 SL 51046.83 → open
 - 09 Dec 14:45 AVAXUSD buy S7 @ 5.895 SL 5.8369 → open
 - 09 Dec 14:45 ETHUSD buy S7 @ 1511.53 SL 1494.05 → open
-- 09 Dec 14:45 US30 buy S2 @ 50679.55 SL 50578.19 → open
+- 09 Dec 14:45 US30 buy S2 @ 50679.55 SL 50578.19 → closed TP3 -0.28R. TP3 after 0 min (best 0.5R, worst -0.0R). Lesson so far: breakout with the trend: 198 closed, avg +0.10R, 75% won.
 - 09 Dec 14:45 NAS100 sell S3 @ 26716.99 SL 26822.56 → open
-- 09 Dec 14:45 NAS100 buy S2 @ 26716.99 SL 26611.41 → open
+- 09 Dec 14:45 NAS100 buy S2 @ 26716.99 SL 26611.41 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 127 closed, avg -0.23R, 57% won.
 - 09 Dec 13:15 LTCUSD buy S7 @ 36.07 SL 35.721 → closed SL -1.06R. Stopped out after 40 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 1.0R). Lesson so far: big move with the trend: 115 closed, avg +0.27R, 82% won.
 - 09 Dec 13:00 LINKUSD buy S7 @ 7.464 SL 7.3776 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 73 closed, avg -0.14R, 59% won.
 - 09 Dec 08:15 NAS100 buy S4 @ 26417.99 SL 26314.53 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 156 closed, avg -0.20R, 62% won.
@@ -169,6 +172,3 @@ Updated 2026-12-09 14:45 UTC
 - 09 Dec 03:45 XAUUSD buy S7 @ 3778.8 SL 3762.88 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 71 closed, avg -0.15R, 58% won.
 - 09 Dec 03:30 ADAUSD buy S3 @ 0.1258 SL 0.124493 → closed TP3 +1.24R. TP3 after 218 min (best 2.9R, worst -0.1R). Lesson so far: stretch fade against the trend: 177 closed, avg -0.11R, 64% won.
 - 09 Dec 03:30 DOGEUSD buy S3 @ 0.04779 SL 0.047303 → closed TP3 +1.40R. TP3 after 218 min (best 2.7R, worst -0.2R). Lesson so far: stretch fade against the trend: 177 closed, avg -0.11R, 64% won.
-- 09 Dec 03:30 BNBUSD buy S3 @ 440.24 SL 436.03 → closed TP3 +1.24R. TP3 after 218 min (best 3.1R, worst -0.1R). Lesson so far: stretch fade against the trend: 177 closed, avg -0.11R, 64% won.
-- 09 Dec 03:30 SOLUSD buy S3 @ 58.9 SL 58.176 → closed TP3 +1.16R. TP3 after 218 min (best 2.6R, worst -0.0R). Lesson so far: stretch fade against the trend: 177 closed, avg -0.11R, 64% won.
-- 09 Dec 03:30 ETHUSD buy S3 @ 1404.17 SL 1388.54 → closed TP3 +1.36R. TP3 after 218 min (best 2.6R, worst -0.1R). Lesson so far: stretch fade against the trend: 177 closed, avg -0.11R, 64% won.
