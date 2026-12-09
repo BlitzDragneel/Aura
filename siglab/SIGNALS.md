@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 10:30 UTC
+Updated 2026-12-09 10:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Updated 2026-12-09 10:30 UTC
 | BNBUSD S2 | 24 | 0.115 | 0.78 | 0.792 | PROMISING |
 | BNBUSD S3 | 22 | -0.175 | -0.89 | 0.5 | PAPER |
 | BNBUSD S4 | 25 | -0.444 | -3.27 | 0.48 | PAPER |
-| BNBUSD S5 | 11 | -0.199 | -0.88 | 0.636 | PAPER |
+| BNBUSD S5 | 12 | -0.137 | -0.63 | 0.667 | PAPER |
 | BNBUSD S6 | 18 | 0.197 | 1.04 | 0.778 | PROMISING |
 | BNBUSD S7 | 16 | 0.014 | 0.07 | 0.688 | PROMISING |
 | BTCUSD S1 | 24 | 0.124 | 0.74 | 0.708 | PROMISING |
@@ -123,7 +123,7 @@ Updated 2026-12-09 10:30 UTC
 - 09 Dec 07:30 ADAUSD buy S5 @ 0.1289 SL 0.127679 → closed SL -1.06R. Stopped out after 53 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 76 closed, avg -0.10R, 67% won.
 - 09 Dec 07:30 DOGEUSD buy S5 @ 0.04882 SL 0.048391 → closed SL -1.07R. Stopped out after 131 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 81 closed, avg -0.10R, 68% won.
 - 09 Dec 07:30 XRPUSD buy S5 @ 0.7979 SL 0.790814 → open
-- 09 Dec 07:30 BNBUSD buy S5 @ 450.21 SL 446.62 → open
+- 09 Dec 07:30 BNBUSD buy S5 @ 450.21 SL 446.62 → closed TP2+BE +0.55R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 82 closed, avg -0.12R, 67% won.
 - 09 Dec 07:30 SOLUSD buy S5 @ 60.29 SL 59.652 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 77 closed, avg -0.12R, 66% won.
 - 09 Dec 07:30 ETHUSD buy S5 @ 1437.05 SL 1423.68 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 77 closed, avg -0.12R, 66% won.
 - 09 Dec 07:30 US30 buy S5 @ 50527.37 SL 50426.32 → open
