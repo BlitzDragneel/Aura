@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-09T23:15:52.076358+00:00",
+ "asof": "2026-12-09T23:30:52.263705+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 46.7,
-  "bar": "2026-12-09T23:00:00+00:00",
+  "price": 46.91,
+  "bar": "2026-12-09T23:15:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 46.7,
-    "ma20": 46.400999999999996,
-    "ma50": 46.0046,
-    "slope_atr": 0.57,
-    "bar": "2026-12-09T23:00:00+00:00"
+    "close": 46.91,
+    "ma20": 46.452000000000005,
+    "ma50": 46.0348,
+    "slope_atr": 0.58,
+    "bar": "2026-12-09T23:15:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.06,
   "spot": {
-   "price": 46.696,
-   "bid": 46.6672,
-   "ask": 46.7248,
-   "spread": 0.0576,
-   "age_s": 1,
+   "price": 46.862,
+   "bid": 46.8352,
+   "ask": 46.8888,
+   "spread": 0.0536,
+   "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.009
+   "perp_premium_pct": 0.102
   },
   "funding": {
-   "rate": 3.501073502e-06,
+   "rate": 0.0,
    "next_time": 1796860800000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 46.7; volatility regime active (hourly ATR 1.233% of price, 86.4th percentile).",
-    "Spot XAGUSD 46.70; the perpetual trades +0.01% from spot."
+    "Price 46.91; volatility regime active (hourly ATR 1.233% of price, 86.4th percentile).",
+    "Spot XAGUSD 46.86; the perpetual trades +0.10% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2369,
+ "runs": 2370,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
