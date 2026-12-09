@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 16:15 UTC
+Updated 2026-12-09 16:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -45,7 +45,7 @@ Updated 2026-12-09 16:15 UTC
 | ETHUSD S4 | 25 | -0.037 | -0.27 | 0.72 | PAPER |
 | ETHUSD S5 | 15 | -0.059 | -0.29 | 0.667 | PAPER |
 | ETHUSD S6 | 18 | 0.247 | 1.21 | 0.778 | PROMISING |
-| ETHUSD S7 | 15 | 0.381 | 2.03 | 0.867 | PROMISING |
+| ETHUSD S7 | 16 | 0.391 | 2.22 | 0.875 | PROMISING |
 | LINKUSD S1 | 23 | -0.052 | -0.31 | 0.652 | PAPER |
 | LINKUSD S2 | 24 | 0.255 | 1.7 | 0.833 | PROMISING |
 | LINKUSD S3 | 21 | -0.357 | -1.9 | 0.429 | PAPER |
@@ -118,7 +118,7 @@ Updated 2026-12-09 16:15 UTC
 - 09 Dec 15:00 US30 buy S7 @ 50944.94 SL 50843.05 → closed SL -1.03R. Stopped out after 6 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 118 closed, avg +0.25R, 81% won.
 - 09 Dec 15:00 US30 sell S3 @ 50944.94 SL 51046.83 → closed TP1+BE +0.02R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 186 closed, avg -0.07R, 65% won.
 - 09 Dec 14:45 AVAXUSD buy S7 @ 5.895 SL 5.8369 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 116 closed, avg +0.26R, 81% won.
-- 09 Dec 14:45 ETHUSD buy S7 @ 1511.53 SL 1494.05 → open
+- 09 Dec 14:45 ETHUSD buy S7 @ 1511.53 SL 1494.05 → closed TP2+BE +0.53R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 119 closed, avg +0.24R, 81% won.
 - 09 Dec 14:45 US30 buy S2 @ 50679.55 SL 50578.19 → closed TP3 -0.28R. TP3 after 0 min (best 0.5R, worst -0.0R). Lesson so far: breakout with the trend: 198 closed, avg +0.10R, 75% won.
 - 09 Dec 14:45 NAS100 sell S3 @ 26716.99 SL 26822.56 → closed SL -1.03R. Stopped out after 9 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 113 closed, avg +0.02R, 66% won.
 - 09 Dec 14:45 NAS100 buy S2 @ 26716.99 SL 26611.41 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 127 closed, avg -0.23R, 57% won.
