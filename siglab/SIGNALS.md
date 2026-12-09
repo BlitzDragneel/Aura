@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 15:45 UTC
+Updated 2026-12-09 16:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -97,7 +97,7 @@ Updated 2026-12-09 15:45 UTC
 | XAGUSD S7 | 14 | -0.159 | -0.77 | 0.643 | PAPER |
 | XAUUSD S1 | 24 | 0.167 | 1.02 | 0.708 | PROMISING |
 | XAUUSD S2 | 24 | -0.238 | -1.58 | 0.542 | PAPER |
-| XAUUSD S3 | 22 | -0.083 | -0.64 | 0.727 | PAPER |
+| XAUUSD S3 | 23 | -0.042 | -0.32 | 0.739 | PAPER |
 | XAUUSD S4 | 24 | 0.077 | 0.48 | 0.667 | PROMISING |
 | XAUUSD S5 | 17 | -0.044 | -0.26 | 0.706 | PAPER |
 | XAUUSD S6 | 18 | -0.073 | -0.4 | 0.667 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-09 15:45 UTC
 ## Latest signals
 
 - 09 Dec 15:15 NAS100 buy S7 @ 26863.11 SL 26744.25 → closed SL -1.01R. Stopped out after 16 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 74 closed, avg -0.14R, 60% won.
-- 09 Dec 15:15 XAUUSD sell S3 @ 3811.8 SL 3828.85 → open
+- 09 Dec 15:15 XAUUSD sell S3 @ 3811.8 SL 3828.85 → closed TP3 +0.87R. TP3 after 31 min (best 1.3R, worst -0.3R). Lesson so far: stretch fade against the trend: 187 closed, avg -0.07R, 65% won.
 - 09 Dec 15:00 DOGEUSD buy S7 @ 0.05069 SL 0.050054 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 116 closed, avg +0.26R, 81% won.
 - 09 Dec 15:00 US30 buy S7 @ 50944.94 SL 50843.05 → closed SL -1.03R. Stopped out after 6 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 118 closed, avg +0.25R, 81% won.
 - 09 Dec 15:00 US30 sell S3 @ 50944.94 SL 51046.83 → closed TP1+BE +0.02R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 186 closed, avg -0.07R, 65% won.
