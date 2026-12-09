@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-09T18:30:51.621484+00:00",
+ "asof": "2026-12-09T18:45:48.893833+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 50769.2,
-  "bar": "2026-12-09T18:15:00+00:00",
+  "price": 50674.1,
+  "bar": "2026-12-09T18:30:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 50769.2,
-    "ma20": 50441.774999999994,
-    "ma50": 49244.62,
-    "slope_atr": 1.03,
-    "bar": "2026-12-09T18:15:00+00:00"
+    "close": 50674.1,
+    "ma20": 50491.175,
+    "ma50": 49306.92399999999,
+    "slope_atr": 0.94,
+    "bar": "2026-12-09T18:30:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.2,
   "funding": {
-   "rate": -9.96225841447e-05,
+   "rate": -0.0001014239066996,
    "next_time": 1796860800000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.312,
+    "p_big_move": 0.303,
     "flag": false,
     "detail": {
-     "p_up_move": 0.211,
-     "p_down_move": 0.101
+     "p_up_move": 0.189,
+     "p_down_move": 0.114
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 50769.2; volatility regime normal (hourly ATR 1.324% of price, 67.7th percentile).",
+    "Price 50674.1; volatility regime normal (hourly ATR 1.324% of price, 67.7th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 2350,
+ "runs": 2351,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
