@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 15:15 UTC
+Updated 2026-12-09 15:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -87,7 +87,7 @@ Updated 2026-12-09 15:15 UTC
 | US30 S4 | 9 | -0.106 | -0.41 | 0.667 | PAPER |
 | US30 S5 | 8 | 0.57 | 1.26 | 0.75 | PAPER |
 | US30 S6 | 7 | 0.262 | 0.42 | 0.571 | PAPER |
-| US30 S7 | 6 | -0.099 | -0.23 | 0.5 | PAPER |
+| US30 S7 | 7 | -0.232 | -0.61 | 0.429 | PAPER |
 | XAGUSD S1 | 24 | 0.024 | 0.16 | 0.625 | PROMISING |
 | XAGUSD S2 | 24 | -0.291 | -1.79 | 0.542 | PAPER |
 | XAGUSD S3 | 24 | 0.104 | 0.71 | 0.75 | PROMISING |
@@ -115,7 +115,7 @@ Updated 2026-12-09 15:15 UTC
 - 09 Dec 15:15 NAS100 buy S7 @ 26863.11 SL 26744.25 → open
 - 09 Dec 15:15 XAUUSD sell S3 @ 3811.8 SL 3828.85 → open
 - 09 Dec 15:00 DOGEUSD buy S7 @ 0.05069 SL 0.050054 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 116 closed, avg +0.26R, 81% won.
-- 09 Dec 15:00 US30 buy S7 @ 50944.94 SL 50843.05 → open
+- 09 Dec 15:00 US30 buy S7 @ 50944.94 SL 50843.05 → closed SL -1.03R. Stopped out after 6 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 118 closed, avg +0.25R, 81% won.
 - 09 Dec 15:00 US30 sell S3 @ 50944.94 SL 51046.83 → closed TP1+BE +0.02R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 186 closed, avg -0.07R, 65% won.
 - 09 Dec 14:45 AVAXUSD buy S7 @ 5.895 SL 5.8369 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 116 closed, avg +0.26R, 81% won.
 - 09 Dec 14:45 ETHUSD buy S7 @ 1511.53 SL 1494.05 → open
