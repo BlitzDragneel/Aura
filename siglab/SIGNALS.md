@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 04:45 UTC
+Updated 2026-12-09 05:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-09 04:45 UTC
 
 ## Latest signals
 
+- 09 Dec 05:00 ADAUSD sell S1 @ 0.1271 SL 0.128321 → open
 - 09 Dec 04:00 LTCUSD sell S4 @ 34.6 SL 34.94 → open
 - 09 Dec 04:00 AVAXUSD sell S4 @ 5.631 SL 5.6846 → open
 - 09 Dec 04:00 XRPUSD sell S4 @ 0.7868 SL 0.795007 → open
@@ -171,4 +172,3 @@ Updated 2026-12-09 04:45 UTC
 - 08 Dec 15:00 BNBUSD buy S3 @ 438.75 SL 434.85 → closed TP3 +1.47R. TP3 after 186 min (best 2.3R, worst -0.6R). Lesson so far: stretch fade against the trend: 173 closed, avg -0.14R, 63% won.
 - 08 Dec 15:00 SOLUSD buy S3 @ 58.88 SL 58.212 → closed TP3 +1.44R. TP3 after 183 min (best 2.5R, worst -0.5R). Lesson so far: stretch fade against the trend: 173 closed, avg -0.14R, 63% won.
 - 08 Dec 15:00 ETHUSD buy S3 @ 1416.01 SL 1399.65 → closed TP2+BE +0.73R. Reached TP2 then came back to the entry (best 1.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 109 closed, avg -0.00R, 65% won.
-- 08 Dec 15:00 BTCUSD buy S3 @ 46669.6 SL 46145.65 → open
