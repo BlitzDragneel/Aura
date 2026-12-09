@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 01:15 UTC
+Updated 2026-12-09 01:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-09 01:15 UTC
 
 ## Latest signals
 
+- 09 Dec 01:30 LTCUSD buy S3 @ 34.68 SL 34.341 → open
+- 09 Dec 01:30 XAUUSD sell S4 @ 3759.3 SL 3773.1 → open
 - 09 Dec 01:15 XAGUSD sell S2 @ 44.55 SL 44.859 → open
 - 09 Dec 01:15 XAUUSD sell S1 @ 3757.9 SL 3771.7 → open
 - 09 Dec 01:00 XAGUSD sell S1 @ 45.12 SL 45.429 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 314 closed, avg +0.13R, 73% won.
@@ -170,5 +172,3 @@ Updated 2026-12-09 01:15 UTC
 - 08 Dec 07:00 LTCUSD buy S6 @ 35.93 SL 35.512 → closed SL -1.05R. Stopped out after 76 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 1.1R). Lesson so far: daily bias with the trend: 158 closed, avg +0.15R, 81% won.
 - 08 Dec 07:00 LINKUSD sell S6 @ 7.434 SL 7.5036 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 159 closed, avg +0.15R, 80% won.
 - 08 Dec 07:00 AVAXUSD buy S6 @ 5.696 SL 5.6459 → closed TP3 +1.56R. TP3 after 240 min (best 2.5R, worst -0.8R). Lesson so far: daily bias with the trend: 164 closed, avg +0.15R, 81% won.
-- 08 Dec 07:00 ADAUSD buy S6 @ 0.1292 SL 0.127993 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 162 closed, avg +0.15R, 81% won.
-- 08 Dec 07:00 DOGEUSD buy S6 @ 0.0487 SL 0.048226 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 162 closed, avg +0.15R, 81% won.
