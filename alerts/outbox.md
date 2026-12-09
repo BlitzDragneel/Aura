@@ -2884,3 +2884,10 @@ Market now: trend down, volatility normal, London session
 ## 2026-12-09 10:31:02 UTC
 ✅ Bitcoin BUY (daily bias) closed: TP3, +1.37R (+663 pips)
 Why: TP3 after 201 min (best 2.9R, worst -0.0R). Lesson so far: daily bias with the trend: 170 closed, avg +0.14R, 80% won.
+
+## 2026-12-09 11:01:03 UTC
+🌅 OMEGA morning read
+Bitcoin 48,544.80 | 1h trend up | vol normal | typical day range 3.44% | big 4h move chance 27% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,784.80 | 1h trend flat | vol normal | typical day range 1.67% | big 4h move chance 20% | day WAIT · swing WAIT · hold WAIT
+Silver 45.40 | 1h trend flat | vol normal | typical day range 3.4% | big 4h move chance 33% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
