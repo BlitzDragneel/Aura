@@ -2913,3 +2913,14 @@ Market now: trend up, volatility high, New York session
 ⚡ Nasdaq 100: BIG MOVE under way right now (moved +244.75 in the last hour, twice its normal hourly range), price ~26863.11
 Market now: trend down, volatility high, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+
+## 2026-12-09 21:01:08 UTC
+📊 Signal Lab, end of day: 1940 paper signals closed so far, avg -0.00R, 1 open.
+trend pullback: 328 closed, avg +0.11R, 72% won
+breakout: 327 closed, avg -0.03R, 68% won
+stretch fade: 302 closed, avg -0.03R, 65% won
+fib pullback: 335 closed, avg -0.12R, 62% won
+session drive: 205 closed, avg -0.08R, 64% won
+daily bias: 248 closed, avg +0.09R, 73% won
+big move: 195 closed, avg +0.09R, 72% won
+Earning trust: ADAUSD S1 (PROMISING, 24 closed, +0.18R), ADAUSD S3 (PROMISING, 20 closed, +0.26R), AVAXUSD S1 (PROMISING, 24 closed, +0.13R), AVAXUSD S2 (PROMISING, 24 closed, +0.13R), AVAXUSD S3 (PROMISING, 24 closed, +0.14R), AVAXUSD S6 (PROMISING, 18 closed, +0.29R), BNBUSD S1 (PROMISING, 24 closed, +0.10R), BNBUSD S2 (PROMISING, 24 closed, +0.12R), BNBUSD S6 (PROMISING, 18 closed, +0.20R), BNBUSD S7 (PROMISING, 16 closed, +0.01R), BTCUSD S1 (PROMISING, 24 closed, +0.12R), BTCUSD S6 (PROMISING, 18 closed, +0.51R), DOGEUSD S1 (PROMISING, 24 closed, +0.40R), DOGEUSD S2 (PROMISING, 24 closed, +0.02R), DOGEUSD S3 (PROMISING, 24 closed, +0.18R), DOGEUSD S6 (PROMISING, 18 closed, +0.11R), ETHUSD S1 (PROMISING, 25 closed, +0.08R), ETHUSD S2 (PROMISING, 24 closed, +0.01R), ETHUSD S6 (PROMISING, 18 closed, +0.25R), ETHUSD S7 (PROMISING, 16 closed, +0.39R), LINKUSD S2 (PROMISING, 24 closed, +0.26R), LINKUSD S7 (PROMISING, 17 closed, +0.01R), LTCUSD S1 (PROMISING, 25 closed, +0.01R), LTCUSD S4 (PROMISING, 25 closed, +0.01R), LTCUSD S6 (PROMISING, 18 closed, +0.12R), SOLUSD S1 (PROMISING, 24 closed, +0.05R), SOLUSD S2 (PROMISING, 24 closed, +0.01R), SUIUSD S1 (PROMISING, 24 closed, +0.02R), SUIUSD S2 (PROMISING, 24 closed, +0.01R), SUIUSD S3 (PROMISING, 23 closed, +0.07R), SUIUSD S5 (PROMISING, 15 closed, +0.04R), SUIUSD S6 (PROMISING, 18 closed, +0.01R), XAGUSD S1 (PROMISING, 24 closed, +0.02R), XAGUSD S3 (PROMISING, 24 closed, +0.10R), XAUUSD S1 (PROMISING, 24 closed, +0.17R), XAUUSD S4 (PROMISING, 24 closed, +0.08R), XRPUSD S1 (PROMISING, 24 closed, +0.23R), XRPUSD S2 (PROMISING, 24 closed, +0.03R), XRPUSD S6 (PROMISING, 18 closed, +0.14R)

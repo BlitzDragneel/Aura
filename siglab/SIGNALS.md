@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 20:45 UTC
+Updated 2026-12-09 21:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-09 20:45 UTC
 
 ## Latest signals
 
+- 09 Dec 21:00 LINKUSD buy S1 @ 7.433 SL 7.3013 → open
 - 09 Dec 18:30 LTCUSD buy S1 @ 36.06 SL 35.62 → closed SL -1.05R. Stopped out after 30 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.9R). Lesson so far: trend pullback with the trend: 327 closed, avg +0.11R, 72% won.
 - 09 Dec 15:15 NAS100 buy S7 @ 26863.11 SL 26744.25 → closed SL -1.01R. Stopped out after 16 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 74 closed, avg -0.14R, 60% won.
 - 09 Dec 15:15 XAUUSD sell S3 @ 3811.8 SL 3828.85 → closed TP3 +0.87R. TP3 after 31 min (best 1.3R, worst -0.3R). Lesson so far: stretch fade against the trend: 187 closed, avg -0.07R, 65% won.
@@ -171,4 +172,3 @@ Updated 2026-12-09 20:45 UTC
 - 09 Dec 04:00 SOLUSD sell S4 @ 59.54 SL 60.289 → closed SL -1.05R. Stopped out after 188 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Lesson so far: fib pullback with the trend: 172 closed, avg -0.02R, 64% won.
 - 09 Dec 04:00 ETHUSD sell S4 @ 1421.49 SL 1437.62 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 172 closed, avg -0.02R, 64% won.
 - 09 Dec 04:00 BTCUSD sell S4 @ 47421.6 SL 47999.5 → closed SL -1.02R. Stopped out after 188 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 153 closed, avg -0.20R, 61% won.
-- 09 Dec 03:45 XAGUSD buy S7 @ 45.41 SL 45.035 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 71 closed, avg -0.15R, 58% won.
