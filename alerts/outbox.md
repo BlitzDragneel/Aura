@@ -2880,3 +2880,7 @@ Market now: trend down, volatility normal, London session
 ⚡ Nasdaq 100: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~26417.99
 Market now: trend down, volatility normal, London session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.16R). Logged and scored anyway.
+
+## 2026-12-09 10:31:02 UTC
+✅ Bitcoin BUY (daily bias) closed: TP3, +1.37R (+663 pips)
+Why: TP3 after 201 min (best 2.9R, worst -0.0R). Lesson so far: daily bias with the trend: 170 closed, avg +0.14R, 80% won.
