@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-09T16:01:02.753940+00:00",
+ "asof": "2026-12-09T16:15:56.935177+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 46.14,
-  "bar": "2026-12-09T15:45:00+00:00",
+  "price": 45.96,
+  "bar": "2026-12-09T16:00:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 46.14,
-    "ma20": 45.692,
-    "ma50": 45.4476,
+    "close": 45.96,
+    "ma20": 45.728500000000004,
+    "ma50": 45.4586,
     "slope_atr": 0.81,
-    "bar": "2026-12-09T15:45:00+00:00"
+    "bar": "2026-12-09T16:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.06,
   "spot": {
-   "price": 46.079499999999996,
-   "bid": 46.0597,
-   "ask": 46.0993,
-   "spread": 0.0396,
+   "price": 45.8925,
+   "bid": 45.8717,
+   "ask": 45.9133,
+   "spread": 0.0416,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.131
+   "perp_premium_pct": 0.147
   },
   "funding": {
-   "rate": 3.36396752314e-05,
+   "rate": 4.09759036058e-05,
    "next_time": 1796860800000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 46.14; volatility regime normal (hourly ATR 0.85% of price, 43.2th percentile).",
-    "Spot XAGUSD 46.08; the perpetual trades +0.13% from spot."
+    "Price 45.96; volatility regime normal (hourly ATR 0.85% of price, 43.2th percentile).",
+    "Spot XAGUSD 45.89; the perpetual trades +0.15% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2340,
+ "runs": 2341,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
