@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 15:30 UTC
+Updated 2026-12-09 15:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Updated 2026-12-09 15:30 UTC
 | NAS100 S4 | 8 | 0.057 | 0.28 | 0.625 | PAPER |
 | NAS100 S5 | 8 | 0.073 | 0.28 | 0.75 | PAPER |
 | NAS100 S6 | 7 | 0.036 | 0.08 | 0.571 | PAPER |
-| NAS100 S7 | 4 | 0.366 | 0.52 | 0.5 | PAPER |
+| NAS100 S7 | 5 | 0.091 | 0.15 | 0.4 | PAPER |
 | SOLUSD S1 | 24 | 0.054 | 0.34 | 0.708 | PROMISING |
 | SOLUSD S2 | 24 | 0.014 | 0.09 | 0.708 | PROMISING |
 | SOLUSD S3 | 18 | -0.005 | -0.03 | 0.667 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-09 15:30 UTC
 
 ## Latest signals
 
-- 09 Dec 15:15 NAS100 buy S7 @ 26863.11 SL 26744.25 → open
+- 09 Dec 15:15 NAS100 buy S7 @ 26863.11 SL 26744.25 → closed SL -1.01R. Stopped out after 16 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 74 closed, avg -0.14R, 60% won.
 - 09 Dec 15:15 XAUUSD sell S3 @ 3811.8 SL 3828.85 → open
 - 09 Dec 15:00 DOGEUSD buy S7 @ 0.05069 SL 0.050054 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 116 closed, avg +0.26R, 81% won.
 - 09 Dec 15:00 US30 buy S7 @ 50944.94 SL 50843.05 → closed SL -1.03R. Stopped out after 6 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 118 closed, avg +0.25R, 81% won.
