@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 00:01 UTC
+Updated 2026-12-09 00:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-09 00:01 UTC
 
 ## Latest signals
 
+- 09 Dec 00:15 SUIUSD buy S1 @ 0.5916 SL 0.585736 → open
+- 09 Dec 00:15 XAGUSD sell S4 @ 45.09 SL 45.386 → open
 - 09 Dec 00:00 LTCUSD sell S2 @ 34.94 SL 35.276 → open
 - 09 Dec 00:00 LINKUSD sell S2 @ 7.265 SL 7.3412 → open
 - 09 Dec 00:00 AVAXUSD sell S2 @ 5.675 SL 5.7306 → open
@@ -170,5 +172,3 @@ Updated 2026-12-09 00:01 UTC
 - 08 Dec 07:00 SOLUSD buy S6 @ 59.83 SL 59.185 → closed SL -1.05R. Stopped out after 16 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 66 closed, avg -0.22R, 53% won.
 - 08 Dec 07:00 ETHUSD buy S6 @ 1452.42 SL 1437.19 → closed SL -1.07R. Stopped out after 16 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: daily bias with the trend: 156 closed, avg +0.17R, 82% won.
 - 08 Dec 07:00 BTCUSD buy S6 @ 47581.7 SL 47046.51 → closed TP1+BE +0.22R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 161 closed, avg +0.15R, 81% won.
-- 08 Dec 07:00 XAGUSD sell S6 @ 45.94 SL 46.269 → closed TP3 +0.50R. TP3 after 225 min (best 1.0R, worst -0.2R). Lesson so far: daily bias with the trend: 164 closed, avg +0.15R, 81% won.
-- 08 Dec 07:00 XAUUSD sell S6 @ 3790.1 SL 3806.84 → closed TP3 +0.48R. TP3 after 134 min (best 0.8R, worst -0.3R). Lesson so far: daily bias with the trend: 160 closed, avg +0.15R, 81% won.

@@ -2772,3 +2772,8 @@ Earning trust: ADAUSD S1 (PROMISING, 23 closed, +0.23R), ADAUSD S3 (PROMISING, 1
 ⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~44.93
 Market now: trend down, volatility low, late session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-09 00:15:58 UTC
+⚡ Silver: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~45.09
+Market now: trend down, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
