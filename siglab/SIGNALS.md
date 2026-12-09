@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 13:01 UTC
+Updated 2026-12-09 13:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-09 13:01 UTC
 
 ## Latest signals
 
+- 09 Dec 13:15 LTCUSD buy S7 @ 36.07 SL 35.721 → open
 - 09 Dec 13:00 LINKUSD buy S7 @ 7.464 SL 7.3776 → open
 - 09 Dec 08:15 NAS100 buy S4 @ 26417.99 SL 26314.53 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 156 closed, avg -0.20R, 62% won.
 - 09 Dec 08:15 NAS100 sell S1 @ 26417.99 SL 26521.45 → closed SL -1.02R. Stopped out after 263 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 325 closed, avg +0.11R, 72% won.
@@ -171,4 +172,3 @@ Updated 2026-12-09 13:01 UTC
 - 09 Dec 02:45 LINKUSD buy S3 @ 7.175 SL 7.099 → closed TP3 +1.20R. TP3 after 456 min (best 2.6R, worst -0.9R). Lesson so far: stretch fade against the trend: 183 closed, avg -0.07R, 65% won.
 - 09 Dec 02:45 AVAXUSD buy S3 @ 5.61 SL 5.5585 → closed TP3 +1.52R. TP3 after 456 min (best 2.8R, worst -0.7R). Lesson so far: stretch fade with the trend: 112 closed, avg +0.01R, 65% won.
 - 09 Dec 02:45 XRPUSD sell S2 @ 0.784 SL 0.792107 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 124 closed, avg -0.25R, 56% won.
-- 09 Dec 02:45 BNBUSD sell S2 @ 442.24 SL 446.26 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 195 closed, avg +0.10R, 75% won.
