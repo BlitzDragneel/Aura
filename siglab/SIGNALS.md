@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 11:01 UTC
+Updated 2026-12-09 11:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -108,13 +108,13 @@ Updated 2026-12-09 11:01 UTC
 | XRPUSD S4 | 24 | -0.209 | -1.31 | 0.583 | PAPER |
 | XRPUSD S5 | 15 | -0.073 | -0.31 | 0.6 | PAPER |
 | XRPUSD S6 | 18 | 0.141 | 0.69 | 0.722 | PROMISING |
-| XRPUSD S7 | 10 | 0.05 | 0.24 | 0.8 | PAPER |
+| XRPUSD S7 | 11 | 0.108 | 0.55 | 0.818 | PAPER |
 
 ## Latest signals
 
 - 09 Dec 08:15 NAS100 buy S4 @ 26417.99 SL 26314.53 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 156 closed, avg -0.20R, 62% won.
 - 09 Dec 08:15 NAS100 sell S1 @ 26417.99 SL 26521.45 → open
-- 09 Dec 07:45 XRPUSD buy S7 @ 0.7992 SL 0.792114 → open
+- 09 Dec 07:45 XRPUSD buy S7 @ 0.7992 SL 0.792114 → closed TP2+BE +0.69R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 114 closed, avg +0.26R, 82% won.
 - 09 Dec 07:45 XRPUSD sell S3 @ 0.7992 SL 0.806286 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 182 closed, avg -0.08R, 65% won.
 - 09 Dec 07:30 SUIUSD buy S5 @ 0.5894 SL 0.58415 → closed SL -1.07R. Stopped out after 40 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 73 closed, avg -0.10R, 67% won.
 - 09 Dec 07:30 LTCUSD buy S5 @ 34.91 SL 34.619 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 77 closed, avg -0.12R, 66% won.
