@@ -2847,3 +2847,6 @@ TP2 48181.47 (reached in 40% of similar moments in the last 3 days)
 TP3 48694.29 (reached in 20% of similar moments in the last 3 days)
 Setup: daily bias (with the 3-day drift)
 record of this setup here: 17 closed, avg +0.46R, 94% won
+
+## 2026-12-09 07:16:00 UTC
+🔁 Learning: daily bias with the trend is now back to normal.
