@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 09:30 UTC
+Updated 2026-12-09 09:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@ Updated 2026-12-09 09:30 UTC
 | DOGEUSD S2 | 24 | 0.016 | 0.1 | 0.708 | PROMISING |
 | DOGEUSD S3 | 24 | 0.184 | 1.07 | 0.75 | PROMISING |
 | DOGEUSD S4 | 24 | -0.064 | -0.38 | 0.625 | PAPER |
-| DOGEUSD S5 | 13 | -0.092 | -0.38 | 0.615 | PAPER |
+| DOGEUSD S5 | 14 | -0.162 | -0.69 | 0.571 | PAPER |
 | DOGEUSD S6 | 17 | 0.03 | 0.23 | 0.824 | PROMISING |
 | DOGEUSD S7 | 13 | -0.012 | -0.05 | 0.692 | PAPER |
 | ETHUSD S1 | 25 | 0.083 | 0.52 | 0.72 | PROMISING |
@@ -121,7 +121,7 @@ Updated 2026-12-09 09:30 UTC
 - 09 Dec 07:30 LINKUSD buy S5 @ 7.255 SL 7.1869 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 77 closed, avg -0.12R, 66% won.
 - 09 Dec 07:30 AVAXUSD buy S5 @ 5.693 SL 5.6469 → open
 - 09 Dec 07:30 ADAUSD buy S5 @ 0.1289 SL 0.127679 → closed SL -1.06R. Stopped out after 53 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 76 closed, avg -0.10R, 67% won.
-- 09 Dec 07:30 DOGEUSD buy S5 @ 0.04882 SL 0.048391 → open
+- 09 Dec 07:30 DOGEUSD buy S5 @ 0.04882 SL 0.048391 → closed SL -1.07R. Stopped out after 131 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 81 closed, avg -0.10R, 68% won.
 - 09 Dec 07:30 XRPUSD buy S5 @ 0.7979 SL 0.790814 → open
 - 09 Dec 07:30 BNBUSD buy S5 @ 450.21 SL 446.62 → open
 - 09 Dec 07:30 SOLUSD buy S5 @ 60.29 SL 59.652 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 77 closed, avg -0.12R, 66% won.
