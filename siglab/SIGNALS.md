@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-09 06:15 UTC
+Updated 2026-12-09 06:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Updated 2026-12-09 06:15 UTC
 | LTCUSD S1 | 24 | 0.052 | 0.28 | 0.667 | PROMISING |
 | LTCUSD S2 | 24 | -0.264 | -1.78 | 0.583 | PAPER |
 | LTCUSD S3 | 23 | -0.19 | -1.18 | 0.609 | PAPER |
-| LTCUSD S4 | 24 | 0.008 | 0.04 | 0.625 | PROMISING |
+| LTCUSD S4 | 25 | 0.012 | 0.07 | 0.64 | PROMISING |
 | LTCUSD S5 | 16 | -0.283 | -1.52 | 0.562 | PAPER |
 | LTCUSD S6 | 17 | 0.021 | 0.12 | 0.706 | PROMISING |
 | LTCUSD S7 | 10 | 0.736 | 4.9 | 1.0 | PAPER |
@@ -118,7 +118,7 @@ Updated 2026-12-09 06:15 UTC
 - 09 Dec 05:15 AVAXUSD sell S1 @ 5.642 SL 5.6902 → open
 - 09 Dec 05:15 DOGEUSD sell S1 @ 0.04818 SL 0.048616 → open
 - 09 Dec 05:00 ADAUSD sell S1 @ 0.1271 SL 0.128321 → open
-- 09 Dec 04:00 LTCUSD sell S4 @ 34.6 SL 34.94 → open
+- 09 Dec 04:00 LTCUSD sell S4 @ 34.6 SL 34.94 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 171 closed, avg -0.03R, 64% won.
 - 09 Dec 04:00 AVAXUSD sell S4 @ 5.631 SL 5.6846 → open
 - 09 Dec 04:00 XRPUSD sell S4 @ 0.7868 SL 0.795007 → open
 - 09 Dec 04:00 BNBUSD sell S4 @ 444.42 SL 448.73 → open
