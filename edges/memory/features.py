@@ -42,6 +42,7 @@ def outcomes(f: pd.DataFrame) -> pd.DataFrame:
     hi4, lo4 = f.h[::-1].rolling(16).max()[::-1].shift(-1), f.l[::-1].rolling(16).min()[::-1].shift(-1)
     Y["big4h"] = (((hi4 - lo4) / atr) > 4).astype(float)
     Y.loc[Y.ret1h.isna(), ["up1", "up1h", "up4h", "big4h"]] = np.nan
+    Y.loc[c.shift(-16).isna(), ["up4h", "big4h"]] = np.nan          # 4-hour outcomes are unknown until 4 hours have passed
     return Y
 
 

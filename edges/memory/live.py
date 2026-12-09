@@ -116,12 +116,15 @@ def main(state_dir):
             for t in todo:
                 C.at[t, "right"] = float((C.at[t, "p_up1h"] > 0.5) == (Y.at[t, "up1h"] > 0.5))
                 C.at[t, "actual_ret1h"] = Y.at[t, "ret1h"]
-                for k in ("up1", "up4h", "big4h"):
-                    C.at[t, "actual_" + k] = Y.at[t, k]
+                C.at[t, "actual_up1"] = Y.at[t, "up1"]
                 if C.at[t, "right"] == 0:
                     row = C.loc[t].copy(); row["bar"] = t
                     expl.append(dict(market=sym, bar=t, call=C.at[t, "call"], p_up1h=round(C.at[t, "p_up1h"], 3),
                                      p_right=round(float(C.at[t, "p_right"]), 3), move_pct=round(Y.at[t, "ret1h"] * 100, 3), why=why_wrong(row, typical)))
+            # 4-hour outcomes are filled (and corrected) only once the 4 hours have passed
+            known = C.index[C.index.isin(Y.index[Y.big4h.notna()])]
+            C.loc[known, "actual_up4h"] = Y.loc[known, "up4h"].values
+            C.loc[known, "actual_big4h"] = Y.loc[known, "big4h"].values
             if expl:
                 pd.DataFrame(expl).to_csv(mf, mode="a", header=not mf.exists(), index=False)
         # 3. retrain on all memory, predict the last closed candle
@@ -177,9 +180,10 @@ def summary(C):
     r = dict(predictions=int(len(C)), scored=int(len(s)), calls=int((C.call != "no call").sum()), calls_scored=int(len(calls)))
     if len(s) >= 20:
         r["all_right"] = round(float(s.right.mean()), 3)
-        r["big_move_calls"] = int((s.p_big4h >= 0.5).sum())
-        r["big_move_came"] = round(float(s[s.p_big4h >= 0.5].actual_big4h.mean()), 3) if (s.p_big4h >= 0.5).any() else None
-        r["big_move_base"] = round(float(s.actual_big4h.mean()), 3)
+        b = s.dropna(subset=["actual_big4h"]) if "actual_big4h" in s else s.iloc[:0]
+        r["big_move_calls"] = int((b.p_big4h >= 0.5).sum())
+        r["big_move_came"] = round(float(b[b.p_big4h >= 0.5].actual_big4h.mean()), 3) if (b.p_big4h >= 0.5).any() else None
+        r["big_move_base"] = round(float(b.actual_big4h.mean()), 3) if len(b) else None
     if len(calls) >= 10:
         r["calls_right"] = round(float(calls.right.mean()), 3)
     last = C.iloc[-1]
