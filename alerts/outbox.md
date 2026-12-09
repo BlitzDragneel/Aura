@@ -2834,3 +2834,16 @@ Market now: trend up, volatility low, Asia session
 ⚡ Dow 30: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~50524.37
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.16R). Logged and scored anyway.
+
+## 2026-12-09 07:01:17 UTC
+Market now: trend up, volatility low, normal range, Asia session
+🟡 PROMISING
+✅ EARNED LIVE (this setup averaged +0.15R over its live signals)
+⏪ On this market's recent history: 277 of these, 69% ended positive, average +0.09R
+Bitcoin BUY now ~47591.8
+SL 47108.46
+TP1 47918.53 (reached in 60% of similar moments in the last 3 days)
+TP2 48181.47 (reached in 40% of similar moments in the last 3 days)
+TP3 48694.29 (reached in 20% of similar moments in the last 3 days)
+Setup: daily bias (with the 3-day drift)
+record of this setup here: 17 closed, avg +0.46R, 94% won
