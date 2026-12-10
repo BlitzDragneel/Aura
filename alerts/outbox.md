@@ -3041,3 +3041,8 @@ Market now: trend up, volatility normal, New York session
 ⚡ Dow 30: SESSION DRIVE right now (New York open drive), price ~50064.56
 Market now: trend down, volatility high, New York session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-10 15:01:06 UTC
+⚡ Nasdaq 100: BIG MOVE under way right now (moved +389.50 in the last hour, twice its normal hourly range), price ~26900.4
+Market now: trend up, volatility high, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).

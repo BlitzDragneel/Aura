@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-10 14:45 UTC
+Updated 2026-12-10 15:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-10 14:45 UTC
 
 ## Latest signals
 
+- 10 Dec 15:00 NAS100 buy S7 @ 26900.4 SL 26705.86 → open
 - 10 Dec 14:00 ETHUSD sell S5 @ 1469.94 SL 1485.71 → open
 - 10 Dec 14:00 US30 sell S5 @ 50064.56 SL 50245.49 → closed SL -1.01R. Stopped out after 32 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 120 closed, avg -0.07R, 61% won.
 - 10 Dec 14:00 NAS100 sell S5 @ 26489.12 SL 26659.15 → closed SL -1.01R. Stopped out after 30 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 97 closed, avg -0.03R, 72% won.
@@ -171,4 +172,3 @@ Updated 2026-12-10 14:45 UTC
 - 10 Dec 02:00 LINKUSD buy S3 @ 7.372 SL 7.2378 → closed TP2+BE +0.38R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 125 closed, avg +0.00R, 65% won.
 - 10 Dec 02:00 LINKUSD sell S2 @ 7.372 SL 7.5062 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 138 closed, avg -0.24R, 56% won.
 - 10 Dec 02:00 AVAXUSD sell S2 @ 5.652 SL 5.7402 → closed SL -1.04R. Stopped out after 85 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 134 closed, avg -0.21R, 58% won.
-- 10 Dec 02:00 DOGEUSD sell S2 @ 0.04817 SL 0.049001 → closed SL -1.03R. Stopped out after 299 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 137 closed, avg -0.23R, 57% won.
