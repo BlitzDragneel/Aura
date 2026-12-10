@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-10 02:45 UTC
+Updated 2026-12-10 03:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-10 02:45 UTC
 
 ## Latest signals
 
+- 10 Dec 03:00 SUIUSD buy S1 @ 0.5945 SL 0.584936 → open
+- 10 Dec 03:00 LINKUSD sell S4 @ 7.433 SL 7.5603 → open
 - 10 Dec 02:45 SUIUSD sell S4 @ 0.5929 SL 0.602786 → open
 - 10 Dec 02:30 LTCUSD buy S1 @ 35.59 SL 35.061 → open
 - 10 Dec 02:30 ADAUSD sell S4 @ 0.129 SL 0.131064 → open
@@ -170,5 +172,3 @@ Updated 2026-12-10 02:45 UTC
 - 09 Dec 07:45 XRPUSD buy S7 @ 0.7992 SL 0.792114 → closed TP2+BE +0.69R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 114 closed, avg +0.26R, 82% won.
 - 09 Dec 07:45 XRPUSD sell S3 @ 0.7992 SL 0.806286 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 182 closed, avg -0.08R, 65% won.
 - 09 Dec 07:30 SUIUSD buy S5 @ 0.5894 SL 0.58415 → closed SL -1.07R. Stopped out after 40 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 73 closed, avg -0.10R, 67% won.
-- 09 Dec 07:30 LTCUSD buy S5 @ 34.91 SL 34.619 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 77 closed, avg -0.12R, 66% won.
-- 09 Dec 07:30 LINKUSD buy S5 @ 7.255 SL 7.1869 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 77 closed, avg -0.12R, 66% won.
