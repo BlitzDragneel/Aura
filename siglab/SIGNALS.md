@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-10 06:15 UTC
+Updated 2026-12-10 06:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-10 06:15 UTC
 
 ## Latest signals
 
+- 10 Dec 06:30 ETHUSD buy S1 @ 1482.7 SL 1462.01 → open
 - 10 Dec 05:45 XAGUSD buy S4 @ 45.67 SL 44.936 → open
 - 10 Dec 05:00 XAGUSD buy S1 @ 45.87 SL 45.136 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 329 closed, avg +0.11R, 72% won.
 - 10 Dec 04:45 NAS100 buy S1 @ 26638.63 SL 26374.49 → open
@@ -171,4 +172,3 @@ Updated 2026-12-10 06:15 UTC
 - 09 Dec 15:00 DOGEUSD buy S7 @ 0.05069 SL 0.050054 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 116 closed, avg +0.26R, 81% won.
 - 09 Dec 15:00 US30 buy S7 @ 50944.94 SL 50843.05 → closed SL -1.03R. Stopped out after 6 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 118 closed, avg +0.25R, 81% won.
 - 09 Dec 15:00 US30 sell S3 @ 50944.94 SL 51046.83 → closed TP1+BE +0.02R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 186 closed, avg -0.07R, 65% won.
-- 09 Dec 14:45 AVAXUSD buy S7 @ 5.895 SL 5.8369 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 116 closed, avg +0.26R, 81% won.
