@@ -2945,3 +2945,16 @@ Market now: trend up, volatility high, Asia session
 ⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~45.77
 Market now: trend up, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
+
+## 2026-12-10 01:31:00 UTC
+⚡ Silver: BIG MOVE under way right now (moved -1.34 in the last hour, twice its normal hourly range), price ~45.47
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.44R). Logged and scored anyway.
+
+⚡ Nasdaq 100: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~26675.38
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+⚡ Dow 30: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~50557.57
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
