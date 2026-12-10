@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-10 22:30 UTC
+Updated 2026-12-10 22:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-10 22:30 UTC
 
 ## Latest signals
 
+- 10 Dec 22:45 SUIUSD buy S3 @ 0.5723 SL 0.565429 → open
 - 10 Dec 15:45 US30 sell S7 @ 49724.93 SL 49923.07 → closed TP3 +5.16R. TP3 after 51 min (best 1.9R, worst -0.2R). Lesson so far: big move with the trend: 121 closed, avg +0.23R, 80% won.
 - 10 Dec 15:00 NAS100 buy S7 @ 26900.4 SL 26705.86 → closed SL -1.01R. Stopped out after 5 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 120 closed, avg +0.24R, 81% won.
 - 10 Dec 14:00 ETHUSD sell S5 @ 1469.94 SL 1485.71 → closed TP2+BE +0.53R. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 98 closed, avg -0.04R, 71% won.
@@ -171,4 +172,3 @@ Updated 2026-12-10 22:30 UTC
 - 10 Dec 02:00 SUIUSD sell S2 @ 0.5876 SL 0.597486 → closed SL -1.04R. Stopped out after 82 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 134 closed, avg -0.21R, 58% won.
 - 10 Dec 02:00 LTCUSD sell S2 @ 35.27 SL 35.799 → closed SL -1.04R. Stopped out after 173 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 136 closed, avg -0.23R, 57% won.
 - 10 Dec 02:00 LINKUSD buy S3 @ 7.372 SL 7.2378 → closed TP2+BE +0.38R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 125 closed, avg +0.00R, 65% won.
-- 10 Dec 02:00 LINKUSD sell S2 @ 7.372 SL 7.5062 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 138 closed, avg -0.24R, 56% won.
