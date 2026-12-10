@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-10 02:01 UTC
+Updated 2026-12-10 02:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Updated 2026-12-10 02:01 UTC
 | AVAXUSD S6 | 18 | 0.295 | 1.61 | 0.833 | PROMISING |
 | AVAXUSD S7 | 14 | 0.079 | 0.35 | 0.714 | PAPER |
 | BNBUSD S1 | 24 | 0.098 | 0.61 | 0.75 | PROMISING |
-| BNBUSD S2 | 24 | 0.115 | 0.78 | 0.792 | PROMISING |
+| BNBUSD S2 | 25 | 0.114 | 0.81 | 0.8 | PROMISING |
 | BNBUSD S3 | 22 | -0.175 | -0.89 | 0.5 | PAPER |
 | BNBUSD S4 | 26 | -0.467 | -3.52 | 0.462 | PAPER |
 | BNBUSD S5 | 12 | -0.137 | -0.63 | 0.667 | PAPER |
@@ -40,7 +40,7 @@ Updated 2026-12-10 02:01 UTC
 | DOGEUSD S6 | 18 | 0.107 | 0.74 | 0.833 | PROMISING |
 | DOGEUSD S7 | 14 | -0.003 | -0.01 | 0.714 | PAPER |
 | ETHUSD S1 | 25 | 0.083 | 0.52 | 0.72 | PROMISING |
-| ETHUSD S2 | 24 | 0.009 | 0.06 | 0.75 | PROMISING |
+| ETHUSD S2 | 25 | 0.011 | 0.08 | 0.76 | PROMISING |
 | ETHUSD S3 | 23 | -0.171 | -0.92 | 0.565 | PAPER |
 | ETHUSD S4 | 26 | -0.076 | -0.54 | 0.692 | PAPER |
 | ETHUSD S5 | 15 | -0.059 | -0.29 | 0.667 | PAPER |
@@ -83,7 +83,7 @@ Updated 2026-12-10 02:01 UTC
 | SUIUSD S7 | 13 | 0.219 | 0.96 | 0.769 | PAPER |
 | US30 S1 | 7 | -0.215 | -0.53 | 0.429 | PAPER |
 | US30 S2 | 8 | -0.405 | -1.51 | 0.375 | PAPER |
-| US30 S3 | 8 | -0.026 | -0.18 | 0.75 | PAPER |
+| US30 S3 | 9 | -0.021 | -0.16 | 0.778 | PAPER |
 | US30 S4 | 10 | -0.196 | -0.8 | 0.6 | PAPER |
 | US30 S5 | 8 | 0.57 | 1.26 | 0.75 | PAPER |
 | US30 S6 | 7 | 0.262 | 0.42 | 0.571 | PAPER |
@@ -103,7 +103,7 @@ Updated 2026-12-10 02:01 UTC
 | XAUUSD S6 | 18 | -0.073 | -0.4 | 0.667 | PAPER |
 | XAUUSD S7 | 15 | -0.003 | -0.02 | 0.733 | PAPER |
 | XRPUSD S1 | 24 | 0.235 | 1.49 | 0.792 | PROMISING |
-| XRPUSD S2 | 24 | 0.026 | 0.16 | 0.708 | PROMISING |
+| XRPUSD S2 | 25 | 0.028 | 0.18 | 0.72 | PROMISING |
 | XRPUSD S3 | 21 | -0.185 | -1.08 | 0.619 | PAPER |
 | XRPUSD S4 | 24 | -0.209 | -1.31 | 0.583 | PAPER |
 | XRPUSD S5 | 16 | -0.025 | -0.11 | 0.625 | PAPER |
@@ -120,16 +120,16 @@ Updated 2026-12-10 02:01 UTC
 - 10 Dec 02:00 DOGEUSD sell S2 @ 0.04817 SL 0.049001 → open
 - 10 Dec 02:00 XRPUSD buy S3 @ 0.801 SL 0.787521 → open
 - 10 Dec 02:00 SOLUSD sell S2 @ 60.39 SL 61.461 → open
-- 10 Dec 02:00 US30 buy S3 @ 50190.56 SL 49908.06 → open
+- 10 Dec 02:00 US30 buy S3 @ 50190.56 SL 49908.06 → closed TP3 +0.02R. TP3 after 2 min (best 0.3R, worst -0.0R). Lesson so far: stretch fade with the trend: 116 closed, avg -0.01R, 64% won.
 - 10 Dec 02:00 NAS100 buy S3 @ 26317.12 SL 26056.15 → open
 - 10 Dec 01:45 AVAXUSD buy S3 @ 5.666 SL 5.5816 → open
 - 10 Dec 01:45 ADAUSD buy S3 @ 0.1281 SL 0.126114 → open
 - 10 Dec 01:45 DOGEUSD buy S3 @ 0.04832 SL 0.047517 → open
-- 10 Dec 01:45 XRPUSD sell S2 @ 0.8035 SL 0.816707 → open
+- 10 Dec 01:45 XRPUSD sell S2 @ 0.8035 SL 0.816707 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 130 closed, avg -0.22R, 57% won.
 - 10 Dec 01:45 BNBUSD buy S3 @ 448.5 SL 442.32 → open
-- 10 Dec 01:45 BNBUSD sell S2 @ 448.5 SL 454.68 → open
+- 10 Dec 01:45 BNBUSD sell S2 @ 448.5 SL 454.68 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 130 closed, avg -0.22R, 57% won.
 - 10 Dec 01:45 ETHUSD buy S3 @ 1479.28 SL 1453.9 → open
-- 10 Dec 01:45 ETHUSD sell S2 @ 1479.28 SL 1504.66 → open
+- 10 Dec 01:45 ETHUSD sell S2 @ 1479.28 SL 1504.66 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 130 closed, avg -0.22R, 57% won.
 - 10 Dec 01:45 BTCUSD buy S3 @ 49146.0 SL 48327.56 → open
 - 10 Dec 01:45 BTCUSD sell S2 @ 49146.0 SL 49964.44 → open
 - 10 Dec 01:30 US30 buy S4 @ 50557.57 SL 50307.07 → closed SL -1.01R. Stopped out after 15 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 180 closed, avg -0.06R, 62% won.
