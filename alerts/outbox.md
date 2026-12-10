@@ -3056,3 +3056,14 @@ Market now: trend down, volatility high, New York session
 🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 9.45) while price moved -0.95% in 4h → SELL near 3,704.00, stop 3,720.65, target 3,670.70, 4h max.
 
 🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 9.79) while price moved -0.99% in 4h → SELL near 43.90, stop 44.18, target 43.33, 4h max.
+
+## 2026-12-10 21:01:01 UTC
+📊 Signal Lab, end of day: 2032 paper signals closed so far, avg -0.01R, 0 open.
+trend pullback: 344 closed, avg +0.10R, 72% won
+breakout: 341 closed, avg -0.04R, 67% won
+stretch fade: 316 closed, avg -0.04R, 65% won
+fib pullback: 350 closed, avg -0.14R, 61% won
+session drive: 220 closed, avg -0.06R, 66% won
+daily bias: 263 closed, avg +0.07R, 72% won
+big move: 198 closed, avg +0.11R, 72% won
+Earning trust: ADAUSD S1 (PROMISING, 25 closed, +0.17R), ADAUSD S3 (PROMISING, 21 closed, +0.30R), AVAXUSD S1 (PROMISING, 25 closed, +0.13R), AVAXUSD S2 (PROMISING, 25 closed, +0.09R), AVAXUSD S3 (PROMISING, 25 closed, +0.17R), AVAXUSD S6 (PROMISING, 19 closed, +0.22R), BNBUSD S1 (PROMISING, 25 closed, +0.05R), BNBUSD S2 (PROMISING, 25 closed, +0.11R), BNBUSD S6 (PROMISING, 19 closed, +0.24R), BNBUSD S7 (PROMISING, 16 closed, +0.01R), BTCUSD S1 (PROMISING, 25 closed, +0.08R), BTCUSD S6 (PROMISING, 19 closed, +0.43R), DOGEUSD S1 (PROMISING, 25 closed, +0.40R), DOGEUSD S3 (PROMISING, 25 closed, +0.19R), DOGEUSD S6 (PROMISING, 19 closed, +0.15R), ETHUSD S1 (PROMISING, 26 closed, +0.04R), ETHUSD S2 (PROMISING, 25 closed, +0.01R), ETHUSD S6 (PROMISING, 19 closed, +0.18R), ETHUSD S7 (PROMISING, 16 closed, +0.39R), LINKUSD S2 (PROMISING, 25 closed, +0.25R), LINKUSD S7 (PROMISING, 17 closed, +0.01R), LTCUSD S1 (PROMISING, 26 closed, +0.05R), LTCUSD S4 (PROMISING, 26 closed, +0.03R), LTCUSD S6 (PROMISING, 19 closed, +0.06R), SOLUSD S1 (PROMISING, 25 closed, +0.01R), SOLUSD S2 (PROMISING, 25 closed, +0.03R), SUIUSD S1 (PROMISING, 25 closed, +0.04R), SUIUSD S3 (PROMISING, 23 closed, +0.07R), SUIUSD S5 (PROMISING, 16 closed, +0.06R), XAGUSD S1 (PROMISING, 25 closed, +0.03R), XAGUSD S3 (PROMISING, 25 closed, +0.06R), XAUUSD S1 (PROMISING, 25 closed, +0.17R), XAUUSD S4 (PROMISING, 25 closed, +0.10R), XRPUSD S1 (PROMISING, 25 closed, +0.23R), XRPUSD S2 (PROMISING, 25 closed, +0.03R), XRPUSD S5 (PROMISING, 17 closed, +0.03R), XRPUSD S6 (PROMISING, 19 closed, +0.08R)
