@@ -3,53 +3,53 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-10T20:00:58.555430+00:00",
- "data_source": "binance-futures",
+ "asof": "2026-12-10T20:15:52.715557+00:00",
+ "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 43.89,
-  "bar": "2026-12-10T19:45:00+00:00",
+  "price": 43.93,
+  "bar": "2026-12-10T20:00:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 43.89,
-    "ma20": 44.342,
-    "ma50": 45.001599999999996,
-    "slope_atr": -1.72,
-    "bar": "2026-12-10T19:45:00+00:00"
+    "close": 43.93,
+    "ma20": 44.2985,
+    "ma50": 44.973800000000004,
+    "slope_atr": -1.68,
+    "bar": "2026-12-10T20:00:00+00:00"
    },
    "1h": {
     "state": "down",
-    "close": 43.89,
-    "ma20": 45.208,
-    "ma50": 45.4638,
-    "slope_atr": -1.31,
+    "close": 43.9,
+    "ma20": 45.207499999999996,
+    "ma50": 45.4634,
+    "slope_atr": -1.32,
     "bar": "2026-12-10T19:00:00+00:00"
    },
    "4h": {
     "state": "down",
-    "close": 43.89,
+    "close": 43.9,
     "ma20": 45.414,
-    "ma50": 45.6246,
+    "ma50": 45.625,
     "slope_atr": -0.26,
     "bar": "2026-12-10T16:00:00+00:00"
    },
    "1d": {
     "state": "flat",
     "close": 46.82,
-    "ma20": 43.879000000000005,
-    "ma50": 48.217600000000004,
+    "ma20": 43.8765,
+    "ma50": 48.2158,
     "slope_atr": -0.05,
     "bar": "2026-12-09T00:00:00+00:00"
    }
   },
   "volatility": {
-   "atr1h_pct": 1.142,
-   "atr1h_pctile": 77.2,
-   "atr1h": 0.5014285714285717,
-   "rv20d_ann_pct": 51.0,
-   "rv20d_pctile": 51.7,
-   "day_range_pct_median": 3.62,
+   "atr1h_pct": 1.131,
+   "atr1h_pctile": 76.7,
+   "atr1h": 0.49642857142857216,
+   "rv20d_ann_pct": 51.1,
+   "rv20d_pctile": 55.7,
+   "day_range_pct_median": 3.6,
    "regime": "active",
    "regime_daily": "normal"
   },
@@ -63,59 +63,59 @@
   },
   "ranges": {
    "24h": {
-    "high": 47.32,
-    "low": 43.77,
-    "to_high_pct": 7.81,
+    "high": 47.31,
+    "low": 43.78,
+    "to_high_pct": 7.77,
     "to_low_pct": 0.27,
-    "to_high_atr": 6.8,
+    "to_high_atr": 6.9,
     "to_low_atr": 0.2,
     "position": 0.03
    },
    "7d": {
-    "high": 47.35,
-    "low": 43.21,
+    "high": 47.36,
+    "low": 43.22,
     "to_high_pct": 7.88,
     "to_low_pct": 1.57,
-    "to_high_atr": 6.9,
+    "to_high_atr": 7.0,
     "to_low_atr": 1.4,
     "position": 0.16
    },
    "30d": {
-    "high": 53.76,
-    "low": 38.3,
-    "to_high_pct": 22.49,
-    "to_low_pct": 14.6,
-    "to_high_atr": 19.7,
-    "to_low_atr": 11.1,
+    "high": 53.74,
+    "low": 38.28,
+    "to_high_pct": 22.41,
+    "to_low_pct": 14.68,
+    "to_high_atr": 19.8,
+    "to_low_atr": 11.3,
     "position": 0.36
    }
   },
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
-  "change_24h_pct": 4.25,
+  "change_24h_pct": 4.21,
   "spot": {
-   "price": 43.806,
-   "bid": 43.7847,
-   "ask": 43.8273,
-   "spread": 0.0426,
+   "price": 43.828,
+   "bid": 43.8077,
+   "ask": 43.8483,
+   "spread": 0.0406,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.192
+   "perp_premium_pct": 0.233
   },
   "funding": {
-   "rate": 5.427e-05,
+   "rate": 0.000158967539108,
    "next_time": 1796947200000,
-   "source": "binance-futures"
+   "source": "okx-swap"
   },
   "scouts": {
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.259,
+    "p_big_move": 0.249,
     "flag": false,
     "detail": {
-     "p_up_move": 0.162,
+     "p_up_move": 0.152,
      "p_down_move": 0.097
     },
     "trained_to": "2025-12-31",
@@ -125,10 +125,10 @@
    "swing": {
     "horizon": "24 h",
     "skill_ok": false,
-    "p_big_move": 0.285,
+    "p_big_move": 0.283,
     "flag": false,
     "detail": {
-     "p_up_move": 0.081,
+     "p_up_move": 0.079,
      "p_down_move": 0.204
     },
     "trained_to": "2025-12-31",
@@ -248,7 +248,7 @@
    "title": "Habits I measure myself",
    "lines": [
     "Over the last 20 days the busiest session was Asia (average hourly move 0.50%) and the quietest late US (0.25%).",
-    "At weekends, while spot is closed, the perpetual moves 33% as much per hour as on weekdays: weekend prices are thin and less reliable.",
+    "At weekends, while spot is closed, the perpetual moves 34% as much per hour as on weekdays: weekend prices are thin and less reliable.",
     "A typical day ranges 3.6% from low to high (last 60 days); 45% of those days closed higher.",
     "Over the last 30 days the price moved -12.5% (a fact, not a forecast)."
    ]
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 43.89; volatility regime active (hourly ATR 1.142% of price, 77.2th percentile).",
-    "Spot XAGUSD 43.81; the perpetual trades +0.19% from spot."
+    "Price 43.93; volatility regime active (hourly ATR 1.131% of price, 76.7th percentile).",
+    "Spot XAGUSD 43.83; the perpetual trades +0.23% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2453,
+ "runs": 2454,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
