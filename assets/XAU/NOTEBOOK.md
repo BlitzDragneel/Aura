@@ -30,14 +30,14 @@ Built automatically from the research findings, the approved rules and my own fo
 ## Habits I measure myself
 
 - Over the last 20 days the busiest session was New York (average hourly move 0.26%) and the quietest late US (0.16%).
-- At weekends, while spot is closed, the perpetual moves 32% as much per hour as on weekdays: weekend prices are thin and less reliable.
-- A typical day ranges 1.8% from low to high (last 60 days); 45% of those days closed higher.
+- At weekends, while spot is closed, the perpetual moves 33% as much per hour as on weekdays: weekend prices are thin and less reliable.
+- A typical day ranges 1.8% from low to high (last 60 days); 43% of those days closed higher.
 - Over the last 30 days the price moved -7.7% (a fact, not a forecast).
 
 ## Right now
 
-- Price 3687.41; volatility regime active (hourly ATR 0.641% of price, 82.7th percentile).
-- Spot XAUUSD 3682.68 (stale: market closed).
+- Price 3688.7; volatility regime active (hourly ATR 0.627% of price, 82.3th percentile).
+- Spot XAUUSD 3682.80; the perpetual trades +0.16% from spot.
 
 ## My calls so far
 
