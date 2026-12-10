@@ -2963,3 +2963,6 @@ Market now: trend up, volatility high, Asia session
 ⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~49146.0
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.26R). Logged and scored anyway.
+
+## 2026-12-10 02:01:03 UTC
+👀 Silver day: WATCH at 45.08. Big move likely, direction unknown. hourly volatility is high (96th percentile of the last 3 weeks)
