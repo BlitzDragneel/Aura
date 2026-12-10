@@ -3051,3 +3051,8 @@ Market now: trend up, volatility high, New York session
 ⚡ Dow 30: BIG MOVE under way right now (moved -556.00 in the last hour, twice its normal hourly range), price ~49724.93
 Market now: trend down, volatility high, New York session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-10 20:01:00 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 9.45) while price moved -0.95% in 4h → SELL near 3,704.00, stop 3,720.65, target 3,670.70, 4h max.
+
+🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 9.79) while price moved -0.99% in 4h → SELL near 43.90, stop 44.18, target 43.33, 4h max.
