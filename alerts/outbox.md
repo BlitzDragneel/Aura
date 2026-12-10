@@ -2980,3 +2980,8 @@ Market now: trend up, volatility high, Asia session
 ⚡ Nasdaq 100: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~26638.63
 Market now: trend up, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-10 05:01:09 UTC
+⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~45.87
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
