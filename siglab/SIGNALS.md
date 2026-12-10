@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-10 08:15 UTC
+Updated 2026-12-10 08:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -30,7 +30,7 @@ Updated 2026-12-10 08:15 UTC
 | BTCUSD S3 | 22 | -0.284 | -1.65 | 0.5 | PAPER |
 | BTCUSD S4 | 26 | -0.076 | -0.52 | 0.654 | PAPER |
 | BTCUSD S5 | 12 | -0.11 | -0.53 | 0.667 | PAPER |
-| BTCUSD S6 | 18 | 0.506 | 3.69 | 0.944 | PROMISING |
+| BTCUSD S6 | 19 | 0.426 | 2.8 | 0.895 | PROMISING |
 | BTCUSD S7 | 14 | 0.035 | 0.15 | 0.643 | PAPER |
 | DOGEUSD S1 | 24 | 0.404 | 3.39 | 0.917 | PROMISING |
 | DOGEUSD S2 | 25 | -0.026 | -0.16 | 0.68 | PAPER |
@@ -67,7 +67,7 @@ Updated 2026-12-10 08:15 UTC
 | NAS100 S5 | 8 | 0.073 | 0.28 | 0.75 | PAPER |
 | NAS100 S6 | 7 | 0.036 | 0.08 | 0.571 | PAPER |
 | NAS100 S7 | 5 | 0.091 | 0.15 | 0.4 | PAPER |
-| SOLUSD S1 | 24 | 0.054 | 0.34 | 0.708 | PROMISING |
+| SOLUSD S1 | 25 | 0.01 | 0.06 | 0.68 | PROMISING |
 | SOLUSD S2 | 24 | 0.014 | 0.09 | 0.708 | PROMISING |
 | SOLUSD S3 | 18 | -0.005 | -0.03 | 0.667 | PAPER |
 | SOLUSD S4 | 25 | -0.136 | -0.92 | 0.64 | PAPER |
@@ -134,11 +134,11 @@ Updated 2026-12-10 08:15 UTC
 - 10 Dec 07:00 XRPUSD buy S6 @ 0.8172 SL 0.806864 → closed SL -1.05R. Stopped out after 73 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 171 closed, avg +0.15R, 80% won.
 - 10 Dec 07:00 BNBUSD sell S6 @ 451.91 SL 457.41 → open
 - 10 Dec 07:00 SOLUSD sell S6 @ 60.96 SL 61.816 → open
-- 10 Dec 07:00 SOLUSD buy S1 @ 60.96 SL 60.104 → open
+- 10 Dec 07:00 SOLUSD buy S1 @ 60.96 SL 60.104 → closed SL -1.04R. Stopped out after 75 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 334 closed, avg +0.11R, 72% won.
 - 10 Dec 07:00 ETHUSD buy S6 @ 1486.86 SL 1466.81 → open
 - 10 Dec 07:00 US30 sell S6 @ 50460.57 SL 50708.5 → open
 - 10 Dec 07:00 NAS100 sell S6 @ 26549.88 SL 26791.93 → open
-- 10 Dec 07:00 BTCUSD buy S6 @ 48819.9 SL 48111.01 → open
+- 10 Dec 07:00 BTCUSD buy S6 @ 48819.9 SL 48111.01 → closed SL -1.01R. Stopped out after 75 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 172 closed, avg +0.14R, 80% won.
 - 10 Dec 07:00 XAGUSD sell S6 @ 45.58 SL 46.309 → open
 - 10 Dec 07:00 XAUUSD buy S6 @ 3787.4 SL 3753.38 → open
 - 10 Dec 06:30 ETHUSD buy S1 @ 1482.7 SL 1462.01 → open
