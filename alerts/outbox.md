@@ -3016,3 +3016,12 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Dow 30: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~50365.57
 Market now: trend down, volatility high, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-10 13:46:02 UTC
+⚡ Bitcoin: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~48043.4
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
+
+⚡ Dow 30: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~50190.56
+Market now: trend down, volatility high, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
