@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-10 13:00 UTC
+Updated 2026-12-10 13:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -22,14 +22,14 @@ Updated 2026-12-10 13:00 UTC
 | BNBUSD S2 | 25 | 0.114 | 0.81 | 0.8 | PROMISING |
 | BNBUSD S3 | 23 | -0.162 | -0.86 | 0.522 | PAPER |
 | BNBUSD S4 | 26 | -0.467 | -3.52 | 0.462 | PAPER |
-| BNBUSD S5 | 12 | -0.137 | -0.63 | 0.667 | PAPER |
+| BNBUSD S5 | 13 | -0.094 | -0.46 | 0.692 | PAPER |
 | BNBUSD S6 | 19 | 0.238 | 1.3 | 0.789 | PROMISING |
 | BNBUSD S7 | 16 | 0.014 | 0.07 | 0.688 | PROMISING |
 | BTCUSD S1 | 24 | 0.124 | 0.74 | 0.708 | PROMISING |
 | BTCUSD S2 | 25 | -0.086 | -0.61 | 0.68 | PAPER |
 | BTCUSD S3 | 22 | -0.284 | -1.65 | 0.5 | PAPER |
 | BTCUSD S4 | 26 | -0.076 | -0.52 | 0.654 | PAPER |
-| BTCUSD S5 | 12 | -0.11 | -0.53 | 0.667 | PAPER |
+| BTCUSD S5 | 13 | -0.07 | -0.36 | 0.692 | PAPER |
 | BTCUSD S6 | 19 | 0.426 | 2.8 | 0.895 | PROMISING |
 | BTCUSD S7 | 14 | 0.035 | 0.15 | 0.643 | PAPER |
 | DOGEUSD S1 | 24 | 0.404 | 3.39 | 0.917 | PROMISING |
@@ -120,9 +120,9 @@ Updated 2026-12-10 13:00 UTC
 - 10 Dec 07:30 ADAUSD sell S5 @ 0.1307 SL 0.1324 → open
 - 10 Dec 07:30 DOGEUSD sell S5 @ 0.0489 SL 0.049544 → open
 - 10 Dec 07:30 XRPUSD sell S5 @ 0.8133 SL 0.823636 → closed TP3 +0.85R. TP3 after 79 min (best 1.5R, worst -0.2R). Lesson so far: session drive against the trend: 86 closed, avg -0.10R, 69% won.
-- 10 Dec 07:30 BNBUSD sell S5 @ 450.09 SL 455.59 → open
+- 10 Dec 07:30 BNBUSD sell S5 @ 450.09 SL 455.59 → closed TP2+BE +0.42R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 89 closed, avg -0.07R, 70% won.
 - 10 Dec 07:30 SOLUSD sell S5 @ 60.65 SL 61.506 → open
-- 10 Dec 07:30 BTCUSD sell S5 @ 48545.6 SL 49254.49 → open
+- 10 Dec 07:30 BTCUSD sell S5 @ 48545.6 SL 49254.49 → closed TP2+BE +0.42R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 89 closed, avg -0.07R, 70% won.
 - 10 Dec 07:30 XAGUSD sell S5 @ 45.44 SL 46.169 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 88 closed, avg -0.07R, 69% won.
 - 10 Dec 07:00 SUIUSD buy S6 @ 0.6046 SL 0.596279 → closed SL -1.04R. Stopped out after 106 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 176 closed, avg +0.11R, 78% won.
 - 10 Dec 07:00 LTCUSD buy S6 @ 36.29 SL 35.824 → closed SL -1.05R. Stopped out after 100 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 173 closed, avg +0.13R, 79% won.
