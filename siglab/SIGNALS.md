@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-10 16:15 UTC
+Updated 2026-12-10 16:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Updated 2026-12-10 16:15 UTC
 | ETHUSD S2 | 25 | 0.011 | 0.08 | 0.76 | PROMISING |
 | ETHUSD S3 | 24 | -0.208 | -1.14 | 0.542 | PAPER |
 | ETHUSD S4 | 26 | -0.076 | -0.54 | 0.692 | PAPER |
-| ETHUSD S5 | 15 | -0.059 | -0.29 | 0.667 | PAPER |
+| ETHUSD S5 | 16 | -0.023 | -0.12 | 0.688 | PAPER |
 | ETHUSD S6 | 19 | 0.179 | 0.87 | 0.737 | PROMISING |
 | ETHUSD S7 | 16 | 0.391 | 2.22 | 0.875 | PROMISING |
 | LINKUSD S1 | 25 | -0.059 | -0.36 | 0.64 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-10 16:15 UTC
 
 - 10 Dec 15:45 US30 sell S7 @ 49724.93 SL 49923.07 → open
 - 10 Dec 15:00 NAS100 buy S7 @ 26900.4 SL 26705.86 → closed SL -1.01R. Stopped out after 5 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 120 closed, avg +0.24R, 81% won.
-- 10 Dec 14:00 ETHUSD sell S5 @ 1469.94 SL 1485.71 → open
+- 10 Dec 14:00 ETHUSD sell S5 @ 1469.94 SL 1485.71 → closed TP2+BE +0.53R. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 98 closed, avg -0.04R, 71% won.
 - 10 Dec 14:00 US30 sell S5 @ 50064.56 SL 50245.49 → closed SL -1.01R. Stopped out after 32 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 120 closed, avg -0.07R, 61% won.
 - 10 Dec 14:00 NAS100 sell S5 @ 26489.12 SL 26659.15 → closed SL -1.01R. Stopped out after 30 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 97 closed, avg -0.03R, 72% won.
 - 10 Dec 14:00 XAUUSD sell S5 @ 3787.1 SL 3813.19 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 96 closed, avg -0.03R, 72% won.
