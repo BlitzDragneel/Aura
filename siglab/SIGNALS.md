@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-10 12:31 UTC
+Updated 2026-12-10 12:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -49,7 +49,7 @@ Updated 2026-12-10 12:31 UTC
 | LINKUSD S1 | 25 | -0.059 | -0.36 | 0.64 | PAPER |
 | LINKUSD S2 | 25 | 0.249 | 1.72 | 0.84 | PROMISING |
 | LINKUSD S3 | 22 | -0.323 | -1.78 | 0.455 | PAPER |
-| LINKUSD S4 | 24 | -0.172 | -1.05 | 0.583 | PAPER |
+| LINKUSD S4 | 25 | -0.152 | -0.96 | 0.6 | PAPER |
 | LINKUSD S5 | 15 | -0.094 | -0.41 | 0.6 | PAPER |
 | LINKUSD S6 | 19 | -0.093 | -0.56 | 0.684 | PAPER |
 | LINKUSD S7 | 17 | 0.011 | 0.06 | 0.706 | PROMISING |
@@ -155,7 +155,7 @@ Updated 2026-12-10 12:31 UTC
 - 10 Dec 03:30 XRPUSD buy S1 @ 0.8106 SL 0.797829 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 332 closed, avg +0.11R, 72% won.
 - 10 Dec 03:30 BNBUSD buy S1 @ 452.49 SL 446.33 → closed SL -1.04R. Stopped out after 311 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Lesson so far: trend pullback with the trend: 335 closed, avg +0.11R, 72% won.
 - 10 Dec 03:00 SUIUSD buy S1 @ 0.5945 SL 0.584936 → closed TP2+BE +0.42R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 338 closed, avg +0.10R, 72% won.
-- 10 Dec 03:00 LINKUSD sell S4 @ 7.433 SL 7.5603 → open
+- 10 Dec 03:00 LINKUSD sell S4 @ 7.433 SL 7.5603 → closed TP2+BE +0.33R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 160 closed, avg -0.20R, 61% won.
 - 10 Dec 02:45 SUIUSD sell S4 @ 0.5929 SL 0.602786 → closed SL -1.04R. Stopped out after 249 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 157 closed, avg -0.20R, 62% won.
 - 10 Dec 02:30 LTCUSD buy S1 @ 35.59 SL 35.061 → closed TP3 +1.01R. TP3 after 274 min (best 1.4R, worst -0.3R). Lesson so far: trend pullback with the trend: 331 closed, avg +0.11R, 72% won.
 - 10 Dec 02:30 ADAUSD sell S4 @ 0.129 SL 0.131064 → closed SL -1.04R. Stopped out after 269 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 157 closed, avg -0.20R, 62% won.
