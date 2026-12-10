@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-10 12:01 UTC
+Updated 2026-12-10 12:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -81,7 +81,7 @@ Updated 2026-12-10 12:01 UTC
 | SUIUSD S5 | 15 | 0.036 | 0.16 | 0.667 | PROMISING |
 | SUIUSD S6 | 19 | -0.047 | -0.24 | 0.632 | PAPER |
 | SUIUSD S7 | 13 | 0.219 | 0.96 | 0.769 | PAPER |
-| US30 S1 | 7 | -0.215 | -0.53 | 0.429 | PAPER |
+| US30 S1 | 8 | -0.184 | -0.52 | 0.5 | PAPER |
 | US30 S2 | 8 | -0.405 | -1.51 | 0.375 | PAPER |
 | US30 S3 | 9 | -0.021 | -0.16 | 0.778 | PAPER |
 | US30 S4 | 10 | -0.196 | -0.8 | 0.6 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-10 12:01 UTC
 
 ## Latest signals
 
-- 10 Dec 11:45 US30 sell S1 @ 50365.57 SL 50591.93 → open
+- 10 Dec 11:45 US30 sell S1 @ 50365.57 SL 50591.93 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 341 closed, avg +0.10R, 72% won.
 - 10 Dec 07:30 SUIUSD sell S5 @ 0.6021 SL 0.610421 → open
 - 10 Dec 07:30 LTCUSD sell S5 @ 36.09 SL 36.556 → closed TP3 +0.85R. TP3 after 141 min (best 1.5R, worst -0.4R). Lesson so far: session drive against the trend: 87 closed, avg -0.08R, 69% won.
 - 10 Dec 07:30 LINKUSD sell S5 @ 7.48 SL 7.5833 → open

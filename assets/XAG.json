@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-10T12:00:58.875126+00:00",
+ "asof": "2026-12-10T12:15:54.011941+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 45.62,
-  "bar": "2026-12-10T11:45:00+00:00",
+  "price": 45.54,
+  "bar": "2026-12-10T12:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 45.62,
-    "ma20": 45.37349999999999,
-    "ma50": 45.6338,
-    "slope_atr": 0.22,
-    "bar": "2026-12-10T11:45:00+00:00"
+    "close": 45.54,
+    "ma20": 45.3775,
+    "ma50": 45.6038,
+    "slope_atr": 0.25,
+    "bar": "2026-12-10T12:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,15 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 4.21,
   "spot": {
-   "price": 45.556,
-   "bid": 45.5347,
-   "ask": 45.5773,
-   "spread": 0.0426,
+   "price": 45.533,
+   "bid": 45.5127,
+   "ask": 45.5533,
+   "spread": 0.0406,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.14
+   "perp_premium_pct": 0.015
   },
   "funding": {
    "rate": 0.0,
@@ -141,7 +141,7 @@
   "day": {
    "state": "WAIT",
    "since": "2026-12-10T12:00:58.875126+00:00",
-   "previous": "WATCH",
+   "previous": "WAIT",
    "reasons": [
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 45.62; volatility regime normal (hourly ATR 1.085% of price, 72.4th percentile).",
-    "Spot XAGUSD 45.56; the perpetual trades +0.14% from spot."
+    "Price 45.54; volatility regime normal (hourly ATR 1.085% of price, 72.4th percentile).",
+    "Spot XAGUSD 45.53; the perpetual trades +0.01% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2421,
+ "runs": 2422,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
