@@ -2927,3 +2927,8 @@ Earning trust: ADAUSD S1 (PROMISING, 24 closed, +0.18R), ADAUSD S3 (PROMISING, 2
 
 ## 2026-12-10 00:01:06 UTC
 👀 Gold day: WATCH at 3,826.20. Big move likely, direction unknown. hourly volatility is high (90th percentile of the last 3 weeks)
+
+## 2026-12-10 00:30:51 UTC
+⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~50100.0
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
