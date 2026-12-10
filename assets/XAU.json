@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-10T21:15:51.806629+00:00",
+ "asof": "2026-12-10T21:30:58.848020+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3694.9,
-  "bar": "2026-12-10T21:00:00+00:00",
+  "price": 3689.2,
+  "bar": "2026-12-10T21:15:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 3694.9,
-    "ma20": 3718.8950000000004,
-    "ma50": 3752.6479999999997,
-    "slope_atr": -1.44,
-    "bar": "2026-12-10T21:00:00+00:00"
+    "close": 3689.2,
+    "ma20": 3716.2200000000003,
+    "ma50": 3750.956,
+    "slope_atr": -1.49,
+    "bar": "2026-12-10T21:15:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -94,15 +94,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 1.84,
   "spot": {
-   "price": 3691.39,
-   "bid": 3691.071,
-   "ask": 3691.709,
-   "spread": 0.638,
+   "price": 3685.825,
+   "bid": 3685.508,
+   "ask": 3686.142,
+   "spread": 0.634,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.095
+   "perp_premium_pct": 0.092
   },
   "funding": {
    "rate": 0.0,
@@ -257,9 +257,9 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3694.9; volatility regime active (hourly ATR 0.659% of price, 84.6th percentile).",
+    "Price 3689.2; volatility regime active (hourly ATR 0.659% of price, 84.6th percentile).",
     "CME daily break (21-22 UTC): spot quotes pause.",
-    "Spot XAUUSD 3691.39; the perpetual trades +0.10% from spot."
+    "Spot XAUUSD 3685.82; the perpetual trades +0.09% from spot."
    ]
   },
   {
@@ -269,6 +269,6 @@
    ]
   }
  ],
- "runs": 2459,
+ "runs": 2460,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
