@@ -3011,3 +3011,8 @@ Bitcoin 47,891.50 | 1h trend flat | vol normal | typical day range 3.6% | big 4h
 Gold 3,782.30 | 1h trend flat | vol active | typical day range 1.76% | big 4h move chance 19% | day WAIT · swing WAIT · hold WAIT
 Silver 45.60 | 1h trend flat | vol active | typical day range 3.6% | big 4h move chance 42% | day WATCH · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-10 11:46:07 UTC
+⚡ Dow 30: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~50365.57
+Market now: trend down, volatility high, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
