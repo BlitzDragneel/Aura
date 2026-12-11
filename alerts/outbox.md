@@ -3119,3 +3119,6 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Dow 30: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~48977.75
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-11 03:00:58 UTC
+👀 Gold day: WATCH at 3,651.60. Big move likely, direction unknown. hourly volatility is high (90th percentile of the last 3 weeks)
