@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 13:01 UTC
+Updated 2026-12-11 13:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-11 13:01 UTC
 
 ## Latest signals
 
+- 11 Dec 13:15 US30 sell S1 @ 49068.75 SL 49197.46 → open
 - 11 Dec 13:00 XAUUSD sell S1 @ 3718.3 SL 3739.69 → open
 - 11 Dec 11:00 US30 sell S3 @ 49148.77 SL 49276.27 → closed SL -1.01R. Stopped out after 55 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 128 closed, avg -0.01R, 64% won.
 - 11 Dec 10:30 US30 buy S7 @ 49095.77 SL 48974.34 → closed TP3 +0.91R. TP3 after 82 min (best 1.3R, worst -0.1R). Lesson so far: big move against the trend: 76 closed, avg -0.14R, 59% won.
@@ -171,4 +172,3 @@ Updated 2026-12-11 13:01 UTC
 - 11 Dec 01:30 BTCUSD sell S1 @ 47121.7 SL 47673.01 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 344 closed, avg +0.10R, 72% won.
 - 11 Dec 01:00 SUIUSD sell S4 @ 0.5769 SL 0.584286 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 193 closed, avg -0.09R, 61% won.
 - 11 Dec 01:00 DOGEUSD sell S4 @ 0.04741 SL 0.048003 → closed TP2+BE +0.42R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 193 closed, avg -0.09R, 61% won.
-- 11 Dec 01:00 XRPUSD sell S4 @ 0.7846 SL 0.793 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 193 closed, avg -0.09R, 61% won.

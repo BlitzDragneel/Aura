@@ -3189,3 +3189,8 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Gold: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~3718.3
 Market now: trend down, volatility normal, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+## 2026-12-11 13:15:54 UTC
+⚡ Dow 30: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~49068.75
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
