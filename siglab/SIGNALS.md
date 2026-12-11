@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 01:30 UTC
+Updated 2026-12-11 01:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -91,7 +91,7 @@ Updated 2026-12-11 01:30 UTC
 | XAGUSD S1 | 25 | 0.025 | 0.17 | 0.64 | PROMISING |
 | XAGUSD S2 | 25 | -0.252 | -1.57 | 0.56 | PAPER |
 | XAGUSD S3 | 26 | 0.058 | 0.41 | 0.731 | PROMISING |
-| XAGUSD S4 | 26 | -0.366 | -2.75 | 0.5 | PAPER |
+| XAGUSD S4 | 27 | -0.348 | -2.69 | 0.519 | PAPER |
 | XAGUSD S5 | 15 | -0.089 | -0.47 | 0.667 | PAPER |
 | XAGUSD S6 | 19 | -0.172 | -1.33 | 0.737 | PAPER |
 | XAGUSD S7 | 15 | -0.129 | -0.66 | 0.667 | PAPER |
@@ -122,7 +122,7 @@ Updated 2026-12-11 01:30 UTC
 - 11 Dec 01:00 XRPUSD sell S4 @ 0.7846 SL 0.793 → open
 - 11 Dec 01:00 BNBUSD buy S2 @ 444.42 SL 440.21 → open
 - 11 Dec 01:00 SOLUSD sell S4 @ 58.63 SL 59.361 → open
-- 11 Dec 01:00 XAGUSD sell S4 @ 43.11 SL 43.658 → open
+- 11 Dec 01:00 XAGUSD sell S4 @ 43.11 SL 43.658 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 189 closed, avg -0.10R, 60% won.
 - 11 Dec 01:00 XAUUSD sell S4 @ 3679.0 SL 3703.74 → open
 - 11 Dec 00:45 LINKUSD sell S4 @ 7.208 SL 7.2924 → open
 - 11 Dec 00:45 ADAUSD sell S4 @ 0.1242 SL 0.12555 → open
