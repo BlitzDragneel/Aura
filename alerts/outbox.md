@@ -3122,3 +3122,8 @@ Market now: trend down, volatility normal, Asia session
 
 ## 2026-12-11 03:00:58 UTC
 👀 Gold day: WATCH at 3,651.60. Big move likely, direction unknown. hourly volatility is high (90th percentile of the last 3 weeks)
+
+## 2026-12-11 03:16:04 UTC
+⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~46489.3
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.

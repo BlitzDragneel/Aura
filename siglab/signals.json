@@ -80331,14 +80331,22 @@
     5.489
    ],
    "R": 0.0695,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-11",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 5.594,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.091,
+   "R_tp1": 0.369,
+   "pips": 11.3,
+   "closed_ms": 1796958420000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 191 closed, avg -0.09R, 61% won."
   },
   {
    "id": "LTCUSD-S1-1796948100000",
@@ -81040,6 +81048,101 @@
    ],
    "day": "2026-12-11",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "BTCUSD-S2-1796958900000",
+   "symbol": "BTCUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796958900000,
+   "ref_price": 46489.3,
+   "stop": 47055.53,
+   "targets": [
+    46195.99,
+    45947.99,
+    45448.01
+   ],
+   "R": 566.229,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-11",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "XRPUSD-S2-1796958900000",
+   "symbol": "XRPUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796958900000,
+   "ref_price": 0.7752,
+   "stop": 0.783636,
+   "targets": [
+    0.770603,
+    0.766697,
+    0.760336
+   ],
+   "R": 0.0084357,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-11",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "LINKUSD-S2-1796958900000",
+   "symbol": "LINKUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796958900000,
+   "ref_price": 7.139,
+   "stop": 7.2281,
+   "targets": [
+    7.092,
+    7.0464,
+    6.9802
+   ],
+   "R": 0.08907,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-11",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -81127,11 +81230,11 @@
     "grade": "PROMISING"
    },
    "AVAXUSD S4": {
-    "n": 25,
-    "avg_R": -0.041,
-    "t": -0.25,
-    "win": 0.64,
-    "total_R": -1.03,
+    "n": 26,
+    "avg_R": -0.036,
+    "t": -0.23,
+    "win": 0.654,
+    "total_R": -0.94,
     "grade": "PAPER"
    },
    "AVAXUSD S5": {
@@ -81910,11 +82013,11 @@
     "total_R": -10.49
    },
    "S4": {
-    "n": 354,
-    "avg_R": -0.144,
-    "t": -3.57,
-    "win": 0.61,
-    "total_R": -50.97
+    "n": 355,
+    "avg_R": -0.143,
+    "t": -3.56,
+    "win": 0.611,
+    "total_R": -50.88
    },
    "S5": {
     "n": 220,
@@ -81939,13 +82042,13 @@
    }
   },
   "all": {
-   "n": 2042,
+   "n": 2043,
    "avg_R": -0.007,
-   "t": -0.39,
+   "t": -0.38,
    "win": 0.675,
-   "total_R": -13.94
+   "total_R": -13.85
   },
-  "open": 19
+  "open": 21
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -82194,11 +82297,11 @@
    "total_R": -0.58
   },
   "S4 | Asia": {
-   "n": 278,
-   "avg_R": -0.163,
-   "t": -3.54,
-   "win": 0.601,
-   "total_R": -45.18
+   "n": 279,
+   "avg_R": -0.162,
+   "t": -3.53,
+   "win": 0.602,
+   "total_R": -45.09
   },
   "S4 | London": {
    "n": 24,
@@ -82243,11 +82346,11 @@
    "total_R": -2.47
   },
   "S4 | normal": {
-   "n": 179,
-   "avg_R": -0.164,
-   "t": -2.93,
-   "win": 0.615,
-   "total_R": -29.42
+   "n": 180,
+   "avg_R": -0.163,
+   "t": -2.92,
+   "win": 0.617,
+   "total_R": -29.33
   },
   "S4 | vol high": {
    "n": 71,
@@ -82264,18 +82367,18 @@
    "total_R": -16.46
   },
   "S4 | vol normal": {
-   "n": 203,
-   "avg_R": -0.203,
-   "t": -3.77,
-   "win": 0.571,
-   "total_R": -41.25
+   "n": 204,
+   "avg_R": -0.202,
+   "t": -3.76,
+   "win": 0.574,
+   "total_R": -41.16
   },
   "S4 | with trend": {
-   "n": 191,
-   "avg_R": -0.093,
-   "t": -1.59,
-   "win": 0.607,
-   "total_R": -17.8
+   "n": 192,
+   "avg_R": -0.092,
+   "t": -1.58,
+   "win": 0.609,
+   "total_R": -17.7
   },
   "S5 | London": {
    "n": 160,

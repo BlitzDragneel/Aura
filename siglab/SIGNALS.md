@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 03:01 UTC
+Updated 2026-12-11 03:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Updated 2026-12-11 03:01 UTC
 | AVAXUSD S1 | 25 | 0.129 | 0.76 | 0.72 | PROMISING |
 | AVAXUSD S2 | 25 | 0.087 | 0.57 | 0.76 | PROMISING |
 | AVAXUSD S3 | 25 | 0.175 | 1.2 | 0.8 | PROMISING |
-| AVAXUSD S4 | 25 | -0.041 | -0.25 | 0.64 | PAPER |
+| AVAXUSD S4 | 26 | -0.036 | -0.23 | 0.654 | PAPER |
 | AVAXUSD S5 | 17 | -0.291 | -1.77 | 0.588 | PAPER |
 | AVAXUSD S6 | 19 | 0.224 | 1.2 | 0.789 | PROMISING |
 | AVAXUSD S7 | 14 | 0.079 | 0.35 | 0.714 | PAPER |
@@ -112,6 +112,9 @@ Updated 2026-12-11 03:01 UTC
 
 ## Latest signals
 
+- 11 Dec 03:15 LINKUSD sell S2 @ 7.139 SL 7.2281 → open
+- 11 Dec 03:15 XRPUSD sell S2 @ 0.7752 SL 0.783636 → open
+- 11 Dec 03:15 BTCUSD sell S2 @ 46489.3 SL 47055.53 → open
 - 11 Dec 02:15 LINKUSD sell S1 @ 7.219 SL 7.3083 → open
 - 11 Dec 02:15 AVAXUSD sell S1 @ 5.614 SL 5.687 → open
 - 11 Dec 02:15 ADAUSD sell S1 @ 0.1246 SL 0.125979 → open
@@ -133,7 +136,7 @@ Updated 2026-12-11 03:01 UTC
 - 11 Dec 00:45 ADAUSD sell S4 @ 0.1242 SL 0.12555 → open
 - 11 Dec 00:45 BTCUSD sell S4 @ 47091.7 SL 47610.56 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 190 closed, avg -0.09R, 60% won.
 - 11 Dec 00:15 LTCUSD buy S1 @ 36.07 SL 35.629 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 345 closed, avg +0.10R, 72% won.
-- 11 Dec 00:15 AVAXUSD sell S4 @ 5.594 SL 5.6635 → open
+- 11 Dec 00:15 AVAXUSD sell S4 @ 5.594 SL 5.6635 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 191 closed, avg -0.09R, 61% won.
 - 11 Dec 00:00 BNBUSD sell S4 @ 440.51 SL 444.53 → closed SL -1.07R. Stopped out after 55 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Lesson so far: fib pullback with the trend: 187 closed, avg -0.09R, 61% won.
 - 11 Dec 00:00 ETHUSD sell S4 @ 1448.8 SL 1465.17 → closed SL -1.06R. Stopped out after 60 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Lesson so far: fib pullback with the trend: 187 closed, avg -0.09R, 61% won.
 - 11 Dec 00:00 XAGUSD buy S3 @ 42.85 SL 42.311 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 189 closed, avg -0.06R, 66% won.
@@ -169,6 +172,3 @@ Updated 2026-12-11 03:01 UTC
 - 10 Dec 07:00 ADAUSD buy S6 @ 0.1311 SL 0.1294 → closed SL -1.05R. Stopped out after 106 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: daily bias with the trend: 176 closed, avg +0.11R, 78% won.
 - 10 Dec 07:00 ADAUSD buy S2 @ 0.1311 SL 0.1294 → closed SL -1.05R. Stopped out after 106 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 199 closed, avg +0.10R, 75% won.
 - 10 Dec 07:00 DOGEUSD sell S6 @ 0.04904 SL 0.049684 → closed TP3 +0.96R. TP3 after 115 min (best 1.7R, worst -0.0R). Lesson so far: daily bias with the trend: 176 closed, avg +0.11R, 78% won.
-- 10 Dec 07:00 XRPUSD buy S6 @ 0.8172 SL 0.806864 → closed SL -1.05R. Stopped out after 73 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 171 closed, avg +0.15R, 80% won.
-- 10 Dec 07:00 BNBUSD sell S6 @ 451.91 SL 457.41 → closed TP3 +0.98R. TP3 after 115 min (best 1.7R, worst -0.0R). Lesson so far: daily bias against the trend: 77 closed, avg -0.05R, 57% won.
-- 10 Dec 07:00 SOLUSD sell S6 @ 60.96 SL 61.816 → closed TP3 +0.98R. TP3 after 109 min (best 1.6R, worst -0.0R). Lesson so far: daily bias against the trend: 77 closed, avg -0.05R, 57% won.
