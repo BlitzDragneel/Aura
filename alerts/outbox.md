@@ -3073,3 +3073,19 @@ Earning trust: ADAUSD S1 (PROMISING, 25 closed, +0.17R), ADAUSD S3 (PROMISING, 2
 
 ## 2026-12-10 23:00:57 UTC
 🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 9.28) while price moved -2.09% in 4h → SELL near 43.17, stop 43.42, target 42.68, 4h max.
+
+## 2026-12-11 00:01:05 UTC
+🧪 Gold watch-list paper trade closed (target): +0.86% after costs
+
+## 2026-12-11 00:01:08 UTC
+⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3670.1
+Market now: trend down, volatility low, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+⚡ Silver: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~42.85
+Market now: trend down, volatility normal, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~42.85
+Market now: trend down, volatility normal, late session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
