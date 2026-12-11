@@ -1,12 +1,12 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 15:15 UTC
+Updated 2026-12-11 15:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 26 | 0.174 | 1.1 | 0.769 | PROMISING |
 | ADAUSD S2 | 26 | -0.121 | -0.77 | 0.615 | PAPER |
-| ADAUSD S3 | 21 | 0.298 | 1.8 | 0.81 | PROMISING |
+| ADAUSD S3 | 22 | 0.289 | 1.83 | 0.818 | PROMISING |
 | ADAUSD S4 | 27 | -0.184 | -1.32 | 0.63 | PAPER |
 | ADAUSD S5 | 13 | -0.039 | -0.16 | 0.615 | PAPER |
 | ADAUSD S6 | 20 | -0.067 | -0.41 | 0.7 | PAPER |
@@ -20,7 +20,7 @@ Updated 2026-12-11 15:15 UTC
 | AVAXUSD S7 | 14 | 0.079 | 0.35 | 0.714 | PAPER |
 | BNBUSD S1 | 26 | 0.055 | 0.36 | 0.731 | PROMISING |
 | BNBUSD S2 | 26 | 0.069 | 0.48 | 0.769 | PROMISING |
-| BNBUSD S3 | 23 | -0.162 | -0.86 | 0.522 | PAPER |
+| BNBUSD S3 | 24 | -0.15 | -0.83 | 0.542 | PAPER |
 | BNBUSD S4 | 27 | -0.489 | -3.78 | 0.444 | PAPER |
 | BNBUSD S5 | 14 | -0.005 | -0.02 | 0.714 | PAPER |
 | BNBUSD S6 | 20 | 0.234 | 1.34 | 0.8 | PROMISING |
@@ -114,8 +114,8 @@ Updated 2026-12-11 15:15 UTC
 
 - 11 Dec 14:45 LINKUSD buy S3 @ 6.945 SL 6.8691 → open
 - 11 Dec 14:45 AVAXUSD buy S3 @ 5.549 SL 5.4966 → open
-- 11 Dec 14:45 ADAUSD buy S3 @ 0.1233 SL 0.122043 → open
-- 11 Dec 14:45 BNBUSD buy S3 @ 435.23 SL 431.31 → open
+- 11 Dec 14:45 ADAUSD buy S3 @ 0.1233 SL 0.122043 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 196 closed, avg -0.04R, 67% won.
+- 11 Dec 14:45 BNBUSD buy S3 @ 435.23 SL 431.31 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 196 closed, avg -0.04R, 67% won.
 - 11 Dec 14:45 ETHUSD buy S3 @ 1419.65 SL 1403.83 → open
 - 11 Dec 14:45 BTCUSD buy S3 @ 45915.6 SL 45438.85 → open
 - 11 Dec 14:00 LTCUSD buy S5 @ 37.3 SL 36.722 → closed SL -1.04R. Stopped out after 36 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 126 closed, avg -0.06R, 62% won.
