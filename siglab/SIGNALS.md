@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 11:45 UTC
+Updated 2026-12-11 12:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -62,7 +62,7 @@ Updated 2026-12-11 11:45 UTC
 | LTCUSD S7 | 11 | 0.572 | 2.69 | 0.909 | PAPER |
 | NAS100 S1 | 10 | 0.142 | 0.64 | 0.8 | PAPER |
 | NAS100 S2 | 8 | 0.007 | 0.04 | 0.5 | PAPER |
-| NAS100 S3 | 8 | 0.358 | 0.88 | 0.625 | PAPER |
+| NAS100 S3 | 9 | 0.206 | 0.53 | 0.556 | PAPER |
 | NAS100 S4 | 10 | 0.017 | 0.08 | 0.6 | PAPER |
 | NAS100 S5 | 9 | -0.047 | -0.18 | 0.667 | PAPER |
 | NAS100 S6 | 9 | 0.098 | 0.29 | 0.667 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-11 11:45 UTC
 
 - 11 Dec 11:00 US30 sell S3 @ 49148.77 SL 49276.27 → open
 - 11 Dec 10:30 US30 buy S7 @ 49095.77 SL 48974.34 → open
-- 11 Dec 10:30 NAS100 sell S3 @ 26001.94 SL 26145.47 → open
+- 11 Dec 10:30 NAS100 sell S3 @ 26001.94 SL 26145.47 → closed SL -1.01R. Stopped out after 80 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 127 closed, avg -0.01R, 65% won.
 - 11 Dec 08:30 NAS100 sell S2 @ 25646.74 SL 25788.69 → closed SL -1.01R. Stopped out after 53 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 210 closed, avg +0.08R, 74% won.
 - 11 Dec 08:00 AVAXUSD sell S2 @ 5.542 SL 5.6024 → closed SL -1.05R. Stopped out after 116 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 211 closed, avg +0.07R, 74% won.
 - 11 Dec 08:00 DOGEUSD buy S3 @ 0.04673 SL 0.046229 → closed TP3 +1.07R. TP3 after 167 min (best 1.7R, worst -0.2R). Lesson so far: stretch fade against the trend: 194 closed, avg -0.05R, 66% won.
