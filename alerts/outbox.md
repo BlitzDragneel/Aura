@@ -3203,3 +3203,6 @@ Market now: trend down, volatility low, New York session
 ⚡ Nasdaq 100: SESSION DRIVE right now (New York open drive), price ~26001.69
 Market now: trend down, volatility normal, New York session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-11 14:45:45 UTC
+👀 Bitcoin day: WATCH at 45,915.60. Big move likely, direction unknown. scout: 42% chance of a big move in 4 h (top of its range; direction unknown)
