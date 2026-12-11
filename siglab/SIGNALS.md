@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 09:01 UTC
+Updated 2026-12-11 09:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -92,7 +92,7 @@ Updated 2026-12-11 09:01 UTC
 | XAGUSD S2 | 26 | -0.238 | -1.54 | 0.577 | PAPER |
 | XAGUSD S3 | 26 | 0.058 | 0.41 | 0.731 | PROMISING |
 | XAGUSD S4 | 27 | -0.348 | -2.69 | 0.519 | PAPER |
-| XAGUSD S5 | 15 | -0.089 | -0.47 | 0.667 | PAPER |
+| XAGUSD S5 | 16 | -0.036 | -0.19 | 0.688 | PAPER |
 | XAGUSD S6 | 20 | -0.217 | -1.66 | 0.7 | PAPER |
 | XAGUSD S7 | 15 | -0.129 | -0.66 | 0.667 | PAPER |
 | XAUUSD S1 | 25 | 0.165 | 1.05 | 0.72 | PROMISING |
@@ -126,7 +126,7 @@ Updated 2026-12-11 09:01 UTC
 - 11 Dec 07:30 XRPUSD sell S5 @ 0.7806 SL 0.7878 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 121 closed, avg -0.08R, 60% won.
 - 11 Dec 07:30 SOLUSD sell S5 @ 57.48 SL 58.136 → open
 - 11 Dec 07:30 US30 sell S5 @ 48974.77 SL 49117.48 → closed TP2+BE +0.33R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 124 closed, avg -0.07R, 61% won.
-- 11 Dec 07:30 XAGUSD buy S5 @ 43.21 SL 42.796 → open
+- 11 Dec 07:30 XAGUSD buy S5 @ 43.21 SL 42.796 → closed TP3 +0.76R. TP3 after 104 min (best 1.5R, worst -0.0R). Lesson so far: session drive against the trend: 100 closed, avg -0.03R, 72% won.
 - 11 Dec 07:30 XAUUSD buy S5 @ 3680.9 SL 3662.35 → closed TP3 +0.89R. TP3 after 31 min (best 1.7R, worst -0.1R). Lesson so far: session drive against the trend: 99 closed, avg -0.04R, 72% won.
 - 11 Dec 07:00 SUIUSD sell S6 @ 0.572 SL 0.578286 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 185 closed, avg +0.09R, 76% won.
 - 11 Dec 07:00 LTCUSD buy S6 @ 36.6 SL 36.077 → closed SL -1.04R. Stopped out after 48 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: daily bias with the trend: 182 closed, avg +0.10R, 77% won.
