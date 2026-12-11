@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 10:48 UTC
+Updated 2026-12-11 11:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-11 10:48 UTC
 
 ## Latest signals
 
+- 11 Dec 11:00 US30 sell S3 @ 49148.77 SL 49276.27 → open
 - 11 Dec 10:30 US30 buy S7 @ 49095.77 SL 48974.34 → open
 - 11 Dec 10:30 NAS100 sell S3 @ 26001.94 SL 26145.47 → open
 - 11 Dec 08:30 NAS100 sell S2 @ 25646.74 SL 25788.69 → closed SL -1.01R. Stopped out after 53 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 210 closed, avg +0.08R, 74% won.
@@ -171,4 +172,3 @@ Updated 2026-12-11 10:48 UTC
 - 11 Dec 01:00 DOGEUSD sell S4 @ 0.04741 SL 0.048003 → closed TP2+BE +0.42R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 193 closed, avg -0.09R, 61% won.
 - 11 Dec 01:00 XRPUSD sell S4 @ 0.7846 SL 0.793 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 193 closed, avg -0.09R, 61% won.
 - 11 Dec 01:00 BNBUSD buy S2 @ 444.42 SL 440.21 → closed SL -1.06R. Stopped out after 69 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 140 closed, avg -0.23R, 57% won.
-- 11 Dec 01:00 SOLUSD sell S4 @ 58.63 SL 59.361 → closed TP3 +1.04R. TP3 after 320 min (best 1.8R, worst -0.1R). Lesson so far: fib pullback with the trend: 197 closed, avg -0.08R, 62% won.

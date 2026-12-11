@@ -3177,3 +3177,10 @@ Market now: trend down, volatility normal, London session
 ⚡ Dow 30: BIG MOVE under way right now (moved +251.00 in the last hour, twice its normal hourly range), price ~49095.77
 Market now: trend down, volatility normal, London session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+
+## 2026-12-11 11:00:57 UTC
+🌅 OMEGA morning read
+Bitcoin 46,816.80 | 1h trend down | vol normal | typical day range 3.69% | big 4h move chance 24% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,732.30 | 1h trend flat | vol normal | typical day range 1.83% | big 4h move chance 28% | day WAIT · swing WAIT · hold WAIT
+Silver 44.11 | 1h trend flat | vol normal | typical day range 3.83% | big 4h move chance 40% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
