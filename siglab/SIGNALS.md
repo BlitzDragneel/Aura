@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 10:01 UTC
+Updated 2026-12-11 10:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Updated 2026-12-11 10:01 UTC
 | SOLUSD S2 | 26 | 0.032 | 0.22 | 0.731 | PROMISING |
 | SOLUSD S3 | 20 | -0.051 | -0.27 | 0.65 | PAPER |
 | SOLUSD S4 | 26 | -0.091 | -0.61 | 0.654 | PAPER |
-| SOLUSD S5 | 16 | -0.075 | -0.4 | 0.688 | PAPER |
+| SOLUSD S5 | 17 | -0.038 | -0.21 | 0.706 | PAPER |
 | SOLUSD S6 | 19 | -0.059 | -0.28 | 0.579 | PAPER |
 | SOLUSD S7 | 14 | 0.028 | 0.14 | 0.714 | PAPER |
 | SUIUSD S1 | 26 | 0.056 | 0.37 | 0.731 | PROMISING |
@@ -124,7 +124,7 @@ Updated 2026-12-11 10:01 UTC
 - 11 Dec 07:30 SUIUSD sell S5 @ 0.5705 SL 0.576786 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 121 closed, avg -0.08R, 60% won.
 - 11 Dec 07:30 ADAUSD sell S5 @ 0.1244 SL 0.125643 → closed TP1+BE +0.23R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 121 closed, avg -0.08R, 60% won.
 - 11 Dec 07:30 XRPUSD sell S5 @ 0.7806 SL 0.7878 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 121 closed, avg -0.08R, 60% won.
-- 11 Dec 07:30 SOLUSD sell S5 @ 57.48 SL 58.136 → open
+- 11 Dec 07:30 SOLUSD sell S5 @ 57.48 SL 58.136 → closed TP2+BE +0.55R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 125 closed, avg -0.07R, 62% won.
 - 11 Dec 07:30 US30 sell S5 @ 48974.77 SL 49117.48 → closed TP2+BE +0.33R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 124 closed, avg -0.07R, 61% won.
 - 11 Dec 07:30 XAGUSD buy S5 @ 43.21 SL 42.796 → closed TP3 +0.76R. TP3 after 104 min (best 1.5R, worst -0.0R). Lesson so far: session drive against the trend: 100 closed, avg -0.03R, 72% won.
 - 11 Dec 07:30 XAUUSD buy S5 @ 3680.9 SL 3662.35 → closed TP3 +0.89R. TP3 after 31 min (best 1.7R, worst -0.1R). Lesson so far: session drive against the trend: 99 closed, avg -0.04R, 72% won.
