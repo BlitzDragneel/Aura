@@ -3194,3 +3194,12 @@ Market now: trend down, volatility normal, London session
 ⚡ Dow 30: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~49068.75
 Market now: trend down, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-11 14:00:57 UTC
+⚡ Bitcoin: SESSION DRIVE right now (New York open drive), price ~46567.8
+Market now: trend down, volatility low, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Nasdaq 100: SESSION DRIVE right now (New York open drive), price ~26001.69
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
