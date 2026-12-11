@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-11T02:15:42.079824+00:00",
+ "asof": "2026-12-11T02:30:56.194005+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 47029.9,
-  "bar": "2026-12-11T02:00:00+00:00",
+  "price": 47167.3,
+  "bar": "2026-12-11T02:15:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 47029.9,
-    "ma20": 47155.12,
-    "ma50": 47427.238,
-    "slope_atr": -0.21,
-    "bar": "2026-12-11T02:00:00+00:00"
+    "close": 47167.3,
+    "ma20": 47146.634999999995,
+    "ma50": 47408.148,
+    "slope_atr": -0.2,
+    "bar": "2026-12-11T02:15:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -6.95,
   "funding": {
-   "rate": 4.32050385313e-05,
+   "rate": 5.07958555115e-05,
    "next_time": 1796976000000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.204,
+    "p_big_move": 0.184,
     "flag": false,
     "detail": {
-     "p_up_move": 0.106,
-     "p_down_move": 0.098
+     "p_up_move": 0.093,
+     "p_down_move": 0.091
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 47029.9; volatility regime normal (hourly ATR 1.168% of price, 58.4th percentile).",
+    "Price 47167.3; volatility regime normal (hourly ATR 1.168% of price, 58.4th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 2479,
+ "runs": 2480,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
