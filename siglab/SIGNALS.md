@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 09:45 UTC
+Updated 2026-12-11 10:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Updated 2026-12-11 09:45 UTC
 | ADAUSD S6 | 20 | -0.067 | -0.41 | 0.7 | PAPER |
 | ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
 | AVAXUSD S1 | 26 | 0.127 | 0.78 | 0.731 | PROMISING |
-| AVAXUSD S2 | 25 | 0.087 | 0.57 | 0.76 | PROMISING |
+| AVAXUSD S2 | 26 | 0.043 | 0.28 | 0.731 | PROMISING |
 | AVAXUSD S3 | 25 | 0.175 | 1.2 | 0.8 | PROMISING |
 | AVAXUSD S4 | 26 | -0.036 | -0.23 | 0.654 | PAPER |
 | AVAXUSD S5 | 17 | -0.291 | -1.77 | 0.588 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-11 09:45 UTC
 ## Latest signals
 
 - 11 Dec 08:30 NAS100 sell S2 @ 25646.74 SL 25788.69 → closed SL -1.01R. Stopped out after 53 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 210 closed, avg +0.08R, 74% won.
-- 11 Dec 08:00 AVAXUSD sell S2 @ 5.542 SL 5.6024 → open
+- 11 Dec 08:00 AVAXUSD sell S2 @ 5.542 SL 5.6024 → closed SL -1.05R. Stopped out after 116 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 211 closed, avg +0.07R, 74% won.
 - 11 Dec 08:00 DOGEUSD buy S3 @ 0.04673 SL 0.046229 → open
 - 11 Dec 08:00 XRPUSD buy S3 @ 0.7742 SL 0.766714 → open
 - 11 Dec 08:00 ETHUSD sell S2 @ 1433.15 SL 1449.34 → closed SL -1.06R. Stopped out after 35 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 209 closed, avg +0.08R, 75% won.

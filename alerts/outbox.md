@@ -3169,3 +3169,6 @@ Market now: trend down, volatility low, London session
 ⚡ Nasdaq 100: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~25646.74
 Market now: trend down, volatility normal, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-11 10:01:03 UTC
+👀 Gold day: WATCH at 3,733.20. Big move likely, direction unknown. scout: 36% chance of a big move in 4 h (top of its range; direction unknown)
