@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 08:45 UTC
+Updated 2026-12-11 09:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -76,7 +76,7 @@ Updated 2026-12-11 08:45 UTC
 | SOLUSD S7 | 14 | 0.028 | 0.14 | 0.714 | PAPER |
 | SUIUSD S1 | 26 | 0.056 | 0.37 | 0.731 | PROMISING |
 | SUIUSD S2 | 26 | -0.021 | -0.12 | 0.615 | PAPER |
-| SUIUSD S3 | 24 | 0.071 | 0.43 | 0.708 | PROMISING |
+| SUIUSD S3 | 25 | 0.073 | 0.46 | 0.72 | PROMISING |
 | SUIUSD S4 | 26 | -0.115 | -0.8 | 0.654 | PAPER |
 | SUIUSD S5 | 17 | 0.064 | 0.33 | 0.706 | PROMISING |
 | SUIUSD S6 | 20 | -0.017 | -0.09 | 0.65 | PAPER |
@@ -85,7 +85,7 @@ Updated 2026-12-11 08:45 UTC
 | US30 S2 | 9 | -0.344 | -1.41 | 0.444 | PAPER |
 | US30 S3 | 9 | -0.021 | -0.16 | 0.778 | PAPER |
 | US30 S4 | 10 | -0.196 | -0.8 | 0.6 | PAPER |
-| US30 S5 | 9 | 0.394 | 0.91 | 0.667 | PAPER |
+| US30 S5 | 10 | 0.388 | 1.0 | 0.7 | PAPER |
 | US30 S6 | 8 | 0.297 | 0.55 | 0.625 | PAPER |
 | US30 S7 | 8 | 0.442 | 0.59 | 0.5 | PAPER |
 | XAGUSD S1 | 26 | -0.017 | -0.12 | 0.615 | PAPER |
@@ -117,7 +117,7 @@ Updated 2026-12-11 08:45 UTC
 - 11 Dec 08:00 DOGEUSD buy S3 @ 0.04673 SL 0.046229 → open
 - 11 Dec 08:00 XRPUSD buy S3 @ 0.7742 SL 0.766714 → open
 - 11 Dec 08:00 ETHUSD sell S2 @ 1433.15 SL 1449.34 → closed SL -1.06R. Stopped out after 35 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 209 closed, avg +0.08R, 75% won.
-- 11 Dec 07:45 SUIUSD buy S3 @ 0.5681 SL 0.561814 → open
+- 11 Dec 07:45 SUIUSD buy S3 @ 0.5681 SL 0.561814 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 193 closed, avg -0.05R, 66% won.
 - 11 Dec 07:45 SUIUSD sell S2 @ 0.5681 SL 0.574386 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 207 closed, avg +0.08R, 74% won.
 - 11 Dec 07:45 SOLUSD buy S3 @ 57.01 SL 56.354 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 192 closed, avg -0.05R, 66% won.
 - 11 Dec 07:45 SOLUSD sell S2 @ 57.01 SL 57.666 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 206 closed, avg +0.08R, 74% won.
@@ -125,7 +125,7 @@ Updated 2026-12-11 08:45 UTC
 - 11 Dec 07:30 ADAUSD sell S5 @ 0.1244 SL 0.125643 → closed TP1+BE +0.23R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 121 closed, avg -0.08R, 60% won.
 - 11 Dec 07:30 XRPUSD sell S5 @ 0.7806 SL 0.7878 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 121 closed, avg -0.08R, 60% won.
 - 11 Dec 07:30 SOLUSD sell S5 @ 57.48 SL 58.136 → open
-- 11 Dec 07:30 US30 sell S5 @ 48974.77 SL 49117.48 → open
+- 11 Dec 07:30 US30 sell S5 @ 48974.77 SL 49117.48 → closed TP2+BE +0.33R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 124 closed, avg -0.07R, 61% won.
 - 11 Dec 07:30 XAGUSD buy S5 @ 43.21 SL 42.796 → open
 - 11 Dec 07:30 XAUUSD buy S5 @ 3680.9 SL 3662.35 → closed TP3 +0.89R. TP3 after 31 min (best 1.7R, worst -0.1R). Lesson so far: session drive against the trend: 99 closed, avg -0.04R, 72% won.
 - 11 Dec 07:00 SUIUSD sell S6 @ 0.572 SL 0.578286 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 185 closed, avg +0.09R, 76% won.
