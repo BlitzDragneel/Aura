@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-11T21:15:49.100084+00:00",
+ "asof": "2026-12-11T21:31:03.951574+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 43.79,
-  "bar": "2026-12-11T21:00:00+00:00",
+  "price": 43.86,
+  "bar": "2026-12-11T21:15:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 43.79,
-    "ma20": 43.6385,
-    "ma50": 43.708800000000004,
-    "slope_atr": 1.57,
-    "bar": "2026-12-11T21:00:00+00:00"
+    "close": 43.86,
+    "ma20": 43.665,
+    "ma50": 43.7138,
+    "slope_atr": 1.47,
+    "bar": "2026-12-11T21:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -94,18 +94,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -8.48,
   "spot": {
-   "price": 43.71555,
-   "bid": 43.692,
-   "ask": 43.7391,
-   "spread": 0.0471,
+   "price": 43.78,
+   "bid": 43.7557,
+   "ask": 43.8043,
+   "spread": 0.0486,
    "age_s": 2,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.17
+   "perp_premium_pct": 0.183
   },
   "funding": {
-   "rate": 5.77949750238e-05,
+   "rate": 5.84180243544e-05,
    "next_time": 1797033600000,
    "source": "okx-swap"
   },
@@ -257,9 +257,9 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 43.79; volatility regime normal (hourly ATR 1.011% of price, 64.0th percentile).",
+    "Price 43.86; volatility regime normal (hourly ATR 1.011% of price, 64.0th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
-    "Spot XAGUSD 43.72; the perpetual trades +0.17% from spot."
+    "Spot XAGUSD 43.78; the perpetual trades +0.18% from spot."
    ]
   },
   {
@@ -269,6 +269,6 @@
    ]
   }
  ],
- "runs": 2556,
+ "runs": 2557,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
