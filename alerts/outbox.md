@@ -3206,3 +3206,8 @@ Market now: trend down, volatility normal, New York session
 
 ## 2026-12-11 14:45:45 UTC
 👀 Bitcoin day: WATCH at 45,915.60. Big move likely, direction unknown. scout: 42% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-11 19:30:51 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 7.39) while price moved +0.67% in 4h → BUY near 3,726.00, stop 3,714.10, target 3,749.81, 4h max.
+
+🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 7.81) while price moved +1.72% in 4h → BUY near 43.75, stop 43.49, target 44.26, 4h max.
