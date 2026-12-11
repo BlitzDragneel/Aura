@@ -3164,3 +3164,8 @@ Market now: trend down, volatility normal, London session
 ⚡ Dow 30: SESSION DRIVE right now (London open drive), price ~48974.77
 Market now: trend down, volatility low, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-11 08:31:04 UTC
+⚡ Nasdaq 100: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~25646.74
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
