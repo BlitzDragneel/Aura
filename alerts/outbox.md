@@ -3184,3 +3184,8 @@ Bitcoin 46,816.80 | 1h trend down | vol normal | typical day range 3.69% | big 4
 Gold 3,732.30 | 1h trend flat | vol normal | typical day range 1.83% | big 4h move chance 28% | day WAIT · swing WAIT · hold WAIT
 Silver 44.11 | 1h trend flat | vol normal | typical day range 3.83% | big 4h move chance 40% | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-11 13:01:13 UTC
+⚡ Gold: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~3718.3
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
