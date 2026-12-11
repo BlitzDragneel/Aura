@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-11T04:00:56.131271+00:00",
+ "asof": "2026-12-11T04:15:49.437839+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3650.9,
-  "bar": "2026-12-11T03:45:00+00:00",
+  "price": 3651.5,
+  "bar": "2026-12-11T04:00:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 3650.9,
-    "ma20": 3665.025,
-    "ma50": 3694.87,
-    "slope_atr": -0.78,
-    "bar": "2026-12-11T03:45:00+00:00"
+    "close": 3651.5,
+    "ma20": 3663.165,
+    "ma50": 3692.8619999999996,
+    "slope_atr": -0.79,
+    "bar": "2026-12-11T04:00:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -93,15 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -4.08,
   "spot": {
-   "price": 3645.735,
-   "bid": 3645.418,
-   "ask": 3646.052,
-   "spread": 0.634,
-   "age_s": 0,
+   "price": 3646.6,
+   "bid": 3646.281,
+   "ask": 3646.919,
+   "spread": 0.638,
+   "age_s": 1,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.142
+   "perp_premium_pct": 0.134
   },
   "funding": {
    "rate": 0.0,
@@ -141,7 +141,7 @@
   "day": {
    "state": "WAIT",
    "since": "2026-12-11T04:00:56.131271+00:00",
-   "previous": "WATCH",
+   "previous": "WAIT",
    "reasons": [
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3650.9; volatility regime active (hourly ATR 0.605% of price, 81.1th percentile).",
-    "Spot XAUUSD 3645.74; the perpetual trades +0.14% from spot."
+    "Price 3651.5; volatility regime active (hourly ATR 0.605% of price, 81.1th percentile).",
+    "Spot XAUUSD 3646.60; the perpetual trades +0.13% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2486,
+ "runs": 2487,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
