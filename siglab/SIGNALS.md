@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 16:45 UTC
+Updated 2026-12-11 17:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@ Updated 2026-12-11 16:45 UTC
 | ETHUSD S7 | 16 | 0.391 | 2.22 | 0.875 | PROMISING |
 | LINKUSD S1 | 26 | -0.015 | -0.09 | 0.654 | PAPER |
 | LINKUSD S2 | 26 | 0.244 | 1.76 | 0.846 | PROMISING |
-| LINKUSD S3 | 22 | -0.323 | -1.78 | 0.455 | PAPER |
+| LINKUSD S3 | 23 | -0.262 | -1.42 | 0.478 | PAPER |
 | LINKUSD S4 | 26 | -0.103 | -0.65 | 0.615 | PAPER |
 | LINKUSD S5 | 17 | -0.02 | -0.1 | 0.647 | PAPER |
 | LINKUSD S6 | 20 | -0.081 | -0.51 | 0.7 | PAPER |
@@ -59,7 +59,7 @@ Updated 2026-12-11 16:45 UTC
 | LTCUSD S4 | 27 | 0.035 | 0.21 | 0.667 | PROMISING |
 | LTCUSD S5 | 19 | -0.238 | -1.37 | 0.579 | PAPER |
 | LTCUSD S6 | 20 | 0.003 | 0.01 | 0.65 | PROMISING |
-| LTCUSD S7 | 11 | 0.572 | 2.69 | 0.909 | PAPER |
+| LTCUSD S7 | 12 | 0.59 | 3.03 | 0.917 | PAPER |
 | NAS100 S1 | 10 | 0.142 | 0.64 | 0.8 | PAPER |
 | NAS100 S2 | 8 | 0.007 | 0.04 | 0.5 | PAPER |
 | NAS100 S3 | 9 | 0.206 | 0.53 | 0.556 | PAPER |
@@ -112,9 +112,9 @@ Updated 2026-12-11 16:45 UTC
 
 ## Latest signals
 
-- 11 Dec 16:00 LTCUSD buy S7 @ 38.24 SL 37.556 → open
+- 11 Dec 16:00 LTCUSD buy S7 @ 38.24 SL 37.556 → closed TP3 +0.79R. TP3 after 60 min (best 1.3R, worst -1.0R). Lesson so far: big move with the trend: 122 closed, avg +0.28R, 80% won.
 - 11 Dec 16:00 LTCUSD sell S3 @ 38.24 SL 38.924 → closed TP3 +0.59R. TP3 after 29 min (best 1.0R, worst -0.1R). Lesson so far: stretch fade against the trend: 200 closed, avg -0.03R, 68% won.
-- 11 Dec 14:45 LINKUSD buy S3 @ 6.945 SL 6.8691 → open
+- 11 Dec 14:45 LINKUSD buy S3 @ 6.945 SL 6.8691 → closed TP3 +1.09R. TP3 after 132 min (best 2.0R, worst -0.6R). Lesson so far: stretch fade against the trend: 202 closed, avg -0.02R, 68% won.
 - 11 Dec 14:45 AVAXUSD buy S3 @ 5.549 SL 5.4966 → closed TP3 +1.16R. TP3 after 68 min (best 2.2R, worst -0.6R). Lesson so far: stretch fade against the trend: 198 closed, avg -0.04R, 67% won.
 - 11 Dec 14:45 ADAUSD buy S3 @ 0.1233 SL 0.122043 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 196 closed, avg -0.04R, 67% won.
 - 11 Dec 14:45 BNBUSD buy S3 @ 435.23 SL 431.31 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 196 closed, avg -0.04R, 67% won.
