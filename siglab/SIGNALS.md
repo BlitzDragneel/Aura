@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 06:00 UTC
+Updated 2026-12-11 06:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -33,7 +33,7 @@ Updated 2026-12-11 06:00 UTC
 | BTCUSD S6 | 19 | 0.426 | 2.8 | 0.895 | PROMISING |
 | BTCUSD S7 | 14 | 0.035 | 0.15 | 0.643 | PAPER |
 | DOGEUSD S1 | 26 | 0.389 | 3.53 | 0.923 | PROMISING |
-| DOGEUSD S2 | 25 | -0.026 | -0.16 | 0.68 | PAPER |
+| DOGEUSD S2 | 26 | -0.065 | -0.42 | 0.654 | PAPER |
 | DOGEUSD S3 | 25 | 0.192 | 1.17 | 0.76 | PROMISING |
 | DOGEUSD S4 | 26 | -0.083 | -0.51 | 0.615 | PAPER |
 | DOGEUSD S5 | 15 | -0.123 | -0.56 | 0.6 | PAPER |
@@ -118,7 +118,7 @@ Updated 2026-12-11 06:00 UTC
 - 11 Dec 05:00 LTCUSD buy S4 @ 36.48 SL 35.955 → open
 - 11 Dec 04:15 LTCUSD buy S2 @ 36.97 SL 36.469 → closed SL -1.04R. Stopped out after 33 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout with the trend: 204 closed, avg +0.09R, 74% won.
 - 11 Dec 04:15 ADAUSD buy S2 @ 0.1256 SL 0.124293 → open
-- 11 Dec 04:15 DOGEUSD buy S2 @ 0.0476 SL 0.047056 → open
+- 11 Dec 04:15 DOGEUSD buy S2 @ 0.0476 SL 0.047056 → closed SL -1.05R. Stopped out after 113 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 141 closed, avg -0.24R, 57% won.
 - 11 Dec 03:45 US30 sell S4 @ 49057.75 SL 49290.54 → open
 - 11 Dec 03:45 NAS100 sell S1 @ 25834.49 SL 26064.35 → open
 - 11 Dec 03:15 LINKUSD sell S2 @ 7.139 SL 7.2281 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 202 closed, avg +0.09R, 75% won.
