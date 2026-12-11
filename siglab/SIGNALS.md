@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 08:00 UTC
+Updated 2026-12-11 08:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -68,7 +68,7 @@ Updated 2026-12-11 08:00 UTC
 | NAS100 S6 | 8 | 0.066 | 0.18 | 0.625 | PAPER |
 | NAS100 S7 | 6 | -0.092 | -0.17 | 0.333 | PAPER |
 | SOLUSD S1 | 26 | 0.052 | 0.33 | 0.692 | PROMISING |
-| SOLUSD S2 | 25 | 0.027 | 0.18 | 0.72 | PROMISING |
+| SOLUSD S2 | 26 | 0.032 | 0.22 | 0.731 | PROMISING |
 | SOLUSD S3 | 19 | -0.059 | -0.3 | 0.632 | PAPER |
 | SOLUSD S4 | 26 | -0.091 | -0.61 | 0.654 | PAPER |
 | SOLUSD S5 | 16 | -0.075 | -0.4 | 0.688 | PAPER |
@@ -99,7 +99,7 @@ Updated 2026-12-11 08:00 UTC
 | XAUUSD S2 | 26 | -0.198 | -1.4 | 0.577 | PAPER |
 | XAUUSD S3 | 25 | -0.064 | -0.5 | 0.72 | PAPER |
 | XAUUSD S4 | 26 | 0.108 | 0.71 | 0.692 | PROMISING |
-| XAUUSD S5 | 18 | -0.034 | -0.21 | 0.722 | PAPER |
+| XAUUSD S5 | 19 | 0.015 | 0.09 | 0.737 | PROMISING |
 | XAUUSD S6 | 20 | -0.085 | -0.5 | 0.65 | PAPER |
 | XAUUSD S7 | 15 | -0.003 | -0.02 | 0.733 | PAPER |
 | XRPUSD S1 | 25 | 0.231 | 1.53 | 0.8 | PROMISING |
@@ -119,14 +119,14 @@ Updated 2026-12-11 08:00 UTC
 - 11 Dec 07:45 SUIUSD buy S3 @ 0.5681 SL 0.561814 → open
 - 11 Dec 07:45 SUIUSD sell S2 @ 0.5681 SL 0.574386 → open
 - 11 Dec 07:45 SOLUSD buy S3 @ 57.01 SL 56.354 → open
-- 11 Dec 07:45 SOLUSD sell S2 @ 57.01 SL 57.666 → open
+- 11 Dec 07:45 SOLUSD sell S2 @ 57.01 SL 57.666 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 206 closed, avg +0.08R, 74% won.
 - 11 Dec 07:30 SUIUSD sell S5 @ 0.5705 SL 0.576786 → open
 - 11 Dec 07:30 ADAUSD sell S5 @ 0.1244 SL 0.125643 → open
 - 11 Dec 07:30 XRPUSD sell S5 @ 0.7806 SL 0.7878 → open
 - 11 Dec 07:30 SOLUSD sell S5 @ 57.48 SL 58.136 → open
 - 11 Dec 07:30 US30 sell S5 @ 48974.77 SL 49117.48 → open
 - 11 Dec 07:30 XAGUSD buy S5 @ 43.21 SL 42.796 → open
-- 11 Dec 07:30 XAUUSD buy S5 @ 3680.9 SL 3662.35 → open
+- 11 Dec 07:30 XAUUSD buy S5 @ 3680.9 SL 3662.35 → closed TP3 +0.89R. TP3 after 31 min (best 1.7R, worst -0.1R). Lesson so far: session drive against the trend: 99 closed, avg -0.04R, 72% won.
 - 11 Dec 07:00 SUIUSD sell S6 @ 0.572 SL 0.578286 → open
 - 11 Dec 07:00 LTCUSD buy S6 @ 36.6 SL 36.077 → closed SL -1.04R. Stopped out after 48 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: daily bias with the trend: 182 closed, avg +0.10R, 77% won.
 - 11 Dec 07:00 LINKUSD sell S6 @ 7.018 SL 7.0949 → open
