@@ -3172,3 +3172,8 @@ Market now: trend down, volatility normal, London session
 
 ## 2026-12-11 10:01:03 UTC
 👀 Gold day: WATCH at 3,733.20. Big move likely, direction unknown. scout: 36% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-11 10:31:07 UTC
+⚡ Dow 30: BIG MOVE under way right now (moved +251.00 in the last hour, twice its normal hourly range), price ~49095.77
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
