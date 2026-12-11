@@ -80585,14 +80585,22 @@
     451.87
    ],
    "R": 4.214,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-11",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 444.42,
+   "outcome": "SL",
+   "R_ladder": -1.063,
+   "R_tp1": -1.063,
+   "pips": -100.7,
+   "closed_ms": 1796954940000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 69 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 140 closed, avg -0.23R, 57% won."
   },
   {
    "id": "XRPUSD-S4-1796950800000",
@@ -80843,6 +80851,163 @@
    ],
    "day": "2026-12-11",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "US30-S2-1796955300000",
+   "symbol": "US30",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796955300000,
+   "ref_price": 48977.75,
+   "stop": 49216.32,
+   "targets": [
+    48901.41,
+    48816.0,
+    48649.48
+   ],
+   "R": 238.571,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-11",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "BNBUSD-S1-1796955300000",
+   "symbol": "BNBUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796955300000,
+   "ref_price": 441.53,
+   "stop": 445.83,
+   "targets": [
+    439.0,
+    436.73,
+    434.03
+   ],
+   "R": 4.301,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-11",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "ADAUSD-S1-1796955300000",
+   "symbol": "ADAUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796955300000,
+   "ref_price": 0.1246,
+   "stop": 0.125979,
+   "targets": [
+    0.1238,
+    0.1229,
+    0.122101
+   ],
+   "R": 0.0013786,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-11",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "AVAXUSD-S1-1796955300000",
+   "symbol": "AVAXUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796955300000,
+   "ref_price": 5.614,
+   "stop": 5.687,
+   "targets": [
+    5.585,
+    5.556,
+    5.503
+   ],
+   "R": 0.073,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-11",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "LINKUSD-S1-1796955300000",
+   "symbol": "LINKUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1796955300000,
+   "ref_price": 7.219,
+   "stop": 7.3083,
+   "targets": [
+    7.172,
+    7.1264,
+    7.0602
+   ],
+   "R": 0.08929,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-11",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -80970,11 +81135,11 @@
     "grade": "PROMISING"
    },
    "BNBUSD S2": {
-    "n": 25,
-    "avg_R": 0.114,
-    "t": 0.81,
-    "win": 0.8,
-    "total_R": 2.85,
+    "n": 26,
+    "avg_R": 0.069,
+    "t": 0.48,
+    "win": 0.769,
+    "total_R": 1.79,
     "grade": "PROMISING"
    },
    "BNBUSD S3": {
@@ -81699,11 +81864,11 @@
     "total_R": 33.17
    },
    "S2": {
-    "n": 341,
-    "avg_R": -0.041,
-    "t": -1.0,
-    "win": 0.674,
-    "total_R": -13.87
+    "n": 342,
+    "avg_R": -0.044,
+    "t": -1.07,
+    "win": 0.673,
+    "total_R": -14.93
    },
    "S3": {
     "n": 318,
@@ -81742,13 +81907,13 @@
    }
   },
   "all": {
-   "n": 2037,
+   "n": 2038,
    "avg_R": -0.007,
-   "t": -0.37,
+   "t": -0.4,
    "win": 0.675,
-   "total_R": -13.51
+   "total_R": -14.57
   },
-  "open": 19
+  "open": 23
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -81829,11 +81994,11 @@
    "total_R": 33.17
   },
   "S2 | Asia": {
-   "n": 235,
-   "avg_R": -0.027,
-   "t": -0.56,
-   "win": 0.694,
-   "total_R": -6.34
+   "n": 236,
+   "avg_R": -0.031,
+   "t": -0.65,
+   "win": 0.691,
+   "total_R": -7.4
   },
   "S2 | London": {
    "n": 70,
@@ -81850,11 +82015,11 @@
    "total_R": -5.36
   },
   "S2 | against trend": {
-   "n": 140,
-   "avg_R": -0.231,
-   "t": -3.83,
-   "win": 0.571,
-   "total_R": -32.39
+   "n": 141,
+   "avg_R": -0.237,
+   "t": -3.94,
+   "win": 0.567,
+   "total_R": -33.46
   },
   "S2 | compressed": {
    "n": 161,
@@ -81878,11 +82043,11 @@
    "total_R": 4.45
   },
   "S2 | normal": {
-   "n": 161,
-   "avg_R": -0.028,
-   "t": -0.47,
-   "win": 0.689,
-   "total_R": -4.48
+   "n": 162,
+   "avg_R": -0.034,
+   "t": -0.58,
+   "win": 0.685,
+   "total_R": -5.54
   },
   "S2 | vol high": {
    "n": 53,
@@ -81899,11 +82064,11 @@
    "total_R": -3.4
   },
   "S2 | vol normal": {
-   "n": 206,
-   "avg_R": -0.022,
-   "t": -0.41,
-   "win": 0.67,
-   "total_R": -4.53
+   "n": 207,
+   "avg_R": -0.027,
+   "t": -0.51,
+   "win": 0.667,
+   "total_R": -5.59
   },
   "S2 | with trend": {
    "n": 201,
@@ -82311,12 +82476,12 @@
   },
   "S2 against": {
    "state": "muted",
-   "n": 73,
-   "avg_R": -0.268,
-   "t": -3.27,
-   "win": 0.493,
-   "total_R": -19.56,
-   "signals": 140
+   "n": 74,
+   "avg_R": -0.279,
+   "t": -3.42,
+   "win": 0.486,
+   "total_R": -20.62,
+   "signals": 141
   }
  },
  "adapt_log": [
