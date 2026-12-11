@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 09:30 UTC
+Updated 2026-12-11 09:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -61,11 +61,11 @@ Updated 2026-12-11 09:30 UTC
 | LTCUSD S6 | 20 | 0.003 | 0.01 | 0.65 | PROMISING |
 | LTCUSD S7 | 11 | 0.572 | 2.69 | 0.909 | PAPER |
 | NAS100 S1 | 10 | 0.142 | 0.64 | 0.8 | PAPER |
-| NAS100 S2 | 7 | 0.152 | 1.89 | 0.571 | PAPER |
+| NAS100 S2 | 8 | 0.007 | 0.04 | 0.5 | PAPER |
 | NAS100 S3 | 8 | 0.358 | 0.88 | 0.625 | PAPER |
 | NAS100 S4 | 9 | -0.061 | -0.28 | 0.556 | PAPER |
 | NAS100 S5 | 9 | -0.047 | -0.18 | 0.667 | PAPER |
-| NAS100 S6 | 8 | 0.066 | 0.18 | 0.625 | PAPER |
+| NAS100 S6 | 9 | 0.098 | 0.29 | 0.667 | PAPER |
 | NAS100 S7 | 6 | -0.092 | -0.17 | 0.333 | PAPER |
 | SOLUSD S1 | 26 | 0.052 | 0.33 | 0.692 | PROMISING |
 | SOLUSD S2 | 26 | 0.032 | 0.22 | 0.731 | PROMISING |
@@ -112,7 +112,7 @@ Updated 2026-12-11 09:30 UTC
 
 ## Latest signals
 
-- 11 Dec 08:30 NAS100 sell S2 @ 25646.74 SL 25788.69 → open
+- 11 Dec 08:30 NAS100 sell S2 @ 25646.74 SL 25788.69 → closed SL -1.01R. Stopped out after 53 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 210 closed, avg +0.08R, 74% won.
 - 11 Dec 08:00 AVAXUSD sell S2 @ 5.542 SL 5.6024 → open
 - 11 Dec 08:00 DOGEUSD buy S3 @ 0.04673 SL 0.046229 → open
 - 11 Dec 08:00 XRPUSD buy S3 @ 0.7742 SL 0.766714 → open
@@ -139,7 +139,7 @@ Updated 2026-12-11 09:30 UTC
 - 11 Dec 07:00 SOLUSD sell S6 @ 57.63 SL 58.286 → open
 - 11 Dec 07:00 ETHUSD buy S6 @ 1448.11 SL 1432.94 → closed SL -1.07R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: daily bias against the trend: 82 closed, avg -0.00R, 60% won.
 - 11 Dec 07:00 US30 sell S6 @ 49008.77 SL 49151.13 → open
-- 11 Dec 07:00 NAS100 sell S6 @ 25809.19 SL 25956.69 → open
+- 11 Dec 07:00 NAS100 sell S6 @ 25809.19 SL 25956.69 → closed TP2+BE +0.35R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 192 closed, avg +0.10R, 77% won.
 - 11 Dec 07:00 BTCUSD sell S6 @ 46824.3 SL 47273.89 → closed TP2+BE +0.57R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 185 closed, avg +0.09R, 76% won.
 - 11 Dec 07:00 XAGUSD sell S6 @ 43.04 SL 43.454 → closed SL -1.07R. Stopped out after 47 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 182 closed, avg +0.10R, 77% won.
 - 11 Dec 07:00 XAUUSD sell S6 @ 3668.7 SL 3687.25 → closed SL -1.01R. Stopped out after 38 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 181 closed, avg +0.11R, 77% won.
