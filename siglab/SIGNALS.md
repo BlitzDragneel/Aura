@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 05:15 UTC
+Updated 2026-12-11 05:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-11 05:15 UTC
 
 ## Latest signals
 
+- 11 Dec 05:30 XRPUSD sell S1 @ 0.7817 SL 0.789164 → open
+- 11 Dec 05:30 NAS100 buy S4 @ 25793.94 SL 25576.44 → open
 - 11 Dec 05:00 LTCUSD buy S4 @ 36.48 SL 35.955 → open
 - 11 Dec 04:15 LTCUSD buy S2 @ 36.97 SL 36.469 → closed SL -1.04R. Stopped out after 33 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout with the trend: 204 closed, avg +0.09R, 74% won.
 - 11 Dec 04:15 ADAUSD buy S2 @ 0.1256 SL 0.124293 → open
@@ -170,5 +172,3 @@ Updated 2026-12-11 05:15 UTC
 - 10 Dec 07:30 SOLUSD sell S5 @ 60.65 SL 61.506 → closed TP2+BE +0.43R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 91 closed, avg -0.06R, 70% won.
 - 10 Dec 07:30 BTCUSD sell S5 @ 48545.6 SL 49254.49 → closed TP2+BE +0.42R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 89 closed, avg -0.07R, 70% won.
 - 10 Dec 07:30 XAGUSD sell S5 @ 45.44 SL 46.169 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 88 closed, avg -0.07R, 69% won.
-- 10 Dec 07:00 SUIUSD buy S6 @ 0.6046 SL 0.596279 → closed SL -1.04R. Stopped out after 106 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 176 closed, avg +0.11R, 78% won.
-- 10 Dec 07:00 LTCUSD buy S6 @ 36.29 SL 35.824 → closed SL -1.05R. Stopped out after 100 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 173 closed, avg +0.13R, 79% won.

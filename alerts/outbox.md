@@ -3136,3 +3136,8 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Dow 30: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~49057.75
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2026-12-11 05:30:59 UTC
+⚡ Nasdaq 100: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~25793.94
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.15R). Logged and scored anyway.
