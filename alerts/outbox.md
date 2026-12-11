@@ -3146,3 +3146,8 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Silver: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~42.66
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
+
+## 2026-12-11 07:00:59 UTC
+⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~46824.3
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
