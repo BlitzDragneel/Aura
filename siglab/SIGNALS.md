@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 12:01 UTC
+Updated 2026-12-11 12:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -83,11 +83,11 @@ Updated 2026-12-11 12:01 UTC
 | SUIUSD S7 | 13 | 0.219 | 0.96 | 0.769 | PAPER |
 | US30 S1 | 8 | -0.184 | -0.52 | 0.5 | PAPER |
 | US30 S2 | 10 | -0.246 | -1.03 | 0.5 | PAPER |
-| US30 S3 | 9 | -0.021 | -0.16 | 0.778 | PAPER |
+| US30 S3 | 10 | -0.12 | -0.78 | 0.7 | PAPER |
 | US30 S4 | 11 | -0.146 | -0.64 | 0.636 | PAPER |
 | US30 S5 | 10 | 0.388 | 1.0 | 0.7 | PAPER |
 | US30 S6 | 9 | 0.308 | 0.65 | 0.667 | PAPER |
-| US30 S7 | 8 | 0.442 | 0.59 | 0.5 | PAPER |
+| US30 S7 | 9 | 0.494 | 0.74 | 0.556 | PAPER |
 | XAGUSD S1 | 26 | -0.017 | -0.12 | 0.615 | PAPER |
 | XAGUSD S2 | 26 | -0.238 | -1.54 | 0.577 | PAPER |
 | XAGUSD S3 | 26 | 0.058 | 0.41 | 0.731 | PROMISING |
@@ -112,8 +112,8 @@ Updated 2026-12-11 12:01 UTC
 
 ## Latest signals
 
-- 11 Dec 11:00 US30 sell S3 @ 49148.77 SL 49276.27 → open
-- 11 Dec 10:30 US30 buy S7 @ 49095.77 SL 48974.34 → open
+- 11 Dec 11:00 US30 sell S3 @ 49148.77 SL 49276.27 → closed SL -1.01R. Stopped out after 55 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 128 closed, avg -0.01R, 64% won.
+- 11 Dec 10:30 US30 buy S7 @ 49095.77 SL 48974.34 → closed TP3 +0.91R. TP3 after 82 min (best 1.3R, worst -0.1R). Lesson so far: big move against the trend: 76 closed, avg -0.14R, 59% won.
 - 11 Dec 10:30 NAS100 sell S3 @ 26001.94 SL 26145.47 → closed SL -1.01R. Stopped out after 80 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 127 closed, avg -0.01R, 65% won.
 - 11 Dec 08:30 NAS100 sell S2 @ 25646.74 SL 25788.69 → closed SL -1.01R. Stopped out after 53 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 210 closed, avg +0.08R, 74% won.
 - 11 Dec 08:00 AVAXUSD sell S2 @ 5.542 SL 5.6024 → closed SL -1.05R. Stopped out after 116 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 211 closed, avg +0.07R, 74% won.

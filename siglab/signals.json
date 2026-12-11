@@ -82935,7 +82935,7 @@
     49248.77
    ],
    "R": 121.429,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -82944,7 +82944,15 @@
    "day": "2026-12-11",
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 49090.75,
+   "outcome": "TP3",
+   "R_ladder": 0.906,
+   "R_tp1": 0.543,
+   "pips": 105.4,
+   "closed_ms": 1796989920000,
+   "source": "yahoo-YM=F-1m minus basis 47.2",
+   "review": "TP3 after 82 min (best 1.3R, worst -0.1R). Lesson so far: big move against the trend: 76 closed, avg -0.14R, 59% won."
   },
   {
    "id": "US30-S3-1796986800000",
@@ -82968,14 +82976,22 @@
     48866.99
    ],
    "R": 127.5,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-11",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 49136.75,
+   "outcome": "SL",
+   "R_ladder": -1.014,
+   "R_tp1": -1.014,
+   "pips": -141.5,
+   "closed_ms": 1796990100000,
+   "source": "yahoo-YM=F-1m minus basis 47.2",
+   "review": "Stopped out after 55 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 128 closed, avg -0.01R, 64% won."
   }
  ],
  "sent_day": {},
@@ -83615,11 +83631,11 @@
     "grade": "PAPER"
    },
    "US30 S3": {
-    "n": 9,
-    "avg_R": -0.021,
-    "t": -0.16,
-    "win": 0.778,
-    "total_R": -0.19,
+    "n": 10,
+    "avg_R": -0.12,
+    "t": -0.78,
+    "win": 0.7,
+    "total_R": -1.2,
     "grade": "PAPER"
    },
    "US30 S4": {
@@ -83647,11 +83663,11 @@
     "grade": "PAPER"
    },
    "US30 S7": {
-    "n": 8,
-    "avg_R": 0.442,
-    "t": 0.59,
-    "win": 0.5,
-    "total_R": 3.54,
+    "n": 9,
+    "avg_R": 0.494,
+    "t": 0.74,
+    "win": 0.556,
+    "total_R": 4.44,
     "grade": "PAPER"
    },
    "XAGUSD S1": {
@@ -83839,11 +83855,11 @@
     "total_R": -20.55
    },
    "S3": {
-    "n": 323,
-    "avg_R": -0.032,
-    "t": -0.71,
-    "win": 0.656,
-    "total_R": -10.2
+    "n": 324,
+    "avg_R": -0.035,
+    "t": -0.77,
+    "win": 0.654,
+    "total_R": -11.21
    },
    "S4": {
     "n": 365,
@@ -83867,21 +83883,21 @@
     "total_R": 19.04
    },
    "S7": {
-    "n": 198,
-    "avg_R": 0.114,
-    "t": 1.84,
-    "win": 0.722,
-    "total_R": 22.64
+    "n": 199,
+    "avg_R": 0.118,
+    "t": 1.91,
+    "win": 0.724,
+    "total_R": 23.55
    }
   },
   "all": {
-   "n": 2103,
+   "n": 2105,
    "avg_R": -0.004,
    "t": -0.22,
-   "win": 0.679,
-   "total_R": -8.02
+   "win": 0.678,
+   "total_R": -8.12
   },
-  "open": 4
+  "open": 2
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -84053,11 +84069,11 @@
    "total_R": -27.46
   },
   "S3 | London": {
-   "n": 54,
-   "avg_R": -0.236,
-   "t": -2.36,
-   "win": 0.556,
-   "total_R": -12.76
+   "n": 55,
+   "avg_R": -0.25,
+   "t": -2.52,
+   "win": 0.545,
+   "total_R": -13.78
   },
   "S3 | New York": {
    "n": 77,
@@ -84074,11 +84090,11 @@
    "total_R": -8.61
   },
   "S3 | compressed": {
-   "n": 79,
-   "avg_R": -0.261,
-   "t": -3.19,
-   "win": 0.544,
-   "total_R": -20.62
+   "n": 80,
+   "avg_R": -0.27,
+   "t": -3.33,
+   "win": 0.537,
+   "total_R": -21.63
   },
   "S3 | expanding": {
    "n": 70,
@@ -84116,18 +84132,18 @@
    "total_R": -7.33
   },
   "S3 | vol normal": {
-   "n": 193,
-   "avg_R": 0.01,
-   "t": 0.16,
-   "win": 0.648,
-   "total_R": 1.94
+   "n": 194,
+   "avg_R": 0.005,
+   "t": 0.08,
+   "win": 0.644,
+   "total_R": 0.92
   },
   "S3 | with trend": {
-   "n": 128,
-   "avg_R": -0.012,
-   "t": -0.16,
-   "win": 0.641,
-   "total_R": -1.59
+   "n": 129,
+   "avg_R": -0.02,
+   "t": -0.27,
+   "win": 0.636,
+   "total_R": -2.61
   },
   "S4 | Asia": {
    "n": 289,
@@ -84354,11 +84370,11 @@
    "total_R": 18.49
   },
   "S7 | London": {
-   "n": 30,
-   "avg_R": 0.033,
-   "t": 0.2,
-   "win": 0.667,
-   "total_R": 0.98
+   "n": 31,
+   "avg_R": 0.061,
+   "t": 0.38,
+   "win": 0.677,
+   "total_R": 1.89
   },
   "S7 | New York": {
    "n": 95,
@@ -84368,18 +84384,18 @@
    "total_R": -1.58
   },
   "S7 | against trend": {
-   "n": 76,
-   "avg_R": -0.143,
-   "t": -1.5,
-   "win": 0.592,
-   "total_R": -10.86
+   "n": 77,
+   "avg_R": -0.129,
+   "t": -1.36,
+   "win": 0.597,
+   "total_R": -9.96
   },
   "S7 | compressed": {
-   "n": 4,
-   "avg_R": -1.088,
-   "t": -125.13,
-   "win": 0.0,
-   "total_R": -4.35
+   "n": 5,
+   "avg_R": -0.689,
+   "t": -1.73,
+   "win": 0.2,
+   "total_R": -3.44
   },
   "S7 | expanding": {
    "n": 81,
@@ -84417,11 +84433,11 @@
    "total_R": -0.84
   },
   "S7 | vol normal": {
-   "n": 104,
-   "avg_R": 0.044,
-   "t": 0.56,
-   "win": 0.692,
-   "total_R": 4.6
+   "n": 105,
+   "avg_R": 0.052,
+   "t": 0.67,
+   "win": 0.695,
+   "total_R": 5.5
   },
   "S7 | with trend": {
    "n": 122,
