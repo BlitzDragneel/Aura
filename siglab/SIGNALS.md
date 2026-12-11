@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-11 13:15 UTC
+Updated 2026-12-11 13:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -104,7 +104,7 @@ Updated 2026-12-11 13:15 UTC
 | XAUUSD S7 | 15 | -0.003 | -0.02 | 0.733 | PAPER |
 | XRPUSD S1 | 26 | 0.241 | 1.66 | 0.808 | PROMISING |
 | XRPUSD S2 | 26 | -0.013 | -0.08 | 0.692 | PAPER |
-| XRPUSD S3 | 22 | -0.157 | -0.94 | 0.636 | PAPER |
+| XRPUSD S3 | 23 | -0.13 | -0.81 | 0.652 | PAPER |
 | XRPUSD S4 | 26 | -0.164 | -1.09 | 0.615 | PAPER |
 | XRPUSD S5 | 18 | 0.033 | 0.16 | 0.667 | PROMISING |
 | XRPUSD S6 | 20 | 0.102 | 0.52 | 0.7 | PROMISING |
@@ -120,7 +120,7 @@ Updated 2026-12-11 13:15 UTC
 - 11 Dec 08:30 NAS100 sell S2 @ 25646.74 SL 25788.69 → closed SL -1.01R. Stopped out after 53 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 210 closed, avg +0.08R, 74% won.
 - 11 Dec 08:00 AVAXUSD sell S2 @ 5.542 SL 5.6024 → closed SL -1.05R. Stopped out after 116 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 211 closed, avg +0.07R, 74% won.
 - 11 Dec 08:00 DOGEUSD buy S3 @ 0.04673 SL 0.046229 → closed TP3 +1.07R. TP3 after 167 min (best 1.7R, worst -0.2R). Lesson so far: stretch fade against the trend: 194 closed, avg -0.05R, 66% won.
-- 11 Dec 08:00 XRPUSD buy S3 @ 0.7742 SL 0.766714 → open
+- 11 Dec 08:00 XRPUSD buy S3 @ 0.7742 SL 0.766714 → closed TP2+BE +0.47R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 195 closed, avg -0.04R, 67% won.
 - 11 Dec 08:00 ETHUSD sell S2 @ 1433.15 SL 1449.34 → closed SL -1.06R. Stopped out after 35 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 209 closed, avg +0.08R, 75% won.
 - 11 Dec 07:45 SUIUSD buy S3 @ 0.5681 SL 0.561814 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 193 closed, avg -0.05R, 66% won.
 - 11 Dec 07:45 SUIUSD sell S2 @ 0.5681 SL 0.574386 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 207 closed, avg +0.08R, 74% won.
