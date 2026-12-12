@@ -3257,3 +3257,6 @@ Market now: trend down, volatility low, Asia session
 ⚡ Bitcoin: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~47467.6
 Market now: trend down, volatility low, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
+
+## 2026-12-12 09:00:57 UTC
+👀 Silver day: WATCH at 43.80. Big move likely, direction unknown. hourly volatility is unusually compressed (4th percentile): squeezes often end in a burst (untested here)
