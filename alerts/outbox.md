@@ -3279,3 +3279,6 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Gold: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~3732.3
 Market now: trend up, volatility low, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+## 2026-12-12 16:01:03 UTC
+👀 Bitcoin day: WATCH at 48,077.20. Big move likely, direction unknown. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)
