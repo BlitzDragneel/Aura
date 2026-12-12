@@ -3315,3 +3315,8 @@ Market now: trend down, volatility low, late session
 ⚡ Bitcoin: BIG MOVE under way right now (moved -581.60 in the last hour, twice its normal hourly range), price ~47524.3
 Market now: trend up, volatility normal, late session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+
+## 2026-12-12 23:46:04 UTC
+⚡ Gold: BIG MOVE under way right now (moved -3.00 in the last hour, twice its normal hourly range), price ~3731.7
+Market now: trend up, volatility low, late session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.21R). Logged and scored anyway.
