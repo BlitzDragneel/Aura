@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 04:00 UTC
+Updated 2026-12-12 04:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-12 04:00 UTC
 
 ## Latest signals
 
+- 12 Dec 04:15 SUIUSD buy S2 @ 0.5839 SL 0.577421 → open
+- 12 Dec 04:15 AVAXUSD buy S2 @ 5.81 SL 5.7494 → open
+- 12 Dec 04:15 XAUUSD buy S2 @ 3731.9 SL 3719.89 → open
 - 12 Dec 04:00 AVAXUSD sell S3 @ 5.79 SL 5.8506 → open
 - 12 Dec 03:45 LTCUSD sell S2 @ 37.89 SL 38.784 → open
 - 12 Dec 03:30 LINKUSD sell S1 @ 7.205 SL 7.2842 → open
@@ -169,6 +172,3 @@ Updated 2026-12-12 04:00 UTC
 - 11 Dec 07:30 XAGUSD buy S5 @ 43.21 SL 42.796 → closed TP3 +0.76R. TP3 after 104 min (best 1.5R, worst -0.0R). Lesson so far: session drive against the trend: 100 closed, avg -0.03R, 72% won.
 - 11 Dec 07:30 XAUUSD buy S5 @ 3680.9 SL 3662.35 → closed TP3 +0.89R. TP3 after 31 min (best 1.7R, worst -0.1R). Lesson so far: session drive against the trend: 99 closed, avg -0.04R, 72% won.
 - 11 Dec 07:00 SUIUSD sell S6 @ 0.572 SL 0.578286 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 185 closed, avg +0.09R, 76% won.
-- 11 Dec 07:00 LTCUSD buy S6 @ 36.6 SL 36.077 → closed SL -1.04R. Stopped out after 48 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: daily bias with the trend: 182 closed, avg +0.10R, 77% won.
-- 11 Dec 07:00 LINKUSD sell S6 @ 7.018 SL 7.0949 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 184 closed, avg +0.09R, 76% won.
-- 11 Dec 07:00 AVAXUSD sell S6 @ 5.584 SL 5.6431 → closed TP2+BE +0.44R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 185 closed, avg +0.09R, 76% won.
