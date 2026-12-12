@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 10:01 UTC
+Updated 2026-12-12 10:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Updated 2026-12-12 10:01 UTC
 | ETHUSD S6 | 20 | 0.117 | 0.57 | 0.7 | PROMISING |
 | ETHUSD S7 | 16 | 0.391 | 2.22 | 0.875 | PROMISING |
 | LINKUSD S1 | 27 | -0.053 | -0.33 | 0.63 | PAPER |
-| LINKUSD S2 | 26 | 0.244 | 1.76 | 0.846 | PROMISING |
+| LINKUSD S2 | 27 | 0.196 | 1.38 | 0.815 | PROMISING |
 | LINKUSD S3 | 23 | -0.262 | -1.42 | 0.478 | PAPER |
 | LINKUSD S4 | 27 | -0.095 | -0.62 | 0.63 | PAPER |
 | LINKUSD S5 | 17 | -0.02 | -0.1 | 0.647 | PAPER |
@@ -124,7 +124,7 @@ Updated 2026-12-12 10:01 UTC
 - 12 Dec 06:00 ADAUSD buy S4 @ 0.1257 SL 0.124664 → open
 - 12 Dec 06:00 XRPUSD sell S1 @ 0.7785 SL 0.784464 → open
 - 12 Dec 05:00 SUIUSD sell S3 @ 0.5859 SL 0.592057 → open
-- 12 Dec 05:00 LINKUSD buy S2 @ 7.273 SL 7.2004 → open
+- 12 Dec 05:00 LINKUSD buy S2 @ 7.273 SL 7.2004 → closed SL -1.06R. Stopped out after 303 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 146 closed, avg -0.25R, 56% won.
 - 12 Dec 05:00 AVAXUSD buy S7 @ 5.969 SL 5.9015 → closed SL -1.05R. Stopped out after 14 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Lesson so far: big move with the trend: 123 closed, avg +0.28R, 80% won.
 - 12 Dec 04:45 LTCUSD buy S1 @ 38.33 SL 37.435 → open
 - 12 Dec 04:45 ADAUSD buy S2 @ 0.1262 SL 0.1249 → closed SL -1.06R. Stopped out after 275 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 145 closed, avg -0.24R, 57% won.

@@ -84630,14 +84630,22 @@
     7.4276
    ],
    "R": 0.07264,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-12",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 7.272,
+   "outcome": "SL",
+   "R_ladder": -1.061,
+   "R_tp1": -1.061,
+   "pips": -104.5,
+   "closed_ms": 1797069780000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 303 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 146 closed, avg -0.25R, 56% won."
   },
   {
    "id": "SUIUSD-S3-1797051600000",
@@ -85389,11 +85397,11 @@
     "grade": "PAPER"
    },
    "LINKUSD S2": {
-    "n": 26,
-    "avg_R": 0.244,
-    "t": 1.76,
-    "win": 0.846,
-    "total_R": 6.35,
+    "n": 27,
+    "avg_R": 0.196,
+    "t": 1.38,
+    "win": 0.815,
+    "total_R": 5.29,
     "grade": "PROMISING"
    },
    "LINKUSD S3": {
@@ -85894,11 +85902,11 @@
     "total_R": 32.22
    },
    "S2": {
-    "n": 360,
-    "avg_R": -0.056,
-    "t": -1.42,
-    "win": 0.667,
-    "total_R": -20.26
+    "n": 361,
+    "avg_R": -0.059,
+    "t": -1.49,
+    "win": 0.665,
+    "total_R": -21.32
    },
    "S3": {
     "n": 333,
@@ -85937,13 +85945,13 @@
    }
   },
   "all": {
-   "n": 2141,
+   "n": 2142,
    "avg_R": -0.001,
-   "t": -0.04,
+   "t": -0.07,
    "win": 0.679,
-   "total_R": -1.63
+   "total_R": -2.69
   },
-  "open": 22
+  "open": 21
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -86024,11 +86032,11 @@
    "total_R": 32.22
   },
   "S2 | Asia": {
-   "n": 247,
-   "avg_R": -0.042,
-   "t": -0.89,
-   "win": 0.684,
-   "total_R": -10.41
+   "n": 248,
+   "avg_R": -0.046,
+   "t": -0.97,
+   "win": 0.681,
+   "total_R": -11.47
   },
   "S2 | London": {
    "n": 75,
@@ -86045,18 +86053,18 @@
    "total_R": -5.36
   },
   "S2 | against trend": {
-   "n": 146,
-   "avg_R": -0.249,
-   "t": -4.22,
-   "win": 0.562,
-   "total_R": -36.41
+   "n": 147,
+   "avg_R": -0.255,
+   "t": -4.32,
+   "win": 0.558,
+   "total_R": -37.47
   },
   "S2 | compressed": {
-   "n": 168,
-   "avg_R": -0.066,
-   "t": -1.14,
-   "win": 0.661,
-   "total_R": -11.1
+   "n": 169,
+   "avg_R": -0.072,
+   "t": -1.24,
+   "win": 0.657,
+   "total_R": -12.16
   },
   "S2 | expanding": {
    "n": 19,
@@ -86087,11 +86095,11 @@
    "total_R": -6.99
   },
   "S2 | vol low": {
-   "n": 86,
-   "avg_R": -0.044,
-   "t": -0.55,
-   "win": 0.686,
-   "total_R": -3.77
+   "n": 87,
+   "avg_R": -0.056,
+   "t": -0.7,
+   "win": 0.678,
+   "total_R": -4.83
   },
   "S2 | vol normal": {
    "n": 220,
@@ -86506,12 +86514,12 @@
   },
   "S2 against": {
    "state": "muted",
-   "n": 77,
-   "avg_R": -0.286,
-   "t": -3.62,
-   "win": 0.481,
-   "total_R": -22.05,
-   "signals": 146
+   "n": 78,
+   "avg_R": -0.296,
+   "t": -3.76,
+   "win": 0.474,
+   "total_R": -23.11,
+   "signals": 147
   }
  },
  "adapt_log": [
