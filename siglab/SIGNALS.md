@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 08:15 UTC
+Updated 2026-12-12 08:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-12 08:15 UTC
 
 ## Latest signals
 
+- 12 Dec 08:30 SUIUSD buy S1 @ 0.5836 SL 0.57905 → open
+- 12 Dec 08:30 AVAXUSD buy S1 @ 5.848 SL 5.7824 → open
+- 12 Dec 08:30 BNBUSD buy S1 @ 449.2 SL 446.87 → open
 - 12 Dec 08:15 SOLUSD sell S1 @ 57.78 SL 58.243 → open
 - 12 Dec 08:00 ETHUSD sell S1 @ 1458.74 SL 1467.28 → open
 - 12 Dec 08:00 BTCUSD sell S1 @ 47467.6 SL 47787.08 → open
@@ -169,6 +172,3 @@ Updated 2026-12-12 08:15 UTC
 - 11 Dec 10:30 NAS100 sell S3 @ 26001.94 SL 26145.47 → closed SL -1.01R. Stopped out after 80 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 127 closed, avg -0.01R, 65% won.
 - 11 Dec 08:30 NAS100 sell S2 @ 25646.74 SL 25788.69 → closed SL -1.01R. Stopped out after 53 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 210 closed, avg +0.08R, 74% won.
 - 11 Dec 08:00 AVAXUSD sell S2 @ 5.542 SL 5.6024 → closed SL -1.05R. Stopped out after 116 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 211 closed, avg +0.07R, 74% won.
-- 11 Dec 08:00 DOGEUSD buy S3 @ 0.04673 SL 0.046229 → closed TP3 +1.07R. TP3 after 167 min (best 1.7R, worst -0.2R). Lesson so far: stretch fade against the trend: 194 closed, avg -0.05R, 66% won.
-- 11 Dec 08:00 XRPUSD buy S3 @ 0.7742 SL 0.766714 → closed TP2+BE +0.47R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 195 closed, avg -0.04R, 67% won.
-- 11 Dec 08:00 ETHUSD sell S2 @ 1433.15 SL 1449.34 → closed SL -1.06R. Stopped out after 35 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 209 closed, avg +0.08R, 75% won.
