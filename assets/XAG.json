@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-12T06:15:47.010382+00:00",
+ "asof": "2026-12-12T06:30:53.195965+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
   "price": 43.84,
-  "bar": "2026-12-12T06:00:00+00:00",
+  "bar": "2026-12-12T06:15:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
     "close": 43.84,
     "ma20": 43.815,
-    "ma50": 43.794399999999996,
-    "slope_atr": 0.0,
-    "bar": "2026-12-12T06:00:00+00:00"
+    "ma50": 43.799,
+    "slope_atr": -0.06,
+    "bar": "2026-12-12T06:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -98,7 +98,7 @@
    "bid": 43.8167,
    "ask": 43.8673,
    "spread": 0.0506,
-   "age_s": 29747,
+   "age_s": 30653,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -268,6 +268,6 @@
    ]
   }
  ],
- "runs": 2593,
+ "runs": 2594,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
