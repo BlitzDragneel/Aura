@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 13:45 UTC
+Updated 2026-12-12 14:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Updated 2026-12-12 13:45 UTC
 | ADAUSD S5 | 13 | -0.039 | -0.16 | 0.615 | PAPER |
 | ADAUSD S6 | 20 | -0.067 | -0.41 | 0.7 | PAPER |
 | ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
-| AVAXUSD S1 | 26 | 0.127 | 0.78 | 0.731 | PROMISING |
+| AVAXUSD S1 | 27 | 0.083 | 0.51 | 0.704 | PROMISING |
 | AVAXUSD S2 | 27 | 0.083 | 0.54 | 0.741 | PROMISING |
 | AVAXUSD S3 | 27 | 0.166 | 1.13 | 0.778 | PROMISING |
 | AVAXUSD S4 | 27 | 0.005 | 0.03 | 0.667 | PROMISING |
@@ -116,7 +116,7 @@ Updated 2026-12-12 13:45 UTC
 - 12 Dec 13:00 XRPUSD buy S2 @ 0.7836 SL 0.779264 → open
 - 12 Dec 09:30 BTCUSD buy S4 @ 47623.2 SL 47313.83 → open
 - 12 Dec 08:30 SUIUSD buy S1 @ 0.5836 SL 0.57905 → open
-- 12 Dec 08:30 AVAXUSD buy S1 @ 5.848 SL 5.7824 → open
+- 12 Dec 08:30 AVAXUSD buy S1 @ 5.848 SL 5.7824 → closed SL -1.05R. Stopped out after 324 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 365 closed, avg +0.09R, 71% won.
 - 12 Dec 08:30 BNBUSD buy S1 @ 449.2 SL 446.87 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 363 closed, avg +0.09R, 71% won.
 - 12 Dec 08:15 SOLUSD sell S1 @ 57.78 SL 58.243 → open
 - 12 Dec 08:00 ETHUSD sell S1 @ 1458.74 SL 1467.28 → closed SL -1.12R. Stopped out after 70 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 361 closed, avg +0.09R, 72% won.
