@@ -84911,14 +84911,22 @@
     454.86
    ],
    "R": 2.335,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-12",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 449.43,
+   "outcome": "TP2+BE",
+   "R_ladder": 0.392,
+   "R_tp1": 0.414,
+   "pips": 22.3,
+   "closed_ms": 1797067440000,
+   "source": "binance-perp-1m",
+   "review": "Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 363 closed, avg +0.09R, 71% won."
   },
   {
    "id": "AVAXUSD-S1-1797064200000",
@@ -84981,6 +84989,39 @@
    ],
    "day": "2026-12-12",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "BTCUSD-S4-1797067800000",
+   "symbol": "BTCUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "down",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": false
+   },
+   "logged_ms": 1797067800000,
+   "ref_price": 47623.2,
+   "stop": 47313.83,
+   "targets": [
+    47841.93,
+    47994.45,
+    48352.08
+   ],
+   "R": 309.371,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-12",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -85100,11 +85141,11 @@
     "grade": "PROMISING"
    },
    "BNBUSD S1": {
-    "n": 26,
-    "avg_R": 0.055,
-    "t": 0.36,
-    "win": 0.731,
-    "total_R": 1.44,
+    "n": 27,
+    "avg_R": 0.068,
+    "t": 0.45,
+    "win": 0.741,
+    "total_R": 1.83,
     "grade": "PROMISING"
    },
    "BNBUSD S2": {
@@ -85830,11 +85871,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 363,
-    "avg_R": 0.088,
-    "t": 2.11,
-    "win": 0.713,
-    "total_R": 31.83
+    "n": 364,
+    "avg_R": 0.089,
+    "t": 2.14,
+    "win": 0.714,
+    "total_R": 32.22
    },
    "S2": {
     "n": 359,
@@ -85880,11 +85921,11 @@
    }
   },
   "all": {
-   "n": 2138,
-   "avg_R": -0.001,
-   "t": -0.03,
+   "n": 2139,
+   "avg_R": -0.0,
+   "t": -0.02,
    "win": 0.679,
-   "total_R": -1.08
+   "total_R": -0.68
   },
   "open": 24
  },
@@ -85897,11 +85938,11 @@
    "total_R": 26.2
   },
   "S1 | London": {
-   "n": 34,
-   "avg_R": 0.061,
-   "t": 0.48,
-   "win": 0.765,
-   "total_R": 2.08
+   "n": 35,
+   "avg_R": 0.071,
+   "t": 0.57,
+   "win": 0.771,
+   "total_R": 2.47
   },
   "S1 | New York": {
    "n": 16,
@@ -85911,11 +85952,11 @@
    "total_R": -5.8
   },
   "S1 | compressed": {
-   "n": 210,
-   "avg_R": 0.043,
-   "t": 0.81,
-   "win": 0.705,
-   "total_R": 9.12
+   "n": 211,
+   "avg_R": 0.045,
+   "t": 0.84,
+   "win": 0.706,
+   "total_R": 9.51
   },
   "S1 | expanding": {
    "n": 8,
@@ -85946,11 +85987,11 @@
    "total_R": 3.77
   },
   "S1 | vol low": {
-   "n": 86,
-   "avg_R": -0.011,
-   "t": -0.12,
-   "win": 0.616,
-   "total_R": -0.95
+   "n": 87,
+   "avg_R": -0.006,
+   "t": -0.07,
+   "win": 0.621,
+   "total_R": -0.56
   },
   "S1 | vol normal": {
    "n": 220,
@@ -85960,11 +86001,11 @@
    "total_R": 29.01
   },
   "S1 | with trend": {
-   "n": 363,
-   "avg_R": 0.088,
-   "t": 2.11,
-   "win": 0.713,
-   "total_R": 31.83
+   "n": 364,
+   "avg_R": 0.089,
+   "t": 2.14,
+   "win": 0.714,
+   "total_R": 32.22
   },
   "S2 | Asia": {
    "n": 246,

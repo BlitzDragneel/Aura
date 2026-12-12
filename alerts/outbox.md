@@ -3260,3 +3260,8 @@ Market now: trend down, volatility low, London session
 
 ## 2026-12-12 09:00:57 UTC
 👀 Silver day: WATCH at 43.80. Big move likely, direction unknown. hourly volatility is unusually compressed (4th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-12 09:30:56 UTC
+⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~47623.2
+Market now: trend down, volatility low, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.12R). Logged and scored anyway.
