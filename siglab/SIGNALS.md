@@ -1,13 +1,13 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 17:15 UTC
+Updated 2026-12-12 17:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 27 | 0.128 | 0.81 | 0.741 | PROMISING |
 | ADAUSD S2 | 27 | -0.156 | -1.01 | 0.593 | PAPER |
 | ADAUSD S3 | 22 | 0.289 | 1.83 | 0.818 | PROMISING |
-| ADAUSD S4 | 27 | -0.184 | -1.32 | 0.63 | PAPER |
+| ADAUSD S4 | 28 | -0.216 | -1.56 | 0.607 | PAPER |
 | ADAUSD S5 | 13 | -0.039 | -0.16 | 0.615 | PAPER |
 | ADAUSD S6 | 20 | -0.067 | -0.41 | 0.7 | PAPER |
 | ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
@@ -55,7 +55,7 @@ Updated 2026-12-12 17:15 UTC
 | LINKUSD S7 | 17 | 0.011 | 0.06 | 0.706 | PROMISING |
 | LTCUSD S1 | 28 | 0.074 | 0.44 | 0.679 | PROMISING |
 | LTCUSD S2 | 27 | -0.349 | -2.51 | 0.519 | PAPER |
-| LTCUSD S3 | 25 | -0.119 | -0.76 | 0.64 | PAPER |
+| LTCUSD S3 | 26 | -0.096 | -0.63 | 0.654 | PAPER |
 | LTCUSD S4 | 28 | 0.049 | 0.3 | 0.679 | PROMISING |
 | LTCUSD S5 | 19 | -0.238 | -1.37 | 0.579 | PAPER |
 | LTCUSD S6 | 20 | 0.003 | 0.01 | 0.65 | PROMISING |
@@ -114,7 +114,7 @@ Updated 2026-12-12 17:15 UTC
 
 - 12 Dec 16:15 XAGUSD sell S3 @ 43.86 SL 44.04 → open
 - 12 Dec 16:15 XAGUSD buy S2 @ 43.86 SL 43.68 → open
-- 12 Dec 14:45 LTCUSD sell S3 @ 39.79 SL 40.253 → open
+- 12 Dec 14:45 LTCUSD sell S3 @ 39.79 SL 40.253 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 204 closed, avg -0.02R, 68% won.
 - 12 Dec 14:30 XAUUSD buy S1 @ 3732.3 SL 3724.84 → open
 - 12 Dec 14:15 SOLUSD buy S2 @ 58.19 SL 57.815 → closed SL -1.09R. Stopped out after 81 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 150 closed, avg -0.25R, 56% won.
 - 12 Dec 13:30 ETHUSD buy S2 @ 1468.3 SL 1461.08 → closed TP2+BE +0.66R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 214 closed, avg +0.07R, 74% won.
@@ -128,7 +128,7 @@ Updated 2026-12-12 17:15 UTC
 - 12 Dec 08:00 BTCUSD sell S1 @ 47467.6 SL 47787.08 → closed SL -1.03R. Stopped out after 73 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 361 closed, avg +0.09R, 72% won.
 - 12 Dec 07:45 DOGEUSD sell S1 @ 0.04766 SL 0.048 → closed SL -1.08R. Stopped out after 390 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 366 closed, avg +0.08R, 71% won.
 - 12 Dec 06:45 XAUUSD sell S3 @ 3734.3 SL 3741.77 → open
-- 12 Dec 06:00 ADAUSD buy S4 @ 0.1257 SL 0.124664 → open
+- 12 Dec 06:00 ADAUSD buy S4 @ 0.1257 SL 0.124664 → closed SL -1.07R. Stopped out after 686 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 169 closed, avg -0.17R, 63% won.
 - 12 Dec 06:00 XRPUSD sell S1 @ 0.7785 SL 0.784464 → closed SL -1.08R. Stopped out after 425 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 364 closed, avg +0.09R, 71% won.
 - 12 Dec 05:00 SUIUSD sell S3 @ 0.5859 SL 0.592057 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 129 closed, avg -0.02R, 64% won.
 - 12 Dec 05:00 LINKUSD buy S2 @ 7.273 SL 7.2004 → closed SL -1.06R. Stopped out after 303 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 146 closed, avg -0.25R, 56% won.
