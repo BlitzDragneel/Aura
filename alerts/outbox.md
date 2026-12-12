@@ -3227,3 +3227,8 @@ Earning trust: ADAUSD S1 (PROMISING, 26 closed, +0.17R), ADAUSD S3 (PROMISING, 2
 🧪 Gold watch-list paper trade closed (time): +0.09% after costs
 
 🧪 Silver watch-list paper trade closed (time): +0.13% after costs
+
+## 2026-12-12 00:01:00 UTC
+⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~43.81
+Market now: trend down, volatility low, late session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.14R). Logged and scored anyway.
