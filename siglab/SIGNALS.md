@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 10:15 UTC
+Updated 2026-12-12 10:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Updated 2026-12-12 10:15 UTC
 | LINKUSD S6 | 20 | -0.081 | -0.51 | 0.7 | PAPER |
 | LINKUSD S7 | 17 | 0.011 | 0.06 | 0.706 | PROMISING |
 | LTCUSD S1 | 27 | 0.051 | 0.29 | 0.667 | PROMISING |
-| LTCUSD S2 | 26 | -0.323 | -2.27 | 0.538 | PAPER |
+| LTCUSD S2 | 27 | -0.349 | -2.51 | 0.519 | PAPER |
 | LTCUSD S3 | 25 | -0.119 | -0.76 | 0.64 | PAPER |
 | LTCUSD S4 | 28 | 0.049 | 0.3 | 0.679 | PROMISING |
 | LTCUSD S5 | 19 | -0.238 | -1.37 | 0.579 | PAPER |
@@ -132,7 +132,7 @@ Updated 2026-12-12 10:15 UTC
 - 12 Dec 04:15 AVAXUSD buy S2 @ 5.81 SL 5.7494 → closed TP3 +1.12R. TP3 after 34 min (best 2.2R, worst -0.2R). Lesson so far: breakout with the trend: 213 closed, avg +0.07R, 74% won.
 - 12 Dec 04:15 XAUUSD buy S2 @ 3731.9 SL 3719.89 → open
 - 12 Dec 04:00 AVAXUSD sell S3 @ 5.79 SL 5.8506 → closed SL -1.06R. Stopped out after 46 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 203 closed, avg -0.01R, 68% won.
-- 12 Dec 03:45 LTCUSD sell S2 @ 37.89 SL 38.784 → open
+- 12 Dec 03:45 LTCUSD sell S2 @ 37.89 SL 38.784 → closed SL -1.02R. Stopped out after 391 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 147 closed, avg -0.26R, 56% won.
 - 12 Dec 03:30 LINKUSD sell S1 @ 7.205 SL 7.2842 → closed SL -1.05R. Stopped out after 75 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 359 closed, avg +0.10R, 72% won.
 - 12 Dec 02:30 DOGEUSD buy S4 @ 0.04748 SL 0.046985 → open
 - 12 Dec 02:30 BNBUSD buy S4 @ 446.76 SL 442.95 → open
