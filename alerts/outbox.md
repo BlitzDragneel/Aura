@@ -3274,3 +3274,8 @@ Silver 43.81 | 1h trend flat | vol quiet | typical day range 3.89% | big 4h move
 Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 👀 Gold day: WATCH at 3,729.20. Big move likely, direction unknown. hourly volatility is unusually compressed (4th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-12 14:31:20 UTC
+⚡ Gold: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~3732.3
+Market now: trend up, volatility low, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
