@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 19:00 UTC
+Updated 2026-12-12 19:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -97,7 +97,7 @@ Updated 2026-12-12 19:00 UTC
 | XAGUSD S7 | 15 | -0.129 | -0.66 | 0.667 | PAPER |
 | XAUUSD S1 | 26 | 0.178 | 1.18 | 0.731 | PROMISING |
 | XAUUSD S2 | 26 | -0.198 | -1.4 | 0.577 | PAPER |
-| XAUUSD S3 | 25 | -0.064 | -0.5 | 0.72 | PAPER |
+| XAUUSD S3 | 26 | -0.057 | -0.47 | 0.731 | PAPER |
 | XAUUSD S4 | 26 | 0.108 | 0.71 | 0.692 | PROMISING |
 | XAUUSD S5 | 19 | 0.015 | 0.09 | 0.737 | PROMISING |
 | XAUUSD S6 | 20 | -0.085 | -0.5 | 0.65 | PAPER |
@@ -129,7 +129,7 @@ Updated 2026-12-12 19:00 UTC
 - 12 Dec 08:00 ETHUSD sell S1 @ 1458.74 SL 1467.28 → closed SL -1.12R. Stopped out after 70 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 361 closed, avg +0.09R, 72% won.
 - 12 Dec 08:00 BTCUSD sell S1 @ 47467.6 SL 47787.08 → closed SL -1.03R. Stopped out after 73 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 361 closed, avg +0.09R, 72% won.
 - 12 Dec 07:45 DOGEUSD sell S1 @ 0.04766 SL 0.048 → closed SL -1.08R. Stopped out after 390 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 366 closed, avg +0.08R, 71% won.
-- 12 Dec 06:45 XAUUSD sell S3 @ 3734.3 SL 3741.77 → open
+- 12 Dec 06:45 XAUUSD sell S3 @ 3734.3 SL 3741.77 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 205 closed, avg -0.02R, 68% won.
 - 12 Dec 06:00 ADAUSD buy S4 @ 0.1257 SL 0.124664 → closed SL -1.07R. Stopped out after 686 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 169 closed, avg -0.17R, 63% won.
 - 12 Dec 06:00 XRPUSD sell S1 @ 0.7785 SL 0.784464 → closed SL -1.08R. Stopped out after 425 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 364 closed, avg +0.09R, 71% won.
 - 12 Dec 05:00 SUIUSD sell S3 @ 0.5859 SL 0.592057 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 129 closed, avg -0.02R, 64% won.
