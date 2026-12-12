@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-12T12:00:50.914788+00:00",
+ "asof": "2026-12-12T12:15:39.152637+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 47649.3,
-  "bar": "2026-12-12T11:45:00+00:00",
+  "price": 47678.6,
+  "bar": "2026-12-12T12:00:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 47649.3,
-    "ma20": 47602.060000000005,
-    "ma50": 47479.657999999996,
-    "slope_atr": 0.36,
-    "bar": "2026-12-12T11:45:00+00:00"
+    "close": 47678.6,
+    "ma20": 47605.990000000005,
+    "ma50": 47494.892,
+    "slope_atr": 0.29,
+    "bar": "2026-12-12T12:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.08,
   "funding": {
-   "rate": -1.36596446481e-05,
+   "rate": -7.8539686417e-06,
    "next_time": 1797091200000,
    "source": "okx-swap"
   },
@@ -103,8 +103,8 @@
     "p_big_move": 0.124,
     "flag": false,
     "detail": {
-     "p_up_move": 0.066,
-     "p_down_move": 0.058
+     "p_up_move": 0.067,
+     "p_down_move": 0.057
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 47649.3; volatility regime quiet (hourly ATR 0.591% of price, 7.4th percentile).",
+    "Price 47678.6; volatility regime quiet (hourly ATR 0.591% of price, 7.4th percentile).",
     "Bitcoin trades 24/7; weekend liquidity is thinner."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 2616,
+ "runs": 2617,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
