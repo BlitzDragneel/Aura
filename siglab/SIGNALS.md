@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 02:45 UTC
+Updated 2026-12-12 03:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Updated 2026-12-12 02:45 UTC
 | AVAXUSD S6 | 20 | 0.235 | 1.32 | 0.8 | PROMISING |
 | AVAXUSD S7 | 14 | 0.079 | 0.35 | 0.714 | PAPER |
 | BNBUSD S1 | 26 | 0.055 | 0.36 | 0.731 | PROMISING |
-| BNBUSD S2 | 26 | 0.069 | 0.48 | 0.769 | PROMISING |
+| BNBUSD S2 | 27 | 0.07 | 0.51 | 0.778 | PROMISING |
 | BNBUSD S3 | 24 | -0.15 | -0.83 | 0.542 | PAPER |
 | BNBUSD S4 | 27 | -0.489 | -3.78 | 0.444 | PAPER |
 | BNBUSD S5 | 14 | -0.005 | -0.02 | 0.714 | PAPER |
@@ -125,7 +125,7 @@ Updated 2026-12-12 02:45 UTC
 - 12 Dec 00:45 LINKUSD buy S4 @ 7.217 SL 7.1394 → open
 - 12 Dec 00:30 AVAXUSD buy S4 @ 5.692 SL 5.636 → open
 - 12 Dec 00:15 DOGEUSD buy S2 @ 0.04735 SL 0.046864 → open
-- 12 Dec 00:15 BNBUSD buy S2 @ 446.15 SL 442.38 → open
+- 12 Dec 00:15 BNBUSD buy S2 @ 446.15 SL 442.38 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 143 closed, avg -0.25R, 56% won.
 - 12 Dec 00:15 BTCUSD buy S2 @ 47116.6 SL 46631.39 → open
 - 12 Dec 00:00 XAGUSD buy S4 @ 43.81 SL 43.437 → open
 - 11 Dec 16:00 LTCUSD buy S7 @ 38.24 SL 37.556 → closed TP3 +0.79R. TP3 after 60 min (best 1.3R, worst -1.0R). Lesson so far: big move with the trend: 122 closed, avg +0.28R, 80% won.
