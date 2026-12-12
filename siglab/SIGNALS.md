@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 15:30 UTC
+Updated 2026-12-12 15:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -68,7 +68,7 @@ Updated 2026-12-12 15:30 UTC
 | NAS100 S6 | 9 | 0.098 | 0.29 | 0.667 | PAPER |
 | NAS100 S7 | 6 | -0.092 | -0.17 | 0.333 | PAPER |
 | SOLUSD S1 | 27 | 0.01 | 0.06 | 0.667 | PROMISING |
-| SOLUSD S2 | 26 | 0.032 | 0.22 | 0.731 | PROMISING |
+| SOLUSD S2 | 27 | -0.01 | -0.07 | 0.704 | PAPER |
 | SOLUSD S3 | 20 | -0.051 | -0.27 | 0.65 | PAPER |
 | SOLUSD S4 | 27 | -0.084 | -0.58 | 0.667 | PAPER |
 | SOLUSD S5 | 17 | -0.038 | -0.21 | 0.706 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-12 15:30 UTC
 
 - 12 Dec 14:45 LTCUSD sell S3 @ 39.79 SL 40.253 → open
 - 12 Dec 14:30 XAUUSD buy S1 @ 3732.3 SL 3724.84 → open
-- 12 Dec 14:15 SOLUSD buy S2 @ 58.19 SL 57.815 → open
+- 12 Dec 14:15 SOLUSD buy S2 @ 58.19 SL 57.815 → closed SL -1.09R. Stopped out after 81 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 150 closed, avg -0.25R, 56% won.
 - 12 Dec 13:30 ETHUSD buy S2 @ 1468.3 SL 1461.08 → open
 - 12 Dec 13:00 XRPUSD buy S2 @ 0.7836 SL 0.779264 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 149 closed, avg -0.25R, 56% won.
 - 12 Dec 09:30 BTCUSD buy S4 @ 47623.2 SL 47313.83 → open
