@@ -3310,3 +3310,8 @@ Earning trust: ADAUSD S1 (PROMISING, 27 closed, +0.13R), ADAUSD S3 (PROMISING, 2
 ⚡ Silver: BIG MOVE under way right now (moved +0.10 in the last hour, twice its normal hourly range), price ~43.93
 Market now: trend down, volatility low, late session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.44R). Logged and scored anyway.
+
+## 2026-12-12 23:31:16 UTC
+⚡ Bitcoin: BIG MOVE under way right now (moved -581.60 in the last hour, twice its normal hourly range), price ~47524.3
+Market now: trend up, volatility normal, late session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
