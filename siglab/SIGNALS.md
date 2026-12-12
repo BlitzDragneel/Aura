@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 05:01 UTC
+Updated 2026-12-12 05:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Updated 2026-12-12 05:01 UTC
 | AVAXUSD S4 | 27 | 0.005 | 0.03 | 0.667 | PROMISING |
 | AVAXUSD S5 | 18 | -0.245 | -1.52 | 0.611 | PAPER |
 | AVAXUSD S6 | 20 | 0.235 | 1.32 | 0.8 | PROMISING |
-| AVAXUSD S7 | 14 | 0.079 | 0.35 | 0.714 | PAPER |
+| AVAXUSD S7 | 15 | 0.004 | 0.02 | 0.667 | PROMISING |
 | BNBUSD S1 | 26 | 0.055 | 0.36 | 0.731 | PROMISING |
 | BNBUSD S2 | 27 | 0.07 | 0.51 | 0.778 | PROMISING |
 | BNBUSD S3 | 24 | -0.15 | -0.83 | 0.542 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-12 05:01 UTC
 
 - 12 Dec 05:00 SUIUSD sell S3 @ 0.5859 SL 0.592057 → open
 - 12 Dec 05:00 LINKUSD buy S2 @ 7.273 SL 7.2004 → open
-- 12 Dec 05:00 AVAXUSD buy S7 @ 5.969 SL 5.9015 → open
+- 12 Dec 05:00 AVAXUSD buy S7 @ 5.969 SL 5.9015 → closed SL -1.05R. Stopped out after 14 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Lesson so far: big move with the trend: 123 closed, avg +0.28R, 80% won.
 - 12 Dec 04:45 LTCUSD buy S1 @ 38.33 SL 37.435 → open
 - 12 Dec 04:45 ADAUSD buy S2 @ 0.1262 SL 0.1249 → open
 - 12 Dec 04:15 SUIUSD buy S2 @ 0.5839 SL 0.577421 → open
