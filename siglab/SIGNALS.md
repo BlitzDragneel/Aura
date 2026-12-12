@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 09:00 UTC
+Updated 2026-12-12 09:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@ Updated 2026-12-12 09:00 UTC
 | BNBUSD S5 | 14 | -0.005 | -0.02 | 0.714 | PAPER |
 | BNBUSD S6 | 20 | 0.234 | 1.34 | 0.8 | PROMISING |
 | BNBUSD S7 | 16 | 0.014 | 0.07 | 0.688 | PROMISING |
-| BTCUSD S1 | 26 | 0.081 | 0.51 | 0.692 | PROMISING |
+| BTCUSD S1 | 27 | 0.04 | 0.25 | 0.667 | PROMISING |
 | BTCUSD S2 | 26 | -0.076 | -0.56 | 0.692 | PAPER |
 | BTCUSD S3 | 23 | -0.22 | -1.25 | 0.522 | PAPER |
 | BTCUSD S4 | 27 | -0.067 | -0.48 | 0.667 | PAPER |
@@ -39,7 +39,7 @@ Updated 2026-12-12 09:00 UTC
 | DOGEUSD S5 | 16 | -0.081 | -0.38 | 0.625 | PAPER |
 | DOGEUSD S6 | 20 | 0.17 | 1.23 | 0.85 | PROMISING |
 | DOGEUSD S7 | 14 | -0.003 | -0.01 | 0.714 | PAPER |
-| ETHUSD S1 | 27 | 0.053 | 0.34 | 0.704 | PROMISING |
+| ETHUSD S1 | 28 | 0.011 | 0.07 | 0.679 | PROMISING |
 | ETHUSD S2 | 26 | -0.03 | -0.22 | 0.731 | PAPER |
 | ETHUSD S3 | 25 | -0.158 | -0.88 | 0.56 | PAPER |
 | ETHUSD S4 | 27 | -0.112 | -0.81 | 0.667 | PAPER |
@@ -116,8 +116,8 @@ Updated 2026-12-12 09:00 UTC
 - 12 Dec 08:30 AVAXUSD buy S1 @ 5.848 SL 5.7824 → open
 - 12 Dec 08:30 BNBUSD buy S1 @ 449.2 SL 446.87 → open
 - 12 Dec 08:15 SOLUSD sell S1 @ 57.78 SL 58.243 → open
-- 12 Dec 08:00 ETHUSD sell S1 @ 1458.74 SL 1467.28 → open
-- 12 Dec 08:00 BTCUSD sell S1 @ 47467.6 SL 47787.08 → open
+- 12 Dec 08:00 ETHUSD sell S1 @ 1458.74 SL 1467.28 → closed SL -1.12R. Stopped out after 70 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 361 closed, avg +0.09R, 72% won.
+- 12 Dec 08:00 BTCUSD sell S1 @ 47467.6 SL 47787.08 → closed SL -1.03R. Stopped out after 73 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 361 closed, avg +0.09R, 72% won.
 - 12 Dec 07:45 DOGEUSD sell S1 @ 0.04766 SL 0.048 → open
 - 12 Dec 06:45 XAUUSD sell S3 @ 3734.3 SL 3741.77 → open
 - 12 Dec 06:00 ADAUSD buy S4 @ 0.1257 SL 0.124664 → open

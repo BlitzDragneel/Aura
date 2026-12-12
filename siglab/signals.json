@@ -84800,7 +84800,7 @@
     46673.7
    ],
    "R": 319.479,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -84809,7 +84809,15 @@
    "day": "2026-12-12",
    "grade_at_issue": "PROMISING",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 47467.5,
+   "outcome": "SL",
+   "R_ladder": -1.031,
+   "R_tp1": -1.031,
+   "pips": -329.6,
+   "closed_ms": 1797066780000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 73 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 361 closed, avg +0.09R, 72% won."
   },
   {
    "id": "ETHUSD-S1-1797062400000",
@@ -84833,14 +84841,22 @@
     1435.61
    ],
    "R": 8.542,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-12",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 1458.74,
+   "outcome": "SL",
+   "R_ladder": -1.117,
+   "R_tp1": -1.117,
+   "pips": -95.4,
+   "closed_ms": 1797066600000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 70 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 361 closed, avg +0.09R, 72% won."
   },
   {
    "id": "SOLUSD-S1-1797063300000",
@@ -85140,11 +85156,11 @@
     "grade": "PROMISING"
    },
    "BTCUSD S1": {
-    "n": 26,
-    "avg_R": 0.081,
-    "t": 0.51,
-    "win": 0.692,
-    "total_R": 2.11,
+    "n": 27,
+    "avg_R": 0.04,
+    "t": 0.25,
+    "win": 0.667,
+    "total_R": 1.08,
     "grade": "PROMISING"
    },
    "BTCUSD S2": {
@@ -85252,11 +85268,11 @@
     "grade": "PAPER"
    },
    "ETHUSD S1": {
-    "n": 27,
-    "avg_R": 0.053,
-    "t": 0.34,
-    "win": 0.704,
-    "total_R": 1.42,
+    "n": 28,
+    "avg_R": 0.011,
+    "t": 0.07,
+    "win": 0.679,
+    "total_R": 0.31,
     "grade": "PROMISING"
    },
    "ETHUSD S2": {
@@ -85814,11 +85830,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 361,
-    "avg_R": 0.094,
-    "t": 2.27,
-    "win": 0.717,
-    "total_R": 33.98
+    "n": 363,
+    "avg_R": 0.088,
+    "t": 2.11,
+    "win": 0.713,
+    "total_R": 31.83
    },
    "S2": {
     "n": 359,
@@ -85864,13 +85880,13 @@
    }
   },
   "all": {
-   "n": 2136,
-   "avg_R": 0.001,
-   "t": 0.03,
-   "win": 0.68,
-   "total_R": 1.07
+   "n": 2138,
+   "avg_R": -0.001,
+   "t": -0.03,
+   "win": 0.679,
+   "total_R": -1.08
   },
-  "open": 26
+  "open": 24
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -85881,11 +85897,11 @@
    "total_R": 26.2
   },
   "S1 | London": {
-   "n": 32,
-   "avg_R": 0.132,
-   "t": 1.06,
-   "win": 0.812,
-   "total_R": 4.23
+   "n": 34,
+   "avg_R": 0.061,
+   "t": 0.48,
+   "win": 0.765,
+   "total_R": 2.08
   },
   "S1 | New York": {
    "n": 16,
@@ -85895,11 +85911,11 @@
    "total_R": -5.8
   },
   "S1 | compressed": {
-   "n": 208,
-   "avg_R": 0.054,
-   "t": 1.01,
-   "win": 0.712,
-   "total_R": 11.27
+   "n": 210,
+   "avg_R": 0.043,
+   "t": 0.81,
+   "win": 0.705,
+   "total_R": 9.12
   },
   "S1 | expanding": {
    "n": 8,
@@ -85930,11 +85946,11 @@
    "total_R": 3.77
   },
   "S1 | vol low": {
-   "n": 84,
-   "avg_R": 0.014,
-   "t": 0.15,
-   "win": 0.631,
-   "total_R": 1.2
+   "n": 86,
+   "avg_R": -0.011,
+   "t": -0.12,
+   "win": 0.616,
+   "total_R": -0.95
   },
   "S1 | vol normal": {
    "n": 220,
@@ -85944,11 +85960,11 @@
    "total_R": 29.01
   },
   "S1 | with trend": {
-   "n": 361,
-   "avg_R": 0.094,
-   "t": 2.27,
-   "win": 0.717,
-   "total_R": 33.98
+   "n": 363,
+   "avg_R": 0.088,
+   "t": 2.11,
+   "win": 0.713,
+   "total_R": 31.83
   },
   "S2 | Asia": {
    "n": 246,
