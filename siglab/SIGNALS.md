@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 14:45 UTC
+Updated 2026-12-12 15:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -103,7 +103,7 @@ Updated 2026-12-12 14:45 UTC
 | XAUUSD S6 | 20 | -0.085 | -0.5 | 0.65 | PAPER |
 | XAUUSD S7 | 15 | -0.003 | -0.02 | 0.733 | PAPER |
 | XRPUSD S1 | 27 | 0.192 | 1.3 | 0.778 | PROMISING |
-| XRPUSD S2 | 26 | -0.013 | -0.08 | 0.692 | PAPER |
+| XRPUSD S2 | 27 | -0.008 | -0.05 | 0.704 | PAPER |
 | XRPUSD S3 | 23 | -0.13 | -0.81 | 0.652 | PAPER |
 | XRPUSD S4 | 27 | -0.123 | -0.82 | 0.63 | PAPER |
 | XRPUSD S5 | 18 | 0.033 | 0.16 | 0.667 | PROMISING |
@@ -116,7 +116,7 @@ Updated 2026-12-12 14:45 UTC
 - 12 Dec 14:30 XAUUSD buy S1 @ 3732.3 SL 3724.84 → open
 - 12 Dec 14:15 SOLUSD buy S2 @ 58.19 SL 57.815 → open
 - 12 Dec 13:30 ETHUSD buy S2 @ 1468.3 SL 1461.08 → open
-- 12 Dec 13:00 XRPUSD buy S2 @ 0.7836 SL 0.779264 → open
+- 12 Dec 13:00 XRPUSD buy S2 @ 0.7836 SL 0.779264 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 149 closed, avg -0.25R, 56% won.
 - 12 Dec 09:30 BTCUSD buy S4 @ 47623.2 SL 47313.83 → open
 - 12 Dec 08:30 SUIUSD buy S1 @ 0.5836 SL 0.57905 → open
 - 12 Dec 08:30 AVAXUSD buy S1 @ 5.848 SL 5.7824 → closed SL -1.05R. Stopped out after 324 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 365 closed, avg +0.09R, 71% won.
