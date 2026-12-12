@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 22:15 UTC
+Updated 2026-12-12 22:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Updated 2026-12-12 22:15 UTC
 | AVAXUSD S7 | 15 | 0.004 | 0.02 | 0.667 | PROMISING |
 | BNBUSD S1 | 27 | 0.068 | 0.45 | 0.741 | PROMISING |
 | BNBUSD S2 | 27 | 0.07 | 0.51 | 0.778 | PROMISING |
-| BNBUSD S3 | 24 | -0.15 | -0.83 | 0.542 | PAPER |
+| BNBUSD S3 | 25 | -0.144 | -0.83 | 0.52 | PAPER |
 | BNBUSD S4 | 27 | -0.489 | -3.78 | 0.444 | PAPER |
 | BNBUSD S5 | 14 | -0.005 | -0.02 | 0.714 | PAPER |
 | BNBUSD S6 | 20 | 0.234 | 1.34 | 0.8 | PROMISING |
@@ -112,7 +112,7 @@ Updated 2026-12-12 22:15 UTC
 
 ## Latest signals
 
-- 12 Dec 21:45 BNBUSD sell S3 @ 452.39 SL 454.37 → open
+- 12 Dec 21:45 BNBUSD sell S3 @ 452.39 SL 454.37 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 206 closed, avg -0.02R, 68% won.
 - 12 Dec 19:00 ADAUSD buy S3 @ 0.1237 SL 0.122871 → open
 - 12 Dec 18:30 SOLUSD buy S3 @ 57.31 SL 56.958 → open
 - 12 Dec 16:15 XAGUSD sell S3 @ 43.86 SL 44.04 → open
