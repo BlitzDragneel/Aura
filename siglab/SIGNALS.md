@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 02:15 UTC
+Updated 2026-12-12 02:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@ Updated 2026-12-12 02:15 UTC
 | SUIUSD S1 | 26 | 0.056 | 0.37 | 0.731 | PROMISING |
 | SUIUSD S2 | 26 | -0.021 | -0.12 | 0.615 | PAPER |
 | SUIUSD S3 | 25 | 0.073 | 0.46 | 0.72 | PROMISING |
-| SUIUSD S4 | 26 | -0.115 | -0.8 | 0.654 | PAPER |
+| SUIUSD S4 | 27 | -0.106 | -0.77 | 0.667 | PAPER |
 | SUIUSD S5 | 17 | 0.064 | 0.33 | 0.706 | PROMISING |
 | SUIUSD S6 | 20 | -0.017 | -0.09 | 0.65 | PAPER |
 | SUIUSD S7 | 13 | 0.219 | 0.96 | 0.769 | PAPER |
@@ -112,6 +112,8 @@ Updated 2026-12-12 02:15 UTC
 
 ## Latest signals
 
+- 12 Dec 02:30 DOGEUSD buy S4 @ 0.04748 SL 0.046985 → open
+- 12 Dec 02:30 BNBUSD buy S4 @ 446.76 SL 442.95 → open
 - 12 Dec 02:00 XAGUSD sell S1 @ 43.78 SL 44.115 → open
 - 12 Dec 01:30 LTCUSD sell S4 @ 38.53 SL 39.459 → open
 - 12 Dec 01:30 SOLUSD buy S4 @ 57.61 SL 56.962 → open
@@ -119,7 +121,7 @@ Updated 2026-12-12 02:15 UTC
 - 12 Dec 01:15 XAUUSD sell S4 @ 3731.1 SL 3747.44 → open
 - 12 Dec 01:00 ADAUSD sell S1 @ 0.1249 SL 0.126221 → open
 - 12 Dec 01:00 XRPUSD buy S4 @ 0.7735 SL 0.766014 → open
-- 12 Dec 00:45 SUIUSD buy S4 @ 0.5771 SL 0.570379 → open
+- 12 Dec 00:45 SUIUSD buy S4 @ 0.5771 SL 0.570379 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 163 closed, avg -0.19R, 62% won.
 - 12 Dec 00:45 LINKUSD buy S4 @ 7.217 SL 7.1394 → open
 - 12 Dec 00:30 AVAXUSD buy S4 @ 5.692 SL 5.636 → open
 - 12 Dec 00:15 DOGEUSD buy S2 @ 0.04735 SL 0.046864 → open
@@ -170,5 +172,3 @@ Updated 2026-12-12 02:15 UTC
 - 11 Dec 07:00 ADAUSD sell S6 @ 0.1249 SL 0.126143 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 185 closed, avg +0.09R, 76% won.
 - 11 Dec 07:00 DOGEUSD sell S6 @ 0.04716 SL 0.04764 → closed TP2+BE +0.52R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 185 closed, avg +0.09R, 76% won.
 - 11 Dec 07:00 XRPUSD sell S6 @ 0.7823 SL 0.7895 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 185 closed, avg +0.09R, 76% won.
-- 11 Dec 07:00 BNBUSD sell S6 @ 439.49 SL 443.21 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 185 closed, avg +0.09R, 76% won.
-- 11 Dec 07:00 SOLUSD sell S6 @ 57.63 SL 58.286 → closed TP3 +1.19R. TP3 after 456 min (best 2.0R, worst -0.2R). Lesson so far: daily bias with the trend: 194 closed, avg +0.10R, 77% won.

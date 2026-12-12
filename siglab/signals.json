@@ -83931,14 +83931,22 @@
     0.588379
    ],
    "R": 0.0067214,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-12",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 0.577,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.104,
+   "R_tp1": 0.416,
+   "pips": 11.9,
+   "closed_ms": 1797041940000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 163 closed, avg -0.19R, 62% won."
   },
   {
    "id": "XRPUSD-S4-1797037200000",
@@ -84160,6 +84168,68 @@
    "grade_at_issue": "PAPER",
    "sent": true,
    "plan_sent": false
+  },
+  {
+   "id": "BNBUSD-S4-1797042600000",
+   "symbol": "BNBUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1797042600000,
+   "ref_price": 446.76,
+   "stop": 442.95,
+   "targets": [
+    448.8,
+    450.87,
+    453.57
+   ],
+   "R": 3.812,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-12",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "DOGEUSD-S4-1797042600000",
+   "symbol": "DOGEUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1797042600000,
+   "ref_price": 0.04748,
+   "stop": 0.046985,
+   "targets": [
+    0.04776,
+    0.048,
+    0.048308
+   ],
+   "R": 0.000495,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-12",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -84751,11 +84821,11 @@
     "grade": "PROMISING"
    },
    "SUIUSD S4": {
-    "n": 26,
-    "avg_R": -0.115,
-    "t": -0.8,
-    "win": 0.654,
-    "total_R": -2.98,
+    "n": 27,
+    "avg_R": -0.106,
+    "t": -0.77,
+    "win": 0.667,
+    "total_R": -2.88,
     "grade": "PAPER"
    },
    "SUIUSD S5": {
@@ -85030,11 +85100,11 @@
     "total_R": -5.47
    },
    "S4": {
-    "n": 365,
-    "avg_R": -0.125,
+    "n": 366,
+    "avg_R": -0.124,
     "t": -3.14,
-    "win": 0.622,
-    "total_R": -45.49
+    "win": 0.623,
+    "total_R": -45.39
    },
    "S5": {
     "n": 235,
@@ -85059,13 +85129,13 @@
    }
   },
   "all": {
-   "n": 2125,
+   "n": 2126,
    "avg_R": 0.001,
    "t": 0.06,
    "win": 0.68,
-   "total_R": 2.24
+   "total_R": 2.34
   },
-  "open": 14
+  "open": 15
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -85314,11 +85384,11 @@
    "total_R": -2.61
   },
   "S4 | Asia": {
-   "n": 289,
+   "n": 290,
    "avg_R": -0.137,
-   "t": -3.06,
-   "win": 0.616,
-   "total_R": -39.7
+   "t": -3.05,
+   "win": 0.617,
+   "total_R": -39.6
   },
   "S4 | London": {
    "n": 24,
@@ -85335,18 +85405,18 @@
    "total_R": -1.15
   },
   "S4 | against trend": {
-   "n": 163,
-   "avg_R": -0.193,
-   "t": -3.55,
-   "win": 0.62,
-   "total_R": -31.45
+   "n": 164,
+   "avg_R": -0.191,
+   "t": -3.54,
+   "win": 0.622,
+   "total_R": -31.34
   },
   "S4 | compressed": {
-   "n": 156,
-   "avg_R": -0.135,
-   "t": -2.23,
-   "win": 0.603,
-   "total_R": -21.03
+   "n": 157,
+   "avg_R": -0.133,
+   "t": -2.22,
+   "win": 0.605,
+   "total_R": -20.93
   },
   "S4 | expanding": {
    "n": 23,
@@ -85384,11 +85454,11 @@
    "total_R": -16.46
   },
   "S4 | vol normal": {
-   "n": 213,
-   "avg_R": -0.169,
-   "t": -3.2,
-   "win": 0.592,
-   "total_R": -35.91
+   "n": 214,
+   "avg_R": -0.167,
+   "t": -3.19,
+   "win": 0.593,
+   "total_R": -35.8
   },
   "S4 | with trend": {
    "n": 201,
@@ -85619,12 +85689,12 @@
  "adapt": {
   "S4 against": {
    "state": "muted",
-   "n": 64,
-   "avg_R": -0.14,
-   "t": -1.83,
-   "win": 0.531,
-   "total_R": -8.96,
-   "signals": 163
+   "n": 65,
+   "avg_R": -0.136,
+   "t": -1.8,
+   "win": 0.538,
+   "total_R": -8.86,
+   "signals": 164
   },
   "S2 against": {
    "state": "muted",
