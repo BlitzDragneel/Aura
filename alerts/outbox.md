@@ -3282,3 +3282,12 @@ Market now: trend up, volatility low, New York session
 
 ## 2026-12-12 16:01:03 UTC
 👀 Bitcoin day: WATCH at 48,077.20. Big move likely, direction unknown. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-12 16:16:08 UTC
+⚡ Silver: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~43.86
+Market now: trend down, volatility low, New York session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.30R). Logged and scored anyway.
+
+⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~43.86
+Market now: trend down, volatility low, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
