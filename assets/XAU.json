@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-12T14:00:48.403432+00:00",
+ "asof": "2026-12-12T14:15:48.064593+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
   "price": 3729.8,
-  "bar": "2026-12-12T13:45:00+00:00",
+  "bar": "2026-12-12T14:00:00+00:00",
   "trend": {
    "15m": {
-    "state": "down",
+    "state": "flat",
     "close": 3729.8,
-    "ma20": 3729.875,
-    "ma50": 3731.0039999999995,
-    "slope_atr": -0.64,
-    "bar": "2026-12-12T13:45:00+00:00"
+    "ma20": 3729.7950000000005,
+    "ma50": 3730.9939999999997,
+    "slope_atr": -0.37,
+    "bar": "2026-12-12T14:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -94,11 +94,11 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 1.6,
   "spot": {
-   "price": 3729.2805,
-   "bid": 3728.963,
-   "ask": 3729.598,
-   "spread": 0.635,
-   "age_s": 57648,
+   "price": 3729.2799999999997,
+   "bid": 3728.961,
+   "ask": 3729.599,
+   "spread": 0.638,
+   "age_s": 58548,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -269,6 +269,6 @@
    ]
   }
  ],
- "runs": 2624,
+ "runs": 2625,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
