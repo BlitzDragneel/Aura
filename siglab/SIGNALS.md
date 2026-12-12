@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 08:30 UTC
+Updated 2026-12-12 08:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Updated 2026-12-12 08:30 UTC
 | SOLUSD S1 | 26 | 0.052 | 0.33 | 0.692 | PROMISING |
 | SOLUSD S2 | 26 | 0.032 | 0.22 | 0.731 | PROMISING |
 | SOLUSD S3 | 20 | -0.051 | -0.27 | 0.65 | PAPER |
-| SOLUSD S4 | 26 | -0.091 | -0.61 | 0.654 | PAPER |
+| SOLUSD S4 | 27 | -0.084 | -0.58 | 0.667 | PAPER |
 | SOLUSD S5 | 17 | -0.038 | -0.21 | 0.706 | PAPER |
 | SOLUSD S6 | 20 | 0.003 | 0.01 | 0.6 | PROMISING |
 | SOLUSD S7 | 14 | 0.028 | 0.14 | 0.714 | PAPER |
@@ -137,7 +137,7 @@ Updated 2026-12-12 08:30 UTC
 - 12 Dec 02:30 BNBUSD buy S4 @ 446.76 SL 442.95 → open
 - 12 Dec 02:00 XAGUSD sell S1 @ 43.78 SL 44.115 → open
 - 12 Dec 01:30 LTCUSD sell S4 @ 38.53 SL 39.459 → closed TP3 +0.43R. TP3 after 125 min (best 0.7R, worst -0.2R). Lesson so far: fib pullback against the trend: 164 closed, avg -0.19R, 62% won.
-- 12 Dec 01:30 SOLUSD buy S4 @ 57.61 SL 56.962 → open
+- 12 Dec 01:30 SOLUSD buy S4 @ 57.61 SL 56.962 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 166 closed, avg -0.18R, 63% won.
 - 12 Dec 01:30 ETHUSD buy S4 @ 1456.78 SL 1442.17 → open
 - 12 Dec 01:15 XAUUSD sell S4 @ 3731.1 SL 3747.44 → open
 - 12 Dec 01:00 ADAUSD sell S1 @ 0.1249 SL 0.126221 → closed SL -1.06R. Stopped out after 225 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 359 closed, avg +0.10R, 72% won.
