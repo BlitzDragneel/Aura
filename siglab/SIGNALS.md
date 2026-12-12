@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 18:59 UTC
+Updated 2026-12-12 19:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-12 18:59 UTC
 
 ## Latest signals
 
+- 12 Dec 19:00 ADAUSD buy S3 @ 0.1237 SL 0.122871 → open
 - 12 Dec 18:30 SOLUSD buy S3 @ 57.31 SL 56.958 → open
 - 12 Dec 16:15 XAGUSD sell S3 @ 43.86 SL 44.04 → open
 - 12 Dec 16:15 XAGUSD buy S2 @ 43.86 SL 43.68 → open
@@ -171,4 +172,3 @@ Updated 2026-12-12 18:59 UTC
 - 11 Dec 14:00 AVAXUSD sell S5 @ 5.612 SL 5.6644 → closed TP2+BE +0.52R. Reached TP2 then came back to the entry (best 1.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 130 closed, avg -0.04R, 62% won.
 - 11 Dec 14:00 DOGEUSD sell S5 @ 0.04671 SL 0.047174 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 132 closed, avg -0.05R, 62% won.
 - 11 Dec 14:00 BNBUSD sell S5 @ 441.22 SL 445.14 → closed TP3 +1.15R. TP3 after 58 min (best 1.9R, worst -0.2R). Lesson so far: session drive with the trend: 127 closed, avg -0.07R, 61% won.
-- 11 Dec 14:00 ETHUSD sell S5 @ 1443.57 SL 1459.39 → closed TP3 +1.14R. TP3 after 59 min (best 1.9R, worst -0.2R). Lesson so far: session drive with the trend: 127 closed, avg -0.07R, 61% won.
