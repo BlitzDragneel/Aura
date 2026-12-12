@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 00:15 UTC
+Updated 2026-12-12 00:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-12 00:15 UTC
 
 ## Latest signals
 
+- 12 Dec 00:30 AVAXUSD buy S4 @ 5.692 SL 5.636 → open
 - 12 Dec 00:15 DOGEUSD buy S2 @ 0.04735 SL 0.046864 → open
 - 12 Dec 00:15 BNBUSD buy S2 @ 446.15 SL 442.38 → open
 - 12 Dec 00:15 BTCUSD buy S2 @ 47116.6 SL 46631.39 → open
@@ -171,4 +172,3 @@ Updated 2026-12-12 00:15 UTC
 - 11 Dec 05:45 XAGUSD sell S1 @ 42.66 SL 43.123 → closed SL -1.06R. Stopped out after 68 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 353 closed, avg +0.10R, 72% won.
 - 11 Dec 05:30 XRPUSD sell S1 @ 0.7817 SL 0.789164 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 356 closed, avg +0.10R, 72% won.
 - 11 Dec 05:30 NAS100 buy S4 @ 25793.94 SL 25576.44 → closed TP3 +0.72R. TP3 after 291 min (best 1.1R, worst -0.8R). Lesson so far: fib pullback against the trend: 162 closed, avg -0.20R, 62% won.
-- 11 Dec 05:00 LTCUSD buy S4 @ 36.48 SL 35.955 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 197 closed, avg -0.08R, 62% won.
