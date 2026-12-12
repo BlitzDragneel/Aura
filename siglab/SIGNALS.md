@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 08:00 UTC
+Updated 2026-12-12 08:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-12 08:00 UTC
 
 ## Latest signals
 
+- 12 Dec 08:15 SOLUSD sell S1 @ 57.78 SL 58.243 → open
 - 12 Dec 08:00 ETHUSD sell S1 @ 1458.74 SL 1467.28 → open
 - 12 Dec 08:00 BTCUSD sell S1 @ 47467.6 SL 47787.08 → open
 - 12 Dec 07:45 DOGEUSD sell S1 @ 0.04766 SL 0.048 → open
@@ -171,4 +172,3 @@ Updated 2026-12-12 08:00 UTC
 - 11 Dec 08:00 DOGEUSD buy S3 @ 0.04673 SL 0.046229 → closed TP3 +1.07R. TP3 after 167 min (best 1.7R, worst -0.2R). Lesson so far: stretch fade against the trend: 194 closed, avg -0.05R, 66% won.
 - 11 Dec 08:00 XRPUSD buy S3 @ 0.7742 SL 0.766714 → closed TP2+BE +0.47R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 195 closed, avg -0.04R, 67% won.
 - 11 Dec 08:00 ETHUSD sell S2 @ 1433.15 SL 1449.34 → closed SL -1.06R. Stopped out after 35 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: breakout with the trend: 209 closed, avg +0.08R, 75% won.
-- 11 Dec 07:45 SUIUSD buy S3 @ 0.5681 SL 0.561814 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 193 closed, avg -0.05R, 66% won.
