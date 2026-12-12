@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-12 14:30 UTC
+Updated 2026-12-12 14:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-12 14:30 UTC
 
 ## Latest signals
 
+- 12 Dec 14:45 LTCUSD sell S3 @ 39.79 SL 40.253 → open
 - 12 Dec 14:30 XAUUSD buy S1 @ 3732.3 SL 3724.84 → open
 - 12 Dec 14:15 SOLUSD buy S2 @ 58.19 SL 57.815 → open
 - 12 Dec 13:30 ETHUSD buy S2 @ 1468.3 SL 1461.08 → open
@@ -171,4 +172,3 @@ Updated 2026-12-12 14:30 UTC
 - 11 Dec 14:00 NAS100 sell S5 @ 26001.69 SL 26146.94 → closed SL -1.01R. Stopped out after 83 min. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 130 closed, avg -0.04R, 62% won.
 - 11 Dec 14:00 BTCUSD sell S5 @ 46567.8 SL 47044.55 → closed TP3 +1.21R. TP3 after 58 min (best 1.9R, worst -0.3R). Lesson so far: session drive with the trend: 127 closed, avg -0.07R, 61% won.
 - 11 Dec 13:15 US30 sell S1 @ 49068.75 SL 49197.46 → closed SL -1.02R. Stopped out after 79 min. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 357 closed, avg +0.10R, 72% won.
-- 11 Dec 13:00 XAUUSD sell S1 @ 3718.3 SL 3739.69 → closed TP2+BE +0.52R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 358 closed, avg +0.10R, 72% won.
