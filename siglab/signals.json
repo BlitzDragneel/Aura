@@ -85680,14 +85680,22 @@
     0.781702
    ],
    "R": 0.0038429,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-12",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 0.7748,
+   "outcome": "TP3",
+   "R_ladder": 1.113,
+   "R_tp1": 0.577,
+   "pips": 56.6,
+   "closed_ms": 1797121200000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 65 min (best 2.0R, worst -0.3R). Lesson so far: stretch fade with the trend: 130 closed, avg -0.02R, 64% won."
   },
   {
    "id": "BTCUSD-S7-1797118200000",
@@ -85711,7 +85719,7 @@
     46777.33
    ],
    "R": 258.379,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -85720,7 +85728,15 @@
    "day": "2026-12-12",
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 47524.4,
+   "outcome": "SL",
+   "R_ladder": -1.039,
+   "R_tp1": -1.039,
+   "pips": -268.3,
+   "closed_ms": 1797121080000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 77 closed, avg -0.13R, 60% won."
   },
   {
    "id": "XAUUSD-S7-1797119100000",
@@ -86068,6 +86084,225 @@
    ],
    "day": "2026-12-13",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "BTCUSD-S4-1797121800000",
+   "symbol": "BTCUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1797121800000,
+   "ref_price": 47692.2,
+   "stop": 47973.74,
+   "targets": [
+    47553.68,
+    47346.47,
+    46945.29
+   ],
+   "R": 281.536,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-13",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "ETHUSD-S4-1797121800000",
+   "symbol": "ETHUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "expanding",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1797121800000,
+   "ref_price": 1461.95,
+   "stop": 1469.78,
+   "targets": [
+    1458.67,
+    1454.72,
+    1442.83
+   ],
+   "R": 7.834,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-13",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "SOLUSD-S4-1797121800000",
+   "symbol": "SOLUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1797121800000,
+   "ref_price": 57.36,
+   "stop": 57.736,
+   "targets": [
+    57.12,
+    56.81,
+    56.242
+   ],
+   "R": 0.3757,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-13",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "BNBUSD-S1-1797121800000",
+   "symbol": "BNBUSD",
+   "setup": "S1",
+   "side": "buy",
+   "why": "uptrend, price closed back above its short average after a dip",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "expanding",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1797121800000,
+   "ref_price": 450.69,
+   "stop": 448.64,
+   "targets": [
+    452.27,
+    453.29,
+    454.76
+   ],
+   "R": 2.045,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-13",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "ADAUSD-S4-1797121800000",
+   "symbol": "ADAUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1797121800000,
+   "ref_price": 0.1238,
+   "stop": 0.124707,
+   "targets": [
+    0.1232,
+    0.1226,
+    0.1215
+   ],
+   "R": 0.0009071,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-13",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "AVAXUSD-S1-1797121800000",
+   "symbol": "AVAXUSD",
+   "setup": "S1",
+   "side": "buy",
+   "why": "uptrend, price closed back above its short average after a dip",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1797121800000,
+   "ref_price": 5.735,
+   "stop": 5.6982,
+   "targets": [
+    5.765,
+    5.785,
+    5.83
+   ],
+   "R": 0.03679,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-13",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "LINKUSD-S4-1797121800000",
+   "symbol": "LINKUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1797121800000,
+   "ref_price": 7.158,
+   "stop": 7.2089,
+   "targets": [
+    7.126,
+    7.0898,
+    7.036
+   ],
+   "R": 0.05093,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-13",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -86291,11 +86526,11 @@
     "grade": "PROMISING"
    },
    "BTCUSD S7": {
-    "n": 14,
-    "avg_R": 0.035,
-    "t": 0.15,
-    "win": 0.643,
-    "total_R": 0.49,
+    "n": 15,
+    "avg_R": -0.037,
+    "t": -0.16,
+    "win": 0.6,
+    "total_R": -0.55,
     "grade": "PAPER"
    },
    "DOGEUSD S1": {
@@ -86875,11 +87110,11 @@
     "grade": "PAPER"
    },
    "XRPUSD S3": {
-    "n": 23,
-    "avg_R": -0.13,
-    "t": -0.81,
-    "win": 0.652,
-    "total_R": -2.98,
+    "n": 24,
+    "avg_R": -0.078,
+    "t": -0.48,
+    "win": 0.667,
+    "total_R": -1.87,
     "grade": "PAPER"
    },
    "XRPUSD S4": {
@@ -86931,11 +87166,11 @@
     "total_R": -21.12
    },
    "S3": {
-    "n": 339,
-    "avg_R": -0.014,
-    "t": -0.32,
-    "win": 0.664,
-    "total_R": -4.78
+    "n": 340,
+    "avg_R": -0.011,
+    "t": -0.25,
+    "win": 0.665,
+    "total_R": -3.67
    },
    "S4": {
     "n": 376,
@@ -86959,21 +87194,21 @@
     "total_R": 20.23
    },
    "S7": {
-    "n": 201,
-    "avg_R": 0.116,
-    "t": 1.88,
-    "win": 0.721,
-    "total_R": 23.28
+    "n": 202,
+    "avg_R": 0.11,
+    "t": 1.79,
+    "win": 0.718,
+    "total_R": 22.25
    }
   },
   "all": {
-   "n": 2167,
+   "n": 2169,
    "avg_R": -0.001,
    "t": -0.07,
    "win": 0.678,
-   "total_R": -2.68
+   "total_R": -2.6
   },
-  "open": 22
+  "open": 27
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -87180,18 +87415,18 @@
    "total_R": 12.52
   },
   "S3 | late": {
-   "n": 48,
-   "avg_R": 0.143,
-   "t": 1.41,
-   "win": 0.792,
-   "total_R": 6.84
+   "n": 49,
+   "avg_R": 0.162,
+   "t": 1.61,
+   "win": 0.796,
+   "total_R": 7.95
   },
   "S3 | normal": {
-   "n": 183,
-   "avg_R": 0.018,
-   "t": 0.3,
-   "win": 0.672,
-   "total_R": 3.28
+   "n": 184,
+   "avg_R": 0.024,
+   "t": 0.39,
+   "win": 0.674,
+   "total_R": 4.39
   },
   "S3 | vol high": {
    "n": 79,
@@ -87201,11 +87436,11 @@
    "total_R": -4.21
   },
   "S3 | vol low": {
-   "n": 55,
-   "avg_R": -0.129,
-   "t": -1.22,
-   "win": 0.6,
-   "total_R": -7.1
+   "n": 56,
+   "avg_R": -0.107,
+   "t": -1.01,
+   "win": 0.607,
+   "total_R": -5.99
   },
   "S3 | vol normal": {
    "n": 205,
@@ -87215,11 +87450,11 @@
    "total_R": 6.53
   },
   "S3 | with trend": {
-   "n": 130,
-   "avg_R": -0.019,
-   "t": -0.25,
-   "win": 0.638,
-   "total_R": -2.48
+   "n": 131,
+   "avg_R": -0.01,
+   "t": -0.14,
+   "win": 0.641,
+   "total_R": -1.36
   },
   "S4 | Asia": {
    "n": 298,
@@ -87460,11 +87695,11 @@
    "total_R": -0.79
   },
   "S7 | against trend": {
-   "n": 77,
-   "avg_R": -0.129,
-   "t": -1.36,
-   "win": 0.597,
-   "total_R": -9.96
+   "n": 78,
+   "avg_R": -0.141,
+   "t": -1.49,
+   "win": 0.59,
+   "total_R": -10.99
   },
   "S7 | compressed": {
    "n": 5,
@@ -87481,18 +87716,18 @@
    "total_R": 5.67
   },
   "S7 | late": {
-   "n": 19,
-   "avg_R": 0.25,
-   "t": 1.28,
-   "win": 0.737,
-   "total_R": 4.75
+   "n": 20,
+   "avg_R": 0.186,
+   "t": 0.95,
+   "win": 0.7,
+   "total_R": 3.72
   },
   "S7 | normal": {
-   "n": 115,
-   "avg_R": 0.183,
-   "t": 2.55,
-   "win": 0.765,
-   "total_R": 21.06
+   "n": 116,
+   "avg_R": 0.173,
+   "t": 2.39,
+   "win": 0.759,
+   "total_R": 20.02
   },
   "S7 | vol high": {
    "n": 93,
@@ -87509,11 +87744,11 @@
    "total_R": -0.84
   },
   "S7 | vol normal": {
-   "n": 106,
-   "avg_R": 0.042,
-   "t": 0.53,
-   "win": 0.689,
-   "total_R": 4.45
+   "n": 107,
+   "avg_R": 0.032,
+   "t": 0.41,
+   "win": 0.682,
+   "total_R": 3.41
   },
   "S7 | with trend": {
    "n": 124,

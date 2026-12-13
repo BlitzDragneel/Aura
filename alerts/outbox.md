@@ -3329,3 +3329,8 @@ Market now: trend up, volatility low, late session
 ⚡ Silver: BIG MOVE under way right now (moved -0.09 in the last hour, twice its normal hourly range), price ~43.84
 Market now: trend down, volatility low, late session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
+
+## 2026-12-13 00:31:13 UTC
+⚡ Bitcoin: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~47692.2
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.12R). Logged and scored anyway.
