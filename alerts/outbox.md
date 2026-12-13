@@ -3386,3 +3386,6 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Silver: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~43.9
 Market now: trend up, volatility low, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-13 20:30:57 UTC
+👀 Bitcoin day: WATCH at 47,966.10. Big move likely, direction unknown. scout: 45% chance of a big move in 4 h (top of its range; direction unknown)
