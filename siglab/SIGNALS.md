@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-13 04:00 UTC
+Updated 2026-12-13 04:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -34,7 +34,7 @@ Updated 2026-12-13 04:00 UTC
 | BTCUSD S7 | 15 | -0.037 | -0.16 | 0.6 | PAPER |
 | DOGEUSD S1 | 28 | 0.362 | 3.06 | 0.893 | PROMISING |
 | DOGEUSD S2 | 27 | -0.046 | -0.3 | 0.667 | PAPER |
-| DOGEUSD S3 | 26 | 0.226 | 1.4 | 0.769 | PROMISING |
+| DOGEUSD S3 | 27 | 0.221 | 1.42 | 0.778 | PROMISING |
 | DOGEUSD S4 | 28 | -0.098 | -0.63 | 0.607 | PAPER |
 | DOGEUSD S5 | 16 | -0.081 | -0.38 | 0.625 | PAPER |
 | DOGEUSD S6 | 20 | 0.17 | 1.23 | 0.85 | PROMISING |
@@ -119,7 +119,7 @@ Updated 2026-12-13 04:00 UTC
 - 13 Dec 03:00 ETHUSD sell S3 @ 1470.02 SL 1478.09 → open
 - 13 Dec 02:45 LTCUSD buy S4 @ 40.09 SL 39.586 → open
 - 13 Dec 02:45 AVAXUSD sell S3 @ 5.796 SL 5.8329 → open
-- 13 Dec 02:45 DOGEUSD sell S3 @ 0.0481 SL 0.048399 → open
+- 13 Dec 02:45 DOGEUSD sell S3 @ 0.0481 SL 0.048399 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 209 closed, avg -0.01R, 68% won.
 - 13 Dec 02:45 BNBUSD sell S3 @ 453.2 SL 455.29 → open
 - 13 Dec 02:45 XAUUSD buy S1 @ 3732.6 SL 3725.13 → open
 - 13 Dec 02:30 SUIUSD buy S2 @ 0.5838 SL 0.579271 → open
