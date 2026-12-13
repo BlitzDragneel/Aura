@@ -3374,3 +3374,10 @@ Market now: trend up, volatility low, Asia session
 ⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3732.6
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.29R). Logged and scored anyway.
+
+## 2026-12-13 11:00:51 UTC
+🌅 OMEGA morning read
+Bitcoin 47,667.70 | 1h trend flat | vol quiet | typical day range 3.69% | big 4h move chance 34% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,734.20 | 1h trend up | vol quiet | typical day range 1.91% | big 4h move chance 1% | day WATCH · swing WAIT · hold WAIT
+Silver 43.86 | 1h trend flat | vol quiet | typical day range 3.89% | big 4h move chance 46% | day WATCH · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
