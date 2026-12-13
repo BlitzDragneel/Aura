@@ -3359,3 +3359,8 @@ Market now: trend up, volatility low, Asia session
 ⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~43.93
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-13 05:15:53 UTC
+⚡ Bitcoin: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~48408.4
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
