@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-13 12:00 UTC
+Updated 2026-12-13 12:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Updated 2026-12-13 12:00 UTC
 | NAS100 S7 | 6 | -0.092 | -0.17 | 0.333 | PAPER |
 | SOLUSD S1 | 28 | -0.029 | -0.18 | 0.643 | PAPER |
 | SOLUSD S2 | 28 | -0.048 | -0.34 | 0.679 | PAPER |
-| SOLUSD S3 | 21 | -0.022 | -0.12 | 0.667 | PAPER |
+| SOLUSD S3 | 22 | 0.046 | 0.25 | 0.682 | PROMISING |
 | SOLUSD S4 | 28 | -0.12 | -0.84 | 0.643 | PAPER |
 | SOLUSD S5 | 17 | -0.038 | -0.21 | 0.706 | PAPER |
 | SOLUSD S6 | 20 | 0.003 | 0.01 | 0.6 | PROMISING |
@@ -117,7 +117,7 @@ Updated 2026-12-13 12:00 UTC
 - 13 Dec 05:30 XAGUSD buy S4 @ 43.92 SL 43.74 → open
 - 13 Dec 05:15 ADAUSD buy S2 @ 0.125 SL 0.12405 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 154 closed, avg -0.24R, 56% won.
 - 13 Dec 05:15 XRPUSD sell S3 @ 0.7898 SL 0.793893 → closed TP3 +1.18R. TP3 after 315 min (best 2.5R, worst -0.9R). Lesson so far: stretch fade against the trend: 214 closed, avg -0.03R, 67% won.
-- 13 Dec 05:15 SOLUSD sell S3 @ 58.3 SL 58.694 → open
+- 13 Dec 05:15 SOLUSD sell S3 @ 58.3 SL 58.694 → closed TP3 +1.48R. TP3 after 410 min (best 2.7R, worst -0.3R). Lesson so far: stretch fade with the trend: 133 closed, avg +0.01R, 65% won.
 - 13 Dec 05:15 SOLUSD buy S2 @ 58.3 SL 57.906 → closed SL -1.09R. Stopped out after 105 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 155 closed, avg -0.24R, 57% won.
 - 13 Dec 05:15 BTCUSD sell S3 @ 48408.4 SL 48677.41 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 213 closed, avg -0.03R, 67% won.
 - 13 Dec 05:15 BTCUSD buy S2 @ 48408.4 SL 48139.39 → closed TP1+BE +0.22R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 220 closed, avg +0.10R, 74% won.
