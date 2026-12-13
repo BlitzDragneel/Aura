@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-13 01:45 UTC
+Updated 2026-12-13 02:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Updated 2026-12-13 01:45 UTC
 | DOGEUSD S7 | 14 | -0.003 | -0.01 | 0.714 | PAPER |
 | ETHUSD S1 | 28 | 0.011 | 0.07 | 0.679 | PROMISING |
 | ETHUSD S2 | 27 | -0.004 | -0.03 | 0.741 | PAPER |
-| ETHUSD S3 | 25 | -0.158 | -0.88 | 0.56 | PAPER |
+| ETHUSD S3 | 26 | -0.102 | -0.56 | 0.577 | PAPER |
 | ETHUSD S4 | 28 | -0.092 | -0.68 | 0.679 | PAPER |
 | ETHUSD S5 | 17 | 0.046 | 0.24 | 0.706 | PROMISING |
 | ETHUSD S6 | 20 | 0.117 | 0.57 | 0.7 | PROMISING |
@@ -88,7 +88,7 @@ Updated 2026-12-13 01:45 UTC
 | US30 S5 | 10 | 0.388 | 1.0 | 0.7 | PAPER |
 | US30 S6 | 9 | 0.308 | 0.65 | 0.667 | PAPER |
 | US30 S7 | 9 | 0.494 | 0.74 | 0.556 | PAPER |
-| XAGUSD S1 | 26 | -0.017 | -0.12 | 0.615 | PAPER |
+| XAGUSD S1 | 27 | -0.028 | -0.2 | 0.593 | PAPER |
 | XAGUSD S2 | 26 | -0.238 | -1.54 | 0.577 | PAPER |
 | XAGUSD S3 | 26 | 0.058 | 0.41 | 0.731 | PROMISING |
 | XAGUSD S4 | 28 | -0.336 | -2.68 | 0.5 | PAPER |
@@ -136,7 +136,7 @@ Updated 2026-12-13 01:45 UTC
 - 12 Dec 23:45 XAUUSD sell S7 @ 3731.7 SL 3739.16 → open
 - 12 Dec 23:30 BTCUSD sell S7 @ 47524.3 SL 47782.68 → closed SL -1.04R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 77 closed, avg -0.13R, 60% won.
 - 12 Dec 23:15 XRPUSD buy S3 @ 0.7747 SL 0.770857 → closed TP3 +1.11R. TP3 after 65 min (best 2.0R, worst -0.3R). Lesson so far: stretch fade with the trend: 130 closed, avg -0.02R, 64% won.
-- 12 Dec 23:15 ETHUSD buy S3 @ 1453.51 SL 1446.33 → open
+- 12 Dec 23:15 ETHUSD buy S3 @ 1453.51 SL 1446.33 → closed TP3 +1.30R. TP3 after 163 min (best 2.0R, worst -0.4R). Lesson so far: stretch fade with the trend: 131 closed, avg -0.01R, 64% won.
 - 12 Dec 23:15 BTCUSD buy S3 @ 47479.8 SL 47221.42 → open
 - 12 Dec 22:45 XAGUSD buy S7 @ 43.93 SL 43.75 → open
 - 12 Dec 21:45 BNBUSD sell S3 @ 452.39 SL 454.37 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 206 closed, avg -0.02R, 68% won.
