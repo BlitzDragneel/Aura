@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-13 01:00 UTC
+Updated 2026-12-13 01:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ Updated 2026-12-13 01:00 UTC
 | DOGEUSD S1 | 27 | 0.335 | 2.8 | 0.889 | PROMISING |
 | DOGEUSD S2 | 27 | -0.046 | -0.3 | 0.667 | PAPER |
 | DOGEUSD S3 | 26 | 0.226 | 1.4 | 0.769 | PROMISING |
-| DOGEUSD S4 | 27 | -0.061 | -0.39 | 0.63 | PAPER |
+| DOGEUSD S4 | 28 | -0.098 | -0.63 | 0.607 | PAPER |
 | DOGEUSD S5 | 16 | -0.081 | -0.38 | 0.625 | PAPER |
 | DOGEUSD S6 | 20 | 0.17 | 1.23 | 0.85 | PROMISING |
 | DOGEUSD S7 | 14 | -0.003 | -0.01 | 0.714 | PAPER |
@@ -112,6 +112,7 @@ Updated 2026-12-13 01:00 UTC
 
 ## Latest signals
 
+- 13 Dec 01:15 XAGUSD sell S1 @ 43.85 SL 44.03 → open
 - 13 Dec 01:00 ADAUSD sell S1 @ 0.1238 SL 0.12475 → open
 - 13 Dec 00:45 ETHUSD buy S1 @ 1462.85 SL 1455.02 → open
 - 13 Dec 00:30 LINKUSD sell S4 @ 7.158 SL 7.2089 → open
@@ -127,7 +128,7 @@ Updated 2026-12-13 01:00 UTC
 - 13 Dec 00:15 XRPUSD sell S4 @ 0.7791 SL 0.78315 → open
 - 13 Dec 00:15 BNBUSD sell S4 @ 450.08 SL 452.12 → open
 - 13 Dec 00:00 LTCUSD buy S1 @ 39.79 SL 39.287 → open
-- 13 Dec 00:00 DOGEUSD sell S4 @ 0.04755 SL 0.04784 → open
+- 13 Dec 00:00 DOGEUSD sell S4 @ 0.04755 SL 0.04784 → closed SL -1.10R. Stopped out after 61 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 174 closed, avg -0.16R, 63% won.
 - 13 Dec 00:00 XAGUSD sell S7 @ 43.84 SL 44.02 → open
 - 13 Dec 00:00 XAUUSD sell S7 @ 3731.6 SL 3739.06 → open
 - 13 Dec 00:00 XAUUSD buy S3 @ 3731.6 SL 3724.14 → open
@@ -171,4 +172,3 @@ Updated 2026-12-13 01:00 UTC
 - 12 Dec 03:30 LINKUSD sell S1 @ 7.205 SL 7.2842 → closed SL -1.05R. Stopped out after 75 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 359 closed, avg +0.10R, 72% won.
 - 12 Dec 02:30 DOGEUSD buy S4 @ 0.04748 SL 0.046985 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 172 closed, avg -0.17R, 63% won.
 - 12 Dec 02:30 BNBUSD buy S4 @ 446.76 SL 442.95 → open
-- 12 Dec 02:00 XAGUSD sell S1 @ 43.78 SL 44.115 → open
