@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-13 16:15 UTC
+Updated 2026-12-13 16:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -90,7 +90,7 @@ Updated 2026-12-13 16:15 UTC
 | US30 S7 | 9 | 0.494 | 0.74 | 0.556 | PAPER |
 | XAGUSD S1 | 27 | -0.028 | -0.2 | 0.593 | PAPER |
 | XAGUSD S2 | 27 | -0.229 | -1.54 | 0.556 | PAPER |
-| XAGUSD S3 | 26 | 0.058 | 0.41 | 0.731 | PROMISING |
+| XAGUSD S3 | 27 | 0.039 | 0.28 | 0.704 | PROMISING |
 | XAGUSD S4 | 28 | -0.336 | -2.68 | 0.5 | PAPER |
 | XAGUSD S5 | 16 | -0.036 | -0.19 | 0.688 | PAPER |
 | XAGUSD S6 | 20 | -0.217 | -1.66 | 0.7 | PAPER |
@@ -171,4 +171,4 @@ Updated 2026-12-13 16:15 UTC
 - 12 Dec 21:45 BNBUSD sell S3 @ 452.39 SL 454.37 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 206 closed, avg -0.02R, 68% won.
 - 12 Dec 19:00 ADAUSD buy S3 @ 0.1237 SL 0.122871 → closed TP2+BE +0.47R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 207 closed, avg -0.02R, 68% won.
 - 12 Dec 18:30 SOLUSD buy S3 @ 57.31 SL 56.958 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 207 closed, avg -0.02R, 68% won.
-- 12 Dec 16:15 XAGUSD sell S3 @ 43.86 SL 44.04 → open
+- 12 Dec 16:15 XAGUSD sell S3 @ 43.86 SL 44.04 → closed timeout -0.44R. Closed at the 24-hour limit (timeout); the move stalled (best 0.2R, worst -0.7R). Lesson so far: stretch fade with the trend: 134 closed, avg +0.02R, 65% won.
