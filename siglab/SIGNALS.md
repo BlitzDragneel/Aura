@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-13 21:45 UTC
+Updated 2026-12-13 22:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -96,7 +96,7 @@ Updated 2026-12-13 21:45 UTC
 | XAGUSD S6 | 20 | -0.217 | -1.66 | 0.7 | PAPER |
 | XAGUSD S7 | 15 | -0.129 | -0.66 | 0.667 | PAPER |
 | XAUUSD S1 | 28 | 0.178 | 1.27 | 0.75 | PROMISING |
-| XAUUSD S2 | 27 | -0.185 | -1.35 | 0.593 | PAPER |
+| XAUUSD S2 | 28 | -0.176 | -1.33 | 0.607 | PAPER |
 | XAUUSD S3 | 27 | -0.045 | -0.38 | 0.741 | PAPER |
 | XAUUSD S4 | 28 | 0.103 | 0.73 | 0.679 | PROMISING |
 | XAUUSD S5 | 19 | 0.015 | 0.09 | 0.737 | PROMISING |
@@ -115,7 +115,7 @@ Updated 2026-12-13 21:45 UTC
 - 13 Dec 19:45 LTCUSD sell S3 @ 40.56 SL 41.044 → closed TP3 +0.87R. TP3 after 105 min (best 1.4R, worst -0.1R). Lesson so far: stretch fade against the trend: 216 closed, avg -0.02R, 67% won.
 - 13 Dec 13:45 LTCUSD sell S2 @ 39.64 SL 40.156 → closed SL -1.04R. Stopped out after 277 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 157 closed, avg -0.24R, 56% won.
 - 13 Dec 13:45 XAGUSD buy S2 @ 43.9 SL 43.72 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 222 closed, avg +0.11R, 75% won.
-- 13 Dec 09:45 XAUUSD sell S2 @ 3732.6 SL 3740.07 → open
+- 13 Dec 09:45 XAUUSD sell S2 @ 3732.6 SL 3740.07 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 158 closed, avg -0.25R, 56% won.
 - 13 Dec 09:30 SOLUSD buy S1 @ 57.97 SL 57.542 → closed SL -1.08R. Stopped out after 60 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 383 closed, avg +0.09R, 71% won.
 - 13 Dec 05:30 XAGUSD buy S4 @ 43.92 SL 43.74 → open
 - 13 Dec 05:15 ADAUSD buy S2 @ 0.125 SL 0.12405 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 154 closed, avg -0.24R, 56% won.
