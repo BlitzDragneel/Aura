@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-13 09:15 UTC
+Updated 2026-12-13 09:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-13 09:15 UTC
 
 ## Latest signals
 
+- 13 Dec 09:30 SOLUSD buy S1 @ 57.97 SL 57.542 → open
 - 13 Dec 05:30 XAGUSD buy S4 @ 43.92 SL 43.74 → open
 - 13 Dec 05:15 ADAUSD buy S2 @ 0.125 SL 0.12405 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 154 closed, avg -0.24R, 56% won.
 - 13 Dec 05:15 XRPUSD sell S3 @ 0.7898 SL 0.793893 → open
@@ -171,4 +172,3 @@ Updated 2026-12-13 09:15 UTC
 - 12 Dec 16:15 XAGUSD buy S2 @ 43.86 SL 43.68 → open
 - 12 Dec 14:45 LTCUSD sell S3 @ 39.79 SL 40.253 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 204 closed, avg -0.02R, 68% won.
 - 12 Dec 14:30 XAUUSD buy S1 @ 3732.3 SL 3724.84 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 370 closed, avg +0.08R, 71% won.
-- 12 Dec 14:15 SOLUSD buy S2 @ 58.19 SL 57.815 → closed SL -1.09R. Stopped out after 81 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 150 closed, avg -0.25R, 56% won.
