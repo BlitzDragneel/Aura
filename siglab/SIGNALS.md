@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-13 01:15 UTC
+Updated 2026-12-13 01:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -98,7 +98,7 @@ Updated 2026-12-13 01:15 UTC
 | XAUUSD S1 | 27 | 0.175 | 1.2 | 0.741 | PROMISING |
 | XAUUSD S2 | 26 | -0.198 | -1.4 | 0.577 | PAPER |
 | XAUUSD S3 | 26 | -0.057 | -0.47 | 0.731 | PAPER |
-| XAUUSD S4 | 26 | 0.108 | 0.71 | 0.692 | PROMISING |
+| XAUUSD S4 | 27 | 0.104 | 0.71 | 0.667 | PROMISING |
 | XAUUSD S5 | 19 | 0.015 | 0.09 | 0.737 | PROMISING |
 | XAUUSD S6 | 20 | -0.085 | -0.5 | 0.65 | PAPER |
 | XAUUSD S7 | 15 | -0.003 | -0.02 | 0.733 | PAPER |
@@ -112,6 +112,7 @@ Updated 2026-12-13 01:15 UTC
 
 ## Latest signals
 
+- 13 Dec 01:30 BTCUSD buy S1 @ 47794.6 SL 47506.61 → open
 - 13 Dec 01:15 XAGUSD sell S1 @ 43.85 SL 44.03 → open
 - 13 Dec 01:00 ADAUSD sell S1 @ 0.1238 SL 0.12475 → open
 - 13 Dec 00:45 ETHUSD buy S1 @ 1462.85 SL 1455.02 → open
@@ -171,4 +172,3 @@ Updated 2026-12-13 01:15 UTC
 - 12 Dec 03:45 LTCUSD sell S2 @ 37.89 SL 38.784 → closed SL -1.02R. Stopped out after 391 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 147 closed, avg -0.26R, 56% won.
 - 12 Dec 03:30 LINKUSD sell S1 @ 7.205 SL 7.2842 → closed SL -1.05R. Stopped out after 75 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 359 closed, avg +0.10R, 72% won.
 - 12 Dec 02:30 DOGEUSD buy S4 @ 0.04748 SL 0.046985 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 172 closed, avg -0.17R, 63% won.
-- 12 Dec 02:30 BNBUSD buy S4 @ 446.76 SL 442.95 → open
