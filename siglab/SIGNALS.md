@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-13 22:00 UTC
+Updated 2026-12-13 22:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-13 22:00 UTC
 
 ## Latest signals
 
+- 13 Dec 22:15 SUIUSD buy S3 @ 0.5779 SL 0.573893 → open
 - 13 Dec 19:45 LTCUSD sell S3 @ 40.56 SL 41.044 → closed TP3 +0.87R. TP3 after 105 min (best 1.4R, worst -0.1R). Lesson so far: stretch fade against the trend: 216 closed, avg -0.02R, 67% won.
 - 13 Dec 13:45 LTCUSD sell S2 @ 39.64 SL 40.156 → closed SL -1.04R. Stopped out after 277 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 157 closed, avg -0.24R, 56% won.
 - 13 Dec 13:45 XAGUSD buy S2 @ 43.9 SL 43.72 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 222 closed, avg +0.11R, 75% won.
@@ -171,4 +172,3 @@ Updated 2026-12-13 22:00 UTC
 - 12 Dec 22:45 XAGUSD buy S7 @ 43.93 SL 43.75 → open
 - 12 Dec 21:45 BNBUSD sell S3 @ 452.39 SL 454.37 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 206 closed, avg -0.02R, 68% won.
 - 12 Dec 19:00 ADAUSD buy S3 @ 0.1237 SL 0.122871 → closed TP2+BE +0.47R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 207 closed, avg -0.02R, 68% won.
-- 12 Dec 18:30 SOLUSD buy S3 @ 57.31 SL 56.958 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 207 closed, avg -0.02R, 68% won.
