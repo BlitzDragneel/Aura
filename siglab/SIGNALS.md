@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-13 04:31 UTC
+Updated 2026-12-13 04:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-13 04:31 UTC
 
 ## Latest signals
 
+- 13 Dec 04:45 SUIUSD buy S1 @ 0.5826 SL 0.577807 → open
 - 13 Dec 04:00 LINKUSD sell S1 @ 7.171 SL 7.2245 → open
 - 13 Dec 03:15 XRPUSD buy S2 @ 0.7836 SL 0.779464 → open
 - 13 Dec 03:15 ETHUSD buy S2 @ 1472.32 SL 1464.25 → open
@@ -171,4 +172,3 @@ Updated 2026-12-13 04:31 UTC
 - 12 Dec 08:30 AVAXUSD buy S1 @ 5.848 SL 5.7824 → closed SL -1.05R. Stopped out after 324 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 365 closed, avg +0.09R, 71% won.
 - 12 Dec 08:30 BNBUSD buy S1 @ 449.2 SL 446.87 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 363 closed, avg +0.09R, 71% won.
 - 12 Dec 08:15 SOLUSD sell S1 @ 57.78 SL 58.243 → closed SL -1.07R. Stopped out after 355 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 366 closed, avg +0.08R, 71% won.
-- 12 Dec 08:00 ETHUSD sell S1 @ 1458.74 SL 1467.28 → closed SL -1.12R. Stopped out after 70 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 361 closed, avg +0.09R, 72% won.
