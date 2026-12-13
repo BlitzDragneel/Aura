@@ -3381,3 +3381,8 @@ Bitcoin 47,667.70 | 1h trend flat | vol quiet | typical day range 3.69% | big 4h
 Gold 3,734.20 | 1h trend up | vol quiet | typical day range 1.91% | big 4h move chance 1% | day WATCH · swing WAIT · hold WAIT
 Silver 43.86 | 1h trend flat | vol quiet | typical day range 3.89% | big 4h move chance 46% | day WATCH · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-13 13:45:59 UTC
+⚡ Silver: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~43.9
+Market now: trend up, volatility low, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
