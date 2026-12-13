@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-13 22:45 UTC
+Updated 2026-12-13 23:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -94,7 +94,7 @@ Updated 2026-12-13 22:45 UTC
 | XAGUSD S4 | 28 | -0.336 | -2.68 | 0.5 | PAPER |
 | XAGUSD S5 | 16 | -0.036 | -0.19 | 0.688 | PAPER |
 | XAGUSD S6 | 20 | -0.217 | -1.66 | 0.7 | PAPER |
-| XAGUSD S7 | 15 | -0.129 | -0.66 | 0.667 | PAPER |
+| XAGUSD S7 | 16 | -0.143 | -0.77 | 0.625 | PAPER |
 | XAUUSD S1 | 28 | 0.178 | 1.27 | 0.75 | PROMISING |
 | XAUUSD S2 | 28 | -0.176 | -1.33 | 0.607 | PAPER |
 | XAUUSD S3 | 27 | -0.045 | -0.38 | 0.741 | PAPER |
@@ -169,6 +169,6 @@ Updated 2026-12-13 22:45 UTC
 - 12 Dec 23:15 XRPUSD buy S3 @ 0.7747 SL 0.770857 → closed TP3 +1.11R. TP3 after 65 min (best 2.0R, worst -0.3R). Lesson so far: stretch fade with the trend: 130 closed, avg -0.02R, 64% won.
 - 12 Dec 23:15 ETHUSD buy S3 @ 1453.51 SL 1446.33 → closed TP3 +1.30R. TP3 after 163 min (best 2.0R, worst -0.4R). Lesson so far: stretch fade with the trend: 131 closed, avg -0.01R, 64% won.
 - 12 Dec 23:15 BTCUSD buy S3 @ 47479.8 SL 47221.42 → closed TP3 +1.28R. TP3 after 225 min (best 2.0R, worst -0.4R). Lesson so far: stretch fade with the trend: 132 closed, avg -0.00R, 64% won.
-- 12 Dec 22:45 XAGUSD buy S7 @ 43.93 SL 43.75 → open
+- 12 Dec 22:45 XAGUSD buy S7 @ 43.93 SL 43.75 → closed timeout -0.35R. Closed at the 24-hour limit (timeout); the move stalled (best 0.4R, worst -0.8R). Lesson so far: big move against the trend: 80 closed, avg -0.14R, 60% won.
 - 12 Dec 21:45 BNBUSD sell S3 @ 452.39 SL 454.37 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 206 closed, avg -0.02R, 68% won.
 - 12 Dec 19:00 ADAUSD buy S3 @ 0.1237 SL 0.122871 → closed TP2+BE +0.47R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 207 closed, avg -0.02R, 68% won.
