@@ -15,17 +15,17 @@ Built automatically from the research findings, the approved rules and my own fo
 - brief. Day rules were searched on PAXG 2020–23 (hourly correlation with GC 0.984) and checked on GC 1h 2026.
 - Not available: Dukascopy (not attempted); BLS calendars answer 403, so CPI/NFP/PPI were skipped. FOMC dates come from
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 660 readings scored; big moves followed 14% of them, 10% after a WATCH (186 WATCH readings).
+- My own record: 661 readings scored; big moves followed 14% of them, 10% after a WATCH (187 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 640 readings scored; big moves followed 26% of them, 32% after a WATCH (260 WATCH readings).
+- My own record: 641 readings scored; big moves followed 26% of them, 32% after a WATCH (260 WATCH readings).
 
 ## Holding (weeks-months)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 488 readings scored; big moves followed 30% of them - too few to judge yet.
+- My own record: 489 readings scored; big moves followed 29% of them - too few to judge yet.
 
 ## Habits I measure myself
 
@@ -36,7 +36,7 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 3732.6; volatility regime quiet (hourly ATR 0.032% of price, 1.4th percentile).
+- Price 3733.4; volatility regime quiet (hourly ATR 0.036% of price, 2.5th percentile).
 - spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.
 - Spot XAUUSD 3729.28 (stale: market closed).
 
