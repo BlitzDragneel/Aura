@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-14T00:30:57.495468+00:00",
+ "asof": "2026-12-14T00:45:55.990897+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 44.07,
-  "bar": "2026-12-14T00:15:00+00:00",
+  "price": 44.01,
+  "bar": "2026-12-14T00:30:00+00:00",
   "trend": {
    "15m": {
-    "state": "up",
-    "close": 44.07,
-    "ma20": 43.9375,
-    "ma50": 43.915200000000006,
-    "slope_atr": 0.28,
-    "bar": "2026-12-14T00:15:00+00:00"
+    "state": "flat",
+    "close": 44.01,
+    "ma20": 43.939499999999995,
+    "ma50": 43.91780000000001,
+    "slope_atr": 0.21,
+    "bar": "2026-12-14T00:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,15 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.36,
   "spot": {
-   "price": 43.969,
-   "bid": 43.9397,
-   "ask": 43.9983,
-   "spread": 0.0586,
+   "price": 44.031000000000006,
+   "bid": 44.0037,
+   "ask": 44.0583,
+   "spread": 0.0546,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.23
+   "perp_premium_pct": -0.048
   },
   "funding": {
    "rate": 0.0,
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 44.07; volatility regime quiet (hourly ATR 0.174% of price, 9.7th percentile).",
-    "Spot XAGUSD 43.97; the perpetual trades +0.23% from spot."
+    "Price 44.01; volatility regime quiet (hourly ATR 0.174% of price, 9.7th percentile).",
+    "Spot XAGUSD 44.03; the perpetual trades -0.05% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2765,
+ "runs": 2766,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
