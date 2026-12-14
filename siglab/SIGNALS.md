@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 05:30 UTC
+Updated 2026-12-14 05:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Updated 2026-12-14 05:30 UTC
 | LTCUSD S1 | 30 | 0.099 | 0.63 | 0.7 | PROMISING |
 | LTCUSD S2 | 29 | -0.354 | -2.65 | 0.517 | PAPER |
 | LTCUSD S3 | 27 | -0.06 | -0.4 | 0.667 | PAPER |
-| LTCUSD S4 | 29 | 0.057 | 0.36 | 0.69 | PROMISING |
+| LTCUSD S4 | 30 | 0.019 | 0.12 | 0.667 | PROMISING |
 | LTCUSD S5 | 19 | -0.238 | -1.37 | 0.579 | PAPER |
 | LTCUSD S6 | 20 | 0.003 | 0.01 | 0.65 | PROMISING |
 | LTCUSD S7 | 12 | 0.59 | 3.03 | 0.917 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-14 05:30 UTC
 
 ## Latest signals
 
-- 14 Dec 03:30 LTCUSD buy S4 @ 40.27 SL 39.834 → open
+- 14 Dec 03:30 LTCUSD buy S4 @ 40.27 SL 39.834 → closed SL -1.06R. Stopped out after 120 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.8R). Lesson so far: fib pullback with the trend: 217 closed, avg -0.10R, 60% won.
 - 14 Dec 02:45 LINKUSD buy S2 @ 7.299 SL 7.2464 → closed SL -1.08R. Stopped out after 35 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout with the trend: 228 closed, avg +0.09R, 73% won.
 - 14 Dec 02:45 ADAUSD sell S3 @ 0.1261 SL 0.127057 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 137 closed, avg +0.02R, 65% won.
 - 14 Dec 02:30 LTCUSD buy S2 @ 40.18 SL 39.754 → closed TP1+BE +0.22R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 228 closed, avg +0.09R, 73% won.
