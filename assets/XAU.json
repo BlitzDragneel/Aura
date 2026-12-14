@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-14T21:00:55.540918+00:00",
+ "asof": "2026-12-14T21:15:46.794381+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3667.1,
-  "bar": "2026-12-14T20:45:00+00:00",
+  "price": 3670.2,
+  "bar": "2026-12-14T21:00:00+00:00",
   "trend": {
    "15m": {
-    "state": "down",
-    "close": 3667.1,
-    "ma20": 3670.285,
-    "ma50": 3685.5119999999997,
-    "slope_atr": -0.53,
-    "bar": "2026-12-14T20:45:00+00:00"
+    "state": "flat",
+    "close": 3670.2,
+    "ma20": 3669.6799999999994,
+    "ma50": 3685.042,
+    "slope_atr": -0.47,
+    "bar": "2026-12-14T21:00:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -94,18 +94,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.27,
   "spot": {
-   "price": 3661.335,
-   "bid": 3661.016,
-   "ask": 3661.654,
-   "spread": 0.638,
-   "age_s": 0,
+   "price": 3664.5654999999997,
+   "bid": 3664.248,
+   "ask": 3664.883,
+   "spread": 0.635,
+   "age_s": 2,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.157
+   "perp_premium_pct": 0.154
   },
   "funding": {
-   "rate": 1.94858152587e-05,
+   "rate": 2.78000970122e-05,
    "next_time": 1797292800000,
    "source": "okx-swap"
   },
@@ -257,9 +257,9 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3667.1; volatility regime normal (hourly ATR 0.443% of price, 46.3th percentile).",
+    "Price 3670.2; volatility regime normal (hourly ATR 0.443% of price, 46.3th percentile).",
     "CME daily break (21-22 UTC): spot quotes pause.",
-    "Spot XAUUSD 3661.34; the perpetual trades +0.16% from spot."
+    "Spot XAUUSD 3664.57; the perpetual trades +0.15% from spot."
    ]
   },
   {
@@ -269,6 +269,6 @@
    ]
   }
  ],
- "runs": 2848,
+ "runs": 2849,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
