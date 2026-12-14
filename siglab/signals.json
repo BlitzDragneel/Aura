@@ -89702,14 +89702,22 @@
     1498.53
    ],
    "R": 12.081,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-14",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 1482.97,
+   "outcome": "SL",
+   "R_ladder": -1.083,
+   "R_tp1": -1.083,
+   "pips": -130.9,
+   "closed_ms": 1797237420000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 97 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 198 closed, avg +0.09R, 76% won."
   },
   {
    "id": "SOLUSD-S6-1797231600000",
@@ -89764,14 +89772,22 @@
     451.35
    ],
    "R": 2.827,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-14",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 447.22,
+   "outcome": "SL",
+   "R_ladder": -1.095,
+   "R_tp1": -1.095,
+   "pips": -69.1,
+   "closed_ms": 1797237360000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 96 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: daily bias against the trend: 89 closed, avg -0.05R, 58% won."
   },
   {
    "id": "XRPUSD-S6-1797231600000",
@@ -90534,6 +90550,37 @@
    ],
    "day": "2026-12-14",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "DOGEUSD-S3-1797237900000",
+   "symbol": "DOGEUSD",
+   "setup": "S3",
+   "side": "buy",
+   "why": "stretched far below its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1797237900000,
+   "ref_price": 0.04752,
+   "stop": 0.047144,
+   "targets": [
+    0.047744,
+    0.047886,
+    0.048108
+   ],
+   "R": 0.0003764,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-14",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -90693,11 +90740,11 @@
     "grade": "PAPER"
    },
    "BNBUSD S6": {
-    "n": 20,
-    "avg_R": 0.234,
-    "t": 1.34,
-    "win": 0.8,
-    "total_R": 4.67,
+    "n": 21,
+    "avg_R": 0.17,
+    "t": 0.96,
+    "win": 0.762,
+    "total_R": 3.58,
     "grade": "PROMISING"
    },
    "BNBUSD S7": {
@@ -90861,11 +90908,11 @@
     "grade": "PROMISING"
    },
    "ETHUSD S6": {
-    "n": 20,
-    "avg_R": 0.117,
-    "t": 0.57,
-    "win": 0.7,
-    "total_R": 2.33,
+    "n": 21,
+    "avg_R": 0.06,
+    "t": 0.29,
+    "win": 0.667,
+    "total_R": 1.25,
     "grade": "PROMISING"
    },
    "ETHUSD S7": {
@@ -91418,11 +91465,11 @@
     "total_R": -6.38
    },
    "S6": {
-    "n": 287,
-    "avg_R": 0.05,
-    "t": 1.03,
-    "win": 0.707,
-    "total_R": 14.33
+    "n": 289,
+    "avg_R": 0.042,
+    "t": 0.87,
+    "win": 0.702,
+    "total_R": 12.15
    },
    "S7": {
     "n": 208,
@@ -91433,13 +91480,13 @@
    }
   },
   "all": {
-   "n": 2285,
-   "avg_R": -0.009,
-   "t": -0.51,
-   "win": 0.67,
-   "total_R": -19.61
+   "n": 2287,
+   "avg_R": -0.01,
+   "t": -0.57,
+   "win": 0.669,
+   "total_R": -21.79
   },
-  "open": 16
+  "open": 15
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -91842,18 +91889,18 @@
    "total_R": -4.45
   },
   "S6 | Asia": {
-   "n": 287,
-   "avg_R": 0.05,
-   "t": 1.03,
-   "win": 0.707,
-   "total_R": 14.33
+   "n": 289,
+   "avg_R": 0.042,
+   "t": 0.87,
+   "win": 0.702,
+   "total_R": 12.15
   },
   "S6 | against trend": {
-   "n": 89,
-   "avg_R": -0.046,
-   "t": -0.46,
-   "win": 0.584,
-   "total_R": -4.11
+   "n": 90,
+   "avg_R": -0.058,
+   "t": -0.58,
+   "win": 0.578,
+   "total_R": -5.2
   },
   "S6 | compressed": {
    "n": 142,
@@ -91870,11 +91917,11 @@
    "total_R": 1.66
   },
   "S6 | normal": {
-   "n": 132,
-   "avg_R": 0.011,
-   "t": 0.16,
-   "win": 0.697,
-   "total_R": 1.47
+   "n": 134,
+   "avg_R": -0.005,
+   "t": -0.08,
+   "win": 0.687,
+   "total_R": -0.71
   },
   "S6 | vol high": {
    "n": 42,
@@ -91891,18 +91938,18 @@
    "total_R": 11.9
   },
   "S6 | vol normal": {
-   "n": 186,
-   "avg_R": -0.031,
-   "t": -0.55,
-   "win": 0.677,
-   "total_R": -5.84
+   "n": 188,
+   "avg_R": -0.043,
+   "t": -0.74,
+   "win": 0.67,
+   "total_R": -8.02
   },
   "S6 | with trend": {
-   "n": 198,
-   "avg_R": 0.093,
-   "t": 1.75,
-   "win": 0.763,
-   "total_R": 18.44
+   "n": 199,
+   "avg_R": 0.087,
+   "t": 1.64,
+   "win": 0.759,
+   "total_R": 17.35
   },
   "S7 | Asia": {
    "n": 56,
