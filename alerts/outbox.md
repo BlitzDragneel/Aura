@@ -3403,3 +3403,12 @@ Earning trust: ADAUSD S1 (PROMISING, 28 closed, +0.09R), ADAUSD S3 (PROMISING, 2
 
 ## 2026-12-13 22:15:47 UTC
 👀 Bitcoin day: WATCH at 47,700.00. Big move likely, direction unknown. scout: 51% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-14 00:01:07 UTC
+⚡ Gold: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~3741.5
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+⚡ Gold: BIG MOVE under way right now (moved +9.20 in the last hour, twice its normal hourly range), price ~3741.5
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.
