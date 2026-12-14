@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 08:45 UTC
+Updated 2026-12-14 09:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -22,7 +22,7 @@ Updated 2026-12-14 08:45 UTC
 | BNBUSD S2 | 29 | 0.068 | 0.49 | 0.759 | PROMISING |
 | BNBUSD S3 | 26 | -0.182 | -1.06 | 0.5 | PAPER |
 | BNBUSD S4 | 30 | -0.482 | -3.69 | 0.433 | PAPER |
-| BNBUSD S5 | 14 | -0.005 | -0.02 | 0.714 | PAPER |
+| BNBUSD S5 | 15 | -0.001 | -0.0 | 0.733 | PAPER |
 | BNBUSD S6 | 21 | 0.17 | 0.96 | 0.762 | PROMISING |
 | BNBUSD S7 | 16 | 0.014 | 0.07 | 0.688 | PROMISING |
 | BTCUSD S1 | 29 | 0.043 | 0.27 | 0.655 | PROMISING |
@@ -121,7 +121,7 @@ Updated 2026-12-14 08:45 UTC
 - 14 Dec 07:30 DOGEUSD sell S5 @ 0.04791 SL 0.048284 → open
 - 14 Dec 07:30 DOGEUSD sell S2 @ 0.04791 SL 0.048284 → open
 - 14 Dec 07:30 XRPUSD sell S5 @ 0.7825 SL 0.7886 → open
-- 14 Dec 07:30 BNBUSD sell S5 @ 445.75 SL 448.58 → open
+- 14 Dec 07:30 BNBUSD sell S5 @ 445.75 SL 448.58 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 136 closed, avg -0.03R, 63% won.
 - 14 Dec 07:30 SOLUSD sell S5 @ 57.69 SL 58.211 → open
 - 14 Dec 07:30 ETHUSD sell S5 @ 1478.92 SL 1491.0 → open
 - 14 Dec 07:30 BTCUSD sell S5 @ 47258.6 SL 47626.26 → open
