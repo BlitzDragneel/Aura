@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 23:01 UTC
+Updated 2026-12-14 23:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Updated 2026-12-14 23:01 UTC
 | BTCUSD S4 | 30 | -0.042 | -0.31 | 0.667 | PAPER |
 | BTCUSD S5 | 15 | 0.085 | 0.43 | 0.733 | PROMISING |
 | BTCUSD S6 | 21 | 0.363 | 2.36 | 0.857 | PROMISING |
-| BTCUSD S7 | 15 | -0.037 | -0.16 | 0.6 | PAPER |
+| BTCUSD S7 | 16 | -0.027 | -0.12 | 0.625 | PAPER |
 | DOGEUSD S1 | 29 | 0.354 | 3.09 | 0.897 | PROMISING |
 | DOGEUSD S2 | 29 | 0.024 | 0.16 | 0.69 | PROMISING |
 | DOGEUSD S3 | 28 | 0.175 | 1.11 | 0.75 | PROMISING |
@@ -108,13 +108,13 @@ Updated 2026-12-14 23:01 UTC
 | XRPUSD S4 | 29 | -0.191 | -1.29 | 0.586 | PAPER |
 | XRPUSD S5 | 19 | 0.074 | 0.38 | 0.684 | PROMISING |
 | XRPUSD S6 | 21 | 0.046 | 0.24 | 0.667 | PROMISING |
-| XRPUSD S7 | 11 | 0.108 | 0.55 | 0.818 | PAPER |
+| XRPUSD S7 | 12 | 0.104 | 0.58 | 0.833 | PAPER |
 
 ## Latest signals
 
 - 14 Dec 23:00 LINKUSD sell S7 @ 6.822 SL 6.913 → open
-- 14 Dec 23:00 XRPUSD sell S7 @ 0.7432 SL 0.750593 → open
-- 14 Dec 23:00 BTCUSD sell S7 @ 45302.6 SL 45777.84 → open
+- 14 Dec 23:00 XRPUSD sell S7 @ 0.7432 SL 0.750593 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 129 closed, avg +0.26R, 79% won.
+- 14 Dec 23:00 BTCUSD sell S7 @ 45302.6 SL 45777.84 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 129 closed, avg +0.26R, 79% won.
 - 14 Dec 22:45 DOGEUSD sell S7 @ 0.04557 SL 0.046024 → open
 - 14 Dec 22:45 BNBUSD buy S3 @ 433.46 SL 429.97 → closed SL -1.07R. Stopped out after 3 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 221 closed, avg -0.01R, 67% won.
 - 14 Dec 22:45 SOLUSD sell S7 @ 55.21 SL 55.815 → closed TP2+BE +0.42R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 127 closed, avg +0.26R, 79% won.
