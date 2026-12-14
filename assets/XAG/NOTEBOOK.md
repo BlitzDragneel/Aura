@@ -15,17 +15,17 @@ Built automatically from the research findings, the approved rules and my own fo
 - BLS calendars returned 403, so CPI/NFP were skipped. FOMC dates are from federalreserve.gov.
 - | Plan | md5 | Var. | Discovery best | Luck (95th pct) | Validation | Final | Verdict |
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 681 readings scored; big moves followed 16% of them, 11% after a WATCH (199 WATCH readings).
+- My own record: 682 readings scored; big moves followed 16% of them, 11% after a WATCH (199 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 661 readings scored; big moves followed 31% of them, 20% after a WATCH (91 WATCH readings).
+- My own record: 662 readings scored; big moves followed 31% of them, 20% after a WATCH (91 WATCH readings).
 
 ## Holding (weeks-months)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 509 readings scored; big moves followed 38% of them - too few to judge yet.
+- My own record: 510 readings scored; big moves followed 38% of them - too few to judge yet.
 
 ## Habits I measure myself
 
@@ -36,8 +36,8 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 43.26; volatility regime normal (hourly ATR 0.521% of price, 27.6th percentile).
-- Spot XAGUSD 43.21; the perpetual trades +0.12% from spot.
+- Price 43.34; volatility regime normal (hourly ATR 0.555% of price, 28.2th percentile).
+- Spot XAGUSD 43.29; the perpetual trades +0.12% from spot.
 
 ## My calls so far
 

@@ -3450,3 +3450,8 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Bitcoin: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~47652.8
 Market now: trend up, volatility high, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.14R). Logged and scored anyway.
+
+## 2026-12-14 07:01:08 UTC
+⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~47440.2
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
