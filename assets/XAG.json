@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-14T10:30:58.799906+00:00",
+ "asof": "2026-12-14T10:45:47.361508+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.56,
-  "bar": "2026-12-14T10:15:00+00:00",
+  "price": 42.7,
+  "bar": "2026-12-14T10:30:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 42.56,
-    "ma20": 43.079,
-    "ma50": 43.457,
-    "slope_atr": -0.8,
-    "bar": "2026-12-14T10:15:00+00:00"
+    "close": 42.7,
+    "ma20": 43.049,
+    "ma50": 43.433600000000006,
+    "slope_atr": -0.84,
+    "bar": "2026-12-14T10:30:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.36,
   "spot": {
-   "price": 42.560500000000005,
-   "bid": 42.5397,
-   "ask": 42.5813,
+   "price": 42.6725,
+   "bid": 42.6517,
+   "ask": 42.6933,
    "spread": 0.0416,
-   "age_s": 0,
+   "age_s": 1,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": -0.001
+   "perp_premium_pct": 0.064
   },
   "funding": {
-   "rate": 9.92432238832e-05,
+   "rate": 0.0001006005730694,
    "next_time": 1797264000000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.56; volatility regime normal (hourly ATR 0.687% of price, 33.1th percentile).",
-    "Spot XAGUSD 42.56; the perpetual trades -0.00% from spot."
+    "Price 42.7; volatility regime normal (hourly ATR 0.687% of price, 33.1th percentile).",
+    "Spot XAGUSD 42.67; the perpetual trades +0.06% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2805,
+ "runs": 2806,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
