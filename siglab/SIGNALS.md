@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 10:15 UTC
+Updated 2026-12-14 10:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-14 10:15 UTC
 
 ## Latest signals
 
+- 14 Dec 10:30 ETHUSD buy S3 @ 1454.49 SL 1440.89 → open
+- 14 Dec 10:30 XAGUSD buy S3 @ 42.56 SL 42.266 → open
 - 14 Dec 09:45 LINKUSD buy S3 @ 7.191 SL 7.1245 → open
 - 14 Dec 09:45 XRPUSD buy S3 @ 0.7751 SL 0.768907 → open
 - 14 Dec 08:45 DOGEUSD buy S3 @ 0.04752 SL 0.047144 → open
@@ -170,5 +172,3 @@ Updated 2026-12-14 10:15 UTC
 - 14 Dec 00:30 SOLUSD buy S1 @ 57.83 SL 57.379 → closed SL -1.08R. Stopped out after 42 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 387 closed, avg +0.09R, 71% won.
 - 14 Dec 00:30 ETHUSD buy S4 @ 1479.92 SL 1469.55 → closed SL -1.10R. Stopped out after 42 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 210 closed, avg -0.08R, 61% won.
 - 14 Dec 00:30 ETHUSD buy S1 @ 1479.92 SL 1469.55 → closed SL -1.10R. Stopped out after 42 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: trend pullback with the trend: 387 closed, avg +0.09R, 71% won.
-- 14 Dec 00:30 BTCUSD buy S1 @ 47864.3 SL 47516.1 → closed SL -1.03R. Stopped out after 41 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: trend pullback with the trend: 387 closed, avg +0.09R, 71% won.
-- 14 Dec 00:15 AVAXUSD sell S4 @ 5.759 SL 5.8031 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 183 closed, avg -0.19R, 61% won.
