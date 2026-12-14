@@ -89411,14 +89411,22 @@
     41.04
    ],
    "R": 0.4264,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-14",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 40.19,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.22,
+   "R_tp1": 0.77,
+   "pips": 23.9,
+   "closed_ms": 1797218520000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 228 closed, avg +0.09R, 73% won."
   },
   {
    "id": "ADAUSD-S3-1797216300000",
@@ -89481,6 +89489,45 @@
     7.3848
    ],
    "R": 0.05257,
+   "status": "closed",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-14",
+   "grade_at_issue": "PROMISING",
+   "fill": 7.299,
+   "outcome": "SL",
+   "R_ladder": -1.083,
+   "R_tp1": -1.083,
+   "pips": -78.1,
+   "closed_ms": 1797218400000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 35 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout with the trend: 228 closed, avg +0.09R, 73% won."
+  },
+  {
+   "id": "LTCUSD-S4-1797219000000",
+   "symbol": "LTCUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1797219000000,
+   "ref_price": 40.27,
+   "stop": 39.834,
+   "targets": [
+    40.64,
+    40.89,
+    41.12
+   ],
+   "R": 0.4357,
    "status": "open",
    "target_odds": [
     60,
@@ -89840,11 +89887,11 @@
     "grade": "PAPER"
    },
    "LINKUSD S2": {
-    "n": 28,
-    "avg_R": 0.222,
-    "t": 1.59,
-    "win": 0.821,
-    "total_R": 6.22,
+    "n": 29,
+    "avg_R": 0.177,
+    "t": 1.25,
+    "win": 0.793,
+    "total_R": 5.14,
     "grade": "PROMISING"
    },
    "LINKUSD S3": {
@@ -89896,11 +89943,11 @@
     "grade": "PROMISING"
    },
    "LTCUSD S2": {
-    "n": 28,
-    "avg_R": -0.374,
-    "t": -2.74,
-    "win": 0.5,
-    "total_R": -10.48,
+    "n": 29,
+    "avg_R": -0.354,
+    "t": -2.65,
+    "win": 0.517,
+    "total_R": -10.26,
     "grade": "PAPER"
    },
    "LTCUSD S3": {
@@ -90345,11 +90392,11 @@
     "total_R": 27.64
    },
    "S2": {
-    "n": 392,
-    "avg_R": -0.054,
-    "t": -1.39,
-    "win": 0.658,
-    "total_R": -21.0
+    "n": 394,
+    "avg_R": -0.055,
+    "t": -1.44,
+    "win": 0.657,
+    "total_R": -21.86
    },
    "S3": {
     "n": 357,
@@ -90388,13 +90435,13 @@
    }
   },
   "all": {
-   "n": 2268,
-   "avg_R": -0.006,
-   "t": -0.37,
-   "win": 0.671,
-   "total_R": -14.01
+   "n": 2270,
+   "avg_R": -0.007,
+   "t": -0.39,
+   "win": 0.67,
+   "total_R": -14.87
   },
-  "open": 4
+  "open": 3
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -90475,11 +90522,11 @@
    "total_R": 27.64
   },
   "S2 | Asia": {
-   "n": 272,
-   "avg_R": -0.036,
-   "t": -0.78,
-   "win": 0.676,
-   "total_R": -9.86
+   "n": 274,
+   "avg_R": -0.039,
+   "t": -0.85,
+   "win": 0.675,
+   "total_R": -10.72
   },
   "S2 | London": {
    "n": 77,
@@ -90510,11 +90557,11 @@
    "total_R": -11.8
   },
   "S2 | expanding": {
-   "n": 30,
-   "avg_R": 0.109,
-   "t": 0.7,
-   "win": 0.667,
-   "total_R": 3.27
+   "n": 31,
+   "avg_R": 0.071,
+   "t": 0.46,
+   "win": 0.645,
+   "total_R": 2.19
   },
   "S2 | late": {
    "n": 20,
@@ -90524,18 +90571,18 @@
    "total_R": 4.97
   },
   "S2 | normal": {
-   "n": 184,
-   "avg_R": -0.068,
-   "t": -1.21,
-   "win": 0.663,
-   "total_R": -12.47
+   "n": 185,
+   "avg_R": -0.066,
+   "t": -1.19,
+   "win": 0.665,
+   "total_R": -12.25
   },
   "S2 | vol high": {
-   "n": 58,
-   "avg_R": -0.157,
-   "t": -1.65,
-   "win": 0.638,
-   "total_R": -9.13
+   "n": 59,
+   "avg_R": -0.173,
+   "t": -1.82,
+   "win": 0.627,
+   "total_R": -10.21
   },
   "S2 | vol low": {
    "n": 97,
@@ -90545,18 +90592,18 @@
    "total_R": -1.44
   },
   "S2 | vol normal": {
-   "n": 237,
-   "avg_R": -0.044,
-   "t": -0.87,
-   "win": 0.654,
-   "total_R": -10.43
+   "n": 238,
+   "avg_R": -0.043,
+   "t": -0.85,
+   "win": 0.655,
+   "total_R": -10.21
   },
   "S2 | with trend": {
-   "n": 228,
-   "avg_R": 0.089,
-   "t": 1.76,
-   "win": 0.732,
-   "total_R": 20.32
+   "n": 230,
+   "avg_R": 0.085,
+   "t": 1.68,
+   "win": 0.73,
+   "total_R": 19.45
   },
   "S3 | Asia": {
    "n": 159,
