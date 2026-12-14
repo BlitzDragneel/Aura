@@ -1,12 +1,12 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 03:01 UTC
+Updated 2026-12-14 03:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 29 | 0.045 | 0.28 | 0.69 | PROMISING |
 | ADAUSD S2 | 29 | -0.129 | -0.89 | 0.621 | PAPER |
-| ADAUSD S3 | 23 | 0.297 | 1.96 | 0.826 | PROMISING |
+| ADAUSD S3 | 24 | 0.288 | 1.98 | 0.833 | PROMISING |
 | ADAUSD S4 | 30 | -0.274 | -2.02 | 0.567 | PAPER |
 | ADAUSD S5 | 13 | -0.039 | -0.16 | 0.615 | PAPER |
 | ADAUSD S6 | 20 | -0.067 | -0.41 | 0.7 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-14 03:01 UTC
 ## Latest signals
 
 - 14 Dec 02:45 LINKUSD buy S2 @ 7.299 SL 7.2464 → open
-- 14 Dec 02:45 ADAUSD sell S3 @ 0.1261 SL 0.127057 → open
+- 14 Dec 02:45 ADAUSD sell S3 @ 0.1261 SL 0.127057 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 137 closed, avg +0.02R, 65% won.
 - 14 Dec 02:30 LTCUSD buy S2 @ 40.18 SL 39.754 → open
 - 14 Dec 02:30 ADAUSD buy S2 @ 0.1254 SL 0.124443 → closed TP2+BE +0.31R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 163 closed, avg -0.26R, 55% won.
 - 14 Dec 02:30 BTCUSD sell S4 @ 47652.8 SL 48009.09 → open
