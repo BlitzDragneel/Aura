@@ -3425,3 +3425,8 @@ Market now: trend up, volatility high, Asia session
 ⚡ Silver: BIG MOVE under way right now (moved +0.18 in the last hour, twice its normal hourly range), price ~44.09
 Market now: trend up, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
+
+## 2026-12-14 00:31:07 UTC
+⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~47864.3
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
