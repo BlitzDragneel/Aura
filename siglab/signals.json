@@ -89261,14 +89261,22 @@
     5.7736
    ],
    "R": 0.046,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-14",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 5.688,
+   "outcome": "TP3",
+   "R_ladder": 1.078,
+   "R_tp1": 0.521,
+   "pips": 87.2,
+   "closed_ms": 1797215820000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 37 min (best 1.9R, worst -0.0R). Lesson so far: stretch fade against the trend: 218 closed, avg -0.01R, 67% won."
   },
   {
    "id": "SUIUSD-S2-1797213600000",
@@ -89403,6 +89411,68 @@
    ],
    "day": "2026-12-14",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "ADAUSD-S3-1797216300000",
+   "symbol": "ADAUSD",
+   "setup": "S3",
+   "side": "sell",
+   "why": "stretched far above its 4-hour average",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1797216300000,
+   "ref_price": 0.1261,
+   "stop": 0.127057,
+   "targets": [
+    0.1255,
+    0.125,
+    0.12432
+   ],
+   "R": 0.0009571,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-14",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "LINKUSD-S2-1797216300000",
+   "symbol": "LINKUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1797216300000,
+   "ref_price": 7.299,
+   "stop": 7.2464,
+   "targets": [
+    7.321,
+    7.342,
+    7.3848
+   ],
+   "R": 0.05257,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-14",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -89482,11 +89552,11 @@
     "grade": "PROMISING"
    },
    "AVAXUSD S3": {
-    "n": 28,
-    "avg_R": 0.121,
-    "t": 0.81,
-    "win": 0.75,
-    "total_R": 3.4,
+    "n": 29,
+    "avg_R": 0.154,
+    "t": 1.04,
+    "win": 0.759,
+    "total_R": 4.47,
     "grade": "PROMISING"
    },
    "AVAXUSD S4": {
@@ -90266,11 +90336,11 @@
     "total_R": -21.31
    },
    "S3": {
-    "n": 355,
-    "avg_R": -0.001,
-    "t": -0.02,
-    "win": 0.665,
-    "total_R": -0.37
+    "n": 356,
+    "avg_R": 0.002,
+    "t": 0.05,
+    "win": 0.666,
+    "total_R": 0.71
    },
    "S4": {
     "n": 402,
@@ -90302,13 +90372,13 @@
    }
   },
   "all": {
-   "n": 2265,
-   "avg_R": -0.007,
-   "t": -0.41,
+   "n": 2266,
+   "avg_R": -0.006,
+   "t": -0.38,
    "win": 0.67,
-   "total_R": -15.48
+   "total_R": -14.4
   },
-  "open": 5
+  "open": 6
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -90473,11 +90543,11 @@
    "total_R": 20.32
   },
   "S3 | Asia": {
-   "n": 157,
-   "avg_R": -0.183,
-   "t": -2.82,
-   "win": 0.573,
-   "total_R": -28.72
+   "n": 158,
+   "avg_R": -0.175,
+   "t": -2.7,
+   "win": 0.576,
+   "total_R": -27.64
   },
   "S3 | London": {
    "n": 56,
@@ -90494,11 +90564,11 @@
    "total_R": 30.39
   },
   "S3 | against trend": {
-   "n": 218,
-   "avg_R": -0.015,
-   "t": -0.3,
-   "win": 0.674,
-   "total_R": -3.36
+   "n": 219,
+   "avg_R": -0.01,
+   "t": -0.2,
+   "win": 0.676,
+   "total_R": -2.28
   },
   "S3 | compressed": {
    "n": 84,
@@ -90522,11 +90592,11 @@
    "total_R": 11.27
   },
   "S3 | normal": {
-   "n": 190,
-   "avg_R": 0.035,
-   "t": 0.58,
-   "win": 0.674,
-   "total_R": 6.62
+   "n": 191,
+   "avg_R": 0.04,
+   "t": 0.68,
+   "win": 0.675,
+   "total_R": 7.69
   },
   "S3 | vol high": {
    "n": 80,
@@ -90543,11 +90613,11 @@
    "total_R": -7.01
   },
   "S3 | vol normal": {
-   "n": 212,
-   "avg_R": 0.051,
-   "t": 0.86,
-   "win": 0.665,
-   "total_R": 10.8
+   "n": 213,
+   "avg_R": 0.056,
+   "t": 0.95,
+   "win": 0.667,
+   "total_R": 11.88
   },
   "S3 | with trend": {
    "n": 137,
