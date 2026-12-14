@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 07:45 UTC
+Updated 2026-12-14 08:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -88,11 +88,11 @@ Updated 2026-12-14 07:45 UTC
 | US30 S5 | 10 | 0.388 | 1.0 | 0.7 | PAPER |
 | US30 S6 | 9 | 0.308 | 0.65 | 0.667 | PAPER |
 | US30 S7 | 9 | 0.494 | 0.74 | 0.556 | PAPER |
-| XAGUSD S1 | 28 | -0.068 | -0.48 | 0.571 | PAPER |
+| XAGUSD S1 | 29 | -0.05 | -0.36 | 0.586 | PAPER |
 | XAGUSD S2 | 29 | -0.214 | -1.54 | 0.517 | PAPER |
 | XAGUSD S3 | 28 | 0.038 | 0.28 | 0.679 | PROMISING |
 | XAGUSD S4 | 30 | -0.305 | -2.57 | 0.5 | PAPER |
-| XAGUSD S5 | 16 | -0.036 | -0.19 | 0.688 | PAPER |
+| XAGUSD S5 | 17 | -0.007 | -0.04 | 0.706 | PAPER |
 | XAGUSD S6 | 21 | -0.197 | -1.56 | 0.714 | PAPER |
 | XAGUSD S7 | 18 | -0.193 | -1.12 | 0.556 | PAPER |
 | XAUUSD S1 | 29 | 0.197 | 1.44 | 0.759 | PROMISING |
@@ -124,8 +124,8 @@ Updated 2026-12-14 07:45 UTC
 - 14 Dec 07:30 SOLUSD sell S5 @ 57.69 SL 58.211 → open
 - 14 Dec 07:30 ETHUSD sell S5 @ 1478.92 SL 1491.0 → open
 - 14 Dec 07:30 BTCUSD sell S5 @ 47258.6 SL 47626.26 → open
-- 14 Dec 07:30 XAGUSD sell S5 @ 43.22 SL 43.461 → open
-- 14 Dec 07:30 XAGUSD sell S1 @ 43.22 SL 43.461 → open
+- 14 Dec 07:30 XAGUSD sell S5 @ 43.22 SL 43.461 → closed TP3 +0.46R. TP3 after 30 min (best 0.8R, worst -0.3R). Lesson so far: session drive with the trend: 135 closed, avg -0.04R, 63% won.
+- 14 Dec 07:30 XAGUSD sell S1 @ 43.22 SL 43.461 → closed TP3 +0.46R. TP3 after 30 min (best 0.8R, worst -0.3R). Lesson so far: trend pullback with the trend: 397 closed, avg +0.07R, 70% won.
 - 14 Dec 07:30 XAUUSD sell S5 @ 3710.1 SL 3720.6 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 134 closed, avg -0.04R, 63% won.
 - 14 Dec 07:00 SUIUSD buy S6 @ 0.5821 SL 0.577243 → open
 - 14 Dec 07:00 LTCUSD buy S6 @ 39.51 SL 39.077 → open
