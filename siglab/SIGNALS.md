@@ -1,13 +1,13 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 01:15 UTC
+Updated 2026-12-14 01:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 28 | 0.085 | 0.54 | 0.714 | PROMISING |
 | ADAUSD S2 | 28 | -0.145 | -0.97 | 0.607 | PAPER |
 | ADAUSD S3 | 23 | 0.297 | 1.96 | 0.826 | PROMISING |
-| ADAUSD S4 | 29 | -0.246 | -1.79 | 0.586 | PAPER |
+| ADAUSD S4 | 30 | -0.274 | -2.02 | 0.567 | PAPER |
 | ADAUSD S5 | 13 | -0.039 | -0.16 | 0.615 | PAPER |
 | ADAUSD S6 | 20 | -0.067 | -0.41 | 0.7 | PAPER |
 | ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
@@ -137,7 +137,7 @@ Updated 2026-12-14 01:15 UTC
 - 14 Dec 00:15 XAUUSD buy S2 @ 3748.3 SL 3740.8 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 223 closed, avg +0.10R, 74% won.
 - 14 Dec 00:00 LTCUSD buy S1 @ 40.0 SL 39.561 → open
 - 14 Dec 00:00 LINKUSD buy S4 @ 7.206 SL 7.1571 → closed TP2+BE +0.35R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 210 closed, avg -0.08R, 61% won.
-- 14 Dec 00:00 ADAUSD sell S4 @ 0.1236 SL 0.124529 → open
+- 14 Dec 00:00 ADAUSD sell S4 @ 0.1236 SL 0.124529 → closed SL -1.08R. Stopped out after 82 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: fib pullback with the trend: 214 closed, avg -0.09R, 61% won.
 - 14 Dec 00:00 DOGEUSD sell S4 @ 0.04786 SL 0.048195 → closed SL -1.09R. Stopped out after 21 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 181 closed, avg -0.18R, 62% won.
 - 14 Dec 00:00 XAUUSD buy S7 @ 3741.5 SL 3734.02 → closed TP3 +0.59R. TP3 after 6 min (best 1.3R, worst -0.3R). Lesson so far: big move with the trend: 125 closed, avg +0.26R, 79% won.
 - 14 Dec 00:00 XAUUSD buy S4 @ 3741.5 SL 3734.02 → closed TP3 +0.59R. TP3 after 6 min (best 1.3R, worst -0.3R). Lesson so far: fib pullback with the trend: 208 closed, avg -0.09R, 61% won.
