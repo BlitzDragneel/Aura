@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-14T21:15:49.105542+00:00",
+ "asof": "2026-12-14T21:30:59.208915+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.0,
-  "bar": "2026-12-14T21:00:00+00:00",
+  "price": 41.95,
+  "bar": "2026-12-14T21:15:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 42.0,
-    "ma20": 42.049,
-    "ma50": 42.5312,
-    "slope_atr": -0.78,
-    "bar": "2026-12-14T21:00:00+00:00"
+    "close": 41.95,
+    "ma20": 42.0345,
+    "ma50": 42.512800000000006,
+    "slope_atr": -0.75,
+    "bar": "2026-12-14T21:15:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -94,18 +94,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.36,
   "spot": {
-   "price": 41.956,
-   "bid": 41.9347,
-   "ask": 41.9773,
-   "spread": 0.0426,
-   "age_s": 2,
+   "price": 41.897999999999996,
+   "bid": 41.8777,
+   "ask": 41.9183,
+   "spread": 0.0406,
+   "age_s": 3,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.105
+   "perp_premium_pct": 0.124
   },
   "funding": {
-   "rate": 0.0001099247619482,
+   "rate": 0.0001146093605055,
    "next_time": 1797292800000,
    "source": "okx-swap"
   },
@@ -257,9 +257,9 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.0; volatility regime normal (hourly ATR 0.971% of price, 63.6th percentile).",
+    "Price 41.95; volatility regime normal (hourly ATR 0.971% of price, 63.6th percentile).",
     "CME daily break (21-22 UTC): spot quotes pause.",
-    "Spot XAGUSD 41.96; the perpetual trades +0.10% from spot."
+    "Spot XAGUSD 41.90; the perpetual trades +0.12% from spot."
    ]
   },
   {
@@ -269,6 +269,6 @@
    ]
   }
  ],
- "runs": 2849,
+ "runs": 2850,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
