@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 20:31 UTC
+Updated 2026-12-14 20:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-14 20:31 UTC
 
 ## Latest signals
 
+- 14 Dec 20:45 SUIUSD buy S3 @ 0.559 SL 0.553236 → open
 - 14 Dec 14:15 LTCUSD sell S3 @ 40.02 SL 40.453 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 141 closed, avg +0.02R, 65% won.
 - 14 Dec 10:30 ETHUSD buy S3 @ 1454.49 SL 1440.89 → closed TP3 +0.81R. TP3 after 287 min (best 1.5R, worst -0.8R). Lesson so far: stretch fade with the trend: 142 closed, avg +0.02R, 66% won.
 - 14 Dec 10:30 XAGUSD buy S3 @ 42.56 SL 42.266 → closed TP3 +0.35R. TP3 after 21 min (best 0.8R, worst -0.2R). Lesson so far: stretch fade against the trend: 219 closed, avg -0.01R, 68% won.
@@ -171,4 +172,3 @@ Updated 2026-12-14 20:31 UTC
 - 14 Dec 00:30 BNBUSD buy S4 @ 451.36 SL 449.11 → closed SL -1.12R. Stopped out after 42 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 210 closed, avg -0.08R, 61% won.
 - 14 Dec 00:30 BNBUSD buy S1 @ 451.36 SL 449.11 → closed SL -1.12R. Stopped out after 42 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 387 closed, avg +0.09R, 71% won.
 - 14 Dec 00:30 SOLUSD buy S1 @ 57.83 SL 57.379 → closed SL -1.08R. Stopped out after 42 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 387 closed, avg +0.09R, 71% won.
-- 14 Dec 00:30 ETHUSD buy S4 @ 1479.92 SL 1469.55 → closed SL -1.10R. Stopped out after 42 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 210 closed, avg -0.08R, 61% won.
