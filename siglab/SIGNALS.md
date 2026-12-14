@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 14:45 UTC
+Updated 2026-12-14 15:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Updated 2026-12-14 14:45 UTC
 | LINKUSD S7 | 17 | 0.011 | 0.06 | 0.706 | PROMISING |
 | LTCUSD S1 | 30 | 0.099 | 0.63 | 0.7 | PROMISING |
 | LTCUSD S2 | 29 | -0.354 | -2.65 | 0.517 | PAPER |
-| LTCUSD S3 | 27 | -0.06 | -0.4 | 0.667 | PAPER |
+| LTCUSD S3 | 28 | -0.053 | -0.36 | 0.679 | PAPER |
 | LTCUSD S4 | 30 | 0.019 | 0.12 | 0.667 | PROMISING |
 | LTCUSD S5 | 20 | -0.22 | -1.32 | 0.6 | PAPER |
 | LTCUSD S6 | 21 | -0.048 | -0.25 | 0.619 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-14 14:45 UTC
 
 ## Latest signals
 
-- 14 Dec 14:15 LTCUSD sell S3 @ 40.02 SL 40.453 → open
+- 14 Dec 14:15 LTCUSD sell S3 @ 40.02 SL 40.453 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 141 closed, avg +0.02R, 65% won.
 - 14 Dec 10:30 ETHUSD buy S3 @ 1454.49 SL 1440.89 → open
 - 14 Dec 10:30 XAGUSD buy S3 @ 42.56 SL 42.266 → closed TP3 +0.35R. TP3 after 21 min (best 0.8R, worst -0.2R). Lesson so far: stretch fade against the trend: 219 closed, avg -0.01R, 68% won.
 - 14 Dec 09:45 LINKUSD buy S3 @ 7.191 SL 7.1245 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 138 closed, avg +0.02R, 65% won.
