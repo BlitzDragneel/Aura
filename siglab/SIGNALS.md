@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 13:30 UTC
+Updated 2026-12-14 13:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -78,7 +78,7 @@ Updated 2026-12-14 13:30 UTC
 | SUIUSD S2 | 29 | -0.033 | -0.21 | 0.621 | PAPER |
 | SUIUSD S3 | 27 | 0.089 | 0.6 | 0.741 | PROMISING |
 | SUIUSD S4 | 29 | -0.118 | -0.87 | 0.655 | PAPER |
-| SUIUSD S5 | 17 | 0.064 | 0.33 | 0.706 | PROMISING |
+| SUIUSD S5 | 18 | 0.09 | 0.48 | 0.722 | PROMISING |
 | SUIUSD S6 | 21 | -0.067 | -0.36 | 0.619 | PAPER |
 | SUIUSD S7 | 13 | 0.219 | 0.96 | 0.769 | PAPER |
 | US30 S1 | 9 | -0.277 | -0.85 | 0.444 | PAPER |
@@ -117,7 +117,7 @@ Updated 2026-12-14 13:30 UTC
 - 14 Dec 09:45 LINKUSD buy S3 @ 7.191 SL 7.1245 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 138 closed, avg +0.02R, 65% won.
 - 14 Dec 09:45 XRPUSD buy S3 @ 0.7751 SL 0.768907 → open
 - 14 Dec 08:45 DOGEUSD buy S3 @ 0.04752 SL 0.047144 → closed SL -1.08R. Stopped out after 177 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 139 closed, avg +0.02R, 66% won.
-- 14 Dec 07:30 SUIUSD sell S5 @ 0.5794 SL 0.584257 → open
+- 14 Dec 07:30 SUIUSD sell S5 @ 0.5794 SL 0.584257 → closed TP2+BE +0.54R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 139 closed, avg -0.02R, 64% won.
 - 14 Dec 07:30 LTCUSD sell S5 @ 39.24 SL 39.673 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 106 closed, avg +0.03R, 74% won.
 - 14 Dec 07:30 LINKUSD sell S5 @ 7.279 SL 7.3415 → closed TP3 +0.90R. TP3 after 96 min (best 1.3R, worst -0.5R). Lesson so far: session drive against the trend: 101 closed, avg -0.02R, 72% won.
 - 14 Dec 07:30 AVAXUSD sell S5 @ 5.755 SL 5.8004 → closed TP3 +1.06R. TP3 after 252 min (best 1.6R, worst -0.6R). Lesson so far: session drive with the trend: 137 closed, avg -0.03R, 64% won.
