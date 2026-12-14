@@ -3477,3 +3477,12 @@ Market now: trend down, volatility normal, London session
 ⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~42.56
 Market now: trend down, volatility high, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-14 11:01:05 UTC
+🌅 OMEGA morning read
+Bitcoin 46,872.30 | 1h trend down | vol normal | typical day range 3.69% | big 4h move chance 32% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,685.00 | 1h trend down | vol normal | typical day range 1.83% | big 4h move chance 26% | day WAIT · swing WAIT · hold WAIT
+Silver 42.73 | 1h trend down | vol normal | typical day range 3.83% | big 4h move chance 52% | day WATCH · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+👀 Silver day: WATCH at 42.73. Big move likely, direction unknown. scout: 52% chance of a big move in 4 h (top of its range; direction unknown)
