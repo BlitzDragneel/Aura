@@ -90240,14 +90240,22 @@
     1461.09
    ],
    "R": 12.081,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-14",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 1478.92,
+   "outcome": "TP3",
+   "R_ladder": 0.842,
+   "R_tp1": 0.264,
+   "pips": 101.7,
+   "closed_ms": 1797240840000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 124 min (best 1.5R, worst -0.9R). Lesson so far: session drive against the trend: 104 closed, avg +0.01R, 73% won."
   },
   {
    "id": "SOLUSD-S5-1797233400000",
@@ -90629,6 +90637,68 @@
    ],
    "day": "2026-12-14",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XRPUSD-S3-1797241500000",
+   "symbol": "XRPUSD",
+   "setup": "S3",
+   "side": "buy",
+   "why": "stretched far below its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "expanding",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1797241500000,
+   "ref_price": 0.7751,
+   "stop": 0.768907,
+   "targets": [
+    0.778902,
+    0.780599,
+    0.782581
+   ],
+   "R": 0.0061929,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-14",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "LINKUSD-S3-1797241500000",
+   "symbol": "LINKUSD",
+   "setup": "S3",
+   "side": "buy",
+   "why": "stretched far below its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "expanding",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1797241500000,
+   "ref_price": 7.191,
+   "stop": 7.1245,
+   "targets": [
+    7.224,
+    7.2436,
+    7.293
+   ],
+   "R": 0.0665,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-14",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -90948,11 +91018,11 @@
     "grade": "PAPER"
    },
    "ETHUSD S5": {
-    "n": 17,
-    "avg_R": 0.046,
-    "t": 0.24,
-    "win": 0.706,
-    "total_R": 0.78,
+    "n": 18,
+    "avg_R": 0.09,
+    "t": 0.48,
+    "win": 0.722,
+    "total_R": 1.62,
     "grade": "PROMISING"
    },
    "ETHUSD S6": {
@@ -91506,11 +91576,11 @@
     "total_R": -56.25
    },
    "S5": {
-    "n": 241,
-    "avg_R": -0.014,
-    "t": -0.28,
-    "win": 0.676,
-    "total_R": -3.39
+    "n": 242,
+    "avg_R": -0.011,
+    "t": -0.21,
+    "win": 0.678,
+    "total_R": -2.55
    },
    "S6": {
     "n": 290,
@@ -91528,13 +91598,13 @@
    }
   },
   "all": {
-   "n": 2293,
+   "n": 2294,
    "avg_R": -0.008,
-   "t": -0.5,
-   "win": 0.669,
-   "total_R": -18.97
+   "t": -0.47,
+   "win": 0.67,
+   "total_R": -18.13
   },
-  "open": 9
+  "open": 10
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -91867,11 +91937,11 @@
    "total_R": -21.94
   },
   "S5 | London": {
-   "n": 173,
-   "avg_R": -0.036,
-   "t": -0.63,
-   "win": 0.682,
-   "total_R": -6.28
+   "n": 174,
+   "avg_R": -0.031,
+   "t": -0.55,
+   "win": 0.684,
+   "total_R": -5.44
   },
   "S5 | New York": {
    "n": 68,
@@ -91881,11 +91951,11 @@
    "total_R": 2.89
   },
   "S5 | against trend": {
-   "n": 104,
-   "avg_R": 0.01,
-   "t": 0.14,
-   "win": 0.731,
-   "total_R": 1.0
+   "n": 105,
+   "avg_R": 0.018,
+   "t": 0.26,
+   "win": 0.733,
+   "total_R": 1.85
   },
   "S5 | compressed": {
    "n": 123,
@@ -91902,11 +91972,11 @@
    "total_R": -4.01
   },
   "S5 | normal": {
-   "n": 99,
-   "avg_R": -0.104,
-   "t": -1.2,
-   "win": 0.586,
-   "total_R": -10.34
+   "n": 100,
+   "avg_R": -0.095,
+   "t": -1.09,
+   "win": 0.59,
+   "total_R": -9.5
   },
   "S5 | vol high": {
    "n": 45,
@@ -91923,11 +91993,11 @@
    "total_R": -9.15
   },
   "S5 | vol normal": {
-   "n": 153,
-   "avg_R": 0.081,
-   "t": 1.33,
-   "win": 0.752,
-   "total_R": 12.35
+   "n": 154,
+   "avg_R": 0.086,
+   "t": 1.42,
+   "win": 0.753,
+   "total_R": 13.19
   },
   "S5 | with trend": {
    "n": 137,
