@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 07:30 UTC
+Updated 2026-12-14 07:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -9,7 +9,7 @@ Updated 2026-12-14 07:30 UTC
 | ADAUSD S3 | 24 | 0.288 | 1.98 | 0.833 | PROMISING |
 | ADAUSD S4 | 30 | -0.274 | -2.02 | 0.567 | PAPER |
 | ADAUSD S5 | 13 | -0.039 | -0.16 | 0.615 | PAPER |
-| ADAUSD S6 | 20 | -0.067 | -0.41 | 0.7 | PAPER |
+| ADAUSD S6 | 21 | -0.06 | -0.39 | 0.714 | PAPER |
 | ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
 | AVAXUSD S1 | 29 | 0.092 | 0.56 | 0.69 | PROMISING |
 | AVAXUSD S2 | 29 | 0.091 | 0.58 | 0.724 | PROMISING |
@@ -99,7 +99,7 @@ Updated 2026-12-14 07:30 UTC
 | XAUUSD S2 | 29 | -0.168 | -1.31 | 0.621 | PAPER |
 | XAUUSD S3 | 28 | -0.041 | -0.36 | 0.75 | PAPER |
 | XAUUSD S4 | 29 | 0.119 | 0.88 | 0.69 | PROMISING |
-| XAUUSD S5 | 19 | 0.015 | 0.09 | 0.737 | PROMISING |
+| XAUUSD S5 | 20 | 0.017 | 0.11 | 0.75 | PROMISING |
 | XAUUSD S6 | 21 | -0.071 | -0.44 | 0.667 | PAPER |
 | XAUUSD S7 | 18 | 0.037 | 0.24 | 0.778 | PROMISING |
 | XRPUSD S1 | 29 | 0.233 | 1.65 | 0.793 | PROMISING |
@@ -126,12 +126,12 @@ Updated 2026-12-14 07:30 UTC
 - 14 Dec 07:30 BTCUSD sell S5 @ 47258.6 SL 47626.26 → open
 - 14 Dec 07:30 XAGUSD sell S5 @ 43.22 SL 43.461 → open
 - 14 Dec 07:30 XAGUSD sell S1 @ 43.22 SL 43.461 → open
-- 14 Dec 07:30 XAUUSD sell S5 @ 3710.1 SL 3720.6 → open
+- 14 Dec 07:30 XAUUSD sell S5 @ 3710.1 SL 3720.6 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 134 closed, avg -0.04R, 63% won.
 - 14 Dec 07:00 SUIUSD buy S6 @ 0.5821 SL 0.577243 → open
 - 14 Dec 07:00 LTCUSD buy S6 @ 39.51 SL 39.077 → open
 - 14 Dec 07:00 LINKUSD buy S6 @ 7.313 SL 7.2505 → open
 - 14 Dec 07:00 AVAXUSD buy S6 @ 5.792 SL 5.7466 → open
-- 14 Dec 07:00 ADAUSD sell S6 @ 0.1254 SL 0.126493 → open
+- 14 Dec 07:00 ADAUSD sell S6 @ 0.1254 SL 0.126493 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 85 closed, avg -0.01R, 60% won.
 - 14 Dec 07:00 DOGEUSD buy S6 @ 0.04807 SL 0.047696 → open
 - 14 Dec 07:00 XRPUSD buy S6 @ 0.7852 SL 0.7791 → open
 - 14 Dec 07:00 BNBUSD buy S6 @ 447.23 SL 444.4 → open
