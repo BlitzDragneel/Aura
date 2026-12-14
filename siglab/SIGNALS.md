@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 23:15 UTC
+Updated 2026-12-14 23:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Updated 2026-12-14 23:15 UTC
 | DOGEUSD S4 | 29 | -0.132 | -0.86 | 0.586 | PAPER |
 | DOGEUSD S5 | 17 | -0.023 | -0.11 | 0.647 | PAPER |
 | DOGEUSD S6 | 21 | 0.111 | 0.77 | 0.81 | PROMISING |
-| DOGEUSD S7 | 14 | -0.003 | -0.01 | 0.714 | PAPER |
+| DOGEUSD S7 | 15 | 0.022 | 0.12 | 0.733 | PROMISING |
 | ETHUSD S1 | 30 | 0.014 | 0.09 | 0.667 | PROMISING |
 | ETHUSD S2 | 29 | -0.002 | -0.01 | 0.724 | PAPER |
 | ETHUSD S3 | 28 | -0.106 | -0.6 | 0.571 | PAPER |
@@ -115,7 +115,7 @@ Updated 2026-12-14 23:15 UTC
 - 14 Dec 23:00 LINKUSD sell S7 @ 6.822 SL 6.913 → open
 - 14 Dec 23:00 XRPUSD sell S7 @ 0.7432 SL 0.750593 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 129 closed, avg +0.26R, 79% won.
 - 14 Dec 23:00 BTCUSD sell S7 @ 45302.6 SL 45777.84 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 129 closed, avg +0.26R, 79% won.
-- 14 Dec 22:45 DOGEUSD sell S7 @ 0.04557 SL 0.046024 → open
+- 14 Dec 22:45 DOGEUSD sell S7 @ 0.04557 SL 0.046024 → closed TP2+BE +0.37R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 131 closed, avg +0.26R, 79% won.
 - 14 Dec 22:45 BNBUSD buy S3 @ 433.46 SL 429.97 → closed SL -1.07R. Stopped out after 3 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 221 closed, avg -0.01R, 67% won.
 - 14 Dec 22:45 SOLUSD sell S7 @ 55.21 SL 55.815 → closed TP2+BE +0.42R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 127 closed, avg +0.26R, 79% won.
 - 14 Dec 22:45 SOLUSD buy S3 @ 55.21 SL 54.605 → closed SL -1.05R. Stopped out after 3 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 221 closed, avg -0.01R, 67% won.
