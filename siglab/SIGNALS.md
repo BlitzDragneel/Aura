@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-14 09:45 UTC
+Updated 2026-12-14 10:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@ Updated 2026-12-14 09:45 UTC
 | XRPUSD S2 | 29 | -0.007 | -0.05 | 0.69 | PAPER |
 | XRPUSD S3 | 25 | -0.028 | -0.17 | 0.68 | PAPER |
 | XRPUSD S4 | 29 | -0.191 | -1.29 | 0.586 | PAPER |
-| XRPUSD S5 | 18 | 0.033 | 0.16 | 0.667 | PROMISING |
+| XRPUSD S5 | 19 | 0.074 | 0.38 | 0.684 | PROMISING |
 | XRPUSD S6 | 21 | 0.046 | 0.24 | 0.667 | PROMISING |
 | XRPUSD S7 | 11 | 0.108 | 0.55 | 0.818 | PAPER |
 
@@ -122,7 +122,7 @@ Updated 2026-12-14 09:45 UTC
 - 14 Dec 07:30 ADAUSD sell S5 @ 0.1248 SL 0.125893 → closed TP3 +1.13R. TP3 after 120 min (best 1.6R, worst -0.5R). Lesson so far: session drive against the trend: 103 closed, avg -0.00R, 73% won.
 - 14 Dec 07:30 DOGEUSD sell S5 @ 0.04791 SL 0.048284 → closed TP3 +0.89R. TP3 after 95 min (best 1.4R, worst -0.6R). Lesson so far: session drive against the trend: 101 closed, avg -0.02R, 72% won.
 - 14 Dec 07:30 DOGEUSD sell S2 @ 0.04791 SL 0.048284 → closed TP3 +0.89R. TP3 after 95 min (best 1.4R, worst -0.6R). Lesson so far: breakout against the trend: 164 closed, avg -0.25R, 56% won.
-- 14 Dec 07:30 XRPUSD sell S5 @ 0.7825 SL 0.7886 → open
+- 14 Dec 07:30 XRPUSD sell S5 @ 0.7825 SL 0.7886 → closed TP3 +0.81R. TP3 after 145 min (best 1.3R, worst -0.6R). Lesson so far: session drive against the trend: 105 closed, avg +0.02R, 73% won.
 - 14 Dec 07:30 BNBUSD sell S5 @ 445.75 SL 448.58 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 136 closed, avg -0.03R, 63% won.
 - 14 Dec 07:30 SOLUSD sell S5 @ 57.69 SL 58.211 → open
 - 14 Dec 07:30 ETHUSD sell S5 @ 1478.92 SL 1491.0 → closed TP3 +0.84R. TP3 after 124 min (best 1.5R, worst -0.9R). Lesson so far: session drive against the trend: 104 closed, avg +0.01R, 73% won.
