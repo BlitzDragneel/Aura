@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-15T18:01:04.221907+00:00",
+ "asof": "2026-12-15T18:15:54.572143+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 43.31,
-  "bar": "2026-12-15T17:45:00+00:00",
+  "price": 43.38,
+  "bar": "2026-12-15T18:00:00+00:00",
   "trend": {
    "15m": {
-    "state": "up",
-    "close": 43.31,
-    "ma20": 42.945,
-    "ma50": 42.861999999999995,
-    "slope_atr": 0.26,
-    "bar": "2026-12-15T17:45:00+00:00"
+    "state": "flat",
+    "close": 43.38,
+    "ma20": 42.957,
+    "ma50": 42.8776,
+    "slope_atr": 0.25,
+    "bar": "2026-12-15T18:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -4.57,
   "spot": {
-   "price": 43.301,
-   "bid": 43.2807,
-   "ask": 43.3213,
-   "spread": 0.0406,
+   "price": 43.3155,
+   "bid": 43.2937,
+   "ask": 43.3373,
+   "spread": 0.0436,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.021
+   "perp_premium_pct": 0.149
   },
   "funding": {
-   "rate": 0.0001081863258666,
+   "rate": 0.0001085674436813,
    "next_time": 1797379200000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 43.31; volatility regime normal (hourly ATR 0.917% of price, 58.6th percentile).",
-    "Spot XAGUSD 43.30; the perpetual trades +0.02% from spot."
+    "Price 43.38; volatility regime normal (hourly ATR 0.917% of price, 58.6th percentile).",
+    "Spot XAGUSD 43.32; the perpetual trades +0.15% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2933,
+ "runs": 2934,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
