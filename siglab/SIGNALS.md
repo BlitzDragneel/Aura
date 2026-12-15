@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 05:45 UTC
+Updated 2026-12-15 06:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -104,7 +104,7 @@ Updated 2026-12-15 05:45 UTC
 | XAUUSD S7 | 18 | 0.037 | 0.24 | 0.778 | PROMISING |
 | XRPUSD S1 | 29 | 0.233 | 1.65 | 0.793 | PROMISING |
 | XRPUSD S2 | 29 | -0.007 | -0.05 | 0.69 | PAPER |
-| XRPUSD S3 | 26 | -0.021 | -0.14 | 0.692 | PAPER |
+| XRPUSD S3 | 27 | -0.011 | -0.07 | 0.704 | PAPER |
 | XRPUSD S4 | 30 | -0.158 | -1.08 | 0.6 | PAPER |
 | XRPUSD S5 | 19 | 0.074 | 0.38 | 0.684 | PROMISING |
 | XRPUSD S6 | 21 | 0.046 | 0.24 | 0.667 | PROMISING |
@@ -117,7 +117,7 @@ Updated 2026-12-15 05:45 UTC
 - 15 Dec 04:30 BNBUSD buy S3 @ 428.25 SL 423.97 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 226 closed, avg -0.03R, 67% won.
 - 15 Dec 04:15 DOGEUSD buy S3 @ 0.04503 SL 0.044495 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 224 closed, avg -0.03R, 66% won.
 - 15 Dec 04:15 DOGEUSD sell S2 @ 0.04503 SL 0.045565 → open
-- 15 Dec 04:15 XRPUSD buy S3 @ 0.7376 SL 0.72995 → open
+- 15 Dec 04:15 XRPUSD buy S3 @ 0.7376 SL 0.72995 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 227 closed, avg -0.03R, 67% won.
 - 15 Dec 04:15 XRPUSD sell S2 @ 0.7376 SL 0.74525 → open
 - 15 Dec 04:15 BNBUSD sell S2 @ 429.74 SL 434.02 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 231 closed, avg +0.09R, 73% won.
 - 15 Dec 04:15 SOLUSD sell S2 @ 54.95 SL 55.672 → open
