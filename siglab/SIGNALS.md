@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 13:45 UTC
+Updated 2026-12-15 14:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-15 13:45 UTC
 
 ## Latest signals
 
+- 15 Dec 14:00 LTCUSD buy S5 @ 39.66 SL 39.078 → open
 - 15 Dec 12:45 LINKUSD sell S3 @ 7.022 SL 7.1039 → open
 - 15 Dec 12:45 AVAXUSD sell S3 @ 5.594 SL 5.6499 → open
 - 15 Dec 12:45 ETHUSD sell S3 @ 1401.95 SL 1419.9 → open
@@ -171,4 +172,3 @@ Updated 2026-12-15 13:45 UTC
 - 15 Dec 00:30 XAUUSD sell S3 @ 3686.9 SL 3702.74 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 143 closed, avg +0.02R, 66% won.
 - 15 Dec 00:15 ADAUSD sell S4 @ 0.1177 SL 0.119143 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 228 closed, avg -0.07R, 62% won.
 - 15 Dec 00:15 DOGEUSD sell S4 @ 0.04579 SL 0.046337 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 220 closed, avg -0.10R, 60% won.
-- 15 Dec 00:15 XAUUSD buy S2 @ 3674.9 SL 3659.06 → closed TP3 +0.39R. TP3 after 8 min (best 0.6R, worst -0.0R). Lesson so far: breakout against the trend: 165 closed, avg -0.24R, 56% won.
