@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 10:30 UTC
+Updated 2026-12-15 10:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -78,7 +78,7 @@ Updated 2026-12-15 10:30 UTC
 | SUIUSD S2 | 30 | -0.017 | -0.11 | 0.633 | PAPER |
 | SUIUSD S3 | 29 | 0.01 | 0.07 | 0.69 | PROMISING |
 | SUIUSD S4 | 30 | -0.088 | -0.66 | 0.667 | PAPER |
-| SUIUSD S5 | 18 | 0.09 | 0.48 | 0.722 | PROMISING |
+| SUIUSD S5 | 19 | 0.115 | 0.65 | 0.737 | PROMISING |
 | SUIUSD S6 | 22 | -0.112 | -0.61 | 0.591 | PAPER |
 | SUIUSD S7 | 13 | 0.219 | 0.96 | 0.769 | PAPER |
 | US30 S1 | 9 | -0.277 | -0.85 | 0.444 | PAPER |
@@ -118,7 +118,7 @@ Updated 2026-12-15 10:30 UTC
 - 15 Dec 09:30 XAUUSD sell S1 @ 3702.6 SL 3716.51 → open
 - 15 Dec 09:15 ADAUSD sell S3 @ 0.1193 SL 0.120557 → closed SL -1.06R. Stopped out after 49 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade with the trend: 144 closed, avg +0.02R, 66% won.
 - 15 Dec 09:00 ADAUSD buy S2 @ 0.1184 SL 0.117143 → closed TP3 +0.61R. TP3 after 16 min (best 1.0R, worst -0.0R). Lesson so far: breakout against the trend: 167 closed, avg -0.24R, 56% won.
-- 15 Dec 07:30 SUIUSD buy S5 @ 0.5376 SL 0.531014 → open
+- 15 Dec 07:30 SUIUSD buy S5 @ 0.5376 SL 0.531014 → closed TP3 +0.56R. TP3 after 191 min (best 0.9R, worst -0.9R). Lesson so far: session drive against the trend: 117 closed, avg +0.04R, 74% won.
 - 15 Dec 07:30 LINKUSD buy S5 @ 6.806 SL 6.7204 → closed TP3 +0.55R. TP3 after 102 min (best 1.0R, worst -0.6R). Lesson so far: session drive against the trend: 114 closed, avg +0.03R, 74% won.
 - 15 Dec 07:30 AVAXUSD buy S5 @ 5.479 SL 5.4196 → closed SL -1.06R. Stopped out after 53 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 111 closed, avg +0.03R, 74% won.
 - 15 Dec 07:30 ADAUSD buy S5 @ 0.1174 SL 0.116136 → closed TP3 +0.74R. TP3 after 90 min (best 1.1R, worst -0.3R). Lesson so far: session drive against the trend: 112 closed, avg +0.02R, 73% won.
