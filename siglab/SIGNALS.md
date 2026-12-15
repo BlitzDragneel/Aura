@@ -1,12 +1,12 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 10:01 UTC
+Updated 2026-12-15 10:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 30 | 0.047 | 0.31 | 0.7 | PROMISING |
 | ADAUSD S2 | 30 | -0.105 | -0.74 | 0.633 | PAPER |
-| ADAUSD S3 | 24 | 0.288 | 1.98 | 0.833 | PROMISING |
+| ADAUSD S3 | 25 | 0.234 | 1.57 | 0.8 | PROMISING |
 | ADAUSD S4 | 31 | -0.261 | -1.98 | 0.581 | PAPER |
 | ADAUSD S5 | 15 | 0.091 | 0.4 | 0.667 | PROMISING |
 | ADAUSD S6 | 22 | -0.105 | -0.68 | 0.682 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-15 10:01 UTC
 - 15 Dec 09:45 ETHUSD sell S1 @ 1369.62 SL 1388.0 → open
 - 15 Dec 09:30 BNBUSD sell S1 @ 424.2 SL 429.22 → open
 - 15 Dec 09:30 XAUUSD sell S1 @ 3702.6 SL 3716.51 → open
-- 15 Dec 09:15 ADAUSD sell S3 @ 0.1193 SL 0.120557 → open
+- 15 Dec 09:15 ADAUSD sell S3 @ 0.1193 SL 0.120557 → closed SL -1.06R. Stopped out after 49 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade with the trend: 144 closed, avg +0.02R, 66% won.
 - 15 Dec 09:00 ADAUSD buy S2 @ 0.1184 SL 0.117143 → closed TP3 +0.61R. TP3 after 16 min (best 1.0R, worst -0.0R). Lesson so far: breakout against the trend: 167 closed, avg -0.24R, 56% won.
 - 15 Dec 07:30 SUIUSD buy S5 @ 0.5376 SL 0.531014 → open
 - 15 Dec 07:30 LINKUSD buy S5 @ 6.806 SL 6.7204 → closed TP3 +0.55R. TP3 after 102 min (best 1.0R, worst -0.6R). Lesson so far: session drive against the trend: 114 closed, avg +0.03R, 74% won.
