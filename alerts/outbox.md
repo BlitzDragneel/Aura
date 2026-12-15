@@ -3536,3 +3536,6 @@ Market now: trend down, volatility high, Asia session
 ⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~44763.2
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-15 06:45:56 UTC
+👀 Bitcoin day: WATCH at 43,873.60. Big move likely, direction unknown. scout: 39% chance of a big move in 4 h (top of its range; direction unknown)
