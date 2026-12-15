@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 02:45 UTC
+Updated 2026-12-15 03:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Updated 2026-12-15 02:45 UTC
 | LTCUSD S1 | 31 | 0.062 | 0.39 | 0.677 | PROMISING |
 | LTCUSD S2 | 29 | -0.354 | -2.65 | 0.517 | PAPER |
 | LTCUSD S3 | 28 | -0.053 | -0.36 | 0.679 | PAPER |
-| LTCUSD S4 | 30 | 0.019 | 0.12 | 0.667 | PROMISING |
+| LTCUSD S4 | 31 | 0.022 | 0.15 | 0.677 | PROMISING |
 | LTCUSD S5 | 20 | -0.22 | -1.32 | 0.6 | PAPER |
 | LTCUSD S6 | 21 | -0.048 | -0.25 | 0.619 | PAPER |
 | LTCUSD S7 | 12 | 0.59 | 3.03 | 0.917 | PAPER |
@@ -126,7 +126,7 @@ Updated 2026-12-15 02:45 UTC
 - 15 Dec 00:15 DOGEUSD sell S4 @ 0.04579 SL 0.046337 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 220 closed, avg -0.10R, 60% won.
 - 15 Dec 00:15 XAUUSD buy S2 @ 3674.9 SL 3659.06 → closed TP3 +0.39R. TP3 after 8 min (best 0.6R, worst -0.0R). Lesson so far: breakout against the trend: 165 closed, avg -0.24R, 56% won.
 - 15 Dec 00:00 SUIUSD sell S4 @ 0.5528 SL 0.559836 → closed TP3 +0.78R. TP3 after 120 min (best 1.1R, worst -0.1R). Lesson so far: fib pullback with the trend: 219 closed, avg -0.10R, 60% won.
-- 15 Dec 00:00 LTCUSD sell S4 @ 39.58 SL 40.188 → open
+- 15 Dec 00:00 LTCUSD sell S4 @ 39.58 SL 40.188 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 186 closed, avg -0.18R, 62% won.
 - 15 Dec 00:00 LINKUSD sell S4 @ 6.886 SL 6.9819 → open
 - 15 Dec 00:00 AVAXUSD sell S4 @ 5.559 SL 5.6226 → open
 - 15 Dec 00:00 BNBUSD sell S4 @ 434.89 SL 439.11 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 222 closed, avg -0.09R, 61% won.
