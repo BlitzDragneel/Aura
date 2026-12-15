@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 08:00 UTC
+Updated 2026-12-15 08:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -92,14 +92,14 @@ Updated 2026-12-15 08:00 UTC
 | XAGUSD S2 | 30 | -0.207 | -1.54 | 0.533 | PAPER |
 | XAGUSD S3 | 29 | 0.049 | 0.38 | 0.69 | PROMISING |
 | XAGUSD S4 | 31 | -0.295 | -2.56 | 0.516 | PAPER |
-| XAGUSD S5 | 17 | -0.007 | -0.04 | 0.706 | PAPER |
+| XAGUSD S5 | 18 | -0.007 | -0.04 | 0.667 | PAPER |
 | XAGUSD S6 | 22 | -0.238 | -1.88 | 0.682 | PAPER |
 | XAGUSD S7 | 18 | -0.193 | -1.12 | 0.556 | PAPER |
 | XAUUSD S1 | 29 | 0.197 | 1.44 | 0.759 | PROMISING |
 | XAUUSD S2 | 30 | -0.149 | -1.2 | 0.633 | PAPER |
 | XAUUSD S3 | 29 | -0.033 | -0.3 | 0.759 | PAPER |
 | XAUUSD S4 | 30 | 0.122 | 0.93 | 0.7 | PROMISING |
-| XAUUSD S5 | 20 | 0.017 | 0.11 | 0.75 | PROMISING |
+| XAUUSD S5 | 21 | 0.026 | 0.18 | 0.762 | PROMISING |
 | XAUUSD S6 | 22 | -0.114 | -0.7 | 0.636 | PAPER |
 | XAUUSD S7 | 18 | 0.037 | 0.24 | 0.778 | PROMISING |
 | XRPUSD S1 | 29 | 0.233 | 1.65 | 0.793 | PROMISING |
@@ -121,8 +121,8 @@ Updated 2026-12-15 08:00 UTC
 - 15 Dec 07:30 SOLUSD sell S1 @ 55.2 SL 55.894 → open
 - 15 Dec 07:30 ETHUSD buy S5 @ 1367.39 SL 1349.83 → open
 - 15 Dec 07:30 BTCUSD buy S5 @ 44175.9 SL 43636.11 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 108 closed, avg +0.03R, 74% won.
-- 15 Dec 07:30 XAGUSD buy S5 @ 42.93 SL 42.635 → open
-- 15 Dec 07:30 XAUUSD buy S5 @ 3708.4 SL 3694.61 → open
+- 15 Dec 07:30 XAGUSD buy S5 @ 42.93 SL 42.635 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 109 closed, avg +0.03R, 74% won.
+- 15 Dec 07:30 XAUUSD buy S5 @ 3708.4 SL 3694.61 → closed TP2+BE +0.21R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 109 closed, avg +0.03R, 74% won.
 - 15 Dec 07:00 SUIUSD sell S6 @ 0.5357 SL 0.542286 → open
 - 15 Dec 07:00 LTCUSD buy S6 @ 38.99 SL 38.364 → open
 - 15 Dec 07:00 LINKUSD sell S6 @ 6.745 SL 6.8306 → open
