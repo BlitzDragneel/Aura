@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 01:15 UTC
+Updated 2026-12-15 01:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-15 01:15 UTC
 
 ## Latest signals
 
+- 15 Dec 01:30 LTCUSD buy S1 @ 39.94 SL 39.329 → open
+- 15 Dec 01:30 ETHUSD sell S4 @ 1388.13 SL 1407.08 → open
+- 15 Dec 01:30 XAGUSD buy S4 @ 42.15 SL 41.779 → open
 - 15 Dec 01:15 XRPUSD sell S4 @ 0.7482 SL 0.756007 → open
 - 15 Dec 00:30 SOLUSD sell S4 @ 55.66 SL 56.409 → open
 - 15 Dec 00:30 XAGUSD buy S2 @ 42.2 SL 41.824 → open
@@ -169,6 +172,3 @@ Updated 2026-12-15 01:15 UTC
 - 14 Dec 07:00 ETHUSD buy S6 @ 1482.96 SL 1470.88 → closed SL -1.08R. Stopped out after 97 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 198 closed, avg +0.09R, 76% won.
 - 14 Dec 07:00 BTCUSD buy S6 @ 47440.2 SL 47072.54 → closed SL -1.03R. Stopped out after 86 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: daily bias against the trend: 86 closed, avg -0.01R, 60% won.
 - 14 Dec 07:00 XAGUSD buy S6 @ 43.34 SL 43.099 → closed TP2+BE +0.21R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 83 closed, avg -0.02R, 59% won.
-- 14 Dec 07:00 XAUUSD buy S6 @ 3714.7 SL 3704.2 → closed TP2+BE +0.21R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 83 closed, avg -0.02R, 59% won.
-- 14 Dec 03:30 LTCUSD buy S4 @ 40.27 SL 39.834 → closed SL -1.06R. Stopped out after 120 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.8R). Lesson so far: fib pullback with the trend: 217 closed, avg -0.10R, 60% won.
-- 14 Dec 02:45 LINKUSD buy S2 @ 7.299 SL 7.2464 → closed SL -1.08R. Stopped out after 35 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout with the trend: 228 closed, avg +0.09R, 73% won.
