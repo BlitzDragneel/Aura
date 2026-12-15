@@ -3562,3 +3562,10 @@ Market now: trend down, volatility high, London session
 ⚡ Gold: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~3702.6
 Market now: trend down, volatility high, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+## 2026-12-15 11:01:04 UTC
+🌅 OMEGA morning read
+Bitcoin 45,297.30 | 1h trend down | vol normal | typical day range 3.74% | big 4h move chance 31% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,704.90 | 1h trend flat | vol normal | typical day range 1.91% | big 4h move chance 19% | day WAIT · swing WAIT · hold WAIT
+Silver 42.86 | 1h trend flat | vol normal | typical day range 3.89% | big 4h move chance 20% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
