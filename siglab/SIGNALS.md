@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 09:30 UTC
+Updated 2026-12-15 09:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-15 09:30 UTC
 
 ## Latest signals
 
+- 15 Dec 09:45 ETHUSD sell S1 @ 1369.62 SL 1388.0 → open
 - 15 Dec 09:30 BNBUSD sell S1 @ 424.2 SL 429.22 → open
 - 15 Dec 09:30 XAUUSD sell S1 @ 3702.6 SL 3716.51 → open
 - 15 Dec 09:15 ADAUSD sell S3 @ 0.1193 SL 0.120557 → open
@@ -171,4 +172,3 @@ Updated 2026-12-15 09:30 UTC
 - 15 Dec 00:00 LTCUSD sell S4 @ 39.58 SL 40.188 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 186 closed, avg -0.18R, 62% won.
 - 15 Dec 00:00 LINKUSD sell S4 @ 6.886 SL 6.9819 → closed TP3 +0.65R. TP3 after 247 min (best 0.9R, worst -0.1R). Lesson so far: fib pullback with the trend: 223 closed, avg -0.09R, 61% won.
 - 15 Dec 00:00 AVAXUSD sell S4 @ 5.559 SL 5.6226 → closed TP3 +0.85R. TP3 after 247 min (best 1.4R, worst -0.2R). Lesson so far: fib pullback with the trend: 223 closed, avg -0.09R, 61% won.
-- 15 Dec 00:00 BNBUSD sell S4 @ 434.89 SL 439.11 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 222 closed, avg -0.09R, 61% won.
