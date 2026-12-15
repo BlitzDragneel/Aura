@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 21:45 UTC
+Updated 2026-12-15 22:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Updated 2026-12-15 21:45 UTC
 | LINKUSD S7 | 18 | 0.046 | 0.24 | 0.722 | PROMISING |
 | LTCUSD S1 | 31 | 0.062 | 0.39 | 0.677 | PROMISING |
 | LTCUSD S2 | 30 | -0.319 | -2.39 | 0.533 | PAPER |
-| LTCUSD S3 | 28 | -0.053 | -0.36 | 0.679 | PAPER |
+| LTCUSD S3 | 29 | -0.023 | -0.16 | 0.69 | PAPER |
 | LTCUSD S4 | 31 | 0.022 | 0.15 | 0.677 | PROMISING |
 | LTCUSD S5 | 21 | -0.259 | -1.59 | 0.571 | PAPER |
 | LTCUSD S6 | 22 | -0.004 | -0.02 | 0.636 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-15 21:45 UTC
 
 ## Latest signals
 
-- 15 Dec 20:15 LTCUSD sell S3 @ 40.49 SL 41.115 → open
+- 15 Dec 20:15 LTCUSD sell S3 @ 40.49 SL 41.115 → closed TP3 +0.82R. TP3 after 105 min (best 1.4R, worst -0.6R). Lesson so far: stretch fade with the trend: 148 closed, avg +0.04R, 66% won.
 - 15 Dec 15:15 LINKUSD sell S1 @ 6.882 SL 6.9546 → closed SL -1.06R. Stopped out after 7 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 407 closed, avg +0.06R, 69% won.
 - 15 Dec 15:15 SOLUSD buy S3 @ 54.84 SL 54.272 → closed TP3 +0.74R. TP3 after 67 min (best 1.4R, worst -0.2R). Lesson so far: stretch fade against the trend: 229 closed, avg -0.03R, 67% won.
 - 15 Dec 15:00 XRPUSD sell S1 @ 0.7497 SL 0.755793 → closed TP2+BE +0.59R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 410 closed, avg +0.06R, 69% won.
