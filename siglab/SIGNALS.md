@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 16:15 UTC
+Updated 2026-12-15 16:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Updated 2026-12-15 16:15 UTC
 | NAS100 S7 | 6 | -0.092 | -0.17 | 0.333 | PAPER |
 | SOLUSD S1 | 30 | -0.058 | -0.39 | 0.633 | PAPER |
 | SOLUSD S2 | 30 | -0.116 | -0.82 | 0.633 | PAPER |
-| SOLUSD S3 | 23 | -0.001 | -0.01 | 0.652 | PAPER |
+| SOLUSD S3 | 24 | 0.029 | 0.17 | 0.667 | PROMISING |
 | SOLUSD S4 | 30 | -0.124 | -0.88 | 0.633 | PAPER |
 | SOLUSD S5 | 19 | 0.019 | 0.11 | 0.737 | PROMISING |
 | SOLUSD S6 | 22 | 0.0 | 0.0 | 0.591 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-15 16:15 UTC
 ## Latest signals
 
 - 15 Dec 15:15 LINKUSD sell S1 @ 6.882 SL 6.9546 → closed SL -1.06R. Stopped out after 7 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 407 closed, avg +0.06R, 69% won.
-- 15 Dec 15:15 SOLUSD buy S3 @ 54.84 SL 54.272 → open
+- 15 Dec 15:15 SOLUSD buy S3 @ 54.84 SL 54.272 → closed TP3 +0.74R. TP3 after 67 min (best 1.4R, worst -0.2R). Lesson so far: stretch fade against the trend: 229 closed, avg -0.03R, 67% won.
 - 15 Dec 15:00 XRPUSD sell S1 @ 0.7497 SL 0.755793 → open
 - 15 Dec 14:15 SUIUSD sell S1 @ 0.5439 SL 0.549871 → closed TP3 +1.18R. TP3 after 60 min (best 1.9R, worst -0.5R). Lesson so far: trend pullback with the trend: 407 closed, avg +0.06R, 69% won.
 - 15 Dec 14:15 AVAXUSD sell S1 @ 5.529 SL 5.5808 → closed TP2+BE +0.68R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 409 closed, avg +0.06R, 69% won.
