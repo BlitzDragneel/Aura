@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 01:30 UTC
+Updated 2026-12-15 01:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -91,7 +91,7 @@ Updated 2026-12-15 01:30 UTC
 | XAGUSD S1 | 29 | -0.05 | -0.36 | 0.586 | PAPER |
 | XAGUSD S2 | 29 | -0.214 | -1.54 | 0.517 | PAPER |
 | XAGUSD S3 | 29 | 0.049 | 0.38 | 0.69 | PROMISING |
-| XAGUSD S4 | 30 | -0.305 | -2.57 | 0.5 | PAPER |
+| XAGUSD S4 | 31 | -0.295 | -2.56 | 0.516 | PAPER |
 | XAGUSD S5 | 17 | -0.007 | -0.04 | 0.706 | PAPER |
 | XAGUSD S6 | 21 | -0.197 | -1.56 | 0.714 | PAPER |
 | XAGUSD S7 | 18 | -0.193 | -1.12 | 0.556 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-15 01:30 UTC
 
 - 15 Dec 01:30 LTCUSD buy S1 @ 39.94 SL 39.329 → open
 - 15 Dec 01:30 ETHUSD sell S4 @ 1388.13 SL 1407.08 → open
-- 15 Dec 01:30 XAGUSD buy S4 @ 42.15 SL 41.779 → open
+- 15 Dec 01:30 XAGUSD buy S4 @ 42.15 SL 41.779 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 185 closed, avg -0.18R, 62% won.
 - 15 Dec 01:15 XRPUSD sell S4 @ 0.7482 SL 0.756007 → open
 - 15 Dec 00:30 SOLUSD sell S4 @ 55.66 SL 56.409 → open
 - 15 Dec 00:30 XAGUSD buy S2 @ 42.2 SL 41.824 → open
