@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 12:16 UTC
+Updated 2026-12-15 12:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Updated 2026-12-15 12:16 UTC
 | BTCUSD S5 | 16 | 0.087 | 0.46 | 0.75 | PROMISING |
 | BTCUSD S6 | 22 | 0.301 | 1.88 | 0.818 | PROMISING |
 | BTCUSD S7 | 16 | -0.027 | -0.12 | 0.625 | PAPER |
-| DOGEUSD S1 | 29 | 0.354 | 3.09 | 0.897 | PROMISING |
+| DOGEUSD S1 | 30 | 0.307 | 2.56 | 0.867 | CONFIDENT |
 | DOGEUSD S2 | 30 | 0.051 | 0.35 | 0.7 | PROMISING |
 | DOGEUSD S3 | 29 | 0.171 | 1.13 | 0.759 | PROMISING |
 | DOGEUSD S4 | 30 | -0.125 | -0.84 | 0.6 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-15 12:16 UTC
 
 ## Latest signals
 
-- 15 Dec 10:00 DOGEUSD sell S1 @ 0.04474 SL 0.045283 → open
+- 15 Dec 10:00 DOGEUSD sell S1 @ 0.04474 SL 0.045283 → closed SL -1.05R. Stopped out after 147 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 405 closed, avg +0.06R, 69% won.
 - 15 Dec 09:45 ETHUSD sell S1 @ 1369.62 SL 1388.0 → closed SL -1.05R. Stopped out after 40 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 402 closed, avg +0.07R, 70% won.
 - 15 Dec 09:30 BNBUSD sell S1 @ 424.2 SL 429.22 → closed SL -1.05R. Stopped out after 90 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 403 closed, avg +0.06R, 70% won.
 - 15 Dec 09:30 XAUUSD sell S1 @ 3702.6 SL 3716.51 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 404 closed, avg +0.06R, 69% won.
