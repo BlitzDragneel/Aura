@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 04:30 UTC
+Updated 2026-12-15 04:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -75,7 +75,7 @@ Updated 2026-12-15 04:30 UTC
 | SOLUSD S6 | 21 | 0.05 | 0.24 | 0.619 | PROMISING |
 | SOLUSD S7 | 15 | 0.054 | 0.28 | 0.733 | PROMISING |
 | SUIUSD S1 | 29 | 0.109 | 0.77 | 0.759 | PROMISING |
-| SUIUSD S2 | 29 | -0.033 | -0.21 | 0.621 | PAPER |
+| SUIUSD S2 | 30 | -0.017 | -0.11 | 0.633 | PAPER |
 | SUIUSD S3 | 28 | 0.048 | 0.32 | 0.714 | PROMISING |
 | SUIUSD S4 | 30 | -0.088 | -0.66 | 0.667 | PAPER |
 | SUIUSD S5 | 18 | 0.09 | 0.48 | 0.722 | PROMISING |
@@ -123,7 +123,7 @@ Updated 2026-12-15 04:30 UTC
 - 15 Dec 04:15 BTCUSD buy S3 @ 44763.2 SL 44236.16 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 224 closed, avg -0.03R, 66% won.
 - 15 Dec 04:15 BTCUSD sell S2 @ 44763.2 SL 45290.24 → open
 - 15 Dec 02:15 SUIUSD buy S3 @ 0.5427 SL 0.53565 → open
-- 15 Dec 02:15 SUIUSD sell S2 @ 0.5427 SL 0.54975 → open
+- 15 Dec 02:15 SUIUSD sell S2 @ 0.5427 SL 0.54975 → closed TP2+BE +0.45R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 230 closed, avg +0.09R, 73% won.
 - 15 Dec 02:00 XAGUSD sell S1 @ 41.98 SL 42.348 → closed SL -1.08R. Stopped out after 30 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 399 closed, avg +0.07R, 70% won.
 - 15 Dec 01:30 LTCUSD buy S1 @ 39.94 SL 39.329 → closed SL -1.04R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 398 closed, avg +0.07R, 70% won.
 - 15 Dec 01:30 ETHUSD sell S4 @ 1388.13 SL 1407.08 → closed TP3 +0.60R. TP3 after 157 min (best 1.0R, worst -0.3R). Lesson so far: fib pullback with the trend: 223 closed, avg -0.09R, 61% won.
