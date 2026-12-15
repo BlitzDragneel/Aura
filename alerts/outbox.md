@@ -3557,3 +3557,8 @@ Market now: trend down, volatility high, London session
 ⚡ Bitcoin: SESSION DRIVE right now (London open drive), price ~44175.9
 Market now: trend down, volatility high, London session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+## 2026-12-15 09:31:01 UTC
+⚡ Gold: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~3702.6
+Market now: trend down, volatility high, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
