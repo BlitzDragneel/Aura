@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 10:15 UTC
+Updated 2026-12-15 10:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -39,7 +39,7 @@ Updated 2026-12-15 10:15 UTC
 | DOGEUSD S5 | 17 | -0.023 | -0.11 | 0.647 | PAPER |
 | DOGEUSD S6 | 22 | 0.058 | 0.39 | 0.773 | PROMISING |
 | DOGEUSD S7 | 15 | 0.022 | 0.12 | 0.733 | PROMISING |
-| ETHUSD S1 | 30 | 0.014 | 0.09 | 0.667 | PROMISING |
+| ETHUSD S1 | 31 | -0.021 | -0.14 | 0.645 | PAPER |
 | ETHUSD S2 | 30 | 0.02 | 0.15 | 0.733 | PROMISING |
 | ETHUSD S3 | 28 | -0.106 | -0.6 | 0.571 | PAPER |
 | ETHUSD S4 | 31 | -0.136 | -1.02 | 0.645 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-15 10:15 UTC
 ## Latest signals
 
 - 15 Dec 10:00 DOGEUSD sell S1 @ 0.04474 SL 0.045283 → open
-- 15 Dec 09:45 ETHUSD sell S1 @ 1369.62 SL 1388.0 → open
+- 15 Dec 09:45 ETHUSD sell S1 @ 1369.62 SL 1388.0 → closed SL -1.05R. Stopped out after 40 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 402 closed, avg +0.07R, 70% won.
 - 15 Dec 09:30 BNBUSD sell S1 @ 424.2 SL 429.22 → open
 - 15 Dec 09:30 XAUUSD sell S1 @ 3702.6 SL 3716.51 → open
 - 15 Dec 09:15 ADAUSD sell S3 @ 0.1193 SL 0.120557 → closed SL -1.06R. Stopped out after 49 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade with the trend: 144 closed, avg +0.02R, 66% won.
