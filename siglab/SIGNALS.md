@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 04:45 UTC
+Updated 2026-12-15 05:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -19,14 +19,14 @@ Updated 2026-12-15 04:45 UTC
 | AVAXUSD S6 | 21 | 0.173 | 0.96 | 0.762 | PROMISING |
 | AVAXUSD S7 | 15 | 0.004 | 0.02 | 0.667 | PROMISING |
 | BNBUSD S1 | 29 | 0.066 | 0.44 | 0.724 | PROMISING |
-| BNBUSD S2 | 29 | 0.068 | 0.49 | 0.759 | PROMISING |
+| BNBUSD S2 | 30 | 0.069 | 0.51 | 0.767 | PROMISING |
 | BNBUSD S3 | 27 | -0.215 | -1.28 | 0.481 | PAPER |
 | BNBUSD S4 | 31 | -0.464 | -3.64 | 0.452 | PAPER |
 | BNBUSD S5 | 15 | -0.001 | -0.0 | 0.733 | PAPER |
 | BNBUSD S6 | 21 | 0.17 | 0.96 | 0.762 | PROMISING |
 | BNBUSD S7 | 16 | 0.014 | 0.07 | 0.688 | PROMISING |
 | BTCUSD S1 | 29 | 0.043 | 0.27 | 0.655 | PROMISING |
-| BTCUSD S2 | 29 | -0.009 | -0.07 | 0.724 | PAPER |
+| BTCUSD S2 | 30 | -0.004 | -0.03 | 0.733 | PAPER |
 | BTCUSD S3 | 27 | -0.169 | -1.03 | 0.556 | PAPER |
 | BTCUSD S4 | 31 | -0.037 | -0.28 | 0.677 | PAPER |
 | BTCUSD S5 | 15 | 0.085 | 0.43 | 0.733 | PROMISING |
@@ -117,11 +117,11 @@ Updated 2026-12-15 04:45 UTC
 - 15 Dec 04:15 DOGEUSD sell S2 @ 0.04503 SL 0.045565 → open
 - 15 Dec 04:15 XRPUSD buy S3 @ 0.7376 SL 0.72995 → open
 - 15 Dec 04:15 XRPUSD sell S2 @ 0.7376 SL 0.74525 → open
-- 15 Dec 04:15 BNBUSD sell S2 @ 429.74 SL 434.02 → open
+- 15 Dec 04:15 BNBUSD sell S2 @ 429.74 SL 434.02 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 231 closed, avg +0.09R, 73% won.
 - 15 Dec 04:15 SOLUSD sell S2 @ 54.95 SL 55.672 → open
 - 15 Dec 04:15 ETHUSD sell S2 @ 1374.8 SL 1393.35 → open
 - 15 Dec 04:15 BTCUSD buy S3 @ 44763.2 SL 44236.16 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 224 closed, avg -0.03R, 66% won.
-- 15 Dec 04:15 BTCUSD sell S2 @ 44763.2 SL 45290.24 → open
+- 15 Dec 04:15 BTCUSD sell S2 @ 44763.2 SL 45290.24 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 231 closed, avg +0.09R, 73% won.
 - 15 Dec 02:15 SUIUSD buy S3 @ 0.5427 SL 0.53565 → open
 - 15 Dec 02:15 SUIUSD sell S2 @ 0.5427 SL 0.54975 → closed TP2+BE +0.45R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 230 closed, avg +0.09R, 73% won.
 - 15 Dec 02:00 XAGUSD sell S1 @ 41.98 SL 42.348 → closed SL -1.08R. Stopped out after 30 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 399 closed, avg +0.07R, 70% won.
