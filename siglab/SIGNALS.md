@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 15:45 UTC
+Updated 2026-12-15 16:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Updated 2026-12-15 15:45 UTC
 | ADAUSD S5 | 15 | 0.091 | 0.4 | 0.667 | PROMISING |
 | ADAUSD S6 | 22 | -0.105 | -0.68 | 0.682 | PAPER |
 | ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
-| AVAXUSD S1 | 29 | 0.092 | 0.56 | 0.69 | PROMISING |
+| AVAXUSD S1 | 30 | 0.111 | 0.69 | 0.7 | PROMISING |
 | AVAXUSD S2 | 30 | 0.053 | 0.34 | 0.7 | PROMISING |
 | AVAXUSD S3 | 30 | 0.187 | 1.28 | 0.767 | PROMISING |
 | AVAXUSD S4 | 30 | 0.013 | 0.09 | 0.667 | PROMISING |
@@ -116,7 +116,7 @@ Updated 2026-12-15 15:45 UTC
 - 15 Dec 15:15 SOLUSD buy S3 @ 54.84 SL 54.272 → open
 - 15 Dec 15:00 XRPUSD sell S1 @ 0.7497 SL 0.755793 → open
 - 15 Dec 14:15 SUIUSD sell S1 @ 0.5439 SL 0.549871 → closed TP3 +1.18R. TP3 after 60 min (best 1.9R, worst -0.5R). Lesson so far: trend pullback with the trend: 407 closed, avg +0.06R, 69% won.
-- 15 Dec 14:15 AVAXUSD sell S1 @ 5.529 SL 5.5808 → open
+- 15 Dec 14:15 AVAXUSD sell S1 @ 5.529 SL 5.5808 → closed TP2+BE +0.68R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 409 closed, avg +0.06R, 69% won.
 - 15 Dec 14:15 BTCUSD sell S1 @ 45256.2 SL 45819.79 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 406 closed, avg +0.06R, 69% won.
 - 15 Dec 14:00 LTCUSD buy S5 @ 39.66 SL 39.078 → closed SL -1.04R. Stopped out after 65 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 118 closed, avg +0.05R, 75% won.
 - 15 Dec 12:45 LINKUSD sell S3 @ 7.022 SL 7.1039 → closed TP3 +0.87R. TP3 after 140 min (best 1.5R, worst -0.0R). Lesson so far: stretch fade with the trend: 146 closed, avg +0.02R, 66% won.
