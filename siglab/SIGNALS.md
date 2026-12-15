@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 08:30 UTC
+Updated 2026-12-15 08:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@ Updated 2026-12-15 08:30 UTC
 | NAS100 S5 | 10 | -0.144 | -0.57 | 0.6 | PAPER |
 | NAS100 S6 | 9 | 0.098 | 0.29 | 0.667 | PAPER |
 | NAS100 S7 | 6 | -0.092 | -0.17 | 0.333 | PAPER |
-| SOLUSD S1 | 29 | -0.065 | -0.42 | 0.621 | PAPER |
+| SOLUSD S1 | 30 | -0.058 | -0.39 | 0.633 | PAPER |
 | SOLUSD S2 | 29 | -0.084 | -0.59 | 0.655 | PAPER |
 | SOLUSD S3 | 23 | -0.001 | -0.01 | 0.652 | PAPER |
 | SOLUSD S4 | 30 | -0.124 | -0.88 | 0.633 | PAPER |
@@ -118,7 +118,7 @@ Updated 2026-12-15 08:30 UTC
 - 15 Dec 07:30 ADAUSD buy S5 @ 0.1174 SL 0.116136 → open
 - 15 Dec 07:30 BNBUSD buy S5 @ 421.91 SL 417.27 → open
 - 15 Dec 07:30 SOLUSD buy S5 @ 55.2 SL 54.506 → open
-- 15 Dec 07:30 SOLUSD sell S1 @ 55.2 SL 55.894 → open
+- 15 Dec 07:30 SOLUSD sell S1 @ 55.2 SL 55.894 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 401 closed, avg +0.07R, 70% won.
 - 15 Dec 07:30 ETHUSD buy S5 @ 1367.39 SL 1349.83 → open
 - 15 Dec 07:30 BTCUSD buy S5 @ 44175.9 SL 43636.11 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 108 closed, avg +0.03R, 74% won.
 - 15 Dec 07:30 XAGUSD buy S5 @ 42.93 SL 42.635 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 109 closed, avg +0.03R, 74% won.
