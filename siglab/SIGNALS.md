@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 02:15 UTC
+Updated 2026-12-15 02:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Updated 2026-12-15 02:15 UTC
 | BNBUSD S1 | 29 | 0.066 | 0.44 | 0.724 | PROMISING |
 | BNBUSD S2 | 29 | 0.068 | 0.49 | 0.759 | PROMISING |
 | BNBUSD S3 | 27 | -0.215 | -1.28 | 0.481 | PAPER |
-| BNBUSD S4 | 30 | -0.482 | -3.69 | 0.433 | PAPER |
+| BNBUSD S4 | 31 | -0.464 | -3.64 | 0.452 | PAPER |
 | BNBUSD S5 | 15 | -0.001 | -0.0 | 0.733 | PAPER |
 | BNBUSD S6 | 21 | 0.17 | 0.96 | 0.762 | PROMISING |
 | BNBUSD S7 | 16 | 0.014 | 0.07 | 0.688 | PROMISING |
@@ -53,7 +53,7 @@ Updated 2026-12-15 02:15 UTC
 | LINKUSD S5 | 18 | 0.031 | 0.16 | 0.667 | PROMISING |
 | LINKUSD S6 | 21 | -0.128 | -0.82 | 0.667 | PAPER |
 | LINKUSD S7 | 17 | 0.011 | 0.06 | 0.706 | PROMISING |
-| LTCUSD S1 | 30 | 0.099 | 0.63 | 0.7 | PROMISING |
+| LTCUSD S1 | 31 | 0.062 | 0.39 | 0.677 | PROMISING |
 | LTCUSD S2 | 29 | -0.354 | -2.65 | 0.517 | PAPER |
 | LTCUSD S3 | 28 | -0.053 | -0.36 | 0.679 | PAPER |
 | LTCUSD S4 | 30 | 0.019 | 0.12 | 0.667 | PROMISING |
@@ -115,7 +115,7 @@ Updated 2026-12-15 02:15 UTC
 - 15 Dec 02:15 SUIUSD buy S3 @ 0.5427 SL 0.53565 → open
 - 15 Dec 02:15 SUIUSD sell S2 @ 0.5427 SL 0.54975 → open
 - 15 Dec 02:00 XAGUSD sell S1 @ 41.98 SL 42.348 → open
-- 15 Dec 01:30 LTCUSD buy S1 @ 39.94 SL 39.329 → open
+- 15 Dec 01:30 LTCUSD buy S1 @ 39.94 SL 39.329 → closed SL -1.04R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 398 closed, avg +0.07R, 70% won.
 - 15 Dec 01:30 ETHUSD sell S4 @ 1388.13 SL 1407.08 → open
 - 15 Dec 01:30 XAGUSD buy S4 @ 42.15 SL 41.779 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 185 closed, avg -0.18R, 62% won.
 - 15 Dec 01:15 XRPUSD sell S4 @ 0.7482 SL 0.756007 → open
@@ -129,7 +129,7 @@ Updated 2026-12-15 02:15 UTC
 - 15 Dec 00:00 LTCUSD sell S4 @ 39.58 SL 40.188 → open
 - 15 Dec 00:00 LINKUSD sell S4 @ 6.886 SL 6.9819 → open
 - 15 Dec 00:00 AVAXUSD sell S4 @ 5.559 SL 5.6226 → open
-- 15 Dec 00:00 BNBUSD sell S4 @ 434.89 SL 439.11 → open
+- 15 Dec 00:00 BNBUSD sell S4 @ 434.89 SL 439.11 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 222 closed, avg -0.09R, 61% won.
 - 15 Dec 00:00 BTCUSD sell S4 @ 45720.4 SL 46229.9 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 220 closed, avg -0.10R, 60% won.
 - 15 Dec 00:00 XAUUSD sell S4 @ 3668.7 SL 3684.54 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 218 closed, avg -0.10R, 60% won.
 - 14 Dec 23:00 LINKUSD sell S7 @ 6.822 SL 6.913 → open
