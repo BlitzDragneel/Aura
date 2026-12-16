@@ -1,13 +1,13 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 03:00 UTC
+Updated 2026-12-16 03:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
-| ADAUSD S1 | 30 | 0.047 | 0.31 | 0.7 | PROMISING |
+| ADAUSD S1 | 31 | 0.012 | 0.08 | 0.677 | PROMISING |
 | ADAUSD S2 | 30 | -0.105 | -0.74 | 0.633 | PAPER |
 | ADAUSD S3 | 26 | 0.253 | 1.75 | 0.808 | PROMISING |
-| ADAUSD S4 | 31 | -0.261 | -1.98 | 0.581 | PAPER |
+| ADAUSD S4 | 32 | -0.286 | -2.2 | 0.562 | PAPER |
 | ADAUSD S5 | 15 | 0.091 | 0.4 | 0.667 | PROMISING |
 | ADAUSD S6 | 22 | -0.105 | -0.68 | 0.682 | PAPER |
 | ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-16 03:00 UTC
 - 16 Dec 02:45 LTCUSD sell S3 @ 42.42 SL 43.104 → open
 - 16 Dec 02:30 SUIUSD sell S1 @ 0.5337 SL 0.5415 → open
 - 16 Dec 02:30 AVAXUSD sell S1 @ 5.529 SL 5.5979 → open
-- 16 Dec 02:15 ADAUSD sell S1 @ 0.1202 SL 0.121807 → open
+- 16 Dec 02:15 ADAUSD sell S1 @ 0.1202 SL 0.121807 → closed SL -1.05R. Stopped out after 55 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: trend pullback with the trend: 413 closed, avg +0.06R, 69% won.
 - 16 Dec 02:15 XRPUSD sell S4 @ 0.741 SL 0.7491 → open
 - 16 Dec 02:00 LTCUSD buy S2 @ 41.27 SL 40.586 → closed TP3 +0.85R. TP3 after 36 min (best 1.6R, worst -0.3R). Lesson so far: breakout with the trend: 243 closed, avg +0.07R, 72% won.
 - 16 Dec 01:45 LINKUSD sell S4 @ 6.94 SL 7.0339 → closed SL -1.04R. Stopped out after 55 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Lesson so far: fib pullback with the trend: 231 closed, avg -0.07R, 62% won.
@@ -124,7 +124,7 @@ Updated 2026-12-16 03:00 UTC
 - 16 Dec 01:30 BTCUSD sell S4 @ 44561.3 SL 45135.46 → open
 - 16 Dec 01:15 XAGUSD sell S1 @ 42.54 SL 42.948 → closed TP2+BE +0.17R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 412 closed, avg +0.06R, 69% won.
 - 16 Dec 00:45 AVAXUSD sell S4 @ 5.524 SL 5.5896 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 232 closed, avg -0.08R, 62% won.
-- 16 Dec 00:45 ADAUSD sell S4 @ 0.1202 SL 0.121779 → open
+- 16 Dec 00:45 ADAUSD sell S4 @ 0.1202 SL 0.121779 → closed SL -1.05R. Stopped out after 138 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). Lesson so far: fib pullback with the trend: 233 closed, avg -0.08R, 61% won.
 - 16 Dec 00:45 DOGEUSD sell S4 @ 0.04442 SL 0.045001 → open
 - 16 Dec 00:45 ETHUSD sell S4 @ 1392.04 SL 1409.24 → open
 - 16 Dec 00:45 XAGUSD sell S4 @ 42.85 SL 43.239 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 229 closed, avg -0.07R, 62% won.
