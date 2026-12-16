@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 07:01 UTC
+Updated 2026-12-16 07:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,10 @@ Updated 2026-12-16 07:01 UTC
 
 ## Latest signals
 
+- 16 Dec 07:15 ADAUSD sell S2 @ 0.1197 SL 0.121014 → open
+- 16 Dec 07:15 XRPUSD sell S2 @ 0.7361 SL 0.743171 → open
+- 16 Dec 07:15 BNBUSD sell S2 @ 429.2 SL 433.17 → open
+- 16 Dec 07:15 SOLUSD sell S2 @ 55.01 SL 55.619 → open
 - 16 Dec 07:00 SUIUSD sell S6 @ 0.5304 SL 0.536993 → open
 - 16 Dec 07:00 LTCUSD buy S6 @ 42.05 SL 41.266 → open
 - 16 Dec 07:00 LINKUSD sell S6 @ 6.968 SL 7.0541 → open
@@ -168,7 +172,3 @@ Updated 2026-12-16 07:01 UTC
 - 16 Dec 00:15 SOLUSD buy S3 @ 54.76 SL 54.081 → closed TP3 +0.72R. TP3 after 148 min (best 1.3R, worst -0.0R). Lesson so far: stretch fade against the trend: 233 closed, avg -0.02R, 67% won.
 - 16 Dec 00:15 XAGUSD sell S2 @ 42.46 SL 42.849 → closed SL -1.08R. Stopped out after 28 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.2R). Lesson so far: breakout with the trend: 240 closed, avg +0.08R, 73% won.
 - 16 Dec 00:15 XAUUSD buy S3 @ 3692.3 SL 3676.23 → closed TP2+BE +0.28R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 151 closed, avg +0.04R, 67% won.
-- 16 Dec 00:15 XAUUSD sell S2 @ 3692.3 SL 3708.37 → closed SL -1.01R. Stopped out after 29 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 168 closed, avg -0.23R, 56% won.
-- 16 Dec 00:00 SUIUSD buy S3 @ 0.5302 SL 0.52285 → closed TP3 +0.64R. TP3 after 160 min (best 1.1R, worst -0.6R). Lesson so far: stretch fade against the trend: 233 closed, avg -0.02R, 67% won.
-- 16 Dec 00:00 LINKUSD buy S3 @ 6.926 SL 6.8331 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 230 closed, avg -0.03R, 67% won.
-- 16 Dec 00:00 XRPUSD buy S3 @ 0.7409 SL 0.733029 → closed TP2+BE +0.31R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 240 closed, avg -0.00R, 68% won.
