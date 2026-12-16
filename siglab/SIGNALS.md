@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 06:01 UTC
+Updated 2026-12-16 06:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-16 06:01 UTC
 
 ## Latest signals
 
+- 16 Dec 06:15 BNBUSD sell S1 @ 433.83 SL 437.79 → open
+- 16 Dec 06:15 SOLUSD sell S1 @ 55.62 SL 56.231 → open
+- 16 Dec 06:15 NAS100 buy S4 @ 26272.94 SL 26109.35 → open
 - 16 Dec 06:00 LINKUSD sell S1 @ 7.016 SL 7.1017 → open
 - 16 Dec 06:00 DOGEUSD sell S1 @ 0.0445 SL 0.045019 → open
 - 16 Dec 06:00 XRPUSD sell S1 @ 0.7415 SL 0.74865 → open
@@ -169,6 +172,3 @@ Updated 2026-12-16 06:01 UTC
 - 15 Dec 12:45 AVAXUSD sell S3 @ 5.594 SL 5.6499 → closed TP3 +1.13R. TP3 after 109 min (best 1.6R, worst -0.3R). Lesson so far: stretch fade with the trend: 145 closed, avg +0.02R, 66% won.
 - 15 Dec 12:45 ETHUSD sell S3 @ 1401.95 SL 1419.9 → closed TP3 +0.91R. TP3 after 140 min (best 1.4R, worst -0.2R). Lesson so far: stretch fade with the trend: 146 closed, avg +0.02R, 66% won.
 - 15 Dec 10:00 DOGEUSD sell S1 @ 0.04474 SL 0.045283 → closed SL -1.05R. Stopped out after 147 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 405 closed, avg +0.06R, 69% won.
-- 15 Dec 09:45 ETHUSD sell S1 @ 1369.62 SL 1388.0 → closed SL -1.05R. Stopped out after 40 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 402 closed, avg +0.07R, 70% won.
-- 15 Dec 09:30 BNBUSD sell S1 @ 424.2 SL 429.22 → closed SL -1.05R. Stopped out after 90 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 403 closed, avg +0.06R, 70% won.
-- 15 Dec 09:30 XAUUSD sell S1 @ 3702.6 SL 3716.51 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 404 closed, avg +0.06R, 69% won.
