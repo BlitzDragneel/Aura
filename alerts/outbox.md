@@ -3595,3 +3595,12 @@ Market now: trend up, volatility normal, late session
 ⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~42.57
 Market now: trend up, volatility low, late session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
+
+## 2026-12-16 00:16:02 UTC
+⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3692.3
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.26R). Logged and scored anyway.
+
+⚡ Silver: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~42.46
+Market now: trend down, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.

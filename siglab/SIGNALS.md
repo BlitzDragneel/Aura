@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 00:01 UTC
+Updated 2026-12-16 00:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,15 @@ Updated 2026-12-16 00:01 UTC
 
 ## Latest signals
 
+- 16 Dec 00:15 SUIUSD sell S2 @ 0.5265 SL 0.53385 → open
+- 16 Dec 00:15 AVAXUSD buy S3 @ 5.474 SL 5.4084 → open
+- 16 Dec 00:15 AVAXUSD sell S2 @ 5.474 SL 5.5396 → open
+- 16 Dec 00:15 ADAUSD buy S3 @ 0.1191 SL 0.117521 → open
+- 16 Dec 00:15 DOGEUSD buy S3 @ 0.04398 SL 0.043399 → open
+- 16 Dec 00:15 SOLUSD buy S3 @ 54.76 SL 54.081 → open
+- 16 Dec 00:15 XAGUSD sell S2 @ 42.46 SL 42.849 → open
+- 16 Dec 00:15 XAUUSD buy S3 @ 3692.3 SL 3676.23 → open
+- 16 Dec 00:15 XAUUSD sell S2 @ 3692.3 SL 3708.37 → open
 - 16 Dec 00:00 SUIUSD buy S3 @ 0.5302 SL 0.52285 → open
 - 16 Dec 00:00 LINKUSD buy S3 @ 6.926 SL 6.8331 → open
 - 16 Dec 00:00 XRPUSD buy S3 @ 0.7409 SL 0.733029 → open
@@ -163,12 +172,3 @@ Updated 2026-12-16 00:01 UTC
 - 15 Dec 07:00 XAUUSD sell S6 @ 3700.2 SL 3713.99 → closed SL -1.01R. Stopped out after 46 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: daily bias with the trend: 202 closed, avg +0.07R, 75% won.
 - 15 Dec 06:45 LINKUSD sell S2 @ 6.77 SL 6.8609 → closed SL -1.04R. Stopped out after 141 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 237 closed, avg +0.10R, 74% won.
 - 15 Dec 06:45 AVAXUSD sell S2 @ 5.459 SL 5.5219 → closed SL -1.05R. Stopped out after 182 min. Price never reached TP1 (best was 0.7R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 239 closed, avg +0.09R, 73% won.
-- 15 Dec 05:30 LTCUSD sell S2 @ 39.03 SL 39.638 → closed TP3 +0.69R. TP3 after 173 min (best 1.1R, worst -0.7R). Lesson so far: breakout with the trend: 236 closed, avg +0.09R, 74% won.
-- 15 Dec 05:30 ADAUSD sell S1 @ 0.1176 SL 0.119014 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 400 closed, avg +0.07R, 70% won.
-- 15 Dec 04:30 BNBUSD buy S3 @ 428.25 SL 423.97 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 226 closed, avg -0.03R, 67% won.
-- 15 Dec 04:15 DOGEUSD buy S3 @ 0.04503 SL 0.044495 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 224 closed, avg -0.03R, 66% won.
-- 15 Dec 04:15 DOGEUSD sell S2 @ 0.04503 SL 0.045565 → closed TP3 +0.84R. TP3 after 146 min (best 1.4R, worst -0.4R). Lesson so far: breakout with the trend: 233 closed, avg +0.09R, 73% won.
-- 15 Dec 04:15 XRPUSD buy S3 @ 0.7376 SL 0.72995 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 227 closed, avg -0.03R, 67% won.
-- 15 Dec 04:15 XRPUSD sell S2 @ 0.7376 SL 0.74525 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 235 closed, avg +0.09R, 74% won.
-- 15 Dec 04:15 BNBUSD sell S2 @ 429.74 SL 434.02 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 231 closed, avg +0.09R, 73% won.
-- 15 Dec 04:15 SOLUSD sell S2 @ 54.95 SL 55.672 → closed SL -1.05R. Stopped out after 292 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 237 closed, avg +0.10R, 74% won.
