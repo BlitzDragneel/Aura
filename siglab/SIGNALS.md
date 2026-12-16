@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 15:15 UTC
+Updated 2026-12-16 15:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Updated 2026-12-16 15:15 UTC
 | ETHUSD S6 | 23 | 0.06 | 0.31 | 0.652 | PROMISING |
 | ETHUSD S7 | 17 | 0.407 | 2.45 | 0.882 | PROMISING |
 | LINKUSD S1 | 31 | -0.135 | -0.88 | 0.581 | PAPER |
-| LINKUSD S2 | 30 | 0.136 | 0.95 | 0.767 | PROMISING |
+| LINKUSD S2 | 31 | 0.164 | 1.16 | 0.774 | PROMISING |
 | LINKUSD S3 | 26 | -0.191 | -1.13 | 0.538 | PAPER |
 | LINKUSD S4 | 31 | -0.119 | -0.83 | 0.613 | PAPER |
 | LINKUSD S5 | 20 | 0.115 | 0.6 | 0.7 | PROMISING |
@@ -64,7 +64,7 @@ Updated 2026-12-16 15:15 UTC
 | NAS100 S2 | 9 | -0.106 | -0.58 | 0.444 | PAPER |
 | NAS100 S3 | 10 | 0.196 | 0.56 | 0.6 | PAPER |
 | NAS100 S4 | 11 | 0.035 | 0.19 | 0.636 | PAPER |
-| NAS100 S5 | 10 | -0.144 | -0.57 | 0.6 | PAPER |
+| NAS100 S5 | 11 | -0.045 | -0.18 | 0.636 | PAPER |
 | NAS100 S6 | 10 | 0.099 | 0.33 | 0.7 | PAPER |
 | NAS100 S7 | 6 | -0.092 | -0.17 | 0.333 | PAPER |
 | SOLUSD S1 | 31 | -0.038 | -0.26 | 0.645 | PAPER |
@@ -115,12 +115,12 @@ Updated 2026-12-16 15:15 UTC
 - 16 Dec 14:30 ETHUSD sell S7 @ 1341.74 SL 1357.18 → open
 - 16 Dec 14:00 LINKUSD sell S5 @ 6.938 SL 7.012 → closed TP3 +1.17R. TP3 after 61 min (best 2.0R, worst -0.1R). Lesson so far: session drive with the trend: 142 closed, avg +0.00R, 65% won.
 - 16 Dec 14:00 ETHUSD sell S5 @ 1369.42 SL 1384.86 → closed TP3 +1.30R. TP3 after 26 min (best 2.0R, worst -0.1R). Lesson so far: session drive with the trend: 141 closed, avg -0.01R, 64% won.
-- 16 Dec 14:00 NAS100 sell S5 @ 26328.82 SL 26443.28 → open
+- 16 Dec 14:00 NAS100 sell S5 @ 26328.82 SL 26443.28 → closed TP2+BE +0.94R. Reached TP2 then came back to the entry (best 1.9R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 144 closed, avg +0.02R, 65% won.
 - 16 Dec 12:45 US30 sell S4 @ 47829.95 SL 47956.66 → closed TP3 +0.97R. TP3 after 107 min (best 2.1R, worst -0.2R). Lesson so far: fib pullback with the trend: 240 closed, avg -0.10R, 60% won.
 - 16 Dec 12:45 NAS100 buy S2 @ 26336.94 SL 26224.74 → closed SL -1.01R. Stopped out after 124 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 171 closed, avg -0.24R, 57% won.
 - 16 Dec 10:45 US30 buy S3 @ 47747.95 SL 47603.23 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 241 closed, avg -0.00R, 68% won.
 - 16 Dec 10:30 NAS100 sell S1 @ 26238.57 SL 26364.12 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 424 closed, avg +0.06R, 69% won.
-- 16 Dec 09:30 LINKUSD sell S2 @ 6.913 SL 6.9967 → open
+- 16 Dec 09:30 LINKUSD sell S2 @ 6.913 SL 6.9967 → closed TP3 +0.99R. TP3 after 354 min (best 1.6R, worst -1.0R). Lesson so far: breakout with the trend: 249 closed, avg +0.05R, 71% won.
 - 16 Dec 07:45 LTCUSD buy S1 @ 42.14 SL 41.356 → closed SL -1.03R. Stopped out after 93 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 422 closed, avg +0.06R, 69% won.
 - 16 Dec 07:30 US30 sell S5 @ 47850.52 SL 48019.88 → closed TP3 +1.35R. TP3 after 442 min (best 2.0R, worst -0.6R). Lesson so far: session drive with the trend: 142 closed, avg +0.00R, 65% won.
 - 16 Dec 07:30 BTCUSD sell S5 @ 44216.9 SL 44714.36 → closed TP2+BE +0.63R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 140 closed, avg -0.01R, 64% won.
