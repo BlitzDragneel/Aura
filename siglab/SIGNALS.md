@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 11:45 UTC
+Updated 2026-12-16 12:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -83,7 +83,7 @@ Updated 2026-12-16 11:45 UTC
 | SUIUSD S7 | 13 | 0.219 | 0.96 | 0.769 | PAPER |
 | US30 S1 | 9 | -0.277 | -0.85 | 0.444 | PAPER |
 | US30 S2 | 10 | -0.246 | -1.03 | 0.5 | PAPER |
-| US30 S3 | 10 | -0.12 | -0.78 | 0.7 | PAPER |
+| US30 S3 | 11 | -0.102 | -0.73 | 0.727 | PAPER |
 | US30 S4 | 11 | -0.146 | -0.64 | 0.636 | PAPER |
 | US30 S5 | 10 | 0.388 | 1.0 | 0.7 | PAPER |
 | US30 S6 | 9 | 0.308 | 0.65 | 0.667 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-16 11:45 UTC
 
 ## Latest signals
 
-- 16 Dec 10:45 US30 buy S3 @ 47747.95 SL 47603.23 → open
+- 16 Dec 10:45 US30 buy S3 @ 47747.95 SL 47603.23 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 241 closed, avg -0.00R, 68% won.
 - 16 Dec 10:30 NAS100 sell S1 @ 26238.57 SL 26364.12 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 424 closed, avg +0.06R, 69% won.
 - 16 Dec 09:30 LINKUSD sell S2 @ 6.913 SL 6.9967 → open
 - 16 Dec 07:45 LTCUSD buy S1 @ 42.14 SL 41.356 → closed SL -1.03R. Stopped out after 93 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 422 closed, avg +0.06R, 69% won.

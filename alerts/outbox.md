@@ -3687,3 +3687,6 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 ## 2026-12-16 11:45:46 UTC
 🧪 Silver watch-list paper trade closed (stop): -0.64% after costs
+
+## 2026-12-16 12:01:07 UTC
+👀 Silver day: WATCH at 42.12. Big move likely, direction unknown. scout: 50% chance of a big move in 4 h (top of its range; direction unknown)
