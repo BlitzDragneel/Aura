@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 21:01 UTC
+Updated 2026-12-16 21:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -82,7 +82,7 @@ Updated 2026-12-16 21:01 UTC
 | SUIUSD S6 | 23 | -0.081 | -0.46 | 0.609 | PAPER |
 | SUIUSD S7 | 13 | 0.219 | 0.96 | 0.769 | PAPER |
 | US30 S1 | 9 | -0.277 | -0.85 | 0.444 | PAPER |
-| US30 S2 | 10 | -0.246 | -1.03 | 0.5 | PAPER |
+| US30 S2 | 11 | -0.316 | -1.39 | 0.455 | PAPER |
 | US30 S3 | 11 | -0.102 | -0.73 | 0.727 | PAPER |
 | US30 S4 | 12 | -0.052 | -0.23 | 0.667 | PAPER |
 | US30 S5 | 11 | 0.475 | 1.31 | 0.727 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-16 21:01 UTC
 
 ## Latest signals
 
-- 16 Dec 19:00 US30 buy S2 @ 48025.89 SL 47874.89 → open
+- 16 Dec 19:00 US30 buy S2 @ 48025.89 SL 47874.89 → closed SL -1.01R. Stopped out after 120 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 172 closed, avg -0.24R, 56% won.
 - 16 Dec 14:30 ETHUSD sell S7 @ 1341.74 SL 1357.18 → closed TP3 +1.30R. TP3 after 70 min (best 2.0R, worst -0.6R). Lesson so far: big move with the trend: 134 closed, avg +0.26R, 80% won.
 - 16 Dec 14:00 LINKUSD sell S5 @ 6.938 SL 7.012 → closed TP3 +1.17R. TP3 after 61 min (best 2.0R, worst -0.1R). Lesson so far: session drive with the trend: 142 closed, avg +0.00R, 65% won.
 - 16 Dec 14:00 ETHUSD sell S5 @ 1369.42 SL 1384.86 → closed TP3 +1.30R. TP3 after 26 min (best 2.0R, worst -0.1R). Lesson so far: session drive with the trend: 141 closed, avg -0.01R, 64% won.
