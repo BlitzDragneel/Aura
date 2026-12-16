@@ -3664,3 +3664,8 @@ Market now: trend down, volatility normal, London session
 ⚡ Dow 30: SESSION DRIVE right now (London open drive), price ~47850.52
 Market now: trend down, volatility low, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-16 09:30:48 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 7.11) while price moved -0.89% in 4h → SELL near 3,662.70, stop 3,673.47, target 3,641.16, 4h max.
+
+🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 7.76) while price moved -1.73% in 4h → SELL near 42.04, stop 42.27, target 41.57, 4h max.
