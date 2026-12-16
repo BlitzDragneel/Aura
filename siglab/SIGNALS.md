@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 01:31 UTC
+Updated 2026-12-16 01:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-16 01:31 UTC
 
 ## Latest signals
 
+- 16 Dec 01:45 LINKUSD sell S4 @ 6.94 SL 7.0339 → open
 - 16 Dec 01:30 SUIUSD sell S4 @ 0.5317 SL 0.539214 → open
 - 16 Dec 01:30 BTCUSD sell S4 @ 44561.3 SL 45135.46 → open
 - 16 Dec 01:15 XAGUSD sell S1 @ 42.54 SL 42.948 → open
@@ -171,4 +172,3 @@ Updated 2026-12-16 01:31 UTC
 - 15 Dec 07:00 SUIUSD sell S6 @ 0.5357 SL 0.542286 → closed SL -1.05R. Stopped out after 133 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 208 closed, avg +0.04R, 73% won.
 - 15 Dec 07:00 LTCUSD buy S6 @ 38.99 SL 38.364 → closed TP3 +0.91R. TP3 after 451 min (best 1.3R, worst -1.0R). Lesson so far: daily bias against the trend: 91 closed, avg -0.05R, 58% won.
 - 15 Dec 07:00 LINKUSD sell S6 @ 6.745 SL 6.8306 → closed SL -1.05R. Stopped out after 107 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 203 closed, avg +0.07R, 74% won.
-- 15 Dec 07:00 AVAXUSD sell S6 @ 5.45 SL 5.5094 → closed SL -1.05R. Stopped out after 135 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 211 closed, avg +0.02R, 72% won.
