@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 14:45 UTC
+Updated 2026-12-16 15:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -61,9 +61,9 @@ Updated 2026-12-16 14:45 UTC
 | LTCUSD S6 | 23 | 0.001 | 0.01 | 0.652 | PROMISING |
 | LTCUSD S7 | 13 | 0.554 | 3.03 | 0.923 | PAPER |
 | NAS100 S1 | 11 | 0.132 | 0.66 | 0.818 | PAPER |
-| NAS100 S2 | 8 | 0.007 | 0.04 | 0.5 | PAPER |
+| NAS100 S2 | 9 | -0.106 | -0.58 | 0.444 | PAPER |
 | NAS100 S3 | 10 | 0.196 | 0.56 | 0.6 | PAPER |
-| NAS100 S4 | 10 | 0.017 | 0.08 | 0.6 | PAPER |
+| NAS100 S4 | 11 | 0.035 | 0.19 | 0.636 | PAPER |
 | NAS100 S5 | 10 | -0.144 | -0.57 | 0.6 | PAPER |
 | NAS100 S6 | 10 | 0.099 | 0.33 | 0.7 | PAPER |
 | NAS100 S7 | 6 | -0.092 | -0.17 | 0.333 | PAPER |
@@ -117,7 +117,7 @@ Updated 2026-12-16 14:45 UTC
 - 16 Dec 14:00 ETHUSD sell S5 @ 1369.42 SL 1384.86 → closed TP3 +1.30R. TP3 after 26 min (best 2.0R, worst -0.1R). Lesson so far: session drive with the trend: 141 closed, avg -0.01R, 64% won.
 - 16 Dec 14:00 NAS100 sell S5 @ 26328.82 SL 26443.28 → open
 - 16 Dec 12:45 US30 sell S4 @ 47829.95 SL 47956.66 → closed TP3 +0.97R. TP3 after 107 min (best 2.1R, worst -0.2R). Lesson so far: fib pullback with the trend: 240 closed, avg -0.10R, 60% won.
-- 16 Dec 12:45 NAS100 buy S2 @ 26336.94 SL 26224.74 → open
+- 16 Dec 12:45 NAS100 buy S2 @ 26336.94 SL 26224.74 → closed SL -1.01R. Stopped out after 124 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 171 closed, avg -0.24R, 57% won.
 - 16 Dec 10:45 US30 buy S3 @ 47747.95 SL 47603.23 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 241 closed, avg -0.00R, 68% won.
 - 16 Dec 10:30 NAS100 sell S1 @ 26238.57 SL 26364.12 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 424 closed, avg +0.06R, 69% won.
 - 16 Dec 09:30 LINKUSD sell S2 @ 6.913 SL 6.9967 → open
@@ -149,7 +149,7 @@ Updated 2026-12-16 14:45 UTC
 - 16 Dec 06:30 ETHUSD sell S1 @ 1396.43 SL 1411.72 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 416 closed, avg +0.05R, 69% won.
 - 16 Dec 06:15 BNBUSD sell S1 @ 433.83 SL 437.79 → closed TP3 +1.45R. TP3 after 183 min (best 2.8R, worst -0.0R). Lesson so far: trend pullback with the trend: 422 closed, avg +0.06R, 69% won.
 - 16 Dec 06:15 SOLUSD sell S1 @ 55.62 SL 56.231 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 416 closed, avg +0.05R, 69% won.
-- 16 Dec 06:15 NAS100 buy S4 @ 26272.94 SL 26109.35 → open
+- 16 Dec 06:15 NAS100 buy S4 @ 26272.94 SL 26109.35 → closed TP1+BE +0.22R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 189 closed, avg -0.18R, 62% won.
 - 16 Dec 06:00 LINKUSD sell S1 @ 7.016 SL 7.1017 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 416 closed, avg +0.05R, 69% won.
 - 16 Dec 06:00 DOGEUSD sell S1 @ 0.0445 SL 0.045019 → closed TP2+BE +0.62R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 420 closed, avg +0.05R, 69% won.
 - 16 Dec 06:00 XRPUSD sell S1 @ 0.7415 SL 0.74865 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 416 closed, avg +0.05R, 69% won.
