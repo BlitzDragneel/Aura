@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 08:15 UTC
+Updated 2026-12-16 08:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -58,7 +58,7 @@ Updated 2026-12-16 08:15 UTC
 | LTCUSD S3 | 30 | -0.018 | -0.13 | 0.7 | PAPER |
 | LTCUSD S4 | 32 | 0.047 | 0.31 | 0.688 | PROMISING |
 | LTCUSD S5 | 21 | -0.259 | -1.59 | 0.571 | PAPER |
-| LTCUSD S6 | 22 | -0.004 | -0.02 | 0.636 | PAPER |
+| LTCUSD S6 | 23 | 0.001 | 0.01 | 0.652 | PROMISING |
 | LTCUSD S7 | 13 | 0.554 | 3.03 | 0.923 | PAPER |
 | NAS100 S1 | 10 | 0.142 | 0.64 | 0.8 | PAPER |
 | NAS100 S2 | 8 | 0.007 | 0.04 | 0.5 | PAPER |
@@ -122,7 +122,7 @@ Updated 2026-12-16 08:15 UTC
 - 16 Dec 07:15 BNBUSD sell S2 @ 429.2 SL 433.17 → open
 - 16 Dec 07:15 SOLUSD sell S2 @ 55.01 SL 55.619 → closed SL -1.05R. Stopped out after 28 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: breakout with the trend: 245 closed, avg +0.07R, 72% won.
 - 16 Dec 07:00 SUIUSD sell S6 @ 0.5304 SL 0.536993 → open
-- 16 Dec 07:00 LTCUSD buy S6 @ 42.05 SL 41.266 → open
+- 16 Dec 07:00 LTCUSD buy S6 @ 42.05 SL 41.266 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 219 closed, avg +0.02R, 72% won.
 - 16 Dec 07:00 LINKUSD sell S6 @ 6.968 SL 7.0541 → open
 - 16 Dec 07:00 AVAXUSD sell S6 @ 5.573 SL 5.6324 → closed SL -1.06R. Stopped out after 59 min. Price never reached TP1 (best was 0.7R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 218 closed, avg +0.02R, 72% won.
 - 16 Dec 07:00 ADAUSD sell S6 @ 0.1201 SL 0.121414 → open
