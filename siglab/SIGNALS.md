@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-15 23:45 UTC
+Updated 2026-12-16 00:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,13 @@ Updated 2026-12-15 23:45 UTC
 
 ## Latest signals
 
+- 16 Dec 00:00 SUIUSD buy S3 @ 0.5302 SL 0.52285 → open
+- 16 Dec 00:00 LINKUSD buy S3 @ 6.926 SL 6.8331 → open
+- 16 Dec 00:00 XRPUSD buy S3 @ 0.7409 SL 0.733029 → open
+- 16 Dec 00:00 BNBUSD buy S3 @ 430.61 SL 425.9 → open
+- 16 Dec 00:00 ETHUSD buy S3 @ 1380.53 SL 1363.33 → open
+- 16 Dec 00:00 BTCUSD buy S3 @ 44281.3 SL 43714.45 → open
+- 16 Dec 00:00 XAGUSD buy S3 @ 42.57 SL 42.181 → open
 - 15 Dec 23:15 XAGUSD buy S3 @ 42.72 SL 42.341 → open
 - 15 Dec 20:15 LTCUSD sell S3 @ 40.49 SL 41.115 → closed TP3 +0.82R. TP3 after 105 min (best 1.4R, worst -0.6R). Lesson so far: stretch fade with the trend: 148 closed, avg +0.04R, 66% won.
 - 15 Dec 15:15 LINKUSD sell S1 @ 6.882 SL 6.9546 → closed SL -1.06R. Stopped out after 7 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 407 closed, avg +0.06R, 69% won.
@@ -165,10 +172,3 @@ Updated 2026-12-15 23:45 UTC
 - 15 Dec 04:15 XRPUSD sell S2 @ 0.7376 SL 0.74525 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 235 closed, avg +0.09R, 74% won.
 - 15 Dec 04:15 BNBUSD sell S2 @ 429.74 SL 434.02 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 231 closed, avg +0.09R, 73% won.
 - 15 Dec 04:15 SOLUSD sell S2 @ 54.95 SL 55.672 → closed SL -1.05R. Stopped out after 292 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 237 closed, avg +0.10R, 74% won.
-- 15 Dec 04:15 ETHUSD sell S2 @ 1374.8 SL 1393.35 → closed TP3 +0.65R. TP3 after 146 min (best 1.2R, worst -0.4R). Lesson so far: breakout with the trend: 233 closed, avg +0.09R, 73% won.
-- 15 Dec 04:15 BTCUSD buy S3 @ 44763.2 SL 44236.16 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 224 closed, avg -0.03R, 66% won.
-- 15 Dec 04:15 BTCUSD sell S2 @ 44763.2 SL 45290.24 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 231 closed, avg +0.09R, 73% won.
-- 15 Dec 02:15 SUIUSD buy S3 @ 0.5427 SL 0.53565 → closed SL -1.05R. Stopped out after 266 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 228 closed, avg -0.03R, 67% won.
-- 15 Dec 02:15 SUIUSD sell S2 @ 0.5427 SL 0.54975 → closed TP2+BE +0.45R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 230 closed, avg +0.09R, 73% won.
-- 15 Dec 02:00 XAGUSD sell S1 @ 41.98 SL 42.348 → closed SL -1.08R. Stopped out after 30 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 399 closed, avg +0.07R, 70% won.
-- 15 Dec 01:30 LTCUSD buy S1 @ 39.94 SL 39.329 → closed SL -1.04R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 398 closed, avg +0.07R, 70% won.
