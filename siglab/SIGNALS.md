@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 08:01 UTC
+Updated 2026-12-16 08:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -99,7 +99,7 @@ Updated 2026-12-16 08:01 UTC
 | XAUUSD S2 | 31 | -0.177 | -1.43 | 0.613 | PAPER |
 | XAUUSD S3 | 30 | -0.022 | -0.21 | 0.767 | PAPER |
 | XAUUSD S4 | 31 | 0.121 | 0.95 | 0.71 | PROMISING |
-| XAUUSD S5 | 21 | 0.026 | 0.18 | 0.762 | PROMISING |
+| XAUUSD S5 | 22 | -0.021 | -0.15 | 0.727 | PAPER |
 | XAUUSD S6 | 23 | -0.105 | -0.67 | 0.652 | PAPER |
 | XAUUSD S7 | 18 | 0.037 | 0.24 | 0.778 | PROMISING |
 | XRPUSD S1 | 31 | 0.243 | 1.83 | 0.806 | PROMISING |
@@ -116,7 +116,7 @@ Updated 2026-12-16 08:01 UTC
 - 16 Dec 07:30 US30 sell S5 @ 47850.52 SL 48019.88 → open
 - 16 Dec 07:30 BTCUSD sell S5 @ 44216.9 SL 44714.36 → open
 - 16 Dec 07:30 XAGUSD buy S5 @ 42.58 SL 42.235 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 119 closed, avg +0.04R, 74% won.
-- 16 Dec 07:30 XAUUSD buy S5 @ 3692.3 SL 3678.63 → open
+- 16 Dec 07:30 XAUUSD buy S5 @ 3692.3 SL 3678.63 → closed SL -1.01R. Stopped out after 41 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 120 closed, avg +0.04R, 74% won.
 - 16 Dec 07:15 ADAUSD sell S2 @ 0.1197 SL 0.121014 → closed SL -1.06R. Stopped out after 43 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: breakout with the trend: 247 closed, avg +0.06R, 72% won.
 - 16 Dec 07:15 XRPUSD sell S2 @ 0.7361 SL 0.743171 → closed SL -1.06R. Stopped out after 28 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). Lesson so far: breakout with the trend: 245 closed, avg +0.07R, 72% won.
 - 16 Dec 07:15 BNBUSD sell S2 @ 429.2 SL 433.17 → open
