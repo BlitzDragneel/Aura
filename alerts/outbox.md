@@ -3690,3 +3690,12 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 ## 2026-12-16 12:01:07 UTC
 👀 Silver day: WATCH at 42.12. Big move likely, direction unknown. scout: 50% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-16 12:45:56 UTC
+⚡ Nasdaq 100: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~26336.94
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.26R). Logged and scored anyway.
+
+⚡ Dow 30: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~47829.95
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.

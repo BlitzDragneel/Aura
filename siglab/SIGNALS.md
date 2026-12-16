@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 12:31 UTC
+Updated 2026-12-16 12:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-16 12:31 UTC
 
 ## Latest signals
 
+- 16 Dec 12:45 US30 sell S4 @ 47829.95 SL 47956.66 → open
+- 16 Dec 12:45 NAS100 buy S2 @ 26336.94 SL 26224.74 → open
 - 16 Dec 10:45 US30 buy S3 @ 47747.95 SL 47603.23 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 241 closed, avg -0.00R, 68% won.
 - 16 Dec 10:30 NAS100 sell S1 @ 26238.57 SL 26364.12 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 424 closed, avg +0.06R, 69% won.
 - 16 Dec 09:30 LINKUSD sell S2 @ 6.913 SL 6.9967 → open
@@ -170,5 +172,3 @@ Updated 2026-12-16 12:31 UTC
 - 16 Dec 00:45 ETHUSD sell S4 @ 1392.04 SL 1409.24 → closed SL -1.06R. Stopped out after 197 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.6R). Lesson so far: fib pullback with the trend: 235 closed, avg -0.09R, 61% won.
 - 16 Dec 00:45 XAGUSD sell S4 @ 42.85 SL 43.239 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 229 closed, avg -0.07R, 62% won.
 - 16 Dec 00:45 XAUUSD sell S4 @ 3708.0 SL 3724.07 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 187 closed, avg -0.18R, 62% won.
-- 16 Dec 00:45 XAUUSD buy S1 @ 3708.0 SL 3691.93 → closed SL -1.01R. Stopped out after 40 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Lesson so far: trend pullback with the trend: 411 closed, avg +0.06R, 69% won.
-- 16 Dec 00:30 SOLUSD sell S4 @ 55.28 SL 55.959 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 230 closed, avg -0.07R, 62% won.
