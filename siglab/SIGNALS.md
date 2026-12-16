@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 10:45 UTC
+Updated 2026-12-16 11:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -60,7 +60,7 @@ Updated 2026-12-16 10:45 UTC
 | LTCUSD S5 | 21 | -0.259 | -1.59 | 0.571 | PAPER |
 | LTCUSD S6 | 23 | 0.001 | 0.01 | 0.652 | PROMISING |
 | LTCUSD S7 | 13 | 0.554 | 3.03 | 0.923 | PAPER |
-| NAS100 S1 | 10 | 0.142 | 0.64 | 0.8 | PAPER |
+| NAS100 S1 | 11 | 0.132 | 0.66 | 0.818 | PAPER |
 | NAS100 S2 | 8 | 0.007 | 0.04 | 0.5 | PAPER |
 | NAS100 S3 | 10 | 0.196 | 0.56 | 0.6 | PAPER |
 | NAS100 S4 | 10 | 0.017 | 0.08 | 0.6 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-16 10:45 UTC
 ## Latest signals
 
 - 16 Dec 10:45 US30 buy S3 @ 47747.95 SL 47603.23 → open
-- 16 Dec 10:30 NAS100 sell S1 @ 26238.57 SL 26364.12 → open
+- 16 Dec 10:30 NAS100 sell S1 @ 26238.57 SL 26364.12 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 424 closed, avg +0.06R, 69% won.
 - 16 Dec 09:30 LINKUSD sell S2 @ 6.913 SL 6.9967 → open
 - 16 Dec 07:45 LTCUSD buy S1 @ 42.14 SL 41.356 → closed SL -1.03R. Stopped out after 93 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 422 closed, avg +0.06R, 69% won.
 - 16 Dec 07:30 US30 sell S5 @ 47850.52 SL 48019.88 → open

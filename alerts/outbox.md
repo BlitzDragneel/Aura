@@ -3677,3 +3677,10 @@ Market now: trend down, volatility low, London session
 ⚡ Nasdaq 100: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~26238.57
 Market now: trend down, volatility low, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-16 11:01:08 UTC
+🌅 OMEGA morning read
+Bitcoin 43,715.70 | 1h trend down | vol normal | typical day range 3.87% | big 4h move chance 25% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,657.00 | 1h trend flat | vol normal | typical day range 1.93% | big 4h move chance 30% | day WAIT · swing WAIT · hold WAIT
+Silver 41.97 | 1h trend flat | vol normal | typical day range 3.89% | big 4h move chance 53% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
