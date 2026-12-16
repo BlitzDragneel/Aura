@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-16T05:00:57.930652+00:00",
+ "asof": "2026-12-16T05:15:50.284422+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.8,
-  "bar": "2026-12-16T04:45:00+00:00",
+  "price": 42.85,
+  "bar": "2026-12-16T05:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 42.8,
-    "ma20": 42.5975,
-    "ma50": 42.847,
-    "slope_atr": 0.11,
-    "bar": "2026-12-16T04:45:00+00:00"
+    "close": 42.85,
+    "ma20": 42.617,
+    "ma50": 42.846000000000004,
+    "slope_atr": 0.22,
+    "bar": "2026-12-16T05:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 1.38,
   "spot": {
-   "price": 42.6255,
-   "bid": 42.6017,
-   "ask": 42.6493,
-   "spread": 0.0476,
+   "price": 42.771,
+   "bid": 42.7442,
+   "ask": 42.7978,
+   "spread": 0.0536,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.409
+   "perp_premium_pct": 0.185
   },
   "funding": {
-   "rate": 0.0001332827452155,
+   "rate": 0.0001322182682502,
    "next_time": 1797408000000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.8; volatility regime normal (hourly ATR 0.819% of price, 46.1th percentile).",
-    "Spot XAGUSD 42.63; the perpetual trades +0.41% from spot."
+    "Price 42.85; volatility regime normal (hourly ATR 0.819% of price, 46.1th percentile).",
+    "Spot XAGUSD 42.77; the perpetual trades +0.18% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2978,
+ "runs": 2979,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
