@@ -29,15 +29,15 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Habits I measure myself
 
-- Over the last 20 days the busiest session was Asia (average hourly move 0.45%) and the quietest late US (0.24%).
+- Over the last 20 days the busiest session was Asia (average hourly move 0.44%) and the quietest late US (0.24%).
 - At weekends, while spot is closed, the perpetual moves 23% as much per hour as on weekdays: weekend prices are thin and less reliable.
 - A typical day ranges 3.9% from low to high (last 60 days); 48% of those days closed higher.
 - Over the last 30 days the price moved -13.2% (a fact, not a forecast).
 
 ## Right now
 
-- Price 42.17; volatility regime active (hourly ATR 1.032% of price, 75.3th percentile).
-- Spot XAGUSD 42.16; the perpetual trades +0.03% from spot.
+- Price 42.52; volatility regime active (hourly ATR 1.05% of price, 75.7th percentile).
+- Spot XAGUSD 42.47; the perpetual trades +0.11% from spot.
 
 ## My calls so far
 
