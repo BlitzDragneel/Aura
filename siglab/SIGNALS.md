@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 02:15 UTC
+Updated 2026-12-16 02:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-16 02:15 UTC
 
 ## Latest signals
 
+- 16 Dec 02:30 SUIUSD sell S1 @ 0.5337 SL 0.5415 → open
+- 16 Dec 02:30 AVAXUSD sell S1 @ 5.529 SL 5.5979 → open
 - 16 Dec 02:15 ADAUSD sell S1 @ 0.1202 SL 0.121807 → open
 - 16 Dec 02:15 XRPUSD sell S4 @ 0.741 SL 0.7491 → open
 - 16 Dec 02:00 LTCUSD buy S2 @ 41.27 SL 40.586 → open
@@ -170,5 +172,3 @@ Updated 2026-12-16 02:15 UTC
 - 15 Dec 07:30 SOLUSD sell S1 @ 55.2 SL 55.894 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 401 closed, avg +0.07R, 70% won.
 - 15 Dec 07:30 ETHUSD buy S5 @ 1367.39 SL 1349.83 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 112 closed, avg +0.02R, 73% won.
 - 15 Dec 07:30 BTCUSD buy S5 @ 44175.9 SL 43636.11 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 108 closed, avg +0.03R, 74% won.
-- 15 Dec 07:30 XAGUSD buy S5 @ 42.93 SL 42.635 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 109 closed, avg +0.03R, 74% won.
-- 15 Dec 07:30 XAUUSD buy S5 @ 3708.4 SL 3694.61 → closed TP2+BE +0.21R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 109 closed, avg +0.03R, 74% won.
