@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 06:15 UTC
+Updated 2026-12-16 06:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-16 06:15 UTC
 
 ## Latest signals
 
+- 16 Dec 06:30 ETHUSD sell S1 @ 1396.43 SL 1411.72 → open
 - 16 Dec 06:15 BNBUSD sell S1 @ 433.83 SL 437.79 → open
 - 16 Dec 06:15 SOLUSD sell S1 @ 55.62 SL 56.231 → open
 - 16 Dec 06:15 NAS100 buy S4 @ 26272.94 SL 26109.35 → open
@@ -171,4 +172,3 @@ Updated 2026-12-16 06:15 UTC
 - 15 Dec 12:45 LINKUSD sell S3 @ 7.022 SL 7.1039 → closed TP3 +0.87R. TP3 after 140 min (best 1.5R, worst -0.0R). Lesson so far: stretch fade with the trend: 146 closed, avg +0.02R, 66% won.
 - 15 Dec 12:45 AVAXUSD sell S3 @ 5.594 SL 5.6499 → closed TP3 +1.13R. TP3 after 109 min (best 1.6R, worst -0.3R). Lesson so far: stretch fade with the trend: 145 closed, avg +0.02R, 66% won.
 - 15 Dec 12:45 ETHUSD sell S3 @ 1401.95 SL 1419.9 → closed TP3 +0.91R. TP3 after 140 min (best 1.4R, worst -0.2R). Lesson so far: stretch fade with the trend: 146 closed, avg +0.02R, 66% won.
-- 15 Dec 10:00 DOGEUSD sell S1 @ 0.04474 SL 0.045283 → closed SL -1.05R. Stopped out after 147 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 405 closed, avg +0.06R, 69% won.
