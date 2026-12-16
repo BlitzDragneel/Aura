@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 10:30 UTC
+Updated 2026-12-16 10:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-16 10:30 UTC
 
 ## Latest signals
 
+- 16 Dec 10:45 US30 buy S3 @ 47747.95 SL 47603.23 → open
 - 16 Dec 10:30 NAS100 sell S1 @ 26238.57 SL 26364.12 → open
 - 16 Dec 09:30 LINKUSD sell S2 @ 6.913 SL 6.9967 → open
 - 16 Dec 07:45 LTCUSD buy S1 @ 42.14 SL 41.356 → closed SL -1.03R. Stopped out after 93 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 422 closed, avg +0.06R, 69% won.
@@ -171,4 +172,3 @@ Updated 2026-12-16 10:30 UTC
 - 16 Dec 00:45 XAUUSD sell S4 @ 3708.0 SL 3724.07 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 187 closed, avg -0.18R, 62% won.
 - 16 Dec 00:45 XAUUSD buy S1 @ 3708.0 SL 3691.93 → closed SL -1.01R. Stopped out after 40 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Lesson so far: trend pullback with the trend: 411 closed, avg +0.06R, 69% won.
 - 16 Dec 00:30 SOLUSD sell S4 @ 55.28 SL 55.959 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 230 closed, avg -0.07R, 62% won.
-- 16 Dec 00:15 SUIUSD sell S2 @ 0.5265 SL 0.53385 → closed SL -1.04R. Stopped out after 97 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout with the trend: 242 closed, avg +0.07R, 72% won.
