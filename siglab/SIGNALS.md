@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 04:31 UTC
+Updated 2026-12-16 04:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Updated 2026-12-16 04:31 UTC
 | LTCUSD S1 | 31 | 0.062 | 0.39 | 0.677 | PROMISING |
 | LTCUSD S2 | 31 | -0.281 | -2.09 | 0.548 | PAPER |
 | LTCUSD S3 | 30 | -0.018 | -0.13 | 0.7 | PAPER |
-| LTCUSD S4 | 31 | 0.022 | 0.15 | 0.677 | PROMISING |
+| LTCUSD S4 | 32 | 0.047 | 0.31 | 0.688 | PROMISING |
 | LTCUSD S5 | 21 | -0.259 | -1.59 | 0.571 | PAPER |
 | LTCUSD S6 | 22 | -0.004 | -0.02 | 0.636 | PAPER |
 | LTCUSD S7 | 13 | 0.554 | 3.03 | 0.923 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-16 04:31 UTC
 
 - 16 Dec 04:15 ETHUSD buy S2 @ 1406.01 SL 1389.33 → open
 - 16 Dec 04:15 BTCUSD buy S2 @ 44998.1 SL 44456.94 → open
-- 16 Dec 04:00 LTCUSD buy S4 @ 41.85 SL 41.099 → open
+- 16 Dec 04:00 LTCUSD buy S4 @ 41.85 SL 41.099 → closed TP3 +0.81R. TP3 after 39 min (best 1.3R, worst -0.0R). Lesson so far: fib pullback with the trend: 238 closed, avg -0.10R, 60% won.
 - 16 Dec 03:30 BTCUSD sell S1 @ 44664.9 SL 45219.61 → closed SL -1.02R. Stopped out after 32 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 415 closed, avg +0.05R, 69% won.
 - 16 Dec 02:45 LTCUSD buy S7 @ 42.42 SL 41.736 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 133 closed, avg +0.26R, 80% won.
 - 16 Dec 02:45 LTCUSD sell S3 @ 42.42 SL 43.104 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 239 closed, avg -0.00R, 68% won.
