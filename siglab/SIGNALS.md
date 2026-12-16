@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 03:52 UTC
+Updated 2026-12-16 04:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ Updated 2026-12-16 03:52 UTC
 | DOGEUSD S1 | 30 | 0.307 | 2.56 | 0.867 | CONFIDENT |
 | DOGEUSD S2 | 30 | 0.051 | 0.35 | 0.7 | PROMISING |
 | DOGEUSD S3 | 30 | 0.188 | 1.27 | 0.767 | PROMISING |
-| DOGEUSD S4 | 30 | -0.125 | -0.84 | 0.6 | PAPER |
+| DOGEUSD S4 | 31 | -0.154 | -1.05 | 0.581 | PAPER |
 | DOGEUSD S5 | 17 | -0.023 | -0.11 | 0.647 | PAPER |
 | DOGEUSD S6 | 22 | 0.058 | 0.39 | 0.773 | PROMISING |
 | DOGEUSD S7 | 15 | 0.022 | 0.12 | 0.733 | PROMISING |
@@ -112,6 +112,7 @@ Updated 2026-12-16 03:52 UTC
 
 ## Latest signals
 
+- 16 Dec 04:00 LTCUSD buy S4 @ 41.85 SL 41.099 → open
 - 16 Dec 03:30 BTCUSD sell S1 @ 44664.9 SL 45219.61 → open
 - 16 Dec 02:45 LTCUSD buy S7 @ 42.42 SL 41.736 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 133 closed, avg +0.26R, 80% won.
 - 16 Dec 02:45 LTCUSD sell S3 @ 42.42 SL 43.104 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 239 closed, avg -0.00R, 68% won.
@@ -126,7 +127,7 @@ Updated 2026-12-16 03:52 UTC
 - 16 Dec 01:15 XAGUSD sell S1 @ 42.54 SL 42.948 → closed TP2+BE +0.17R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 412 closed, avg +0.06R, 69% won.
 - 16 Dec 00:45 AVAXUSD sell S4 @ 5.524 SL 5.5896 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 232 closed, avg -0.08R, 62% won.
 - 16 Dec 00:45 ADAUSD sell S4 @ 0.1202 SL 0.121779 → closed SL -1.05R. Stopped out after 138 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). Lesson so far: fib pullback with the trend: 233 closed, avg -0.08R, 61% won.
-- 16 Dec 00:45 DOGEUSD sell S4 @ 0.04442 SL 0.045001 → open
+- 16 Dec 00:45 DOGEUSD sell S4 @ 0.04442 SL 0.045001 → closed SL -1.05R. Stopped out after 195 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 234 closed, avg -0.09R, 61% won.
 - 16 Dec 00:45 ETHUSD sell S4 @ 1392.04 SL 1409.24 → open
 - 16 Dec 00:45 XAGUSD sell S4 @ 42.85 SL 43.239 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 229 closed, avg -0.07R, 62% won.
 - 16 Dec 00:45 XAUUSD sell S4 @ 3708.0 SL 3724.07 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 187 closed, avg -0.18R, 62% won.
@@ -171,4 +172,3 @@ Updated 2026-12-16 03:52 UTC
 - 15 Dec 07:30 AVAXUSD buy S5 @ 5.479 SL 5.4196 → closed SL -1.06R. Stopped out after 53 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 111 closed, avg +0.03R, 74% won.
 - 15 Dec 07:30 ADAUSD buy S5 @ 0.1174 SL 0.116136 → closed TP3 +0.74R. TP3 after 90 min (best 1.1R, worst -0.3R). Lesson so far: session drive against the trend: 112 closed, avg +0.02R, 73% won.
 - 15 Dec 07:30 BNBUSD buy S5 @ 421.91 SL 417.27 → closed TP3 +0.49R. TP3 after 105 min (best 0.8R, worst -1.0R). Lesson so far: session drive against the trend: 116 closed, avg +0.04R, 74% won.
-- 15 Dec 07:30 SOLUSD buy S5 @ 55.2 SL 54.506 → closed TP3 +0.53R. TP3 after 99 min (best 0.9R, worst -0.7R). Lesson so far: session drive against the trend: 114 closed, avg +0.03R, 74% won.
