@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-16T03:30:42.504369+00:00",
+ "asof": "2026-12-16T03:45:45.832033+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 44664.9,
-  "bar": "2026-12-16T03:15:00+00:00",
+  "price": 44771.5,
+  "bar": "2026-12-16T03:30:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 44664.9,
-    "ma20": 44593.18,
-    "ma50": 44963.374,
-    "slope_atr": -0.49,
-    "bar": "2026-12-16T03:15:00+00:00"
+    "close": 44771.5,
+    "ma20": 44584.090000000004,
+    "ma50": 44965.153999999995,
+    "slope_atr": -0.39,
+    "bar": "2026-12-16T03:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -3.15,
   "funding": {
-   "rate": -9.588525341e-06,
+   "rate": -1.16374285452e-05,
    "next_time": 1797408000000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.19,
+    "p_big_move": 0.185,
     "flag": false,
     "detail": {
-     "p_up_move": 0.083,
-     "p_down_move": 0.106
+     "p_up_move": 0.076,
+     "p_down_move": 0.108
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 44664.9; volatility regime normal (hourly ATR 1.238% of price, 67.3th percentile).",
+    "Price 44771.5; volatility regime normal (hourly ATR 1.238% of price, 67.3th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 2971,
+ "runs": 2972,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
