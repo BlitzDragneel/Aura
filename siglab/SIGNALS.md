@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 09:45 UTC
+Updated 2026-12-16 10:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -72,7 +72,7 @@ Updated 2026-12-16 09:45 UTC
 | SOLUSD S3 | 25 | 0.057 | 0.33 | 0.68 | PROMISING |
 | SOLUSD S4 | 31 | -0.115 | -0.85 | 0.645 | PAPER |
 | SOLUSD S5 | 19 | 0.019 | 0.11 | 0.737 | PROMISING |
-| SOLUSD S6 | 22 | 0.0 | 0.0 | 0.591 | PAPER |
+| SOLUSD S6 | 23 | 0.025 | 0.13 | 0.609 | PROMISING |
 | SOLUSD S7 | 15 | 0.054 | 0.28 | 0.733 | PROMISING |
 | SUIUSD S1 | 31 | 0.146 | 1.07 | 0.774 | PROMISING |
 | SUIUSD S2 | 31 | -0.05 | -0.33 | 0.613 | PAPER |
@@ -130,7 +130,7 @@ Updated 2026-12-16 09:45 UTC
 - 16 Dec 07:00 DOGEUSD sell S6 @ 0.04413 SL 0.044651 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 212 closed, avg +0.02R, 71% won.
 - 16 Dec 07:00 XRPUSD sell S6 @ 0.7386 SL 0.745671 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 212 closed, avg +0.02R, 71% won.
 - 16 Dec 07:00 BNBUSD sell S6 @ 431.14 SL 435.11 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 212 closed, avg +0.02R, 71% won.
-- 16 Dec 07:00 SOLUSD sell S6 @ 55.3 SL 55.909 → open
+- 16 Dec 07:00 SOLUSD sell S6 @ 55.3 SL 55.909 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 222 closed, avg +0.02R, 72% won.
 - 16 Dec 07:00 ETHUSD sell S6 @ 1392.26 SL 1407.68 → closed TP3 +1.19R. TP3 after 138 min (best 2.7R, worst -0.4R). Lesson so far: daily bias with the trend: 220 closed, avg +0.02R, 72% won.
 - 16 Dec 07:00 US30 sell S6 @ 47881.95 SL 48051.31 → open
 - 16 Dec 07:00 NAS100 sell S6 @ 26254.69 SL 26407.37 → open
