@@ -95838,14 +95838,22 @@
     439.85
    ],
    "R": 4.188,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-16",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 435.15,
+   "outcome": "SL",
+   "R_ladder": -1.064,
+   "R_tp1": -1.064,
+   "pips": -100.5,
+   "closed_ms": 1797402660000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 91 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 188 closed, avg -0.18R, 62% won."
   },
   {
    "id": "NAS100-S3-1797399000000",
@@ -96096,6 +96104,37 @@
    ],
    "day": "2026-12-16",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "DOGEUSD-S2-1797403500000",
+   "symbol": "DOGEUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1797403500000,
+   "ref_price": 0.04406,
+   "stop": 0.044579,
+   "targets": [
+    0.0437,
+    0.043414,
+    0.04309
+   ],
+   "R": 0.0005186,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-16",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -96239,11 +96278,11 @@
     "grade": "PAPER"
    },
    "BNBUSD S4": {
-    "n": 31,
-    "avg_R": -0.464,
-    "t": -3.64,
-    "win": 0.452,
-    "total_R": -14.4,
+    "n": 32,
+    "avg_R": -0.483,
+    "t": -3.87,
+    "win": 0.438,
+    "total_R": -15.46,
     "grade": "PAPER"
    },
    "BNBUSD S5": {
@@ -96966,11 +97005,11 @@
     "total_R": 6.07
    },
    "S4": {
-    "n": 429,
-    "avg_R": -0.136,
-    "t": -3.72,
-    "win": 0.608,
-    "total_R": -58.53
+    "n": 430,
+    "avg_R": -0.139,
+    "t": -3.78,
+    "win": 0.607,
+    "total_R": -59.59
    },
    "S5": {
     "n": 259,
@@ -96995,11 +97034,11 @@
    }
   },
   "all": {
-   "n": 2431,
-   "avg_R": -0.011,
-   "t": -0.71,
+   "n": 2432,
+   "avg_R": -0.012,
+   "t": -0.74,
    "win": 0.668,
-   "total_R": -27.87
+   "total_R": -28.94
   },
   "open": 10
  },
@@ -97250,11 +97289,11 @@
    "total_R": 6.54
   },
   "S4 | Asia": {
-   "n": 339,
-   "avg_R": -0.159,
-   "t": -3.81,
-   "win": 0.596,
-   "total_R": -53.77
+   "n": 340,
+   "avg_R": -0.161,
+   "t": -3.87,
+   "win": 0.594,
+   "total_R": -54.84
   },
   "S4 | London": {
    "n": 25,
@@ -97271,11 +97310,11 @@
    "total_R": -1.15
   },
   "S4 | against trend": {
-   "n": 188,
-   "avg_R": -0.176,
-   "t": -3.43,
-   "win": 0.622,
-   "total_R": -33.13
+   "n": 189,
+   "avg_R": -0.181,
+   "t": -3.52,
+   "win": 0.619,
+   "total_R": -34.2
   },
   "S4 | compressed": {
    "n": 167,
@@ -97299,11 +97338,11 @@
    "total_R": -2.04
   },
   "S4 | normal": {
-   "n": 231,
-   "avg_R": -0.157,
-   "t": -3.13,
-   "win": 0.61,
-   "total_R": -36.21
+   "n": 232,
+   "avg_R": -0.161,
+   "t": -3.22,
+   "win": 0.608,
+   "total_R": -37.27
   },
   "S4 | vol high": {
    "n": 92,
@@ -97320,11 +97359,11 @@
    "total_R": -15.14
   },
   "S4 | vol normal": {
-   "n": 248,
-   "avg_R": -0.22,
-   "t": -4.47,
-   "win": 0.556,
-   "total_R": -54.59
+   "n": 249,
+   "avg_R": -0.223,
+   "t": -4.55,
+   "win": 0.554,
+   "total_R": -55.65
   },
   "S4 | with trend": {
    "n": 240,
@@ -97555,12 +97594,12 @@
  "adapt": {
   "S4 against": {
    "state": "muted",
-   "n": 76,
-   "avg_R": -0.109,
-   "t": -1.53,
-   "win": 0.566,
-   "total_R": -8.31,
-   "signals": 188
+   "n": 77,
+   "avg_R": -0.122,
+   "t": -1.7,
+   "win": 0.558,
+   "total_R": -9.37,
+   "signals": 189
   },
   "S2 against": {
    "state": "muted",

@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 06:30 UTC
+Updated 2026-12-16 06:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Updated 2026-12-16 06:30 UTC
 | BNBUSD S1 | 30 | 0.029 | 0.19 | 0.7 | PROMISING |
 | BNBUSD S2 | 30 | 0.069 | 0.51 | 0.767 | PROMISING |
 | BNBUSD S3 | 29 | -0.197 | -1.25 | 0.517 | PAPER |
-| BNBUSD S4 | 31 | -0.464 | -3.64 | 0.452 | PAPER |
+| BNBUSD S4 | 32 | -0.483 | -3.87 | 0.438 | PAPER |
 | BNBUSD S5 | 16 | 0.03 | 0.17 | 0.75 | PROMISING |
 | BNBUSD S6 | 22 | 0.115 | 0.64 | 0.727 | PROMISING |
 | BNBUSD S7 | 16 | 0.014 | 0.07 | 0.688 | PROMISING |
@@ -112,6 +112,7 @@ Updated 2026-12-16 06:30 UTC
 
 ## Latest signals
 
+- 16 Dec 06:45 DOGEUSD sell S2 @ 0.04406 SL 0.044579 → open
 - 16 Dec 06:30 ETHUSD sell S1 @ 1396.43 SL 1411.72 → open
 - 16 Dec 06:15 BNBUSD sell S1 @ 433.83 SL 437.79 → open
 - 16 Dec 06:15 SOLUSD sell S1 @ 55.62 SL 56.231 → open
@@ -120,7 +121,7 @@ Updated 2026-12-16 06:30 UTC
 - 16 Dec 06:00 DOGEUSD sell S1 @ 0.0445 SL 0.045019 → open
 - 16 Dec 06:00 XRPUSD sell S1 @ 0.7415 SL 0.74865 → open
 - 16 Dec 05:30 NAS100 sell S3 @ 26314.07 SL 26483.82 → open
-- 16 Dec 05:00 BNBUSD buy S4 @ 435.23 SL 431.04 → open
+- 16 Dec 05:00 BNBUSD buy S4 @ 435.23 SL 431.04 → closed SL -1.06R. Stopped out after 91 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 188 closed, avg -0.18R, 62% won.
 - 16 Dec 04:15 ETHUSD buy S2 @ 1406.01 SL 1389.33 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 170 closed, avg -0.24R, 56% won.
 - 16 Dec 04:15 BTCUSD buy S2 @ 44998.1 SL 44456.94 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 169 closed, avg -0.24R, 56% won.
 - 16 Dec 04:00 LTCUSD buy S4 @ 41.85 SL 41.099 → closed TP3 +0.81R. TP3 after 39 min (best 1.3R, worst -0.0R). Lesson so far: fib pullback with the trend: 238 closed, avg -0.10R, 60% won.
@@ -171,4 +172,3 @@ Updated 2026-12-16 06:30 UTC
 - 15 Dec 14:00 LTCUSD buy S5 @ 39.66 SL 39.078 → closed SL -1.04R. Stopped out after 65 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 118 closed, avg +0.05R, 75% won.
 - 15 Dec 12:45 LINKUSD sell S3 @ 7.022 SL 7.1039 → closed TP3 +0.87R. TP3 after 140 min (best 1.5R, worst -0.0R). Lesson so far: stretch fade with the trend: 146 closed, avg +0.02R, 66% won.
 - 15 Dec 12:45 AVAXUSD sell S3 @ 5.594 SL 5.6499 → closed TP3 +1.13R. TP3 after 109 min (best 1.6R, worst -0.3R). Lesson so far: stretch fade with the trend: 145 closed, avg +0.02R, 66% won.
-- 15 Dec 12:45 ETHUSD sell S3 @ 1401.95 SL 1419.9 → closed TP3 +0.91R. TP3 after 140 min (best 1.4R, worst -0.2R). Lesson so far: stretch fade with the trend: 146 closed, avg +0.02R, 66% won.
