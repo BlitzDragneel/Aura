@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-16T00:31:04.146482+00:00",
+ "asof": "2026-12-16T00:45:52.129144+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.64,
-  "bar": "2026-12-16T00:15:00+00:00",
+  "price": 42.85,
+  "bar": "2026-12-16T00:30:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 42.64,
-    "ma20": 42.884499999999996,
-    "ma50": 42.952999999999996,
-    "slope_atr": -1.6,
-    "bar": "2026-12-16T00:15:00+00:00"
+    "close": 42.85,
+    "ma20": 42.865500000000004,
+    "ma50": 42.954800000000006,
+    "slope_atr": -1.34,
+    "bar": "2026-12-16T00:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 1.38,
   "spot": {
-   "price": 42.564,
-   "bid": 42.5352,
-   "ask": 42.5928,
-   "spread": 0.0576,
+   "price": 42.7255,
+   "bid": 42.6972,
+   "ask": 42.7538,
+   "spread": 0.0566,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.179
+   "perp_premium_pct": 0.291
   },
   "funding": {
-   "rate": 0.0001225758102836,
+   "rate": 0.0001224030856309,
    "next_time": 1797408000000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.64; volatility regime normal (hourly ATR 0.914% of price, 58.6th percentile).",
-    "Spot XAGUSD 42.56; the perpetual trades +0.18% from spot."
+    "Price 42.85; volatility regime normal (hourly ATR 0.914% of price, 58.6th percentile).",
+    "Spot XAGUSD 42.73; the perpetual trades +0.29% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 2959,
+ "runs": 2960,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
