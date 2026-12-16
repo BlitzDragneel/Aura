@@ -3699,3 +3699,8 @@ Market now: trend down, volatility normal, London session
 ⚡ Dow 30: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~47829.95
 Market now: trend down, volatility normal, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2026-12-16 14:01:07 UTC
+⚡ Nasdaq 100: SESSION DRIVE right now (New York open drive), price ~26328.82
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
