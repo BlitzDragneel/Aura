@@ -3647,3 +3647,20 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~44380.1
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-16 07:31:07 UTC
+⚡ Gold: SESSION DRIVE right now (London open drive), price ~3692.3
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+⚡ Silver: SESSION DRIVE right now (London open drive), price ~42.58
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+⚡ Bitcoin: SESSION DRIVE right now (London open drive), price ~44216.9
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Dow 30: SESSION DRIVE right now (London open drive), price ~47850.52
+Market now: trend down, volatility low, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
