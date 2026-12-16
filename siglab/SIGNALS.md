@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 09:01 UTC
+Updated 2026-12-16 09:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -62,7 +62,7 @@ Updated 2026-12-16 09:01 UTC
 | LTCUSD S7 | 13 | 0.554 | 3.03 | 0.923 | PAPER |
 | NAS100 S1 | 10 | 0.142 | 0.64 | 0.8 | PAPER |
 | NAS100 S2 | 8 | 0.007 | 0.04 | 0.5 | PAPER |
-| NAS100 S3 | 9 | 0.206 | 0.53 | 0.556 | PAPER |
+| NAS100 S3 | 10 | 0.196 | 0.56 | 0.6 | PAPER |
 | NAS100 S4 | 10 | 0.017 | 0.08 | 0.6 | PAPER |
 | NAS100 S5 | 10 | -0.144 | -0.57 | 0.6 | PAPER |
 | NAS100 S6 | 9 | 0.098 | 0.29 | 0.667 | PAPER |
@@ -144,7 +144,7 @@ Updated 2026-12-16 09:01 UTC
 - 16 Dec 06:00 LINKUSD sell S1 @ 7.016 SL 7.1017 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 416 closed, avg +0.05R, 69% won.
 - 16 Dec 06:00 DOGEUSD sell S1 @ 0.0445 SL 0.045019 → closed TP2+BE +0.62R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 420 closed, avg +0.05R, 69% won.
 - 16 Dec 06:00 XRPUSD sell S1 @ 0.7415 SL 0.74865 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 416 closed, avg +0.05R, 69% won.
-- 16 Dec 05:30 NAS100 sell S3 @ 26314.07 SL 26483.82 → open
+- 16 Dec 05:30 NAS100 sell S3 @ 26314.07 SL 26483.82 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 152 closed, avg +0.04R, 67% won.
 - 16 Dec 05:00 BNBUSD buy S4 @ 435.23 SL 431.04 → closed SL -1.06R. Stopped out after 91 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 188 closed, avg -0.18R, 62% won.
 - 16 Dec 04:15 ETHUSD buy S2 @ 1406.01 SL 1389.33 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 170 closed, avg -0.24R, 56% won.
 - 16 Dec 04:15 BTCUSD buy S2 @ 44998.1 SL 44456.94 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 169 closed, avg -0.24R, 56% won.
