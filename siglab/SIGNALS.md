@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 14:15 UTC
+Updated 2026-12-16 14:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Updated 2026-12-16 14:15 UTC
 | ETHUSD S2 | 31 | 0.021 | 0.16 | 0.742 | PROMISING |
 | ETHUSD S3 | 30 | -0.045 | -0.26 | 0.6 | PAPER |
 | ETHUSD S4 | 32 | -0.165 | -1.25 | 0.625 | PAPER |
-| ETHUSD S5 | 19 | 0.089 | 0.5 | 0.737 | PROMISING |
+| ETHUSD S5 | 20 | 0.149 | 0.83 | 0.75 | PROMISING |
 | ETHUSD S6 | 23 | 0.06 | 0.31 | 0.652 | PROMISING |
 | ETHUSD S7 | 17 | 0.407 | 2.45 | 0.882 | PROMISING |
 | LINKUSD S1 | 31 | -0.135 | -0.88 | 0.581 | PAPER |
@@ -112,8 +112,9 @@ Updated 2026-12-16 14:15 UTC
 
 ## Latest signals
 
+- 16 Dec 14:30 ETHUSD sell S7 @ 1341.74 SL 1357.18 → open
 - 16 Dec 14:00 LINKUSD sell S5 @ 6.938 SL 7.012 → open
-- 16 Dec 14:00 ETHUSD sell S5 @ 1369.42 SL 1384.86 → open
+- 16 Dec 14:00 ETHUSD sell S5 @ 1369.42 SL 1384.86 → closed TP3 +1.30R. TP3 after 26 min (best 2.0R, worst -0.1R). Lesson so far: session drive with the trend: 141 closed, avg -0.01R, 64% won.
 - 16 Dec 14:00 NAS100 sell S5 @ 26328.82 SL 26443.28 → open
 - 16 Dec 12:45 US30 sell S4 @ 47829.95 SL 47956.66 → open
 - 16 Dec 12:45 NAS100 buy S2 @ 26336.94 SL 26224.74 → open
@@ -171,4 +172,3 @@ Updated 2026-12-16 14:15 UTC
 - 16 Dec 01:15 XAGUSD sell S1 @ 42.54 SL 42.948 → closed TP2+BE +0.17R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 412 closed, avg +0.06R, 69% won.
 - 16 Dec 00:45 AVAXUSD sell S4 @ 5.524 SL 5.5896 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 232 closed, avg -0.08R, 62% won.
 - 16 Dec 00:45 ADAUSD sell S4 @ 0.1202 SL 0.121779 → closed SL -1.05R. Stopped out after 138 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). Lesson so far: fib pullback with the trend: 233 closed, avg -0.08R, 61% won.
-- 16 Dec 00:45 DOGEUSD sell S4 @ 0.04442 SL 0.045001 → closed SL -1.05R. Stopped out after 195 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 234 closed, avg -0.09R, 61% won.
