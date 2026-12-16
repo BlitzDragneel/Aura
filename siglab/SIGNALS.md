@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 11:15 UTC
+Updated 2026-12-16 11:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -65,7 +65,7 @@ Updated 2026-12-16 11:15 UTC
 | NAS100 S3 | 10 | 0.196 | 0.56 | 0.6 | PAPER |
 | NAS100 S4 | 10 | 0.017 | 0.08 | 0.6 | PAPER |
 | NAS100 S5 | 10 | -0.144 | -0.57 | 0.6 | PAPER |
-| NAS100 S6 | 9 | 0.098 | 0.29 | 0.667 | PAPER |
+| NAS100 S6 | 10 | 0.099 | 0.33 | 0.7 | PAPER |
 | NAS100 S7 | 6 | -0.092 | -0.17 | 0.333 | PAPER |
 | SOLUSD S1 | 31 | -0.038 | -0.26 | 0.645 | PAPER |
 | SOLUSD S2 | 31 | -0.146 | -1.04 | 0.613 | PAPER |
@@ -135,7 +135,7 @@ Updated 2026-12-16 11:15 UTC
 - 16 Dec 07:00 SOLUSD sell S6 @ 55.3 SL 55.909 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 222 closed, avg +0.02R, 72% won.
 - 16 Dec 07:00 ETHUSD sell S6 @ 1392.26 SL 1407.68 → closed TP3 +1.19R. TP3 after 138 min (best 2.7R, worst -0.4R). Lesson so far: daily bias with the trend: 220 closed, avg +0.02R, 72% won.
 - 16 Dec 07:00 US30 sell S6 @ 47881.95 SL 48051.31 → open
-- 16 Dec 07:00 NAS100 sell S6 @ 26254.69 SL 26407.37 → open
+- 16 Dec 07:00 NAS100 sell S6 @ 26254.69 SL 26407.37 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 225 closed, avg +0.03R, 72% won.
 - 16 Dec 07:00 BTCUSD sell S6 @ 44380.1 SL 44877.56 → closed TP1+BE +0.24R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 217 closed, avg +0.02R, 72% won.
 - 16 Dec 07:00 XAGUSD sell S6 @ 42.48 SL 42.825 → closed TP1+BE +0.01R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 212 closed, avg +0.02R, 71% won.
 - 16 Dec 07:00 XAUUSD sell S6 @ 3689.2 SL 3702.87 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 212 closed, avg +0.02R, 71% won.
