@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-16 15:30 UTC
+Updated 2026-12-16 15:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -45,7 +45,7 @@ Updated 2026-12-16 15:30 UTC
 | ETHUSD S4 | 32 | -0.165 | -1.25 | 0.625 | PAPER |
 | ETHUSD S5 | 20 | 0.149 | 0.83 | 0.75 | PROMISING |
 | ETHUSD S6 | 23 | 0.06 | 0.31 | 0.652 | PROMISING |
-| ETHUSD S7 | 17 | 0.407 | 2.45 | 0.882 | PROMISING |
+| ETHUSD S7 | 18 | 0.457 | 2.78 | 0.889 | PROMISING |
 | LINKUSD S1 | 31 | -0.135 | -0.88 | 0.581 | PAPER |
 | LINKUSD S2 | 31 | 0.164 | 1.16 | 0.774 | PROMISING |
 | LINKUSD S3 | 26 | -0.191 | -1.13 | 0.538 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-16 15:30 UTC
 
 ## Latest signals
 
-- 16 Dec 14:30 ETHUSD sell S7 @ 1341.74 SL 1357.18 → open
+- 16 Dec 14:30 ETHUSD sell S7 @ 1341.74 SL 1357.18 → closed TP3 +1.30R. TP3 after 70 min (best 2.0R, worst -0.6R). Lesson so far: big move with the trend: 134 closed, avg +0.26R, 80% won.
 - 16 Dec 14:00 LINKUSD sell S5 @ 6.938 SL 7.012 → closed TP3 +1.17R. TP3 after 61 min (best 2.0R, worst -0.1R). Lesson so far: session drive with the trend: 142 closed, avg +0.00R, 65% won.
 - 16 Dec 14:00 ETHUSD sell S5 @ 1369.42 SL 1384.86 → closed TP3 +1.30R. TP3 after 26 min (best 2.0R, worst -0.1R). Lesson so far: session drive with the trend: 141 closed, avg -0.01R, 64% won.
 - 16 Dec 14:00 NAS100 sell S5 @ 26328.82 SL 26443.28 → closed TP2+BE +0.94R. Reached TP2 then came back to the entry (best 1.9R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 144 closed, avg +0.02R, 65% won.
