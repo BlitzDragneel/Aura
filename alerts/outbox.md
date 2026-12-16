@@ -3672,3 +3672,8 @@ Market now: trend down, volatility low, London session
 
 ## 2026-12-16 10:15:57 UTC
 🧪 Gold watch-list paper trade closed (stop): -0.33% after costs
+
+## 2026-12-16 10:31:00 UTC
+⚡ Nasdaq 100: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~26238.57
+Market now: trend down, volatility low, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
