@@ -3805,3 +3805,10 @@ Market now: trend down, volatility low, London session
 ⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~45146.0
 Market now: trend up, volatility normal, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
+
+## 2026-12-17 11:01:02 UTC
+🌅 OMEGA morning read
+Bitcoin 45,410.50 | 1h trend flat | vol normal | typical day range 4.01% | big 4h move chance 28% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,682.00 | 1h trend flat | vol normal | typical day range 2.01% | big 4h move chance 32% | day WAIT · swing WAIT · hold WAIT
+Silver 43.31 | 1h trend up | vol normal | typical day range 3.89% | big 4h move chance 22% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
