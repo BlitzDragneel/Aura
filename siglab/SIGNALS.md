@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 07:01 UTC
+Updated 2026-12-17 07:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Updated 2026-12-17 07:01 UTC
 | ADAUSD S6 | 23 | -0.093 | -0.63 | 0.696 | PAPER |
 | ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
 | AVAXUSD S1 | 31 | 0.074 | 0.46 | 0.677 | PROMISING |
-| AVAXUSD S2 | 31 | 0.017 | 0.11 | 0.677 | PROMISING |
+| AVAXUSD S2 | 32 | 0.045 | 0.3 | 0.688 | PROMISING |
 | AVAXUSD S3 | 32 | 0.205 | 1.48 | 0.781 | PROMISING |
 | AVAXUSD S4 | 31 | -0.021 | -0.15 | 0.645 | PAPER |
 | AVAXUSD S5 | 20 | -0.221 | -1.34 | 0.6 | PAPER |
@@ -150,7 +150,7 @@ Updated 2026-12-17 07:01 UTC
 - 17 Dec 01:00 ADAUSD buy S4 @ 0.1201 SL 0.118793 → closed TP3 +1.03R. TP3 after 221 min (best 2.0R, worst -0.2R). Lesson so far: fib pullback against the trend: 194 closed, avg -0.17R, 63% won.
 - 17 Dec 01:00 XAUUSD sell S1 @ 3662.1 SL 3678.39 → closed SL -1.01R. Stopped out after 35 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 425 closed, avg +0.06R, 69% won.
 - 17 Dec 00:45 AVAXUSD sell S3 @ 5.783 SL 5.8436 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 242 closed, avg -0.00R, 69% won.
-- 17 Dec 00:45 AVAXUSD buy S2 @ 5.783 SL 5.7224 → open
+- 17 Dec 00:45 AVAXUSD buy S2 @ 5.783 SL 5.7224 → closed TP3 +0.91R. TP3 after 388 min (best 1.6R, worst -1.0R). Lesson so far: breakout with the trend: 251 closed, avg +0.05R, 71% won.
 - 17 Dec 00:45 DOGEUSD buy S2 @ 0.04426 SL 0.043776 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 173 closed, avg -0.24R, 56% won.
 - 17 Dec 00:45 BNBUSD buy S2 @ 432.01 SL 427.87 → open
 - 17 Dec 00:45 ETHUSD buy S2 @ 1372.09 SL 1354.48 → closed TP3 +0.78R. TP3 after 58 min (best 1.5R, worst -0.3R). Lesson so far: breakout against the trend: 174 closed, avg -0.24R, 56% won.
