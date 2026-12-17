@@ -3725,3 +3725,8 @@ Earning trust: ADAUSD S1 (PROMISING, 31 closed, +0.01R), ADAUSD S3 (PROMISING, 2
 ⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~42.61
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.12R). Logged and scored anyway.
+
+## 2026-12-17 00:31:00 UTC
+⚡ Dow 30: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~47932.01
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
