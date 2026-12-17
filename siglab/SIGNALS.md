@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 11:31 UTC
+Updated 2026-12-17 11:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -49,7 +49,7 @@ Updated 2026-12-17 11:31 UTC
 | LINKUSD S1 | 31 | -0.135 | -0.88 | 0.581 | PAPER |
 | LINKUSD S2 | 32 | 0.19 | 1.37 | 0.781 | PROMISING |
 | LINKUSD S3 | 27 | -0.223 | -1.34 | 0.519 | PAPER |
-| LINKUSD S4 | 31 | -0.119 | -0.83 | 0.613 | PAPER |
+| LINKUSD S4 | 32 | -0.113 | -0.81 | 0.625 | PAPER |
 | LINKUSD S5 | 20 | 0.115 | 0.6 | 0.7 | PROMISING |
 | LINKUSD S6 | 24 | -0.133 | -0.92 | 0.667 | PAPER |
 | LINKUSD S7 | 18 | 0.046 | 0.24 | 0.722 | PROMISING |
@@ -112,7 +112,7 @@ Updated 2026-12-17 11:31 UTC
 
 ## Latest signals
 
-- 17 Dec 11:00 LINKUSD buy S4 @ 7.441 SL 7.3548 → open
+- 17 Dec 11:00 LINKUSD buy S4 @ 7.441 SL 7.3548 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 246 closed, avg -0.09R, 61% won.
 - 17 Dec 10:15 SUIUSD buy S4 @ 0.555 SL 0.549464 → closed TP3 +1.10R. TP3 after 57 min (best 2.1R, worst -0.3R). Lesson so far: fib pullback with the trend: 244 closed, avg -0.09R, 61% won.
 - 17 Dec 10:15 BTCUSD buy S1 @ 45146.0 SL 44701.26 → open
 - 17 Dec 09:45 NAS100 sell S3 @ 26741.89 SL 26865.51 → open
