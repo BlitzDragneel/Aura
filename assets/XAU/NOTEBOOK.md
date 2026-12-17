@@ -36,8 +36,8 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 3683.0; volatility regime normal (hourly ATR 0.304% of price, 27.6th percentile).
-- Spot XAUUSD 3680.25; the perpetual trades +0.07% from spot.
+- Price 3689.0; volatility regime normal (hourly ATR 0.304% of price, 27.6th percentile).
+- Spot XAUUSD 3684.76; the perpetual trades +0.12% from spot.
 
 ## My calls so far
 
