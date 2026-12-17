@@ -3771,3 +3771,8 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Silver: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~43.12
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-17 07:01:27 UTC
+⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~45088.8
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
