@@ -3812,3 +3812,11 @@ Bitcoin 45,410.50 | 1h trend flat | vol normal | typical day range 4.01% | big 4
 Gold 3,682.00 | 1h trend flat | vol normal | typical day range 2.01% | big 4h move chance 32% | day WAIT · swing WAIT · hold WAIT
 Silver 43.31 | 1h trend up | vol normal | typical day range 3.89% | big 4h move chance 22% | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-17 12:00:57 UTC
+👀 Gold day: WATCH at 3,682.50. Big move likely, direction unknown. scout: 39% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-17 12:01:06 UTC
+⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~43.31
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
