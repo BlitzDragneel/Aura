@@ -3800,3 +3800,8 @@ Market now: trend down, volatility low, London session
 
 ## 2026-12-17 08:30:56 UTC
 🧪 Gold watch-list paper trade closed (time): -0.25% after costs
+
+## 2026-12-17 10:16:05 UTC
+⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~45146.0
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.

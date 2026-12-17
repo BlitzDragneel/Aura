@@ -99808,14 +99808,22 @@
     0.046418
    ],
    "R": 0.0003971,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-17",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 0.04555,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.088,
+   "R_tp1": 0.4,
+   "pips": 7.9,
+   "closed_ms": 1797501900000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 242 closed, avg -0.10R, 60% won."
   },
   {
    "id": "NAS100-S3-1797500700000",
@@ -99839,6 +99847,70 @@
     26510.71
    ],
    "R": 123.625,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-17",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "BTCUSD-S1-1797502500000",
+   "symbol": "BTCUSD",
+   "setup": "S1",
+   "side": "buy",
+   "why": "uptrend, price closed back above its short average after a dip",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1797502500000,
+   "ref_price": 45146.0,
+   "stop": 44701.26,
+   "targets": [
+    45332.79,
+    45580.51,
+    45970.1
+   ],
+   "R": 444.736,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-17",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "SUIUSD-S4-1797502500000",
+   "symbol": "SUIUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1797502500000,
+   "ref_price": 0.555,
+   "stop": 0.549464,
+   "targets": [
+    0.557441,
+    0.560082,
+    0.566199
+   ],
+   "R": 0.0055357,
    "status": "open",
    "target_odds": [
     60,
@@ -100102,11 +100174,11 @@
     "grade": "PROMISING"
    },
    "DOGEUSD S4": {
-    "n": 31,
-    "avg_R": -0.154,
-    "t": -1.05,
-    "win": 0.581,
-    "total_R": -4.79,
+    "n": 32,
+    "avg_R": -0.147,
+    "t": -1.03,
+    "win": 0.594,
+    "total_R": -4.7,
     "grade": "PAPER"
    },
    "DOGEUSD S5": {
@@ -100717,11 +100789,11 @@
     "total_R": -0.7
    },
    "S4": {
-    "n": 438,
-    "avg_R": -0.127,
-    "t": -3.49,
-    "win": 0.614,
-    "total_R": -55.5
+    "n": 439,
+    "avg_R": -0.126,
+    "t": -3.48,
+    "win": 0.615,
+    "total_R": -55.41
    },
    "S5": {
     "n": 269,
@@ -100746,13 +100818,13 @@
    }
   },
   "all": {
-   "n": 2518,
+   "n": 2519,
    "avg_R": -0.011,
    "t": -0.7,
    "win": 0.669,
-   "total_R": -27.98
+   "total_R": -27.89
   },
-  "open": 20
+  "open": 21
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -101008,11 +101080,11 @@
    "total_R": -52.57
   },
   "S4 | London": {
-   "n": 27,
-   "avg_R": 0.018,
-   "t": 0.13,
-   "win": 0.704,
-   "total_R": 0.47
+   "n": 28,
+   "avg_R": 0.02,
+   "t": 0.16,
+   "win": 0.714,
+   "total_R": 0.56
   },
   "S4 | New York": {
    "n": 7,
@@ -101029,11 +101101,11 @@
    "total_R": -31.14
   },
   "S4 | compressed": {
-   "n": 172,
-   "avg_R": -0.107,
+   "n": 173,
+   "avg_R": -0.106,
    "t": -1.88,
-   "win": 0.616,
-   "total_R": -18.42
+   "win": 0.618,
+   "total_R": -18.34
   },
   "S4 | expanding": {
    "n": 30,
@@ -101071,18 +101143,18 @@
    "total_R": -15.08
   },
   "S4 | vol normal": {
-   "n": 256,
-   "avg_R": -0.202,
-   "t": -4.15,
-   "win": 0.566,
-   "total_R": -51.62
+   "n": 257,
+   "avg_R": -0.201,
+   "t": -4.14,
+   "win": 0.568,
+   "total_R": -51.53
   },
   "S4 | with trend": {
-   "n": 242,
+   "n": 243,
    "avg_R": -0.096,
-   "t": -1.88,
-   "win": 0.603,
-   "total_R": -23.35
+   "t": -1.87,
+   "win": 0.605,
+   "total_R": -23.26
   },
   "S5 | London": {
    "n": 197,
