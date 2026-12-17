@@ -3835,3 +3835,8 @@ Market now: trend up, volatility normal, New York session
 ⚡ Nasdaq 100: SESSION DRIVE right now (New York open drive), price ~26628.34
 Market now: trend up, volatility low, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+## 2026-12-17 15:01:15 UTC
+⚡ Nasdaq 100: BIG MOVE under way right now (moved +286.00 in the last hour, twice its normal hourly range), price ~26979.3
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
