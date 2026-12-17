@@ -3797,3 +3797,6 @@ Market now: trend up, volatility low, London session
 ⚡ Dow 30: SESSION DRIVE right now (London open drive), price ~48054.01
 Market now: trend down, volatility low, London session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+## 2026-12-17 08:30:56 UTC
+🧪 Gold watch-list paper trade closed (time): -0.25% after costs
