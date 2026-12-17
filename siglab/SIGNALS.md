@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 02:15 UTC
+Updated 2026-12-17 02:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -81,7 +81,7 @@ Updated 2026-12-17 02:15 UTC
 | SUIUSD S5 | 19 | 0.115 | 0.65 | 0.737 | PROMISING |
 | SUIUSD S6 | 23 | -0.081 | -0.46 | 0.609 | PAPER |
 | SUIUSD S7 | 13 | 0.219 | 0.96 | 0.769 | PAPER |
-| US30 S1 | 9 | -0.277 | -0.85 | 0.444 | PAPER |
+| US30 S1 | 10 | -0.351 | -1.16 | 0.4 | PAPER |
 | US30 S2 | 11 | -0.316 | -1.39 | 0.455 | PAPER |
 | US30 S3 | 11 | -0.102 | -0.73 | 0.727 | PAPER |
 | US30 S4 | 12 | -0.052 | -0.23 | 0.667 | PAPER |
@@ -134,7 +134,7 @@ Updated 2026-12-17 02:15 UTC
 - 17 Dec 00:45 BTCUSD buy S2 @ 44428.2 SL 43878.9 → closed TP3 +0.76R. TP3 after 53 min (best 1.3R, worst -0.3R). Lesson so far: breakout against the trend: 174 closed, avg -0.24R, 56% won.
 - 17 Dec 00:45 XAUUSD buy S4 @ 3668.0 SL 3651.21 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 190 closed, avg -0.18R, 62% won.
 - 17 Dec 00:30 BNBUSD buy S4 @ 430.4 SL 426.26 → closed TP3 +0.76R. TP3 after 73 min (best 1.6R, worst -0.0R). Lesson so far: fib pullback against the trend: 192 closed, avg -0.18R, 62% won.
-- 17 Dec 00:30 US30 sell S1 @ 47932.01 SL 48106.37 → open
+- 17 Dec 00:30 US30 sell S1 @ 47932.01 SL 48106.37 → closed SL -1.01R. Stopped out after 101 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 426 closed, avg +0.05R, 69% won.
 - 17 Dec 00:15 XAGUSD buy S4 @ 42.61 SL 42.252 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 190 closed, avg -0.18R, 62% won.
 - 17 Dec 00:00 LINKUSD buy S2 @ 6.959 SL 6.882 → open
 - 17 Dec 00:00 SOLUSD buy S4 @ 54.18 SL 53.519 → closed TP3 +0.79R. TP3 after 97 min (best 1.3R, worst -0.3R). Lesson so far: fib pullback against the trend: 192 closed, avg -0.18R, 62% won.
