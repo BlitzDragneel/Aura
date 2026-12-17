@@ -3825,3 +3825,8 @@ Market now: trend up, volatility normal, London session
 ⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~45582.7
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2026-12-17 13:45:58 UTC
+⚡ Dow 30: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~48151.27
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
