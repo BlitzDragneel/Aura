@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-17T23:01:02.107640+00:00",
+ "asof": "2026-12-17T23:15:50.580895+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 43.51,
-  "bar": "2026-12-17T22:45:00+00:00",
+  "price": 43.35,
+  "bar": "2026-12-17T23:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 43.51,
-    "ma20": 43.601,
-    "ma50": 43.466800000000006,
-    "slope_atr": 0.32,
-    "bar": "2026-12-17T22:45:00+00:00"
+    "close": 43.35,
+    "ma20": 43.584500000000006,
+    "ma50": 43.4662,
+    "slope_atr": -0.03,
+    "bar": "2026-12-17T23:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -93,17 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.12,
   "spot": {
-   "price": 43.4297,
-   "bid": 43.406,
-   "ask": 43.4534,
-   "spread": 0.0474,
-   "age_s": 3662,
-   "stale": true,
-   "note": "market closed or feed paused",
-   "source": "swissquote"
+   "price": 43.275000000000006,
+   "bid": 43.2477,
+   "ask": 43.3023,
+   "spread": 0.0546,
+   "age_s": 0,
+   "stale": false,
+   "note": null,
+   "source": "swissquote",
+   "perp_premium_pct": 0.173
   },
   "funding": {
-   "rate": 5.27346505578e-05,
+   "rate": 3.80926733749e-05,
    "next_time": 1797552000000,
    "source": "okx-swap"
   },
@@ -255,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 43.51; volatility regime normal (hourly ATR 0.74% of price, 39.7th percentile).",
-    "Spot XAGUSD 43.43 (stale: market closed)."
+    "Price 43.35; volatility regime normal (hourly ATR 0.74% of price, 39.7th percentile).",
+    "Spot XAGUSD 43.28; the perpetual trades +0.17% from spot."
    ]
   },
   {
@@ -266,6 +267,6 @@
    ]
   }
  ],
- "runs": 3152,
+ "runs": 3153,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

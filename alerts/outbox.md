@@ -3866,3 +3866,8 @@ Earning trust: ADAUSD S1 (PROMISING, 32 closed, +0.05R), ADAUSD S3 (PROMISING, 2
 ⚡ Nasdaq 100: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~27276.59
 Market now: trend up, volatility normal, late session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-17 23:15:56 UTC
+⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~43.35
+Market now: trend up, volatility low, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
