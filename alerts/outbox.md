@@ -3747,3 +3747,6 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Gold: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~3662.1
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+## 2026-12-17 01:15:51 UTC
+🧪 Gold watch-list paper trade closed (stop): -0.26% after costs
