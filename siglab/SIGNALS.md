@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 02:30 UTC
+Updated 2026-12-17 02:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Updated 2026-12-17 02:30 UTC
 | ETHUSD S6 | 23 | 0.06 | 0.31 | 0.652 | PROMISING |
 | ETHUSD S7 | 18 | 0.457 | 2.78 | 0.889 | PROMISING |
 | LINKUSD S1 | 31 | -0.135 | -0.88 | 0.581 | PAPER |
-| LINKUSD S2 | 31 | 0.164 | 1.16 | 0.774 | PROMISING |
+| LINKUSD S2 | 32 | 0.19 | 1.37 | 0.781 | PROMISING |
 | LINKUSD S3 | 26 | -0.191 | -1.13 | 0.538 | PAPER |
 | LINKUSD S4 | 31 | -0.119 | -0.83 | 0.613 | PAPER |
 | LINKUSD S5 | 20 | 0.115 | 0.6 | 0.7 | PROMISING |
@@ -136,7 +136,7 @@ Updated 2026-12-17 02:30 UTC
 - 17 Dec 00:30 BNBUSD buy S4 @ 430.4 SL 426.26 → closed TP3 +0.76R. TP3 after 73 min (best 1.6R, worst -0.0R). Lesson so far: fib pullback against the trend: 192 closed, avg -0.18R, 62% won.
 - 17 Dec 00:30 US30 sell S1 @ 47932.01 SL 48106.37 → closed SL -1.01R. Stopped out after 101 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 426 closed, avg +0.05R, 69% won.
 - 17 Dec 00:15 XAGUSD buy S4 @ 42.61 SL 42.252 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 190 closed, avg -0.18R, 62% won.
-- 17 Dec 00:00 LINKUSD buy S2 @ 6.959 SL 6.882 → open
+- 17 Dec 00:00 LINKUSD buy S2 @ 6.959 SL 6.882 → closed TP3 +1.01R. TP3 after 151 min (best 1.8R, worst -0.5R). Lesson so far: breakout against the trend: 176 closed, avg -0.23R, 57% won.
 - 17 Dec 00:00 SOLUSD buy S4 @ 54.18 SL 53.519 → closed TP3 +0.79R. TP3 after 97 min (best 1.3R, worst -0.3R). Lesson so far: fib pullback against the trend: 192 closed, avg -0.18R, 62% won.
 - 16 Dec 19:00 US30 buy S2 @ 48025.89 SL 47874.89 → closed SL -1.01R. Stopped out after 120 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 172 closed, avg -0.24R, 56% won.
 - 16 Dec 14:30 ETHUSD sell S7 @ 1341.74 SL 1357.18 → closed TP3 +1.30R. TP3 after 70 min (best 2.0R, worst -0.6R). Lesson so far: big move with the trend: 134 closed, avg +0.26R, 80% won.
