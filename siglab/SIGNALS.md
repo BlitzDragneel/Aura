@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 02:50 UTC
+Updated 2026-12-17 03:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@ Updated 2026-12-17 02:50 UTC
 | ETHUSD S7 | 18 | 0.457 | 2.78 | 0.889 | PROMISING |
 | LINKUSD S1 | 31 | -0.135 | -0.88 | 0.581 | PAPER |
 | LINKUSD S2 | 32 | 0.19 | 1.37 | 0.781 | PROMISING |
-| LINKUSD S3 | 26 | -0.191 | -1.13 | 0.538 | PAPER |
+| LINKUSD S3 | 27 | -0.223 | -1.34 | 0.519 | PAPER |
 | LINKUSD S4 | 31 | -0.119 | -0.83 | 0.613 | PAPER |
 | LINKUSD S5 | 20 | 0.115 | 0.6 | 0.7 | PROMISING |
 | LINKUSD S6 | 23 | -0.143 | -0.95 | 0.652 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-17 02:50 UTC
 - 17 Dec 02:15 LTCUSD sell S1 @ 40.19 SL 40.778 → open
 - 17 Dec 02:15 XAUUSD buy S2 @ 3684.9 SL 3668.26 → open
 - 17 Dec 01:45 SUIUSD buy S2 @ 0.5346 SL 0.528036 → open
-- 17 Dec 01:45 LINKUSD sell S3 @ 7.059 SL 7.138 → open
+- 17 Dec 01:45 LINKUSD sell S3 @ 7.059 SL 7.138 → closed SL -1.05R. Stopped out after 73 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Lesson so far: stretch fade with the trend: 154 closed, avg +0.04R, 67% won.
 - 17 Dec 01:45 ADAUSD buy S2 @ 0.1216 SL 0.120293 → open
 - 17 Dec 01:45 DOGEUSD sell S3 @ 0.04484 SL 0.045333 → open
 - 17 Dec 01:45 XRPUSD buy S2 @ 0.7423 SL 0.734971 → open
