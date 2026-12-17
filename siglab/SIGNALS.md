@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 18:15 UTC
+Updated 2026-12-17 18:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -97,7 +97,7 @@ Updated 2026-12-17 18:15 UTC
 | XAGUSD S7 | 18 | -0.193 | -1.12 | 0.556 | PAPER |
 | XAUUSD S1 | 32 | 0.122 | 0.9 | 0.719 | PROMISING |
 | XAUUSD S2 | 32 | -0.159 | -1.31 | 0.625 | PAPER |
-| XAUUSD S3 | 30 | -0.022 | -0.21 | 0.767 | PAPER |
+| XAUUSD S3 | 31 | -0.054 | -0.5 | 0.742 | PAPER |
 | XAUUSD S4 | 32 | 0.121 | 0.98 | 0.719 | PROMISING |
 | XAUUSD S5 | 23 | -0.064 | -0.44 | 0.696 | PAPER |
 | XAUUSD S6 | 24 | -0.143 | -0.93 | 0.625 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-17 18:15 UTC
 ## Latest signals
 
 - 17 Dec 17:45 XAUUSD buy S7 @ 3709.2 SL 3696.99 → open
-- 17 Dec 17:45 XAUUSD sell S3 @ 3709.2 SL 3721.41 → open
+- 17 Dec 17:45 XAUUSD sell S3 @ 3709.2 SL 3721.41 → closed SL -1.02R. Stopped out after 40 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 246 closed, avg -0.01R, 68% won.
 - 17 Dec 15:30 XRPUSD buy S4 @ 0.7684 SL 0.761093 → open
 - 17 Dec 15:15 SUIUSD buy S7 @ 0.5711 SL 0.564129 → closed SL -1.05R. Stopped out after 18 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: big move with the trend: 138 closed, avg +0.25R, 78% won.
 - 17 Dec 15:15 DOGEUSD buy S7 @ 0.04693 SL 0.046447 → closed SL -1.06R. Stopped out after 8 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: big move with the trend: 135 closed, avg +0.27R, 80% won.
