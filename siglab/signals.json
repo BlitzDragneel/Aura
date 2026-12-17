@@ -98419,14 +98419,22 @@
     0.543081
    ],
    "R": 0.0065643,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-17",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 0.5345,
+   "outcome": "TP3",
+   "R_ladder": 0.762,
+   "R_tp1": 0.353,
+   "pips": 92.2,
+   "closed_ms": 1797486060000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 236 min (best 1.4R, worst -0.3R). Lesson so far: breakout against the trend: 177 closed, avg -0.22R, 57% won."
   },
   {
    "id": "XAUUSD-S2-1797473700000",
@@ -98617,6 +98625,39 @@
    ],
    "day": "2026-12-17",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XAGUSD-S2-1797486300000",
+   "symbol": "XAGUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1797486300000,
+   "ref_price": 43.12,
+   "stop": 42.8,
+   "targets": [
+    43.32,
+    43.51,
+    43.648
+   ],
+   "R": 0.32,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-17",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -99192,11 +99233,11 @@
     "grade": "PROMISING"
    },
    "SUIUSD S2": {
-    "n": 31,
-    "avg_R": -0.05,
-    "t": -0.33,
-    "win": 0.613,
-    "total_R": -1.56,
+    "n": 32,
+    "avg_R": -0.025,
+    "t": -0.16,
+    "win": 0.625,
+    "total_R": -0.8,
     "grade": "PAPER"
    },
    "SUIUSD S3": {
@@ -99473,11 +99514,11 @@
     "total_R": 21.8
    },
    "S2": {
-    "n": 427,
-    "avg_R": -0.061,
-    "t": -1.63,
-    "win": 0.653,
-    "total_R": -25.84
+    "n": 428,
+    "avg_R": -0.059,
+    "t": -1.58,
+    "win": 0.654,
+    "total_R": -25.08
    },
    "S3": {
     "n": 398,
@@ -99516,11 +99557,11 @@
    }
   },
   "all": {
-   "n": 2490,
+   "n": 2491,
    "avg_R": -0.007,
-   "t": -0.47,
+   "t": -0.45,
    "win": 0.671,
-   "total_R": -18.66
+   "total_R": -17.9
   },
   "open": 16
  },
@@ -99603,11 +99644,11 @@
    "total_R": 21.8
   },
   "S2 | Asia": {
-   "n": 297,
-   "avg_R": -0.04,
-   "t": -0.91,
-   "win": 0.677,
-   "total_R": -11.92
+   "n": 298,
+   "avg_R": -0.037,
+   "t": -0.85,
+   "win": 0.678,
+   "total_R": -11.16
   },
   "S2 | London": {
    "n": 85,
@@ -99624,11 +99665,11 @@
    "total_R": -7.84
   },
   "S2 | against trend": {
-   "n": 177,
-   "avg_R": -0.224,
-   "t": -4.12,
-   "win": 0.571,
-   "total_R": -39.72
+   "n": 178,
+   "avg_R": -0.219,
+   "t": -4.02,
+   "win": 0.573,
+   "total_R": -38.96
   },
   "S2 | compressed": {
    "n": 192,
@@ -99652,11 +99693,11 @@
    "total_R": 5.97
   },
   "S2 | normal": {
-   "n": 202,
-   "avg_R": -0.075,
-   "t": -1.41,
-   "win": 0.658,
-   "total_R": -15.25
+   "n": 203,
+   "avg_R": -0.071,
+   "t": -1.34,
+   "win": 0.66,
+   "total_R": -14.49
   },
   "S2 | vol high": {
    "n": 67,
@@ -99673,11 +99714,11 @@
    "total_R": -2.52
   },
   "S2 | vol normal": {
-   "n": 262,
-   "avg_R": -0.044,
-   "t": -0.91,
-   "win": 0.653,
-   "total_R": -11.47
+   "n": 263,
+   "avg_R": -0.041,
+   "t": -0.84,
+   "win": 0.654,
+   "total_R": -10.71
   },
   "S2 | with trend": {
    "n": 250,
@@ -100076,12 +100117,12 @@
  "adapt": {
   "S2 against": {
    "state": "muted",
-   "n": 96,
-   "avg_R": -0.27,
-   "t": -3.76,
-   "win": 0.479,
-   "total_R": -25.92,
-   "signals": 177
+   "n": 97,
+   "avg_R": -0.259,
+   "t": -3.61,
+   "win": 0.485,
+   "total_R": -25.16,
+   "signals": 178
   }
  },
  "adapt_log": [
