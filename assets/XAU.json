@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-17T12:00:54.772509+00:00",
+ "asof": "2026-12-17T12:15:44.317487+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3682.5,
-  "bar": "2026-12-17T11:45:00+00:00",
+  "price": 3683.0,
+  "bar": "2026-12-17T12:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 3682.5,
-    "ma20": 3683.125,
-    "ma50": 3680.8979999999997,
-    "slope_atr": -0.17,
-    "bar": "2026-12-17T11:45:00+00:00"
+    "close": 3683.0,
+    "ma20": 3682.9900000000002,
+    "ma50": 3681.144,
+    "slope_atr": -0.19,
+    "bar": "2026-12-17T12:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,15 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.93,
   "spot": {
-   "price": 3677.34,
-   "bid": 3677.021,
-   "ask": 3677.659,
-   "spread": 0.638,
+   "price": 3680.2505,
+   "bid": 3679.933,
+   "ask": 3680.568,
+   "spread": 0.635,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.14
+   "perp_premium_pct": 0.075
   },
   "funding": {
    "rate": 0.0,
@@ -141,7 +141,7 @@
   "day": {
    "state": "WATCH",
    "since": "2026-12-17T12:00:54.772509+00:00",
-   "previous": "WAIT",
+   "previous": "WATCH",
    "reasons": [
     "scout: 39% chance of a big move in 4 h (top of its range; direction unknown)",
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
@@ -257,8 +257,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3682.5; volatility regime normal (hourly ATR 0.304% of price, 27.6th percentile).",
-    "Spot XAUUSD 3677.34; the perpetual trades +0.14% from spot."
+    "Price 3683.0; volatility regime normal (hourly ATR 0.304% of price, 27.6th percentile).",
+    "Spot XAUUSD 3680.25; the perpetual trades +0.07% from spot."
    ]
   },
   {
@@ -268,6 +268,6 @@
    ]
   }
  ],
- "runs": 3106,
+ "runs": 3107,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
