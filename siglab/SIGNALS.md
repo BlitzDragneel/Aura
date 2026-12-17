@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 13:15 UTC
+Updated 2026-12-17 13:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Updated 2026-12-17 13:15 UTC
 | LINKUSD S7 | 18 | 0.046 | 0.24 | 0.722 | PROMISING |
 | LTCUSD S1 | 33 | 0.032 | 0.21 | 0.667 | PROMISING |
 | LTCUSD S2 | 32 | -0.305 | -2.31 | 0.531 | PAPER |
-| LTCUSD S3 | 30 | -0.018 | -0.13 | 0.7 | PAPER |
+| LTCUSD S3 | 31 | 0.019 | 0.14 | 0.71 | PROMISING |
 | LTCUSD S4 | 33 | 0.013 | 0.09 | 0.667 | PROMISING |
 | LTCUSD S5 | 21 | -0.259 | -1.59 | 0.571 | PAPER |
 | LTCUSD S6 | 24 | -0.042 | -0.24 | 0.625 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-17 13:15 UTC
 ## Latest signals
 
 - 17 Dec 13:15 BTCUSD buy S4 @ 45582.7 SL 45113.06 → open
-- 17 Dec 12:45 LTCUSD sell S3 @ 41.46 SL 41.944 → open
+- 17 Dec 12:45 LTCUSD sell S3 @ 41.46 SL 41.944 → closed TP3 +1.14R. TP3 after 40 min (best 2.0R, worst -0.7R). Lesson so far: stretch fade with the trend: 161 closed, avg +0.01R, 65% won.
 - 17 Dec 12:00 XAGUSD buy S1 @ 43.31 SL 43.036 → closed TP3 +1.33R. TP3 after 63 min (best 2.0R, worst -0.4R). Lesson so far: trend pullback with the trend: 429 closed, avg +0.05R, 69% won.
 - 17 Dec 11:00 LINKUSD buy S4 @ 7.441 SL 7.3548 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 246 closed, avg -0.09R, 61% won.
 - 17 Dec 10:15 SUIUSD buy S4 @ 0.555 SL 0.549464 → closed TP3 +1.10R. TP3 after 57 min (best 2.1R, worst -0.3R). Lesson so far: fib pullback with the trend: 244 closed, avg -0.09R, 61% won.
