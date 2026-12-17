@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 05:15 UTC
+Updated 2026-12-17 05:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-17 05:15 UTC
 
 ## Latest signals
 
+- 17 Dec 05:30 LTCUSD sell S4 @ 40.13 SL 40.659 → open
 - 17 Dec 05:15 LTCUSD sell S2 @ 39.69 SL 40.219 → open
 - 17 Dec 05:15 AVAXUSD buy S4 @ 5.812 SL 5.7506 → open
 - 17 Dec 02:45 NAS100 buy S2 @ 26515.14 SL 26348.19 → open
@@ -171,4 +172,3 @@ Updated 2026-12-17 05:15 UTC
 - 16 Dec 07:00 SOLUSD sell S6 @ 55.3 SL 55.909 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 222 closed, avg +0.02R, 72% won.
 - 16 Dec 07:00 ETHUSD sell S6 @ 1392.26 SL 1407.68 → closed TP3 +1.19R. TP3 after 138 min (best 2.7R, worst -0.4R). Lesson so far: daily bias with the trend: 220 closed, avg +0.02R, 72% won.
 - 16 Dec 07:00 US30 sell S6 @ 47881.95 SL 48051.31 → closed TP3 +1.07R. TP3 after 452 min (best 2.0R, worst -0.5R). Lesson so far: daily bias with the trend: 226 closed, avg +0.03R, 73% won.
-- 16 Dec 07:00 NAS100 sell S6 @ 26254.69 SL 26407.37 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 225 closed, avg +0.03R, 72% won.
