@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 17:31 UTC
+Updated 2026-12-17 17:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-17 17:31 UTC
 
 ## Latest signals
 
+- 17 Dec 17:45 XAUUSD buy S7 @ 3709.2 SL 3696.99 → open
+- 17 Dec 17:45 XAUUSD sell S3 @ 3709.2 SL 3721.41 → open
 - 17 Dec 15:30 XRPUSD buy S4 @ 0.7684 SL 0.761093 → open
 - 17 Dec 15:15 SUIUSD buy S7 @ 0.5711 SL 0.564129 → closed SL -1.05R. Stopped out after 18 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: big move with the trend: 138 closed, avg +0.25R, 78% won.
 - 17 Dec 15:15 DOGEUSD buy S7 @ 0.04693 SL 0.046447 → closed SL -1.06R. Stopped out after 8 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: big move with the trend: 135 closed, avg +0.27R, 80% won.
@@ -170,5 +172,3 @@ Updated 2026-12-17 17:31 UTC
 - 17 Dec 06:00 SUIUSD sell S3 @ 0.5432 SL 0.549479 → closed SL -1.05R. Stopped out after 135 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 159 closed, avg +0.01R, 65% won.
 - 17 Dec 06:00 ADAUSD sell S3 @ 0.1238 SL 0.125121 → closed SL -1.05R. Stopped out after 52 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 243 closed, avg -0.00R, 69% won.
 - 17 Dec 05:45 XAGUSD buy S2 @ 43.12 SL 42.8 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 253 closed, avg +0.06R, 71% won.
-- 17 Dec 05:30 LTCUSD sell S4 @ 40.13 SL 40.659 → closed SL -1.05R. Stopped out after 336 min. Price never reached TP1 (best was 0.7R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 244 closed, avg -0.09R, 61% won.
-- 17 Dec 05:15 LTCUSD sell S2 @ 39.69 SL 40.219 → closed SL -1.05R. Stopped out after 49 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 250 closed, avg +0.06R, 71% won.
