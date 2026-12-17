@@ -1,13 +1,13 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 04:30 UTC
+Updated 2026-12-17 04:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 31 | 0.012 | 0.08 | 0.677 | PROMISING |
 | ADAUSD S2 | 31 | -0.136 | -0.96 | 0.613 | PAPER |
 | ADAUSD S3 | 26 | 0.253 | 1.75 | 0.808 | PROMISING |
-| ADAUSD S4 | 32 | -0.286 | -2.2 | 0.562 | PAPER |
+| ADAUSD S4 | 33 | -0.246 | -1.86 | 0.576 | PAPER |
 | ADAUSD S5 | 15 | 0.091 | 0.4 | 0.667 | PROMISING |
 | ADAUSD S6 | 23 | -0.093 | -0.63 | 0.696 | PAPER |
 | ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
@@ -125,7 +125,7 @@ Updated 2026-12-17 04:30 UTC
 - 17 Dec 01:45 SOLUSD buy S2 @ 55.21 SL 54.536 → open
 - 17 Dec 01:45 BTCUSD sell S3 @ 45225.7 SL 45790.56 → open
 - 17 Dec 01:15 ETHUSD sell S3 @ 1377.52 SL 1395.89 → closed SL -1.05R. Stopped out after 28 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 153 closed, avg +0.04R, 67% won.
-- 17 Dec 01:00 ADAUSD buy S4 @ 0.1201 SL 0.118793 → open
+- 17 Dec 01:00 ADAUSD buy S4 @ 0.1201 SL 0.118793 → closed TP3 +1.03R. TP3 after 221 min (best 2.0R, worst -0.2R). Lesson so far: fib pullback against the trend: 194 closed, avg -0.17R, 63% won.
 - 17 Dec 01:00 XAUUSD sell S1 @ 3662.1 SL 3678.39 → closed SL -1.01R. Stopped out after 35 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 425 closed, avg +0.06R, 69% won.
 - 17 Dec 00:45 AVAXUSD sell S3 @ 5.783 SL 5.8436 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 242 closed, avg -0.00R, 69% won.
 - 17 Dec 00:45 AVAXUSD buy S2 @ 5.783 SL 5.7224 → open

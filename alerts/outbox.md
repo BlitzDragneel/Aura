@@ -3763,3 +3763,6 @@ Market now: trend up, volatility normal, Asia session
 
 ## 2026-12-17 04:15:51 UTC
 🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 6.52) while price moved +0.49% in 4h → BUY near 3,686.10, stop 3,672.97, target 3,712.35, 4h max.
+
+## 2026-12-17 04:46:01 UTC
+🔁 Learning: fib pullback against the trend is now back to normal.
