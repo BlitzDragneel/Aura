@@ -3730,3 +3730,15 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Dow 30: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~47932.01
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-17 00:45:47 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 6.64) while price moved +0.37% in 4h → BUY near 3,668.00, stop 3,659.80, target 3,684.39, 4h max.
+
+## 2026-12-17 00:45:51 UTC
+⚡ Gold: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~3668.0
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.12R). Logged and scored anyway.
+
+⚡ Bitcoin: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~44428.2
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.28R). Logged and scored anyway.
