@@ -3840,3 +3840,8 @@ Market now: trend up, volatility low, New York session
 ⚡ Nasdaq 100: BIG MOVE under way right now (moved +286.00 in the last hour, twice its normal hourly range), price ~26979.3
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-17 15:15:57 UTC
+⚡ Dow 30: BIG MOVE under way right now (moved +320.00 in the last hour, twice its normal hourly range), price ~48477.15
+Market now: trend up, volatility high, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
