@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-17T20:00:54.064597+00:00",
+ "asof": "2026-12-17T20:15:39.863173+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 45870.0,
-  "bar": "2026-12-17T19:45:00+00:00",
+  "price": 45875.0,
+  "bar": "2026-12-17T20:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 45870.0,
-    "ma20": 45909.86,
-    "ma50": 45593.182,
-    "slope_atr": 0.52,
-    "bar": "2026-12-17T19:45:00+00:00"
+    "close": 45875.0,
+    "ma20": 45916.36,
+    "ma50": 45605.96,
+    "slope_atr": 0.43,
+    "bar": "2026-12-17T20:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.58,
   "funding": {
-   "rate": 8.96324134768e-05,
+   "rate": 8.84515640658e-05,
    "next_time": 1797552000000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.17,
+    "p_big_move": 0.158,
     "flag": false,
     "detail": {
      "p_up_move": 0.081,
-     "p_down_move": 0.089
+     "p_down_move": 0.077
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 45870.0; volatility regime normal (hourly ATR 1.192% of price, 60.3th percentile).",
+    "Price 45875.0; volatility regime normal (hourly ATR 1.192% of price, 60.3th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 3139,
+ "runs": 3140,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
