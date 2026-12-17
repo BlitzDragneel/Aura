@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 06:31 UTC
+Updated 2026-12-17 06:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Updated 2026-12-17 06:31 UTC
 | BNBUSD S7 | 16 | 0.014 | 0.07 | 0.688 | PROMISING |
 | BTCUSD S1 | 31 | 0.013 | 0.09 | 0.645 | PROMISING |
 | BTCUSD S2 | 32 | 0.023 | 0.19 | 0.75 | PROMISING |
-| BTCUSD S3 | 28 | -0.141 | -0.88 | 0.571 | PAPER |
+| BTCUSD S3 | 29 | -0.128 | -0.83 | 0.586 | PAPER |
 | BTCUSD S4 | 32 | -0.068 | -0.51 | 0.656 | PAPER |
 | BTCUSD S5 | 17 | 0.118 | 0.66 | 0.765 | PROMISING |
 | BTCUSD S6 | 23 | 0.298 | 1.95 | 0.826 | PROMISING |
@@ -130,7 +130,7 @@ Updated 2026-12-17 06:31 UTC
 - 17 Dec 01:45 BNBUSD sell S3 @ 436.17 SL 440.34 → open
 - 17 Dec 01:45 SOLUSD sell S3 @ 55.21 SL 55.884 → open
 - 17 Dec 01:45 SOLUSD buy S2 @ 55.21 SL 54.536 → open
-- 17 Dec 01:45 BTCUSD sell S3 @ 45225.7 SL 45790.56 → open
+- 17 Dec 01:45 BTCUSD sell S3 @ 45225.7 SL 45790.56 → closed TP1+BE +0.22R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 155 closed, avg +0.03R, 66% won.
 - 17 Dec 01:15 ETHUSD sell S3 @ 1377.52 SL 1395.89 → closed SL -1.05R. Stopped out after 28 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 153 closed, avg +0.04R, 67% won.
 - 17 Dec 01:00 ADAUSD buy S4 @ 0.1201 SL 0.118793 → closed TP3 +1.03R. TP3 after 221 min (best 2.0R, worst -0.2R). Lesson so far: fib pullback against the trend: 194 closed, avg -0.17R, 63% won.
 - 17 Dec 01:00 XAUUSD sell S1 @ 3662.1 SL 3678.39 → closed SL -1.01R. Stopped out after 35 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 425 closed, avg +0.06R, 69% won.
