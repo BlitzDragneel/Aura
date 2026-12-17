@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 09:45 UTC
+Updated 2026-12-17 10:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -86,7 +86,7 @@ Updated 2026-12-17 09:45 UTC
 | US30 S3 | 11 | -0.102 | -0.73 | 0.727 | PAPER |
 | US30 S4 | 12 | -0.052 | -0.23 | 0.667 | PAPER |
 | US30 S5 | 11 | 0.475 | 1.31 | 0.727 | PAPER |
-| US30 S6 | 10 | 0.384 | 0.89 | 0.7 | PAPER |
+| US30 S6 | 11 | 0.257 | 0.63 | 0.636 | PAPER |
 | US30 S7 | 9 | 0.494 | 0.74 | 0.556 | PAPER |
 | XAGUSD S1 | 31 | -0.076 | -0.57 | 0.581 | PAPER |
 | XAGUSD S2 | 32 | -0.224 | -1.73 | 0.531 | PAPER |
@@ -135,7 +135,7 @@ Updated 2026-12-17 09:45 UTC
 - 17 Dec 07:00 BNBUSD sell S6 @ 434.24 SL 437.73 → open
 - 17 Dec 07:00 SOLUSD sell S6 @ 55.92 SL 56.504 → closed SL -1.06R. Stopped out after 146 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 229 closed, avg +0.03R, 72% won.
 - 17 Dec 07:00 ETHUSD sell S6 @ 1405.13 SL 1419.66 → open
-- 17 Dec 07:00 US30 sell S6 @ 48057.01 SL 48202.08 → open
+- 17 Dec 07:00 US30 sell S6 @ 48057.01 SL 48202.08 → closed SL -1.01R. Stopped out after 167 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 230 closed, avg +0.03R, 72% won.
 - 17 Dec 07:00 NAS100 buy S6 @ 26591.84 SL 26451.37 → open
 - 17 Dec 07:00 BTCUSD sell S6 @ 45088.8 SL 45603.11 → open
 - 17 Dec 07:00 XAGUSD sell S6 @ 43.22 SL 43.519 → closed SL -1.10R. Stopped out after 147 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 93 closed, avg -0.05R, 58% won.
