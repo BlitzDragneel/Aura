@@ -1,10 +1,10 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 17:01 UTC
+Updated 2026-12-17 17:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
-| ADAUSD S1 | 31 | 0.012 | 0.08 | 0.677 | PROMISING |
+| ADAUSD S1 | 32 | 0.053 | 0.35 | 0.688 | PROMISING |
 | ADAUSD S2 | 32 | -0.1 | -0.71 | 0.625 | PAPER |
 | ADAUSD S3 | 27 | 0.205 | 1.39 | 0.778 | PROMISING |
 | ADAUSD S4 | 33 | -0.246 | -1.86 | 0.576 | PAPER |
@@ -122,7 +122,7 @@ Updated 2026-12-17 17:01 UTC
 - 17 Dec 15:00 XRPUSD buy S1 @ 0.7721 SL 0.764793 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 434 closed, avg +0.06R, 69% won.
 - 17 Dec 15:00 NAS100 buy S7 @ 26979.3 SL 26859.95 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 139 closed, avg +0.24R, 78% won.
 - 17 Dec 14:45 SUIUSD buy S1 @ 0.5575 SL 0.551221 → closed TP3 +1.16R. TP3 after 9 min (best 2.1R, worst -0.0R). Lesson so far: trend pullback with the trend: 431 closed, avg +0.05R, 69% won.
-- 17 Dec 14:45 ADAUSD buy S1 @ 0.128 SL 0.126429 → open
+- 17 Dec 14:45 ADAUSD buy S1 @ 0.128 SL 0.126429 → closed TP3 +1.33R. TP3 after 143 min (best 2.4R, worst -0.1R). Lesson so far: trend pullback with the trend: 436 closed, avg +0.06R, 69% won.
 - 17 Dec 14:45 DOGEUSD buy S1 @ 0.04589 SL 0.045464 → closed TP3 +1.28R. TP3 after 9 min (best 2.5R, worst -0.1R). Lesson so far: trend pullback with the trend: 431 closed, avg +0.05R, 69% won.
 - 17 Dec 14:45 SOLUSD buy S1 @ 56.8 SL 56.304 → closed TP3 +1.34R. TP3 after 9 min (best 2.2R, worst -0.3R). Lesson so far: trend pullback with the trend: 431 closed, avg +0.05R, 69% won.
 - 17 Dec 14:00 LINKUSD buy S5 @ 7.483 SL 7.3948 → closed TP2+BE +0.54R. Reached TP2 then came back to the entry (best 1.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 152 closed, avg +0.05R, 67% won.
