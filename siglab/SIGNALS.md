@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-17 15:46 UTC
+Updated 2026-12-17 15:58 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Updated 2026-12-17 15:46 UTC
 | NAS100 S4 | 12 | 0.111 | 0.59 | 0.667 | PAPER |
 | NAS100 S5 | 12 | -0.128 | -0.53 | 0.583 | PAPER |
 | NAS100 S6 | 11 | 0.25 | 0.8 | 0.727 | PAPER |
-| NAS100 S7 | 6 | -0.092 | -0.17 | 0.333 | PAPER |
+| NAS100 S7 | 7 | -0.059 | -0.13 | 0.429 | PAPER |
 | SOLUSD S1 | 32 | 0.005 | 0.03 | 0.656 | PROMISING |
 | SOLUSD S2 | 32 | -0.117 | -0.84 | 0.625 | PAPER |
 | SOLUSD S3 | 26 | 0.015 | 0.09 | 0.654 | PROMISING |
@@ -120,7 +120,7 @@ Updated 2026-12-17 15:46 UTC
 - 17 Dec 15:15 US30 sell S3 @ 48477.15 SL 48604.01 → closed SL -1.05R. Stopped out after 19 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 245 closed, avg -0.01R, 69% won.
 - 17 Dec 15:00 AVAXUSD buy S1 @ 6.006 SL 5.955 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 434 closed, avg +0.06R, 69% won.
 - 17 Dec 15:00 XRPUSD buy S1 @ 0.7721 SL 0.764793 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 434 closed, avg +0.06R, 69% won.
-- 17 Dec 15:00 NAS100 buy S7 @ 26979.3 SL 26859.95 → open
+- 17 Dec 15:00 NAS100 buy S7 @ 26979.3 SL 26859.95 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 139 closed, avg +0.24R, 78% won.
 - 17 Dec 14:45 SUIUSD buy S1 @ 0.5575 SL 0.551221 → closed TP3 +1.16R. TP3 after 9 min (best 2.1R, worst -0.0R). Lesson so far: trend pullback with the trend: 431 closed, avg +0.05R, 69% won.
 - 17 Dec 14:45 ADAUSD buy S1 @ 0.128 SL 0.126429 → open
 - 17 Dec 14:45 DOGEUSD buy S1 @ 0.04589 SL 0.045464 → closed TP3 +1.28R. TP3 after 9 min (best 2.5R, worst -0.1R). Lesson so far: trend pullback with the trend: 431 closed, avg +0.05R, 69% won.
