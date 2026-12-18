@@ -3971,3 +3971,8 @@ Market now: trend down, volatility normal, New York session
 ⚡ Bitcoin: SESSION DRIVE right now (New York open drive), price ~44083.5
 Market now: trend down, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+
+## 2026-12-18 14:46:11 UTC
+⚡ Bitcoin: BIG MOVE under way right now (moved +1073.00 in the last hour, twice its normal hourly range), price ~45052.4
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
