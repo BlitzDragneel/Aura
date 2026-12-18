@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 12:46 UTC
+Updated 2026-12-18 13:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -39,7 +39,7 @@ Updated 2026-12-18 12:46 UTC
 | DOGEUSD S5 | 18 | -0.081 | -0.4 | 0.611 | PAPER |
 | DOGEUSD S6 | 24 | 0.017 | 0.12 | 0.75 | PROMISING |
 | DOGEUSD S7 | 16 | -0.045 | -0.24 | 0.688 | PAPER |
-| ETHUSD S1 | 32 | -0.014 | -0.1 | 0.656 | PAPER |
+| ETHUSD S1 | 33 | -0.009 | -0.06 | 0.667 | PAPER |
 | ETHUSD S2 | 33 | 0.011 | 0.09 | 0.727 | PROMISING |
 | ETHUSD S3 | 32 | -0.071 | -0.44 | 0.594 | PAPER |
 | ETHUSD S4 | 34 | -0.132 | -1.04 | 0.647 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-18 12:46 UTC
 - 18 Dec 10:15 BTCUSD sell S2 @ 44266.1 SL 44760.17 → open
 - 18 Dec 09:15 XAUUSD buy S3 @ 3662.6 SL 3650.76 → closed SL -1.02R. Stopped out after 61 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 248 closed, avg -0.01R, 68% won.
 - 18 Dec 09:00 BNBUSD buy S1 @ 432.94 SL 429.08 → open
-- 18 Dec 09:00 ETHUSD buy S1 @ 1432.98 SL 1416.49 → open
+- 18 Dec 09:00 ETHUSD buy S1 @ 1432.98 SL 1416.49 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 447 closed, avg +0.04R, 68% won.
 - 18 Dec 09:00 NAS100 sell S3 @ 27245.09 SL 27347.48 → closed TP1+BE +0.01R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 247 closed, avg -0.01R, 68% won.
 - 18 Dec 07:30 SUIUSD buy S5 @ 0.5648 SL 0.557507 → closed SL -1.05R. Stopped out after 155 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 154 closed, avg +0.05R, 67% won.
 - 18 Dec 07:30 LTCUSD sell S5 @ 40.5 SL 41.036 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 127 closed, avg +0.02R, 72% won.
