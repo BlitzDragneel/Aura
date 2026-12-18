@@ -3993,3 +3993,8 @@ Market now: trend up, volatility normal, New York session
 ⚡ Dow 30: BIG MOVE under way right now (moved +225.00 in the last hour, twice its normal hourly range), price ~49212.4
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-18 17:45:58 UTC
+⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~43.04
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.

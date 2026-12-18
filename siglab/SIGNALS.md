@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 17:31 UTC
+Updated 2026-12-18 17:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-18 17:31 UTC
 
 ## Latest signals
 
+- 18 Dec 17:45 XAGUSD sell S3 @ 43.04 SL 43.28 → open
 - 18 Dec 15:00 US30 buy S7 @ 49212.4 SL 49109.76 → closed TP3 +1.88R. TP3 after 24 min (best 2.2R, worst -0.4R). Lesson so far: big move with the trend: 147 closed, avg +0.24R, 79% won.
 - 18 Dec 15:00 US30 buy S2 @ 49212.4 SL 49109.76 → closed TP3 +1.88R. TP3 after 24 min (best 2.2R, worst -0.4R). Lesson so far: breakout with the trend: 258 closed, avg +0.05R, 71% won.
 - 18 Dec 15:00 NAS100 buy S7 @ 27456.75 SL 27363.63 → closed SL +0.80R. Stopped out after 0 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: big move with the trend: 146 closed, avg +0.24R, 79% won.
@@ -171,4 +172,3 @@ Updated 2026-12-18 17:31 UTC
 - 18 Dec 05:15 SOLUSD sell S4 @ 55.47 SL 56.244 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 204 closed, avg -0.13R, 64% won.
 - 18 Dec 04:00 NAS100 sell S4 @ 27159.98 SL 27305.96 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 201 closed, avg -0.14R, 64% won.
 - 18 Dec 03:30 US30 buy S1 @ 48886.69 SL 48734.69 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 448 closed, avg +0.04R, 68% won.
-- 18 Dec 03:15 BNBUSD sell S2 @ 431.51 SL 436.37 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 185 closed, avg -0.19R, 59% won.
