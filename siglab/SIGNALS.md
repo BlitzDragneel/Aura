@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 14:15 UTC
+Updated 2026-12-18 14:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -26,14 +26,14 @@ Updated 2026-12-18 14:15 UTC
 | BNBUSD S6 | 25 | 0.117 | 0.75 | 0.76 | PROMISING |
 | BNBUSD S7 | 16 | 0.014 | 0.07 | 0.688 | PROMISING |
 | BTCUSD S1 | 33 | -0.005 | -0.03 | 0.636 | PAPER |
-| BTCUSD S2 | 32 | 0.023 | 0.19 | 0.75 | PROMISING |
+| BTCUSD S2 | 33 | 0.026 | 0.22 | 0.758 | PROMISING |
 | BTCUSD S3 | 30 | -0.107 | -0.71 | 0.6 | PAPER |
 | BTCUSD S4 | 34 | -0.018 | -0.14 | 0.676 | PAPER |
 | BTCUSD S5 | 18 | 0.134 | 0.79 | 0.778 | PROMISING |
 | BTCUSD S6 | 25 | 0.193 | 1.22 | 0.76 | PROMISING |
 | BTCUSD S7 | 16 | -0.027 | -0.12 | 0.625 | PAPER |
 | DOGEUSD S1 | 33 | 0.305 | 2.52 | 0.848 | CONFIDENT |
-| DOGEUSD S2 | 32 | 0.056 | 0.41 | 0.719 | PROMISING |
+| DOGEUSD S2 | 33 | 0.057 | 0.42 | 0.727 | PROMISING |
 | DOGEUSD S3 | 32 | 0.161 | 1.11 | 0.75 | PROMISING |
 | DOGEUSD S4 | 32 | -0.147 | -1.03 | 0.594 | PAPER |
 | DOGEUSD S5 | 18 | -0.081 | -0.4 | 0.611 | PAPER |
@@ -47,7 +47,7 @@ Updated 2026-12-18 14:15 UTC
 | ETHUSD S6 | 25 | 0.018 | 0.1 | 0.64 | PROMISING |
 | ETHUSD S7 | 18 | 0.457 | 2.78 | 0.889 | PROMISING |
 | LINKUSD S1 | 32 | -0.164 | -1.08 | 0.562 | PAPER |
-| LINKUSD S2 | 32 | 0.19 | 1.37 | 0.781 | PROMISING |
+| LINKUSD S2 | 33 | 0.153 | 1.09 | 0.758 | PROMISING |
 | LINKUSD S3 | 28 | -0.17 | -1.01 | 0.536 | PAPER |
 | LINKUSD S4 | 33 | -0.1 | -0.74 | 0.636 | PAPER |
 | LINKUSD S5 | 21 | 0.135 | 0.74 | 0.714 | PROMISING |
@@ -91,8 +91,8 @@ Updated 2026-12-18 14:15 UTC
 | XAGUSD S1 | 33 | -0.065 | -0.47 | 0.576 | PAPER |
 | XAGUSD S2 | 33 | -0.216 | -1.72 | 0.545 | PAPER |
 | XAGUSD S3 | 32 | 0.016 | 0.13 | 0.688 | PROMISING |
-| XAGUSD S4 | 33 | -0.274 | -2.51 | 0.515 | PAPER |
-| XAGUSD S5 | 20 | -0.001 | -0.0 | 0.7 | PAPER |
+| XAGUSD S4 | 34 | -0.263 | -2.47 | 0.529 | PAPER |
+| XAGUSD S5 | 21 | 0.003 | 0.02 | 0.714 | PROMISING |
 | XAGUSD S6 | 25 | -0.297 | -2.44 | 0.64 | PAPER |
 | XAGUSD S7 | 18 | -0.193 | -1.12 | 0.556 | PAPER |
 | XAUUSD S1 | 33 | 0.123 | 0.94 | 0.727 | PROMISING |
@@ -103,7 +103,7 @@ Updated 2026-12-18 14:15 UTC
 | XAUUSD S6 | 25 | -0.089 | -0.57 | 0.64 | PAPER |
 | XAUUSD S7 | 19 | 0.064 | 0.44 | 0.789 | PROMISING |
 | XRPUSD S1 | 33 | 0.2 | 1.53 | 0.788 | PROMISING |
-| XRPUSD S2 | 32 | -0.013 | -0.09 | 0.688 | PAPER |
+| XRPUSD S2 | 33 | -0.009 | -0.06 | 0.697 | PAPER |
 | XRPUSD S3 | 30 | -0.019 | -0.13 | 0.7 | PAPER |
 | XRPUSD S4 | 33 | -0.122 | -0.85 | 0.606 | PAPER |
 | XRPUSD S5 | 21 | 0.075 | 0.42 | 0.714 | PROMISING |
@@ -114,15 +114,15 @@ Updated 2026-12-18 14:15 UTC
 
 - 18 Dec 14:00 LINKUSD buy S5 @ 7.529 SL 7.4542 → open
 - 18 Dec 14:00 BTCUSD buy S5 @ 44083.5 SL 43649.96 → open
-- 18 Dec 14:00 XAGUSD sell S5 @ 42.39 SL 42.651 → open
-- 18 Dec 14:00 XAGUSD sell S4 @ 42.39 SL 42.651 → open
+- 18 Dec 14:00 XAGUSD sell S5 @ 42.39 SL 42.651 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 156 closed, avg +0.04R, 67% won.
+- 18 Dec 14:00 XAGUSD sell S4 @ 42.39 SL 42.651 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 252 closed, avg -0.07R, 61% won.
 - 18 Dec 14:00 XAUUSD sell S5 @ 3643.7 SL 3657.06 → open
-- 18 Dec 13:30 LINKUSD sell S2 @ 7.493 SL 7.5738 → open
-- 18 Dec 13:30 DOGEUSD sell S2 @ 0.04548 SL 0.045953 → open
-- 18 Dec 13:30 XRPUSD sell S2 @ 0.7522 SL 0.759864 → open
+- 18 Dec 13:30 LINKUSD sell S2 @ 7.493 SL 7.5738 → closed SL -1.05R. Stopped out after 60 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 190 closed, avg -0.19R, 60% won.
+- 18 Dec 13:30 DOGEUSD sell S2 @ 0.04548 SL 0.045953 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 190 closed, avg -0.19R, 60% won.
+- 18 Dec 13:30 XRPUSD sell S2 @ 0.7522 SL 0.759864 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 190 closed, avg -0.19R, 60% won.
 - 18 Dec 13:15 AVAXUSD sell S2 @ 5.844 SL 5.8963 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 188 closed, avg -0.19R, 59% won.
 - 18 Dec 10:45 XRPUSD buy S1 @ 0.7599 SL 0.751243 → closed SL -1.05R. Stopped out after 152 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 448 closed, avg +0.04R, 68% won.
-- 18 Dec 10:15 BTCUSD sell S2 @ 44266.1 SL 44760.17 → open
+- 18 Dec 10:15 BTCUSD sell S2 @ 44266.1 SL 44760.17 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 255 closed, avg +0.05R, 71% won.
 - 18 Dec 09:15 XAUUSD buy S3 @ 3662.6 SL 3650.76 → closed SL -1.02R. Stopped out after 61 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 248 closed, avg -0.01R, 68% won.
 - 18 Dec 09:00 BNBUSD buy S1 @ 432.94 SL 429.08 → closed SL -1.07R. Stopped out after 289 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 451 closed, avg +0.04R, 68% won.
 - 18 Dec 09:00 ETHUSD buy S1 @ 1432.98 SL 1416.49 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 447 closed, avg +0.04R, 68% won.
