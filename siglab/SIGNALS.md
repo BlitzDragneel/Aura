@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 00:46 UTC
+Updated 2026-12-18 01:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,10 @@ Updated 2026-12-18 00:46 UTC
 
 ## Latest signals
 
+- 18 Dec 01:00 LINKUSD buy S1 @ 7.567 SL 7.4693 → open
+- 18 Dec 01:00 AVAXUSD buy S1 @ 5.982 SL 5.917 → open
+- 18 Dec 01:00 XAGUSD buy S1 @ 43.48 SL 43.17 → open
+- 18 Dec 01:00 XAUUSD buy S1 @ 3705.1 SL 3690.16 → open
 - 18 Dec 00:30 SUIUSD sell S4 @ 0.5685 SL 0.577707 → open
 - 18 Dec 00:30 LTCUSD sell S4 @ 41.1 SL 41.829 → open
 - 18 Dec 00:30 ADAUSD buy S1 @ 0.1292 SL 0.12745 → open
@@ -168,7 +172,3 @@ Updated 2026-12-18 00:46 UTC
 - 17 Dec 09:00 DOGEUSD buy S4 @ 0.04554 SL 0.045143 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 242 closed, avg -0.10R, 60% won.
 - 17 Dec 08:45 BNBUSD buy S1 @ 434.7 SL 431.35 → closed SL -1.08R. Stopped out after 26 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 428 closed, avg +0.05R, 69% won.
 - 17 Dec 08:15 ETHUSD buy S4 @ 1406.18 SL 1392.23 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 241 closed, avg -0.10R, 60% won.
-- 17 Dec 07:30 SUIUSD buy S5 @ 0.5474 SL 0.541286 → closed TP3 +0.93R. TP3 after 180 min (best 1.8R, worst -0.2R). Lesson so far: session drive with the trend: 147 closed, avg +0.03R, 66% won.
-- 17 Dec 07:30 AVAXUSD buy S5 @ 5.875 SL 5.8164 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 146 closed, avg +0.03R, 66% won.
-- 17 Dec 07:30 XRPUSD buy S5 @ 0.7554 SL 0.748536 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 145 closed, avg +0.03R, 66% won.
-- 17 Dec 07:30 SOLUSD buy S5 @ 56.03 SL 55.446 → closed TP3 +1.01R. TP3 after 181 min (best 2.1R, worst -0.1R). Lesson so far: session drive against the trend: 122 closed, avg +0.02R, 73% won.
