@@ -3908,3 +3908,8 @@ Market now: trend up, volatility normal, Asia session
 
 ## 2026-12-18 02:45:56 UTC
 🔁 Learning: fib pullback against the trend is now back to normal.
+
+## 2026-12-18 03:31:12 UTC
+⚡ Dow 30: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~48886.69
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
