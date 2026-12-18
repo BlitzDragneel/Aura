@@ -101787,14 +101787,22 @@
     7.431
    ],
    "R": 0.09493,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-18",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 7.55,
+   "outcome": "TP2+BE",
+   "R_ladder": 0.3,
+   "R_tp1": 0.253,
+   "pips": 38.2,
+   "closed_ms": 1797565560000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 198 closed, avg -0.15R, 63% won."
   },
   {
    "id": "BNBUSD-S4-1797553800000",
@@ -102505,6 +102513,39 @@
    "grade_at_issue": "PAPER",
    "sent": true,
    "plan_sent": false
+  },
+  {
+   "id": "NAS100-S4-1797566400000",
+   "symbol": "NAS100",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1797566400000,
+   "ref_price": 27159.98,
+   "stop": 27305.96,
+   "targets": [
+    27105.96,
+    27057.64,
+    26973.7
+   ],
+   "R": 145.982,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-18",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -102872,11 +102913,11 @@
     "grade": "PAPER"
    },
    "LINKUSD S4": {
-    "n": 32,
-    "avg_R": -0.113,
-    "t": -0.81,
-    "win": 0.625,
-    "total_R": -3.61,
+    "n": 33,
+    "avg_R": -0.1,
+    "t": -0.74,
+    "win": 0.636,
+    "total_R": -3.31,
     "grade": "PAPER"
    },
    "LINKUSD S5": {
@@ -103375,11 +103416,11 @@
     "total_R": 2.41
    },
    "S4": {
-    "n": 451,
-    "avg_R": -0.112,
-    "t": -3.1,
+    "n": 452,
+    "avg_R": -0.111,
+    "t": -3.08,
     "win": 0.619,
-    "total_R": -50.59
+    "total_R": -50.29
    },
    "S5": {
     "n": 280,
@@ -103404,11 +103445,11 @@
    }
   },
   "all": {
-   "n": 2590,
+   "n": 2591,
    "avg_R": -0.007,
-   "t": -0.46,
+   "t": -0.45,
    "win": 0.669,
-   "total_R": -18.62
+   "total_R": -18.32
   },
   "open": 14
  },
@@ -103659,11 +103700,11 @@
    "total_R": 5.61
   },
   "S4 | Asia": {
-   "n": 351,
-   "avg_R": -0.151,
-   "t": -3.68,
-   "win": 0.598,
-   "total_R": -53.1
+   "n": 352,
+   "avg_R": -0.15,
+   "t": -3.66,
+   "win": 0.599,
+   "total_R": -52.8
   },
   "S4 | London": {
    "n": 31,
@@ -103680,18 +103721,18 @@
    "total_R": 2.06
   },
   "S4 | against trend": {
-   "n": 198,
-   "avg_R": -0.155,
-   "t": -3.05,
-   "win": 0.631,
-   "total_R": -30.61
+   "n": 199,
+   "avg_R": -0.152,
+   "t": -3.02,
+   "win": 0.633,
+   "total_R": -30.31
   },
   "S4 | compressed": {
-   "n": 180,
-   "avg_R": -0.078,
-   "t": -1.39,
-   "win": 0.628,
-   "total_R": -14.12
+   "n": 181,
+   "avg_R": -0.076,
+   "t": -1.36,
+   "win": 0.63,
+   "total_R": -13.82
   },
   "S4 | expanding": {
    "n": 30,
@@ -103729,11 +103770,11 @@
    "total_R": -14.13
   },
   "S4 | vol normal": {
-   "n": 266,
-   "avg_R": -0.186,
-   "t": -3.85,
-   "win": 0.571,
-   "total_R": -49.46
+   "n": 267,
+   "avg_R": -0.184,
+   "t": -3.82,
+   "win": 0.573,
+   "total_R": -49.16
   },
   "S4 | with trend": {
    "n": 252,
