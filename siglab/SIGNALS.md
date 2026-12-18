@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 08:31 UTC
+Updated 2026-12-18 08:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -86,7 +86,7 @@ Updated 2026-12-18 08:31 UTC
 | US30 S3 | 13 | -0.159 | -1.14 | 0.692 | PAPER |
 | US30 S4 | 13 | 0.077 | 0.31 | 0.692 | PAPER |
 | US30 S5 | 13 | 0.398 | 1.21 | 0.692 | PAPER |
-| US30 S6 | 11 | 0.257 | 0.63 | 0.636 | PAPER |
+| US30 S6 | 12 | 0.246 | 0.66 | 0.667 | PAPER |
 | US30 S7 | 10 | 0.441 | 0.74 | 0.5 | PAPER |
 | XAGUSD S1 | 33 | -0.065 | -0.47 | 0.576 | PAPER |
 | XAGUSD S2 | 33 | -0.216 | -1.72 | 0.545 | PAPER |
@@ -131,7 +131,7 @@ Updated 2026-12-18 08:31 UTC
 - 18 Dec 07:00 BNBUSD buy S6 @ 431.36 SL 427.27 → open
 - 18 Dec 07:00 SOLUSD buy S6 @ 55.74 SL 55.052 → open
 - 18 Dec 07:00 ETHUSD buy S6 @ 1429.0 SL 1410.49 → open
-- 18 Dec 07:00 US30 sell S6 @ 48903.69 SL 49006.19 → open
+- 18 Dec 07:00 US30 sell S6 @ 48903.69 SL 49006.19 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 98 closed, avg -0.09R, 56% won.
 - 18 Dec 07:00 NAS100 buy S6 @ 27120.09 SL 27009.43 → open
 - 18 Dec 07:00 BTCUSD buy S6 @ 44828.7 SL 44290.39 → open
 - 18 Dec 07:00 XAGUSD buy S6 @ 42.84 SL 42.556 → open
