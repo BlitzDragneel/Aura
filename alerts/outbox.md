@@ -3942,3 +3942,8 @@ Market now: trend up, volatility low, London session
 ⚡ Dow 30: SESSION DRIVE right now (London open drive), price ~48933.68
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-18 10:16:10 UTC
+⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~44266.1
+Market now: trend down, volatility low, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
