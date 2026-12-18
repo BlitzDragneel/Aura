@@ -36,7 +36,7 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 3662.8; volatility regime normal (hourly ATR 0.352% of price, 31.5th percentile).
+- Price 3662.3; volatility regime normal (hourly ATR 0.352% of price, 31.5th percentile).
 - spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.
 - Spot XAUUSD 3657.85 (stale: market closed).
 
