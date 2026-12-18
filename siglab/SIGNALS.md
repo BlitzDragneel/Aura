@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 06:15 UTC
+Updated 2026-12-18 06:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-18 06:15 UTC
 
 ## Latest signals
 
+- 18 Dec 06:30 SOLUSD buy S1 @ 55.77 SL 55.046 → open
+- 18 Dec 06:30 NAS100 buy S1 @ 27141.23 SL 27023.64 → open
 - 18 Dec 06:15 BTCUSD buy S1 @ 44915.6 SL 44374.04 → open
 - 18 Dec 05:30 ADAUSD sell S2 @ 0.1264 SL 0.128014 → open
 - 18 Dec 05:15 SOLUSD sell S4 @ 55.47 SL 56.244 → open
@@ -170,5 +172,3 @@ Updated 2026-12-18 06:15 UTC
 - 17 Dec 14:45 DOGEUSD buy S1 @ 0.04589 SL 0.045464 → closed TP3 +1.28R. TP3 after 9 min (best 2.5R, worst -0.1R). Lesson so far: trend pullback with the trend: 431 closed, avg +0.05R, 69% won.
 - 17 Dec 14:45 SOLUSD buy S1 @ 56.8 SL 56.304 → closed TP3 +1.34R. TP3 after 9 min (best 2.2R, worst -0.3R). Lesson so far: trend pullback with the trend: 431 closed, avg +0.05R, 69% won.
 - 17 Dec 14:00 LINKUSD buy S5 @ 7.483 SL 7.3948 → closed TP2+BE +0.54R. Reached TP2 then came back to the entry (best 1.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 152 closed, avg +0.05R, 67% won.
-- 17 Dec 14:00 ADAUSD sell S5 @ 0.1278 SL 0.129371 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 124 closed, avg +0.04R, 73% won.
-- 17 Dec 14:00 DOGEUSD sell S5 @ 0.04587 SL 0.046296 → closed SL -1.06R. Stopped out after 53 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 126 closed, avg +0.03R, 73% won.
