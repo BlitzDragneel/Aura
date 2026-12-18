@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 03:00 UTC
+Updated 2026-12-18 03:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Updated 2026-12-18 03:00 UTC
 | AVAXUSD S1 | 33 | 0.041 | 0.27 | 0.667 | PROMISING |
 | AVAXUSD S2 | 32 | 0.045 | 0.3 | 0.688 | PROMISING |
 | AVAXUSD S3 | 33 | 0.205 | 1.53 | 0.788 | PROMISING |
-| AVAXUSD S4 | 32 | 0.01 | 0.07 | 0.656 | PROMISING |
+| AVAXUSD S4 | 33 | 0.036 | 0.25 | 0.667 | PROMISING |
 | AVAXUSD S5 | 21 | -0.207 | -1.32 | 0.619 | PAPER |
 | AVAXUSD S6 | 24 | 0.106 | 0.6 | 0.708 | PROMISING |
 | AVAXUSD S7 | 15 | 0.004 | 0.02 | 0.667 | PROMISING |
@@ -68,7 +68,7 @@ Updated 2026-12-18 03:00 UTC
 | NAS100 S6 | 11 | 0.25 | 0.8 | 0.727 | PAPER |
 | NAS100 S7 | 7 | -0.059 | -0.13 | 0.429 | PAPER |
 | SOLUSD S1 | 32 | 0.005 | 0.03 | 0.656 | PROMISING |
-| SOLUSD S2 | 32 | -0.117 | -0.84 | 0.625 | PAPER |
+| SOLUSD S2 | 33 | -0.111 | -0.82 | 0.636 | PAPER |
 | SOLUSD S3 | 27 | 0.02 | 0.12 | 0.667 | PROMISING |
 | SOLUSD S4 | 32 | -0.087 | -0.65 | 0.656 | PAPER |
 | SOLUSD S5 | 20 | 0.068 | 0.41 | 0.75 | PROMISING |
@@ -112,9 +112,10 @@ Updated 2026-12-18 03:00 UTC
 
 ## Latest signals
 
+- 18 Dec 03:15 BNBUSD sell S2 @ 431.51 SL 436.37 → open
 - 18 Dec 02:45 LTCUSD sell S2 @ 40.4 SL 41.105 → open
 - 18 Dec 02:45 ETHUSD sell S2 @ 1417.42 SL 1440.28 → open
-- 18 Dec 02:30 SOLUSD sell S2 @ 55.47 SL 56.263 → open
+- 18 Dec 02:30 SOLUSD sell S2 @ 55.47 SL 56.263 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 184 closed, avg -0.19R, 59% won.
 - 18 Dec 02:15 XAUUSD buy S4 @ 3702.9 SL 3687.31 → closed SL -1.01R. Stopped out after 18 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). Lesson so far: fib pullback with the trend: 251 closed, avg -0.07R, 61% won.
 - 18 Dec 01:45 US30 buy S3 @ 48841.69 SL 48690.12 → open
 - 18 Dec 01:30 SUIUSD buy S1 @ 0.5708 SL 0.561643 → closed SL -1.04R. Stopped out after 54 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: trend pullback with the trend: 441 closed, avg +0.06R, 69% won.
@@ -131,7 +132,7 @@ Updated 2026-12-18 03:00 UTC
 - 18 Dec 00:30 XRPUSD sell S4 @ 0.7721 SL 0.783 → open
 - 18 Dec 00:30 BNBUSD sell S4 @ 438.87 SL 443.38 → open
 - 18 Dec 00:15 LINKUSD sell S4 @ 7.551 SL 7.6459 → open
-- 18 Dec 00:15 AVAXUSD sell S4 @ 5.967 SL 6.0304 → open
+- 18 Dec 00:15 AVAXUSD sell S4 @ 5.967 SL 6.0304 → closed TP3 +0.85R. TP3 after 178 min (best 1.4R, worst -0.5R). Lesson so far: fib pullback against the trend: 197 closed, avg -0.16R, 63% won.
 - 18 Dec 00:15 ADAUSD sell S4 @ 0.1287 SL 0.13045 → closed SL -1.04R. Stopped out after 61 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 195 closed, avg -0.16R, 63% won.
 - 18 Dec 00:15 US30 buy S4 @ 48939.69 SL 48783.83 → open
 - 18 Dec 00:15 BTCUSD sell S4 @ 45291.4 SL 45913.63 → open
@@ -171,4 +172,3 @@ Updated 2026-12-18 03:00 UTC
 - 17 Dec 14:00 NAS100 sell S5 @ 26628.34 SL 26730.98 → closed SL -1.04R. Stopped out after 29 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 124 closed, avg +0.04R, 73% won.
 - 17 Dec 13:45 US30 buy S4 @ 48151.27 SL 48048.7 → closed TP3 +1.63R. TP3 after 58 min (best 2.2R, worst -0.5R). Lesson so far: fib pullback with the trend: 248 closed, avg -0.09R, 61% won.
 - 17 Dec 13:15 BTCUSD buy S4 @ 45582.7 SL 45113.06 → closed TP2+BE +0.49R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 249 closed, avg -0.08R, 61% won.
-- 17 Dec 12:45 LTCUSD sell S3 @ 41.46 SL 41.944 → closed TP3 +1.14R. TP3 after 40 min (best 2.0R, worst -0.7R). Lesson so far: stretch fade with the trend: 161 closed, avg +0.01R, 65% won.
