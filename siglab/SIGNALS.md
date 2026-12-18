@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 07:31 UTC
+Updated 2026-12-18 07:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -48,7 +48,7 @@ Updated 2026-12-18 07:31 UTC
 | ETHUSD S7 | 18 | 0.457 | 2.78 | 0.889 | PROMISING |
 | LINKUSD S1 | 32 | -0.164 | -1.08 | 0.562 | PAPER |
 | LINKUSD S2 | 32 | 0.19 | 1.37 | 0.781 | PROMISING |
-| LINKUSD S3 | 27 | -0.223 | -1.34 | 0.519 | PAPER |
+| LINKUSD S3 | 28 | -0.17 | -1.01 | 0.536 | PAPER |
 | LINKUSD S4 | 33 | -0.1 | -0.74 | 0.636 | PAPER |
 | LINKUSD S5 | 21 | 0.135 | 0.74 | 0.714 | PROMISING |
 | LINKUSD S6 | 24 | -0.133 | -0.92 | 0.667 | PAPER |
@@ -169,6 +169,6 @@ Updated 2026-12-18 07:31 UTC
 - 18 Dec 00:15 BTCUSD sell S4 @ 45291.4 SL 45913.63 → open
 - 18 Dec 00:15 XAGUSD sell S2 @ 43.32 SL 43.632 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 183 closed, avg -0.20R, 58% won.
 - 18 Dec 00:00 SUIUSD buy S3 @ 0.5585 SL 0.549293 → closed TP3 +0.98R. TP3 after 84 min (best 1.5R, worst -0.1R). Lesson so far: stretch fade with the trend: 163 closed, avg +0.02R, 66% won.
-- 18 Dec 00:00 LINKUSD buy S3 @ 7.456 SL 7.3611 → open
+- 18 Dec 00:00 LINKUSD buy S3 @ 7.456 SL 7.3611 → closed TP3 +1.26R. TP3 after 459 min (best 1.9R, worst -0.1R). Lesson so far: stretch fade with the trend: 173 closed, avg +0.03R, 67% won.
 - 18 Dec 00:00 AVAXUSD buy S3 @ 5.915 SL 5.8516 → closed TP1+BE +0.21R. Reached TP1 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 165 closed, avg +0.03R, 66% won.
 - 18 Dec 00:00 ADAUSD buy S3 @ 0.127 SL 0.12525 → closed TP3 +1.33R. TP3 after 74 min (best 2.0R, worst -0.1R). Lesson so far: stretch fade with the trend: 162 closed, avg +0.01R, 65% won.
