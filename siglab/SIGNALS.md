@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 05:01 UTC
+Updated 2026-12-18 05:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-18 05:01 UTC
 
 ## Latest signals
 
+- 18 Dec 05:15 SOLUSD sell S4 @ 55.47 SL 56.244 → open
 - 18 Dec 04:00 NAS100 sell S4 @ 27159.98 SL 27305.96 → open
 - 18 Dec 03:30 US30 buy S1 @ 48886.69 SL 48734.69 → open
 - 18 Dec 03:15 BNBUSD sell S2 @ 431.51 SL 436.37 → open
@@ -171,4 +172,3 @@ Updated 2026-12-18 05:01 UTC
 - 17 Dec 14:00 DOGEUSD sell S5 @ 0.04587 SL 0.046296 → closed SL -1.06R. Stopped out after 53 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 126 closed, avg +0.03R, 73% won.
 - 17 Dec 14:00 BNBUSD buy S5 @ 437.7 SL 434.78 → closed TP3 +1.24R. TP3 after 54 min (best 2.5R, worst -1.0R). Lesson so far: session drive with the trend: 150 closed, avg +0.04R, 67% won.
 - 17 Dec 14:00 ETHUSD buy S5 @ 1446.77 SL 1431.95 → closed TP3 +1.23R. TP3 after 54 min (best 3.2R, worst -0.7R). Lesson so far: session drive with the trend: 150 closed, avg +0.04R, 67% won.
-- 17 Dec 14:00 NAS100 sell S5 @ 26628.34 SL 26730.98 → closed SL -1.04R. Stopped out after 29 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 124 closed, avg +0.04R, 73% won.
