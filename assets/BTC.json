@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-18T18:31:12.172404+00:00",
+ "asof": "2026-12-18T18:45:44.635955+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 45845.4,
-  "bar": "2026-12-18T18:15:00+00:00",
+  "price": 45900.0,
+  "bar": "2026-12-18T18:30:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 45845.4,
-    "ma20": 45092.675,
-    "ma50": 44780.755999999994,
-    "slope_atr": 0.91,
-    "bar": "2026-12-18T18:15:00+00:00"
+    "close": 45900.0,
+    "ma20": 45188.705,
+    "ma50": 44800.443999999996,
+    "slope_atr": 1.07,
+    "bar": "2026-12-18T18:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 1.81,
   "funding": {
-   "rate": 4.82842286975e-05,
+   "rate": 4.69690886932e-05,
    "next_time": 1797638400000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.233,
+    "p_big_move": 0.218,
     "flag": false,
     "detail": {
-     "p_up_move": 0.151,
-     "p_down_move": 0.082
+     "p_up_move": 0.143,
+     "p_down_move": 0.075
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 45845.4; volatility regime normal (hourly ATR 1.181% of price, 56.8th percentile).",
+    "Price 45900.0; volatility regime normal (hourly ATR 1.181% of price, 56.8th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 3234,
+ "runs": 3235,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
