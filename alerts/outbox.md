@@ -3928,3 +3928,8 @@ Market now: trend up, volatility low, Asia session
 ⚡ Nasdaq 100: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~27141.23
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-18 07:01:18 UTC
+⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~44828.7
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
