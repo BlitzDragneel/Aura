@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-18T19:01:06.177605+00:00",
+ "asof": "2026-12-18T19:15:58.356936+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 45784.2,
-  "bar": "2026-12-18T18:45:00+00:00",
+  "price": 45754.8,
+  "bar": "2026-12-18T19:00:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 45784.2,
-    "ma20": 45273.740000000005,
-    "ma50": 44818.208,
-    "slope_atr": 1.2,
-    "bar": "2026-12-18T18:45:00+00:00"
+    "close": 45754.8,
+    "ma20": 45360.205,
+    "ma50": 44836.578,
+    "slope_atr": 1.33,
+    "bar": "2026-12-18T19:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 1.81,
   "funding": {
-   "rate": 4.70169670062e-05,
+   "rate": 4.91823946897e-05,
    "next_time": 1797638400000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.2,
+    "p_big_move": 0.188,
     "flag": false,
     "detail": {
-     "p_up_move": 0.125,
-     "p_down_move": 0.075
+     "p_up_move": 0.119,
+     "p_down_move": 0.069
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 45784.2; volatility regime normal (hourly ATR 1.176% of price, 56.4th percentile).",
+    "Price 45754.8; volatility regime normal (hourly ATR 1.176% of price, 56.4th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 3236,
+ "runs": 3237,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
