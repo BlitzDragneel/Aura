@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 05:15 UTC
+Updated 2026-12-18 05:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -105,13 +105,14 @@ Updated 2026-12-18 05:15 UTC
 | XRPUSD S1 | 32 | 0.239 | 1.86 | 0.812 | PROMISING |
 | XRPUSD S2 | 32 | -0.013 | -0.09 | 0.688 | PAPER |
 | XRPUSD S3 | 30 | -0.019 | -0.13 | 0.7 | PAPER |
-| XRPUSD S4 | 32 | -0.147 | -1.01 | 0.594 | PAPER |
+| XRPUSD S4 | 33 | -0.122 | -0.85 | 0.606 | PAPER |
 | XRPUSD S5 | 20 | 0.075 | 0.4 | 0.7 | PROMISING |
 | XRPUSD S6 | 24 | -0.041 | -0.23 | 0.625 | PAPER |
 | XRPUSD S7 | 13 | 0.014 | 0.08 | 0.769 | PAPER |
 
 ## Latest signals
 
+- 18 Dec 05:30 ADAUSD sell S2 @ 0.1264 SL 0.128014 → open
 - 18 Dec 05:15 SOLUSD sell S4 @ 55.47 SL 56.244 → open
 - 18 Dec 04:00 NAS100 sell S4 @ 27159.98 SL 27305.96 → open
 - 18 Dec 03:30 US30 buy S1 @ 48886.69 SL 48734.69 → open
@@ -132,7 +133,7 @@ Updated 2026-12-18 05:15 UTC
 - 18 Dec 00:30 LTCUSD sell S4 @ 41.1 SL 41.829 → open
 - 18 Dec 00:30 ADAUSD buy S1 @ 0.1292 SL 0.12745 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 439 closed, avg +0.06R, 69% won.
 - 18 Dec 00:30 DOGEUSD sell S4 @ 0.04626 SL 0.046917 → open
-- 18 Dec 00:30 XRPUSD sell S4 @ 0.7721 SL 0.783 → open
+- 18 Dec 00:30 XRPUSD sell S4 @ 0.7721 SL 0.783 → closed TP3 +0.70R. TP3 after 294 min (best 1.3R, worst -0.2R). Lesson so far: fib pullback against the trend: 199 closed, avg -0.15R, 63% won.
 - 18 Dec 00:30 BNBUSD sell S4 @ 438.87 SL 443.38 → open
 - 18 Dec 00:15 LINKUSD sell S4 @ 7.551 SL 7.6459 → closed TP2+BE +0.30R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 198 closed, avg -0.15R, 63% won.
 - 18 Dec 00:15 AVAXUSD sell S4 @ 5.967 SL 6.0304 → closed TP3 +0.85R. TP3 after 178 min (best 1.4R, worst -0.5R). Lesson so far: fib pullback against the trend: 197 closed, avg -0.16R, 63% won.
@@ -171,4 +172,3 @@ Updated 2026-12-18 05:15 UTC
 - 17 Dec 14:00 ADAUSD sell S5 @ 0.1278 SL 0.129371 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 124 closed, avg +0.04R, 73% won.
 - 17 Dec 14:00 DOGEUSD sell S5 @ 0.04587 SL 0.046296 → closed SL -1.06R. Stopped out after 53 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 126 closed, avg +0.03R, 73% won.
 - 17 Dec 14:00 BNBUSD buy S5 @ 437.7 SL 434.78 → closed TP3 +1.24R. TP3 after 54 min (best 2.5R, worst -1.0R). Lesson so far: session drive with the trend: 150 closed, avg +0.04R, 67% won.
-- 17 Dec 14:00 ETHUSD buy S5 @ 1446.77 SL 1431.95 → closed TP3 +1.23R. TP3 after 54 min (best 3.2R, worst -0.7R). Lesson so far: session drive with the trend: 150 closed, avg +0.04R, 67% won.
