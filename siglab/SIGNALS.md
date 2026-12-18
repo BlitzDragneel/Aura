@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 08:52 UTC
+Updated 2026-12-18 09:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-18 08:52 UTC
 
 ## Latest signals
 
+- 18 Dec 09:00 BNBUSD buy S1 @ 432.94 SL 429.08 → open
+- 18 Dec 09:00 ETHUSD buy S1 @ 1432.98 SL 1416.49 → open
+- 18 Dec 09:00 NAS100 sell S3 @ 27245.09 SL 27347.48 → open
 - 18 Dec 07:30 SUIUSD buy S5 @ 0.5648 SL 0.557507 → open
 - 18 Dec 07:30 LTCUSD sell S5 @ 40.5 SL 41.036 → open
 - 18 Dec 07:30 XRPUSD sell S5 @ 0.7609 SL 0.770379 → open
@@ -169,6 +172,3 @@ Updated 2026-12-18 08:52 UTC
 - 18 Dec 00:15 BTCUSD sell S4 @ 45291.4 SL 45913.63 → open
 - 18 Dec 00:15 XAGUSD sell S2 @ 43.32 SL 43.632 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 183 closed, avg -0.20R, 58% won.
 - 18 Dec 00:00 SUIUSD buy S3 @ 0.5585 SL 0.549293 → closed TP3 +0.98R. TP3 after 84 min (best 1.5R, worst -0.1R). Lesson so far: stretch fade with the trend: 163 closed, avg +0.02R, 66% won.
-- 18 Dec 00:00 LINKUSD buy S3 @ 7.456 SL 7.3611 → closed TP3 +1.26R. TP3 after 459 min (best 1.9R, worst -0.1R). Lesson so far: stretch fade with the trend: 173 closed, avg +0.03R, 67% won.
-- 18 Dec 00:00 AVAXUSD buy S3 @ 5.915 SL 5.8516 → closed TP1+BE +0.21R. Reached TP1 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 165 closed, avg +0.03R, 66% won.
-- 18 Dec 00:00 ADAUSD buy S3 @ 0.127 SL 0.12525 → closed TP3 +1.33R. TP3 after 74 min (best 2.0R, worst -0.1R). Lesson so far: stretch fade with the trend: 162 closed, avg +0.01R, 65% won.
