@@ -3900,3 +3900,8 @@ Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
 
 🔁 Learning: fib pullback against the trend is now MUTED (no trade plans) after 196 live signals (81 separate moments) averaging -0.11R.
+
+## 2026-12-18 02:15:57 UTC
+⚡ Gold: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~3702.9
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
