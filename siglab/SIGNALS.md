@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 21:46 UTC
+Updated 2026-12-18 22:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -90,7 +90,7 @@ Updated 2026-12-18 21:46 UTC
 | US30 S7 | 11 | 0.573 | 1.03 | 0.545 | PAPER |
 | XAGUSD S1 | 33 | -0.065 | -0.47 | 0.576 | PAPER |
 | XAGUSD S2 | 33 | -0.216 | -1.72 | 0.545 | PAPER |
-| XAGUSD S3 | 32 | 0.016 | 0.13 | 0.688 | PROMISING |
+| XAGUSD S3 | 33 | 0.031 | 0.26 | 0.697 | PROMISING |
 | XAGUSD S4 | 34 | -0.263 | -2.47 | 0.529 | PAPER |
 | XAGUSD S5 | 21 | 0.003 | 0.02 | 0.714 | PROMISING |
 | XAGUSD S6 | 25 | -0.297 | -2.44 | 0.64 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-18 21:46 UTC
 
 ## Latest signals
 
-- 18 Dec 17:45 XAGUSD sell S3 @ 43.04 SL 43.28 → open
+- 18 Dec 17:45 XAGUSD sell S3 @ 43.04 SL 43.28 → closed TP2+BE +0.49R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 174 closed, avg +0.04R, 67% won.
 - 18 Dec 15:00 US30 buy S7 @ 49212.4 SL 49109.76 → closed TP3 +1.88R. TP3 after 24 min (best 2.2R, worst -0.4R). Lesson so far: big move with the trend: 147 closed, avg +0.24R, 79% won.
 - 18 Dec 15:00 US30 buy S2 @ 49212.4 SL 49109.76 → closed TP3 +1.88R. TP3 after 24 min (best 2.2R, worst -0.4R). Lesson so far: breakout with the trend: 258 closed, avg +0.05R, 71% won.
 - 18 Dec 15:00 NAS100 buy S7 @ 27456.75 SL 27363.63 → closed SL +0.80R. Stopped out after 0 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: big move with the trend: 146 closed, avg +0.24R, 79% won.
