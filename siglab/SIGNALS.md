@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 01:31 UTC
+Updated 2026-12-18 01:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-18 01:31 UTC
 
 ## Latest signals
 
+- 18 Dec 01:45 US30 buy S3 @ 48841.69 SL 48690.12 → open
 - 18 Dec 01:30 SUIUSD buy S1 @ 0.5708 SL 0.561643 → open
 - 18 Dec 01:30 XAUUSD buy S2 @ 3711.3 SL 3696.36 → open
 - 18 Dec 01:15 ETHUSD sell S4 @ 1448.82 SL 1472.21 → open
@@ -171,4 +172,3 @@ Updated 2026-12-18 01:31 UTC
 - 17 Dec 11:00 LINKUSD buy S4 @ 7.441 SL 7.3548 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 246 closed, avg -0.09R, 61% won.
 - 17 Dec 10:15 SUIUSD buy S4 @ 0.555 SL 0.549464 → closed TP3 +1.10R. TP3 after 57 min (best 2.1R, worst -0.3R). Lesson so far: fib pullback with the trend: 244 closed, avg -0.09R, 61% won.
 - 17 Dec 10:15 BTCUSD buy S1 @ 45146.0 SL 44701.26 → closed TP2+BE +0.44R. Reached TP2 then came back to the entry (best 1.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 430 closed, avg +0.05R, 69% won.
-- 17 Dec 09:45 NAS100 sell S3 @ 26741.89 SL 26865.51 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 244 closed, avg -0.01R, 68% won.
