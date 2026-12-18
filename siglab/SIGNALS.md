@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 08:16 UTC
+Updated 2026-12-18 08:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -85,7 +85,7 @@ Updated 2026-12-18 08:16 UTC
 | US30 S2 | 11 | -0.316 | -1.39 | 0.455 | PAPER |
 | US30 S3 | 13 | -0.159 | -1.14 | 0.692 | PAPER |
 | US30 S4 | 13 | 0.077 | 0.31 | 0.692 | PAPER |
-| US30 S5 | 12 | 0.516 | 1.55 | 0.75 | PAPER |
+| US30 S5 | 13 | 0.398 | 1.21 | 0.692 | PAPER |
 | US30 S6 | 11 | 0.257 | 0.63 | 0.636 | PAPER |
 | US30 S7 | 10 | 0.441 | 0.74 | 0.5 | PAPER |
 | XAGUSD S1 | 33 | -0.065 | -0.47 | 0.576 | PAPER |
@@ -117,7 +117,7 @@ Updated 2026-12-18 08:16 UTC
 - 18 Dec 07:30 XRPUSD sell S5 @ 0.7609 SL 0.770379 → open
 - 18 Dec 07:30 BNBUSD buy S5 @ 432.18 SL 428.09 → open
 - 18 Dec 07:30 SOLUSD sell S5 @ 55.6 SL 56.288 → open
-- 18 Dec 07:30 US30 buy S5 @ 48933.68 SL 48831.18 → open
+- 18 Dec 07:30 US30 buy S5 @ 48933.68 SL 48831.18 → closed SL -1.02R. Stopped out after 42 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 153 closed, avg +0.05R, 67% won.
 - 18 Dec 07:30 NAS100 buy S5 @ 27170.23 SL 27059.44 → open
 - 18 Dec 07:15 LTCUSD buy S1 @ 40.72 SL 40.184 → open
 - 18 Dec 07:00 SUIUSD buy S6 @ 0.5633 SL 0.556007 → open
