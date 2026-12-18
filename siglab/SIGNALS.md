@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 07:01 UTC
+Updated 2026-12-18 07:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-18 07:01 UTC
 
 ## Latest signals
 
+- 18 Dec 07:15 LTCUSD buy S1 @ 40.72 SL 40.184 → open
 - 18 Dec 07:00 SUIUSD buy S6 @ 0.5633 SL 0.556007 → open
 - 18 Dec 07:00 LTCUSD buy S6 @ 40.66 SL 40.124 → open
 - 18 Dec 07:00 LINKUSD buy S6 @ 7.595 SL 7.5104 → open
@@ -171,4 +172,3 @@ Updated 2026-12-18 07:01 UTC
 - 18 Dec 00:00 ETHUSD buy S3 @ 1437.1 SL 1413.72 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 165 closed, avg +0.03R, 66% won.
 - 18 Dec 00:00 BTCUSD buy S3 @ 44818.4 SL 44196.17 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 165 closed, avg +0.03R, 66% won.
 - 17 Dec 23:15 XAGUSD buy S3 @ 43.35 SL 43.028 → closed SL -1.09R. Stopped out after 195 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 1.0R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 165 closed, avg +0.03R, 66% won.
-- 17 Dec 22:00 NAS100 buy S1 @ 27276.59 SL 27133.52 → closed SL -1.02R. Stopped out after 37 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 437 closed, avg +0.06R, 69% won.
