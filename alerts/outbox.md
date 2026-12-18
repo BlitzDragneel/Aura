@@ -3954,3 +3954,20 @@ Bitcoin 44,592.20 | 1h trend flat | vol normal | typical day range 4.13% | big 4
 Gold 3,660.50 | 1h trend flat | vol normal | typical day range 2.01% | big 4h move chance 25% | day WAIT · swing WAIT · hold WAIT
 Silver 42.72 | 1h trend flat | vol normal | typical day range 3.89% | big 4h move chance 36% | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-18 14:01:24 UTC
+⚡ Gold: SESSION DRIVE right now (New York open drive), price ~3643.7
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Silver: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~42.39
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+⚡ Silver: SESSION DRIVE right now (New York open drive), price ~42.39
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Bitcoin: SESSION DRIVE right now (New York open drive), price ~44083.5
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
