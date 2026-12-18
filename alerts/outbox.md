@@ -3893,3 +3893,10 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~43.48
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
+
+## 2026-12-18 01:31:14 UTC
+⚡ Gold: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~3711.3
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+🔁 Learning: fib pullback against the trend is now MUTED (no trade plans) after 196 live signals (81 separate moments) averaging -0.11R.
