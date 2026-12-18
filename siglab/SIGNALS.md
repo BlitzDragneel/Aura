@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 09:16 UTC
+Updated 2026-12-18 09:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -53,16 +53,16 @@ Updated 2026-12-18 09:16 UTC
 | LINKUSD S5 | 21 | 0.135 | 0.74 | 0.714 | PROMISING |
 | LINKUSD S6 | 24 | -0.133 | -0.92 | 0.667 | PAPER |
 | LINKUSD S7 | 18 | 0.046 | 0.24 | 0.722 | PROMISING |
-| LTCUSD S1 | 33 | 0.032 | 0.21 | 0.667 | PROMISING |
+| LTCUSD S1 | 34 | 0.0 | 0.0 | 0.647 | PAPER |
 | LTCUSD S2 | 32 | -0.305 | -2.31 | 0.531 | PAPER |
 | LTCUSD S3 | 31 | 0.019 | 0.14 | 0.71 | PROMISING |
 | LTCUSD S4 | 34 | 0.036 | 0.25 | 0.676 | PROMISING |
 | LTCUSD S5 | 21 | -0.259 | -1.59 | 0.571 | PAPER |
-| LTCUSD S6 | 24 | -0.042 | -0.24 | 0.625 | PAPER |
+| LTCUSD S6 | 25 | -0.082 | -0.47 | 0.6 | PAPER |
 | LTCUSD S7 | 13 | 0.554 | 3.03 | 0.923 | PAPER |
 | NAS100 S1 | 12 | 0.037 | 0.18 | 0.75 | PAPER |
 | NAS100 S2 | 10 | -0.085 | -0.52 | 0.5 | PAPER |
-| NAS100 S3 | 11 | 0.189 | 0.6 | 0.636 | PAPER |
+| NAS100 S3 | 12 | 0.174 | 0.61 | 0.667 | PAPER |
 | NAS100 S4 | 13 | 0.111 | 0.64 | 0.692 | PAPER |
 | NAS100 S5 | 12 | -0.128 | -0.53 | 0.583 | PAPER |
 | NAS100 S6 | 11 | 0.25 | 0.8 | 0.727 | PAPER |
@@ -115,7 +115,7 @@ Updated 2026-12-18 09:16 UTC
 - 18 Dec 09:15 XAUUSD buy S3 @ 3662.6 SL 3650.76 → open
 - 18 Dec 09:00 BNBUSD buy S1 @ 432.94 SL 429.08 → open
 - 18 Dec 09:00 ETHUSD buy S1 @ 1432.98 SL 1416.49 → open
-- 18 Dec 09:00 NAS100 sell S3 @ 27245.09 SL 27347.48 → open
+- 18 Dec 09:00 NAS100 sell S3 @ 27245.09 SL 27347.48 → closed TP1+BE +0.01R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 247 closed, avg -0.01R, 68% won.
 - 18 Dec 07:30 SUIUSD buy S5 @ 0.5648 SL 0.557507 → open
 - 18 Dec 07:30 LTCUSD sell S5 @ 40.5 SL 41.036 → open
 - 18 Dec 07:30 XRPUSD sell S5 @ 0.7609 SL 0.770379 → open
@@ -123,9 +123,9 @@ Updated 2026-12-18 09:16 UTC
 - 18 Dec 07:30 SOLUSD sell S5 @ 55.6 SL 56.288 → open
 - 18 Dec 07:30 US30 buy S5 @ 48933.68 SL 48831.18 → closed SL -1.02R. Stopped out after 42 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 153 closed, avg +0.05R, 67% won.
 - 18 Dec 07:30 NAS100 buy S5 @ 27170.23 SL 27059.44 → open
-- 18 Dec 07:15 LTCUSD buy S1 @ 40.72 SL 40.184 → open
+- 18 Dec 07:15 LTCUSD buy S1 @ 40.72 SL 40.184 → closed SL -1.04R. Stopped out after 125 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 444 closed, avg +0.05R, 69% won.
 - 18 Dec 07:00 SUIUSD buy S6 @ 0.5633 SL 0.556007 → open
-- 18 Dec 07:00 LTCUSD buy S6 @ 40.66 SL 40.124 → open
+- 18 Dec 07:00 LTCUSD buy S6 @ 40.66 SL 40.124 → closed SL -1.05R. Stopped out after 140 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 237 closed, avg +0.01R, 71% won.
 - 18 Dec 07:00 LINKUSD buy S6 @ 7.595 SL 7.5104 → open
 - 18 Dec 07:00 AVAXUSD buy S6 @ 5.901 SL 5.846 → open
 - 18 Dec 07:00 ADAUSD buy S6 @ 0.1272 SL 0.125679 → open
