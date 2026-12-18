@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-18 15:31 UTC
+Updated 2026-12-18 15:38 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -82,12 +82,12 @@ Updated 2026-12-18 15:31 UTC
 | SUIUSD S6 | 25 | -0.159 | -0.92 | 0.56 | PAPER |
 | SUIUSD S7 | 15 | 0.13 | 0.61 | 0.733 | PROMISING |
 | US30 S1 | 11 | -0.306 | -1.11 | 0.455 | PAPER |
-| US30 S2 | 11 | -0.316 | -1.39 | 0.455 | PAPER |
+| US30 S2 | 12 | -0.132 | -0.48 | 0.5 | PAPER |
 | US30 S3 | 13 | -0.159 | -1.14 | 0.692 | PAPER |
 | US30 S4 | 14 | 0.14 | 0.59 | 0.714 | PAPER |
 | US30 S5 | 13 | 0.398 | 1.21 | 0.692 | PAPER |
 | US30 S6 | 12 | 0.246 | 0.66 | 0.667 | PAPER |
-| US30 S7 | 10 | 0.441 | 0.74 | 0.5 | PAPER |
+| US30 S7 | 11 | 0.573 | 1.03 | 0.545 | PAPER |
 | XAGUSD S1 | 33 | -0.065 | -0.47 | 0.576 | PAPER |
 | XAGUSD S2 | 33 | -0.216 | -1.72 | 0.545 | PAPER |
 | XAGUSD S3 | 32 | 0.016 | 0.13 | 0.688 | PROMISING |
@@ -112,8 +112,8 @@ Updated 2026-12-18 15:31 UTC
 
 ## Latest signals
 
-- 18 Dec 15:00 US30 buy S7 @ 49212.4 SL 49109.76 → open
-- 18 Dec 15:00 US30 buy S2 @ 49212.4 SL 49109.76 → open
+- 18 Dec 15:00 US30 buy S7 @ 49212.4 SL 49109.76 → closed TP3 +1.88R. TP3 after 24 min (best 2.2R, worst -0.4R). Lesson so far: big move with the trend: 147 closed, avg +0.24R, 79% won.
+- 18 Dec 15:00 US30 buy S2 @ 49212.4 SL 49109.76 → closed TP3 +1.88R. TP3 after 24 min (best 2.2R, worst -0.4R). Lesson so far: breakout with the trend: 258 closed, avg +0.05R, 71% won.
 - 18 Dec 15:00 NAS100 buy S7 @ 27456.75 SL 27363.63 → closed SL +0.80R. Stopped out after 0 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: big move with the trend: 146 closed, avg +0.24R, 79% won.
 - 18 Dec 15:00 NAS100 buy S2 @ 27456.75 SL 27363.63 → closed SL +0.80R. Stopped out after 0 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 257 closed, avg +0.05R, 71% won.
 - 18 Dec 14:45 SUIUSD buy S7 @ 0.5722 SL 0.566614 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 141 closed, avg +0.24R, 78% won.
