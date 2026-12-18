@@ -3933,3 +3933,12 @@ Market now: trend up, volatility low, Asia session
 ⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~44828.7
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-18 07:31:12 UTC
+⚡ Nasdaq 100: SESSION DRIVE right now (London open drive), price ~27170.23
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Dow 30: SESSION DRIVE right now (London open drive), price ~48933.68
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
