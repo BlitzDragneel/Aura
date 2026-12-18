@@ -35,7 +35,7 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 44583.7; volatility regime normal (hourly ATR 1.124% of price, 50.2th percentile).
+- Price 44484.4; volatility regime normal (hourly ATR 1.124% of price, 50.2th percentile).
 - Bitcoin trades 24/7.
 
 ## My calls so far
