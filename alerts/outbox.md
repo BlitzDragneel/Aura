@@ -3976,3 +3976,20 @@ Market now: trend down, volatility normal, New York session
 ⚡ Bitcoin: BIG MOVE under way right now (moved +1073.00 in the last hour, twice its normal hourly range), price ~45052.4
 Market now: trend down, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+
+## 2026-12-18 15:01:15 UTC
+⚡ Nasdaq 100: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~27456.75
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+⚡ Nasdaq 100: BIG MOVE under way right now (moved +212.00 in the last hour, twice its normal hourly range), price ~27456.75
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Dow 30: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~49212.4
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+⚡ Dow 30: BIG MOVE under way right now (moved +225.00 in the last hour, twice its normal hourly range), price ~49212.4
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
