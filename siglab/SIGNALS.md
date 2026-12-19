@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 18:45 UTC
+Updated 2026-12-19 18:52 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Updated 2026-12-19 18:45 UTC
 | BNBUSD S4 | 35 | -0.381 | -2.97 | 0.486 | PAPER |
 | BNBUSD S5 | 18 | 0.103 | 0.59 | 0.778 | PROMISING |
 | BNBUSD S6 | 25 | 0.117 | 0.75 | 0.76 | PROMISING |
-| BNBUSD S7 | 17 | 0.021 | 0.1 | 0.706 | PROMISING |
+| BNBUSD S7 | 18 | -0.042 | -0.21 | 0.667 | PAPER |
 | BTCUSD S1 | 34 | 0.001 | 0.01 | 0.647 | PROMISING |
 | BTCUSD S2 | 34 | 0.03 | 0.27 | 0.765 | PROMISING |
 | BTCUSD S3 | 31 | -0.136 | -0.91 | 0.581 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-19 18:45 UTC
 - 19 Dec 17:30 AVAXUSD buy S3 @ 6.067 SL 6.0341 → open
 - 19 Dec 17:30 DOGEUSD sell S7 @ 0.04949 SL 0.049939 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 84 closed, avg -0.13R, 61% won.
 - 19 Dec 17:30 XRPUSD sell S7 @ 0.7854 SL 0.790986 → open
-- 19 Dec 17:30 BNBUSD sell S7 @ 449.9 SL 452.35 → open
+- 19 Dec 17:30 BNBUSD sell S7 @ 449.9 SL 452.35 → closed SL -1.11R. Stopped out after 75 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 85 closed, avg -0.13R, 61% won.
 - 19 Dec 13:15 DOGEUSD buy S1 @ 0.05008 SL 0.049499 → closed SL -1.05R. Stopped out after 250 min. Price never reached TP1 (best was 0.7R in favour, TP1 needed 1.0R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 460 closed, avg +0.04R, 68% won.
 - 19 Dec 11:30 ADAUSD buy S1 @ 0.1354 SL 0.133886 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 456 closed, avg +0.05R, 68% won.
 - 19 Dec 11:30 SOLUSD buy S1 @ 60.08 SL 59.316 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 458 closed, avg +0.04R, 68% won.
