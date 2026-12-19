@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-19T13:31:01.046781+00:00",
+ "asof": "2026-12-19T13:45:52.847461+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.93,
-  "bar": "2026-12-19T13:15:00+00:00",
+  "price": 42.97,
+  "bar": "2026-12-19T13:30:00+00:00",
   "trend": {
    "15m": {
-    "state": "flat",
-    "close": 42.93,
-    "ma20": 43.027499999999996,
-    "ma50": 43.026,
-    "slope_atr": -0.29,
-    "bar": "2026-12-19T13:15:00+00:00"
+    "state": "down",
+    "close": 42.97,
+    "ma20": 43.0225,
+    "ma50": 43.0248,
+    "slope_atr": -0.43,
+    "bar": "2026-12-19T13:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -98,7 +98,7 @@
    "bid": 42.8952,
    "ask": 42.9518,
    "spread": 0.0566,
-   "age_s": 55861,
+   "age_s": 56753,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -256,7 +256,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.93; volatility regime quiet (hourly ATR 0.11% of price, 6.2th percentile).",
+    "Price 42.97; volatility regime quiet (hourly ATR 0.11% of price, 6.2th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
     "Spot XAGUSD 42.92 (stale: market closed)."
    ]
@@ -268,6 +268,6 @@
    ]
   }
  ],
- "runs": 3313,
+ "runs": 3314,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
