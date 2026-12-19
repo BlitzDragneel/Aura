@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 09:16 UTC
+Updated 2026-12-19 09:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-19 09:16 UTC
 
 ## Latest signals
 
+- 19 Dec 09:30 ETHUSD buy S1 @ 1567.29 SL 1544.04 → open
 - 19 Dec 08:45 XAGUSD sell S3 @ 43.07 SL 43.25 → open
 - 19 Dec 08:00 BTCUSD buy S4 @ 47226.9 SL 46746.53 → open
 - 19 Dec 07:30 LTCUSD buy S4 @ 43.04 SL 42.521 → open
@@ -171,4 +172,3 @@ Updated 2026-12-19 09:16 UTC
 - 18 Dec 14:45 BTCUSD buy S7 @ 45052.4 SL 44618.86 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 81 closed, avg -0.14R, 59% won.
 - 18 Dec 14:00 LINKUSD buy S5 @ 7.529 SL 7.4542 → closed TP3 +1.50R. TP3 after 46 min (best 2.8R, worst -0.4R). Lesson so far: session drive with the trend: 157 closed, avg +0.04R, 67% won.
 - 18 Dec 14:00 BTCUSD buy S5 @ 44083.5 SL 43649.96 → closed TP3 +1.18R. TP3 after 44 min (best 2.2R, worst -0.2R). Lesson so far: session drive against the trend: 129 closed, avg +0.02R, 73% won.
-- 18 Dec 14:00 XAGUSD sell S5 @ 42.39 SL 42.651 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 156 closed, avg +0.04R, 67% won.
