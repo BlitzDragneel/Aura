@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 18:15 UTC
+Updated 2026-12-19 18:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Updated 2026-12-19 18:15 UTC
 | DOGEUSD S4 | 34 | -0.097 | -0.69 | 0.618 | PAPER |
 | DOGEUSD S5 | 18 | -0.081 | -0.4 | 0.611 | PAPER |
 | DOGEUSD S6 | 25 | -0.026 | -0.18 | 0.72 | PAPER |
-| DOGEUSD S7 | 17 | -0.032 | -0.18 | 0.706 | PAPER |
+| DOGEUSD S7 | 18 | -0.029 | -0.17 | 0.722 | PAPER |
 | ETHUSD S1 | 34 | -0.039 | -0.28 | 0.647 | PAPER |
 | ETHUSD S2 | 34 | 0.042 | 0.33 | 0.735 | PROMISING |
 | ETHUSD S3 | 33 | -0.063 | -0.4 | 0.606 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-19 18:15 UTC
 
 - 19 Dec 18:15 XAUUSD sell S7 @ 3661.9 SL 3669.22 → open
 - 19 Dec 17:30 AVAXUSD buy S3 @ 6.067 SL 6.0341 → open
-- 19 Dec 17:30 DOGEUSD sell S7 @ 0.04949 SL 0.049939 → open
+- 19 Dec 17:30 DOGEUSD sell S7 @ 0.04949 SL 0.049939 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 84 closed, avg -0.13R, 61% won.
 - 19 Dec 17:30 XRPUSD sell S7 @ 0.7854 SL 0.790986 → open
 - 19 Dec 17:30 BNBUSD sell S7 @ 449.9 SL 452.35 → open
 - 19 Dec 13:15 DOGEUSD buy S1 @ 0.05008 SL 0.049499 → closed SL -1.05R. Stopped out after 250 min. Price never reached TP1 (best was 0.7R in favour, TP1 needed 1.0R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 460 closed, avg +0.04R, 68% won.
