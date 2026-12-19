@@ -4019,3 +4019,8 @@ Market now: trend down, volatility low, Asia session
 ⚡ Gold: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~3659.7
 Market now: trend down, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+## 2026-12-19 01:31:06 UTC
+⚡ Bitcoin: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~46790.5
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
