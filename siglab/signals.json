@@ -105986,14 +105986,22 @@
     0.798996
    ],
    "R": 0.0096357,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-19",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 0.7853,
+   "outcome": "TP3",
+   "R_ladder": 0.975,
+   "R_tp1": 0.542,
+   "pips": 118.3,
+   "closed_ms": 1797666660000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 381 min (best 1.6R, worst -0.1R). Lesson so far: breakout with the trend: 266 closed, avg +0.08R, 72% won."
   },
   {
    "id": "XRPUSD-S3-1797643800000",
@@ -106429,6 +106437,39 @@
    ],
    "day": "2026-12-19",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "BTCUSD-S4-1797667200000",
+   "symbol": "BTCUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1797667200000,
+   "ref_price": 47226.9,
+   "stop": 46746.53,
+   "targets": [
+    47530.01,
+    47799.98,
+    48197.25
+   ],
+   "R": 480.371,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-19",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -107228,12 +107269,12 @@
     "grade": "PROMISING"
    },
    "XRPUSD S2": {
-    "n": 33,
-    "avg_R": -0.009,
-    "t": -0.06,
-    "win": 0.697,
-    "total_R": -0.28,
-    "grade": "PAPER"
+    "n": 34,
+    "avg_R": 0.02,
+    "t": 0.15,
+    "win": 0.706,
+    "total_R": 0.69,
+    "grade": "PROMISING"
    },
    "XRPUSD S3": {
     "n": 31,
@@ -107285,11 +107326,11 @@
     "total_R": 21.85
    },
    "S2": {
-    "n": 459,
-    "avg_R": -0.036,
-    "t": -1.01,
-    "win": 0.669,
-    "total_R": -16.54
+    "n": 460,
+    "avg_R": -0.034,
+    "t": -0.95,
+    "win": 0.67,
+    "total_R": -15.56
    },
    "S3": {
     "n": 432,
@@ -107328,11 +107369,11 @@
    }
   },
   "all": {
-   "n": 2687,
-   "avg_R": -0.002,
-   "t": -0.1,
+   "n": 2688,
+   "avg_R": -0.001,
+   "t": -0.07,
    "win": 0.672,
-   "total_R": -4.04
+   "total_R": -3.06
   },
   "open": 17
  },
@@ -107415,11 +107456,11 @@
    "total_R": 21.85
   },
   "S2 | Asia": {
-   "n": 321,
-   "avg_R": -0.015,
-   "t": -0.36,
-   "win": 0.692,
-   "total_R": -4.83
+   "n": 322,
+   "avg_R": -0.012,
+   "t": -0.28,
+   "win": 0.693,
+   "total_R": -3.85
   },
   "S2 | London": {
    "n": 86,
@@ -107464,11 +107505,11 @@
    "total_R": 5.97
   },
   "S2 | normal": {
-   "n": 227,
-   "avg_R": -0.035,
-   "t": -0.7,
-   "win": 0.683,
-   "total_R": -7.94
+   "n": 228,
+   "avg_R": -0.031,
+   "t": -0.61,
+   "win": 0.684,
+   "total_R": -6.97
   },
   "S2 | vol high": {
    "n": 73,
@@ -107485,18 +107526,18 @@
    "total_R": -2.27
   },
   "S2 | vol normal": {
-   "n": 285,
-   "avg_R": -0.017,
-   "t": -0.37,
-   "win": 0.67,
-   "total_R": -4.83
+   "n": 286,
+   "avg_R": -0.013,
+   "t": -0.29,
+   "win": 0.671,
+   "total_R": -3.86
   },
   "S2 | with trend": {
-   "n": 266,
-   "avg_R": 0.077,
-   "t": 1.63,
-   "win": 0.722,
-   "total_R": 20.59
+   "n": 267,
+   "avg_R": 0.081,
+   "t": 1.7,
+   "win": 0.723,
+   "total_R": 21.56
   },
   "S3 | Asia": {
    "n": 191,
