@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 02:16 UTC
+Updated 2026-12-19 02:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -76,7 +76,7 @@ Updated 2026-12-19 02:16 UTC
 | SOLUSD S7 | 16 | 0.059 | 0.33 | 0.75 | PROMISING |
 | SUIUSD S1 | 33 | 0.141 | 1.03 | 0.758 | PROMISING |
 | SUIUSD S2 | 34 | 0.014 | 0.09 | 0.647 | PROMISING |
-| SUIUSD S3 | 32 | 0.027 | 0.19 | 0.688 | PROMISING |
+| SUIUSD S3 | 33 | -0.006 | -0.04 | 0.667 | PAPER |
 | SUIUSD S4 | 34 | -0.02 | -0.15 | 0.676 | PAPER |
 | SUIUSD S5 | 21 | 0.098 | 0.56 | 0.714 | PROMISING |
 | SUIUSD S6 | 25 | -0.159 | -0.92 | 0.56 | PAPER |
@@ -112,9 +112,10 @@ Updated 2026-12-19 02:16 UTC
 
 ## Latest signals
 
+- 19 Dec 02:30 XAUUSD sell S3 @ 3665.6 SL 3675.99 → open
 - 19 Dec 01:45 ETHUSD sell S3 @ 1566.45 SL 1592.51 → open
 - 19 Dec 01:45 XAGUSD buy S2 @ 43.06 SL 42.82 → open
-- 19 Dec 01:30 SUIUSD sell S3 @ 0.6042 SL 0.612829 → open
+- 19 Dec 01:30 SUIUSD sell S3 @ 0.6042 SL 0.612829 → closed SL -1.04R. Stopped out after 46 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 253 closed, avg -0.02R, 68% won.
 - 19 Dec 01:30 XRPUSD sell S3 @ 0.7854 SL 0.795036 → open
 - 19 Dec 01:30 XRPUSD buy S2 @ 0.7854 SL 0.775764 → open
 - 19 Dec 01:30 BNBUSD sell S3 @ 450.91 SL 455.71 → open
@@ -171,4 +172,3 @@ Updated 2026-12-19 02:16 UTC
 - 18 Dec 10:15 BTCUSD sell S2 @ 44266.1 SL 44760.17 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 255 closed, avg +0.05R, 71% won.
 - 18 Dec 09:15 XAUUSD buy S3 @ 3662.6 SL 3650.76 → closed SL -1.02R. Stopped out after 61 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 248 closed, avg -0.01R, 68% won.
 - 18 Dec 09:00 BNBUSD buy S1 @ 432.94 SL 429.08 → closed SL -1.07R. Stopped out after 289 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 451 closed, avg +0.04R, 68% won.
-- 18 Dec 09:00 ETHUSD buy S1 @ 1432.98 SL 1416.49 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 447 closed, avg +0.04R, 68% won.
