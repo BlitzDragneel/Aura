@@ -4066,3 +4066,6 @@ Bitcoin 47,150.10 | 1h trend up | vol normal | typical day range 4.2% | big 4h m
 Gold 3,663.90 | 1h trend flat | vol quiet | typical day range 2.07% | big 4h move chance 2% | day WAIT · swing WAIT · hold WAIT
 Silver 43.03 | 1h trend flat | vol quiet | typical day range 3.89% | big 4h move chance 37% | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-19 11:45:43 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 9.6) while price moved +0.05% in 4h → BUY near 3,665.20, stop 3,664.56, target 3,666.49, 4h max.
