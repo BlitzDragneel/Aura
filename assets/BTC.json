@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-19T17:00:56.620163+00:00",
+ "asof": "2026-12-19T17:15:48.864629+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 47168.5,
-  "bar": "2026-12-19T16:45:00+00:00",
+  "price": 47026.6,
+  "bar": "2026-12-19T17:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 47168.5,
-    "ma20": 47234.325,
-    "ma50": 47124.664000000004,
-    "slope_atr": 0.04,
-    "bar": "2026-12-19T16:45:00+00:00"
+    "close": 47026.6,
+    "ma20": 47227.87,
+    "ma50": 47126.988,
+    "slope_atr": -0.04,
+    "bar": "2026-12-19T17:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 2.01,
   "funding": {
-   "rate": 6.51206103534e-05,
+   "rate": 7.16759414575e-05,
    "next_time": 1797724800000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.114,
+    "p_big_move": 0.144,
     "flag": false,
     "detail": {
-     "p_up_move": 0.063,
-     "p_down_move": 0.051
+     "p_up_move": 0.086,
+     "p_down_move": 0.058
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -129,7 +129,7 @@
   "day": {
    "state": "WATCH",
    "since": "2026-12-19T17:00:56.620163+00:00",
-   "previous": "WAIT",
+   "previous": "WATCH",
    "reasons": [
     "hourly volatility is unusually compressed (4th percentile): squeezes often end in a burst (untested here)",
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
@@ -354,7 +354,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 47168.5; volatility regime quiet (hourly ATR 0.618% of price, 4.5th percentile).",
+    "Price 47026.6; volatility regime quiet (hourly ATR 0.618% of price, 4.5th percentile).",
     "Bitcoin trades 24/7; weekend liquidity is thinner."
    ]
   },
@@ -365,6 +365,6 @@
    ]
   }
  ],
- "runs": 3328,
+ "runs": 3329,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

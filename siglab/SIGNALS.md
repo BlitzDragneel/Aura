@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 17:01 UTC
+Updated 2026-12-19 17:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@ Updated 2026-12-19 17:01 UTC
 | BNBUSD S5 | 18 | 0.103 | 0.59 | 0.778 | PROMISING |
 | BNBUSD S6 | 25 | 0.117 | 0.75 | 0.76 | PROMISING |
 | BNBUSD S7 | 17 | 0.021 | 0.1 | 0.706 | PROMISING |
-| BTCUSD S1 | 33 | -0.005 | -0.03 | 0.636 | PAPER |
+| BTCUSD S1 | 34 | 0.001 | 0.01 | 0.647 | PROMISING |
 | BTCUSD S2 | 34 | 0.03 | 0.27 | 0.765 | PROMISING |
 | BTCUSD S3 | 31 | -0.136 | -0.91 | 0.581 | PAPER |
 | BTCUSD S4 | 34 | -0.018 | -0.14 | 0.676 | PAPER |
@@ -67,7 +67,7 @@ Updated 2026-12-19 17:01 UTC
 | NAS100 S5 | 13 | -0.001 | -0.0 | 0.615 | PAPER |
 | NAS100 S6 | 12 | 0.368 | 1.2 | 0.75 | PAPER |
 | NAS100 S7 | 8 | 0.048 | 0.12 | 0.5 | PAPER |
-| SOLUSD S1 | 33 | -0.027 | -0.18 | 0.636 | PAPER |
+| SOLUSD S1 | 34 | -0.02 | -0.14 | 0.647 | PAPER |
 | SOLUSD S2 | 34 | -0.079 | -0.58 | 0.647 | PAPER |
 | SOLUSD S3 | 28 | 0.023 | 0.14 | 0.679 | PROMISING |
 | SOLUSD S4 | 34 | -0.051 | -0.39 | 0.676 | PAPER |
@@ -114,9 +114,9 @@ Updated 2026-12-19 17:01 UTC
 
 - 19 Dec 13:15 DOGEUSD buy S1 @ 0.05008 SL 0.049499 → open
 - 19 Dec 11:30 ADAUSD buy S1 @ 0.1354 SL 0.133886 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 456 closed, avg +0.05R, 68% won.
-- 19 Dec 11:30 SOLUSD buy S1 @ 60.08 SL 59.316 → open
+- 19 Dec 11:30 SOLUSD buy S1 @ 60.08 SL 59.316 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 458 closed, avg +0.04R, 68% won.
 - 19 Dec 10:45 SUIUSD buy S1 @ 0.617 SL 0.609193 → closed SL -1.05R. Stopped out after 215 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 457 closed, avg +0.05R, 68% won.
-- 19 Dec 10:00 BTCUSD buy S1 @ 47055.7 SL 46574.2 → open
+- 19 Dec 10:00 BTCUSD buy S1 @ 47055.7 SL 46574.2 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 458 closed, avg +0.04R, 68% won.
 - 19 Dec 09:30 ETHUSD buy S1 @ 1567.29 SL 1544.04 → open
 - 19 Dec 08:45 XAGUSD sell S3 @ 43.07 SL 43.25 → open
 - 19 Dec 08:00 BTCUSD buy S4 @ 47226.9 SL 46746.53 → open
