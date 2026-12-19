@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 08:30 UTC
+Updated 2026-12-19 08:38 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Updated 2026-12-19 08:30 UTC
 | LINKUSD S6 | 25 | -0.17 | -1.19 | 0.64 | PAPER |
 | LINKUSD S7 | 19 | 0.053 | 0.3 | 0.737 | PROMISING |
 | LTCUSD S1 | 35 | 0.032 | 0.21 | 0.657 | PROMISING |
-| LTCUSD S2 | 33 | -0.292 | -2.26 | 0.545 | PAPER |
+| LTCUSD S2 | 34 | -0.251 | -1.91 | 0.559 | PAPER |
 | LTCUSD S3 | 31 | 0.019 | 0.14 | 0.71 | PROMISING |
 | LTCUSD S4 | 34 | 0.036 | 0.25 | 0.676 | PROMISING |
 | LTCUSD S5 | 22 | -0.24 | -1.54 | 0.591 | PAPER |
@@ -131,7 +131,7 @@ Updated 2026-12-19 08:30 UTC
 - 19 Dec 01:30 BTCUSD sell S3 @ 46790.5 SL 47388.52 → closed SL -1.02R. Stopped out after 399 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 257 closed, avg -0.03R, 67% won.
 - 19 Dec 01:30 BTCUSD buy S2 @ 46790.5 SL 46192.48 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 261 closed, avg +0.07R, 72% won.
 - 19 Dec 00:45 SUIUSD buy S2 @ 0.5985 SL 0.590379 → closed TP3 +1.12R. TP3 after 71 min (best 1.7R, worst -0.2R). Lesson so far: breakout with the trend: 260 closed, avg +0.07R, 72% won.
-- 19 Dec 00:45 LTCUSD buy S2 @ 42.66 SL 42.102 → open
+- 19 Dec 00:45 LTCUSD buy S2 @ 42.66 SL 42.102 → closed TP3 +1.10R. TP3 after 467 min (best 1.8R, worst -0.7R). Lesson so far: breakout with the trend: 268 closed, avg +0.08R, 72% won.
 - 19 Dec 00:45 LINKUSD sell S3 @ 7.967 SL 8.082 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 249 closed, avg -0.02R, 68% won.
 - 19 Dec 00:45 LINKUSD buy S2 @ 7.967 SL 7.852 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 263 closed, avg +0.07R, 72% won.
 - 19 Dec 00:45 AVAXUSD buy S2 @ 6.127 SL 6.0644 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 261 closed, avg +0.07R, 72% won.
