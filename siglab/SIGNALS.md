@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 05:46 UTC
+Updated 2026-12-19 06:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-19 05:46 UTC
 
 ## Latest signals
 
+- 19 Dec 06:00 XAGUSD buy S1 @ 43.02 SL 42.84 → open
 - 19 Dec 05:30 LINKUSD buy S1 @ 7.963 SL 7.8486 → open
 - 19 Dec 04:00 LINKUSD buy S4 @ 7.993 SL 7.8645 → open
 - 19 Dec 03:30 BNBUSD buy S4 @ 450.45 SL 445.13 → open
@@ -171,4 +172,3 @@ Updated 2026-12-19 05:46 UTC
 - 18 Dec 14:00 XAUUSD sell S5 @ 3643.7 SL 3657.06 → closed TP1+BE +0.21R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 159 closed, avg +0.06R, 67% won.
 - 18 Dec 13:30 LINKUSD sell S2 @ 7.493 SL 7.5738 → closed SL -1.05R. Stopped out after 60 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 190 closed, avg -0.19R, 60% won.
 - 18 Dec 13:30 DOGEUSD sell S2 @ 0.04548 SL 0.045953 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 190 closed, avg -0.19R, 60% won.
-- 18 Dec 13:30 XRPUSD sell S2 @ 0.7522 SL 0.759864 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 190 closed, avg -0.19R, 60% won.

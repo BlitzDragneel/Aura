@@ -4034,3 +4034,8 @@ Market now: trend down, volatility low, Asia session
 ⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~43.01
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2026-12-19 06:01:13 UTC
+⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~43.02
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
