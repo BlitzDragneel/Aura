@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 00:30 UTC
+Updated 2026-12-19 00:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -35,14 +35,14 @@ Updated 2026-12-19 00:30 UTC
 | DOGEUSD S1 | 33 | 0.305 | 2.52 | 0.848 | CONFIDENT |
 | DOGEUSD S2 | 33 | 0.057 | 0.42 | 0.727 | PROMISING |
 | DOGEUSD S3 | 32 | 0.161 | 1.11 | 0.75 | PROMISING |
-| DOGEUSD S4 | 33 | -0.132 | -0.95 | 0.606 | PAPER |
+| DOGEUSD S4 | 34 | -0.097 | -0.69 | 0.618 | PAPER |
 | DOGEUSD S5 | 18 | -0.081 | -0.4 | 0.611 | PAPER |
 | DOGEUSD S6 | 25 | -0.026 | -0.18 | 0.72 | PAPER |
 | DOGEUSD S7 | 17 | -0.032 | -0.18 | 0.706 | PAPER |
 | ETHUSD S1 | 33 | -0.009 | -0.06 | 0.667 | PAPER |
 | ETHUSD S2 | 33 | 0.011 | 0.09 | 0.727 | PROMISING |
 | ETHUSD S3 | 32 | -0.071 | -0.44 | 0.594 | PAPER |
-| ETHUSD S4 | 34 | -0.132 | -1.04 | 0.647 | PAPER |
+| ETHUSD S4 | 35 | -0.098 | -0.77 | 0.657 | PAPER |
 | ETHUSD S5 | 21 | 0.201 | 1.13 | 0.762 | PROMISING |
 | ETHUSD S6 | 25 | 0.018 | 0.1 | 0.64 | PROMISING |
 | ETHUSD S7 | 19 | 0.463 | 2.98 | 0.895 | PROMISING |
@@ -102,7 +102,7 @@ Updated 2026-12-19 00:30 UTC
 | XAUUSD S5 | 24 | -0.053 | -0.38 | 0.708 | PAPER |
 | XAUUSD S6 | 25 | -0.089 | -0.57 | 0.64 | PAPER |
 | XAUUSD S7 | 19 | 0.064 | 0.44 | 0.789 | PROMISING |
-| XRPUSD S1 | 33 | 0.2 | 1.53 | 0.788 | PROMISING |
+| XRPUSD S1 | 34 | 0.221 | 1.72 | 0.794 | PROMISING |
 | XRPUSD S2 | 33 | -0.009 | -0.06 | 0.697 | PAPER |
 | XRPUSD S3 | 30 | -0.019 | -0.13 | 0.7 | PAPER |
 | XRPUSD S4 | 33 | -0.122 | -0.85 | 0.606 | PAPER |
@@ -112,6 +112,19 @@ Updated 2026-12-19 00:30 UTC
 
 ## Latest signals
 
+- 19 Dec 00:45 SUIUSD buy S2 @ 0.5985 SL 0.590379 → open
+- 19 Dec 00:45 LTCUSD buy S2 @ 42.66 SL 42.102 → open
+- 19 Dec 00:45 LINKUSD sell S3 @ 7.967 SL 8.082 → open
+- 19 Dec 00:45 LINKUSD buy S2 @ 7.967 SL 7.852 → open
+- 19 Dec 00:45 AVAXUSD buy S2 @ 6.127 SL 6.0644 → open
+- 19 Dec 00:45 ADAUSD sell S3 @ 0.1332 SL 0.1349 → open
+- 19 Dec 00:45 ADAUSD buy S2 @ 0.1332 SL 0.1315 → open
+- 19 Dec 00:45 DOGEUSD sell S3 @ 0.04874 SL 0.049359 → open
+- 19 Dec 00:45 DOGEUSD buy S2 @ 0.04874 SL 0.048121 → open
+- 19 Dec 00:45 BNBUSD buy S2 @ 448.51 SL 443.94 → open
+- 19 Dec 00:45 SOLUSD sell S3 @ 59.16 SL 59.954 → open
+- 19 Dec 00:45 SOLUSD buy S2 @ 59.16 SL 58.366 → open
+- 19 Dec 00:45 ETHUSD buy S2 @ 1543.0 SL 1518.88 → open
 - 19 Dec 00:30 XAUUSD sell S1 @ 3659.7 SL 3670.86 → open
 - 19 Dec 00:15 LTCUSD buy S1 @ 41.93 SL 41.372 → open
 - 19 Dec 00:15 XRPUSD buy S4 @ 0.7732 SL 0.763879 → open
@@ -119,10 +132,10 @@ Updated 2026-12-19 00:30 UTC
 - 19 Dec 00:15 XAUUSD buy S4 @ 3660.9 SL 3649.74 → open
 - 19 Dec 00:00 SUIUSD buy S4 @ 0.5903 SL 0.582179 → open
 - 19 Dec 00:00 ADAUSD buy S4 @ 0.1311 SL 0.1294 → open
-- 19 Dec 00:00 DOGEUSD buy S4 @ 0.04791 SL 0.047291 → open
-- 19 Dec 00:00 XRPUSD buy S1 @ 0.7703 SL 0.760979 → open
+- 19 Dec 00:00 DOGEUSD buy S4 @ 0.04791 SL 0.047291 → closed TP3 +1.07R. TP3 after 34 min (best 1.7R, worst -0.0R). Lesson so far: fib pullback with the trend: 255 closed, avg -0.07R, 62% won.
+- 19 Dec 00:00 XRPUSD buy S1 @ 0.7703 SL 0.760979 → closed TP3 +0.94R. TP3 after 34 min (best 1.5R, worst -0.1R). Lesson so far: trend pullback with the trend: 453 closed, avg +0.04R, 68% won.
 - 19 Dec 00:00 SOLUSD buy S4 @ 57.7 SL 56.906 → closed TP3 +0.95R. TP3 after 30 min (best 1.5R, worst -0.1R). Lesson so far: fib pullback with the trend: 254 closed, avg -0.07R, 61% won.
-- 19 Dec 00:00 ETHUSD buy S4 @ 1515.11 SL 1490.99 → open
+- 19 Dec 00:00 ETHUSD buy S4 @ 1515.11 SL 1490.99 → closed TP3 +1.05R. TP3 after 34 min (best 2.1R, worst -0.1R). Lesson so far: fib pullback with the trend: 255 closed, avg -0.07R, 62% won.
 - 18 Dec 17:45 XAGUSD sell S3 @ 43.04 SL 43.28 → closed TP2+BE +0.49R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 174 closed, avg +0.04R, 67% won.
 - 18 Dec 15:00 US30 buy S7 @ 49212.4 SL 49109.76 → closed TP3 +1.88R. TP3 after 24 min (best 2.2R, worst -0.4R). Lesson so far: big move with the trend: 147 closed, avg +0.24R, 79% won.
 - 18 Dec 15:00 US30 buy S2 @ 49212.4 SL 49109.76 → closed TP3 +1.88R. TP3 after 24 min (best 2.2R, worst -0.4R). Lesson so far: breakout with the trend: 258 closed, avg +0.05R, 71% won.
@@ -159,16 +172,3 @@ Updated 2026-12-19 00:30 UTC
 - 18 Dec 07:30 SOLUSD sell S5 @ 55.6 SL 56.288 → closed TP2+BE +0.43R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 129 closed, avg +0.02R, 73% won.
 - 18 Dec 07:30 US30 buy S5 @ 48933.68 SL 48831.18 → closed SL -1.02R. Stopped out after 42 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 153 closed, avg +0.05R, 67% won.
 - 18 Dec 07:30 NAS100 buy S5 @ 27170.23 SL 27059.44 → closed TP3 +1.52R. TP3 after 434 min (best 2.3R, worst -0.2R). Lesson so far: session drive with the trend: 157 closed, avg +0.04R, 67% won.
-- 18 Dec 07:15 LTCUSD buy S1 @ 40.72 SL 40.184 → closed SL -1.04R. Stopped out after 125 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 444 closed, avg +0.05R, 69% won.
-- 18 Dec 07:00 SUIUSD buy S6 @ 0.5633 SL 0.556007 → closed SL -1.05R. Stopped out after 396 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 246 closed, avg -0.01R, 69% won.
-- 18 Dec 07:00 LTCUSD buy S6 @ 40.66 SL 40.124 → closed SL -1.05R. Stopped out after 140 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 237 closed, avg +0.01R, 71% won.
-- 18 Dec 07:00 LINKUSD buy S6 @ 7.595 SL 7.5104 → closed SL -1.05R. Stopped out after 183 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.8R). Lesson so far: daily bias with the trend: 243 closed, avg -0.01R, 70% won.
-- 18 Dec 07:00 AVAXUSD buy S6 @ 5.901 SL 5.846 → closed SL -1.07R. Stopped out after 373 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 244 closed, avg -0.01R, 69% won.
-- 18 Dec 07:00 ADAUSD buy S6 @ 0.1272 SL 0.125679 → closed SL -1.05R. Stopped out after 175 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 238 closed, avg +0.01R, 71% won.
-- 18 Dec 07:00 DOGEUSD buy S6 @ 0.04588 SL 0.045327 → closed SL -1.05R. Stopped out after 396 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 246 closed, avg -0.01R, 69% won.
-- 18 Dec 07:00 DOGEUSD buy S1 @ 0.04588 SL 0.045327 → closed SL -1.05R. Stopped out after 396 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 450 closed, avg +0.04R, 68% won.
-- 18 Dec 07:00 XRPUSD buy S6 @ 0.7627 SL 0.753221 → closed SL -1.05R. Stopped out after 180 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 238 closed, avg +0.01R, 71% won.
-- 18 Dec 07:00 BNBUSD buy S6 @ 431.36 SL 427.27 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 238 closed, avg +0.01R, 71% won.
-- 18 Dec 07:00 SOLUSD buy S6 @ 55.74 SL 55.052 → closed SL -1.05R. Stopped out after 172 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 238 closed, avg +0.01R, 71% won.
-- 18 Dec 07:00 ETHUSD buy S6 @ 1429.0 SL 1410.49 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 244 closed, avg -0.01R, 69% won.
-- 18 Dec 07:00 US30 sell S6 @ 48903.69 SL 49006.19 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 98 closed, avg -0.09R, 56% won.
