@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 04:15 UTC
+Updated 2026-12-19 04:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -104,7 +104,7 @@ Updated 2026-12-19 04:15 UTC
 | XAUUSD S7 | 19 | 0.064 | 0.44 | 0.789 | PROMISING |
 | XRPUSD S1 | 34 | 0.221 | 1.72 | 0.794 | PROMISING |
 | XRPUSD S2 | 33 | -0.009 | -0.06 | 0.697 | PAPER |
-| XRPUSD S3 | 30 | -0.019 | -0.13 | 0.7 | PAPER |
+| XRPUSD S3 | 31 | -0.052 | -0.37 | 0.677 | PAPER |
 | XRPUSD S4 | 34 | -0.09 | -0.64 | 0.618 | PAPER |
 | XRPUSD S5 | 21 | 0.075 | 0.42 | 0.714 | PROMISING |
 | XRPUSD S6 | 25 | -0.081 | -0.46 | 0.6 | PAPER |
@@ -120,7 +120,7 @@ Updated 2026-12-19 04:15 UTC
 - 19 Dec 01:45 ETHUSD sell S3 @ 1566.45 SL 1592.51 → open
 - 19 Dec 01:45 XAGUSD buy S2 @ 43.06 SL 42.82 → open
 - 19 Dec 01:30 SUIUSD sell S3 @ 0.6042 SL 0.612829 → closed SL -1.04R. Stopped out after 46 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 253 closed, avg -0.02R, 68% won.
-- 19 Dec 01:30 XRPUSD sell S3 @ 0.7854 SL 0.795036 → open
+- 19 Dec 01:30 XRPUSD sell S3 @ 0.7854 SL 0.795036 → closed SL -1.05R. Stopped out after 167 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 254 closed, avg -0.02R, 68% won.
 - 19 Dec 01:30 XRPUSD buy S2 @ 0.7854 SL 0.775764 → open
 - 19 Dec 01:30 BNBUSD sell S3 @ 450.91 SL 455.71 → open
 - 19 Dec 01:30 BTCUSD sell S3 @ 46790.5 SL 47388.52 → open
