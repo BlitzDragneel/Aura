@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 14:15 UTC
+Updated 2026-12-19 14:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -74,7 +74,7 @@ Updated 2026-12-19 14:15 UTC
 | SOLUSD S5 | 21 | 0.085 | 0.54 | 0.762 | PROMISING |
 | SOLUSD S6 | 25 | -0.061 | -0.32 | 0.56 | PAPER |
 | SOLUSD S7 | 16 | 0.059 | 0.33 | 0.75 | PROMISING |
-| SUIUSD S1 | 33 | 0.141 | 1.03 | 0.758 | PROMISING |
+| SUIUSD S1 | 34 | 0.106 | 0.77 | 0.735 | PROMISING |
 | SUIUSD S2 | 34 | 0.014 | 0.09 | 0.647 | PROMISING |
 | SUIUSD S3 | 33 | -0.006 | -0.04 | 0.667 | PAPER |
 | SUIUSD S4 | 34 | -0.02 | -0.15 | 0.676 | PAPER |
@@ -115,7 +115,7 @@ Updated 2026-12-19 14:15 UTC
 - 19 Dec 13:15 DOGEUSD buy S1 @ 0.05008 SL 0.049499 → open
 - 19 Dec 11:30 ADAUSD buy S1 @ 0.1354 SL 0.133886 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 456 closed, avg +0.05R, 68% won.
 - 19 Dec 11:30 SOLUSD buy S1 @ 60.08 SL 59.316 → open
-- 19 Dec 10:45 SUIUSD buy S1 @ 0.617 SL 0.609193 → open
+- 19 Dec 10:45 SUIUSD buy S1 @ 0.617 SL 0.609193 → closed SL -1.05R. Stopped out after 215 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 457 closed, avg +0.05R, 68% won.
 - 19 Dec 10:00 BTCUSD buy S1 @ 47055.7 SL 46574.2 → open
 - 19 Dec 09:30 ETHUSD buy S1 @ 1567.29 SL 1544.04 → open
 - 19 Dec 08:45 XAGUSD sell S3 @ 43.07 SL 43.25 → open
