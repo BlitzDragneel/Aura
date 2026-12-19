@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 08:01 UTC
+Updated 2026-12-19 08:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Updated 2026-12-19 08:01 UTC
 | BNBUSD S7 | 17 | 0.021 | 0.1 | 0.706 | PROMISING |
 | BTCUSD S1 | 33 | -0.005 | -0.03 | 0.636 | PAPER |
 | BTCUSD S2 | 34 | 0.03 | 0.27 | 0.765 | PROMISING |
-| BTCUSD S3 | 30 | -0.107 | -0.71 | 0.6 | PAPER |
+| BTCUSD S3 | 31 | -0.136 | -0.91 | 0.581 | PAPER |
 | BTCUSD S4 | 34 | -0.018 | -0.14 | 0.676 | PAPER |
 | BTCUSD S5 | 19 | 0.189 | 1.12 | 0.789 | PROMISING |
 | BTCUSD S6 | 25 | 0.193 | 1.22 | 0.76 | PROMISING |
@@ -40,7 +40,7 @@ Updated 2026-12-19 08:01 UTC
 | DOGEUSD S6 | 25 | -0.026 | -0.18 | 0.72 | PAPER |
 | DOGEUSD S7 | 17 | -0.032 | -0.18 | 0.706 | PAPER |
 | ETHUSD S1 | 33 | -0.009 | -0.06 | 0.667 | PAPER |
-| ETHUSD S2 | 33 | 0.011 | 0.09 | 0.727 | PROMISING |
+| ETHUSD S2 | 34 | 0.042 | 0.33 | 0.735 | PROMISING |
 | ETHUSD S3 | 33 | -0.063 | -0.4 | 0.606 | PAPER |
 | ETHUSD S4 | 35 | -0.098 | -0.77 | 0.657 | PAPER |
 | ETHUSD S5 | 21 | 0.201 | 1.13 | 0.762 | PROMISING |
@@ -128,7 +128,7 @@ Updated 2026-12-19 08:01 UTC
 - 19 Dec 01:30 XRPUSD sell S3 @ 0.7854 SL 0.795036 → closed SL -1.05R. Stopped out after 167 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 254 closed, avg -0.02R, 68% won.
 - 19 Dec 01:30 XRPUSD buy S2 @ 0.7854 SL 0.775764 → closed TP3 +0.97R. TP3 after 381 min (best 1.6R, worst -0.1R). Lesson so far: breakout with the trend: 266 closed, avg +0.08R, 72% won.
 - 19 Dec 01:30 BNBUSD sell S3 @ 450.91 SL 455.71 → closed SL -1.06R. Stopped out after 368 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 256 closed, avg -0.03R, 68% won.
-- 19 Dec 01:30 BTCUSD sell S3 @ 46790.5 SL 47388.52 → open
+- 19 Dec 01:30 BTCUSD sell S3 @ 46790.5 SL 47388.52 → closed SL -1.02R. Stopped out after 399 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 257 closed, avg -0.03R, 67% won.
 - 19 Dec 01:30 BTCUSD buy S2 @ 46790.5 SL 46192.48 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 261 closed, avg +0.07R, 72% won.
 - 19 Dec 00:45 SUIUSD buy S2 @ 0.5985 SL 0.590379 → closed TP3 +1.12R. TP3 after 71 min (best 1.7R, worst -0.2R). Lesson so far: breakout with the trend: 260 closed, avg +0.07R, 72% won.
 - 19 Dec 00:45 LTCUSD buy S2 @ 42.66 SL 42.102 → open
@@ -142,7 +142,7 @@ Updated 2026-12-19 08:01 UTC
 - 19 Dec 00:45 BNBUSD buy S2 @ 448.51 SL 443.94 → closed TP3 +0.93R. TP3 after 391 min (best 1.5R, worst -0.4R). Lesson so far: breakout with the trend: 265 closed, avg +0.07R, 72% won.
 - 19 Dec 00:45 SOLUSD sell S3 @ 59.16 SL 59.954 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 249 closed, avg -0.02R, 68% won.
 - 19 Dec 00:45 SOLUSD buy S2 @ 59.16 SL 58.366 → closed TP3 +0.97R. TP3 after 300 min (best 1.5R, worst -0.5R). Lesson so far: breakout with the trend: 264 closed, avg +0.07R, 72% won.
-- 19 Dec 00:45 ETHUSD buy S2 @ 1543.0 SL 1518.88 → open
+- 19 Dec 00:45 ETHUSD buy S2 @ 1543.0 SL 1518.88 → closed TP3 +1.06R. TP3 after 444 min (best 1.8R, worst -0.2R). Lesson so far: breakout with the trend: 267 closed, avg +0.08R, 72% won.
 - 19 Dec 00:30 XAUUSD sell S1 @ 3659.7 SL 3670.86 → open
 - 19 Dec 00:15 LTCUSD buy S1 @ 41.93 SL 41.372 → closed TP3 +1.11R. TP3 after 228 min (best 1.8R, worst -0.1R). Lesson so far: trend pullback with the trend: 455 closed, avg +0.05R, 68% won.
 - 19 Dec 00:15 XRPUSD buy S4 @ 0.7732 SL 0.763879 → closed TP3 +0.94R. TP3 after 74 min (best 1.6R, worst -0.2R). Lesson so far: fib pullback with the trend: 257 closed, avg -0.06R, 62% won.
