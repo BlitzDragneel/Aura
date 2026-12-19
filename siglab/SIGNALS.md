@@ -1,10 +1,10 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 13:15 UTC
+Updated 2026-12-19 13:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
-| ADAUSD S1 | 33 | 0.056 | 0.38 | 0.697 | PROMISING |
+| ADAUSD S1 | 34 | 0.023 | 0.16 | 0.676 | PROMISING |
 | ADAUSD S2 | 33 | -0.096 | -0.7 | 0.636 | PAPER |
 | ADAUSD S3 | 29 | 0.24 | 1.69 | 0.793 | PROMISING |
 | ADAUSD S4 | 35 | -0.232 | -1.76 | 0.571 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-19 13:15 UTC
 ## Latest signals
 
 - 19 Dec 13:15 DOGEUSD buy S1 @ 0.05008 SL 0.049499 → open
-- 19 Dec 11:30 ADAUSD buy S1 @ 0.1354 SL 0.133886 → open
+- 19 Dec 11:30 ADAUSD buy S1 @ 0.1354 SL 0.133886 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 456 closed, avg +0.05R, 68% won.
 - 19 Dec 11:30 SOLUSD buy S1 @ 60.08 SL 59.316 → open
 - 19 Dec 10:45 SUIUSD buy S1 @ 0.617 SL 0.609193 → open
 - 19 Dec 10:00 BTCUSD buy S1 @ 47055.7 SL 46574.2 → open
