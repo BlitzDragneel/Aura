@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 01:45 UTC
+Updated 2026-12-19 02:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -75,7 +75,7 @@ Updated 2026-12-19 01:45 UTC
 | SOLUSD S6 | 25 | -0.061 | -0.32 | 0.56 | PAPER |
 | SOLUSD S7 | 16 | 0.059 | 0.33 | 0.75 | PROMISING |
 | SUIUSD S1 | 33 | 0.141 | 1.03 | 0.758 | PROMISING |
-| SUIUSD S2 | 33 | -0.02 | -0.14 | 0.636 | PAPER |
+| SUIUSD S2 | 34 | 0.014 | 0.09 | 0.647 | PROMISING |
 | SUIUSD S3 | 32 | 0.027 | 0.19 | 0.688 | PROMISING |
 | SUIUSD S4 | 34 | -0.02 | -0.15 | 0.676 | PAPER |
 | SUIUSD S5 | 21 | 0.098 | 0.56 | 0.714 | PROMISING |
@@ -120,7 +120,7 @@ Updated 2026-12-19 01:45 UTC
 - 19 Dec 01:30 BNBUSD sell S3 @ 450.91 SL 455.71 → open
 - 19 Dec 01:30 BTCUSD sell S3 @ 46790.5 SL 47388.52 → open
 - 19 Dec 01:30 BTCUSD buy S2 @ 46790.5 SL 46192.48 → open
-- 19 Dec 00:45 SUIUSD buy S2 @ 0.5985 SL 0.590379 → open
+- 19 Dec 00:45 SUIUSD buy S2 @ 0.5985 SL 0.590379 → closed TP3 +1.12R. TP3 after 71 min (best 1.7R, worst -0.2R). Lesson so far: breakout with the trend: 260 closed, avg +0.07R, 72% won.
 - 19 Dec 00:45 LTCUSD buy S2 @ 42.66 SL 42.102 → open
 - 19 Dec 00:45 LINKUSD sell S3 @ 7.967 SL 8.082 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 249 closed, avg -0.02R, 68% won.
 - 19 Dec 00:45 LINKUSD buy S2 @ 7.967 SL 7.852 → open
