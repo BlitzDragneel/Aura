@@ -1,4 +1,4 @@
-Updated 2026-12-18 23:58 UTC - paper only, no keys, no real orders
+Updated 2026-12-19 04:56 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-18 23:58 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-18T22:00:00+00:00",
+ "last_bar": "2026-12-19T03:00:00+00:00",
  "resting_orders": [],
  "open_positions": [
   {
@@ -249,10 +249,10 @@ Updated 2026-12-18 23:58 UTC - paper only, no keys, no real orders
   }
  ],
  "closed_trades": 822,
- "today_pnl_paper": -0.677513,
+ "today_pnl_paper": 0,
  "recent_log": [
   {
-   "t": "2026-12-18T23:58:02Z",
+   "t": "2026-12-19T04:56:35Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -262,7 +262,7 @@ Updated 2026-12-18 23:58 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-18T23:58:02Z",
+   "t": "2026-12-19T04:56:35Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -272,7 +272,7 @@ Updated 2026-12-18 23:58 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-18T23:58:05Z",
+   "t": "2026-12-19T04:56:37Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -282,17 +282,7 @@ Updated 2026-12-18 23:58 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-18T23:58:05Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "NOTUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-18T23:58:05Z",
+   "t": "2026-12-19T04:56:37Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -303,34 +293,14 @@ Updated 2026-12-18 23:58 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-18T23:58:05Z",
+   "t": "2026-12-19T04:56:37Z",
    "event": "ignored_busy",
    "rule": "panic_h1",
    "sym": "PROSUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2026-12-18T23:58:05Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "REUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-18T23:58:05Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "UPUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-18T23:58:05Z",
+   "t": "2026-12-19T04:56:37Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -340,11 +310,39 @@ Updated 2026-12-18 23:58 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-18T23:58:05Z",
+   "t": "2026-12-19T04:56:39Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
-   "sym": "UBUSDT",
+   "sym": "OUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-19T04:56:39Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "GALAUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)",
+    "GALAUSDT already has an open position or order (one per coin: Binance nets positions)"
+   ]
+  },
+  {
+   "t": "2026-12-19T04:56:39Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "PROSUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-19T04:56:39Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "PARTIUSDT",
    "reasons": [
     "3 positions/orders already open (max 3)"
    ]
