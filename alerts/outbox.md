@@ -4077,3 +4077,6 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 👀 Gold day: WATCH at 3,664.20. Big move likely, direction unknown. hourly volatility is unusually compressed (4th percentile): squeezes often end in a burst (untested here)
 
 👀 Silver day: WATCH at 42.99. Big move likely, direction unknown. hourly volatility is unusually compressed (4th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-19 17:01:04 UTC
+👀 Bitcoin day: WATCH at 47,168.50. Big move likely, direction unknown. hourly volatility is unusually compressed (4th percentile): squeezes often end in a burst (untested here)
