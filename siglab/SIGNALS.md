@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 10:31 UTC
+Updated 2026-12-19 10:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-19 10:31 UTC
 
 ## Latest signals
 
+- 19 Dec 10:45 SUIUSD buy S1 @ 0.617 SL 0.609193 → open
 - 19 Dec 10:00 BTCUSD buy S1 @ 47055.7 SL 46574.2 → open
 - 19 Dec 09:30 ETHUSD buy S1 @ 1567.29 SL 1544.04 → open
 - 19 Dec 08:45 XAGUSD sell S3 @ 43.07 SL 43.25 → open
@@ -171,4 +172,3 @@ Updated 2026-12-19 10:31 UTC
 - 18 Dec 14:45 SOLUSD buy S7 @ 55.93 SL 55.439 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 81 closed, avg -0.14R, 59% won.
 - 18 Dec 14:45 ETHUSD buy S7 @ 1468.33 SL 1453.3 → closed TP2+BE +0.57R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 141 closed, avg +0.24R, 78% won.
 - 18 Dec 14:45 BTCUSD buy S7 @ 45052.4 SL 44618.86 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 81 closed, avg -0.14R, 59% won.
-- 18 Dec 14:00 LINKUSD buy S5 @ 7.529 SL 7.4542 → closed TP3 +1.50R. TP3 after 46 min (best 2.8R, worst -0.4R). Lesson so far: session drive with the trend: 157 closed, avg +0.04R, 67% won.
