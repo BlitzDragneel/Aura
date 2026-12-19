@@ -4029,3 +4029,8 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Silver: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~43.06
 Market now: trend down, volatility low, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.24R). Logged and scored anyway.
+
+## 2026-12-19 03:01:19 UTC
+⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~43.01
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
