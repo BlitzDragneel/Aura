@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-19 18:01 UTC
+Updated 2026-12-19 18:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-19 18:01 UTC
 
 ## Latest signals
 
+- 19 Dec 18:15 XAUUSD sell S7 @ 3661.9 SL 3669.22 → open
 - 19 Dec 17:30 AVAXUSD buy S3 @ 6.067 SL 6.0341 → open
 - 19 Dec 17:30 DOGEUSD sell S7 @ 0.04949 SL 0.049939 → open
 - 19 Dec 17:30 XRPUSD sell S7 @ 0.7854 SL 0.790986 → open
@@ -171,4 +172,3 @@ Updated 2026-12-19 18:01 UTC
 - 18 Dec 15:00 NAS100 buy S7 @ 27456.75 SL 27363.63 → closed SL +0.80R. Stopped out after 0 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: big move with the trend: 146 closed, avg +0.24R, 79% won.
 - 18 Dec 15:00 NAS100 buy S2 @ 27456.75 SL 27363.63 → closed SL +0.80R. Stopped out after 0 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 257 closed, avg +0.05R, 71% won.
 - 18 Dec 14:45 SUIUSD buy S7 @ 0.5722 SL 0.566614 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 141 closed, avg +0.24R, 78% won.
-- 18 Dec 14:45 SUIUSD buy S2 @ 0.5722 SL 0.566614 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 256 closed, avg +0.05R, 71% won.

@@ -4083,3 +4083,8 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 ## 2026-12-19 17:31:24 UTC
 🔁 Learning: trend pullback with the trend is now MUTED (no trade plans) after 463 live signals (189 separate moments) averaging -0.08R.
+
+## 2026-12-19 18:16:04 UTC
+⚡ Gold: BIG MOVE under way right now (moved -2.60 in the last hour, twice its normal hourly range), price ~3661.9
+Market now: trend down, volatility low, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.
