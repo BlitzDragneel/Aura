@@ -4054,3 +4054,8 @@ Market now: trend up, volatility low, London session
 ⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~43.07
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-19 10:01:27 UTC
+⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~47055.7
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
