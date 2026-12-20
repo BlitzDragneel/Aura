@@ -630,3 +630,15 @@ val −0.13, final +0.10 t 0.4). Why: before costs every template is ≈ 0R on e
 silver −0.05 for the current ladder), and the same as random direction; costs are 0.12–0.22R per trade because the
 lab's stops are 0.3–0.7% of price. Stops and targets only reshuffle a zero; they cannot create an edge. Template kept.
 Indices (60 days, not judged): NAS100 2R trail +0.21R, US30 all negative — noise at this size.
+
+## Lead — E170 order book, liquidations, open interest, funding, taker flow -> direction (md5 507eae7d…): FAIL
+The bots' Recorder, 17 Nov - 20 Dec 2026 (33 days, a snapshot every 15 min), BTC / gold / silver; 7 rules with the
+direction fixed in the plan, 1h and 4h, non-overlapping samples; discovery 17 Nov-3 Dec, validation 4-11 Dec, final
+12-20 Dec. 46 cells: NONE passed (positive in all three periods with final t >= 2). Gross effects are a few bp against
+costs of 4-14 bp. Most consistent pattern (backwards to the plan): BTC book imbalance (more bids within 0.25-1%) was
+followed by a slightly LOWER next hour in all three periods (gross -0.5 to -8 bp; net t -1.5 to -5) - resting bids
+look like absorption/spoofing rather than demand, but the size is far below the cost of a trade. Liquidation fade
+(H2): BTC -1 to +16 bp gross, gold -1 to +4, silver negative - no bounce after liquidation bursts at 1h/4h. Funding and
+long/short crowding (H4/H6): inside noise. At E168 big-move moments (H7) only 13-14 BTC and 9 gold cases in discovery:
+book side did not pick the break (-17 / +1 bp). Caveat: 33 days, one regime (post-crash). The Recorder keeps running;
+re-run with the same plan at 3 months (file edges/lead/e170_book.py, same md5).
