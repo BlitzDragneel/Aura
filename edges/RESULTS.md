@@ -651,3 +651,11 @@ NQ->gold -1.4 / 48%. Nothing passes; BTC->NQ is the only rule positive gross in 
 but below a 2 bp round trip. Cross-market information is priced within the hour.
 (^TNX bars start at :20, so its last finished bar is used; the 20-day threshold needs 60 past values - both fixed after
 a first run returned no ^TNX trades; L1-L3 numbers moved by < 0.6 bp.)
+
+## Lead — E172 Bitcoin "CME gap fill" (md5 23c366c9…): FAIL — the belief is backwards
+236 weekends 2022-06 -> 2026-12 (OKX perp 15m), 108 gaps >= 1% between the CME Friday close and Sunday reopen.
+Gap touched within 24h vs a random level at the same distance: discovery 33% vs 49%, validation 42% vs 46%, final 38%
+vs 47%; within 7 days 67-79% vs 69-80%. Gaps get "filled" no more (within a day, LESS) than any level that close.
+Fading the gap after costs: G1 target = fill, 1:1 stop: -94 / -75 / -42 bp (t -2.8 / -1.0 / -1.0); G2 hold 24h:
+-160 / -90 / +5; G3 half-gap target: -78 / -101 / -51. If anything the weekend move continues (fading lost in 8 of 9
+cells), but following the gap was not in the plan; it would need its own plan and fresh data (about 25 gaps a year).
