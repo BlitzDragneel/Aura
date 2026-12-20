@@ -642,3 +642,12 @@ look like absorption/spoofing rather than demand, but the size is far below the 
 long/short crowding (H4/H6): inside noise. At E168 big-move moments (H7) only 13-14 BTC and 9 gold cases in discovery:
 book side did not pick the break (-17 / +1 bp). Caveat: 33 days, one regime (post-crash). The Recorder keeps running;
 re-run with the same plan at 3 months (file edges/lead/e170_book.py, same md5).
+
+## Lead — E171 intraday lead-lag: other markets' last hour -> our next hour (md5 f0f426be…): FAIL
+Yahoo 1h Aug 2024 - Dec 2026 + BTC from the 15m memory; leader's last hour beyond its 70th percentile (past 20 days).
+Final (May - Dec 2026) gross bp per trade / hit rate: NQ->BTC -3.2 / 46%, ES->BTC -2.7 / 47%, DXY->gold (opposite)
+-0.1 / 49%, US10Y->gold -0.0 / 48%, BTC->NQ +0.8 / 50%, gold->silver -2.1 / 49%, DXY->silver +0.2 / 49%,
+NQ->gold -1.4 / 48%. Nothing passes; BTC->NQ is the only rule positive gross in all three periods (+0.5 / +1.6 / +0.8 bp)
+but below a 2 bp round trip. Cross-market information is priced within the hour.
+(^TNX bars start at :20, so its last finished bar is used; the 20-day threshold needs 60 past values - both fixed after
+a first run returned no ^TNX trades; L1-L3 numbers moved by < 0.6 bp.)
