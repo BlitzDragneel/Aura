@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-20 02:45 UTC
+Updated 2026-12-20 03:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -91,7 +91,7 @@ Updated 2026-12-20 02:45 UTC
 | XAGUSD S1 | 33 | -0.065 | -0.47 | 0.576 | PAPER |
 | XAGUSD S2 | 34 | -0.223 | -1.83 | 0.529 | PAPER |
 | XAGUSD S3 | 33 | 0.031 | 0.26 | 0.697 | PROMISING |
-| XAGUSD S4 | 34 | -0.263 | -2.47 | 0.529 | PAPER |
+| XAGUSD S4 | 35 | -0.268 | -2.59 | 0.514 | PAPER |
 | XAGUSD S5 | 21 | 0.003 | 0.02 | 0.714 | PROMISING |
 | XAGUSD S6 | 25 | -0.297 | -2.44 | 0.64 | PAPER |
 | XAGUSD S7 | 18 | -0.193 | -1.12 | 0.556 | PAPER |
@@ -112,6 +112,7 @@ Updated 2026-12-20 02:45 UTC
 
 ## Latest signals
 
+- 20 Dec 03:00 XAUUSD buy S3 @ 3662.2 SL 3654.88 → open
 - 20 Dec 02:45 XAGUSD sell S2 @ 42.94 SL 43.12 → open
 - 20 Dec 02:30 LINKUSD buy S3 @ 7.833 SL 7.7791 → open
 - 20 Dec 02:30 DOGEUSD buy S3 @ 0.04944 SL 0.049012 → open
@@ -170,5 +171,4 @@ Updated 2026-12-20 02:45 UTC
 - 19 Dec 04:00 LINKUSD buy S4 @ 7.993 SL 7.8645 → closed SL -1.04R. Stopped out after 805 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 262 closed, avg -0.04R, 63% won.
 - 19 Dec 03:30 BNBUSD buy S4 @ 450.45 SL 445.13 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 262 closed, avg -0.04R, 63% won.
 - 19 Dec 03:15 AVAXUSD buy S4 @ 6.124 SL 6.0521 → closed TP2+BE +0.60R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 261 closed, avg -0.04R, 62% won.
-- 19 Dec 03:00 XAGUSD buy S4 @ 43.01 SL 42.784 → open
-- 19 Dec 02:30 XAUUSD sell S3 @ 3665.6 SL 3675.99 → closed timeout +0.24R. Closed at the 24-hour limit (timeout); the move stalled (best 0.4R, worst -0.0R). Lesson so far: stretch fade with the trend: 177 closed, avg +0.04R, 67% won.
+- 19 Dec 03:00 XAGUSD buy S4 @ 43.01 SL 42.784 → closed timeout -0.44R. Closed at the 24-hour limit (timeout); the move stalled (best 0.4R, worst -0.4R). Lesson so far: fib pullback with the trend: 266 closed, avg -0.05R, 62% won.
