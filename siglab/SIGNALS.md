@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-20 16:03 UTC
+Updated 2026-12-20 16:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -45,7 +45,7 @@ Updated 2026-12-20 16:03 UTC
 | ETHUSD S4 | 36 | -0.126 | -0.99 | 0.639 | PAPER |
 | ETHUSD S5 | 21 | 0.201 | 1.13 | 0.762 | PROMISING |
 | ETHUSD S6 | 25 | 0.018 | 0.1 | 0.64 | PROMISING |
-| ETHUSD S7 | 19 | 0.463 | 2.98 | 0.895 | PROMISING |
+| ETHUSD S7 | 20 | 0.462 | 3.13 | 0.9 | PROMISING |
 | LINKUSD S1 | 34 | -0.217 | -1.47 | 0.529 | PAPER |
 | LINKUSD S2 | 35 | 0.162 | 1.23 | 0.771 | PROMISING |
 | LINKUSD S3 | 30 | -0.193 | -1.2 | 0.533 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-20 16:03 UTC
 ## Latest signals
 
 - 20 Dec 14:30 LTCUSD buy S4 @ 43.42 SL 43.024 → open
-- 20 Dec 14:30 ETHUSD sell S7 @ 1537.51 SL 1549.69 → open
+- 20 Dec 14:30 ETHUSD sell S7 @ 1537.51 SL 1549.69 → closed TP2+BE +0.45R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 88 closed, avg -0.15R, 60% won.
 - 20 Dec 13:45 LTCUSD buy S7 @ 43.58 SL 43.241 → closed TP2+BE +0.58R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 152 closed, avg +0.26R, 80% won.
 - 20 Dec 13:45 XAGUSD buy S7 @ 43.01 SL 42.83 → open
 - 20 Dec 13:30 AVAXUSD buy S7 @ 6.103 SL 6.0694 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 87 closed, avg -0.15R, 60% won.
