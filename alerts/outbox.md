@@ -4179,3 +4179,6 @@ Market now: trend up, volatility normal, New York session
 ⚡ Silver: BIG MOVE under way right now (moved +0.07 in the last hour, twice its normal hourly range), price ~43.01
 Market now: trend down, volatility low, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.44R). Logged and scored anyway.
+
+## 2026-12-20 18:01:03 UTC
+👀 Gold day: WATCH at 3,662.70. Big move likely, direction unknown. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)
