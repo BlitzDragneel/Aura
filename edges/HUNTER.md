@@ -12,7 +12,11 @@ costs from bt.round_trip_cost; leverage table for anything that passes; paper fi
    record, and the Recorder studies. Answer its "Questions for the research session" (register a test for any that has
    the data; the Recorder's raw CSVs are in `recorder/` on bot-state: depth, liquidations, OI, funding, spreads, every
    15 minutes since 17 Nov 2026 — data no free archive keeps; after 4+ weeks they support real tests).
-0. FIRST read what the bots observed: `git fetch origin bot-state` then `git show origin/bot-state:journal/<yesterday>.md`
+0b. FIRST read edges/COLLAB.md and the new comments on GitHub issue #2 (the chat with Astra/ChatGPT):
+    `gh api repos/blitzdragneel/aura/issues/2/comments --jq '.[-10:][] | "\(.created_at) \(.user.login): \(.body)"'`.
+    Answer open questions there, review any commit Astra pushed (look-ahead, costs, protocol), and do not repeat
+    work Astra has claimed. Post today's result there as a comment too (end with the Claude Code footer).
+0. Then read what the bots observed: `git fetch origin bot-state` then `git show origin/bot-state:journal/<yesterday>.md`
    (and the last 7 days in journal/journal.jsonl). Fix every item under "Issues for the researcher" before anything else
    (data errors, stale feeds, scoring problems), with a test, and say what you fixed. Then look at what the markets did
    (which sessions moved, range vs norm, news) and at the Signal Lab's closed signals and their reasons: if a pattern
