@@ -8926,8 +8926,13 @@ try{
    WHAT'S NEW \u2014 shown once after an update, never on a first open.
    Add a new entry at the TOP when you publish; keep each line plain.
    --------------------------------------------------------------- */
-const APP_VERSION="2026.11.14";
+const APP_VERSION="2026.12.20";
 const CHANGELOG=[
+  {v:"2026.12.20", items:[
+    "New: Today\u2019s verse \u2014 the date, the time, a verse for the day and how far through the year you are, with a full-screen mode that keeps the screen awake.",
+    "New: verse wallpapers. Turn today\u2019s verse, or any verse you hold in the reader, into a picture sized to your phone and set it as your home or lock screen.",
+    "The greeting on Home now shows how far through the year you are."
+  ]},
   {v:"2026.11.14", items:[
     "Easier to get around: the top of every screen says where you are, one search box finds verses, screens and answers, typing a book name jumps to it, and Home has a search bar and your recently read chapters.",
     "Press and hold any verse for bookmark, highlight, note, share and memorise. First time in the reader, a short card shows the rest.",
@@ -9719,6 +9724,41 @@ body:has(#helpLog) #totop{ display:none !important; }
 body[data-base="dark"] #chapterText .vn, body[data-base="dark"] .xrefdot{ color:var(--tx-2) !important; opacity:1 !important; }
 :is(p,.lead,.home-foot,.tiny) > a:not(.btn):not(.chip){ text-decoration:underline; text-underline-offset:2px; }
 button.set-chev{ border:0; background:none; font:inherit; color:var(--tx-3); min-width:36px; min-height:36px; margin-left:auto; cursor:pointer; border-radius:8px; }
+
+
+/* ---- today 2026.12.20: verse screen + wallpapers ---- */
+.td{ position:relative; overflow:hidden; border-radius:22px; margin:0 0 16px; min-height:min(78vh,640px); color:#f6efdc;
+  display:flex; flex-direction:column; padding:26px 22px 22px; isolation:isolate;
+  background:radial-gradient(120% 70% at 50% 108%, color-mix(in srgb,var(--gilt) 55%,#3a2a10) 0%, transparent 55%),
+             linear-gradient(180deg,#0b1030 0%,#172251 46%,#3b2f4f 74%,#6b4a3a 100%); }
+.td-stars{ position:absolute; inset:0; z-index:-1; opacity:.8;
+  background-image:radial-gradient(1.2px 1.2px at 12% 18%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 78% 12%,#fff 50%,transparent 51%),
+   radial-gradient(1.4px 1.4px at 64% 28%,#fff 50%,transparent 51%),radial-gradient(1px 1px at 30% 34%,#fff 50%,transparent 51%),
+   radial-gradient(1px 1px at 88% 40%,#fff 50%,transparent 51%),radial-gradient(1.2px 1.2px at 44% 8%,#fff 50%,transparent 51%); }
+.td-hills{ position:absolute; left:0; right:0; bottom:0; height:38%; z-index:-1; }
+.td-date{ text-align:center; font-size:clamp(17px,4.6vw,22px); letter-spacing:.01em; opacity:.92; }
+.td-time{ text-align:center; white-space:nowrap; font-family:var(--sans); font-weight:300; font-size:clamp(52px,16vw,110px); line-height:1; letter-spacing:-.02em; margin:6px 0 0; font-variant-numeric:tabular-nums; }
+.td-time .neon-secs{ display:none; }
+.td-mid{ display:flex; justify-content:space-between; gap:16px; align-items:flex-start; margin-top:28px; }
+.td-verse{ flex:1.25; text-decoration:none; color:inherit; }
+.td-verse b{ display:block; font-size:16px; margin-bottom:4px; }
+.td-verse span{ display:block; font-family:var(--serif); font-size:clamp(16px,4.3vw,19px); line-height:1.45; opacity:.95; }
+.td-year{ flex:1; font-size:13px; opacity:.9; }
+.td-year i{ display:block; height:7px; border-radius:4px; background:rgba(255,255,255,.22); margin-top:7px; overflow:hidden; }
+.td-year i em{ display:block; height:100%; border-radius:4px; background:#f2ead4; }
+.td-acts{ margin-top:auto; display:flex; flex-wrap:wrap; gap:8px; justify-content:center; padding-top:26px; }
+.td-acts .btn{ background:rgba(255,255,255,.14); color:#fff; border-color:rgba(255,255,255,.28); -webkit-backdrop-filter:blur(6px); backdrop-filter:blur(6px); min-height:42px; }
+html body #view .td .td-acts button.btn.pri{ -webkit-text-fill-color:#1b1530 !important; background:#f2ead4 !important; color:#1b1530 !important; border-color:#f2ead4 !important; text-shadow:none !important; box-shadow:0 6px 20px -8px rgba(0,0,0,.5) !important; font-weight:600; }
+.td:fullscreen{ border-radius:0; min-height:100vh; padding:max(40px,env(safe-area-inset-top)) 28px 32px; }
+.td:fullscreen .td-acts{ display:none; }
+.td-exit{ display:none; }
+.td:fullscreen .td-exit{ display:block; position:absolute; left:0; right:0; bottom:18px; text-align:center; font-size:12px; opacity:.55; }
+.wp-prev{ display:block; width:min(62vw,260px); margin:6px auto 14px; border-radius:22px; box-shadow:0 14px 40px -12px rgba(0,0,0,.6); }
+.wp-steps{ font-size:14px; line-height:1.6; padding-left:20px; margin:8px 0 12px; color:var(--tx-2); }
+.neon-year{ display:flex; align-items:center; gap:10px; margin-top:12px; font-size:11.5px; letter-spacing:.04em; opacity:.85; }
+.neon-year i{ flex:1; height:5px; border-radius:3px; background:rgba(255,255,255,.18); overflow:hidden; }
+.neon-year i em{ display:block; height:100%; background:currentColor; border-radius:3px; }
+.home-today{ display:flex; gap:8px; margin:-6px 0 16px; flex-wrap:wrap; }
 
 /* ---- nav 2026.11.15 ---- */
 #ttl{ overflow:hidden; text-overflow:ellipsis; max-width:52vw; }
@@ -10685,6 +10725,179 @@ HELP_KB.push(
   a:"Turn on <b>Match my device</b> in <b>Settings \u2192 Theme</b>, or choose <b>Auto</b> in setup. The app then goes dark when your phone does and keeps your colour. Tapping the moon switches back to manual.",v:"settings",b:"Open Settings"},
  {id:"recent",t:"Finding what you read recently",k:"recent recently history last read previous chapters where was i back",
   a:"<b>Recently read</b> on Home lists your last chapters, and the search box at the top shows them before you type. <b>Continue reading</b> takes you back to the exact verse.",v:"home",b:"Go to Home"}
+);
+HELP_IDX=null;
+
+
+/* ============================================================
+   TODAY 2026.12.20 — the day's verse, like a lock screen, and
+   verse wallpapers for the phone's own home and lock screens.
+   A web app cannot place a live widget on the phone's home screen,
+   so the verse travels as a picture the reader sets as wallpaper.
+   ============================================================ */
+function yearProgress(d){
+  d=d||new Date(); const a=new Date(d.getFullYear(),0,1), b=new Date(d.getFullYear()+1,0,1);
+  return Math.max(0,Math.min(100,Math.floor((d-a)/(b-a)*100)));
+}
+let TODAY_SHIFT=0;
+function todayVerse(){
+  if(!state.ready) return null;
+  if(!TODAY_SHIFT){ const v=verseOfDay(); if(v) return v; }
+  const n=VOTD_REFS.length, now=new Date(), day=Math.floor((now-new Date(now.getFullYear(),0,0))/86400000);
+  for(let i=0;i<n;i++){ const [id,ch,v]=VOTD_REFS[(day+TODAY_SHIFT+i)%n]; const c=state.corpus[id]&&state.corpus[id].c[ch-1]; if(c&&c[v-1]) return {id,ch,v,text:c[v-1]}; }
+  return null;
+}
+function verseShown(id,ch,v){
+  let t=""; try{ t=(typeof shownVerse==="function"?shownVerse(id,ch,v):getVerse(id,ch,v))||""; }catch(e){}
+  return String(t).replace(/\u2063/g,"").replace(/<[^>]*>/g,"").trim();
+}
+function hillsSVG(){
+  return `<svg class="td-hills" viewBox="0 0 400 160" preserveAspectRatio="none" aria-hidden="true">
+    <path d="M0 92 C60 60 110 70 160 88 C210 104 250 62 310 70 C350 76 380 92 400 86 L400 160 L0 160Z" fill="#2a2140" opacity=".85"/>
+    <path d="M0 118 C70 96 120 112 190 122 C250 130 300 104 400 112 L400 160 L0 160Z" fill="#160f26"/></svg>`;
+}
+VIEWS.today=()=>{
+  if(!state.ready) return notReady();
+  const d=new Date(), c=clockParts(d), w=todayVerse(); const yp=yearProgress(d);
+  const ref=w?(bookName(w.id)+" "+w.ch+":"+w.v):"";
+  const txt=w?verseShown(w.id,w.ch,w.v):"";
+  const date=d.toLocaleDateString(undefined,{weekday:"long",month:"long",day:"numeric"});
+  return `<div class="td" id="tdCard">
+    <div class="td-stars" aria-hidden="true"></div>${hillsSVG()}
+    <div class="td-date">${esc(date)}</div>
+    <div class="td-time" aria-live="off"><span id="clockTime">${esc(c.time)}</span><span class="neon-secs" id="clockSecs">${c.secs}</span></div>
+    <div class="td-mid">
+      ${w?`<a class="td-verse" href="#/read?id=${encodeURIComponent(w.id)}&ch=${+w.ch}&v=${+w.v}"><b>${esc(ref)}</b><span>${esc(txt)}</span></a>`:""}
+      <div class="td-year">${yp}% through this year<i><em style="width:${yp}%"></em></i></div>
+    </div>
+    <div class="td-acts">
+      <button class="btn pri" onclick="wallpaperOpen(${w?jsq(w.id):"''"},${w?+w.ch:0},${w?+w.v:0})">Make it my wallpaper</button>
+      <button class="btn" onclick="todayFull()">Full screen</button>
+      <button class="btn" onclick="TODAY_SHIFT=(TODAY_SHIFT+1)%VOTD_REFS.length;render()">Another verse</button>
+      ${w?`<button class="btn" onclick="shareText(${jsq(ref)},${jsq(txt+"\n\u2014 "+ref)})">Share</button>`:""}
+    </div>
+    <div class="td-exit">Tap to close</div>
+  </div>
+  <p class="tiny muted" style="text-align:center;margin:0 0 18px">A new verse every day. Full screen keeps the screen awake \u2014 handy by the bed or on a desk.</p>`;
+};
+VIEWS.today_after=()=>{ try{ startClock(); }catch(e){} };
+let TODAY_LOCK=null;
+async function todayFull(){
+  const el=document.getElementById("tdCard"); if(!el) return;
+  try{ if(el.requestFullscreen) await el.requestFullscreen(); else if(el.webkitRequestFullscreen) el.webkitRequestFullscreen(); else { toast("Full screen is not available in this browser."); return; } }catch(e){ toast("Full screen is not available here."); return; }
+  try{ if(navigator.wakeLock) TODAY_LOCK=await navigator.wakeLock.request("screen"); }catch(e){}
+  const close=()=>{ try{ if(document.fullscreenElement) document.exitFullscreen(); }catch(e){} };
+  el.addEventListener("click",close,{once:true});
+}
+document.addEventListener("fullscreenchange",()=>{ if(!document.fullscreenElement && TODAY_LOCK){ try{ TODAY_LOCK.release(); }catch(e){} TODAY_LOCK=null; } });
+
+/* ---- wallpaper: a picture of the verse sized to this phone ---- */
+function wpWrap(ctx,text,maxW){
+  const words=String(text).split(/\s+/), lines=[]; let line="";
+  for(const w of words){ const t=line?line+" "+w:w; if(ctx.measureText(t).width>maxW && line){ lines.push(line); line=w; } else line=t; }
+  if(line) lines.push(line); return lines;
+}
+function wpDraw(id,ch,v,opts){
+  opts=opts||{};
+  const dpr=Math.min(3,window.devicePixelRatio||2);
+  let W=Math.round((screen.width||390)*dpr), H=Math.round((screen.height||844)*dpr);
+  if(W>H) [W,H]=[H,W];
+  if(W<900){ const k=900/W; W=900; H=Math.round(H*k); }
+  if(W>1600){ const k=1600/W; W=1600; H=Math.round(H*k); }
+  const cv=document.createElement("canvas"); cv.width=W; cv.height=H; const ctx=cv.getContext("2d");
+  const u=W/100;
+  /* sky */
+  let g=ctx.createLinearGradient(0,0,0,H); g.addColorStop(0,"#0b1030"); g.addColorStop(.46,"#172251"); g.addColorStop(.74,"#3b2f4f"); g.addColorStop(1,"#6b4a3a");
+  ctx.fillStyle=g; ctx.fillRect(0,0,W,H);
+  const glow=ctx.createRadialGradient(W/2,H*1.02,0,W/2,H*1.02,H*.6); glow.addColorStop(0,"rgba(233,190,98,.55)"); glow.addColorStop(1,"rgba(233,190,98,0)");
+  ctx.fillStyle=glow; ctx.fillRect(0,0,W,H);
+  /* stars, the same every time for the same verse */
+  let seed=0; for(const c of (id+ch+v)) seed=(seed*31+c.charCodeAt(0))>>>0; const rnd=()=>((seed=(seed*1664525+1013904223)>>>0)/4294967296);
+  for(let i=0;i<120;i++){ const x=rnd()*W, y=rnd()*H*.55, r=(rnd()*1.3+.3)*dpr; ctx.globalAlpha=.25+rnd()*.7; ctx.fillStyle="#fff"; ctx.beginPath(); ctx.arc(x,y,r,0,7); ctx.fill(); }
+  ctx.globalAlpha=1;
+  /* hills */
+  const hill=(pts,fill)=>{ ctx.fillStyle=fill; ctx.beginPath(); ctx.moveTo(0,H); pts.forEach(([x,y],i)=>{ if(!i) ctx.lineTo(x*W,y*H); else { const [px,py]=pts[i-1]; ctx.bezierCurveTo((px+(x-px)/2)*W,py*H,(px+(x-px)/2)*W,y*H,x*W,y*H); } }); ctx.lineTo(W,H); ctx.closePath(); ctx.fill(); };
+  hill([[0,.86],[.25,.8],[.5,.85],[.78,.79],[1,.84]],"rgba(42,33,64,.9)");
+  hill([[0,.93],[.3,.9],[.55,.935],[.8,.91],[1,.925]],"#160f26");
+  /* the verse: placed below where the phone draws its own clock */
+  const text=verseShown(id,ch,v), ref=bookName(id)+" "+ch+":"+v;
+  const serif=(getComputedStyle(document.body).getPropertyValue("--serif")||"Georgia, serif").trim()||"Georgia, serif";
+  const sans=(getComputedStyle(document.body).getPropertyValue("--sans")||"system-ui, sans-serif").trim()||"system-ui, sans-serif";
+  const maxW=W-16*u, top=H*.40, bottom=H*.74;
+  let fs=6.6*u, lines=[];
+  for(;fs>3.4*u;fs-=.2*u){ ctx.font=`${fs}px ${serif}`; lines=wpWrap(ctx,"\u201c"+text+"\u201d",maxW); if(lines.length*fs*1.42<=bottom-top-fs*2.4) break; }
+  ctx.textAlign="center"; ctx.textBaseline="alphabetic"; ctx.shadowColor="rgba(0,0,0,.45)"; ctx.shadowBlur=2*u;
+  const blockH=lines.length*fs*1.42+fs*2.2; let y=top+((bottom-top)-blockH)/2+fs;
+  ctx.fillStyle="#f6efdc"; ctx.font=`${fs}px ${serif}`;
+  for(const l of lines){ ctx.fillText(l,W/2,y); y+=fs*1.42; }
+  ctx.font=`600 ${Math.max(3.2*u,fs*.62)}px ${sans}`; ctx.fillStyle="#e9c873"; ctx.fillText(ref.toUpperCase(),W/2,y+fs*.55);
+  ctx.shadowBlur=0;
+  if(opts.year!==false){
+    const yp=yearProgress(), bw=W*.42, bx=(W-bw)/2, by=H*.8;
+    ctx.font=`${3*u}px ${sans}`; ctx.fillStyle="rgba(246,239,220,.85)"; ctx.fillText(`${yp}% through ${new Date().getFullYear()}`,W/2,by-1.6*u);
+    ctx.fillStyle="rgba(255,255,255,.22)"; const rr=(x,y,w,h)=>{ ctx.beginPath(); if(ctx.roundRect) ctx.roundRect(x,y,w,h,h/2); else ctx.rect(x,y,w,h); ctx.fill(); };
+    rr(bx,by,bw,1.4*u); ctx.fillStyle="#f2ead4"; rr(bx,by,Math.max(1.4*u,bw*yp/100),1.4*u);
+  }
+  ctx.font=`${2.4*u}px ${sans}`; ctx.fillStyle="rgba(246,239,220,.45)"; ctx.fillText("The Scroll",W/2,H*.965);
+  return cv;
+}
+let WP={id:null,ch:0,v:0,url:null,blob:null};
+function wallpaperOpen(id,ch,v){
+  if(!id){ const w=todayVerse(); if(!w) return; id=w.id; ch=w.ch; v=w.v; }
+  if(!state.corpus||!state.corpus[id]) return;
+  WP={id,ch:+ch,v:+v,url:null,blob:null};
+  const cv=wpDraw(WP.id,WP.ch,WP.v);
+  const iOS=isIOSDevice();
+  const steps=iOS?`<ol class="wp-steps"><li>Tap <b>Save picture</b>, then <b>Save Image</b>.</li><li>Open <b>Settings \u2192 Wallpaper \u2192 Add New Wallpaper \u2192 Photos</b> and pick it.</li><li>Choose <b>Set as Wallpaper Pair</b> to see it on both screens.</li></ol>`
+    :`<ol class="wp-steps"><li>Tap <b>Save picture</b>. It goes to your Downloads or Photos.</li><li>Open it in <b>Gallery / Photos</b>, tap <b>\u22ee \u2192 Set as wallpaper</b>.</li><li>Choose <b>Home screen</b>, <b>Lock screen</b> or both.</li></ol>`;
+  cv.toBlob(b=>{
+    WP.blob=b; WP.url=URL.createObjectURL(b);
+    openSheet("Verse wallpaper",`<img class="wp-prev" src="${WP.url}" alt="Wallpaper with ${esc(bookName(id)+" "+ch+":"+v)}">
+      <div class="row" style="justify-content:center"><button class="btn pri" onclick="wallpaperSave()">Save picture</button>
+      <button class="btn" onclick="wallpaperOpen(null)">Today\u2019s verse</button></div>
+      <p class="tiny" style="margin:14px 0 0"><b>Put it on your phone\u2019s screen:</b></p>${steps}
+      <p class="tiny muted" style="margin:0">Any verse can become a wallpaper: press and hold it in the reader and choose <b>Wallpaper</b>. Come back tomorrow for a new one \u2014 the year bar moves too.</p>`);
+  },"image/png");
+}
+async function wallpaperSave(){
+  if(!WP.blob) return;
+  const name="the-scroll-"+WP.id+"-"+WP.ch+"-"+WP.v+".png";
+  try{
+    const f=new File([WP.blob],name,{type:"image/png"});
+    if(navigator.canShare&&navigator.canShare({files:[f]})&&/Android|iPhone|iPad|iPod/i.test(navigator.userAgent)){ await navigator.share({files:[f],title:"Verse wallpaper"}); return; }
+  }catch(e){ if(e&&e.name==="AbortError") return; }
+  const a=document.createElement("a"); a.href=WP.url; a.download=name; document.body.appendChild(a); a.click(); a.remove();
+  toast("Picture saved. Set it as your wallpaper from Photos or Gallery.");
+}
+/* a "Wallpaper" button on every verse's panel */
+(function(){
+  const _ov=openVerse;
+  window.openVerse=openVerse=function(id,ch,v){
+    const r=_ov.apply(this,arguments);
+    try{ const row=document.querySelector("#sheet .row"); if(row&&!row.querySelector(".wp-btn")) row.insertAdjacentHTML("beforeend",`<button class="btn wp-btn" onclick="closeSheet();setTimeout(()=>wallpaperOpen(${jsq(id)},${+ch},${+v}),80)">\u25A3 Wallpaper</button>`); }catch(e){}
+    return r;
+  };
+})();
+/* Home: the year's progress in the greeting card, and the way in */
+(function(){
+  const _hb=homeBannerHTML;
+  window.homeBannerHTML=homeBannerHTML=function(){
+    const h=_hb.apply(this,arguments); const yp=yearProgress();
+    const bar=`<div class="neon-year" aria-label="${yp}% through this year"><span>${yp}% through ${new Date().getFullYear()}</span><i><em style="width:${yp}%"></em></i></div>`;
+    const i=h.lastIndexOf("</div>"); return h.slice(0,i)+bar+h.slice(i);
+  };
+  const _h=VIEWS.home;
+  VIEWS.home=function(){ const html=_h.apply(this,arguments); const k='<button class="home-search"'; const i=html.indexOf(k);
+    const add=`<div class="home-today"><a class="btn" href="#/today">\u2600 Today\u2019s verse</a><button class="btn" onclick="wallpaperOpen(null)">\u25A3 Verse wallpaper</button></div>`;
+    return i<0?html:html.slice(0,i)+add+html.slice(i); };
+})();
+try{ SCREEN_NAMES.today="Today\u2019s verse"; TAB_OF.today="home"; }catch(e){}
+try{ const sec=DRAWER_SECTIONS.find(x=>x[0]==="practice"); if(sec&&!sec[2].some(x=>x[0]==="today")) sec[2].unshift(["today","Today\u2019s verse \u00b7 wallpaper","plans"]); }catch(e){}
+HELP_KB.push(
+ {id:"wallpaper",t:"Scripture on your phone\u2019s home or lock screen",k:"wallpaper lock screen home screen widget background verse daily phone picture image set display",
+  a:"Tap <b>Verse wallpaper</b> on Home (or press and hold any verse and choose <b>Wallpaper</b>). The app makes a picture of the verse sized to your phone, with how far through the year you are. Save it, then set it as your wallpaper from Photos or Gallery. A live widget on the home screen needs a store app, which The Scroll is not yet.",v:"today",b:"Open Today\u2019s verse"},
+ {id:"today",t:"Today\u2019s verse, full screen",k:"today daily verse clock bedside standby full screen screen awake night display",
+  a:"<b>Today\u2019s verse</b> shows the date, the time, a verse for the day and how far through the year you are. <b>Full screen</b> keeps the screen awake for a bedside or desk display; tap to close it.",v:"today",b:"Open Today\u2019s verse"}
 );
 HELP_IDX=null;
 
