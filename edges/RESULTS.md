@@ -619,3 +619,14 @@ NAS100/US30: 60 days only, not eligible. Caveat: windows overlap (one move = sev
 capped at one per market per 4h. Out-of-sample check 6-20 Dec (model fit before 6 Dec): BTC 0/2, gold 1/4 reached the
 top-20% bar (base rate only 10% then - the bar was inflated by the 3-6 Dec crash), but alerted windows did move more
 than normal (BTC 1,340 vs 973 pips; gold 410 vs 250). Live from 20 Dec: edges/memory/bigmove.py, scored and posted.
+
+## Lead — E169 trade-template redesign on the Signal Lab's own setups (md5 1562a82f…): FAIL — the template is not the problem
+9 templates (current ladder; 1R/2R; 1R/3R; 1.5R/1.5R; 2R chandelier trail; break-even then trail; 2R stop + 4h exit;
+3R stop + 24h exit; half at 1R + trail) on every lab signal replayed from the bots' 15m memory (BTC 2022-26 9,638
+signals, gold 2,200, silver 2,031), each also run on RANDOM direction at the same moments. Pooled FINAL avg R after
+costs: current ladder −0.22 (random −0.24); best, 2R chandelier trail −0.11 (random −0.21) and 3R/24h −0.13 (−0.19).
+Best per setup chosen on discovery was the 3R/24h template for all seven; none passed (S7 big move: disc +0.34 t 1.8,
+val −0.13, final +0.10 t 0.4). Why: before costs every template is ≈ 0R on every market (BTC −0.03, gold ≈ 0,
+silver −0.05 for the current ladder), and the same as random direction; costs are 0.12–0.22R per trade because the
+lab's stops are 0.3–0.7% of price. Stops and targets only reshuffle a zero; they cannot create an edge. Template kept.
+Indices (60 days, not judged): NAS100 2R trail +0.21R, US30 all negative — noise at this size.
