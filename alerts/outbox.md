@@ -4151,3 +4151,8 @@ Market now: trend down, volatility low, Asia session
 ⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~46333.1
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.23R). Logged and scored anyway.
+
+## 2026-12-20 06:16:22 UTC
+⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~46633.7
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.
