@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-20 14:01 UTC
+Updated 2026-12-20 14:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-20 14:01 UTC
 
 ## Latest signals
 
+- 20 Dec 14:30 LTCUSD buy S4 @ 43.42 SL 43.024 → open
+- 20 Dec 14:30 ETHUSD sell S7 @ 1537.51 SL 1549.69 → open
 - 20 Dec 13:45 LTCUSD buy S7 @ 43.58 SL 43.241 → closed TP2+BE +0.58R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 152 closed, avg +0.26R, 80% won.
 - 20 Dec 13:45 XAGUSD buy S7 @ 43.01 SL 42.83 → open
 - 20 Dec 13:30 AVAXUSD buy S7 @ 6.103 SL 6.0694 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 87 closed, avg -0.15R, 60% won.
@@ -170,5 +172,3 @@ Updated 2026-12-20 14:01 UTC
 - 20 Dec 00:45 BNBUSD sell S4 @ 453.99 SL 456.39 → closed TP3 +0.91R. TP3 after 91 min (best 1.5R, worst -0.0R). Lesson so far: fib pullback against the trend: 210 closed, avg -0.12R, 65% won.
 - 20 Dec 00:45 BNBUSD buy S1 @ 453.99 SL 451.59 → closed SL -1.11R. Stopped out after 80 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 466 closed, avg +0.03R, 67% won.
 - 20 Dec 00:45 SOLUSD buy S1 @ 60.21 SL 59.72 → closed SL -1.07R. Stopped out after 91 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 469 closed, avg +0.02R, 67% won.
-- 20 Dec 00:45 XAGUSD buy S1 @ 43.0 SL 42.82 → open
-- 20 Dec 00:45 XAUUSD buy S4 @ 3663.6 SL 3656.27 → closed SL -1.03R. Stopped out after 138 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 211 closed, avg -0.11R, 65% won.
