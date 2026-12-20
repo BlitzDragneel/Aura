@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-20 04:01 UTC
+Updated 2026-12-20 04:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-20 04:01 UTC
 
 ## Latest signals
 
+- 20 Dec 04:15 ADAUSD sell S4 @ 0.131 SL 0.132121 → open
+- 20 Dec 04:15 DOGEUSD sell S4 @ 0.04932 SL 0.049774 → open
 - 20 Dec 03:15 SOLUSD buy S3 @ 59.1 SL 58.627 → open
 - 20 Dec 03:15 ETHUSD buy S3 @ 1540.57 SL 1527.67 → open
 - 20 Dec 03:15 BTCUSD buy S3 @ 46333.1 SL 46046.59 → open
@@ -170,5 +172,3 @@ Updated 2026-12-20 04:01 UTC
 - 19 Dec 08:45 XAGUSD sell S3 @ 43.07 SL 43.25 → open
 - 19 Dec 08:00 BTCUSD buy S4 @ 47226.9 SL 46746.53 → closed SL -1.02R. Stopped out after 565 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 262 closed, avg -0.04R, 63% won.
 - 19 Dec 07:30 LTCUSD buy S4 @ 43.04 SL 42.521 → closed TP2+BE +0.50R. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 260 closed, avg -0.04R, 62% won.
-- 19 Dec 06:30 XAUUSD sell S2 @ 3662.8 SL 3670.13 → open
-- 19 Dec 06:00 XAGUSD buy S1 @ 43.02 SL 42.84 → open
