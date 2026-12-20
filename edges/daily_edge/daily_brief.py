@@ -2,6 +2,7 @@
 import argparse
 import hashlib
 import json
+from zoneinfo import ZoneInfo
 from pathlib import Path
 import pandas as pd
 
@@ -48,6 +49,34 @@ def generate(path, now):
         w["classification"]=="UNVALIDATED_UP_WATCH" for w in result["watch"])
         else "Research watches only; direction and fills not independently validated.")
     return result
+
+def publish(state, now):
+    """On the existing paper runner: refresh latest; lock first report after 09:00 Trinidad daily."""
+    state=Path(state)
+    now=pd.Timestamp(now)
+    try:
+        result=generate(state/"predictions.csv",now)
+    except (ValueError,KeyError,OSError,TypeError) as e:
+        result={"generated_utc":str(now),"mode":"PAPER_RESEARCH_ONLY","trade_signal":"NO TRADE",
+                "watch":[],"reason":str(e)}
+    local=now.tz_convert(ZoneInfo("America/Port_of_Spain"))
+    result["generated_trinidad"]=local.isoformat()
+    latest=state/"latest_brief.json"
+    temp=latest.with_name(latest.name+".tmp")
+    temp.write_text(json.dumps(result,indent=2,allow_nan=False)+"\n")
+    temp.replace(latest)
+    folder=state/"daily_briefs"
+    if local.hour>=9:
+        folder.mkdir(exist_ok=True)
+        daily=folder/(local.strftime("%Y-%m-%d")+".json")
+        # Exclusive create: never retrospectively overwrite the daily report.
+        try:
+            with daily.open("x") as f:
+                f.write(json.dumps(result,indent=2,allow_nan=False)+"\n")
+        except FileExistsError:
+            pass
+    return result
+
 
 if __name__=="__main__":
     p=argparse.ArgumentParser()

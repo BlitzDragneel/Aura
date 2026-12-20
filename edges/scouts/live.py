@@ -154,7 +154,10 @@ def main():
     allp = score(allp, bars, sources)
     allp.to_csv(os.path.join(state, "predictions.csv"), index=False)
     if FAST:
-        update_forward(state, allp, bars, sources, pd.Timestamp.now(tz="UTC"))
+        now = pd.Timestamp.now(tz="UTC")
+        update_forward(state, allp, bars, sources, now)
+        from edges.daily_edge.daily_brief import publish
+        publish(state, now)
     board(allp, meta, state)
     print(open(os.path.join(state, "SCOUTS.md")).read()[:1500])
 

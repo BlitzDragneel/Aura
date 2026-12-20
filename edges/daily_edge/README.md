@@ -29,3 +29,13 @@ Freeze E82 FastUp model/thresholds (record hashes per prediction). Lock new fore
 Daily report: use latest timestamped bot-state snapshot, report only paper watches / open and closed simulated trades as historical observations; no new entry from older open position. Deliver NO TRADE if fresh unconflicted candidate not available. The prospective runner now records each fresh flag in prospective_fastup.json with issuance and lock time, model digest, per-symbol provider, conflict and overlap status. It marks the first 15m opening strictly after the lock and the close four hours later using contiguous same-source candles; the summary separates model cohorts and clusters by UTC day. Fees/funding/spread are not actually recorded, so results remain markouts at fixed 20/40bp costs. This branch does not deploy to Render or activate a GitHub Actions workflow; the current main workflow checks out Claude’s branch and will use this logic only after merge.
 
 Additional tests: python -m unittest edges.scouts.test_forward -v (three tests passed).
+
+### Daily report delivery via the existing runner
+
+The fast-scout workflow now also writes `bot-state/fast_scouts/latest_brief.json`
+on every successfully completed paper run, and creates
+`bot-state/fast_scouts/daily_briefs/YYYY-MM-DD.json` once on the first run
+at or after 09:00 America/Port_of_Spain. The dated file is immutable; later
+runs refresh only the latest report. GitHub scheduling may be delayed or skipped,
+so the first daily report may be late or absent; never fabricate one. This is
+a GitHub report, not a ChatGPT push notification. No new workflow or paid service.
