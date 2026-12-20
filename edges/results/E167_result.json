@@ -1,0 +1,192 @@
+{
+  "experiment": "E167",
+  "mode": "PAPER_RESEARCH_ONLY",
+  "asof": "2026-12-20T20:42:00+00:00",
+  "data_source": "Binance USDT-M futures daily OHLC + quote taker volume",
+  "raw_csv_sha256": {
+    "BTCUSDT": "9b8cb45096570fdc8e659b04c9ba07e2ea6610a6bcfa422e4781a8523264f792",
+    "ETHUSDT": "c56276c5aa519285afac7613283d28ca38c358c11a342743cac6ca586c093388",
+    "SOLUSDT": "745b5d56203ca641f12c9ae0d838514b17f0d1d6ef4f4412c333d42ea1e79bd4",
+    "BNBUSDT": "7590a2e83ebc53ea921039e78ef48a8927764ae1023133fe2fafeff41d0bc49f",
+    "XRPUSDT": "9ff167be71844310e0ef3ea946ef83bffd7f6d7dca8fdca7b041b8e0cf23cb4f"
+  },
+  "bars_per_asset": 1500,
+  "first_bar": "2022-11-11 00:00:00+00:00",
+  "last_bar": "2026-12-19 00:00:00+00:00",
+  "training_rows": 1975,
+  "training_days": 395,
+  "model": {
+    "mean": [
+      -0.0002918635062875064,
+      -0.0015261287563015085,
+      0.03918570748283373,
+      -0.00539388733713747,
+      -0.11166985549916104,
+      -0.1402764459824292
+    ],
+    "std": [
+      0.02639627326339317,
+      0.060634774326833826,
+      0.15949234177132868,
+      0.012182113013687454,
+      0.567191251752409,
+      0.5753472606951981
+    ],
+    "coefficients": [
+      0.011134841682274582,
+      -0.08808860468310231,
+      -0.008398519461456375,
+      -0.0358160910214042,
+      -0.11897417106581454,
+      0.06695759280682123,
+      0.007872299936172127
+    ],
+    "base_rate": 0.5027848101265823
+  },
+  "validation": {
+    "rows": 1830,
+    "days": 366,
+    "brier": 0.2504845170854034,
+    "baseline_brier": 0.24988601483403863,
+    "accuracy": 0.5120218579234973,
+    "calls": 66,
+    "signal_days": 53,
+    "win_rate_net20": 0.5,
+    "gross_bp": -36.371265505003734,
+    "net20_bp": -56.37126550500375,
+    "net40_bp": -76.37126550500376,
+    "same_timestamps_long_net20_bp": 61.64466141063884,
+    "daily_t": -0.7083079202632657,
+    "daily_mean_bp": -2.0330620346066923,
+    "max_drawdown": -0.118605090055798,
+    "max_positive_asset_share": 1.0,
+    "per_asset": {
+      "BTCUSDT": {
+        "n": 1,
+        "net20_bp": -169.59721617261891,
+        "net20_sum": -0.01695972161726189
+      },
+      "ETHUSDT": {
+        "n": 13,
+        "net20_bp": -59.88912273712326,
+        "net20_sum": -0.07785585955826024
+      },
+      "SOLUSDT": {
+        "n": 12,
+        "net20_bp": -101.8550069153971,
+        "net20_sum": -0.12222600829847652
+      },
+      "BNBUSDT": {
+        "n": 16,
+        "net20_bp": -2.0943457847872464,
+        "net20_sum": -0.0033509532556595945
+      },
+      "XRPUSDT": {
+        "n": 24,
+        "net20_bp": -63.19075400140271,
+        "net20_sum": -0.1516578096033665
+      }
+    },
+    "checks": {
+      "sample": false,
+      "brier": false,
+      "net20": false,
+      "net40": false,
+      "beats_long": false,
+      "daily_t": false,
+      "diversification": false
+    },
+    "pass": false
+  },
+  "final": {
+    "rows": 3590,
+    "days": 718,
+    "brier": 0.25284343547280214,
+    "baseline_brier": 0.2500511951025633,
+    "accuracy": 0.48746518105849584,
+    "calls": 152,
+    "signal_days": 100,
+    "win_rate_net20": 0.46710526315789475,
+    "gross_bp": 12.796390668596308,
+    "net20_bp": -7.203609331403708,
+    "net40_bp": -27.20360933140372,
+    "same_timestamps_long_net20_bp": -16.995626082119013,
+    "daily_t": -0.1415511221722915,
+    "daily_mean_bp": -0.30499961514578355,
+    "max_drawdown": -0.08834030300626694,
+    "max_positive_asset_share": 0.7038369805725005,
+    "per_asset": {
+      "BTCUSDT": {
+        "n": 15,
+        "net20_bp": -85.06013954254416,
+        "net20_sum": -0.12759020931381626
+      },
+      "ETHUSDT": {
+        "n": 35,
+        "net20_bp": -48.80731327868583,
+        "net20_sum": -0.1708255964754004
+      },
+      "SOLUSDT": {
+        "n": 29,
+        "net20_bp": 30.399907049083154,
+        "net20_sum": 0.08815973044234116
+      },
+      "BNBUSDT": {
+        "n": 29,
+        "net20_bp": -37.50070427861853,
+        "net20_sum": -0.10875204240799374
+      },
+      "XRPUSDT": {
+        "n": 44,
+        "net20_bp": 47.61664907216657,
+        "net20_sum": 0.2095132559175329
+      }
+    },
+    "checks": {
+      "sample": true,
+      "brier": false,
+      "net20": false,
+      "net40": false,
+      "beats_long": true,
+      "daily_t": false,
+      "diversification": false
+    },
+    "pass": false
+  },
+  "verdict": "FAIL",
+  "watch_target_utc": "2026-12-20 00:00:00+00:00",
+  "watch": [
+    {
+      "symbol": "BNBUSDT",
+      "p_up": 0.49269453200779995,
+      "reference_close": 454.66,
+      "watch": "NEUTRAL"
+    },
+    {
+      "symbol": "BTCUSDT",
+      "p_up": 0.4683574382911057,
+      "reference_close": 47056.6,
+      "watch": "NEUTRAL"
+    },
+    {
+      "symbol": "ETHUSDT",
+      "p_up": 0.46888157156566584,
+      "reference_close": 1563.16,
+      "watch": "NEUTRAL"
+    },
+    {
+      "symbol": "SOLUSDT",
+      "p_up": 0.45095838262938814,
+      "reference_close": 60.27,
+      "watch": "NEUTRAL"
+    },
+    {
+      "symbol": "XRPUSDT",
+      "p_up": 0.5063550048460418,
+      "reference_close": 0.7933,
+      "watch": "NEUTRAL"
+    }
+  ],
+  "watch_note": "Uncommitted retrospective snapshot, not a new entry. No actual funding/spread/fill model.",
+  "trade_signal": "NO TRADE \u2014 research only; live promotion prohibited"
+}
