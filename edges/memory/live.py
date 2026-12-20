@@ -23,6 +23,8 @@ import httpx
 import numpy as np
 import pandas as pd
 
+from edges.alerts.notify import send
+from edges.memory import bigmove
 from edges.memory.features import RICH, describe_rich, outcomes
 from edges.memory.model import META, mistake_model, p_right, predict, why_wrong
 
@@ -102,6 +104,10 @@ def main(state_dir):
         f = f[f.index >= f.index.max() - pd.Timedelta(days=1100)]
         if len(f) < 3000:
             print(sym, "memory too small", len(f)); continue
+        try:                                             # big move in PIPS alert (E167: Bitcoin and gold only)
+            bigmove.check(sym, f, root, send)
+        except Exception as e:
+            print(sym, "bigmove error", type(e).__name__, e)
         X, Y = describe_rich(f), outcomes(f)
         okX = X[RICH].notna().all(axis=1)
         # 2. score earlier predictions, explain the wrong ones

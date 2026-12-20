@@ -103,6 +103,15 @@ def main(state_dir, force=False):
             W["recorder"][m] = info
             L.append(f"- {m}: {info}")
         W["questions"].append("Recorder effects are descriptive until 4+ weeks exist; then register a test (liquidation bursts, imbalance).")
+    wc = root / "bigpicture" / "weekly_calls.json"
+    if wc.exists():
+        T = json.loads(wc.read_text()); W["weekly_calls"] = T
+        L += ["", "## Weekly overall-play calls (live)", "", T.get("summary") or "", "", "| week of | market | call | move | right |", "|---|---|---|---|---|"]
+        L += [f"| {c['week_of']} | {c['market']} | {c['call']} | {c.get('move_pct', 'open')} | {c.get('right', '-')} |" for c in T["calls"][-12:]]
+    bm = root / "memory" / "BIGMOVE.json"
+    if bm.exists():
+        W["bigmove"] = json.loads(bm.read_text())
+        L += ["", "## Big move in pips alerts (E167; tested 78% BTC / 67% gold vs 21% base)", ""] + [f"- {k}: {v['alerts']} sent, {v['came']}/{v['scored']} came" for k, v in W["bigmove"].items()]
     mr = root / "memory" / "RECORD.json"
     if mr.exists():
         M = json.loads(mr.read_text()); W["memory"] = M

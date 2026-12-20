@@ -93,7 +93,60 @@ def main(state_dir, force=False):
     (root / f"{day}.md").write_text("\n".join(L) + "\n")
     (root / "latest.json").write_text(json.dumps(B, indent=1))
     (root / "history.jsonl").open("a").write(json.dumps(B) + "\n")
-    print("\n".join(L))
+    T = weekly_calls(root)
+    print("\n".join(L)); print(T.get("summary"))
+
+
+def weekly_calls(root: Path) -> dict:
+    """Live record of the weekly 'overall play' calls (approved 20 Dec): each week's first big-picture read (Monday, or
+    the first day the bot ran that week) makes the call; it is scored on the read 7 days later. Rebuilt from
+    history.jsonl every day, so it can never drift. BTC: money-flow rule (stablecoin supply 4w sign). Gold: momentum +
+    dollar (only when they agree). Written to weekly_calls.json; the journal and weekly review show it."""
+    H = [json.loads(x) for x in (root / "history.jsonl").read_text().splitlines() if x.strip()]
+    by_day = {}
+    for b in H:
+        by_day[b["day"]] = b                                      # last read of each day
+    days = sorted(by_day)
+    weeks = {}
+    for d in days:
+        wk = dt.date.fromisoformat(d).isocalendar()[:2]
+        weeks.setdefault(wk, d)                                   # first read of each ISO week
+    calls = []
+    for wk, d in sorted(weeks.items()):
+        b = by_day[d]
+        for mk, rule in (("BTCUSD", "money flow"), ("XAUUSD", "momentum + dollar")):
+            m = b["markets"].get(mk)
+            if not m:
+                continue
+            if mk == "BTCUSD":
+                sc = (b.get("money") or {}).get("stablecoins")
+                if not sc:
+                    continue
+                side = "DOWN" if sc["chg_4w_pct"] < 0 else "UP"
+            else:
+                dx = (b.get("money") or {}).get("DXY")
+                if not dx or (m["r12w"] < 0) != (dx["r4w"] > 0):
+                    continue                                      # momentum and dollar disagree: no call
+                side = "DOWN" if m["r12w"] < 0 else "UP"
+            c = dict(week_of=d, market=mk, rule=rule, call=side, entry=m["price"])
+            exit_day = next((x for x in days if dt.date.fromisoformat(x) >= dt.date.fromisoformat(d) + dt.timedelta(days=7)), None)
+            if exit_day and by_day[exit_day]["markets"].get(mk):
+                px = by_day[exit_day]["markets"][mk]["price"]
+                chg = (px / c["entry"] - 1) * 100
+                c.update(exit_day=exit_day, exit=px, move_pct=round(chg, 2), right=bool((chg < 0) == (side == "DOWN")),
+                         result_pct=round(chg if side == "UP" else -chg, 2))
+            calls.append(c)
+    summ = []
+    for mk in ("BTCUSD", "XAUUSD"):
+        done = [c for c in calls if c["market"] == mk and "right" in c]
+        if done:
+            summ.append(f"{mk} weekly call: {sum(c['right'] for c in done)}/{len(done)} right, {sum(c['result_pct'] for c in done):+.1f}% total if followed")
+        cur = [c for c in calls if c["market"] == mk and "right" not in c]
+        if cur:
+            summ.append(f"{mk} this week ({cur[-1]['week_of']}): {cur[-1]['call']} from {cur[-1]['entry']:,.2f}")
+    T = dict(calls=calls, summary="; ".join(summ))
+    (root / "weekly_calls.json").write_text(json.dumps(T, indent=1))
+    return T
 
 
 if __name__ == "__main__":

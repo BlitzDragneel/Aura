@@ -154,6 +154,13 @@ def main(state_dir, day=None):
         md = Path(state_dir) / "bigpicture" / f"{J['bigpicture']['day']}.md"
         if md.exists():
             L += ["", "**Big picture (week/month play, money flow):**"] + [l for l in md.read_text().splitlines()[2:] if l.strip()]
+    wc = Path(state_dir) / "bigpicture" / "weekly_calls.json"
+    if wc.exists():
+        L += ["", f"**Weekly overall-play calls, live record:** {json.loads(wc.read_text()).get('summary')}"]
+    bm = Path(state_dir) / "memory" / "BIGMOVE.json"
+    if bm.exists():
+        L += ["", "**Big move in pips alerts (E167, Bitcoin and gold):** " + "; ".join(
+            f"{k} {v['alerts']} sent, {v['came']}/{v['scored']} came" for k, v in json.loads(bm.read_text()).items())]
     mr = Path(state_dir) / "memory" / "RECORD.json"
     if mr.exists():
         J["memory"] = json.loads(mr.read_text())

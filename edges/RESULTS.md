@@ -601,3 +601,21 @@ The owner's idea (money leaving crypto drives prices down) is the best of the BT
 so it does not pass. Shown daily as information in the big-picture report (edges/observer/bigpicture.py) with its record.
 Now (17 Nov): stablecoin supply −5.0% in 4 weeks (−$15bn), BTC −20% in 4 weeks, Fear & Greed 12; all five markets in
 a down trend.
+
+## E167 Big move in PIPS (absolute) - PASS on Bitcoin and gold, FAIL on silver (20 Dec 2026)
+Plan md5 66ac124a. Trigger: the live candle memory's "big move in 4h" (range > 4x 15m ATR) came true 66-75% vs ~50% base,
+but those windows moved the SAME or FEWER pips than usual (gold median 4h range 0.21% when flagged vs 0.76% otherwise):
+it spots quiet markets. Target here: next-4h range in the top 20% of the previous 20 days (past-only threshold).
+Alert = top 5% of model scores (cut fixed on discovery). Precision at the same alert rate:
+
+| Market | Period | Base | Model | Hour-of-week schedule | Volatility now | Median 4h range when alerted vs all |
+|---|---|---|---|---|---|---|
+| BTC | validation | 21% | 69% | 57% | 60% | 2.19% vs 1.06% |
+| BTC | final (Oct 2025-Dec 2026) | 21% | **78%** | 57% | 54% | 2.41% vs 1.13% |
+| Gold | validation | 19% | 53% | 45% | 39% | 1.02% vs 0.59% |
+| Gold | final (Sep-Dec 2026) | 21% | **67%** | 58% | 44% | 1.31% vs 0.61% |
+| Silver | validation | 18% | 38% | 52% | 31% | fail |
+NAS100/US30: 60 days only, not eligible. Caveat: windows overlap (one move = several alerting candles); live alerts are
+capped at one per market per 4h. Out-of-sample check 6-20 Dec (model fit before 6 Dec): BTC 0/2, gold 1/4 reached the
+top-20% bar (base rate only 10% then - the bar was inflated by the 3-6 Dec crash), but alerted windows did move more
+than normal (BTC 1,340 vs 973 pips; gold 410 vs 250). Live from 20 Dec: edges/memory/bigmove.py, scored and posted.

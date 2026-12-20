@@ -261,19 +261,28 @@ def adapt(S: dict) -> list[str]:
     with average > 0 and t >= 1.5 -> unmuted. Changes are logged in S["adapt_log"] and announced."""
     # Signals of one cell that fire in the same hour on several markets are one bet, not many (they move together):
     # results are first averaged per cell per hour, and the cell is judged on those clusters (at least 15 of them).
-    cells = {}
+    # Muting is judged on every market (a setup that loses everywhere is muted), but EARNING plans is judged only on the
+    # owner's five markets: 9 Dec review - "S1 with the trend" earned plans on the all-coin record, then its plans lost on
+    # gold, silver and US30 (the coins carried it).
+    cells, core_cells = {}, {}
     for x in S["signals"]:
         if x["status"] == "closed" and x.get("R_ladder") is not None and x.get("state"):
             cells.setdefault(side_key(x), {}).setdefault(x["logged_ms"] // 3_600_000, []).append(x["R_ladder"])
-    new = {}
-    for k, hours in cells.items():
-        cl = [sum(v) / len(v) for v in hours.values()]
-        st = stats(cl)
+            if x["symbol"] in CORE:
+                core_cells.setdefault(side_key(x), {}).setdefault(x["logged_ms"] // 3_600_000, []).append(x["R_ladder"])
+
+    def judge(hours):
+        st = stats([sum(v) / len(v) for v in hours.values()])
         st["signals"] = sum(len(v) for v in hours.values())
+        return st
+    new = {}
+    for k in set(cells) | set(core_cells):
+        st = judge(cells.get(k, {}))
+        cs = judge(core_cells.get(k, {}))
         if st["n"] >= 15 and st["signals"] >= 30 and (st["avg_R"] or 0) < 0 and (st["t"] or 0) <= -1.5:
             new[k] = dict(state="muted", **st)
-        elif st["n"] >= 15 and st["signals"] >= 30 and (st["avg_R"] or 0) > 0 and (st["t"] or 0) >= 1.5:
-            new[k] = dict(state="earned", **st)
+        elif cs["n"] >= 15 and cs["signals"] >= 30 and (cs["avg_R"] or 0) > 0 and (cs["t"] or 0) >= 1.5:
+            new[k] = dict(state="earned", core_only=True, **cs)
     old = S.get("adapt") or {}
     msgs = []
     for k in sorted(set(new) | set(old)):
@@ -282,7 +291,7 @@ def adapt(S: dict) -> list[str]:
             setup, side = k.split()
             v = new.get(k) or {}
             line = (f"🔁 Learning: {SETUPS[setup]} {side} the trend is now {'MUTED (no trade plans)' if b == 'muted' else ('EARNED (trade plans sent again, tagged)' if b == 'earned' else 'back to normal')}"
-                    + (f" after {v['signals']} live signals ({v['n']} separate moments) averaging {v['avg_R']:+.2f}R." if v else "."))
+                    + (f" after {v['signals']} live signals{' on your 5 markets' if v.get('core_only') else ''} ({v['n']} separate moments) averaging {v['avg_R']:+.2f}R." if v else "."))
             msgs.append(line)
             S.setdefault("adapt_log", []).append(dict(ms=int(time.time() * 1000), cell=k, frm=a, to=b, **({k2: v[k2] for k2 in ('n', 'avg_R', 't')} if v else {})))
     S["adapt"] = new
