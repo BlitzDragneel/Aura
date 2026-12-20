@@ -4169,3 +4169,8 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 ## 2026-12-20 12:01:03 UTC
 👀 Gold day: WATCH at 3,660.70. Big move likely, direction unknown. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-20 13:16:04 UTC
+⚡ Bitcoin: BIG MOVE under way right now (moved +666.70 in the last hour, twice its normal hourly range), price ~47089.9
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
