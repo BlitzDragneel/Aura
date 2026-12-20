@@ -445,3 +445,17 @@
 - US30: 1974 scored (last 90 days, 1974 live); right 49.1% overall, 47.3% on 279 calls at threshold 0.55. No change (nothing beat the current settings on fresh data).
   worst situations: session late 42.8% (n 257), session Asia 46.7% (n 572), against 24h move 46.9% (n 753)
 - wrong calls in the last 7 days: 1396; reasons: close vote (the look-alikes were split) 904, called against the 24h move 805, shock move 447, session Asia 433, session New York 404, session London 352, high volatility 293, unfamiliar situation (few close look-alikes) 289, session late 207
+
+## Self-review 2026-12-20 00:31 UTC
+
+- XAUUSD: 8308 scored (last 90 days, 3125 live); right 51.2% overall, 51.7% on 2481 calls at threshold 0.55. No change (nothing beat the current settings on fresh data).
+  worst situations: session New York 48.5% (n 2433), unfamiliar 50.2% (n 1662), close vote 50.6% (n 5458)
+- XAGUSD: 8308 scored (last 90 days, 3125 live); right 51.7% overall, 54.3% on 3736 calls at threshold 0.53. No change (nothing beat the current settings on fresh data).
+  worst situations: session Asia 50.7% (n 2408), close vote 50.8% (n 4961), session New York 51.2% (n 2433)
+- BTCUSD: 7252 scored (last 90 days, 3125 live); right 50.8% overall, 53.5% on 2213 calls at threshold 0.55. No change (nothing beat the current settings on fresh data).
+  worst situations: close vote 49.9% (n 4718), session London 49.9% (n 1814), session New York 50.1% (n 2125)
+- NAS100: 1971 scored (last 90 days, 1971 live); right 51.6% overall, 50.7% on 1386 calls at threshold 0.5. No change (nothing beat the current settings on fresh data).
+  worst situations: session Asia 44.9% (n 568), against 24h move 50.7% (n 954), close vote 51.1% (n 1227)
+- US30: 1974 scored (last 90 days, 1974 live); right 49.1% overall, 47.3% on 279 calls at threshold 0.55. No change (nothing beat the current settings on fresh data).
+  worst situations: session late 42.8% (n 257), session Asia 46.7% (n 572), against 24h move 46.9% (n 753)
+- wrong calls in the last 7 days: 1365; reasons: close vote (the look-alikes were split) 891, called against the 24h move 771, shock move 453, session Asia 424, session New York 393, session London 345, high volatility 296, unfamiliar situation (few close look-alikes) 256, session late 203
