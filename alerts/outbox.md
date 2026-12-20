@@ -4182,3 +4182,6 @@ Market now: trend down, volatility low, New York session
 
 ## 2026-12-20 18:01:03 UTC
 👀 Gold day: WATCH at 3,662.70. Big move likely, direction unknown. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-20 20:15:50 UTC
+👀 Bitcoin day: WATCH at 46,869.20. Big move likely, direction unknown. scout: 39% chance of a big move in 4 h (top of its range; direction unknown)
