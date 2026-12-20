@@ -1,0 +1,53 @@
+{
+  "source": "bot-state/fast_scouts/predictions.csv",
+  "source_sha256": "3aabfbb566c3bdf604f4277e5cf7be34e2de00850ed2920f2af216201ee1d58b",
+  "predictions": 3683,
+  "scored": 3625,
+  "scored_up_flags": 59,
+  "first_flag": "2026-11-08 22:30:00+00:00",
+  "last_flag": "2026-12-14 10:30:00+00:00",
+  "up_event_hit_rate": 0.6440677966101694,
+  "baseline_up_event_rate": 0.12827586206896552,
+  "mean_predicted_p": 0.27890169491525424,
+  "profit_win_rate_net20": 0.9152542372881356,
+  "mean_net_bp_14": 209.51657752623643,
+  "mean_net_bp_20": 203.5165775262364,
+  "mean_net_bp_40": 183.51657752623643,
+  "unique_flag_times": 10,
+  "unique_flag_utc_days": 9,
+  "equal_active_day_net20_bp": 131.49735593758962,
+  "active_day_bootstrap_ci_95_bp": [
+    44.958042598502395,
+    229.77770883730517
+  ],
+  "largest_day_count": 27,
+  "net20_excluding_largest_5_calls_bp": 167.1372914534504,
+  "nonoverlap_per_coin_n": 59,
+  "nonoverlap_per_coin_mean_net20_bp": 203.51657752623646,
+  "dual_flag_count": 8,
+  "dual_flag_mean_net20_bp": 131.02750674068452,
+  "latest_bar_open_utc": "2026-12-20 21:00:00+00:00",
+  "latest_flags": [
+    {
+      "sym": "TRXUSDT",
+      "close": 0.28048,
+      "p_up_move": 0.2889,
+      "p_down_move": 0.2763,
+      "flag_down_move": 1
+    },
+    {
+      "sym": "OPUSDT",
+      "close": 0.06004,
+      "p_up_move": 0.2683,
+      "p_down_move": 0.2934,
+      "flag_down_move": 1
+    }
+  ],
+  "verdict": "WATCH_ONLY",
+  "limitations": [
+    "Post-hoc descriptive audit; source records close-to-close returns, not attainable fills.",
+    "Funding, actual latency, spread, and execution not captured; overlapping coins/time and few active UTC days.",
+    "Flags are thresholded event probabilities, not win probabilities; board reports model trained-to date, not immutable per-row model version.",
+    "No promotion; preregister prospective evaluation with new locked forecasts and execution-aware marks."
+  ]
+}
