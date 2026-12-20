@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-20 01:15 UTC
+Updated 2026-12-20 01:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Updated 2026-12-20 01:15 UTC
 | AVAXUSD S1 | 35 | -0.024 | -0.16 | 0.629 | PAPER |
 | AVAXUSD S2 | 34 | 0.051 | 0.36 | 0.706 | PROMISING |
 | AVAXUSD S3 | 33 | 0.205 | 1.53 | 0.788 | PROMISING |
-| AVAXUSD S4 | 34 | 0.053 | 0.37 | 0.676 | PROMISING |
+| AVAXUSD S4 | 35 | 0.081 | 0.58 | 0.686 | PROMISING |
 | AVAXUSD S5 | 21 | -0.207 | -1.32 | 0.619 | PAPER |
 | AVAXUSD S6 | 25 | 0.059 | 0.34 | 0.68 | PROMISING |
 | AVAXUSD S7 | 16 | 0.013 | 0.06 | 0.688 | PROMISING |
@@ -119,7 +119,7 @@ Updated 2026-12-20 01:15 UTC
 - 20 Dec 01:00 XAGUSD sell S4 @ 42.99 SL 43.17 → open
 - 20 Dec 00:45 LINKUSD sell S4 @ 7.9 SL 7.954 → open
 - 20 Dec 00:45 LINKUSD buy S1 @ 7.9 SL 7.846 → open
-- 20 Dec 00:45 AVAXUSD sell S4 @ 6.135 SL 6.1696 → open
+- 20 Dec 00:45 AVAXUSD sell S4 @ 6.135 SL 6.1696 → closed TP3 +1.06R. TP3 after 45 min (best 1.9R, worst -0.0R). Lesson so far: fib pullback against the trend: 208 closed, avg -0.12R, 65% won.
 - 20 Dec 00:45 DOGEUSD buy S1 @ 0.05003 SL 0.049579 → open
 - 20 Dec 00:45 BNBUSD sell S4 @ 453.99 SL 456.39 → open
 - 20 Dec 00:45 BNBUSD buy S1 @ 453.99 SL 451.59 → open
