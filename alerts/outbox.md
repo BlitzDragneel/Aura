@@ -4156,3 +4156,6 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~46633.7
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.
+
+## 2026-12-20 08:01:04 UTC
+👀 Bitcoin day: WATCH at 46,528.50. Big move likely, direction unknown. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)

@@ -1,13 +1,13 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-20 07:45 UTC
+Updated 2026-12-20 08:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 34 | 0.023 | 0.16 | 0.676 | PROMISING |
 | ADAUSD S2 | 35 | -0.062 | -0.47 | 0.657 | PAPER |
 | ADAUSD S3 | 30 | 0.197 | 1.37 | 0.767 | PROMISING |
-| ADAUSD S4 | 35 | -0.232 | -1.76 | 0.571 | PAPER |
+| ADAUSD S4 | 36 | -0.255 | -1.96 | 0.556 | PAPER |
 | ADAUSD S5 | 16 | 0.094 | 0.44 | 0.688 | PROMISING |
 | ADAUSD S6 | 25 | -0.17 | -1.16 | 0.64 | PAPER |
 | ADAUSD S7 | 14 | 0.192 | 0.93 | 0.786 | PAPER |
@@ -119,7 +119,7 @@ Updated 2026-12-20 07:45 UTC
 - 20 Dec 06:15 ETHUSD buy S1 @ 1551.44 SL 1538.11 → open
 - 20 Dec 06:15 BTCUSD buy S1 @ 46633.7 SL 46324.72 → open
 - 20 Dec 05:00 SOLUSD sell S4 @ 59.25 SL 59.727 → closed SL -1.07R. Stopped out after 160 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 216 closed, avg -0.11R, 65% won.
-- 20 Dec 04:15 ADAUSD sell S4 @ 0.131 SL 0.132121 → open
+- 20 Dec 04:15 ADAUSD sell S4 @ 0.131 SL 0.132121 → closed SL -1.06R. Stopped out after 214 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 217 closed, avg -0.11R, 64% won.
 - 20 Dec 04:15 DOGEUSD sell S4 @ 0.04932 SL 0.049774 → closed SL -1.07R. Stopped out after 118 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 214 closed, avg -0.10R, 65% won.
 - 20 Dec 03:15 SOLUSD buy S3 @ 59.1 SL 58.627 → open
 - 20 Dec 03:15 ETHUSD buy S3 @ 1540.57 SL 1527.67 → open
