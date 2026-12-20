@@ -21,6 +21,7 @@ sys.path.insert(0, os.path.join(ROOT, "omega", "live_api"))
 from omega_live.providers import Crypto, Http, ProviderError  # noqa: E402
 
 from edges.scouts.model import features, H  # noqa: E402
+from edges.scouts.forward import model_digest, update as update_forward  # noqa: E402
 
 MODELS = os.environ.get("SCOUT_MODELS") if os.path.exists(os.path.join(os.environ.get("SCOUT_MODELS", "/nonexistent"), "meta.json")) \
     else os.path.join(os.path.dirname(os.path.abspath(__file__)), "models")
@@ -46,33 +47,48 @@ def predict(state):
     boosters = {t: lgb.Booster(model_file=os.path.join(MODELS, f"{t}.txt")) for t in TARGETS}
     cx = Crypto(Http())
     btc, src = candles(cx, "BTCUSDT")
-    rows, bars = [], {"BTCUSDT": btc}
+    rows, bars, sources = [], {"BTCUSDT": btc}, {"BTCUSDT": src}
+    digest = model_digest(MODELS, TARGETS) if FAST else None
     for s in meta["coins"]:
         try:
-            d = btc if s == "BTCUSDT" else candles(cx, s)[0]
+            d, source = (btc, src) if s == "BTCUSDT" else candles(cx, s)
         except (ProviderError, ValueError, KeyError):
             continue
         bars[s] = d
+        sources[s] = source
         if len(d) < 400:
             continue
+        if FAST:
+            # Require the same most recent closed 15m bar and complete feature history.
+            if (d.index[-1] != btc.index[-1] or not d.index.is_unique or not btc.index.is_unique
+                    or not (d.index[-400:].to_series().diff().dropna() == STEP).all()
+                    or len(btc) < 400
+                    or not (btc.index[-400:].to_series().diff().dropna() == STEP).all()):
+                continue
+            utcnow = pd.Timestamp.now(tz="UTC")
+            if not (d.index[-1] + STEP <= utcnow <= d.index[-1] + STEP + pd.Timedelta(minutes=45)):
+                continue
         F = features(d, btc)
         x = F.iloc[[-1]][meta["features"]]
         lr = np.log(d.c).diff()
         sig24 = float(lr.rolling(168, min_periods=100).std().iloc[-1] * np.sqrt(HB))
-        r = dict(time=F.index[-1].isoformat(), sym=s, close=float(d.c.iloc[-1]), sig24=sig24, source=src)
+        r = dict(time=F.index[-1].isoformat(), sym=s, close=float(d.c.iloc[-1]), sig24=sig24, source=source)
         for t in TARGETS:
             p = float(boosters[t].predict(x)[0])
             r[f"p_{t}"] = round(p, 4)
             r[f"flag_{t}"] = int(p >= meta["thresholds"][t])
+        if FAST:
+            r["issued_at"] = pd.Timestamp.now(tz="UTC").isoformat()
+            r["model_sha256"] = digest
         rows.append(r)
     new = pd.DataFrame(rows)
     f = os.path.join(state, "predictions.csv")
     old = pd.read_csv(f) if os.path.exists(f) else pd.DataFrame()
     allp = pd.concat([old, new], ignore_index=True).drop_duplicates(["time", "sym"], keep="first")
-    return allp, bars, meta
+    return allp, bars, meta, sources
 
 
-def score(allp, bars):
+def score(allp, bars, sources=None):
     """Fill outcomes for predictions whose 24 h window has closed (using the fetched candles)."""
     for col in ("fwd", "y_up_move", "y_down_move"):
         if col not in allp:
@@ -82,6 +98,8 @@ def score(allp, bars):
         t = pd.Timestamp(r.time)
         t2 = t + HB * STEP
         d = bars.get(r.sym)
+        if sources is not None and pd.notna(r.get("issued_at")) and sources.get(r.sym) != r.source:
+            continue
         if d is None or t2 > now or t2 not in d.index:
             continue
         fwd = float(np.log(d.c.loc[t2] / r.close))
@@ -97,8 +115,10 @@ def board(allp, meta, state):
     name = "Fast scouts (15-minute candles, 4-hour horizon)" if FAST else "UpScout / DownScout (hourly candles, 24-hour horizon)"
     lines = [f"# {name} — forward record", "",
              f"Updated {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime())}. Predictions so far: {len(allp)}; "
-             f"scored (horizon passed): {len(s)}. Models trained to {meta['trained_to'][:10]}. "
+             f"scored (horizon passed): {len(s)}. Current models trained to {meta['trained_to'][:10]}; historical rows may use earlier models. "
              "Every prediction is written before its outcome is known. Information only: no bot trades these.", ""]
+    if FAST:
+        lines += ["", "Prospective paper markouts: prospective_fastup_summary.json (separate hashed model cohorts; no real fills)."]
     if len(s) >= 50:
         lines += ["| Scout | forward AUC | flagged calls | hit rate when flagged | base rate | paper P&L of flags after costs |",
                   "|---|---|---|---|---|---|"]
@@ -130,12 +150,15 @@ def main():
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     state = args[0] if args else os.path.join(os.getcwd(), "scouts_state")
     os.makedirs(state, exist_ok=True)
-    allp, bars, meta = predict(state)
-    allp = score(allp, bars)
+    allp, bars, meta, sources = predict(state)
+    allp = score(allp, bars, sources)
     allp.to_csv(os.path.join(state, "predictions.csv"), index=False)
+    if FAST:
+        update_forward(state, allp, bars, sources, pd.Timestamp.now(tz="UTC"))
     board(allp, meta, state)
     print(open(os.path.join(state, "SCOUTS.md")).read()[:1500])
 
 
 if __name__ == "__main__":
     main()
+
