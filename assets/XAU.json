@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-20T18:15:54.148161+00:00",
+ "asof": "2026-12-20T18:30:57.736314+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3662.2,
-  "bar": "2026-12-20T18:00:00+00:00",
+  "price": 3662.5,
+  "bar": "2026-12-20T18:15:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 3662.2,
-    "ma20": 3662.0199999999995,
-    "ma50": 3661.116,
-    "slope_atr": 0.61,
-    "bar": "2026-12-20T18:00:00+00:00"
+    "close": 3662.5,
+    "ma20": 3661.995,
+    "ma50": 3661.1540000000005,
+    "slope_atr": 0.46,
+    "bar": "2026-12-20T18:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -98,7 +98,7 @@
    "bid": 3657.526,
    "ask": 3658.164,
    "spread": 0.638,
-   "age_s": 159354,
+   "age_s": 160257,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -257,7 +257,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3662.2; volatility regime quiet (hourly ATR 0.032% of price, 4.7th percentile).",
+    "Price 3662.5; volatility regime quiet (hourly ATR 0.032% of price, 4.7th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
     "Spot XAUUSD 3657.85 (stale: market closed)."
    ]
@@ -269,6 +269,6 @@
    ]
   }
  ],
- "runs": 3434,
+ "runs": 3435,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
