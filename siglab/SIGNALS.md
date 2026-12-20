@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-20 13:30 UTC
+Updated 2026-12-20 13:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -17,7 +17,7 @@ Updated 2026-12-20 13:30 UTC
 | AVAXUSD S4 | 35 | 0.081 | 0.58 | 0.686 | PROMISING |
 | AVAXUSD S5 | 21 | -0.207 | -1.32 | 0.619 | PAPER |
 | AVAXUSD S6 | 25 | 0.059 | 0.34 | 0.68 | PROMISING |
-| AVAXUSD S7 | 16 | 0.013 | 0.06 | 0.688 | PROMISING |
+| AVAXUSD S7 | 17 | 0.014 | 0.07 | 0.706 | PROMISING |
 | BNBUSD S1 | 35 | -0.001 | -0.01 | 0.657 | PAPER |
 | BNBUSD S2 | 35 | 0.091 | 0.73 | 0.771 | PROMISING |
 | BNBUSD S3 | 33 | -0.218 | -1.5 | 0.515 | PAPER |
@@ -38,7 +38,7 @@ Updated 2026-12-20 13:30 UTC
 | DOGEUSD S4 | 35 | -0.124 | -0.9 | 0.6 | PAPER |
 | DOGEUSD S5 | 18 | -0.081 | -0.4 | 0.611 | PAPER |
 | DOGEUSD S6 | 25 | -0.026 | -0.18 | 0.72 | PAPER |
-| DOGEUSD S7 | 18 | -0.029 | -0.17 | 0.722 | PAPER |
+| DOGEUSD S7 | 19 | -0.017 | -0.11 | 0.737 | PAPER |
 | ETHUSD S1 | 34 | -0.039 | -0.28 | 0.647 | PAPER |
 | ETHUSD S2 | 35 | 0.051 | 0.4 | 0.743 | PROMISING |
 | ETHUSD S3 | 34 | -0.009 | -0.06 | 0.618 | PAPER |
@@ -108,17 +108,19 @@ Updated 2026-12-20 13:30 UTC
 | XRPUSD S4 | 35 | -0.086 | -0.63 | 0.629 | PAPER |
 | XRPUSD S5 | 21 | 0.075 | 0.42 | 0.714 | PROMISING |
 | XRPUSD S6 | 25 | -0.081 | -0.46 | 0.6 | PAPER |
-| XRPUSD S7 | 14 | -0.064 | -0.34 | 0.714 | PAPER |
+| XRPUSD S7 | 15 | -0.025 | -0.14 | 0.733 | PAPER |
 
 ## Latest signals
 
-- 20 Dec 13:30 AVAXUSD buy S7 @ 6.103 SL 6.0694 → open
+- 20 Dec 13:45 LTCUSD buy S7 @ 43.58 SL 43.241 → open
+- 20 Dec 13:45 XAGUSD buy S7 @ 43.01 SL 42.83 → open
+- 20 Dec 13:30 AVAXUSD buy S7 @ 6.103 SL 6.0694 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 87 closed, avg -0.15R, 60% won.
 - 20 Dec 13:30 BNBUSD buy S7 @ 455.84 SL 453.64 → open
 - 20 Dec 13:15 SUIUSD buy S7 @ 0.6026 SL 0.5984 → open
 - 20 Dec 13:15 LINKUSD buy S7 @ 8.017 SL 7.9746 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 149 closed, avg +0.26R, 79% won.
 - 20 Dec 13:15 ADAUSD buy S7 @ 0.1342 SL 0.133364 → open
-- 20 Dec 13:15 DOGEUSD buy S7 @ 0.05081 SL 0.050446 → open
-- 20 Dec 13:15 XRPUSD buy S7 @ 0.7946 SL 0.7904 → open
+- 20 Dec 13:15 DOGEUSD buy S7 @ 0.05081 SL 0.050446 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 150 closed, avg +0.25R, 79% won.
+- 20 Dec 13:15 XRPUSD buy S7 @ 0.7946 SL 0.7904 → closed TP2+BE +0.53R. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 150 closed, avg +0.25R, 79% won.
 - 20 Dec 13:15 SOLUSD buy S7 @ 60.87 SL 60.464 → open
 - 20 Dec 13:15 BTCUSD buy S7 @ 47089.9 SL 46831.94 → open
 - 20 Dec 07:00 LTCUSD buy S1 @ 42.73 SL 42.251 → open
@@ -170,5 +172,3 @@ Updated 2026-12-20 13:30 UTC
 - 20 Dec 00:45 SOLUSD buy S1 @ 60.21 SL 59.72 → closed SL -1.07R. Stopped out after 91 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 469 closed, avg +0.02R, 67% won.
 - 20 Dec 00:45 XAGUSD buy S1 @ 43.0 SL 42.82 → open
 - 20 Dec 00:45 XAUUSD buy S4 @ 3663.6 SL 3656.27 → closed SL -1.03R. Stopped out after 138 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 211 closed, avg -0.11R, 65% won.
-- 20 Dec 00:30 LTCUSD sell S2 @ 43.43 SL 43.894 → closed TP3 +0.74R. TP3 after 152 min (best 1.2R, worst -0.3R). Lesson so far: breakout against the trend: 195 closed, avg -0.19R, 60% won.
-- 20 Dec 00:30 AVAXUSD buy S1 @ 6.134 SL 6.0994 → closed SL -1.11R. Stopped out after 24 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 464 closed, avg +0.04R, 68% won.

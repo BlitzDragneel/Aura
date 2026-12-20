@@ -4174,3 +4174,8 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Bitcoin: BIG MOVE under way right now (moved +666.70 in the last hour, twice its normal hourly range), price ~47089.9
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-20 13:46:08 UTC
+⚡ Silver: BIG MOVE under way right now (moved +0.07 in the last hour, twice its normal hourly range), price ~43.01
+Market now: trend down, volatility low, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.44R). Logged and scored anyway.
