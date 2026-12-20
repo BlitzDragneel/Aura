@@ -18,7 +18,7 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
   only weekends from 2019-2022 Binance data + forward weekends after 20 Dec 2026 (E172's 2022-26 sample is spent).
 - [ ] **Range fade only when the E168 model expects a QUIET 4h (bottom 20%) on gold/BTC** (owner's 5 markets; unlike
   E90 it uses the size model, not a raw vol filter): fade 15m closes beyond the 4h range, 1:1 ATR, owner-broker costs.
-- [ ] **Higher-timeframe filter** (from the 15 Nov BTC loss): replay lab setups keeping only signals that agree with the
+- [x] **Higher-timeframe filter** (from the 15 Nov BTC loss) — done as E154: FAIL: replay lab setups keeping only signals that agree with the
       4h AND daily trend (EMA50/200 of 4h and 20/50 of daily closes). Registered plan; mute/BACKTEST+ rule as E148.
 - [ ] **Order-book data (free tardis.dev samples)**: tardis.dev publishes the first day of every month free (Binance
       BTCUSDT book snapshots, trades, liquidations). Test whether book imbalance predicts the next 15–60 minutes.
