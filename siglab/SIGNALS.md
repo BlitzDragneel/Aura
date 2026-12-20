@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-20 06:16 UTC
+Updated 2026-12-20 06:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-20 06:16 UTC
 
 ## Latest signals
 
+- 20 Dec 06:30 XRPUSD buy S1 @ 0.7833 SL 0.778014 → open
 - 20 Dec 06:15 SUIUSD buy S1 @ 0.5974 SL 0.592157 → open
 - 20 Dec 06:15 ADAUSD buy S1 @ 0.1317 SL 0.13065 → open
 - 20 Dec 06:15 ETHUSD buy S1 @ 1551.44 SL 1538.11 → open
@@ -171,4 +172,3 @@ Updated 2026-12-20 06:16 UTC
 - 19 Dec 13:15 DOGEUSD buy S1 @ 0.05008 SL 0.049499 → closed SL -1.05R. Stopped out after 250 min. Price never reached TP1 (best was 0.7R in favour, TP1 needed 1.0R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 460 closed, avg +0.04R, 68% won.
 - 19 Dec 11:30 ADAUSD buy S1 @ 0.1354 SL 0.133886 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 456 closed, avg +0.05R, 68% won.
 - 19 Dec 11:30 SOLUSD buy S1 @ 60.08 SL 59.316 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 458 closed, avg +0.04R, 68% won.
-- 19 Dec 10:45 SUIUSD buy S1 @ 0.617 SL 0.609193 → closed SL -1.05R. Stopped out after 215 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.9R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 457 closed, avg +0.05R, 68% won.
