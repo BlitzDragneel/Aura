@@ -4105,3 +4105,12 @@ Earning trust: ADAUSD S1 (PROMISING, 34 closed, +0.02R), ADAUSD S3 (PROMISING, 2
 
 ## 2026-12-19 23:01:06 UTC
 👀 Silver day: WATCH at 42.99. Big move likely, direction unknown. hourly volatility is unusually compressed (4th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-20 00:46:06 UTC
+⚡ Gold: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~3663.6
+Market now: trend down, volatility low, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~43.0
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.08R). Logged and scored anyway.
