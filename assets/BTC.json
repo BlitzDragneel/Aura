@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-20T04:15:49.503188+00:00",
+ "asof": "2026-12-20T04:30:53.690618+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 46425.6,
-  "bar": "2026-12-20T04:00:00+00:00",
+  "price": 46405.7,
+  "bar": "2026-12-20T04:15:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 46425.6,
-    "ma20": 46786.909999999996,
-    "ma50": 46927.388,
-    "slope_atr": -1.05,
-    "bar": "2026-12-20T04:00:00+00:00"
+    "close": 46405.7,
+    "ma20": 46752.21000000001,
+    "ma50": 46911.024000000005,
+    "slope_atr": -1.03,
+    "bar": "2026-12-20T04:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 2.93,
   "funding": {
-   "rate": 6.09524583825e-05,
+   "rate": 5.81177687245e-05,
    "next_time": 1797753600000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.131,
+    "p_big_move": 0.127,
     "flag": false,
     "detail": {
-     "p_up_move": 0.064,
-     "p_down_move": 0.067
+     "p_up_move": 0.056,
+     "p_down_move": 0.072
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 46425.6; volatility regime quiet (hourly ATR 0.668% of price, 7.4th percentile).",
+    "Price 46405.7; volatility regime quiet (hourly ATR 0.668% of price, 7.4th percentile).",
     "Bitcoin trades 24/7; weekend liquidity is thinner."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 3376,
+ "runs": 3377,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
