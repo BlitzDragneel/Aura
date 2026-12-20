@@ -602,8 +602,8 @@ so it does not pass. Shown daily as information in the big-picture report (edges
 Now (17 Nov): stablecoin supply −5.0% in 4 weeks (−$15bn), BTC −20% in 4 weeks, Fear & Greed 12; all five markets in
 a down trend.
 
-## E167 Big move in PIPS (absolute) - PASS on Bitcoin and gold, FAIL on silver (20 Dec 2026)
-Plan md5 66ac124a. Trigger: the live candle memory's "big move in 4h" (range > 4x 15m ATR) came true 66-75% vs ~50% base,
+## E168 Big move in PIPS (absolute) - PASS on Bitcoin and gold, FAIL on silver (20 Dec 2026)
+Plan md5 66ac124a (registered as E167_abs_bigmove, renamed E168: E167 was taken by the daily order-flow plan). Trigger: the live candle memory's "big move in 4h" (range > 4x 15m ATR) came true 66-75% vs ~50% base,
 but those windows moved the SAME or FEWER pips than usual (gold median 4h range 0.21% when flagged vs 0.76% otherwise):
 it spots quiet markets. Target here: next-4h range in the top 20% of the previous 20 days (past-only threshold).
 Alert = top 5% of model scores (cut fixed on discovery). Precision at the same alert rate:

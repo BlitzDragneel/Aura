@@ -104,7 +104,7 @@ def main(state_dir):
         f = f[f.index >= f.index.max() - pd.Timedelta(days=1100)]
         if len(f) < 3000:
             print(sym, "memory too small", len(f)); continue
-        try:                                             # big move in PIPS alert (E167: Bitcoin and gold only)
+        try:                                             # big move in PIPS alert (E168: Bitcoin and gold only)
             bigmove.check(sym, f, root, send)
         except Exception as e:
             print(sym, "bigmove error", type(e).__name__, e)

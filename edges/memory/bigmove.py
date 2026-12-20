@@ -1,5 +1,5 @@
-"""Big move in PIPS alert (E167 passed on Bitcoin and gold; silver failed; NAS100/US30 have too little history yet).
-Each run, per eligible market: retrain the E167 model on all memory, and when the last closed 15m candle scores in the
+"""Big move in PIPS alert (E168 passed on Bitcoin and gold; silver failed; NAS100/US30 have too little history yet).
+Each run, per eligible market: retrain the E168 model on all memory, and when the last closed 15m candle scores in the
 top 5% (the same cut as the test) send ONE alert per market per 4 hours: "big move likely in the next 4h, direction
 unknown". Every alert is scored 4 hours later (did the 4h range reach the top 20% of the last 20 days?) and the result
 is posted, so the channel sees the record. Files: <state>/memory/bigmove_alerts.csv, BIGMOVE.json."""
@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 
 from edges.auditor.core import INSTR as INSTRUMENTS
-from edges.lead.e167_abs_bigmove import build
+from edges.lead.e168_abs_bigmove import build
 from edges.memory.features import RICH
 
 ELIGIBLE = {"BTCUSD": dict(name="Bitcoin", tested="78% vs 21% normally (Bitcoin, test period Oct 2025 - Dec 2026)"),
@@ -72,7 +72,7 @@ def check(sym, f, root: Path, send, now=None):
             rec = f"Live record so far: {int(done.came.sum())}/{len(done)} came." if len(done) else "Live record: this is the first live alert."
             msgs.append(f"⚠️ {name} BIG MOVE CALL (next 4 hours, direction unknown)\nPrice ~{px:,.2f}. A normal 4h moves ~{normal:.0f} pips high-to-low; "
                         f"this call says {need:.0f}+ (the top 20% of the last 20 days).\nNo entry from this alone: wait for the break and trade the side that breaks.\n"
-                        f"Tested before going live (E167): came true {ELIGIBLE[sym]['tested']}. {rec}")
+                        f"Tested before going live (E168): came true {ELIGIBLE[sym]['tested']}. {rec}")
     A.to_csv(af, index=False)
     done = A[A.came.notna()]
     rec = {s: dict(alerts=int((A.market == s).sum()), scored=int((done.market == s).sum()), came=int(done[done.market == s].came.sum())) for s in ELIGIBLE}

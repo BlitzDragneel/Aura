@@ -159,7 +159,7 @@ def main(state_dir, day=None):
         L += ["", f"**Weekly overall-play calls, live record:** {json.loads(wc.read_text()).get('summary')}"]
     bm = Path(state_dir) / "memory" / "BIGMOVE.json"
     if bm.exists():
-        L += ["", "**Big move in pips alerts (E167, Bitcoin and gold):** " + "; ".join(
+        L += ["", "**Big move in pips alerts (E168, Bitcoin and gold):** " + "; ".join(
             f"{k} {v['alerts']} sent, {v['came']}/{v['scored']} came" for k, v in json.loads(bm.read_text()).items())]
     mr = Path(state_dir) / "memory" / "RECORD.json"
     if mr.exists():

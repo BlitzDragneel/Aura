@@ -1,5 +1,5 @@
-"""E167: does the candle memory's information predict big moves in PIPS (absolute), not just relative to ATR?
-Plan: edges/plans/E167_abs_bigmove.md. Usage: python -m edges.lead.e167_abs_bigmove <state_dir with memory/*_bars.csv>"""
+"""E168: does the candle memory's information predict big moves in PIPS (absolute), not just relative to ATR?
+Plan: edges/plans/E168_abs_bigmove.md. Usage: python -m edges.lead.e168_abs_bigmove <state_dir with memory/*_bars.csv>"""
 from __future__ import annotations
 
 import json
@@ -80,7 +80,7 @@ def run(sym, state):
                  med_range_pct_all=round(float(fut.reindex(yy.index).median() * 100), 3))
         r["pass"] = bool(r["top5_model"] >= 0.40 and r["top5_model"] >= max(r["top5_sched"], r["top5_vol"]) + 0.05)
         out[name] = r
-        bt.log_attempt(MD5, f"E167 {sym}", name, dict(precision=r["top5_model"], base=r["base"], n=k))
+        bt.log_attempt(MD5, f"E168 {sym}", name, dict(precision=r["top5_model"], base=r["base"], n=k))
     out["PASS"] = out["validation"]["pass"] and out["final"]["pass"] and sym in ("BTCUSD", "XAUUSD", "XAGUSD")
     return out, m, feats, cut
 
@@ -89,4 +89,4 @@ if __name__ == "__main__":
     res = []
     for s in ["BTCUSD", "XAUUSD", "XAGUSD", "NAS100", "US30"]:
         r = run(s, sys.argv[1])[0]; res.append(r); print(json.dumps(r), flush=True)
-    Path(__file__).resolve().parents[1].joinpath("results", "E167_abs_bigmove.json").write_text(json.dumps(res, indent=1))
+    Path(__file__).resolve().parents[1].joinpath("results", "E168_abs_bigmove.json").write_text(json.dumps(res, indent=1))
