@@ -107039,14 +107039,22 @@
     6.2334
    ],
    "R": 0.03907,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-19",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 6.12,
+   "outcome": "SL",
+   "R_ladder": -1.094,
+   "R_tp1": -1.094,
+   "pips": -69.9,
+   "closed_ms": 1797729180000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 343 min. Price never reached TP1 (best was 0.9R in favour, TP1 needed 0.9R). Lesson so far: trend pullback with the trend: 465 closed, avg +0.03R, 67% won."
   },
   {
    "id": "SUIUSD-S4-1797725700000",
@@ -107528,6 +107536,68 @@
    ],
    "day": "2026-12-20",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XRPUSD-S4-1797729300000",
+   "symbol": "XRPUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1797729300000,
+   "ref_price": 0.7901,
+   "stop": 0.795486,
+   "targets": [
+    0.7878,
+    0.785301,
+    0.78068
+   ],
+   "R": 0.0053857,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-20",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "AVAXUSD-S3-1797729300000",
+   "symbol": "AVAXUSD",
+   "setup": "S3",
+   "side": "buy",
+   "why": "stretched far below its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1797729300000,
+   "ref_price": 6.086,
+   "stop": 6.0499,
+   "targets": [
+    6.118,
+    6.15,
+    6.1804
+   ],
+   "R": 0.03614,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-20",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -107591,12 +107661,12 @@
     "grade": "PAPER"
    },
    "AVAXUSD S1": {
-    "n": 34,
-    "avg_R": 0.007,
-    "t": 0.05,
-    "win": 0.647,
-    "total_R": 0.24,
-    "grade": "PROMISING"
+    "n": 35,
+    "avg_R": -0.024,
+    "t": -0.16,
+    "win": 0.629,
+    "total_R": -0.85,
+    "grade": "PAPER"
    },
    "AVAXUSD S2": {
     "n": 34,
@@ -108377,11 +108447,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 465,
-    "avg_R": 0.033,
-    "t": 0.88,
-    "win": 0.673,
-    "total_R": 15.54
+    "n": 466,
+    "avg_R": 0.031,
+    "t": 0.81,
+    "win": 0.672,
+    "total_R": 14.45
    },
    "S2": {
     "n": 463,
@@ -108427,13 +108497,13 @@
    }
   },
   "all": {
-   "n": 2710,
+   "n": 2711,
    "avg_R": -0.004,
-   "t": -0.25,
+   "t": -0.27,
    "win": 0.67,
-   "total_R": -10.25
+   "total_R": -11.35
   },
-  "open": 23
+  "open": 24
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -108451,11 +108521,11 @@
    "total_R": -10.08
   },
   "S1 | New York": {
-   "n": 29,
-   "avg_R": 0.006,
-   "t": 0.03,
-   "win": 0.621,
-   "total_R": 0.16
+   "n": 30,
+   "avg_R": -0.031,
+   "t": -0.19,
+   "win": 0.6,
+   "total_R": -0.93
   },
   "S1 | compressed": {
    "n": 275,
@@ -108479,11 +108549,11 @@
    "total_R": 10.15
   },
   "S1 | normal": {
-   "n": 176,
-   "avg_R": 0.053,
-   "t": 0.83,
-   "win": 0.665,
-   "total_R": 9.31
+   "n": 177,
+   "avg_R": 0.046,
+   "t": 0.73,
+   "win": 0.661,
+   "total_R": 8.22
   },
   "S1 | vol high": {
    "n": 72,
@@ -108500,18 +108570,18 @@
    "total_R": -9.11
   },
   "S1 | vol normal": {
-   "n": 286,
-   "avg_R": 0.084,
-   "t": 1.69,
-   "win": 0.689,
-   "total_R": 24.1
+   "n": 287,
+   "avg_R": 0.08,
+   "t": 1.61,
+   "win": 0.686,
+   "total_R": 23.0
   },
   "S1 | with trend": {
-   "n": 465,
-   "avg_R": 0.033,
-   "t": 0.88,
-   "win": 0.673,
-   "total_R": 15.54
+   "n": 466,
+   "avg_R": 0.031,
+   "t": 0.81,
+   "win": 0.672,
+   "total_R": 14.45
   },
   "S2 | Asia": {
    "n": 325,
@@ -108987,12 +109057,12 @@
  "adapt": {
   "S1 with": {
    "state": "muted",
-   "n": 190,
-   "avg_R": -0.089,
-   "t": -1.67,
-   "win": 0.547,
-   "total_R": -16.86,
-   "signals": 465
+   "n": 191,
+   "avg_R": -0.094,
+   "t": -1.77,
+   "win": 0.545,
+   "total_R": -17.96,
+   "signals": 466
   },
   "S2 against": {
    "state": "muted",
