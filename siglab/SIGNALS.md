@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-20 07:30 UTC
+Updated 2026-12-20 07:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -70,11 +70,11 @@ Updated 2026-12-20 07:30 UTC
 | SOLUSD S1 | 35 | -0.05 | -0.35 | 0.629 | PAPER |
 | SOLUSD S2 | 35 | -0.052 | -0.39 | 0.657 | PAPER |
 | SOLUSD S3 | 28 | 0.023 | 0.14 | 0.679 | PROMISING |
-| SOLUSD S4 | 34 | -0.051 | -0.39 | 0.676 | PAPER |
+| SOLUSD S4 | 35 | -0.081 | -0.62 | 0.657 | PAPER |
 | SOLUSD S5 | 21 | 0.085 | 0.54 | 0.762 | PROMISING |
 | SOLUSD S6 | 25 | -0.061 | -0.32 | 0.56 | PAPER |
 | SOLUSD S7 | 16 | 0.059 | 0.33 | 0.75 | PROMISING |
-| SUIUSD S1 | 34 | 0.106 | 0.77 | 0.735 | PROMISING |
+| SUIUSD S1 | 35 | 0.072 | 0.53 | 0.714 | PROMISING |
 | SUIUSD S2 | 35 | 0.037 | 0.26 | 0.657 | PROMISING |
 | SUIUSD S3 | 34 | -0.037 | -0.26 | 0.647 | PAPER |
 | SUIUSD S4 | 35 | -0.05 | -0.38 | 0.657 | PAPER |
@@ -114,11 +114,11 @@ Updated 2026-12-20 07:30 UTC
 
 - 20 Dec 07:00 LTCUSD buy S1 @ 42.73 SL 42.251 → open
 - 20 Dec 06:30 XRPUSD buy S1 @ 0.7833 SL 0.778014 → open
-- 20 Dec 06:15 SUIUSD buy S1 @ 0.5974 SL 0.592157 → open
+- 20 Dec 06:15 SUIUSD buy S1 @ 0.5974 SL 0.592157 → closed SL -1.07R. Stopped out after 81 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 471 closed, avg +0.02R, 66% won.
 - 20 Dec 06:15 ADAUSD buy S1 @ 0.1317 SL 0.13065 → open
 - 20 Dec 06:15 ETHUSD buy S1 @ 1551.44 SL 1538.11 → open
 - 20 Dec 06:15 BTCUSD buy S1 @ 46633.7 SL 46324.72 → open
-- 20 Dec 05:00 SOLUSD sell S4 @ 59.25 SL 59.727 → open
+- 20 Dec 05:00 SOLUSD sell S4 @ 59.25 SL 59.727 → closed SL -1.07R. Stopped out after 160 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 216 closed, avg -0.11R, 65% won.
 - 20 Dec 04:15 ADAUSD sell S4 @ 0.131 SL 0.132121 → open
 - 20 Dec 04:15 DOGEUSD sell S4 @ 0.04932 SL 0.049774 → closed SL -1.07R. Stopped out after 118 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 214 closed, avg -0.10R, 65% won.
 - 20 Dec 03:15 SOLUSD buy S3 @ 59.1 SL 58.627 → open
