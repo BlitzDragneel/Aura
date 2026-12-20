@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-20 17:31 UTC
+Updated 2026-12-20 17:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Updated 2026-12-20 17:31 UTC
 | LTCUSD S1 | 36 | 0.066 | 0.45 | 0.667 | PROMISING |
 | LTCUSD S2 | 35 | -0.223 | -1.7 | 0.571 | PAPER |
 | LTCUSD S3 | 32 | -0.014 | -0.1 | 0.688 | PAPER |
-| LTCUSD S4 | 35 | 0.049 | 0.35 | 0.686 | PROMISING |
+| LTCUSD S4 | 36 | 0.081 | 0.57 | 0.694 | PROMISING |
 | LTCUSD S5 | 22 | -0.24 | -1.54 | 0.591 | PAPER |
 | LTCUSD S6 | 25 | -0.082 | -0.47 | 0.6 | PAPER |
 | LTCUSD S7 | 14 | 0.556 | 3.29 | 0.929 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-20 17:31 UTC
 
 ## Latest signals
 
-- 20 Dec 14:30 LTCUSD buy S4 @ 43.42 SL 43.024 → open
+- 20 Dec 14:30 LTCUSD buy S4 @ 43.42 SL 43.024 → closed TP3 +1.18R. TP3 after 195 min (best 2.3R, worst -0.6R). Lesson so far: fib pullback with the trend: 268 closed, avg -0.06R, 62% won.
 - 20 Dec 14:30 ETHUSD sell S7 @ 1537.51 SL 1549.69 → closed TP2+BE +0.45R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 88 closed, avg -0.15R, 60% won.
 - 20 Dec 13:45 LTCUSD buy S7 @ 43.58 SL 43.241 → closed TP2+BE +0.58R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 152 closed, avg +0.26R, 80% won.
 - 20 Dec 13:45 XAGUSD buy S7 @ 43.01 SL 42.83 → open
