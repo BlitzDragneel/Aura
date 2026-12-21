@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-21T13:01:15.120167+00:00",
+ "asof": "2026-12-21T13:16:11.907911+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3643.2,
-  "bar": "2026-12-21T12:45:00+00:00",
+  "price": 3652.1,
+  "bar": "2026-12-21T13:00:00+00:00",
   "trend": {
    "15m": {
-    "state": "down",
-    "close": 3643.2,
-    "ma20": 3649.715,
-    "ma50": 3659.012,
-    "slope_atr": -0.68,
-    "bar": "2026-12-21T12:45:00+00:00"
+    "state": "flat",
+    "close": 3652.1,
+    "ma20": 3649.6299999999997,
+    "ma50": 3658.2460000000005,
+    "slope_atr": -0.54,
+    "bar": "2026-12-21T13:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.45,
   "spot": {
-   "price": 3641.9049999999997,
-   "bid": 3641.586,
-   "ask": 3642.224,
-   "spread": 0.638,
+   "price": 3644.6555,
+   "bid": 3644.338,
+   "ask": 3644.973,
+   "spread": 0.635,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.036
+   "perp_premium_pct": 0.204
   },
   "funding": {
-   "rate": 9.90010926011e-05,
+   "rate": 9.34546492911e-05,
    "next_time": 1797868800000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3643.2; volatility regime normal (hourly ATR 0.392% of price, 45.3th percentile).",
-    "Spot XAUUSD 3641.90; the perpetual trades +0.04% from spot."
+    "Price 3652.1; volatility regime normal (hourly ATR 0.392% of price, 45.3th percentile).",
+    "Spot XAUUSD 3644.66; the perpetual trades +0.20% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 3512,
+ "runs": 3513,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
