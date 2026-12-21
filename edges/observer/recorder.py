@@ -123,6 +123,11 @@ def main(state_dir):
             w.writeheader()
         for r in rows:
             w.writerow({k: r.get(k, "") for k in COLS} | {"utc": now.strftime("%Y-%m-%d %H:%M")})
+    try:
+        from edges.observer.options_rec import record
+        print("options recorder:", record(c, state_dir, now))
+    except Exception as e:
+        print("options recorder failed:", type(e).__name__)
     print("recorder:", [(r["market"], r.get("price"), r.get("imb_05"), r.get("liq_long_usd"), r.get("liq_short_usd")) for r in rows])
 
 

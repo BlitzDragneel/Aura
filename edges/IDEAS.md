@@ -44,3 +44,7 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [ ] **Gold and forex day ranges** with Twelve Data history (needs the owner's key as a secret; skip if absent).
 - [ ] **Forward verdicts**: paper bot after 50 closed tickets per rule (incl. the watch-list rules added 8 Nov); scouts after
       500 scored calls (bot-state branch). These outrank new ideas once due.
+- [ ] **BTC options positioning -> direction (needs ~3 months of the Options Recorder, from 21 Dec 2026)**: put/call OI and
+      volume ratios, 10%-OTM skew, ATM IV and max-pain distance (edges/observer/options_rec.py, recorder/options_*.csv).
+      Free history is <= 72 days (OKX) or tick-level only (Deribit), so it is recorded forward. Register the plan BEFORE
+      opening the files; first look no earlier than 2027-03-21.
