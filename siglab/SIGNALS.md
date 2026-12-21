@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-21 07:01 UTC
+Updated 2026-12-21 07:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Updated 2026-12-21 07:01 UTC
 | LINKUSD S6 | 25 | -0.17 | -1.19 | 0.64 | PAPER |
 | LINKUSD S7 | 20 | 0.053 | 0.32 | 0.75 | PROMISING |
 | LTCUSD S1 | 36 | 0.066 | 0.45 | 0.667 | PROMISING |
-| LTCUSD S2 | 35 | -0.223 | -1.7 | 0.571 | PAPER |
+| LTCUSD S2 | 36 | -0.215 | -1.68 | 0.583 | PAPER |
 | LTCUSD S3 | 32 | -0.014 | -0.1 | 0.688 | PAPER |
 | LTCUSD S4 | 37 | 0.096 | 0.7 | 0.703 | PROMISING |
 | LTCUSD S5 | 22 | -0.24 | -1.54 | 0.591 | PAPER |
@@ -125,7 +125,7 @@ Updated 2026-12-21 07:01 UTC
 - 21 Dec 07:00 BTCUSD buy S6 @ 45842.0 SL 45408.89 → open
 - 21 Dec 07:00 XAGUSD buy S6 @ 42.98 SL 42.714 → open
 - 21 Dec 07:00 XAUUSD sell S6 @ 3659.1 SL 3670.23 → open
-- 21 Dec 06:45 LTCUSD sell S2 @ 42.53 SL 42.997 → open
+- 21 Dec 06:45 LTCUSD sell S2 @ 42.53 SL 42.997 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 206 closed, avg -0.15R, 61% won.
 - 21 Dec 06:45 ADAUSD sell S1 @ 0.1305 SL 0.13185 → open
 - 21 Dec 06:30 AVAXUSD buy S2 @ 5.958 SL 5.9029 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 205 closed, avg -0.15R, 61% won.
 - 21 Dec 06:30 DOGEUSD buy S2 @ 0.04852 SL 0.048009 → open
