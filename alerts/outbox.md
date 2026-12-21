@@ -4231,3 +4231,8 @@ Market now: trend down, volatility high, Asia session
 ⚡ Gold: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~3677.4
 Market now: trend up, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2026-12-21 01:46:07 UTC
+⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~43.3
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
