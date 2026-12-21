@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-21 03:45 UTC
+Updated 2026-12-21 04:00 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-21 03:45 UTC
 
 ## Latest signals
 
+- 21 Dec 04:00 XAGUSD buy S1 @ 43.17 SL 42.971 → open
 - 21 Dec 03:00 BNBUSD sell S2 @ 444.26 SL 448.64 → open
 - 21 Dec 03:00 ETHUSD buy S3 @ 1497.62 SL 1476.24 → open
 - 21 Dec 03:00 ETHUSD sell S2 @ 1497.62 SL 1519.0 → open
@@ -171,4 +172,3 @@ Updated 2026-12-21 03:45 UTC
 - 20 Dec 02:30 DOGEUSD buy S3 @ 0.04944 SL 0.049012 → closed SL -1.07R. Stopped out after 33 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 1.1R). Lesson so far: stretch fade with the trend: 178 closed, avg +0.04R, 67% won.
 - 20 Dec 02:30 BNBUSD buy S3 @ 450.21 SL 447.81 → closed SL -1.11R. Stopped out after 33 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 178 closed, avg +0.04R, 67% won.
 - 20 Dec 02:30 ETHUSD sell S2 @ 1551.84 SL 1564.55 → closed TP2+BE +0.34R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 202 closed, avg -0.15R, 61% won.
-- 20 Dec 02:30 XAGUSD buy S3 @ 42.95 SL 42.77 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 188 closed, avg +0.02R, 65% won.

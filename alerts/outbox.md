@@ -4241,3 +4241,8 @@ Market now: trend up, volatility high, Asia session
 ⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~45621.3
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-21 04:01:02 UTC
+⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~43.17
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move with the trend lost money (avg -0.09R). Logged and scored anyway.
