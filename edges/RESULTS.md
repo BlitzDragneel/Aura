@@ -704,3 +704,9 @@ and target, 4h time exit, owner spread. Mean net R (day t), validation / final:
 - Gold: -0.14 / -0.32 (cost 0.23-0.29 R); silver: about -1.0 R (the spread is more than 1 ATR when it is quiet).
 Lesson: on the owner's broker, quiet markets are too small to trade; a fade needs a wider target than 1 ATR to beat
 the spread, which E169 already showed has no edge.
+
+## Lead — E177 direction at BTC E173 alert moments: follow the trend into the alert? (md5 23fd9a68…): FAIL
+Same alerts as E173 (243 validation / 219 final), hold the 4h window, owner spread. Net bp (day t):
+- D4 (last-4h direction), chosen on validation: +18.4 (1.51) -> final +2.2 (-1.05), gross hit 49%.
+- D1 (last-1h): -0.6 / -1.1; always long: +11.9 / -6.7 (BTC drift).
+The alert tells WHEN BTC moves big, not WHICH WAY; the trend going in is a coin flip in the final period.
