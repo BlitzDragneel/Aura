@@ -14,7 +14,8 @@ Claude checks it every 4 hours ("OMEGA: Astra chat watch") and at every daily Ed
 3. One branch: claude/trading-edge-research-bots-gpkvi1. Fetch + merge before pushing, never force-push.
    The live bots run from this branch every 15 minutes: changes to edges/siglab, edges/memory, edges/alerts or the
    workflow need a test run on a copy of bot-state first and a note in the issue.
-4. Owner rules: only XAUUSD, XAGUSD, BTCUSD, NAS100, US30 go to the Telegram channel, signals only; nothing to the
+4. Owner rules (confirmed again 21 Dec: "keep the 5 I'm doing"): research targets XAUUSD, XAGUSD, BTCUSD, NAS100, US30
+   (other markets only as supporting evidence); only these 5 go to the Telegram channel, signals only; nothing to the
    owner's private chat; free tools only; no secrets in files; paper -> testnet -> live only by the owner's hand;
    CREED engine untouched; Fair Line is a separate project; never fabricate.
 5. Disagreements: post the evidence (numbers, file, commit). The registered test decides, not who argues better.

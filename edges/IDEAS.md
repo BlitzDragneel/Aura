@@ -13,7 +13,7 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [ ] **Signal Lab forward review (weekly)**: read bot-state/siglab/signals.json; report per setup x market x trend side;
       if a muted cell has 30+ forward signals with avg > 0, unmute it in edges/siglab/priors.json; if a PAPER cell earns
       PROMISING/CONFIDENT, say so in RESULTS.md.
-- [ ] **Follow the BTC weekend move (from E172, 20 Dec)**: fading CME gaps lost in 8 of 9 cells, i.e. the weekend move
+- [x] **Follow the BTC weekend move (from E172, 20 Dec)** — done as E175: FAIL on fresh 2019-22 data: fading CME gaps lost in 8 of 9 cells, i.e. the weekend move
   tended to continue. Register a NEW plan (follow the gap from the Sunday CME reopen, 1:1 bracket and 24h hold), use
   only weekends from 2019-2022 Binance data + forward weekends after 20 Dec 2026 (E172's 2022-26 sample is spent).
 - [ ] **Range fade only when the E168 model expects a QUIET 4h (bottom 20%) on gold/BTC** (owner's 5 markets; unlike

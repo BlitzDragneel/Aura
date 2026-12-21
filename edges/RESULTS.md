@@ -686,3 +686,11 @@ B2 wait for a 15m close outside, follow: +2.4 / -17.5. B3 fade the break (the ow
 win rate 10-15%. Random direction at B2's entries: -5.9 / -12.0 (control flaw: random sides whose stop was already
 crossed were skipped, so it has ~half the trades). Knowing a big move is coming does not tell which side breaks, and
 neither following nor fading the first break pays after costs.
+
+## Lead — E175 follow the BTC weekend move (md5 0afeea0b…): FAIL on fresh data
+Idea from E172 (fading CME gaps lost). Fresh sample: Binance BTCUSDT 15m 2019-06 -> 2022-05, 96 weekends with a gap
+>= 1%. Net bp at the owner's spread (USD 10), discovery / validation: F1 follow, stop at Friday close, 1-gap target:
++42.8 (t 0.67) / -37.4 (t -0.64) - chosen on discovery, fails validation; F2 hold 24h: -15.2 / -20.7; F3 2-gap target:
++34.5 / +66.3 (t 0.45 / 0.83). On the already-seen 2022-26 weekends the same rules show +46 to +90 bp (t 1.3-2.8):
+the pattern that suggested the idea does not repeat on data it was not found in. No forward record.
+IDEAS.md entry ticked.
