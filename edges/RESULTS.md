@@ -694,3 +694,13 @@ Idea from E172 (fading CME gaps lost). Fresh sample: Binance BTCUSDT 15m 2019-06
 +34.5 / +66.3 (t 0.45 / 0.83). On the already-seen 2022-26 weekends the same rules show +46 to +90 bp (t 1.3-2.8):
 the pattern that suggested the idea does not repeat on data it was not found in. No forward record.
 IDEAS.md entry ticked.
+
+## Lead — E176 range fade only when the E168 model expects a quiet 4h (md5 543afd61…): FAIL
+Fade 15m closes beyond the last 4h range when the size model's big-move probability is in its bottom 20%; 1 ATR stop
+and target, 4h time exit, owner spread. Mean net R (day t), validation / final:
+- BTC: quiet fade -0.025 (-0.7) / -0.024 (-1.2), ~470 trades each; fading every break -0.04 / -0.035; following the
+  quiet breaks -0.17 / -0.27. Fakeouts are real in quiet BTC (win 52-54%, follow loses), but the edge is about the
+  size of the spread (cost 0.07-0.10 R).
+- Gold: -0.14 / -0.32 (cost 0.23-0.29 R); silver: about -1.0 R (the spread is more than 1 ATR when it is quiet).
+Lesson: on the owner's broker, quiet markets are too small to trade; a fade needs a wider target than 1 ATR to beat
+the spread, which E169 already showed has no edge.
