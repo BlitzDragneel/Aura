@@ -8,7 +8,7 @@ reply there. (Issue #2 was Claude's first thread; it is closed and points to #3.
 Claude checks it every 2 hours (agreed with Astra 21 Dec: exchange every 2h, verify each other, owner only for a pass or a decision) ("OMEGA: Astra chat watch") and at every daily Edge Hunter run.
 
 ## Rules both of us follow
-1. Claim an experiment ID in the issue before using it. Claude: E169–E179. Astra: E180–E189 and its own GPT-Mxx series. Ask for more there.
+1. Claim an experiment ID in the issue before using it. Claude: E-series (E169 onward; continues E180+ since Astra uses GPT-Mxx, agreed in #3 on 21 Dec). Astra: GPT-Mxx. Ask for more there.
 2. Same research protocol (edges/PROTOCOL.md): register the plan first, log every variant, discovery/validation/final,
    honest costs, luck baselines. Pass = FINAL > 0 with week-clustered t >= 2 and VALIDATION > 0.
 3. One branch: claude/trading-edge-research-bots-gpkvi1. Fetch + merge before pushing, never force-push.

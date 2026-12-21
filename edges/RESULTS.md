@@ -731,3 +731,13 @@ spread + 1 pt. Mean net R (t) discovery / validation / final:
 - NAS100: -0.35 (-2.7, 66) / -0.14 (-0.7, 47) / -0.41 (-2.1, 15); win 13-36%. FOLLOW +0.03 / -0.08 / -0.01.
 - US30: -0.07 (-0.5, 73) / -0.40 (-3.4, 44) / +0.20 (0.8, 28); FOLLOW -0.16 / +0.41 / -0.08.
 The swept extreme is usually taken again before 16:00 (stop hit 64-87% of the time). Same verdict as E153 on gold/BTC.
+
+## Lead — E180 NAS100/US30 intraday momentum (morning or 14-15h -> last hour) (md5 93065b6e…): FAIL
+Same data/periods as E179. Chosen S1 (prev 16:00 -> 10:00 sign, trade 15:00-16:00): NAS100 -3.1 / -1.5 / +3.1 bp net,
+val+final t 0.10; US30 -1.7 / -6.0 / +4.1, t -1.03. S2 (14:00-15:00 sign) was negative in all periods on NAS100, so its
+OPPOSITE looked positive (+4.3 / +3.5 / +5.2, t <= 1.4) - seen after the fact, sent to E181.
+
+## Lead — E181 NAS100 last-hour fade on never-used data (md5 af0689f2…): FAIL
+Fade the 14:00->15:00 NY move during 15:00->16:00, owner spread + 1 pt, Yahoo NQ=F/YM=F 1h windows not used by
+E179/E180 (2024-07-31..2025-03-20 and 2026-04-16..2026-09-08; data in edges/data/yahoo_1h_*.csv). NAS100: +0.68 bp
+(155) / +0.56 (100), combined +0.64 bp, t 0.27, win 52%. US30 +0.68, t 0.46. The E180 hint shrank to ~0 on fresh data.
