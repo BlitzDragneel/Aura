@@ -1,0 +1,9 @@
+# GPT-M05 · Morning leadership and afternoon returns
+Single preregistered continuation rule. Historical screening only. Independent from M03. https://github.com/axb0306/cme-futures-ohlc/tree/60abd3fb6369c6ce0b6a4a65b0f2562fc96b1264 hourly UTC opening timestamps per supplier. Inputs pinned below.
+GC/GC_1h_20250321_20260415.csv ff533fece10ae251765bbca0a9fd234ce443cd4a
+NQ/NQ_1h_20250321_20260415.csv bc84dfc0f54714e94f55ad10f82c86021f338a49
+SI/SI_1h_20250321_20260415.csv 9408e5cba951f92e1cae7c108ed55ebc6527699b
+YM/YM_1h_20250321_20260415.csv 15c89a0f5e9a5f03cf740d7c63ba97b164f6de14
+
+Primary NQ vs YM, separate GC vs SI replication. For weekdays Mar 24 2025–Apr 14 2026 require valid positive-volume, positive finite OHLC from 10 through 15 inclusive New York (six continuous hourly bars per leg, no duplicate timestamps). No overnight exposure. Exclude nonstandard early closes by requiring the six bars. No other exclusions. Compare returns from 10 open to 11 bar close. Long stronger, short weaker by equal dollars. Skip exact ties. Leave 12–13 hour untouched. Enter both at 13 open, exit at 15 open. Gross bp per dollar of total notional = 5000 * signed difference of simple returns. Net deduct 2 and 5 bp round trip, estimates only. Compare same-day opposite and fixed long-first/short-second and fair random side. Report paired improvement vs fixed and weekly cluster t per M03. 
+Discovery through Aug 2025, validation Sep–Dec 2025, final Jan–Apr 2026. M04 previously examined NQ mornings in 2026, so final is a time split, no claim of fresh live evidence. Require each period >=50 observations, >=10 weeks, positive net5 and better than controls. Final net2 week t >=2.5 and paired uplift t>=2.5. No parameter tuning, no reversing after results. Even a pass requires forward evidence. Verify time and continuity, document contract uncertainty.
