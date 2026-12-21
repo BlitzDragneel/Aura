@@ -659,3 +659,21 @@ vs 47%; within 7 days 67-79% vs 69-80%. Gaps get "filled" no more (within a day,
 Fading the gap after costs: G1 target = fill, 1:1 stop: -94 / -75 / -42 bp (t -2.8 / -1.0 / -1.0); G2 hold 24h:
 -160 / -90 / +5; G3 half-gap target: -78 / -101 / -51. If anything the weekend move continues (fading lost in 8 of 9
 cells), but following the gap was not in the plan; it would need its own plan and fresh data (about 25 gaps a year).
+
+## Lead — E173 clean re-test of E168 with Astra's review fixes (md5 3e1bc386…): PASS Bitcoin, FAIL gold and silver
+Fixes from Astra (issue #3): rows with gapped past/next 4h dropped (weekends, daily closes); 4h15m purge before each
+split; threshold locked from training predictions; alerts de-clustered 1 per 4h; verdict on independent days; baselines
+at the same alert count (volatility now, hour-of-week). Gate: >= 30 alert days, >= 2x base, >= best baseline + 5 pts,
+day-clustered t >= 2, in validation AND final.
+| Market | Period | Alerts (days) | Precision | Base | Vol-now same count | Hour-of-week same count | Day t |
+|---|---|---|---|---|---|---|---|
+| BTC | validation | 238 (141) | 71.0% | 21.1% | 50.8% | 54.6% | 12.4 |
+| BTC | final | 217 (122) | 71.9% | 20.7% | 36.9% | 57.6% | 11.6 |
+| Gold | validation | 27 (26) | 74.1% | 19.3% | 33.3% | 48.1% | 6.1 |
+| Gold | final | 39 (33) | 64.1% | 21.1% | 30.8% | 61.5% | 4.4 |
+| Silver | validation | 24 (24) | 29.2% | 17.7% | 29.2% | 50.0% | 1.2 |
+| Silver | final | 37 (31) | 62.2% | 21.4% | 32.4% | 70.3% | 4.3 |
+BTC alerts were followed by a median 4h range of 2.1-2.3% vs 1.1% normally. Gold fails: too few alert days in
+validation and only +2.6 points over the clock-only baseline in final (most of its skill is "New York hours").
+Action: gold's live big-move alert removed (none had been sent); Bitcoin's stays. Astra's M01 (1h bars, 2h horizon,
+ridge logistic, 2018-26) independently found the same pattern: BTC 67% vs 21% base, direction negative everywhere.

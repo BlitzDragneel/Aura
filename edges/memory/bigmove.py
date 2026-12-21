@@ -1,4 +1,4 @@
-"""Big move in PIPS alert (E168 passed on Bitcoin and gold; silver failed; NAS100/US30 have too little history yet).
+"""Big move in PIPS alert (E168, confirmed for Bitcoin only by the clean re-test E173; gold and silver failed it).
 Each run, per eligible market: retrain the E168 model on all memory, and when the last closed 15m candle scores in the
 top 5% (the same cut as the test) send ONE alert per market per 4 hours: "big move likely in the next 4h, direction
 unknown". Every alert is scored 4 hours later (did the 4h range reach the top 20% of the last 20 days?) and the result
@@ -16,8 +16,9 @@ from edges.auditor.core import INSTR as INSTRUMENTS
 from edges.lead.e168_abs_bigmove import build
 from edges.memory.features import RICH
 
-ELIGIBLE = {"BTCUSD": dict(name="Bitcoin", tested="78% vs 21% normally (Bitcoin, test period Oct 2025 - Dec 2026)"),
-            "XAUUSD": dict(name="Gold", tested="67% vs 21% normally (gold, test period 20 Sep - 20 Dec 2026)")}
+ELIGIBLE = {"BTCUSD": dict(name="Bitcoin", tested="71-72% vs 21% normally (clean re-test E173: 122 separate days, test period Oct 2025 - Dec 2026)")}
+# Gold was live 20-21 Dec (E168) and was removed after the clean re-test E173 (Astra's review, issue #3): its alerts did
+# barely better than the time-of-day schedule alone (64% vs 61%). No gold alert had been sent.
 FEATS = RICH + ["atr_pct", "past4_rel", "past24_rel", "hour", "wd"]
 P = dict(n_estimators=200, num_leaves=15, learning_rate=0.05, verbose=-1)
 

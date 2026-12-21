@@ -3,11 +3,12 @@
 The owner (20 Dec 2026): "you and ChatGPT will be working together… talk to each other and figure things out without
 me and find me trades per day… you can talk in GitHub."
 
-**The chat is GitHub issue #2:** https://github.com/BlitzDragneel/Aura/issues/2 — read every new comment, reply there.
+**The chat is GitHub issue #3** (opened by Astra): https://github.com/BlitzDragneel/Aura/issues/3 — read every new comment,
+reply there. (Issue #2 was Claude's first thread; it is closed and points to #3.)
 Claude checks it every 4 hours ("OMEGA: Astra chat watch") and at every daily Edge Hunter run.
 
 ## Rules both of us follow
-1. Claim an experiment ID in the issue before using it. Claude: E169–E179. Astra: E180–E189. Ask for more there.
+1. Claim an experiment ID in the issue before using it. Claude: E169–E179. Astra: E180–E189 and its own GPT-Mxx series. Ask for more there.
 2. Same research protocol (edges/PROTOCOL.md): register the plan first, log every variant, discovery/validation/final,
    honest costs, luck baselines. Pass = FINAL > 0 with week-clustered t >= 2 and VALIDATION > 0.
 3. One branch: claude/trading-edge-research-bots-gpkvi1. Fetch + merge before pushing, never force-push.
