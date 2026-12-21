@@ -110171,14 +110171,22 @@
     5.866
    ],
    "R": 0.05921,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-21",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 5.95,
+   "outcome": "TP2+BE",
+   "R_ladder": 0.364,
+   "R_tp1": 0.369,
+   "pips": 36.2,
+   "closed_ms": 1797828420000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 274 closed, avg -0.04R, 62% won."
   },
   {
    "id": "LINKUSD-S4-1797812100000",
@@ -110720,7 +110728,7 @@
     3677.02
    ],
    "R": 8.493,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -110729,7 +110737,15 @@
    "day": "2026-12-21",
    "grade_at_issue": "PROMISING",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 3671.5,
+   "outcome": "TP2+BE",
+   "R_ladder": 0.193,
+   "R_tp1": 0.226,
+   "pips": 16.4,
+   "closed_ms": 1797828960000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 482 closed, avg +0.02R, 66% won."
   },
   {
    "id": "SOLUSD-S1-1797828300000",
@@ -110848,11 +110864,11 @@
     "grade": "PROMISING"
    },
    "AVAXUSD S4": {
-    "n": 35,
-    "avg_R": 0.081,
-    "t": 0.58,
-    "win": 0.686,
-    "total_R": 2.85,
+    "n": 36,
+    "avg_R": 0.089,
+    "t": 0.66,
+    "win": 0.694,
+    "total_R": 3.21,
     "grade": "PROMISING"
    },
    "AVAXUSD S5": {
@@ -111496,11 +111512,11 @@
     "grade": "PAPER"
    },
    "XAUUSD S1": {
-    "n": 35,
-    "avg_R": 0.114,
-    "t": 0.92,
-    "win": 0.714,
-    "total_R": 3.98,
+    "n": 36,
+    "avg_R": 0.116,
+    "t": 0.96,
+    "win": 0.722,
+    "total_R": 4.18,
     "grade": "PROMISING"
    },
    "XAUUSD S2": {
@@ -111610,11 +111626,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 482,
+    "n": 483,
     "avg_R": 0.018,
-    "t": 0.47,
-    "win": 0.662,
-    "total_R": 8.5
+    "t": 0.48,
+    "win": 0.663,
+    "total_R": 8.7
    },
    "S2": {
     "n": 481,
@@ -111631,11 +111647,11 @@
     "total_R": -4.58
    },
    "S4": {
-    "n": 498,
-    "avg_R": -0.072,
-    "t": -2.07,
+    "n": 499,
+    "avg_R": -0.071,
+    "t": -2.04,
     "win": 0.635,
-    "total_R": -35.7
+    "total_R": -35.34
    },
    "S5": {
     "n": 291,
@@ -111660,21 +111676,21 @@
    }
   },
   "all": {
-   "n": 2803,
+   "n": 2805,
    "avg_R": -0.004,
-   "t": -0.28,
+   "t": -0.27,
    "win": 0.669,
-   "total_R": -11.88
+   "total_R": -11.32
   },
-  "open": 9
+  "open": 7
  },
  "record_by_context": {
   "S1 | Asia": {
-   "n": 363,
+   "n": 364,
    "avg_R": 0.032,
-   "t": 0.72,
-   "win": 0.661,
-   "total_R": 11.49
+   "t": 0.73,
+   "win": 0.662,
+   "total_R": 11.68
   },
   "S1 | London": {
    "n": 60,
@@ -111698,11 +111714,11 @@
    "total_R": -3.93
   },
   "S1 | expanding": {
-   "n": 16,
-   "avg_R": 0.413,
-   "t": 2.27,
-   "win": 0.875,
-   "total_R": 6.6
+   "n": 17,
+   "avg_R": 0.4,
+   "t": 2.33,
+   "win": 0.882,
+   "total_R": 6.8
   },
   "S1 | late": {
    "n": 29,
@@ -111719,11 +111735,11 @@
    "total_R": 5.83
   },
   "S1 | vol high": {
-   "n": 74,
-   "avg_R": -0.001,
-   "t": -0.01,
-   "win": 0.743,
-   "total_R": -0.05
+   "n": 75,
+   "avg_R": 0.002,
+   "t": 0.02,
+   "win": 0.747,
+   "total_R": 0.14
   },
   "S1 | vol low": {
    "n": 114,
@@ -111740,11 +111756,11 @@
    "total_R": 18.43
   },
   "S1 | with trend": {
-   "n": 482,
+   "n": 483,
    "avg_R": 0.018,
-   "t": 0.47,
-   "win": 0.662,
-   "total_R": 8.5
+   "t": 0.48,
+   "win": 0.663,
+   "total_R": 8.7
   },
   "S2 | Asia": {
    "n": 342,
@@ -111915,11 +111931,11 @@
    "total_R": 3.49
   },
   "S4 | Asia": {
-   "n": 387,
-   "avg_R": -0.117,
-   "t": -2.98,
-   "win": 0.612,
-   "total_R": -45.34
+   "n": 388,
+   "avg_R": -0.116,
+   "t": -2.95,
+   "win": 0.613,
+   "total_R": -44.98
   },
   "S4 | London": {
    "n": 33,
@@ -111964,18 +111980,18 @@
    "total_R": 5.15
   },
   "S4 | normal": {
-   "n": 266,
-   "avg_R": -0.094,
-   "t": -1.97,
-   "win": 0.632,
-   "total_R": -25.01
+   "n": 267,
+   "avg_R": -0.092,
+   "t": -1.94,
+   "win": 0.633,
+   "total_R": -24.65
   },
   "S4 | vol high": {
-   "n": 107,
-   "avg_R": 0.19,
-   "t": 3.18,
-   "win": 0.832,
-   "total_R": 20.29
+   "n": 108,
+   "avg_R": 0.191,
+   "t": 3.24,
+   "win": 0.833,
+   "total_R": 20.66
   },
   "S4 | vol low": {
    "n": 101,
@@ -111992,11 +112008,11 @@
    "total_R": -41.74
   },
   "S4 | with trend": {
-   "n": 274,
-   "avg_R": -0.043,
-   "t": -0.88,
-   "win": 0.624,
-   "total_R": -11.8
+   "n": 275,
+   "avg_R": -0.042,
+   "t": -0.85,
+   "win": 0.625,
+   "total_R": -11.44
   },
   "S5 | London": {
    "n": 209,
@@ -112230,11 +112246,11 @@
   "S1 with": {
    "state": "muted",
    "n": 197,
-   "avg_R": -0.088,
-   "t": -1.69,
+   "avg_R": -0.089,
+   "t": -1.71,
    "win": 0.548,
-   "total_R": -17.42,
-   "signals": 482
+   "total_R": -17.55,
+   "signals": 483
   }
  },
  "adapt_log": [
