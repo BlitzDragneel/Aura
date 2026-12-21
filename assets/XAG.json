@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-21T20:15:50.757557+00:00",
+ "asof": "2026-12-21T20:31:06.849538+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.07,
-  "bar": "2026-12-21T20:00:00+00:00",
+  "price": 42.06,
+  "bar": "2026-12-21T20:15:00+00:00",
   "trend": {
    "15m": {
-    "state": "down",
-    "close": 42.07,
-    "ma20": 42.174,
-    "ma50": 42.474399999999996,
-    "slope_atr": -0.32,
-    "bar": "2026-12-21T20:00:00+00:00"
+    "state": "flat",
+    "close": 42.06,
+    "ma20": 42.175,
+    "ma50": 42.458800000000004,
+    "slope_atr": -0.19,
+    "bar": "2026-12-21T20:15:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 1.02,
   "spot": {
-   "price": 41.989000000000004,
-   "bid": 41.9677,
-   "ask": 42.0103,
-   "spread": 0.0426,
+   "price": 41.9835,
+   "bid": 41.9617,
+   "ask": 42.0053,
+   "spread": 0.0436,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.193
+   "perp_premium_pct": 0.182
   },
   "funding": {
-   "rate": 0.000292411887622,
+   "rate": 0.0002940166872069,
    "next_time": 1797897600000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.07; volatility regime normal (hourly ATR 0.527% of price, 29.4th percentile).",
-    "Spot XAGUSD 41.99; the perpetual trades +0.19% from spot."
+    "Price 42.06; volatility regime normal (hourly ATR 0.527% of price, 29.4th percentile).",
+    "Spot XAGUSD 41.98; the perpetual trades +0.18% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 3542,
+ "runs": 3543,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
