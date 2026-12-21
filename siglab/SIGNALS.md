@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-21 07:45 UTC
+Updated 2026-12-21 08:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-21 07:45 UTC
 
 ## Latest signals
 
+- 21 Dec 08:00 ADAUSD sell S2 @ 0.1299 SL 0.1312 → open
 - 21 Dec 07:30 LTCUSD buy S5 @ 42.54 SL 42.069 → open
 - 21 Dec 07:30 DOGEUSD buy S5 @ 0.04863 SL 0.04812 → open
 - 21 Dec 07:30 BNBUSD buy S5 @ 447.78 SL 444.35 → open
@@ -171,4 +172,3 @@ Updated 2026-12-21 07:45 UTC
 - 20 Dec 13:30 AVAXUSD buy S7 @ 6.103 SL 6.0694 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 87 closed, avg -0.15R, 60% won.
 - 20 Dec 13:30 BNBUSD buy S7 @ 455.84 SL 453.64 → closed SL -1.12R. Stopped out after 30 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.7R). Lesson so far: big move with the trend: 152 closed, avg +0.26R, 80% won.
 - 20 Dec 13:15 SUIUSD buy S7 @ 0.6026 SL 0.5984 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 152 closed, avg +0.26R, 80% won.
-- 20 Dec 13:15 LINKUSD buy S7 @ 8.017 SL 7.9746 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 149 closed, avg +0.26R, 79% won.
