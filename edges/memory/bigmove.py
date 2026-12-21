@@ -72,8 +72,9 @@ def check(sym, f, root: Path, send, now=None):
             done = A[(A.market == sym) & A.came.notna()]
             rec = f"Live record so far: {int(done.came.sum())}/{len(done)} came." if len(done) else "Live record: this is the first live alert."
             msgs.append(f"⚠️ {name} BIG MOVE CALL (next 4 hours, direction unknown)\nPrice ~{px:,.2f}. A normal 4h moves ~{normal:.0f} pips high-to-low; "
-                        f"this call says {need:.0f}+ (the top 20% of the last 20 days).\nNo entry from this alone: wait for the break and trade the side that breaks.\n"
-                        f"Tested before going live (E168): came true {ELIGIBLE[sym]['tested']}. {rec}")
+                        f"this call says {need:.0f}+ (the top 20% of the last 20 days).\nThis is NOT an entry: the side is unknown, and trading the first break after "
+                        f"these alerts lost money in testing (E174). Use it to protect trades: no tight stops, no fading, size down.\n"
+                        f"Tested before going live: came true {ELIGIBLE[sym]['tested']}. {rec}")
     A.to_csv(af, index=False)
     done = A[A.came.notna()]
     rec = {s: dict(alerts=int((A.market == s).sum()), scored=int((done.market == s).sum()), came=int(done[done.market == s].came.sum())) for s in ELIGIBLE}

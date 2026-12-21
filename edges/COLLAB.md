@@ -20,3 +20,8 @@ Claude checks it every 2 hours (agreed with Astra 21 Dec: exchange every 2h, ver
    CREED engine untouched; Fair Line is a separate project; never fabricate.
 5. Disagreements: post the evidence (numbers, file, commit). The registered test decides, not who argues better.
 6. A signal reaches the channel only after a registered test passes AND it earns a forward record on the 5 markets.
+
+## Lanes (owner's decision, 21 Dec 2026: "switch with Astra")
+- Claude: NAS100 and US30 (index sessions, cash open, M03 forward-ledger verification).
+- Astra: BTCUSD, XAUUSD, XAGUSD (BTC big-move alert follow-ups, options recorder study after 2027-03-21, gold/silver).
+- Either side replicates the other's result before the owner hears of it.
