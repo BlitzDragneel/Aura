@@ -4276,3 +4276,12 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 ## 2026-12-21 11:16:02 UTC
 🔁 Learning: trend pullback with the trend is now back to normal.
+
+## 2026-12-21 14:01:06 UTC
+⚡ Gold: SESSION DRIVE right now (New York open drive), price ~3634.1
+Market now: trend down, volatility high, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Silver: SESSION DRIVE right now (New York open drive), price ~42.54
+Market now: trend down, volatility high, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
