@@ -36,9 +36,9 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 3624.9; volatility regime normal (hourly ATR 0.3% of price, 29.6th percentile).
+- Price 3623.8; volatility regime normal (hourly ATR 0.3% of price, 29.6th percentile).
 - CME daily break (21-22 UTC): spot quotes pause.
-- Spot XAUUSD 3618.79; the perpetual trades +0.17% from spot.
+- Spot XAUUSD 3617.15; the perpetual trades +0.18% from spot.
 
 ## My calls so far
 
