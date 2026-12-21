@@ -200,3 +200,9 @@ def summary(C):
 
 if __name__ == "__main__":
     main(sys.argv[1])
+    # M03 consumes only the archived NAS100 CSV. Isolate it from all call paths.
+    try:
+        from edges.lead.gpt_m03 import run as record_index_reversal
+        record_index_reversal(sys.argv[1])
+    except Exception as exc:
+        print("M03 paper ledger error", type(exc).__name__, str(exc))
