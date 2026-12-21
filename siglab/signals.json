@@ -112488,14 +112488,22 @@
     1522.06
    ],
    "R": 16.029,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-21",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 1490.88,
+   "outcome": "SL",
+   "R_ladder": -1.062,
+   "R_tp1": -1.062,
+   "pips": -170.3,
+   "closed_ms": 1797863400000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 30 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 135 closed, avg +0.00R, 71% won."
   },
   {
    "id": "SOLUSD-S5-1797861600000",
@@ -112581,6 +112589,37 @@
     7.8268
    ],
    "R": 0.06514,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-21",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "LTCUSD-S1-1797863400000",
+   "symbol": "LTCUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "New York",
+    "with_trend": true
+   },
+   "logged_ms": 1797863400000,
+   "ref_price": 41.66,
+   "stop": 42.064,
+   "targets": [
+    41.46,
+    41.25,
+    40.92
+   ],
+   "R": 0.4036,
    "status": "open",
    "target_odds": [
     60,
@@ -112908,11 +112947,11 @@
     "grade": "PAPER"
    },
    "ETHUSD S5": {
-    "n": 21,
-    "avg_R": 0.201,
-    "t": 1.13,
-    "win": 0.762,
-    "total_R": 4.22,
+    "n": 22,
+    "avg_R": 0.144,
+    "t": 0.8,
+    "win": 0.727,
+    "total_R": 3.16,
     "grade": "PROMISING"
    },
    "ETHUSD S6": {
@@ -113466,11 +113505,11 @@
     "total_R": -34.4
    },
    "S5": {
-    "n": 297,
-    "avg_R": 0.034,
-    "t": 0.73,
-    "win": 0.694,
-    "total_R": 10.04
+    "n": 298,
+    "avg_R": 0.03,
+    "t": 0.65,
+    "win": 0.691,
+    "total_R": 8.98
    },
    "S6": {
     "n": 362,
@@ -113488,11 +113527,11 @@
    }
   },
   "all": {
-   "n": 2852,
-   "avg_R": -0.008,
-   "t": -0.54,
-   "win": 0.667,
-   "total_R": -23.34
+   "n": 2853,
+   "avg_R": -0.009,
+   "t": -0.57,
+   "win": 0.666,
+   "total_R": -24.4
   },
   "open": 6
  },
@@ -113834,25 +113873,25 @@
    "total_R": 0.31
   },
   "S5 | New York": {
-   "n": 84,
-   "avg_R": 0.116,
-   "t": 1.18,
-   "win": 0.69,
-   "total_R": 9.74
+   "n": 85,
+   "avg_R": 0.102,
+   "t": 1.04,
+   "win": 0.682,
+   "total_R": 8.68
   },
   "S5 | against trend": {
-   "n": 135,
-   "avg_R": 0.0,
-   "t": 0.0,
-   "win": 0.711,
-   "total_R": 0.02
+   "n": 136,
+   "avg_R": -0.008,
+   "t": -0.13,
+   "win": 0.706,
+   "total_R": -1.04
   },
   "S5 | compressed": {
-   "n": 162,
-   "avg_R": 0.107,
-   "t": 1.8,
-   "win": 0.753,
-   "total_R": 17.38
+   "n": 163,
+   "avg_R": 0.1,
+   "t": 1.68,
+   "win": 0.748,
+   "total_R": 16.32
   },
   "S5 | expanding": {
    "n": 20,
@@ -113883,11 +113922,11 @@
    "total_R": -6.59
   },
   "S5 | vol normal": {
-   "n": 184,
-   "avg_R": 0.111,
-   "t": 1.95,
-   "win": 0.75,
-   "total_R": 20.43
+   "n": 185,
+   "avg_R": 0.105,
+   "t": 1.84,
+   "win": 0.746,
+   "total_R": 19.37
   },
   "S5 | with trend": {
    "n": 162,

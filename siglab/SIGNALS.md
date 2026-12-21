@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-21 14:16 UTC
+Updated 2026-12-21 14:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -43,7 +43,7 @@ Updated 2026-12-21 14:16 UTC
 | ETHUSD S2 | 36 | 0.02 | 0.16 | 0.722 | PROMISING |
 | ETHUSD S3 | 35 | 0.002 | 0.01 | 0.629 | PROMISING |
 | ETHUSD S4 | 37 | -0.102 | -0.81 | 0.649 | PAPER |
-| ETHUSD S5 | 21 | 0.201 | 1.13 | 0.762 | PROMISING |
+| ETHUSD S5 | 22 | 0.144 | 0.8 | 0.727 | PROMISING |
 | ETHUSD S6 | 26 | -0.023 | -0.12 | 0.615 | PAPER |
 | ETHUSD S7 | 20 | 0.462 | 3.13 | 0.9 | PROMISING |
 | LINKUSD S1 | 35 | -0.241 | -1.66 | 0.514 | PAPER |
@@ -112,10 +112,11 @@ Updated 2026-12-21 14:16 UTC
 
 ## Latest signals
 
+- 21 Dec 14:30 LTCUSD sell S1 @ 41.66 SL 42.064 → open
 - 21 Dec 14:00 LINKUSD buy S5 @ 7.737 SL 7.6719 → open
 - 21 Dec 14:00 AVAXUSD buy S5 @ 5.78 SL 5.7298 → open
 - 21 Dec 14:00 SOLUSD buy S5 @ 57.76 SL 57.24 → open
-- 21 Dec 14:00 ETHUSD buy S5 @ 1490.88 SL 1474.85 → open
+- 21 Dec 14:00 ETHUSD buy S5 @ 1490.88 SL 1474.85 → closed SL -1.06R. Stopped out after 30 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 135 closed, avg +0.00R, 71% won.
 - 21 Dec 14:00 XAGUSD sell S5 @ 42.54 SL 42.848 → closed TP3 +0.39R. TP3 after 11 min (best 0.6R, worst -0.2R). Lesson so far: session drive with the trend: 160 closed, avg +0.06R, 68% won.
 - 21 Dec 14:00 XAUUSD sell S5 @ 3634.1 SL 3648.6 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 160 closed, avg +0.06R, 68% won.
 - 21 Dec 09:00 SUIUSD buy S3 @ 0.5739 SL 0.567364 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 265 closed, avg -0.04R, 67% won.
@@ -171,4 +172,3 @@ Updated 2026-12-21 14:16 UTC
 - 21 Dec 01:00 BNBUSD sell S4 @ 448.02 SL 452.03 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 218 closed, avg -0.12R, 64% won.
 - 21 Dec 01:00 BTCUSD sell S4 @ 45968.5 SL 46469.71 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 269 closed, avg -0.05R, 62% won.
 - 21 Dec 00:30 ETHUSD sell S4 @ 1533.19 SL 1551.72 → closed TP3 +0.77R. TP3 after 97 min (best 1.5R, worst -0.0R). Lesson so far: fib pullback against the trend: 219 closed, avg -0.12R, 64% won.
-- 21 Dec 00:30 XAGUSD buy S2 @ 43.56 SL 43.38 → closed SL -1.17R. Stopped out after 25 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout with the trend: 274 closed, avg +0.09R, 73% won.
