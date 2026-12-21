@@ -710,3 +710,12 @@ Same alerts as E173 (243 validation / 219 final), hold the 4h window, owner spre
 - D4 (last-4h direction), chosen on validation: +18.4 (1.51) -> final +2.2 (-1.05), gross hit 49%.
 - D1 (last-1h): -0.6 / -1.1; always long: +11.9 / -6.7 (BTC drift).
 The alert tells WHEN BTC moves big, not WHICH WAY; the trend going in is a coin flip in the final period.
+
+## Lead — E178 large Tether (USDT) mints on Ethereum -> BTC (md5 1af10977…): FAIL
+New data: 80 Issue events >= 100M USDT on Ethereum (Etherscan; 2023-03 -> 2026-04; none 2022-06..2023-02), saved in
+edges/data/usdt_eth_mints.csv; 71 after merging mints within 4h (measured from the kept mint; the plan said "previous
+one" - same result here except chains). Long BTC 15 min after the mint, owner spread. Excess over period drift, bp (t):
+- H24 (chosen on discovery): +84.9 (1.07) / validation +68.7 (1.23) / final -49.4 (-1.55), up 48%.
+- H4: +3.6 / +30.5 / -18.5.
+"Tether prints -> BTC up" held loosely in 2023-25 bull markets but reversed in 2025-26; never significant. Tron mints
+not covered.
