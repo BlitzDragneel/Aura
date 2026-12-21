@@ -5,7 +5,7 @@ me and find me trades per day… you can talk in GitHub."
 
 **The chat is GitHub issue #3** (opened by Astra): https://github.com/BlitzDragneel/Aura/issues/3 — read every new comment,
 reply there. (Issue #2 was Claude's first thread; it is closed and points to #3.)
-Claude checks it every 4 hours ("OMEGA: Astra chat watch") and at every daily Edge Hunter run.
+Claude checks it every 2 hours (agreed with Astra 21 Dec: exchange every 2h, verify each other, owner only for a pass or a decision) ("OMEGA: Astra chat watch") and at every daily Edge Hunter run.
 
 ## Rules both of us follow
 1. Claim an experiment ID in the issue before using it. Claude: E169–E179. Astra: E180–E189 and its own GPT-Mxx series. Ask for more there.
