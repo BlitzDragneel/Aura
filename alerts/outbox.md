@@ -4199,3 +4199,20 @@ Earning trust: ADAUSD S1 (PROMISING, 35 closed, +0.03R), ADAUSD S3 (PROMISING, 3
 
 ## 2026-12-20 23:15:50 UTC
 👀 Bitcoin day: WATCH at 46,254.00. Big move likely, direction unknown. scout: 48% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-21 00:01:41 UTC
+⚡ Gold: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~3679.9
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+⚡ Gold: BIG MOVE under way right now (moved +17.50 in the last hour, twice its normal hourly range), price ~3679.9
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.
+
+⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~43.43
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Silver: BIG MOVE under way right now (moved +0.44 in the last hour, twice its normal hourly range), price ~43.43
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
