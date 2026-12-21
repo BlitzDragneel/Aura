@@ -677,3 +677,12 @@ BTC alerts were followed by a median 4h range of 2.1-2.3% vs 1.1% normally. Gold
 validation and only +2.6 points over the clock-only baseline in final (most of its skill is "New York hours").
 Action: gold's live big-move alert removed (none had been sent); Bitcoin's stays. Astra's M01 (1h bars, 2h horizon,
 ridge logistic, 2018-26) independently found the same pattern: BTC 67% vs 21% base, direction negative everywhere.
+
+## Lead — E174 trading the break at BTC big-move alert moments (md5 5fc11933…): FAIL
+E173 alerts (BTC, purged, locked threshold, 1 per 4h). Past-hour range at the alert; costs at the owner's broker spread
+(USD 10) and 0.14% stress. Net bp per trade at USD 10, validation / final (trades ~200 each):
+B1 stop orders both sides, 2x-range target: +16.5 (t 2.3) / -10.8 (t -1.0) - chosen on validation, fails final.
+B2 wait for a 15m close outside, follow: +2.4 / -17.5. B3 fade the break (the owner's "fakeout" idea): -5.4 / -0.7,
+win rate 10-15%. Random direction at B2's entries: -5.9 / -12.0 (control flaw: random sides whose stop was already
+crossed were skipped, so it has ~half the trades). Knowing a big move is coming does not tell which side breaks, and
+neither following nor fading the first break pays after costs.
