@@ -1,11 +1,11 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-21 09:15 UTC
+Updated 2026-12-21 09:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 36 | 0.054 | 0.38 | 0.694 | PROMISING |
-| ADAUSD S2 | 35 | -0.062 | -0.47 | 0.657 | PAPER |
+| ADAUSD S2 | 36 | -0.034 | -0.26 | 0.667 | PAPER |
 | ADAUSD S3 | 30 | 0.197 | 1.37 | 0.767 | PROMISING |
 | ADAUSD S4 | 37 | -0.236 | -1.85 | 0.568 | PAPER |
 | ADAUSD S5 | 16 | 0.094 | 0.44 | 0.688 | PROMISING |
@@ -128,7 +128,7 @@ Updated 2026-12-21 09:15 UTC
 - 21 Dec 08:15 XRPUSD sell S1 @ 0.7666 SL 0.7731 → open
 - 21 Dec 08:15 SOLUSD sell S2 @ 58.82 SL 59.45 → closed TP3 +0.78R. TP3 after 44 min (best 1.6R, worst -0.1R). Lesson so far: breakout with the trend: 278 closed, avg +0.09R, 73% won.
 - 21 Dec 08:15 BTCUSD sell S1 @ 45726.9 SL 46164.36 → open
-- 21 Dec 08:00 ADAUSD sell S2 @ 0.1299 SL 0.1312 → open
+- 21 Dec 08:00 ADAUSD sell S2 @ 0.1299 SL 0.1312 → closed TP3 +0.94R. TP3 after 88 min (best 1.7R, worst -0.2R). Lesson so far: breakout with the trend: 279 closed, avg +0.09R, 73% won.
 - 21 Dec 07:30 LTCUSD buy S5 @ 42.54 SL 42.069 → closed SL -1.05R. Stopped out after 51 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 131 closed, avg +0.03R, 73% won.
 - 21 Dec 07:30 DOGEUSD buy S5 @ 0.04863 SL 0.04812 → closed SL -1.06R. Stopped out after 48 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 131 closed, avg +0.03R, 73% won.
 - 21 Dec 07:30 BNBUSD buy S5 @ 447.78 SL 444.35 → closed SL -1.08R. Stopped out after 47 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 131 closed, avg +0.03R, 73% won.
