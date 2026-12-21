@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-21 08:46 UTC
+Updated 2026-12-21 08:55 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -41,7 +41,7 @@ Updated 2026-12-21 08:46 UTC
 | DOGEUSD S7 | 19 | -0.017 | -0.11 | 0.737 | PAPER |
 | ETHUSD S1 | 36 | -0.048 | -0.35 | 0.639 | PAPER |
 | ETHUSD S2 | 36 | 0.02 | 0.16 | 0.722 | PROMISING |
-| ETHUSD S3 | 34 | -0.009 | -0.06 | 0.618 | PAPER |
+| ETHUSD S3 | 35 | 0.002 | 0.01 | 0.629 | PROMISING |
 | ETHUSD S4 | 37 | -0.102 | -0.81 | 0.649 | PAPER |
 | ETHUSD S5 | 21 | 0.201 | 1.13 | 0.762 | PROMISING |
 | ETHUSD S6 | 26 | -0.023 | -0.12 | 0.615 | PAPER |
@@ -149,7 +149,7 @@ Updated 2026-12-21 08:46 UTC
 - 21 Dec 04:45 XAUUSD buy S1 @ 3671.5 SL 3663.01 → closed TP2+BE +0.19R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 482 closed, avg +0.02R, 66% won.
 - 21 Dec 04:00 XAGUSD buy S1 @ 43.17 SL 42.971 → closed TP3 +0.45R. TP3 after 42 min (best 1.0R, worst -0.7R). Lesson so far: trend pullback with the trend: 481 closed, avg +0.02R, 66% won.
 - 21 Dec 03:00 BNBUSD sell S2 @ 444.26 SL 448.64 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 277 closed, avg +0.09R, 73% won.
-- 21 Dec 03:00 ETHUSD buy S3 @ 1497.62 SL 1476.24 → open
+- 21 Dec 03:00 ETHUSD buy S3 @ 1497.62 SL 1476.24 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 262 closed, avg -0.03R, 68% won.
 - 21 Dec 03:00 ETHUSD sell S2 @ 1497.62 SL 1519.0 → closed SL -1.05R. Stopped out after 203 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). Lesson so far: breakout with the trend: 276 closed, avg +0.09R, 73% won.
 - 21 Dec 03:00 BTCUSD sell S2 @ 45621.3 SL 46173.94 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 275 closed, avg +0.09R, 73% won.
 - 21 Dec 02:45 SUIUSD sell S1 @ 0.582 SL 0.589636 → open
