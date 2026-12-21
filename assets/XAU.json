@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-21T08:30:58.497606+00:00",
+ "asof": "2026-12-21T08:46:01.306015+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3649.9,
-  "bar": "2026-12-21T08:15:00+00:00",
+  "price": 3647.1,
+  "bar": "2026-12-21T08:30:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 3649.9,
-    "ma20": 3661.505,
-    "ma50": 3665.9179999999997,
-    "slope_atr": 0.0,
-    "bar": "2026-12-21T08:15:00+00:00"
+    "close": 3647.1,
+    "ma20": 3661.0,
+    "ma50": 3665.592,
+    "slope_atr": -0.07,
+    "bar": "2026-12-21T08:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.45,
   "spot": {
-   "price": 3644.475,
-   "bid": 3644.156,
-   "ask": 3644.794,
+   "price": 3642.29,
+   "bid": 3641.971,
+   "ask": 3642.609,
    "spread": 0.638,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.149
+   "perp_premium_pct": 0.132
   },
   "funding": {
-   "rate": 5.29068813941e-05,
+   "rate": 5.68835675911e-05,
    "next_time": 1797868800000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3649.9; volatility regime normal (hourly ATR 0.316% of price, 30.9th percentile).",
-    "Spot XAUUSD 3644.47; the perpetual trades +0.15% from spot."
+    "Price 3647.1; volatility regime normal (hourly ATR 0.316% of price, 30.9th percentile).",
+    "Spot XAUUSD 3642.29; the perpetual trades +0.13% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 3493,
+ "runs": 3494,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
