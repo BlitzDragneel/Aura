@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-21 07:30 UTC
+Updated 2026-12-21 07:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -100,7 +100,7 @@ Updated 2026-12-21 07:30 UTC
 | XAUUSD S3 | 35 | -0.063 | -0.62 | 0.743 | PAPER |
 | XAUUSD S4 | 36 | 0.068 | 0.57 | 0.694 | PROMISING |
 | XAUUSD S5 | 24 | -0.053 | -0.38 | 0.708 | PAPER |
-| XAUUSD S6 | 25 | -0.089 | -0.57 | 0.64 | PAPER |
+| XAUUSD S6 | 26 | -0.078 | -0.52 | 0.654 | PAPER |
 | XAUUSD S7 | 22 | 0.043 | 0.31 | 0.773 | PROMISING |
 | XRPUSD S1 | 35 | 0.258 | 1.98 | 0.8 | PROMISING |
 | XRPUSD S2 | 35 | 0.048 | 0.35 | 0.714 | PROMISING |
@@ -128,7 +128,7 @@ Updated 2026-12-21 07:30 UTC
 - 21 Dec 07:00 ETHUSD buy S6 @ 1518.11 SL 1500.93 → open
 - 21 Dec 07:00 BTCUSD buy S6 @ 45842.0 SL 45408.89 → open
 - 21 Dec 07:00 XAGUSD buy S6 @ 42.98 SL 42.714 → open
-- 21 Dec 07:00 XAUUSD sell S6 @ 3659.1 SL 3670.23 → open
+- 21 Dec 07:00 XAUUSD sell S6 @ 3659.1 SL 3670.23 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 100 closed, avg -0.07R, 57% won.
 - 21 Dec 06:45 LTCUSD sell S2 @ 42.53 SL 42.997 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 206 closed, avg -0.15R, 61% won.
 - 21 Dec 06:45 ADAUSD sell S1 @ 0.1305 SL 0.13185 → open
 - 21 Dec 06:30 AVAXUSD buy S2 @ 5.958 SL 5.9029 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 205 closed, avg -0.15R, 61% won.
