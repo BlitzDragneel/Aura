@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-21 05:01 UTC
+Updated 2026-12-21 05:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-21 05:01 UTC
 
 ## Latest signals
 
+- 21 Dec 05:15 LINKUSD sell S1 @ 7.798 SL 7.8734 → open
+- 21 Dec 05:15 AVAXUSD sell S1 @ 5.932 SL 5.9873 → open
 - 21 Dec 04:45 SOLUSD sell S1 @ 59.08 SL 59.829 → open
 - 21 Dec 04:45 XAUUSD buy S1 @ 3671.5 SL 3663.01 → closed TP2+BE +0.19R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 482 closed, avg +0.02R, 66% won.
 - 21 Dec 04:00 XAGUSD buy S1 @ 43.17 SL 42.971 → closed TP3 +0.45R. TP3 after 42 min (best 1.0R, worst -0.7R). Lesson so far: trend pullback with the trend: 481 closed, avg +0.02R, 66% won.
@@ -170,5 +172,3 @@ Updated 2026-12-21 05:01 UTC
 - 20 Dec 03:15 XAUUSD sell S7 @ 3659.5 SL 3666.82 → closed SL -1.03R. Stopped out after 1185 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Lesson so far: big move with the trend: 158 closed, avg +0.25R, 80% won.
 - 20 Dec 03:00 XAUUSD buy S3 @ 3662.2 SL 3654.88 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 259 closed, avg -0.03R, 67% won.
 - 20 Dec 02:45 XAGUSD sell S2 @ 42.94 SL 43.12 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 272 closed, avg +0.09R, 73% won.
-- 20 Dec 02:30 LINKUSD buy S3 @ 7.833 SL 7.7791 → closed SL -1.09R. Stopped out after 33 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Lesson so far: stretch fade with the trend: 178 closed, avg +0.04R, 67% won.
-- 20 Dec 02:30 DOGEUSD buy S3 @ 0.04944 SL 0.049012 → closed SL -1.07R. Stopped out after 33 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 1.1R). Lesson so far: stretch fade with the trend: 178 closed, avg +0.04R, 67% won.
