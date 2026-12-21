@@ -40,6 +40,7 @@ self.addEventListener("fetch", (e) => {
   if (req.method !== "GET") return;
   const url = new URL(req.url);
   if (url.origin !== location.origin) return;
+  if (url.pathname.startsWith("/api/")) return;   /* live server calls are never cached */
 
   if (req.mode === "navigate" || req.destination === "document") {
     e.respondWith((async () => {
@@ -87,4 +88,25 @@ self.addEventListener("message", (e) => {
   if (e.data === "cache-now") {
     e.waitUntil((async () => { try { const c = await caches.open(CACHE); await c.add(new Request("./", { cache: "reload" })); } catch (err) {} })());
   }
+});
+
+/* ---- the daily verse, delivered by the server at the time the reader chose ---- */
+self.addEventListener("push", (e) => {
+  let d = {};
+  try { d = e.data ? e.data.json() : {}; } catch (err) { d = { title: "The Scroll", body: e.data ? e.data.text() : "" }; }
+  const title = String(d.title || "Today\u2019s verse").slice(0, 80);
+  const body = String(d.body || "Open The Scroll for today\u2019s verse.").slice(0, 600);
+  e.waitUntil(self.registration.showNotification(title, {
+    body, icon: "icon-192.png", badge: "icon-192-maskable.png", tag: d.tag || "daily-verse", renotify: true,
+    data: { url: typeof d.url === "string" && d.url.startsWith("/") ? d.url : "/#/today" }
+  }));
+});
+self.addEventListener("notificationclick", (e) => {
+  e.notification.close();
+  const target = new URL((e.notification.data && e.notification.data.url) || "/#/today", self.location.origin).href;
+  e.waitUntil((async () => {
+    const cs = await self.clients.matchAll({ type: "window", includeUncontrolled: true });
+    for (const c of cs) { if (c.url.startsWith(self.location.origin)) { try { await c.focus(); if ("navigate" in c) await c.navigate(target); } catch (err) {} return; } }
+    await self.clients.openWindow(target);
+  })());
 });

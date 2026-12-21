@@ -8926,8 +8926,11 @@ try{
    WHAT'S NEW \u2014 shown once after an update, never on a first open.
    Add a new entry at the TOP when you publish; keep each line plain.
    --------------------------------------------------------------- */
-const APP_VERSION="2026.12.20";
+const APP_VERSION="2026.12.21";
 const CHANGELOG=[
+  {v:"2026.12.21", items:[
+    "New: Daily verse \u2014 a new verse on your lock screen every day, at the time you choose. Tap it to read on. (On iPhone, add The Scroll to your Home Screen first.)"
+  ]},
   {v:"2026.12.20", items:[
     "New: Today\u2019s verse \u2014 the date, the time, a verse for the day and how far through the year you are, with a full-screen mode that keeps the screen awake.",
     "New: verse wallpapers. Turn today\u2019s verse, or any verse you hold in the reader, into a picture sized to your phone and set it as your home or lock screen.",
@@ -9725,6 +9728,15 @@ body[data-base="dark"] #chapterText .vn, body[data-base="dark"] .xrefdot{ color:
 :is(p,.lead,.home-foot,.tiny) > a:not(.btn):not(.chip){ text-decoration:underline; text-underline-offset:2px; }
 button.set-chev{ border:0; background:none; font:inherit; color:var(--tx-3); min-width:36px; min-height:36px; margin-left:auto; cursor:pointer; border-radius:8px; }
 
+
+
+/* ---- daily push 2026.12.21 ---- */
+.dp-time{ display:flex; align-items:center; gap:10px; margin:6px 0 14px; }
+.dp-time input{ font:inherit; font-size:22px; padding:8px 12px; border-radius:12px; border:1px solid var(--line-2); background:var(--paper); color:var(--tx); min-height:48px; }
+.dp-on{ display:flex; align-items:center; gap:8px; padding:10px 12px; border-radius:12px; background:var(--vellum-2); border:1px solid var(--ok,var(--line)); margin:0 0 12px; font-size:14px; }
+.dp-prev{ border:1px solid var(--line); border-radius:14px; background:var(--paper); padding:12px 14px; margin:6px 0 14px; display:flex; gap:12px; align-items:flex-start; box-shadow:0 8px 22px -16px rgba(0,0,0,.5); }
+.dp-prev img{ width:34px; height:34px; border-radius:8px; flex:none; }
+.dp-prev b{ display:block; font-size:14px; } .dp-prev span{ display:block; font-size:13px; color:var(--tx-2); line-height:1.45; margin-top:2px; }
 
 /* ---- today 2026.12.20: verse screen + wallpapers ---- */
 .td{ position:relative; overflow:hidden; border-radius:22px; margin:0 0 16px; min-height:min(78vh,640px); color:#f6efdc;
@@ -10898,6 +10910,107 @@ HELP_KB.push(
   a:"Tap <b>Verse wallpaper</b> on Home (or press and hold any verse and choose <b>Wallpaper</b>). The app makes a picture of the verse sized to your phone, with how far through the year you are. Save it, then set it as your wallpaper from Photos or Gallery. A live widget on the home screen needs a store app, which The Scroll is not yet.",v:"today",b:"Open Today\u2019s verse"},
  {id:"today",t:"Today\u2019s verse, full screen",k:"today daily verse clock bedside standby full screen screen awake night display",
   a:"<b>Today\u2019s verse</b> shows the date, the time, a verse for the day and how far through the year you are. <b>Full screen</b> keeps the screen awake for a bedside or desk display; tap to close it.",v:"today",b:"Open Today\u2019s verse"}
+);
+HELP_IDX=null;
+
+
+/* ============================================================
+   DAILY PUSH 2026.12.21 — a verse on the lock screen every day.
+   The app's server (on Railway) sends a notification at the time
+   the reader picks, in their own time zone. The browser gives the
+   server only a push address: no name, no account.
+   ============================================================ */
+const MAIN_URL="https://the-scroll-production.up.railway.app/";
+function dpLocal(){ const d=store.get("dailyPush",null); return (d&&typeof d==="object"&&Number.isInteger(d.h)&&Number.isInteger(d.m))?d:null; }
+function dpTimeStr(h,m){ const d=new Date(); d.setHours(h,m,0,0); return d.toLocaleTimeString([], {hour:"numeric",minute:"2-digit"}); }
+function b64urlToBytes(b){ b=String(b).replace(/-/g,"+").replace(/_/g,"/"); const s=atob(b+"===".slice((b.length+3)%4)); const u=new Uint8Array(s.length); for(let i=0;i<s.length;i++) u[i]=s.charCodeAt(i); return u; }
+async function dpKey(){ try{ const r=await fetch("/api/push/key",{cache:"no-store"}); if(!r.ok) return null; const j=await r.json(); return j&&j.key||null; }catch(e){ return null; } }
+async function dpState(){
+  const iOS=isIOSDevice(), standalone=isStandalone();
+  if(!("serviceWorker" in navigator) || !canRegisterSW()) return {k:"nosupport"};
+  if(!("PushManager" in window) || !("Notification" in window)) return {k: iOS&&!standalone ? "ios-install" : "nosupport"};
+  const key=await dpKey(); if(!key) return {k:"noserver"};
+  if(Notification.permission==="denied") return {k:"denied",key};
+  let sub=null; try{ const reg=await navigator.serviceWorker.ready; sub=await reg.pushManager.getSubscription(); }catch(e){}
+  const loc=dpLocal();
+  return {k:(sub&&loc)?"on":"off",key,sub,loc};
+}
+function dpPreview(){
+  const w=(typeof todayVerse==="function")?todayVerse():null; if(!w) return "";
+  const txt=verseShown(w.id,w.ch,w.v);
+  return `<div class="dp-prev" aria-label="What the notification looks like"><img src="${ICON_192}" alt=""><div><b>${esc(bookName(w.id)+" "+w.ch+":"+w.v)}</b><span>${esc(txt.length>140?txt.slice(0,137)+"\u2026":txt)}</span></div></div>`;
+}
+async function dailyOpen(){
+  openSheet("Daily verse on your lock screen",`<div id="dpBody"><p class="tiny muted">Checking this phone\u2026</p></div>`);
+  dpPaint();
+}
+async function dpPaint(){
+  const el=document.getElementById("dpBody"); if(!el) return;
+  const st=await dpState(); const loc=st.loc||{h:7,m:0};
+  const timeIn=`<label class="dp-time"><span class="tiny">Send it at</span><input type="time" id="dpTime" value="${String(loc.h).padStart(2,"0")}:${String(loc.m).padStart(2,"0")}"></label>`;
+  let h="";
+  if(st.k==="ios-install") h=`<p>On iPhone and iPad, daily verses need The Scroll on your Home Screen first:</p>
+    <ol class="wp-steps"><li>In Safari, tap <b>Share</b> (the square with an arrow).</li><li>Tap <b>Add to Home Screen</b>, then <b>Add</b>.</li><li>Open The Scroll from its new icon and come back here.</li></ol>
+    <p class="tiny muted">Needs iOS 16.4 or later.</p>`;
+  else if(st.k==="nosupport") h=`<p>This browser can\u2019t receive notifications. Try Chrome on Android, or Safari on iPhone with the app added to the Home Screen.</p><p class="tiny muted">You can still use <b>Verse wallpaper</b> to put a verse on your screen.</p>`;
+  else if(st.k==="noserver") h=`<p>Daily verses are sent from The Scroll\u2019s main address. Open it there, install it, and switch them on:</p>
+    <div class="row"><a class="btn pri" href="${MAIN_URL}#/today">Open the main address</a></div>
+    <p class="tiny muted" style="margin-top:10px">Bring your settings with you: <a href="javascript:void(0)" onclick="copyPrefsLink()">copy your settings link</a>.</p>`;
+  else if(st.k==="denied") h=`<p>Notifications are blocked for The Scroll. To allow them:</p>
+    <ul class="wp-steps"><li><b>Android:</b> tap the lock or \u24d8 icon by the address, then <b>Notifications \u2192 Allow</b>. If installed, long-press the app icon \u2192 <b>App info \u2192 Notifications</b>.</li><li><b>iPhone:</b> <b>Settings \u2192 Notifications \u2192 The Scroll \u2192 Allow Notifications</b>.</li></ul>
+    <div class="row"><button class="btn" onclick="dpPaint()">I\u2019ve allowed it</button></div>`;
+  else if(st.k==="on") h=`<div class="dp-on">\u2713 Daily verse is on \u2014 every day at <b>${esc(dpTimeStr(loc.h,loc.m))}</b>.</div>
+    ${dpPreview()}${timeIn}
+    <div class="row"><button class="btn pri" onclick="dpSubscribe()">Save new time</button><button class="btn" onclick="dpTest()">Send one now</button><button class="btn ghost" onclick="dpOff()">Turn off</button></div>`;
+  else h=`<p style="margin-top:0">A new verse arrives on your lock screen every day, at the time you choose. Tap it to open the verse in The Scroll.</p>
+    ${dpPreview()}${timeIn}
+    <div class="row"><button class="btn pri" onclick="dpSubscribe()">Turn on daily verse</button></div>
+    <p class="tiny muted" style="margin-top:10px">Your phone will ask to allow notifications. The server keeps only this phone\u2019s notification address, the time and your time zone \u2014 no name, no account.</p>`;
+  el.innerHTML=h;
+}
+async function dpSubscribe(){
+  const t=(document.getElementById("dpTime")||{}).value||"07:00";
+  const [h,m]=t.split(":").map(x=>parseInt(x,10)); if(!(h>=0&&h<=23&&m>=0&&m<=59)){ toast("Pick a time first."); return; }
+  try{
+    const key=await dpKey(); if(!key){ dpPaint(); return; }
+    const perm=Notification.permission==="granted"?"granted":await Notification.requestPermission();
+    if(perm!=="granted"){ toast("Notifications weren\u2019t allowed."); dpPaint(); return; }
+    const reg=await navigator.serviceWorker.ready;
+    let sub=await reg.pushManager.getSubscription();
+    if(!sub) sub=await reg.pushManager.subscribe({userVisibleOnly:true,applicationServerKey:b64urlToBytes(key)});
+    const tz=Intl.DateTimeFormat().resolvedOptions().timeZone||"UTC";
+    const r=await fetch("/api/push/subscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({subscription:sub.toJSON(),hour:h,minute:m,tz})});
+    if(!r.ok) throw new Error("server "+r.status);
+    store.set("dailyPush",{h,m,endpoint:sub.endpoint,tz,at:Date.now()});
+    toast("Daily verse is on \u2014 every day at "+dpTimeStr(h,m)+".");
+  }catch(e){ toast("Couldn\u2019t switch it on: "+((e&&e.message)||"try again")); }
+  dpPaint();
+}
+async function dpTest(){
+  try{ const reg=await navigator.serviceWorker.ready; const sub=await reg.pushManager.getSubscription(); if(!sub){ dpPaint(); return; }
+    const r=await fetch("/api/push/test",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({endpoint:sub.endpoint})});
+    toast(r.ok?"Sent \u2014 it should appear in a few seconds.":(r.status===429?"That\u2019s enough tests for now \u2014 try again later.":"Couldn\u2019t send it. Try turning it off and on."));
+  }catch(e){ toast("Couldn\u2019t send it."); }
+}
+async function dpOff(){
+  try{ const reg=await navigator.serviceWorker.ready; const sub=await reg.pushManager.getSubscription();
+    if(sub){ fetch("/api/push/unsubscribe",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({endpoint:sub.endpoint})}).catch(()=>{}); await sub.unsubscribe(); }
+  }catch(e){}
+  try{ store.del("dailyPush"); }catch(e){}
+  toast("Daily verse is off."); dpPaint();
+}
+/* the way in: Home, Today's verse, Help */
+(function(){
+  const _h=VIEWS.home;
+  VIEWS.home=function(){ return _h.apply(this,arguments).replace('<button class="btn" onclick="wallpaperOpen(null)">',
+    `<button class="btn" onclick="dailyOpen()">\u{1F514} ${dpLocal()?"Daily verse: on":"Daily verse"}</button><button class="btn" onclick="wallpaperOpen(null)">`); };
+  const _t=VIEWS.today;
+  VIEWS.today=function(){ return _t.apply(this,arguments).replace('<button class="btn" onclick="todayFull()">',
+    `<button class="btn" onclick="dailyOpen()">\u{1F514} Every day on my lock screen</button><button class="btn" onclick="todayFull()">`); };
+})();
+HELP_KB.push(
+ {id:"daily",t:"A verse on your lock screen every day",k:"notification notifications daily verse reminder lock screen home screen every day morning alert push automatic post quote quotes",
+  a:"Tap <b>Daily verse</b> on Home, choose a time and allow notifications. A new verse then arrives on your lock screen every day; tap it to open the verse. On iPhone, add The Scroll to your Home Screen first (iOS 16.4 or later).",v:"today",b:"Open Today\u2019s verse"}
 );
 HELP_IDX=null;
 
