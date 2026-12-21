@@ -719,3 +719,7 @@ one" - same result here except chains). Long BTC 15 min after the mint, owner sp
 - H4: +3.6 / +30.5 / -18.5.
 "Tether prints -> BTC up" held loosely in 2023-25 bull markets but reversed in 2025-26; never significant. Tron mints
 not covered.
+E177 reconciliation (Astra's question, 21 Dec): E173 ran on the bot-state of 20 Dec 21:31 (238/217 alerts); E177 on 21 Dec
+01:39 (243/219). The 50%/75% split points moved 2-3 h and the retrained models changed: only 120/124 alert times are
+identical (195/178 within 1 h). E177 re-run on E173's exact snapshot: D4 chosen again, final +5.8 bp (day t -0.78):
+same FAIL. Lesson: the alert set is sensitive to small retraining changes; pin the snapshot in every future plan.
