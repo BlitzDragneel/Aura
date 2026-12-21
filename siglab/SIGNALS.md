@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-21 07:16 UTC
+Updated 2026-12-21 07:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,10 @@ Updated 2026-12-21 07:16 UTC
 
 ## Latest signals
 
+- 21 Dec 07:30 LTCUSD buy S5 @ 42.54 SL 42.069 → open
+- 21 Dec 07:30 DOGEUSD buy S5 @ 0.04863 SL 0.04812 → open
+- 21 Dec 07:30 BNBUSD buy S5 @ 447.78 SL 444.35 → open
+- 21 Dec 07:30 BTCUSD buy S5 @ 45989.4 SL 45556.29 → open
 - 21 Dec 07:00 SUIUSD buy S6 @ 0.5815 SL 0.575286 → open
 - 21 Dec 07:00 LTCUSD buy S6 @ 42.43 SL 41.959 → open
 - 21 Dec 07:00 LINKUSD buy S6 @ 7.822 SL 7.7458 → open
@@ -168,7 +172,3 @@ Updated 2026-12-21 07:16 UTC
 - 20 Dec 13:30 BNBUSD buy S7 @ 455.84 SL 453.64 → closed SL -1.12R. Stopped out after 30 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.7R). Lesson so far: big move with the trend: 152 closed, avg +0.26R, 80% won.
 - 20 Dec 13:15 SUIUSD buy S7 @ 0.6026 SL 0.5984 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 152 closed, avg +0.26R, 80% won.
 - 20 Dec 13:15 LINKUSD buy S7 @ 8.017 SL 7.9746 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 149 closed, avg +0.26R, 79% won.
-- 20 Dec 13:15 ADAUSD buy S7 @ 0.1342 SL 0.133364 → closed TP2+BE +0.54R. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 152 closed, avg +0.26R, 80% won.
-- 20 Dec 13:15 DOGEUSD buy S7 @ 0.05081 SL 0.050446 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 150 closed, avg +0.25R, 79% won.
-- 20 Dec 13:15 XRPUSD buy S7 @ 0.7946 SL 0.7904 → closed TP2+BE +0.53R. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 150 closed, avg +0.25R, 79% won.
-- 20 Dec 13:15 SOLUSD buy S7 @ 60.87 SL 60.464 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 152 closed, avg +0.26R, 80% won.
