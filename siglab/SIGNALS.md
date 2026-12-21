@@ -1,13 +1,13 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-21 02:16 UTC
+Updated 2026-12-21 02:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 35 | 0.025 | 0.17 | 0.686 | PROMISING |
 | ADAUSD S2 | 35 | -0.062 | -0.47 | 0.657 | PAPER |
 | ADAUSD S3 | 30 | 0.197 | 1.37 | 0.767 | PROMISING |
-| ADAUSD S4 | 36 | -0.255 | -1.96 | 0.556 | PAPER |
+| ADAUSD S4 | 37 | -0.236 | -1.85 | 0.568 | PAPER |
 | ADAUSD S5 | 16 | 0.094 | 0.44 | 0.688 | PROMISING |
 | ADAUSD S6 | 25 | -0.17 | -1.16 | 0.64 | PAPER |
 | ADAUSD S7 | 15 | 0.215 | 1.11 | 0.8 | PROMISING |
@@ -70,14 +70,14 @@ Updated 2026-12-21 02:16 UTC
 | SOLUSD S1 | 35 | -0.05 | -0.35 | 0.629 | PAPER |
 | SOLUSD S2 | 35 | -0.052 | -0.39 | 0.657 | PAPER |
 | SOLUSD S3 | 29 | 0.074 | 0.46 | 0.69 | PROMISING |
-| SOLUSD S4 | 35 | -0.081 | -0.62 | 0.657 | PAPER |
+| SOLUSD S4 | 36 | -0.07 | -0.55 | 0.667 | PAPER |
 | SOLUSD S5 | 21 | 0.085 | 0.54 | 0.762 | PROMISING |
 | SOLUSD S6 | 25 | -0.061 | -0.32 | 0.56 | PAPER |
 | SOLUSD S7 | 17 | 0.085 | 0.5 | 0.765 | PROMISING |
 | SUIUSD S1 | 35 | 0.072 | 0.53 | 0.714 | PROMISING |
 | SUIUSD S2 | 35 | 0.037 | 0.26 | 0.657 | PROMISING |
 | SUIUSD S3 | 34 | -0.037 | -0.26 | 0.647 | PAPER |
-| SUIUSD S4 | 35 | -0.05 | -0.38 | 0.657 | PAPER |
+| SUIUSD S4 | 36 | -0.039 | -0.3 | 0.667 | PAPER |
 | SUIUSD S5 | 21 | 0.098 | 0.56 | 0.714 | PROMISING |
 | SUIUSD S6 | 25 | -0.159 | -0.92 | 0.56 | PAPER |
 | SUIUSD S7 | 16 | 0.13 | 0.65 | 0.75 | PROMISING |
@@ -121,10 +121,10 @@ Updated 2026-12-21 02:16 UTC
 - 21 Dec 00:15 LTCUSD sell S4 @ 43.23 SL 43.799 → open
 - 21 Dec 00:15 LINKUSD sell S4 @ 7.842 SL 7.9286 → open
 - 21 Dec 00:15 AVAXUSD sell S4 @ 5.95 SL 6.0092 → open
-- 21 Dec 00:15 ADAUSD sell S4 @ 0.1316 SL 0.133193 → open
+- 21 Dec 00:15 ADAUSD sell S4 @ 0.1316 SL 0.133193 → closed TP2+BE +0.44R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 220 closed, avg -0.11R, 64% won.
 - 21 Dec 00:15 DOGEUSD sell S4 @ 0.04861 SL 0.049284 → open
-- 21 Dec 00:15 SOLUSD sell S4 @ 59.2 SL 59.949 → open
-- 21 Dec 00:00 SUIUSD sell S4 @ 0.5848 SL 0.591864 → open
+- 21 Dec 00:15 SOLUSD sell S4 @ 59.2 SL 59.949 → closed TP2+BE +0.30R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 220 closed, avg -0.11R, 64% won.
+- 21 Dec 00:00 SUIUSD sell S4 @ 0.5848 SL 0.591864 → closed TP2+BE +0.36R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 272 closed, avg -0.05R, 62% won.
 - 21 Dec 00:00 XRPUSD sell S4 @ 0.7779 SL 0.786179 → open
 - 21 Dec 00:00 BNBUSD buy S1 @ 451.06 SL 447.12 → closed SL -1.07R. Stopped out after 63 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 480 closed, avg +0.02R, 66% won.
 - 21 Dec 00:00 ETHUSD buy S1 @ 1540.96 SL 1522.43 → closed SL -1.05R. Stopped out after 55 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Lesson so far: trend pullback with the trend: 479 closed, avg +0.02R, 66% won.
