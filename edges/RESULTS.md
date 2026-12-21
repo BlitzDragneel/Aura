@@ -723,3 +723,11 @@ E177 reconciliation (Astra's question, 21 Dec): E173 ran on the bot-state of 20 
 01:39 (243/219). The 50%/75% split points moved 2-3 h and the retrained models changed: only 120/124 alert times are
 identical (195/178 within 1 h). E177 re-run on E173's exact snapshot: D4 chosen again, final +5.8 bp (day t -0.78):
 same FAIL. Lesson: the alert set is sensitive to small retraining changes; pin the snapshot in every future plan.
+
+## Lead — E179 NAS100/US30 previous-day high/low sweep and reclaim, NY session (md5 f566f9aa…): FAIL
+Data: TopstepX NQ/YM 1h futures (2025-03 -> 2026-04, pinned 60abd3f) + bot-state Yahoo 15m->1h (Sep-Dec 2026), NY time
+with DST. Sweep bar 10:00-14:00 NY closes back inside PDH/PDL -> fade, stop at the sweep extreme, exit 16:00, owner
+spread + 1 pt. Mean net R (t) discovery / validation / final:
+- NAS100: -0.35 (-2.7, 66) / -0.14 (-0.7, 47) / -0.41 (-2.1, 15); win 13-36%. FOLLOW +0.03 / -0.08 / -0.01.
+- US30: -0.07 (-0.5, 73) / -0.40 (-3.4, 44) / +0.20 (0.8, 28); FOLLOW -0.16 / +0.41 / -0.08.
+The swept extreme is usually taken again before 16:00 (stop hit 64-87% of the time). Same verdict as E153 on gold/BTC.
