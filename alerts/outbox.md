@@ -4273,3 +4273,6 @@ Bitcoin 45,098.00 | 1h trend down | vol normal | typical day range 4.2% | big 4h
 Gold 3,649.90 | 1h trend flat | vol normal | typical day range 2.07% | big 4h move chance 27% | day WAIT · swing WAIT · hold WAIT
 Silver 42.79 | 1h trend flat | vol normal | typical day range 3.89% | big 4h move chance 36% | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-21 11:16:02 UTC
+🔁 Learning: trend pullback with the trend is now back to normal.
