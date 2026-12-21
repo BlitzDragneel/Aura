@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-21 02:06 UTC
+Updated 2026-12-21 02:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Updated 2026-12-21 02:06 UTC
 | ETHUSD S1 | 36 | -0.048 | -0.35 | 0.639 | PAPER |
 | ETHUSD S2 | 35 | 0.051 | 0.4 | 0.743 | PROMISING |
 | ETHUSD S3 | 34 | -0.009 | -0.06 | 0.618 | PAPER |
-| ETHUSD S4 | 36 | -0.126 | -0.99 | 0.639 | PAPER |
+| ETHUSD S4 | 37 | -0.102 | -0.81 | 0.649 | PAPER |
 | ETHUSD S5 | 21 | 0.201 | 1.13 | 0.762 | PROMISING |
 | ETHUSD S6 | 25 | 0.018 | 0.1 | 0.64 | PROMISING |
 | ETHUSD S7 | 20 | 0.462 | 3.13 | 0.9 | PROMISING |
@@ -116,7 +116,7 @@ Updated 2026-12-21 02:06 UTC
 - 21 Dec 01:15 XAUUSD buy S4 @ 3677.4 SL 3670.05 → closed TP3 +0.40R. TP3 after 16 min (best 0.7R, worst -0.5R). Lesson so far: fib pullback with the trend: 270 closed, avg -0.05R, 62% won.
 - 21 Dec 01:00 BNBUSD sell S4 @ 448.02 SL 452.03 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 218 closed, avg -0.12R, 64% won.
 - 21 Dec 01:00 BTCUSD sell S4 @ 45968.5 SL 46469.71 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 269 closed, avg -0.05R, 62% won.
-- 21 Dec 00:30 ETHUSD sell S4 @ 1533.19 SL 1551.72 → open
+- 21 Dec 00:30 ETHUSD sell S4 @ 1533.19 SL 1551.72 → closed TP3 +0.77R. TP3 after 97 min (best 1.5R, worst -0.0R). Lesson so far: fib pullback against the trend: 219 closed, avg -0.12R, 64% won.
 - 21 Dec 00:30 XAGUSD buy S2 @ 43.56 SL 43.38 → closed SL -1.17R. Stopped out after 25 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout with the trend: 274 closed, avg +0.09R, 73% won.
 - 21 Dec 00:15 LTCUSD sell S4 @ 43.23 SL 43.799 → open
 - 21 Dec 00:15 LINKUSD sell S4 @ 7.842 SL 7.9286 → open
