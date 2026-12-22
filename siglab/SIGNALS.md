@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 09:01 UTC
+Updated 2026-12-22 09:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -36,7 +36,7 @@ Updated 2026-12-22 09:01 UTC
 | DOGEUSD S2 | 37 | 0.043 | 0.33 | 0.703 | PROMISING |
 | DOGEUSD S3 | 36 | 0.06 | 0.43 | 0.694 | PROMISING |
 | DOGEUSD S4 | 37 | -0.14 | -1.05 | 0.595 | PAPER |
-| DOGEUSD S5 | 19 | -0.133 | -0.67 | 0.579 | PAPER |
+| DOGEUSD S5 | 20 | -0.08 | -0.41 | 0.6 | PAPER |
 | DOGEUSD S6 | 27 | -0.102 | -0.72 | 0.667 | PAPER |
 | DOGEUSD S7 | 20 | -0.009 | -0.06 | 0.75 | PAPER |
 | ETHUSD S1 | 37 | -0.076 | -0.55 | 0.622 | PAPER |
@@ -74,7 +74,7 @@ Updated 2026-12-22 09:01 UTC
 | SOLUSD S5 | 23 | 0.063 | 0.4 | 0.739 | PROMISING |
 | SOLUSD S6 | 27 | -0.135 | -0.74 | 0.519 | PAPER |
 | SOLUSD S7 | 17 | 0.085 | 0.5 | 0.765 | PROMISING |
-| SUIUSD S1 | 36 | 0.094 | 0.7 | 0.722 | PROMISING |
+| SUIUSD S1 | 37 | 0.113 | 0.85 | 0.73 | PROMISING |
 | SUIUSD S2 | 37 | 0.009 | 0.07 | 0.649 | PROMISING |
 | SUIUSD S3 | 36 | -0.029 | -0.22 | 0.667 | PAPER |
 | SUIUSD S4 | 37 | -0.067 | -0.52 | 0.649 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-22 09:01 UTC
 ## Latest signals
 
 - 22 Dec 07:30 LTCUSD sell S5 @ 41.15 SL 41.525 → closed SL -1.07R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: session drive with the trend: 162 closed, avg +0.06R, 68% won.
-- 22 Dec 07:30 DOGEUSD buy S5 @ 0.04709 SL 0.046635 → open
+- 22 Dec 07:30 DOGEUSD buy S5 @ 0.04709 SL 0.046635 → closed TP3 +0.93R. TP3 after 105 min (best 1.5R, worst -0.4R). Lesson so far: session drive against the trend: 141 closed, avg -0.02R, 70% won.
 - 22 Dec 07:30 BNBUSD buy S5 @ 438.5 SL 435.34 → closed TP3 +0.79R. TP3 after 67 min (best 1.6R, worst -0.2R). Lesson so far: session drive against the trend: 139 closed, avg -0.03R, 69% won.
 - 22 Dec 07:30 SOLUSD buy S5 @ 56.88 SL 56.303 → closed TP3 +0.71R. TP3 after 82 min (best 1.1R, worst -0.4R). Lesson so far: session drive against the trend: 140 closed, avg -0.03R, 69% won.
 - 22 Dec 07:00 SUIUSD sell S6 @ 0.5493 SL 0.55455 → closed SL -1.06R. Stopped out after 88 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.9R). Lesson so far: daily bias with the trend: 253 closed, avg -0.02R, 69% won.
@@ -146,7 +146,7 @@ Updated 2026-12-22 09:01 UTC
 - 22 Dec 05:30 XRPUSD sell S2 @ 0.7442 SL 0.749893 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 285 closed, avg +0.09R, 73% won.
 - 22 Dec 05:30 SOLUSD sell S2 @ 56.98 SL 57.504 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 285 closed, avg +0.09R, 73% won.
 - 22 Dec 05:30 ETHUSD sell S7 @ 1468.34 SL 1482.12 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 166 closed, avg +0.23R, 79% won.
-- 22 Dec 05:00 SUIUSD sell S1 @ 0.5592 SL 0.564093 → open
+- 22 Dec 05:00 SUIUSD sell S1 @ 0.5592 SL 0.564093 → closed TP2+BE +0.78R. Reached TP2 then came back to the entry (best 2.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 504 closed, avg +0.02R, 66% won.
 - 22 Dec 04:30 AVAXUSD sell S1 @ 5.728 SL 5.7678 → closed TP3 +1.50R. TP3 after 65 min (best 2.5R, worst -0.0R). Lesson so far: trend pullback with the trend: 503 closed, avg +0.01R, 66% won.
 - 22 Dec 04:30 XAUUSD sell S7 @ 3606.6 SL 3617.49 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 163 closed, avg +0.23R, 78% won.
 - 22 Dec 03:15 LTCUSD buy S4 @ 41.96 SL 41.576 → closed SL -1.07R. Stopped out after 130 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 235 closed, avg -0.10R, 66% won.
