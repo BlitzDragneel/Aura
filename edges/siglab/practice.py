@@ -75,7 +75,7 @@ def refuse(A, s, now_ms, record, adapt):
     cell = lab.side_key(s)
     f = size_factor(record.get(cell))
     if (adapt.get(cell) or {}).get("state") == "muted" or f == 0:
-        return f"benched: {lab.SETUPS[s['setup']]} {cell.split()[1]} the trend keeps losing"
+        return f"benched: {lab.SETUPS.get(s['setup'], 'volume breakout')} {cell.split()[1]} the trend keeps losing"
     if any(t["signal"]["symbol"] == s["symbol"] for t in A["open"]):
         return "already in a trade on this market"
     if len(A["open"]) >= MAX_OPEN:
@@ -91,17 +91,24 @@ def refuse(A, s, now_ms, record, adapt):
     return lots, cell
 
 
-def report(A, now_ms):
+def volume_test(vol):
+    if not vol:
+        return []
+    v = lab.stats([s["R_net"] for s in vol if s["status"] == "closed"])
+    return [f"Gold volume-breakout test (E185): {v['n']} of 100 trades closed" + (f", average {v['avg_R']:+.2f}R" if v["n"] else "") + ". Judged only at 100.", ""]
+
+
+def report(A, now_ms, vol=()):
     n = lab.stats([t["R"] for t in A["closed"]])
     today = [t for t in A["closed"] if day(t["closed_ms"]) == day(now_ms)]
     stamp = lambda ms: time.strftime("%d %b %H:%M", time.gmtime(ms / 1000))
     L = ["# OMEGA practice account (virtual money, live prices)", "", f"Updated {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime(now_ms / 1000))}. Started {day(A['started_ms'])} with {START:.0f} USD.", "",
          f"**Balance {A['balance']:.2f} USD** · today {sum(t['usd'] for t in today):+.2f} USD from {len(today)} closed trades · {len(A['open'])} open",
          f"All trades: {n['n']}" + (f", {n['win'] * 100:.0f}% won, average {n['avg_R']:+.2f}R, t {n['t']}" if n["n"] else ""), "",
-         "Practice for learning. These setups have no proven edge: do not copy them with real money.", "", "## Open now", ""]
-    L += [f"- {t['signal']['symbol']} {t['signal']['side'].upper()} {t['lots']} lot, {lab.SETUPS[t['signal']['setup']]}, placed {stamp(t['placed_ms'])}, entry {t.get('fill') or 'filling'}, SL {t['signal']['stop']}, targets {t['signal']['targets']}" for t in A["open"]] or ["- none"]
+         "Practice for learning. These setups have no proven edge: do not copy them with real money.", "", *volume_test(vol), "## Open now", ""]
+    L += [f"- {t['signal']['symbol']} {t['signal']['side'].upper()} {t['lots']} lot, {lab.SETUPS.get(t['signal']['setup'], 'volume breakout')}, placed {stamp(t['placed_ms'])}, entry {t.get('fill') or 'filling'}, SL {t['signal']['stop']}, targets {t['signal']['targets']}" for t in A["open"]] or ["- none"]
     L += ["", "## What it has learned", "", "| setup | trades | won | avg R | size now |", "|---|---|---|---|---|"]
-    L += [f"| {lab.SETUPS[k.split()[0]]}, {k.split()[1]} the trend | {v['n']} | {v['win'] * 100:.0f}% | {v['avg_R']:+.2f} | {({0.0: 'benched', 0.5: 'half', 1.0: 'normal'})[size_factor(v)]} |" for k, v in sorted(cells(A).items())]
+    L += [f"| {lab.SETUPS.get(k.split()[0], "volume breakout")}, {k.split()[1]} the trend | {v['n']} | {v['win'] * 100:.0f}% | {v['avg_R']:+.2f} | {({0.0: 'benched', 0.5: 'half', 1.0: 'normal'})[size_factor(v)]} |" for k, v in sorted(cells(A).items())]
     L += ["", "## Closed trades, newest first", ""]
     L += [f"- {stamp(t['closed_ms'])} {t['symbol']} {t['side'].upper()} {t['lots']} lot: {t['outcome']}, {t['pips']:+.0f} pips, {t['usd']:+.2f} USD. In because: {t['why_in']}. {t['why_out']}" for t in A["closed"][-60:][::-1]] or ["- none yet"]
     L += ["", "## Not taken, newest first", ""] + [f"- {stamp(x['ms'])} {x['id'].rsplit('-', 1)[0]}: {x['why']}" for x in A["skipped"][-30:][::-1]]
@@ -114,9 +121,17 @@ def main(state_dir, prices=None, now_ms=None):
     now_ms = now_ms or int(time.time() * 1000)
     A = json.loads(f.read_text()) if f.exists() else dict(started_ms=now_ms, balance=START, open=[], closed=[], skipped=[], seen=[])
     S = json.loads((root / "signals.json").read_text())
-    settle(A, prices or Prices(), now_ms, S.get("record_by_context") or {})
+    px = prices or Prices()
+    vol = []
+    if prices is None:
+        try:                                            # E185 forward ledger; a failure there must not stop the account
+            from edges.siglab import volbreak
+            vol = volbreak.run(root, px, now_ms)
+        except Exception as e:
+            print("volbreak error", type(e).__name__, str(e)[:160])
+    settle(A, px, now_ms, S.get("record_by_context") or {})
     record, seen = cells(A), set(A["seen"])
-    for s in S["signals"]:
+    for s in vol + S["signals"]:
         if s["symbol"] not in lab.CORE or s["id"] in seen or s["status"] != "open" or now_ms - s["logged_ms"] > LATE_MS:
             continue
         A["seen"].append(s["id"])
@@ -129,7 +144,7 @@ def main(state_dir, prices=None, now_ms=None):
     A["seen"], A["skipped"] = A["seen"][-500:], A["skipped"][-500:]
     tmp = f.with_suffix(".tmp")
     tmp.write_text(json.dumps(A, indent=1)); tmp.replace(f)
-    (root / "PRACTICE.md").write_text(report(A, now_ms))
+    (root / "PRACTICE.md").write_text(report(A, now_ms, vol))
     print(f"practice: balance {A['balance']}, {len(A['open'])} open, {len(A['closed'])} closed, {len(A['skipped'])} skipped")
     return A
 

@@ -763,3 +763,21 @@ No edge. NAS100/US30 Lab results before 22 Dec 2026 are not valid evidence. Lab 
 `edges/siglab/practice.py`, run after the Lab every 15 minutes: virtual 1,000 USD, five markets, 1% risk, fills after the signal is
 seen, journal of every win, loss and refused trade in `bot-state:siglab/PRACTICE.md`. For learning; it proves nothing until it has
 a long record, and nothing from it goes to Telegram.
+
+## E183 Volume confirms the break (accumulation/distribution reel, 22 Dec 2026): FAIL
+Every number (8-bar range, 2x volume, stop beyond the range, 2R target) is ours; the reel gives none. R after spread, all markets:
+
+| rule | 15m | 1h |
+|---|---|---|
+| A1 reel: reversal break on high volume | -0.127 (1,246 trades, t -4.7) | -0.014 (594, t -0.3) |
+| A0 control: same break on LOW volume | -0.055 (1,780, t -2.1) | +0.101 (443, t 1.6) |
+| A2 any break on high volume | -0.067 (8,251, t -5.6) | +0.004 (3,139, t 0.2) |
+| B volume pressure | -0.079 (14,124, t -8.4) | -0.027 (4,781, t -1.6) |
+
+High volume did not help: on both timeframes the low-volume breaks did better. Every 15m version lost.
+
+## E184 Gold 1h volume breakout on older data: FAIL, narrowly (kept as a lead)
+Picked from E183 (A2 1h gold +0.209R, 212 trades, t 2.46). Older COMEX gold, Aug 2024 to 10 Dec 2025: +0.117R, 208 trades, t 1.69, halves
++0.122 / +0.112. Needed t 2. A first run on the cme-futures-ohlc GC file is void: that file mixes in illiquid contracts. (NQ there is
+clean; YM has 3 bad minutes in 83,370, so E182 stands.)
+E185 now tracks the frozen rule forward on paper (`siglab/volbreak.json`), judged once at 100 trades. Not sent as a signal.
