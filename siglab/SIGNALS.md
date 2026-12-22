@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 00:16 UTC
+Updated 2026-12-22 00:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-22 00:16 UTC
 
 ## Latest signals
 
+- 22 Dec 00:30 LTCUSD sell S1 @ 41.56 SL 41.921 → open
+- 22 Dec 00:30 XRPUSD buy S4 @ 0.7543 SL 0.748357 → open
 - 22 Dec 00:15 LINKUSD buy S4 @ 7.673 SL 7.6088 → open
 - 22 Dec 00:15 ADAUSD buy S4 @ 0.1253 SL 0.124214 → open
 - 22 Dec 00:15 ADAUSD sell S1 @ 0.1253 SL 0.126386 → open
@@ -170,5 +172,3 @@ Updated 2026-12-22 00:16 UTC
 - 21 Dec 05:15 LINKUSD sell S1 @ 7.798 SL 7.8734 → closed SL -1.06R. Stopped out after 76 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 483 closed, avg +0.02R, 66% won.
 - 21 Dec 05:15 AVAXUSD sell S1 @ 5.932 SL 5.9873 → closed TP3 +0.86R. TP3 after 192 min (best 1.7R, worst -0.9R). Lesson so far: trend pullback with the trend: 484 closed, avg +0.02R, 66% won.
 - 21 Dec 04:45 SOLUSD sell S1 @ 59.08 SL 59.829 → closed TP3 +0.66R. TP3 after 215 min (best 1.1R, worst -0.5R). Lesson so far: trend pullback with the trend: 484 closed, avg +0.02R, 66% won.
-- 21 Dec 04:45 XAUUSD buy S1 @ 3671.5 SL 3663.01 → closed TP2+BE +0.19R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 482 closed, avg +0.02R, 66% won.
-- 21 Dec 04:00 XAGUSD buy S1 @ 43.17 SL 42.971 → closed TP3 +0.45R. TP3 after 42 min (best 1.0R, worst -0.7R). Lesson so far: trend pullback with the trend: 481 closed, avg +0.02R, 66% won.
