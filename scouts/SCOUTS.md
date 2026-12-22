@@ -1,6 +1,6 @@
 # UpScout / DownScout (hourly candles, 24-hour horizon) — forward record
 
-Updated 2026-12-22 08:55 UTC. Predictions so far: 3655; scored (horizon passed): 3567. Current models trained to 2026-12-01; historical rows may use earlier models. Every prediction is written before its outcome is known. Information only: no bot trades these.
+Updated 2026-12-22 16:47 UTC. Predictions so far: 3684; scored (horizon passed): 3567. Current models trained to 2026-12-01; historical rows may use earlier models. Every prediction is written before its outcome is known. Information only: no bot trades these.
 
 | Scout | forward AUC | flagged calls | hit rate when flagged | base rate | paper P&L of flags after costs |
 |---|---|---|---|---|---|
@@ -9,36 +9,36 @@ Updated 2026-12-22 08:55 UTC. Predictions so far: 3655; scored (horizon passed):
 
 Skill is real only if forward AUC stays above 0.55 and flagged hit rates stay above the base rate over hundreds of scored calls (history: UpScout AUC 0.61, DownScout 0.57 in 2025–26).
 
-## Latest call (2026-12-22T07:00 UTC)
+## Latest call (2026-12-22T15:00 UTC)
 
 | coin | P(up move 24h) | P(down move 24h) | P(trend turns up) | P(trend turns down) | flags |
 |---|---|---|---|---|---|
-| NEARUSDT | 20% | 11% | 29% | 0% |  |
-| TRXUSDT | 20% | 16% | 28% | 0% |  |
-| BNBUSDT | 15% | 13% | 0% | 26% |  |
-| ETCUSDT | 15% | 13% | 0% | 28% |  |
-| XRPUSDT | 14% | 12% | 26% | 0% |  |
-| INJUSDT | 14% | 15% | 0% | 29% |  |
-| BCHUSDT | 14% | 15% | 0% | 31% |  |
-| SOLUSDT | 14% | 12% | 25% | 0% |  |
-| ETHUSDT | 14% | 13% | 25% | 0% |  |
-| LINKUSDT | 14% | 14% | 23% | 0% |  |
-| AAVEUSDT | 14% | 14% | 0% | 27% |  |
-| DOGEUSDT | 14% | 11% | 27% | 0% |  |
-| ATOMUSDT | 14% | 13% | 24% | 0% |  |
-| UNIUSDT | 14% | 13% | 25% | 0% |  |
-| SUIUSDT | 14% | 10% | 24% | 0% |  |
-| AVAXUSDT | 13% | 13% | 25% | 0% |  |
-| BTCUSDT | 13% | 11% | 0% | 27% |  |
-| HBARUSDT | 13% | 12% | 23% | 0% |  |
-| TIAUSDT | 13% | 11% | 25% | 0% |  |
-| ADAUSDT | 13% | 12% | 24% | 0% |  |
-| OPUSDT | 13% | 10% | 23% | 0% |  |
-| APTUSDT | 13% | 11% | 22% | 0% |  |
-| LTCUSDT | 12% | 14% | 22% | 0% |  |
-| XLMUSDT | 12% | 10% | 23% | 0% |  |
-| SEIUSDT | 12% | 11% | 0% | 25% |  |
-| ARBUSDT | 12% | 11% | 23% | 0% |  |
-| DOTUSDT | 12% | 11% | 25% | 0% |  |
-| FILUSDT | 11% | 13% | 19% | 0% |  |
-| WIFUSDT | 11% | 9% | 24% | 0% |  |
+| NEARUSDT | 24% | 13% | 30% | 0% |  |
+| TRXUSDT | 22% | 17% | 0% | 23% |  |
+| ETCUSDT | 18% | 14% | 0% | 24% |  |
+| BNBUSDT | 17% | 15% | 0% | 25% |  |
+| ETHUSDT | 16% | 14% | 26% | 0% |  |
+| LINKUSDT | 16% | 17% | 23% | 0% |  |
+| SOLUSDT | 16% | 14% | 26% | 0% |  |
+| XRPUSDT | 16% | 14% | 28% | 0% |  |
+| DOGEUSDT | 16% | 14% | 24% | 0% |  |
+| BTCUSDT | 16% | 14% | 0% | 26% |  |
+| AAVEUSDT | 15% | 16% | 25% | 0% |  |
+| AVAXUSDT | 15% | 16% | 30% | 0% |  |
+| ADAUSDT | 15% | 13% | 27% | 0% |  |
+| HBARUSDT | 14% | 15% | 26% | 0% |  |
+| XLMUSDT | 14% | 13% | 23% | 0% |  |
+| OPUSDT | 14% | 13% | 0% | 24% |  |
+| ATOMUSDT | 14% | 19% | 26% | 0% |  |
+| SEIUSDT | 14% | 14% | 0% | 23% |  |
+| SUIUSDT | 14% | 13% | 25% | 0% |  |
+| APTUSDT | 14% | 14% | 23% | 0% |  |
+| TIAUSDT | 14% | 11% | 26% | 0% |  |
+| LTCUSDT | 14% | 19% | 0% | 28% |  |
+| UNIUSDT | 13% | 16% | 22% | 0% |  |
+| BCHUSDT | 13% | 14% | 28% | 0% |  |
+| DOTUSDT | 13% | 16% | 25% | 0% |  |
+| ARBUSDT | 13% | 13% | 24% | 0% |  |
+| INJUSDT | 12% | 14% | 26% | 0% |  |
+| WIFUSDT | 12% | 12% | 24% | 0% |  |
+| FILUSDT | 10% | 14% | 18% | 0% |  |
