@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 07:31 UTC
+Updated 2026-12-22 07:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -44,7 +44,7 @@ Updated 2026-12-22 07:31 UTC
 | ETHUSD S3 | 36 | 0.037 | 0.24 | 0.639 | PROMISING |
 | ETHUSD S4 | 38 | -0.097 | -0.79 | 0.658 | PAPER |
 | ETHUSD S5 | 22 | 0.144 | 0.8 | 0.727 | PROMISING |
-| ETHUSD S6 | 26 | -0.023 | -0.12 | 0.615 | PAPER |
+| ETHUSD S6 | 27 | -0.018 | -0.1 | 0.63 | PAPER |
 | ETHUSD S7 | 20 | 0.462 | 3.13 | 0.9 | PROMISING |
 | LINKUSD S1 | 36 | -0.264 | -1.84 | 0.5 | PAPER |
 | LINKUSD S2 | 37 | 0.159 | 1.27 | 0.784 | PROMISING |
@@ -125,7 +125,7 @@ Updated 2026-12-22 07:31 UTC
 - 22 Dec 07:00 XRPUSD sell S6 @ 0.7385 SL 0.744836 → open
 - 22 Dec 07:00 BNBUSD sell S6 @ 437.27 SL 440.43 → open
 - 22 Dec 07:00 SOLUSD sell S6 @ 56.7 SL 57.277 → open
-- 22 Dec 07:00 ETHUSD sell S6 @ 1454.66 SL 1470.95 → open
+- 22 Dec 07:00 ETHUSD sell S6 @ 1454.66 SL 1470.95 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 252 closed, avg -0.02R, 69% won.
 - 22 Dec 07:00 BTCUSD sell S6 @ 44830.2 SL 45220.36 → open
 - 22 Dec 07:00 XAGUSD sell S6 @ 41.53 SL 41.805 → closed TP2+BE +0.16R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 250 closed, avg -0.02R, 68% won.
 - 22 Dec 07:00 XAUUSD sell S6 @ 3599.9 SL 3611.37 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 250 closed, avg -0.02R, 68% won.
