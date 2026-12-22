@@ -4378,3 +4378,12 @@ Market now: trend down, volatility high, Asia session
 🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 8.66) while price moved -0.54% in 4h → SELL near 3,594.10, stop 3,604.81, target 3,572.67, 4h max.
 
 🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 7.68) while price moved -1.43% in 4h → SELL near 41.30, stop 41.54, target 40.81, 4h max.
+
+## 2026-12-22 11:01:07 UTC
+🌅 OMEGA morning read
+Bitcoin 45,594.00 | 1h trend flat | vol normal | typical day range 4.25% | big 4h move chance 30% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,596.00 | 1h trend down | vol normal | typical day range 2.07% | big 4h move chance 48% | day WATCH · swing WAIT · hold WAIT
+Silver 41.21 | 1h trend down | vol normal | typical day range 3.89% | big 4h move chance 52% | day WATCH · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+👀 Silver day: WATCH at 41.21. Big move likely, direction unknown. scout: 52% chance of a big move in 4 h (top of its range; direction unknown)
