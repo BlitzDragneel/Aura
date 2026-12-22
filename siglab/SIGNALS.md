@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 20:45 UTC
+Updated 2026-12-22 20:52 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -52,7 +52,7 @@ Updated 2026-12-22 20:45 UTC
 | LINKUSD S4 | 37 | -0.066 | -0.51 | 0.649 | PAPER |
 | LINKUSD S5 | 24 | 0.143 | 0.8 | 0.708 | PROMISING |
 | LINKUSD S6 | 27 | -0.194 | -1.41 | 0.63 | PAPER |
-| LINKUSD S7 | 20 | 0.053 | 0.32 | 0.75 | PROMISING |
+| LINKUSD S7 | 21 | 0.065 | 0.4 | 0.762 | PROMISING |
 | LTCUSD S1 | 38 | 0.037 | 0.26 | 0.658 | PROMISING |
 | LTCUSD S2 | 37 | -0.205 | -1.65 | 0.595 | PAPER |
 | LTCUSD S3 | 34 | -0.011 | -0.08 | 0.676 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-22 20:45 UTC
 ## Latest signals
 
 - 22 Dec 20:30 LTCUSD buy S7 @ 42.66 SL 42.156 → open
-- 22 Dec 20:30 LINKUSD buy S7 @ 7.735 SL 7.6595 → open
+- 22 Dec 20:30 LINKUSD buy S7 @ 7.735 SL 7.6595 → closed TP2+BE +0.30R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 93 closed, avg -0.16R, 60% won.
 - 22 Dec 20:30 SOLUSD buy S7 @ 59.11 SL 58.501 → open
 - 22 Dec 14:45 NAS100 sell S1 @ 27480.88 SL 27565.36 → void
 - 22 Dec 14:00 NAS100 buy S5 @ 27504.56 SL 27420.07 → void
