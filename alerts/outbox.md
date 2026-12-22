@@ -4345,3 +4345,10 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Bitcoin: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~45325.7
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.23R). Logged and scored anyway.
+
+## 2026-12-22 02:46:00 UTC
+⚡ Bitcoin: BIG MOVE under way right now (moved +699.10 in the last hour, twice its normal hourly range), price ~45530.1
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+
+🔁 Learning: trend pullback with the trend is now MUTED (no trade plans) after 503 live signals (204 separate moments) averaging -0.08R.
