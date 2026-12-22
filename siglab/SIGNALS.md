@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 15:45 UTC
+Updated 2026-12-22 16:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -106,7 +106,7 @@ Updated 2026-12-22 15:45 UTC
 | XRPUSD S2 | 37 | 0.076 | 0.58 | 0.73 | PROMISING |
 | XRPUSD S3 | 34 | -0.143 | -1.03 | 0.618 | PAPER |
 | XRPUSD S4 | 37 | -0.058 | -0.44 | 0.649 | PAPER |
-| XRPUSD S5 | 21 | 0.075 | 0.42 | 0.714 | PROMISING |
+| XRPUSD S5 | 22 | 0.023 | 0.13 | 0.682 | PROMISING |
 | XRPUSD S6 | 27 | -0.154 | -0.9 | 0.556 | PAPER |
 | XRPUSD S7 | 16 | -0.015 | -0.09 | 0.75 | PAPER |
 
@@ -116,7 +116,7 @@ Updated 2026-12-22 15:45 UTC
 - 22 Dec 14:00 NAS100 buy S5 @ 27504.56 SL 27420.07 → void
 - 22 Dec 14:00 LINKUSD sell S5 @ 7.577 SL 7.6516 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won.
 - 22 Dec 14:00 AVAXUSD sell S5 @ 5.607 SL 5.6565 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won.
-- 22 Dec 14:00 XRPUSD sell S5 @ 0.739 SL 0.745464 → open
+- 22 Dec 14:00 XRPUSD sell S5 @ 0.739 SL 0.745464 → closed SL -1.07R. Stopped out after 105 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Lesson so far: session drive with the trend: 167 closed, avg +0.04R, 67% won.
 - 22 Dec 13:45 NAS100 sell S4 @ 27509.56 SL 27595.65 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 277 closed, avg -0.04R, 62% won.
 - 22 Dec 14:00 BTCUSD sell S5 @ 45136.5 SL 45586.71 → closed SL -1.02R. Stopped out after 99 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won.
 - 22 Dec 14:00 XAGUSD sell S5 @ 40.99 SL 41.345 → closed SL -1.08R. Stopped out after 39 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 163 closed, avg +0.06R, 68% won.
