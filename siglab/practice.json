@@ -4,32 +4,61 @@
  "open": [
   {
    "signal": {
-    "id": "NAS100-S2-1797944400000",
+    "id": "NAS100-S3-1797945300000",
     "symbol": "NAS100",
-    "setup": "S2",
-    "side": "sell",
-    "why": "closed below the last 4 hours' low on a wide bar",
+    "setup": "S3",
+    "side": "buy",
+    "why": "stretched far below its 4-hour average",
     "state": {
      "trend": "down",
      "vol": "normal",
-     "shape": "compressed",
-     "session": "London",
-     "with_trend": true
+     "shape": "normal",
+     "session": "New York",
+     "with_trend": false
     },
-    "logged_ms": 1797944400000,
-    "ref_price": 27478.97,
-    "stop": 27565.06,
+    "logged_ms": 1797945300000,
+    "ref_price": 27434.06,
+    "stop": 27347.97,
     "targets": [
-     27440.75,
-     27406.23,
-     27343.9
+     27493.29,
+     27537.88,
+     27602.28
     ],
     "R": 86.089,
-    "basis": 289.0
+    "basis": 288.9
    },
-   "placed_ms": 1797945366867,
+   "placed_ms": 1797946267957,
    "lots": 0.11,
-   "cell": "S2 with"
+   "cell": "S3 against"
+  },
+  {
+   "signal": {
+    "id": "US30-S3-1797945300000",
+    "symbol": "US30",
+    "setup": "S3",
+    "side": "buy",
+    "why": "stretched far below its 4-hour average",
+    "state": {
+     "trend": "up",
+     "vol": "normal",
+     "shape": "normal",
+     "session": "New York",
+     "with_trend": true
+    },
+    "logged_ms": 1797945300000,
+    "ref_price": 49722.91,
+    "stop": 49623.46,
+    "targets": [
+     49803.96,
+     49835.09,
+     49903.5
+    ],
+    "R": 99.446,
+    "basis": 405.1
+   },
+   "placed_ms": 1797946267957,
+   "lots": 0.1,
+   "cell": "S3 with"
   }
  ],
  "closed": [
@@ -58,11 +87,30 @@
    "id": "US30-S1-1797940800000",
    "ms": 1797941773477,
    "why": "already in a trade on this market"
+  },
+  {
+   "id": "NAS100-S2-1797944400000",
+   "ms": 1797946267957,
+   "why": "too late: price had passed the stop or first target"
+  },
+  {
+   "id": "US30-S2-1797945300000",
+   "ms": 1797946267957,
+   "why": "benched: breakout against the trend keeps losing"
+  },
+  {
+   "id": "US30-S7-1797945300000",
+   "ms": 1797946267957,
+   "why": "already in a trade on this market"
   }
  ],
  "seen": [
   "US30-S4-1797938100000",
   "US30-S1-1797940800000",
-  "NAS100-S2-1797944400000"
+  "NAS100-S2-1797944400000",
+  "NAS100-S3-1797945300000",
+  "US30-S2-1797945300000",
+  "US30-S3-1797945300000",
+  "US30-S7-1797945300000"
  ]
 }

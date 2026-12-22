@@ -4408,3 +4408,14 @@ Market now: trend up, volatility normal, London session
 Market now: trend down, volatility normal, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-22 13:31:07 UTC
+⚡ Dow 30: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~49722.91
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.24R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+⚡ Dow 30: BIG MOVE under way right now (moved -145.00 in the last hour, twice its normal hourly range), price ~49722.91
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.

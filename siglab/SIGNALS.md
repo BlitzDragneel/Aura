@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 13:16 UTC
+Updated 2026-12-22 13:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,7 +112,11 @@ Updated 2026-12-22 13:16 UTC
 
 ## Latest signals
 
-- 22 Dec 13:00 NAS100 sell S2 @ 27478.97 SL 27565.06 → open
+- 22 Dec 13:15 US30 sell S7 @ 49722.91 SL 49822.36 → open
+- 22 Dec 13:15 US30 buy S3 @ 49722.91 SL 49623.46 → open
+- 22 Dec 13:15 US30 sell S2 @ 49722.91 SL 49822.36 → open
+- 22 Dec 13:15 NAS100 buy S3 @ 27434.06 SL 27347.97 → open
+- 22 Dec 13:00 NAS100 sell S2 @ 27478.97 SL 27565.06 → void
 - 22 Dec 12:00 US30 buy S1 @ 49879.75 SL 49779.99 → closed SL -1.02R. Stopped out after 43 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.8R). Lesson so far: trend pullback with the trend: 505 closed, avg +0.02R, 66% won.
 - 22 Dec 11:15 US30 sell S4 @ 49854.91 SL 49954.62 → closed TP3 +1.26R. TP3 after 92 min (best 1.4R, worst -0.3R). Lesson so far: fib pullback against the trend: 236 closed, avg -0.11R, 65% won.
 - 22 Dec 07:30 LTCUSD sell S5 @ 41.15 SL 41.525 → closed SL -1.07R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: session drive with the trend: 162 closed, avg +0.06R, 68% won.
@@ -168,7 +172,3 @@ Updated 2026-12-22 13:16 UTC
 - 22 Dec 02:30 BTCUSD buy S2 @ 45325.7 SL 44978.91 → closed TP3 +0.88R. TP3 after 68 min (best 1.5R, worst -0.0R). Lesson so far: breakout against the trend: 212 closed, avg -0.16R, 61% won.
 - 22 Dec 01:15 SUIUSD sell S2 @ 0.5558 SL 0.560757 → closed SL -1.07R. Stopped out after 78 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). Lesson so far: breakout with the trend: 284 closed, avg +0.09R, 73% won.
 - 22 Dec 01:15 LINKUSD sell S1 @ 7.657 SL 7.7203 → closed SL -1.07R. Stopped out after 78 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 499 closed, avg +0.02R, 66% won.
-- 22 Dec 01:15 XRPUSD sell S1 @ 0.7508 SL 0.756636 → closed SL -1.08R. Stopped out after 79 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 499 closed, avg +0.02R, 66% won.
-- 22 Dec 01:15 BNBUSD sell S1 @ 439.92 SL 442.62 → closed SL -1.10R. Stopped out after 67 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 495 closed, avg +0.03R, 67% won.
-- 22 Dec 01:15 SOLUSD sell S1 @ 57.58 SL 58.082 → closed SL -1.07R. Stopped out after 79 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 499 closed, avg +0.02R, 66% won.
-- 22 Dec 01:15 ETHUSD sell S1 @ 1480.39 SL 1494.1 → closed SL -1.07R. Stopped out after 67 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 495 closed, avg +0.03R, 67% won.
