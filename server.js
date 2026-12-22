@@ -123,7 +123,7 @@ async function send(id, sub) {
     await webpush.sendNotification(sub.s, payloadFor(sub), { TTL: 6 * 3600, urgency: "normal", topic: "daily-verse" });
     return true;
   } catch (e) {
-    if (e && (e.statusCode === 404 || e.statusCode === 410)) { delete SUBS[id]; save(); }
+    if (e && [400, 403, 404, 410].includes(e.statusCode)) { delete SUBS[id]; save(); }
     else console.error("push failed", e && e.statusCode, e && e.body && String(e.body).slice(0, 120));
     return false;
   }
@@ -191,9 +191,15 @@ async function api(req, res, pathname) {
     const prev = SUBS[id];
     SUBS[id] = { s: { endpoint: b.subscription.endpoint, keys: { p256dh: b.subscription.keys.p256dh, auth: b.subscription.keys.auth } }, h, m, tz, last: prev ? prev.last : null, at: Date.now() };
     /* changing the time to later today should still deliver today */
-    if (prev && (prev.h !== h || prev.m !== m)) SUBS[id].last = null;
+    if (prev && !b.keepToday && (prev.h !== h || prev.m !== m)) SUBS[id].last = null;
     save();
     return json(res, 200, { ok: true });
+  }
+  if (pathname === "/api/push/status") {
+    /* does the server still know this phone? (lets the app repair itself after a server reset) */
+    if (typeof b.endpoint !== "string") return json(res, 400, { error: "bad-request" });
+    const sub = SUBS[idOf(b.endpoint)];
+    return json(res, 200, { known: !!sub, h: sub ? sub.h : null, m: sub ? sub.m : null });
   }
   if (pathname === "/api/push/unsubscribe") {
     if (typeof b.endpoint === "string") { delete SUBS[idOf(b.endpoint)]; save(); }
