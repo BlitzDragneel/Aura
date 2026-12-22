@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 11:16 UTC
+Updated 2026-12-22 11:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-22 11:16 UTC
 
 ## Latest signals
 
+- 22 Dec 11:15 US30 sell S4 @ 49854.91 SL 49954.62 → open
 - 22 Dec 07:30 LTCUSD sell S5 @ 41.15 SL 41.525 → closed SL -1.07R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: session drive with the trend: 162 closed, avg +0.06R, 68% won.
 - 22 Dec 07:30 DOGEUSD buy S5 @ 0.04709 SL 0.046635 → closed TP3 +0.93R. TP3 after 105 min (best 1.5R, worst -0.4R). Lesson so far: session drive against the trend: 141 closed, avg -0.02R, 70% won.
 - 22 Dec 07:30 BNBUSD buy S5 @ 438.5 SL 435.34 → closed TP3 +0.79R. TP3 after 67 min (best 1.6R, worst -0.2R). Lesson so far: session drive against the trend: 139 closed, avg -0.03R, 69% won.
@@ -171,4 +172,3 @@ Updated 2026-12-22 11:16 UTC
 - 22 Dec 01:15 ETHUSD sell S1 @ 1480.39 SL 1494.1 → closed SL -1.07R. Stopped out after 67 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 495 closed, avg +0.03R, 67% won.
 - 22 Dec 01:15 BTCUSD sell S1 @ 44877.7 SL 45227.71 → closed SL -1.03R. Stopped out after 67 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 495 closed, avg +0.03R, 67% won.
 - 22 Dec 01:15 XAGUSD sell S7 @ 41.81 SL 42.019 → closed SL -1.14R. Stopped out after 20 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: big move with the trend: 162 closed, avg +0.24R, 79% won.
-- 22 Dec 01:15 XAUUSD buy S3 @ 3612.8 SL 3602.24 → closed TP2+BE +0.21R. Reached TP2 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 271 closed, avg -0.05R, 67% won.

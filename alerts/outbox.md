@@ -4387,3 +4387,9 @@ Silver 41.21 | 1h trend down | vol normal | typical day range 3.89% | big 4h mov
 Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 👀 Silver day: WATCH at 41.21. Big move likely, direction unknown. scout: 52% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-22 11:31:06 UTC
+⚡ Dow 30: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~49854.91
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
