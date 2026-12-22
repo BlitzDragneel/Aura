@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-22T11:30:59.053940+00:00",
+ "asof": "2026-12-22T11:46:00.678437+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3597.2,
-  "bar": "2026-12-22T11:15:00+00:00",
+  "price": 3592.7,
+  "bar": "2026-12-22T11:30:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 3597.2,
-    "ma20": 3599.965,
-    "ma50": 3611.208,
-    "slope_atr": -0.58,
-    "bar": "2026-12-22T11:15:00+00:00"
+    "close": 3592.7,
+    "ma20": 3599.4100000000008,
+    "ma50": 3610.458,
+    "slope_atr": -0.53,
+    "bar": "2026-12-22T11:30:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.34,
   "spot": {
-   "price": 3589.36,
-   "bid": 3589.041,
-   "ask": 3589.679,
+   "price": 3586.88,
+   "bid": 3586.561,
+   "ask": 3587.199,
    "spread": 0.638,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.218
+   "perp_premium_pct": 0.162
   },
   "funding": {
-   "rate": 0.0001343960684629,
+   "rate": 0.0001319772319909,
    "next_time": 1797955200000,
    "source": "okx-swap"
   },
@@ -257,8 +257,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3597.2; volatility regime normal (hourly ATR 0.36% of price, 42.0th percentile).",
-    "Spot XAUUSD 3589.36; the perpetual trades +0.22% from spot."
+    "Price 3592.7; volatility regime normal (hourly ATR 0.36% of price, 42.0th percentile).",
+    "Spot XAUUSD 3586.88; the perpetual trades +0.16% from spot."
    ]
   },
   {
@@ -268,6 +268,6 @@
    ]
   }
  ],
- "runs": 3605,
+ "runs": 3606,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
