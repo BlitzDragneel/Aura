@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 01:45 UTC
+Updated 2026-12-22 02:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Updated 2026-12-22 01:45 UTC
 | BNBUSD S1 | 36 | -0.031 | -0.21 | 0.639 | PAPER |
 | BNBUSD S2 | 36 | 0.091 | 0.74 | 0.778 | PROMISING |
 | BNBUSD S3 | 34 | -0.208 | -1.47 | 0.529 | PAPER |
-| BNBUSD S4 | 37 | -0.334 | -2.64 | 0.514 | PAPER |
+| BNBUSD S4 | 38 | -0.323 | -2.62 | 0.526 | PAPER |
 | BNBUSD S5 | 19 | 0.041 | 0.23 | 0.737 | PROMISING |
 | BNBUSD S6 | 26 | 0.071 | 0.45 | 0.731 | PROMISING |
 | BNBUSD S7 | 19 | -0.099 | -0.5 | 0.632 | PAPER |
@@ -124,7 +124,7 @@ Updated 2026-12-22 01:45 UTC
 - 22 Dec 01:15 XAUUSD sell S2 @ 3612.8 SL 3623.36 → closed SL -1.02R. Stopped out after 24 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout with the trend: 283 closed, avg +0.09R, 73% won.
 - 22 Dec 01:00 SOLUSD buy S4 @ 57.82 SL 57.318 → open
 - 22 Dec 00:45 DOGEUSD sell S1 @ 0.04758 SL 0.04797 → open
-- 22 Dec 00:45 BNBUSD buy S4 @ 440.86 SL 438.08 → open
+- 22 Dec 00:45 BNBUSD buy S4 @ 440.86 SL 438.08 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 232 closed, avg -0.11R, 65% won.
 - 22 Dec 00:45 XAGUSD buy S4 @ 42.23 SL 42.027 → closed SL -1.15R. Stopped out after 15 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 225 closed, avg -0.10R, 65% won.
 - 22 Dec 00:45 XAGUSD sell S1 @ 42.23 SL 42.433 → closed TP3 +0.52R. TP3 after 15 min (best 1.4R, worst -0.1R). Lesson so far: trend pullback with the trend: 492 closed, avg +0.03R, 67% won.
 - 22 Dec 00:45 XAUUSD sell S1 @ 3624.3 SL 3634.39 → closed TP3 +0.47R. TP3 after 15 min (best 0.9R, worst -0.0R). Lesson so far: trend pullback with the trend: 492 closed, avg +0.03R, 67% won.
