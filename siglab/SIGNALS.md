@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 04:30 UTC
+Updated 2026-12-22 04:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -101,7 +101,7 @@ Updated 2026-12-22 04:30 UTC
 | XAUUSD S4 | 37 | 0.068 | 0.59 | 0.703 | PROMISING |
 | XAUUSD S5 | 25 | -0.048 | -0.36 | 0.72 | PAPER |
 | XAUUSD S6 | 26 | -0.078 | -0.52 | 0.654 | PAPER |
-| XAUUSD S7 | 22 | 0.043 | 0.31 | 0.773 | PROMISING |
+| XAUUSD S7 | 23 | 0.05 | 0.38 | 0.783 | PROMISING |
 | XRPUSD S1 | 37 | 0.242 | 1.87 | 0.784 | PROMISING |
 | XRPUSD S2 | 36 | 0.075 | 0.56 | 0.722 | PROMISING |
 | XRPUSD S3 | 33 | -0.114 | -0.82 | 0.636 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-22 04:30 UTC
 ## Latest signals
 
 - 22 Dec 04:30 AVAXUSD sell S1 @ 5.728 SL 5.7678 → open
-- 22 Dec 04:30 XAUUSD sell S7 @ 3606.6 SL 3617.49 → open
+- 22 Dec 04:30 XAUUSD sell S7 @ 3606.6 SL 3617.49 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 163 closed, avg +0.23R, 78% won.
 - 22 Dec 03:15 LTCUSD buy S4 @ 41.96 SL 41.576 → open
 - 22 Dec 03:15 DOGEUSD buy S2 @ 0.04806 SL 0.047658 → open
 - 22 Dec 02:45 LINKUSD buy S2 @ 7.733 SL 7.6706 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 210 closed, avg -0.16R, 61% won.
