@@ -116136,7 +116136,7 @@
     44337.82
    ],
    "R": 450.214,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -116145,7 +116145,15 @@
    "day": "2026-12-22",
    "grade_at_issue": "PROMISING",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 45136.4,
+   "outcome": "SL",
+   "R_ladder": -1.022,
+   "R_tp1": -1.022,
+   "pips": -460.3,
+   "closed_ms": 1797953940000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 99 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won."
   },
   {
    "id": "NAS100-S4-1797947100000",
@@ -116243,14 +116251,22 @@
     5.5022
    ],
    "R": 0.0495,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-22",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 5.607,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.184,
+   "R_tp1": 0.688,
+   "pips": 16.2,
+   "closed_ms": 1797953520000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won."
   },
   {
    "id": "LINKUSD-S5-1797948000000",
@@ -116274,14 +116290,22 @@
     7.4492
    ],
    "R": 0.07464,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-22",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 7.577,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.162,
+   "R_tp1": 0.609,
+   "pips": 16.0,
+   "closed_ms": 1797954120000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won."
   },
   {
    "id": "NAS100-S5-1797948000000",
@@ -116453,11 +116477,11 @@
     "grade": "PROMISING"
    },
    "AVAXUSD S5": {
-    "n": 22,
-    "avg_R": -0.246,
-    "t": -1.59,
-    "win": 0.591,
-    "total_R": -5.41,
+    "n": 23,
+    "avg_R": -0.227,
+    "t": -1.52,
+    "win": 0.609,
+    "total_R": -5.22,
     "grade": "PAPER"
    },
    "AVAXUSD S6": {
@@ -116565,11 +116589,11 @@
     "grade": "PAPER"
    },
    "BTCUSD S5": {
-    "n": 20,
-    "avg_R": 0.128,
-    "t": 0.75,
-    "win": 0.75,
-    "total_R": 2.57,
+    "n": 21,
+    "avg_R": 0.074,
+    "t": 0.43,
+    "win": 0.714,
+    "total_R": 1.55,
     "grade": "PROMISING"
    },
    "BTCUSD S6": {
@@ -116733,11 +116757,11 @@
     "grade": "PAPER"
    },
    "LINKUSD S5": {
-    "n": 23,
-    "avg_R": 0.142,
-    "t": 0.76,
-    "win": 0.696,
-    "total_R": 3.26,
+    "n": 24,
+    "avg_R": 0.143,
+    "t": 0.8,
+    "win": 0.708,
+    "total_R": 3.42,
     "grade": "PROMISING"
    },
    "LINKUSD S6": {
@@ -117235,11 +117259,11 @@
     "total_R": -37.36
    },
    "S5": {
-    "n": 306,
-    "avg_R": 0.02,
-    "t": 0.43,
+    "n": 309,
+    "avg_R": 0.017,
+    "t": 0.38,
     "win": 0.683,
-    "total_R": 6.05
+    "total_R": 5.38
    },
    "S6": {
     "n": 375,
@@ -117257,13 +117281,13 @@
    }
   },
   "all": {
-   "n": 2945,
+   "n": 2948,
    "avg_R": -0.018,
-   "t": -1.22,
+   "t": -1.24,
    "win": 0.662,
-   "total_R": -53.49
+   "total_R": -54.17
   },
-  "open": 4
+  "open": 1
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -117603,11 +117627,11 @@
    "total_R": 1.67
   },
   "S5 | New York": {
-   "n": 89,
-   "avg_R": 0.049,
-   "t": 0.51,
+   "n": 92,
+   "avg_R": 0.04,
+   "t": 0.43,
    "win": 0.652,
-   "total_R": 4.39
+   "total_R": 3.71
   },
   "S5 | against trend": {
    "n": 142,
@@ -117617,11 +117641,11 @@
    "total_R": -1.82
   },
   "S5 | compressed": {
-   "n": 167,
-   "avg_R": 0.072,
-   "t": 1.2,
-   "win": 0.731,
-   "total_R": 12.03
+   "n": 168,
+   "avg_R": 0.073,
+   "t": 1.22,
+   "win": 0.732,
+   "total_R": 12.19
   },
   "S5 | expanding": {
    "n": 22,
@@ -117631,11 +117655,11 @@
    "total_R": -2.17
   },
   "S5 | normal": {
-   "n": 117,
-   "avg_R": -0.032,
-   "t": -0.41,
-   "win": 0.624,
-   "total_R": -3.8
+   "n": 119,
+   "avg_R": -0.039,
+   "t": -0.5,
+   "win": 0.622,
+   "total_R": -4.63
   },
   "S5 | vol high": {
    "n": 62,
@@ -117652,18 +117676,18 @@
    "total_R": -6.59
   },
   "S5 | vol normal": {
-   "n": 189,
-   "avg_R": 0.08,
-   "t": 1.4,
-   "win": 0.73,
-   "total_R": 15.1
+   "n": 192,
+   "avg_R": 0.075,
+   "t": 1.33,
+   "win": 0.729,
+   "total_R": 14.42
   },
   "S5 | with trend": {
-   "n": 164,
-   "avg_R": 0.048,
-   "t": 0.71,
+   "n": 167,
+   "avg_R": 0.043,
+   "t": 0.64,
    "win": 0.671,
-   "total_R": 7.88
+   "total_R": 7.2
   },
   "S6 | Asia": {
    "n": 375,

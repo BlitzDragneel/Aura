@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 15:31 UTC
+Updated 2026-12-22 15:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Updated 2026-12-22 15:31 UTC
 | AVAXUSD S2 | 37 | 0.045 | 0.33 | 0.703 | PROMISING |
 | AVAXUSD S3 | 37 | 0.15 | 1.15 | 0.757 | PROMISING |
 | AVAXUSD S4 | 37 | 0.057 | 0.42 | 0.676 | PROMISING |
-| AVAXUSD S5 | 22 | -0.246 | -1.59 | 0.591 | PAPER |
+| AVAXUSD S5 | 23 | -0.227 | -1.52 | 0.609 | PAPER |
 | AVAXUSD S6 | 27 | -0.025 | -0.14 | 0.63 | PAPER |
 | AVAXUSD S7 | 19 | 0.001 | 0.01 | 0.684 | PROMISING |
 | BNBUSD S1 | 37 | -0.06 | -0.41 | 0.622 | PAPER |
@@ -29,7 +29,7 @@ Updated 2026-12-22 15:31 UTC
 | BTCUSD S2 | 37 | 0.026 | 0.24 | 0.757 | PROMISING |
 | BTCUSD S3 | 33 | -0.153 | -1.06 | 0.576 | PAPER |
 | BTCUSD S4 | 38 | -0.004 | -0.03 | 0.684 | PAPER |
-| BTCUSD S5 | 20 | 0.128 | 0.75 | 0.75 | PROMISING |
+| BTCUSD S5 | 21 | 0.074 | 0.43 | 0.714 | PROMISING |
 | BTCUSD S6 | 27 | 0.145 | 0.95 | 0.741 | PROMISING |
 | BTCUSD S7 | 19 | 0.017 | 0.09 | 0.684 | PROMISING |
 | DOGEUSD S1 | 37 | 0.242 | 2.01 | 0.811 | CONFIDENT |
@@ -50,7 +50,7 @@ Updated 2026-12-22 15:31 UTC
 | LINKUSD S2 | 37 | 0.159 | 1.27 | 0.784 | PROMISING |
 | LINKUSD S3 | 31 | -0.221 | -1.4 | 0.516 | PAPER |
 | LINKUSD S4 | 37 | -0.066 | -0.51 | 0.649 | PAPER |
-| LINKUSD S5 | 23 | 0.142 | 0.76 | 0.696 | PROMISING |
+| LINKUSD S5 | 24 | 0.143 | 0.8 | 0.708 | PROMISING |
 | LINKUSD S6 | 27 | -0.194 | -1.41 | 0.63 | PAPER |
 | LINKUSD S7 | 20 | 0.053 | 0.32 | 0.75 | PROMISING |
 | LTCUSD S1 | 38 | 0.037 | 0.26 | 0.658 | PROMISING |
@@ -114,11 +114,11 @@ Updated 2026-12-22 15:31 UTC
 
 - 22 Dec 14:45 NAS100 sell S1 @ 27480.88 SL 27565.36 → void
 - 22 Dec 14:00 NAS100 buy S5 @ 27504.56 SL 27420.07 → void
-- 22 Dec 14:00 LINKUSD sell S5 @ 7.577 SL 7.6516 → open
-- 22 Dec 14:00 AVAXUSD sell S5 @ 5.607 SL 5.6565 → open
+- 22 Dec 14:00 LINKUSD sell S5 @ 7.577 SL 7.6516 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won.
+- 22 Dec 14:00 AVAXUSD sell S5 @ 5.607 SL 5.6565 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won.
 - 22 Dec 14:00 XRPUSD sell S5 @ 0.739 SL 0.745464 → open
 - 22 Dec 13:45 NAS100 sell S4 @ 27509.56 SL 27595.65 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 277 closed, avg -0.04R, 62% won.
-- 22 Dec 14:00 BTCUSD sell S5 @ 45136.5 SL 45586.71 → open
+- 22 Dec 14:00 BTCUSD sell S5 @ 45136.5 SL 45586.71 → closed SL -1.02R. Stopped out after 99 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won.
 - 22 Dec 14:00 XAGUSD sell S5 @ 40.99 SL 41.345 → closed SL -1.08R. Stopped out after 39 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 163 closed, avg +0.06R, 68% won.
 - 22 Dec 13:15 US30 sell S7 @ 49722.91 SL 49822.36 → closed SL -1.44R. Stopped out after 3 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 92 closed, avg -0.14R, 61% won.
 - 22 Dec 13:15 US30 buy S3 @ 49722.91 SL 49623.46 → void

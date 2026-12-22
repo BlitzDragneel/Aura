@@ -1,15 +1,15 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-22 15:31 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-22 15:46 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 988.51 USD** · today -11.49 USD from 4 closed trades · 1 open
-All trades: 4, 75% won, average -0.04R, t -0.08
+**Balance 981.60 USD** · today -18.40 USD from 5 closed trades · 0 open
+All trades: 5, 60% won, average -0.18R, t -0.47
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
 ## Open now
 
-- BTCUSD SELL 0.02 lot, session drive, placed 22 Dec 14:01, entry 45251.2, SL 45586.71, targets [44829.0, 44659.27, 44337.82]
+- none
 
 ## What it has learned
 
@@ -18,10 +18,11 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 | stretch fade, against the trend | 1 | 100% | +0.00 | normal |
 | fib pullback, against the trend | 1 | 100% | +0.98 | normal |
 | fib pullback, with the trend | 1 | 100% | +0.15 | normal |
-| session drive, with the trend | 1 | 0% | -1.28 | normal |
+| session drive, with the trend | 2 | 0% | -1.02 | normal |
 
 ## Closed trades, newest first
 
+- 22 Dec 15:39 BTCUSD SELL 0.02 lot: SL, -346 pips, -6.91 USD. In because: New York open drive. Stopped out after 97 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: session drive with the trend: 167 closed, avg +0.04R, 67% won.
 - 22 Dec 14:36 NAS100 SELL 0.11 lot: TP1+BE, +13 pips, +1.47 USD. In because: bounced back half of a strong down-leg. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 278 closed, avg -0.04R, 63% won.
 - 22 Dec 14:39 XAGUSD SELL 0.01 lot: SL, -46 pips, -22.75 USD. In because: New York open drive. Stopped out after 37 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won.
 - 22 Dec 13:33 NAS100 BUY 0.11 lot: TP1+BE, +0 pips, +0.01 USD. In because: stretched far below its 4-hour average. Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 280 closed, avg -0.06R, 66% won.
