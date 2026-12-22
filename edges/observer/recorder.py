@@ -74,9 +74,10 @@ def okx_row(c, sym, now_ms):
         r = j(c, f"{OKX}/rubik/stat/contracts/long-short-account-ratio-contract", instId=inst, period="5m", limit="1")
         if r and r.get("data"):
             row["ls_ratio"] = r["data"][0][1]
-        t = j(c, f"{OKX}/rubik/stat/taker-volume-contract", instId=inst, period="5m", limit="1")
-        if t and t.get("data"):
-            row["taker_sell"], row["taker_buy"] = t["data"][0][1], t["data"][0][2]
+        t = j(c, f"{OKX}/rubik/stat/taker-volume-contract", instId=inst, period="5m", limit="3")
+        done = [r for r in (t or {}).get("data") or [] if int(r[0]) + 300_000 <= now_ms]     # finished 5 minutes only
+        if done:                                                  # before 22 Dec 2026 23:45 UTC the unfinished one was saved: ignore those values
+            row["taker_sell"], row["taker_buy"] = done[0][1], done[0][2]
         tk = j(c, f"{OKX}/market/ticker", instId="BTC-USDT")
         if tk and tk.get("data"):
             bid, ask = float(tk["data"][0]["bidPx"]), float(tk["data"][0]["askPx"])

@@ -810,3 +810,30 @@ Pooled 1,293 trades +0.020 ADR, t 1.1. BTC/ETH spot 2017-19 -0.017; ETH perp 202
 Copper and silver futures not fetched (Yahoo rate limit). About 60% of trades lose, and without the best 5% it loses.
 Best on gold in known data: 237 trades, +0.085, t 2.8. Paper ledger only.
 Live: `edges/observer/daymap.py` writes `bot-state:bigpicture/DAYMAP.md`, logs each checkpoint on time and scores itself.
+
+## Why the big-move alert missed BTC's +8% on 22 Dec 2026
+Not a schedule fault: every 15-minute run was on time (16 min after bar open, none late). The E173 model scored 0.06-0.09 (cut 0.65) from 16:00
+to 20:15 UTC because the market was quiet; it peaked at 0.38 during the move. At 20:25 UTC one minute traded 78M USD on OKX (median 2M).
+No alert has fired live since 20 Dec. Headlines name a surprise research release on quantum risk as the cause; exact news time not confirmed.
+Recall was never measured before: E173 is right 73-75% but catches 36-38% of big-move episodes, ~24% of those that start quiet.
+
+## E189 minute order flow, BTC 1m 2020-01..2026-12-21 (plan md5 27cccc5b): FAIL as signals
+- A. Burst (5 min >= 8x volume, >= 3 std move, ~11 a week): next 4h big 40% / 39% vs base 21% but no better than hour-of-week (42%). FAIL alone.
+- B. Direction, 12 cells, net of 10 USD: none pass. Follow big-trade burst 4h -1.6 / +0.7 / +0.8 bp; follow ordinary burst -5.0 / -2.6 / +0.2;
+  stop hunt (sweep of the 24h high/low and back) -8.3 / -4.2 / -2.5; new high on net selling -9.1 / -4.4 / +5.8.
+  Price was further the same way 4h after a burst 46% of the time. Gold and silver, same frozen rules: nothing beyond noise.
+- C. Walk-forward LightGBM: 1h final 6,733 trades, right 54.6%, gross +1.6 bp, net +0.25 bp (t 0.4), validation -3.4. AUC 0.536; price-only the same
+  (0.537), so taker flow adds nothing. 4h: +1.6 bp net (t 0.9), validation -6.4. FAIL.
+- D. E173 + flow features: precision 71.5 / 70.3% vs 72.7 / 74.6%. FAIL (more caught, less precise).
+Part C and A/D were first started in parallel, stalled on CPU contention, stopped without output and rerun unchanged (one helper made faster).
+
+## E190 absorption (heavy taker buying/selling that does not move price: trade against it) on 8 unseen coins (md5 d749a155): FAIL
+852 trades 1h +2.4 bp (t 0.9), 4h +4.1 bp (t 0.9); without the best 5% -7 / -14 bp. Closed.
+
+## E191 grade each burst (will the next 4h be big?): FAIL by its bar
+Precision 57% / 54% (base 21%), but picking the same number of bursts by the old E173 score gives 64% / 56%, and hour-of-week 53% / 49%.
+E173 + E191 together catch 52% / 65% of episodes vs 38% / 36% (E191's times shifted at random: 15% / 24%). When E173 was silent: right 48% / 46%.
+Live: `edges/observer/whales.py` logs bursts (BTC, gold, silver) to `bigpicture/WHALES.md`, scores them, sends nothing.
+
+Data fault: the Recorder saved OKX's UNFINISHED 5-minute taker volume (taker_buy / taker_sell) until 22 Dec 2026. Those columns before the fix
+are not usable, and the taker-flow hypothesis in E170 was therefore not validly tested there (E189 now covers it with Binance data). Fixed.

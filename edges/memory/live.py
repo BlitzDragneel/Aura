@@ -211,3 +211,8 @@ if __name__ == "__main__":
         day_map(sys.argv[1])
     except Exception as exc:
         print("day map error", type(exc).__name__, str(exc))
+    try:
+        from edges.observer.whales import main as whale_watch
+        whale_watch(sys.argv[1])
+    except Exception as exc:
+        print("whale watch error", type(exc).__name__, str(exc))
