@@ -781,3 +781,15 @@ Picked from E183 (A2 1h gold +0.209R, 212 trades, t 2.46). Older COMEX gold, Aug
 +0.122 / +0.112. Needed t 2. A first run on the cme-futures-ohlc GC file is void: that file mixes in illiquid contracts. (NQ there is
 clean; YM has 3 bad minutes in 83,370, so E182 stands.)
 E185 now tracks the frozen rule forward on paper (`siglab/volbreak.json`), judged once at 100 trades. Not sent as a signal.
+
+## E186 Buying a BTC straddle at the big-move alert, real Deribit traded prices (22 Dec 2026): FAIL
+Return on premium paid, sold after 4 h (primary), fees plus an assumed 3% of premium lost to the spread per side:
+
+| period | trades (days) | net | day t | before costs | control 7 days earlier, net |
+|---|---|---|---|---|---|
+| validation Sep 2024-Oct 2025 | 200 (118) | -14.1% | -8.9 | -1.9% | -12.9% |
+| final Nov 2025-Dec 2026 | 204 (120) | -11.9% | -5.6 | +0.1% | -7.7% |
+
+Holding to expiry: -7.6% / -16.4% net. The alert is right about size, but the market knows too: in the final period traded volatility
+is 54 at alerts against 36 a week earlier, and it falls to about 50 four hours later. Even before costs there is nothing to
+collect. Selling is not a mirror win: gross is about zero and costs are paid either way, with open-ended risk.
