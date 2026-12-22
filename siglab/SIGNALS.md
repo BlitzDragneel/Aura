@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 15:01 UTC
+Updated 2026-12-22 15:14 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,7 +112,7 @@ Updated 2026-12-22 15:01 UTC
 
 ## Latest signals
 
-- 22 Dec 14:45 NAS100 sell S1 @ 27480.88 SL 27565.36 → open
+- 22 Dec 14:45 NAS100 sell S1 @ 27480.88 SL 27565.36 → void
 - 22 Dec 14:00 NAS100 buy S5 @ 27504.56 SL 27420.07 → void
 - 22 Dec 14:00 LINKUSD sell S5 @ 7.577 SL 7.6516 → open
 - 22 Dec 14:00 AVAXUSD sell S5 @ 5.607 SL 5.6565 → open

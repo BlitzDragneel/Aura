@@ -31,35 +31,6 @@
    "lots": 0.02,
    "cell": "S5 with",
    "fill": 45251.2
-  },
-  {
-   "signal": {
-    "id": "NAS100-S1-1797950700000",
-    "symbol": "NAS100",
-    "setup": "S1",
-    "side": "sell",
-    "why": "downtrend, price closed back below its short average after a bounce",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "New York",
-     "with_trend": true
-    },
-    "logged_ms": 1797950700000,
-    "ref_price": 27480.88,
-    "stop": 27565.36,
-    "targets": [
-     27440.92,
-     27402.65,
-     27332.19
-    ],
-    "R": 84.482,
-    "basis": 289.1
-   },
-   "placed_ms": 1797951679146,
-   "lots": 0.11,
-   "cell": "S1 with"
   }
  ],
  "closed": [
@@ -170,6 +141,11 @@
    "id": "NAS100-S5-1797948000000",
    "ms": 1797948964816,
    "why": "already in a trade on this market"
+  },
+  {
+   "id": "NAS100-S1-1797950700000",
+   "ms": 1797952465786,
+   "why": "too late: price had passed the stop or first target"
   }
  ],
  "seen": [
