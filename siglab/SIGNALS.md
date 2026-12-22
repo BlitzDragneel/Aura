@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 04:01 UTC
+Updated 2026-12-22 04:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Updated 2026-12-22 04:01 UTC
 | BNBUSD S7 | 20 | -0.09 | -0.48 | 0.65 | PAPER |
 | BTCUSD S1 | 37 | -0.027 | -0.2 | 0.622 | PAPER |
 | BTCUSD S2 | 37 | 0.026 | 0.24 | 0.757 | PROMISING |
-| BTCUSD S3 | 32 | -0.125 | -0.86 | 0.594 | PAPER |
+| BTCUSD S3 | 33 | -0.153 | -1.06 | 0.576 | PAPER |
 | BTCUSD S4 | 38 | -0.004 | -0.03 | 0.684 | PAPER |
 | BTCUSD S5 | 20 | 0.128 | 0.75 | 0.75 | PROMISING |
 | BTCUSD S6 | 26 | 0.19 | 1.25 | 0.769 | PROMISING |
@@ -77,7 +77,7 @@ Updated 2026-12-22 04:01 UTC
 | SUIUSD S1 | 36 | 0.094 | 0.7 | 0.722 | PROMISING |
 | SUIUSD S2 | 37 | 0.009 | 0.07 | 0.649 | PROMISING |
 | SUIUSD S3 | 35 | -0.033 | -0.24 | 0.657 | PAPER |
-| SUIUSD S4 | 36 | -0.039 | -0.3 | 0.667 | PAPER |
+| SUIUSD S4 | 37 | -0.067 | -0.52 | 0.649 | PAPER |
 | SUIUSD S5 | 21 | 0.098 | 0.56 | 0.714 | PROMISING |
 | SUIUSD S6 | 26 | -0.193 | -1.15 | 0.538 | PAPER |
 | SUIUSD S7 | 16 | 0.13 | 0.65 | 0.75 | PROMISING |
@@ -120,8 +120,8 @@ Updated 2026-12-22 04:01 UTC
 - 22 Dec 02:45 ETHUSD sell S3 @ 1504.49 SL 1518.08 → open
 - 22 Dec 02:45 ETHUSD buy S2 @ 1504.49 SL 1490.9 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 210 closed, avg -0.16R, 61% won.
 - 22 Dec 02:45 BTCUSD buy S7 @ 45530.1 SL 45183.31 → open
-- 22 Dec 02:45 BTCUSD sell S3 @ 45530.1 SL 45876.89 → open
-- 22 Dec 02:30 SUIUSD sell S4 @ 0.5584 SL 0.563293 → open
+- 22 Dec 02:45 BTCUSD sell S3 @ 45530.1 SL 45876.89 → closed SL -1.03R. Stopped out after 89 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 190 closed, avg +0.02R, 65% won.
+- 22 Dec 02:30 SUIUSD sell S4 @ 0.5584 SL 0.563293 → closed SL -1.07R. Stopped out after 105 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.9R). Lesson so far: fib pullback with the trend: 276 closed, avg -0.04R, 63% won.
 - 22 Dec 02:30 LTCUSD sell S3 @ 42.1 SL 42.465 → open
 - 22 Dec 02:30 LTCUSD buy S2 @ 42.1 SL 41.735 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 209 closed, avg -0.16R, 61% won.
 - 22 Dec 02:30 BNBUSD buy S2 @ 443.56 SL 440.85 → open
