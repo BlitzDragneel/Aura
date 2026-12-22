@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 13:31 UTC
+Updated 2026-12-22 13:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -62,7 +62,7 @@ Updated 2026-12-22 13:31 UTC
 | LTCUSD S7 | 14 | 0.556 | 3.29 | 0.929 | PAPER |
 | NAS100 S1 | 13 | 0.173 | 0.74 | 0.769 | PAPER |
 | NAS100 S2 | 11 | -0.004 | -0.03 | 0.545 | PAPER |
-| NAS100 S3 | 12 | 0.174 | 0.61 | 0.667 | PAPER |
+| NAS100 S3 | 13 | 0.161 | 0.61 | 0.692 | PAPER |
 | NAS100 S4 | 13 | 0.111 | 0.64 | 0.692 | PAPER |
 | NAS100 S5 | 13 | -0.001 | -0.0 | 0.615 | PAPER |
 | NAS100 S6 | 12 | 0.368 | 1.2 | 0.75 | PAPER |
@@ -82,12 +82,12 @@ Updated 2026-12-22 13:31 UTC
 | SUIUSD S6 | 27 | -0.226 | -1.36 | 0.519 | PAPER |
 | SUIUSD S7 | 17 | 0.06 | 0.3 | 0.706 | PROMISING |
 | US30 S1 | 12 | -0.366 | -1.41 | 0.417 | PAPER |
-| US30 S2 | 12 | -0.132 | -0.48 | 0.5 | PAPER |
+| US30 S2 | 13 | -0.233 | -0.85 | 0.462 | PAPER |
 | US30 S3 | 13 | -0.159 | -1.14 | 0.692 | PAPER |
 | US30 S4 | 15 | 0.215 | 0.92 | 0.733 | PROMISING |
 | US30 S5 | 13 | 0.398 | 1.21 | 0.692 | PAPER |
 | US30 S6 | 12 | 0.246 | 0.66 | 0.667 | PAPER |
-| US30 S7 | 11 | 0.573 | 1.03 | 0.545 | PAPER |
+| US30 S7 | 12 | 0.405 | 0.76 | 0.5 | PAPER |
 | XAGUSD S1 | 37 | -0.075 | -0.59 | 0.568 | PAPER |
 | XAGUSD S2 | 37 | -0.26 | -2.2 | 0.514 | PAPER |
 | XAGUSD S3 | 37 | 0.058 | 0.54 | 0.703 | PROMISING |
@@ -112,10 +112,10 @@ Updated 2026-12-22 13:31 UTC
 
 ## Latest signals
 
-- 22 Dec 13:15 US30 sell S7 @ 49722.91 SL 49822.36 → open
-- 22 Dec 13:15 US30 buy S3 @ 49722.91 SL 49623.46 → open
-- 22 Dec 13:15 US30 sell S2 @ 49722.91 SL 49822.36 → open
-- 22 Dec 13:15 NAS100 buy S3 @ 27434.06 SL 27347.97 → open
+- 22 Dec 13:15 US30 sell S7 @ 49722.91 SL 49822.36 → closed SL -1.44R. Stopped out after 3 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 92 closed, avg -0.14R, 61% won.
+- 22 Dec 13:15 US30 buy S3 @ 49722.91 SL 49623.46 → void
+- 22 Dec 13:15 US30 sell S2 @ 49722.91 SL 49822.36 → closed SL -1.44R. Stopped out after 3 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 215 closed, avg -0.15R, 61% won.
+- 22 Dec 13:15 NAS100 buy S3 @ 27434.06 SL 27347.97 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 279 closed, avg -0.06R, 66% won.
 - 22 Dec 13:00 NAS100 sell S2 @ 27478.97 SL 27565.06 → void
 - 22 Dec 12:00 US30 buy S1 @ 49879.75 SL 49779.99 → closed SL -1.02R. Stopped out after 43 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.8R). Lesson so far: trend pullback with the trend: 505 closed, avg +0.02R, 66% won.
 - 22 Dec 11:15 US30 sell S4 @ 49854.91 SL 49954.62 → closed TP3 +1.26R. TP3 after 92 min (best 1.4R, worst -0.3R). Lesson so far: fib pullback against the trend: 236 closed, avg -0.11R, 65% won.
