@@ -4360,3 +4360,11 @@ Market now: trend down, volatility high, Asia session
 
 ## 2026-12-22 05:46:01 UTC
 🔁 Learning: trend pullback with the trend is now back to normal.
+
+## 2026-12-22 07:01:06 UTC
+👀 Silver day: WATCH at 41.53. Big move likely, direction unknown. scout: 48% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-22 07:01:13 UTC
+⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~44830.2
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
