@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 08:00 UTC
+Updated 2026-12-22 08:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Updated 2026-12-22 08:00 UTC
 | NAS100 S7 | 8 | 0.048 | 0.12 | 0.5 | PAPER |
 | SOLUSD S1 | 37 | -0.059 | -0.42 | 0.622 | PAPER |
 | SOLUSD S2 | 37 | -0.025 | -0.19 | 0.676 | PAPER |
-| SOLUSD S3 | 30 | 0.036 | 0.23 | 0.667 | PROMISING |
+| SOLUSD S3 | 31 | 0.039 | 0.25 | 0.677 | PROMISING |
 | SOLUSD S4 | 37 | -0.065 | -0.53 | 0.676 | PAPER |
 | SOLUSD S5 | 22 | 0.033 | 0.21 | 0.727 | PROMISING |
 | SOLUSD S6 | 26 | -0.1 | -0.54 | 0.538 | PAPER |
@@ -131,7 +131,7 @@ Updated 2026-12-22 08:00 UTC
 - 22 Dec 07:00 XAUUSD sell S6 @ 3599.9 SL 3611.37 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 250 closed, avg -0.02R, 68% won.
 - 22 Dec 06:15 ADAUSD sell S7 @ 0.1233 SL 0.124486 → open
 - 22 Dec 06:00 DOGEUSD buy S3 @ 0.0471 SL 0.046659 → closed SL -1.07R. Stopped out after 57 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 277 closed, avg -0.06R, 66% won.
-- 22 Dec 06:00 SOLUSD buy S3 @ 56.75 SL 56.171 → open
+- 22 Dec 06:00 SOLUSD buy S3 @ 56.75 SL 56.171 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 278 closed, avg -0.06R, 66% won.
 - 22 Dec 05:45 SUIUSD sell S7 @ 0.5514 SL 0.556293 → open
 - 22 Dec 05:30 SUIUSD buy S3 @ 0.5509 SL 0.546007 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 273 closed, avg -0.04R, 67% won.
 - 22 Dec 05:30 LINKUSD buy S3 @ 7.56 SL 7.4994 → closed SL -1.07R. Stopped out after 39 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 274 closed, avg -0.04R, 67% won.
