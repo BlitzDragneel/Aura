@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 06:31 UTC
+Updated 2026-12-22 06:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -104,7 +104,7 @@ Updated 2026-12-22 06:31 UTC
 | XAUUSD S7 | 23 | 0.05 | 0.38 | 0.783 | PROMISING |
 | XRPUSD S1 | 37 | 0.242 | 1.87 | 0.784 | PROMISING |
 | XRPUSD S2 | 37 | 0.076 | 0.58 | 0.73 | PROMISING |
-| XRPUSD S3 | 33 | -0.114 | -0.82 | 0.636 | PAPER |
+| XRPUSD S3 | 34 | -0.143 | -1.03 | 0.618 | PAPER |
 | XRPUSD S4 | 37 | -0.058 | -0.44 | 0.649 | PAPER |
 | XRPUSD S5 | 21 | 0.075 | 0.42 | 0.714 | PROMISING |
 | XRPUSD S6 | 26 | -0.119 | -0.68 | 0.577 | PAPER |
@@ -125,7 +125,7 @@ Updated 2026-12-22 06:31 UTC
 - 22 Dec 05:30 ADAUSD sell S2 @ 0.124 SL 0.125057 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 285 closed, avg +0.09R, 73% won.
 - 22 Dec 05:30 DOGEUSD sell S7 @ 0.04719 SL 0.047587 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 164 closed, avg +0.23R, 79% won.
 - 22 Dec 05:30 XRPUSD sell S7 @ 0.7442 SL 0.749893 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 164 closed, avg +0.23R, 79% won.
-- 22 Dec 05:30 XRPUSD buy S3 @ 0.7442 SL 0.738507 → open
+- 22 Dec 05:30 XRPUSD buy S3 @ 0.7442 SL 0.738507 → closed SL -1.08R. Stopped out after 69 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 276 closed, avg -0.05R, 67% won.
 - 22 Dec 05:30 XRPUSD sell S2 @ 0.7442 SL 0.749893 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 285 closed, avg +0.09R, 73% won.
 - 22 Dec 05:30 SOLUSD sell S2 @ 56.98 SL 57.504 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 285 closed, avg +0.09R, 73% won.
 - 22 Dec 05:30 ETHUSD sell S7 @ 1468.34 SL 1482.12 → open
