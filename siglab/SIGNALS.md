@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 08:45 UTC
+Updated 2026-12-22 09:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Updated 2026-12-22 08:45 UTC
 | SOLUSD S2 | 37 | -0.025 | -0.19 | 0.676 | PAPER |
 | SOLUSD S3 | 31 | 0.039 | 0.25 | 0.677 | PROMISING |
 | SOLUSD S4 | 37 | -0.065 | -0.53 | 0.676 | PAPER |
-| SOLUSD S5 | 22 | 0.033 | 0.21 | 0.727 | PROMISING |
+| SOLUSD S5 | 23 | 0.063 | 0.4 | 0.739 | PROMISING |
 | SOLUSD S6 | 27 | -0.135 | -0.74 | 0.519 | PAPER |
 | SOLUSD S7 | 17 | 0.085 | 0.5 | 0.765 | PROMISING |
 | SUIUSD S1 | 36 | 0.094 | 0.7 | 0.722 | PROMISING |
@@ -115,7 +115,7 @@ Updated 2026-12-22 08:45 UTC
 - 22 Dec 07:30 LTCUSD sell S5 @ 41.15 SL 41.525 → closed SL -1.07R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: session drive with the trend: 162 closed, avg +0.06R, 68% won.
 - 22 Dec 07:30 DOGEUSD buy S5 @ 0.04709 SL 0.046635 → open
 - 22 Dec 07:30 BNBUSD buy S5 @ 438.5 SL 435.34 → closed TP3 +0.79R. TP3 after 67 min (best 1.6R, worst -0.2R). Lesson so far: session drive against the trend: 139 closed, avg -0.03R, 69% won.
-- 22 Dec 07:30 SOLUSD buy S5 @ 56.88 SL 56.303 → open
+- 22 Dec 07:30 SOLUSD buy S5 @ 56.88 SL 56.303 → closed TP3 +0.71R. TP3 after 82 min (best 1.1R, worst -0.4R). Lesson so far: session drive against the trend: 140 closed, avg -0.03R, 69% won.
 - 22 Dec 07:00 SUIUSD sell S6 @ 0.5493 SL 0.55455 → closed SL -1.06R. Stopped out after 88 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.9R). Lesson so far: daily bias with the trend: 253 closed, avg -0.02R, 69% won.
 - 22 Dec 07:00 LTCUSD sell S6 @ 41.32 SL 41.695 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 253 closed, avg -0.02R, 69% won.
 - 22 Dec 07:00 LINKUSD sell S6 @ 7.508 SL 7.5765 → closed SL -1.06R. Stopped out after 90 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Lesson so far: daily bias with the trend: 253 closed, avg -0.02R, 69% won.
