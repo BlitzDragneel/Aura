@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 03:16 UTC
+Updated 2026-12-22 03:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Updated 2026-12-22 03:16 UTC
 | BNBUSD S4 | 38 | -0.323 | -2.62 | 0.526 | PAPER |
 | BNBUSD S5 | 19 | 0.041 | 0.23 | 0.737 | PROMISING |
 | BNBUSD S6 | 26 | 0.071 | 0.45 | 0.731 | PROMISING |
-| BNBUSD S7 | 19 | -0.099 | -0.5 | 0.632 | PAPER |
+| BNBUSD S7 | 20 | -0.09 | -0.48 | 0.65 | PAPER |
 | BTCUSD S1 | 37 | -0.027 | -0.2 | 0.622 | PAPER |
 | BTCUSD S2 | 36 | 0.003 | 0.02 | 0.75 | PROMISING |
 | BTCUSD S3 | 32 | -0.125 | -0.86 | 0.594 | PAPER |
@@ -40,14 +40,14 @@ Updated 2026-12-22 03:16 UTC
 | DOGEUSD S6 | 26 | -0.065 | -0.46 | 0.692 | PAPER |
 | DOGEUSD S7 | 19 | -0.017 | -0.11 | 0.737 | PAPER |
 | ETHUSD S1 | 37 | -0.076 | -0.55 | 0.622 | PAPER |
-| ETHUSD S2 | 36 | 0.02 | 0.16 | 0.722 | PROMISING |
+| ETHUSD S2 | 37 | 0.022 | 0.18 | 0.73 | PROMISING |
 | ETHUSD S3 | 35 | 0.002 | 0.01 | 0.629 | PROMISING |
 | ETHUSD S4 | 38 | -0.097 | -0.79 | 0.658 | PAPER |
 | ETHUSD S5 | 22 | 0.144 | 0.8 | 0.727 | PROMISING |
 | ETHUSD S6 | 26 | -0.023 | -0.12 | 0.615 | PAPER |
 | ETHUSD S7 | 20 | 0.462 | 3.13 | 0.9 | PROMISING |
 | LINKUSD S1 | 36 | -0.264 | -1.84 | 0.5 | PAPER |
-| LINKUSD S2 | 36 | 0.161 | 1.25 | 0.778 | PROMISING |
+| LINKUSD S2 | 37 | 0.159 | 1.27 | 0.784 | PROMISING |
 | LINKUSD S3 | 30 | -0.193 | -1.2 | 0.533 | PAPER |
 | LINKUSD S4 | 37 | -0.066 | -0.51 | 0.649 | PAPER |
 | LINKUSD S5 | 23 | 0.142 | 0.76 | 0.696 | PROMISING |
@@ -114,11 +114,11 @@ Updated 2026-12-22 03:16 UTC
 
 - 22 Dec 03:15 LTCUSD buy S4 @ 41.96 SL 41.576 → open
 - 22 Dec 03:15 DOGEUSD buy S2 @ 0.04806 SL 0.047658 → open
-- 22 Dec 02:45 LINKUSD buy S2 @ 7.733 SL 7.6706 → open
-- 22 Dec 02:45 BNBUSD buy S7 @ 445.86 SL 443.15 → open
+- 22 Dec 02:45 LINKUSD buy S2 @ 7.733 SL 7.6706 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 210 closed, avg -0.16R, 61% won.
+- 22 Dec 02:45 BNBUSD buy S7 @ 445.86 SL 443.15 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 90 closed, avg -0.15R, 60% won.
 - 22 Dec 02:45 BNBUSD sell S3 @ 445.86 SL 448.57 → open
 - 22 Dec 02:45 ETHUSD sell S3 @ 1504.49 SL 1518.08 → open
-- 22 Dec 02:45 ETHUSD buy S2 @ 1504.49 SL 1490.9 → open
+- 22 Dec 02:45 ETHUSD buy S2 @ 1504.49 SL 1490.9 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 210 closed, avg -0.16R, 61% won.
 - 22 Dec 02:45 BTCUSD buy S7 @ 45530.1 SL 45183.31 → open
 - 22 Dec 02:45 BTCUSD sell S3 @ 45530.1 SL 45876.89 → open
 - 22 Dec 02:30 SUIUSD sell S4 @ 0.5584 SL 0.563293 → open
