@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 07:01 UTC
+Updated 2026-12-22 07:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -93,14 +93,14 @@ Updated 2026-12-22 07:01 UTC
 | XAGUSD S3 | 37 | 0.058 | 0.54 | 0.703 | PROMISING |
 | XAGUSD S4 | 38 | -0.271 | -2.73 | 0.5 | PAPER |
 | XAGUSD S5 | 22 | 0.021 | 0.15 | 0.727 | PROMISING |
-| XAGUSD S6 | 26 | -0.329 | -2.71 | 0.615 | PAPER |
+| XAGUSD S6 | 27 | -0.31 | -2.63 | 0.63 | PAPER |
 | XAGUSD S7 | 21 | -0.331 | -1.99 | 0.476 | PAPER |
 | XAUUSD S1 | 37 | 0.126 | 1.07 | 0.73 | PROMISING |
 | XAUUSD S2 | 37 | -0.163 | -1.45 | 0.622 | PAPER |
 | XAUUSD S3 | 36 | -0.055 | -0.56 | 0.75 | PAPER |
 | XAUUSD S4 | 37 | 0.068 | 0.59 | 0.703 | PROMISING |
 | XAUUSD S5 | 25 | -0.048 | -0.36 | 0.72 | PAPER |
-| XAUUSD S6 | 26 | -0.078 | -0.52 | 0.654 | PAPER |
+| XAUUSD S6 | 27 | -0.068 | -0.47 | 0.667 | PAPER |
 | XAUUSD S7 | 23 | 0.05 | 0.38 | 0.783 | PROMISING |
 | XRPUSD S1 | 37 | 0.242 | 1.87 | 0.784 | PROMISING |
 | XRPUSD S2 | 37 | 0.076 | 0.58 | 0.73 | PROMISING |
@@ -123,8 +123,8 @@ Updated 2026-12-22 07:01 UTC
 - 22 Dec 07:00 SOLUSD sell S6 @ 56.7 SL 57.277 → open
 - 22 Dec 07:00 ETHUSD sell S6 @ 1454.66 SL 1470.95 → open
 - 22 Dec 07:00 BTCUSD sell S6 @ 44830.2 SL 45220.36 → open
-- 22 Dec 07:00 XAGUSD sell S6 @ 41.53 SL 41.805 → open
-- 22 Dec 07:00 XAUUSD sell S6 @ 3599.9 SL 3611.37 → open
+- 22 Dec 07:00 XAGUSD sell S6 @ 41.53 SL 41.805 → closed TP2+BE +0.16R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 250 closed, avg -0.02R, 68% won.
+- 22 Dec 07:00 XAUUSD sell S6 @ 3599.9 SL 3611.37 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 250 closed, avg -0.02R, 68% won.
 - 22 Dec 06:15 ADAUSD sell S7 @ 0.1233 SL 0.124486 → open
 - 22 Dec 06:00 DOGEUSD buy S3 @ 0.0471 SL 0.046659 → closed SL -1.07R. Stopped out after 57 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 277 closed, avg -0.06R, 66% won.
 - 22 Dec 06:00 SOLUSD buy S3 @ 56.75 SL 56.171 → open
