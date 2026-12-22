@@ -1,4 +1,4 @@
-Updated 2026-12-21 21:44 UTC - paper only, no keys, no real orders
+Updated 2026-12-22 02:54 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,59 +28,33 @@ Updated 2026-12-21 21:44 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-21T20:00:00+00:00",
+ "last_bar": "2026-12-22T01:00:00+00:00",
  "resting_orders": [
   {
-   "id": "7e983acd6d6343e1",
+   "id": "2084954cc17d423f",
    "strategy": "panic_h1",
-   "sym": "ETHUSDT",
+   "sym": "STRKUSDT",
    "side": "long",
    "kind": "limit",
-   "qty": 0.003441,
-   "price": 1453.21106238,
-   "placed_at": "2026-12-21T20:00:00+00:00",
-   "expires_at": "2026-12-21T23:00:00+00:00",
+   "qty": 108.09502,
+   "price": 0.0462556,
+   "placed_at": "2026-12-22T01:00:00+00:00",
+   "expires_at": "2026-12-22T04:00:00+00:00",
    "hold_bars": 24,
-   "stop_price": 726.60553119,
+   "stop_price": 0.0231278,
    "target_price": null,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "signal_bar": "2026-12-21T19:00:00+00:00",
+   "signal_bar": "2026-12-22T00:00:00+00:00",
    "exchange_ids": {
     "paper": true
    },
    "status": "pending",
-   "note": "r24 -5.1% <= own q10 -4.9%; sigma 0.84%",
+   "note": "r24 -11.0% <= own q10 -10.2%; sigma 2.01%",
    "valid_for_bars": 3,
-   "ref_price": 1477.69,
+   "ref_price": 0.04815,
    "tf": "1h",
    "src_tf": "1h"
-  },
-  {
-   "id": "5ed7f45f68054aaf",
-   "strategy": "panic15m_watch",
-   "sym": "LINKUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 0.661957,
-   "price": 7.55336124,
-   "placed_at": "2026-12-21T20:30:00+00:00",
-   "expires_at": "2026-12-21T23:30:00+00:00",
-   "hold_bars": 96,
-   "stop_price": 3.77668062,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-21T20:15:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r96 -4.78% <= own q10 -4.68%; sigma 0.275%",
-   "valid_for_bars": 12,
-   "ref_price": 7.595,
-   "tf": "15m",
-   "src_tf": "5m"
   }
  ],
  "open_positions": [
@@ -137,141 +111,6 @@ Updated 2026-12-21 21:44 UTC - paper only, no keys, no real orders
    "entry_bar": "2026-12-01T23:00:00+00:00",
    "tf": "1h",
    "src_tf": "1h"
-  },
-  {
-   "id": "9e31be06381b4e18",
-   "strategy": "panic_h1",
-   "sym": "ONDOUSDT",
-   "side": "long",
-   "qty": 26.492972,
-   "entry": 0.1887293,
-   "entry_time": "2026-12-20T22:00:00+00:00",
-   "exit_due": "2026-12-21T22:00:00+00:00",
-   "stop_price": 0.09436465,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r24 -13.8% <= own q10 -6.1%; sigma 0.96%",
-   "entry_bar": "2026-12-20T21:00:00+00:00",
-   "tf": "1h",
-   "src_tf": "1h"
-  },
-  {
-   "id": "8477047543ae4121",
-   "strategy": "panic5m_watch",
-   "sym": "OPUSDT",
-   "side": "long",
-   "qty": 84.804364,
-   "entry": 0.05895923,
-   "entry_time": "2026-12-20T22:35:00+00:00",
-   "exit_due": "2026-12-21T22:35:00+00:00",
-   "stop_price": 0.02947962,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r288 -7.16% <= own q10 -5.66%; sigma 0.262%",
-   "entry_bar": "2026-12-20T22:30:00+00:00",
-   "tf": "5m",
-   "src_tf": "5m"
-  },
-  {
-   "id": "2f571750017746de",
-   "strategy": "panic5m_watch",
-   "sym": "ATOMUSDT",
-   "side": "long",
-   "qty": 5.37931,
-   "entry": 0.92948728,
-   "entry_time": "2026-12-20T22:35:00+00:00",
-   "exit_due": "2026-12-21T22:35:00+00:00",
-   "stop_price": 0.46474364,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r288 -5.30% <= own q10 -5.27%; sigma 0.201%",
-   "entry_bar": "2026-12-20T22:30:00+00:00",
-   "tf": "5m",
-   "src_tf": "5m"
-  },
-  {
-   "id": "c2b873e5b3bd41b2",
-   "strategy": "panic15m_watch",
-   "sym": "ATOMUSDT",
-   "side": "long",
-   "qty": 5.365656,
-   "entry": 0.93185253,
-   "entry_time": "2026-12-20T22:45:00+00:00",
-   "exit_due": "2026-12-21T22:45:00+00:00",
-   "stop_price": 0.46592627,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r96 -5.30% <= own q10 -5.26%; sigma 0.275%",
-   "entry_bar": "2026-12-20T22:30:00+00:00",
-   "tf": "15m",
-   "src_tf": "5m"
-  },
-  {
-   "id": "fe569ee4de19447d",
-   "strategy": "panic15m_watch",
-   "sym": "XLMUSDT",
-   "side": "long",
-   "qty": 43.704594,
-   "entry": 0.11440445,
-   "entry_time": "2026-12-21T01:15:00+00:00",
-   "exit_due": "2026-12-22T01:15:00+00:00",
-   "stop_price": 0.05720223,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r96 -4.87% <= own q10 -4.80%; sigma 0.294%",
-   "entry_bar": "2026-12-21T01:00:00+00:00",
-   "tf": "15m",
-   "src_tf": "5m"
   },
   {
    "id": "d16c6c2bacf84dcc",
@@ -1460,79 +1299,106 @@ Updated 2026-12-21 21:44 UTC - paper only, no keys, no real orders
    "entry_bar": "2026-12-21T21:35:00+00:00",
    "tf": "5m",
    "src_tf": "5m"
+  },
+  {
+   "id": "e0dc6cb4164a4573",
+   "strategy": "panic_h1",
+   "sym": "ONDOUSDT",
+   "side": "long",
+   "qty": 33.531633,
+   "entry": 0.14911293,
+   "entry_time": "2026-12-22T00:00:00+00:00",
+   "exit_due": "2026-12-23T00:00:00+00:00",
+   "stop_price": 0.07455647,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "limit",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "open",
+   "exit": null,
+   "exit_time": null,
+   "exit_reason": "",
+   "pnl_usdt": null,
+   "note": "r24 -20.8% <= own q10 -6.2%; sigma 1.22%",
+   "entry_bar": "2026-12-21T23:00:00+00:00",
+   "tf": "1h",
+   "src_tf": "1h"
   }
  ],
- "closed_trades": 835,
- "today_pnl_paper": 0.07736000000000001,
+ "closed_trades": 840,
+ "today_pnl_paper": -0.139616,
  "recent_log": [
   {
-   "t": "2026-12-21T21:44:36Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "ARBUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-21T21:44:36Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "ATOMUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-21T21:44:36Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "AVAXUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-21T21:44:36Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "BCHUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-21T21:44:36Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "DOTUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-21T21:44:36Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "ETCUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-21T21:44:36Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "NEARUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-21T21:44:36Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "TIAUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-21T21:44:36Z",
+   "t": "2026-12-22T02:54:53Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "WIFUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2026-12-21T21:44:36Z",
+   "t": "2026-12-22T02:54:54Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
-   "sym": "XLMUSDT",
+   "sym": "ARBUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-22T02:54:54Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "WIFUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-22T02:54:54Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "ARBUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-22T02:54:54Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "WIFUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-22T02:54:54Z",
+   "event": "ignored_busy",
+   "rule": "panic15m_watch",
+   "sym": "ARBUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-22T02:54:54Z",
+   "event": "ignored_busy",
+   "rule": "panic15m_watch",
+   "sym": "WIFUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-22T02:54:54Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "ARBUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-22T02:54:54Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "WIFUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-22T02:54:54Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "WIFUSDT",
    "note": "the rule already holds this coin (as in the research)"
   }
  ]
