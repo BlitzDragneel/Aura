@@ -4296,3 +4296,16 @@ session drive: 301 closed, avg +0.02R, 68% won
 daily bias: 362 closed, avg -0.06R, 64% won
 big move: 252 closed, avg +0.10R, 72% won
 Earning trust: ADAUSD S1 (PROMISING, 36 closed, +0.05R), ADAUSD S3 (PROMISING, 31 closed, +0.16R), ADAUSD S5 (PROMISING, 16 closed, +0.09R), ADAUSD S7 (PROMISING, 15 closed, +0.21R), AVAXUSD S2 (PROMISING, 36 closed, +0.08R), AVAXUSD S3 (PROMISING, 36 closed, +0.15R), AVAXUSD S4 (PROMISING, 36 closed, +0.09R), AVAXUSD S6 (PROMISING, 26 closed, +0.02R), AVAXUSD S7 (PROMISING, 18 closed, +0.06R), BNBUSD S2 (PROMISING, 36 closed, +0.09R), BNBUSD S5 (PROMISING, 19 closed, +0.04R), BNBUSD S6 (PROMISING, 26 closed, +0.07R), BTCUSD S2 (PROMISING, 36 closed, +0.00R), BTCUSD S5 (PROMISING, 20 closed, +0.13R), BTCUSD S6 (PROMISING, 26 closed, +0.19R), DOGEUSD S1 (PROMISING, 36 closed, +0.24R), DOGEUSD S2 (PROMISING, 36 closed, +0.07R), DOGEUSD S3 (PROMISING, 35 closed, +0.09R), ETHUSD S2 (PROMISING, 36 closed, +0.02R), ETHUSD S3 (PROMISING, 35 closed, +0.00R), ETHUSD S5 (PROMISING, 22 closed, +0.14R), ETHUSD S7 (PROMISING, 20 closed, +0.46R), LINKUSD S2 (PROMISING, 36 closed, +0.16R), LINKUSD S5 (PROMISING, 23 closed, +0.14R), LINKUSD S7 (PROMISING, 20 closed, +0.05R), LTCUSD S1 (PROMISING, 37 closed, +0.07R), LTCUSD S4 (PROMISING, 37 closed, +0.10R), SOLUSD S3 (PROMISING, 30 closed, +0.04R), SOLUSD S5 (PROMISING, 22 closed, +0.03R), SOLUSD S7 (PROMISING, 17 closed, +0.09R), SUIUSD S1 (PROMISING, 36 closed, +0.09R), SUIUSD S2 (PROMISING, 36 closed, +0.04R), SUIUSD S5 (PROMISING, 21 closed, +0.10R), SUIUSD S7 (PROMISING, 16 closed, +0.13R), XAGUSD S3 (PROMISING, 36 closed, +0.04R), XAGUSD S5 (PROMISING, 22 closed, +0.02R), XAUUSD S1 (PROMISING, 36 closed, +0.12R), XAUUSD S4 (PROMISING, 36 closed, +0.07R), XAUUSD S7 (PROMISING, 22 closed, +0.04R), XRPUSD S1 (CONFIDENT, 36 closed, +0.28R), XRPUSD S2 (PROMISING, 36 closed, +0.07R), XRPUSD S5 (PROMISING, 21 closed, +0.07R)
+
+## 2026-12-22 00:01:12 UTC
+⚡ Gold: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~3630.6
+Market now: trend down, volatility high, late session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Silver: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~42.37
+Market now: trend down, volatility high, late session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.23R). Logged and scored anyway.
+
+⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~42.37
+Market now: trend down, volatility high, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
