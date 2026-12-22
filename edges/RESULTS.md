@@ -741,3 +741,25 @@ OPPOSITE looked positive (+4.3 / +3.5 / +5.2, t <= 1.4) - seen after the fact, s
 Fade the 14:00->15:00 NY move during 15:00->16:00, owner spread + 1 pt, Yahoo NQ=F/YM=F 1h windows not used by
 E179/E180 (2024-07-31..2025-03-20 and 2026-04-16..2026-09-08; data in edges/data/yahoo_1h_*.csv). NAS100: +0.68 bp
 (155) / +0.56 (100), combined +0.64 bp, t 0.27, win 52%. US30 +0.68, t 0.46. The E180 hint shrank to ~0 on fresh data.
+
+## E182 The live Lab's setups on NAS100 / US30, clean data (22 Dec 2026): FAIL
+The forward record looked good (NAS100 +0.13R on 82, US30 +0.11R on 86) but the data under it was faulty:
+- Yahoo futures arrive 10 minutes late, so the "closed" 15-minute candle the Lab judged was only partly there.
+- The futures-to-cash gap was re-estimated between issue and scoring, moving entries against their own stops. 92 of 168 fills
+  were more than 0.15R off the issue price, a few beyond the stop (a stop-out scored as +0.97R). The other 76: +0.04R, t 0.4.
+- 72 hours of history spans the weekend, so no index signal could fire on Monday or Tuesday.
+
+Same detectors on complete NQ/YM 1-minute bars, 20 Jan to 15 Apr 2026, spread charged:
+
+| fill | trades | avg R | daily t | NAS100 | US30 |
+|---|---|---|---|---|---|
+| 15 min after the candle (primary) | 727 | +0.012 | 0.35 | -0.017 | +0.040 |
+| at the candle close | 802 | -0.006 | -0.18 | -0.045 | +0.032 |
+
+No edge. NAS100/US30 Lab results before 22 Dec 2026 are not valid evidence. Lab fixed the same day: waits for complete candles,
+120 h of history, basis fixed per signal, scored from the moment the signal was known, void if price had already passed stop or TP1.
+
+## Practice account (from 22 Dec 2026)
+`edges/siglab/practice.py`, run after the Lab every 15 minutes: virtual 1,000 USD, five markets, 1% risk, fills after the signal is
+seen, journal of every win, loss and refused trade in `bot-state:siglab/PRACTICE.md`. For learning; it proves nothing until it has
+a long record, and nothing from it goes to Telegram.

@@ -95,6 +95,12 @@ def run(state, now=None):
                 1 if max(first[2][3],first[3][3])<low else 0)
             records[key] = dict(status='locked', side=side, inputs=first, locked=stamp)
         r = records[key]
+        # Feed fix 2026-12-22 (not a rule change): Yahoo futures arrive 10 minutes late, so the 11:30 bar cannot exist at
+        # 11:45. A session flagged only because that bar was not there yet returns to its original, untouched lock.
+        if (r['status']=='quarantined' and r.get('reason')=='missing or revised outcome bars' and 'tail' not in r
+                and all(bars.get(t) for t in times)):
+            r.update(status='locked', reopened=stamp, first_flagged=r.pop('flagged'))
+            r.pop('reason')
         if r['status'] not in ('locked','settled'):
             continue
         if first != r['inputs']:
@@ -103,6 +109,8 @@ def run(state, now=None):
         if now < times[-1]+timedelta(minutes=15):
             continue
         tail = [bars.get(t) for t in times[4:]]
+        if not all(tail) and now < times[-1]+timedelta(minutes=60):
+            continue                       # still inside the feed's delay: wait, do not judge
         if not all(tail) or ('tail' in r and tail!=r['tail']):
             r.update(status='quarantined',reason='missing or revised outcome bars',flagged=stamp)
         elif r['status']=='locked':

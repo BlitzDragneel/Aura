@@ -57,7 +57,18 @@ class TestForward(unittest.TestCase):
     def test_gap(self):
         self.write(count=8)
         self.at('10:45')
-        self.assertEqual(self.at('11:45')['status'],'quarantined')
+        self.assertEqual(self.at('11:46')['status'],'locked')          # last bar is 10 minutes late, not missing
+        self.assertEqual(self.at('12:30')['status'],'quarantined')
+        lock = self.at('12:31')['locked']
+        self.write()
+        r = self.at('13:00')
+        self.assertEqual((r['status'],r['locked']),('settled',lock))
+
+    def test_revised_stays_out(self):
+        self.at('10:45'); self.at('12:00')
+        self.path.write_text(self.path.read_text().replace(',100,101,99,100\n',',100,103,99,100\n'))
+        self.assertEqual(self.at('12:31')['status'],'quarantined')
+        self.assertEqual(self.at('13:00')['status'],'quarantined')
 
     def test_duplicates(self):
         self.path.write_text(self.path.read_text()+self.path.read_text().splitlines()[1]+'\n')

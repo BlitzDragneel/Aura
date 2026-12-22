@@ -98,8 +98,29 @@ def frames(bars):
     agg = dict(o="first", h="max", l="min", c="last")
     f = m.resample("15min").agg(agg).dropna()
     h1 = m.resample("1h").agg(agg).dropna()
-    now = pd.Timestamp.now(tz="UTC")
-    return f[f.index + pd.Timedelta("15min") <= now], h1[h1.index + pd.Timedelta("1h") <= now]
+    # the index feed is 10 minutes late: a candle counts as closed only once the feed itself has moved past its end
+    end = min(pd.Timestamp.now(tz="UTC"), m.index[-1])
+    return f[f.index + pd.Timedelta("15min") <= end], h1[h1.index + pd.Timedelta("1h") <= end]
+
+
+def basis_of(src):
+    """Futures-minus-cash gap that Prices subtracted from these bars (index markets), or None."""
+    return float(src.rsplit("minus basis ", 1)[1]) if "minus basis " in src else None
+
+
+def at_basis(bars, src, basis):
+    """The same bars on the price level the signal was issued on: the gap estimate moves between runs, the trade does not."""
+    now_b = basis_of(src)
+    if basis is None or now_b is None or now_b == basis:
+        return bars
+    k = now_b - basis
+    return [dict(b, o=b["o"] + k, h=b["h"] + k, l=b["l"] + k, c=b["c"] + k) for b in bars]
+
+
+def too_late(s, fill):
+    """Price had already passed the stop or the first target before anyone could take the trade."""
+    d = 1 if s["side"] == "buy" else -1
+    return (fill - s["stop"]) * d <= 0 or (s["targets"][0] - fill) * d <= 0
 
 
 def atr(d, n=14):
@@ -392,7 +413,7 @@ def main(state_dir, prices=None, now_ms=None, client=None):
             rows15 = px.candles15(sym) if hasattr(px, "candles15") else None
             opens = [s for s in S["signals"] if s["symbol"] == sym and s["status"] == "open"]
             if rows15 is None:
-                bars, src = px.bars(sym, now_ms - 72 * H, 72)
+                bars, src = px.bars(sym, now_ms - 120 * H, 120)      # 72 h spans the weekend: no index signal could fire on Mon/Tue
             elif opens:
                 t0 = min(s["logged_ms"] for s in opens)
                 bars, src = px.bars(sym, t0, min(30, (now_ms - t0) / H + 0.1))
@@ -405,8 +426,13 @@ def main(state_dir, prices=None, now_ms=None, client=None):
         for s in S["signals"]:
             if s["symbol"] != sym or s["status"] != "open" or not bars:
                 continue
-            sg = core.Signal(symbol=sym, side=s["side"], logged_ms=s["logged_ms"], stop=s["stop"], targets=s["targets"], id=s["id"])
-            r = core.score(sg, bars, fill_hours=1, max_hold_h=24)
+            sg = core.Signal(symbol=sym, side=s["side"], logged_ms=s.get("seen_ms") or s["logged_ms"], stop=s["stop"], targets=s["targets"], id=s["id"])
+            r = core.score(sg, at_basis(bars, src, s.get("basis")), fill_hours=1, max_hold_h=24)
+            if s.get("seen_ms") and r.get("fill") is not None and too_late(s, r["fill"]):
+                s.update(status="void", fill=r["fill"], source=src, review="price had already passed the stop or the first target when the signal went out")
+                if s.get("sent") and s.get("plan_sent"):
+                    msgs.append(f"➖ {MARKETS[sym]} {s['side'].upper()} ({SETUPS[s['setup']]}) closed: void, 0.00R\nWhy: {s['review']}")
+                continue
             if r.get("status") == "closed":
                 s.update(status="closed", fill=r["fill"], outcome=r["ladder"]["outcome"], R_ladder=r["ladder"]["R"], R_tp1=r["tp1"]["R"],
                          pips=r["ladder"]["pips"], closed_ms=r["ladder"]["exit_ms"], source=src)
@@ -418,7 +444,7 @@ def main(state_dir, prices=None, now_ms=None, client=None):
                 s.update(status="expired")
         f, h1 = frames15(rows15) if rows15 else frames(bars)
         found, ctx = detect(f, h1)
-        if not ctx or now_ms - ctx["bar_close_ms"] > 20 * 60_000:      # stale data (market closed): no new signals
+        if not ctx or now_ms - ctx["bar_close_ms"] > (20 if rows15 else 35) * 60_000:      # stale data (market closed): no new signals
             continue
         day = time.strftime("%Y-%m-%d", time.gmtime(ctx["bar_close_ms"] / 1000))
         for setup, d, why in found:
@@ -426,6 +452,8 @@ def main(state_dir, prices=None, now_ms=None, client=None):
                 continue
             sig = make(sym, setup, d, why, ctx)
             sig["day"] = day
+            if not rows15:                              # index: delayed feed, scored from the moment it was really known
+                sig["seen_ms"], sig["basis"] = now_ms, basis_of(src)
             rec = stats(by.get((sym, setup), []))
             g = grade(rec)
             sig["grade_at_issue"] = g
@@ -436,7 +464,7 @@ def main(state_dir, prices=None, now_ms=None, client=None):
                 # PROMISING (15+ closed, positive average) is too easy to reach by luck across 100+ setup x market cells,
                 # so only CONFIDENT (30+ closed, t >= 2) or a cell EARNED by the hour-clustered learning gets a plan.
                 sig["plan_sent"] = prior(sig)[0] in ("plus", "earned") or g == "CONFIDENT"
-                msgs.append(text(sig, g, rec))
+                msgs.append(text(sig, g, rec) + ("" if rows15 else "\n⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1."))
             new.append(sig)
     msgs += adapt(S)
     # Scouts cover 30 coins the owner does not trade: logged on the bot-state branch, not sent
@@ -480,3 +508,8 @@ def main(state_dir, prices=None, now_ms=None, client=None):
 
 if __name__ == "__main__":
     main(sys.argv[1])
+    try:                                                # the practice account must never stop the Lab
+        from edges.siglab import practice
+        practice.main(sys.argv[1])
+    except Exception as e:
+        print("practice error", type(e).__name__, str(e)[:200])
