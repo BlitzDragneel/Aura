@@ -4357,3 +4357,6 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Gold: BIG MOVE under way right now (moved -22.60 in the last hour, twice its normal hourly range), price ~3606.6
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.
+
+## 2026-12-22 05:46:01 UTC
+🔁 Learning: trend pullback with the trend is now back to normal.
