@@ -4442,3 +4442,9 @@ Market now: trend down, volatility normal, New York session
 Market now: trend down, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-22 15:01:19 UTC
+⚡ Nasdaq 100: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~27480.88
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
