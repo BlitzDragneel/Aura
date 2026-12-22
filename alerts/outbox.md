@@ -4327,3 +4327,16 @@ Market now: trend down, volatility high, Asia session
 ⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~42.23
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-22 01:16:07 UTC
+⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3612.8
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+⚡ Silver: BIG MOVE under way right now (moved -0.52 in the last hour, twice its normal hourly range), price ~41.81
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
+
+⚡ Bitcoin: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~44877.7
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
