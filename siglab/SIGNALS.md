@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 03:31 UTC
+Updated 2026-12-22 03:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Updated 2026-12-22 03:31 UTC
 | BNBUSD S6 | 26 | 0.071 | 0.45 | 0.731 | PROMISING |
 | BNBUSD S7 | 20 | -0.09 | -0.48 | 0.65 | PAPER |
 | BTCUSD S1 | 37 | -0.027 | -0.2 | 0.622 | PAPER |
-| BTCUSD S2 | 36 | 0.003 | 0.02 | 0.75 | PROMISING |
+| BTCUSD S2 | 37 | 0.026 | 0.24 | 0.757 | PROMISING |
 | BTCUSD S3 | 32 | -0.125 | -0.86 | 0.594 | PAPER |
 | BTCUSD S4 | 38 | -0.004 | -0.03 | 0.684 | PAPER |
 | BTCUSD S5 | 20 | 0.128 | 0.75 | 0.75 | PROMISING |
@@ -125,7 +125,7 @@ Updated 2026-12-22 03:31 UTC
 - 22 Dec 02:30 LTCUSD sell S3 @ 42.1 SL 42.465 → open
 - 22 Dec 02:30 LTCUSD buy S2 @ 42.1 SL 41.735 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 209 closed, avg -0.16R, 61% won.
 - 22 Dec 02:30 BNBUSD buy S2 @ 443.56 SL 440.85 → open
-- 22 Dec 02:30 BTCUSD buy S2 @ 45325.7 SL 44978.91 → open
+- 22 Dec 02:30 BTCUSD buy S2 @ 45325.7 SL 44978.91 → closed TP3 +0.88R. TP3 after 68 min (best 1.5R, worst -0.0R). Lesson so far: breakout against the trend: 212 closed, avg -0.16R, 61% won.
 - 22 Dec 01:15 SUIUSD sell S2 @ 0.5558 SL 0.560757 → closed SL -1.07R. Stopped out after 78 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). Lesson so far: breakout with the trend: 284 closed, avg +0.09R, 73% won.
 - 22 Dec 01:15 LINKUSD sell S1 @ 7.657 SL 7.7203 → closed SL -1.07R. Stopped out after 78 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 499 closed, avg +0.02R, 66% won.
 - 22 Dec 01:15 XRPUSD sell S1 @ 0.7508 SL 0.756636 → closed SL -1.08R. Stopped out after 79 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 499 closed, avg +0.02R, 66% won.
