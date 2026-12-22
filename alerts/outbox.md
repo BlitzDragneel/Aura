@@ -4419,3 +4419,17 @@ Market now: trend up, volatility normal, New York session
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-22 14:01:05 UTC
+⚡ Silver: SESSION DRIVE right now (New York open drive), price ~40.99
+Market now: trend down, volatility high, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Bitcoin: SESSION DRIVE right now (New York open drive), price ~45136.5
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+⚡ Nasdaq 100: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~27509.56
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.

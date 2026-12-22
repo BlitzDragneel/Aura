@@ -1,7 +1,95 @@
 {
  "started_ms": 1797936363758,
  "balance": 1009.79,
- "open": [],
+ "open": [
+  {
+   "signal": {
+    "id": "XAGUSD-S5-1797948000000",
+    "symbol": "XAGUSD",
+    "setup": "S5",
+    "side": "sell",
+    "why": "New York open drive",
+    "state": {
+     "trend": "down",
+     "vol": "high",
+     "shape": "compressed",
+     "session": "New York",
+     "with_trend": true
+    },
+    "logged_ms": 1797948000000,
+    "ref_price": 40.99,
+    "stop": 41.345,
+    "targets": [
+     40.9,
+     40.82,
+     40.5
+    ],
+    "R": 0.355,
+    "basis": null
+   },
+   "placed_ms": 1797948065491,
+   "lots": 0.01,
+   "cell": "S5 with"
+  },
+  {
+   "signal": {
+    "id": "BTCUSD-S5-1797948000000",
+    "symbol": "BTCUSD",
+    "setup": "S5",
+    "side": "sell",
+    "why": "New York open drive",
+    "state": {
+     "trend": "down",
+     "vol": "normal",
+     "shape": "normal",
+     "session": "New York",
+     "with_trend": true
+    },
+    "logged_ms": 1797948000000,
+    "ref_price": 45136.5,
+    "stop": 45586.71,
+    "targets": [
+     44829.0,
+     44659.27,
+     44337.82
+    ],
+    "R": 450.214,
+    "basis": null
+   },
+   "placed_ms": 1797948065491,
+   "lots": 0.02,
+   "cell": "S5 with"
+  },
+  {
+   "signal": {
+    "id": "NAS100-S4-1797947100000",
+    "symbol": "NAS100",
+    "setup": "S4",
+    "side": "sell",
+    "why": "bounced back half of a strong down-leg",
+    "state": {
+     "trend": "down",
+     "vol": "normal",
+     "shape": "compressed",
+     "session": "New York",
+     "with_trend": true
+    },
+    "logged_ms": 1797947100000,
+    "ref_price": 27509.56,
+    "stop": 27595.65,
+    "targets": [
+     27470.9,
+     27434.23,
+     27368.89
+    ],
+    "R": 86.089,
+    "basis": 288.9
+   },
+   "placed_ms": 1797948065491,
+   "lots": 0.11,
+   "cell": "S4 with"
+  }
+ ],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -76,6 +164,9 @@
   "NAS100-S3-1797945300000",
   "US30-S2-1797945300000",
   "US30-S3-1797945300000",
-  "US30-S7-1797945300000"
+  "US30-S7-1797945300000",
+  "XAGUSD-S5-1797948000000",
+  "BTCUSD-S5-1797948000000",
+  "NAS100-S4-1797947100000"
  ]
 }
