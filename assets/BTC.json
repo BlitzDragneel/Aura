@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-22T21:00:58.628259+00:00",
+ "asof": "2026-12-22T21:15:47.453118+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 47038.1,
-  "bar": "2026-12-22T20:45:00+00:00",
+  "price": 47448.7,
+  "bar": "2026-12-22T21:00:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 47038.1,
-    "ma20": 45464.775,
-    "ma50": 45429.196,
-    "slope_atr": 0.63,
-    "bar": "2026-12-22T20:45:00+00:00"
+    "close": 47448.7,
+    "ma20": 45575.185000000005,
+    "ma50": 45468.515999999996,
+    "slope_atr": 0.89,
+    "bar": "2026-12-22T21:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -3.0,
   "funding": {
-   "rate": 7.89501077746e-05,
+   "rate": 8.21229111533e-05,
    "next_time": 1797984000000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.379,
-    "flag": true,
+    "p_big_move": 0.348,
+    "flag": false,
     "detail": {
-     "p_up_move": 0.252,
-     "p_down_move": 0.128
+     "p_up_move": 0.215,
+     "p_down_move": 0.132
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -127,14 +127,13 @@
  },
  "horizons": {
   "day": {
-   "state": "WATCH",
-   "since": "2026-12-22T21:00:58.628259+00:00",
-   "previous": "WAIT",
+   "state": "WAIT",
+   "since": "2026-12-22T21:15:47.453118+00:00",
+   "previous": "WATCH",
    "reasons": [
-    "scout: 38% chance of a big move in 4 h (top of its range; direction unknown)",
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
-   "plain": "Big-move risk, direction unknown. Watch only: no tested rule is calling a trade.",
+   "plain": "Nothing to do. No tested rule is calling a trade.",
    "direction": null,
    "rules": []
   },
@@ -354,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 47038.1; volatility regime normal (hourly ATR 1.072% of price, 39.3th percentile).",
+    "Price 47448.7; volatility regime normal (hourly ATR 1.072% of price, 39.3th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -365,6 +364,6 @@
    ]
   }
  ],
- "runs": 3645,
+ "runs": 3646,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
