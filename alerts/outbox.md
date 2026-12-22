@@ -4433,3 +4433,12 @@ Market now: trend down, volatility normal, New York session
 Market now: trend down, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-22 14:15:59 UTC
+🧪 Gold watch-list paper trade closed (time): +0.04% after costs
+
+## 2026-12-22 14:16:04 UTC
+⚡ Nasdaq 100: SESSION DRIVE right now (New York open drive), price ~27504.56
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
