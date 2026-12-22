@@ -1,37 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 1009.79,
+ "balance": 988.51,
  "open": [
-  {
-   "signal": {
-    "id": "XAGUSD-S5-1797948000000",
-    "symbol": "XAGUSD",
-    "setup": "S5",
-    "side": "sell",
-    "why": "New York open drive",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "compressed",
-     "session": "New York",
-     "with_trend": true
-    },
-    "logged_ms": 1797948000000,
-    "ref_price": 40.99,
-    "stop": 41.345,
-    "targets": [
-     40.9,
-     40.82,
-     40.5
-    ],
-    "R": 0.355,
-    "basis": null
-   },
-   "placed_ms": 1797948065491,
-   "lots": 0.01,
-   "cell": "S5 with",
-   "fill": 40.92
-  },
   {
    "signal": {
     "id": "BTCUSD-S5-1797948000000",
@@ -61,36 +31,6 @@
    "lots": 0.02,
    "cell": "S5 with",
    "fill": 45251.2
-  },
-  {
-   "signal": {
-    "id": "NAS100-S4-1797947100000",
-    "symbol": "NAS100",
-    "setup": "S4",
-    "side": "sell",
-    "why": "bounced back half of a strong down-leg",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "New York",
-     "with_trend": true
-    },
-    "logged_ms": 1797947100000,
-    "ref_price": 27509.56,
-    "stop": 27595.65,
-    "targets": [
-     27470.9,
-     27434.23,
-     27368.89
-    ],
-    "R": 86.089,
-    "basis": 288.9
-   },
-   "placed_ms": 1797948065491,
-   "lots": 0.11,
-   "cell": "S4 with",
-   "fill": 27515.8515625
   }
  ],
  "closed": [
@@ -131,6 +71,44 @@
    "R": 0.001,
    "why_in": "stretched far below its 4-hour average",
    "why_out": "Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 280 closed, avg -0.06R, 66% won."
+  },
+  {
+   "id": "XAGUSD-S5-1797948000000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S5",
+   "cell": "S5 with",
+   "lots": 0.01,
+   "placed_ms": 1797948065491,
+   "fill": 40.92,
+   "stop": 41.345,
+   "outcome": "SL",
+   "closed_ms": 1797950340000,
+   "pips": -45.5,
+   "usd": -22.75,
+   "balance": 987.04,
+   "R": -1.282,
+   "why_in": "New York open drive",
+   "why_out": "Stopped out after 37 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won."
+  },
+  {
+   "id": "NAS100-S4-1797947100000",
+   "symbol": "NAS100",
+   "side": "sell",
+   "setup": "S4",
+   "cell": "S4 with",
+   "lots": 0.11,
+   "placed_ms": 1797948065491,
+   "fill": 27515.3515625,
+   "stop": 27595.65,
+   "outcome": "TP1+BE",
+   "closed_ms": 1797950160000,
+   "pips": 13.3,
+   "usd": 1.47,
+   "balance": 988.51,
+   "R": 0.154,
+   "why_in": "bounced back half of a strong down-leg",
+   "why_out": "Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 278 closed, avg -0.04R, 63% won."
   }
  ],
  "skipped": [

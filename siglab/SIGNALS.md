@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 14:31 UTC
+Updated 2026-12-22 14:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -63,7 +63,7 @@ Updated 2026-12-22 14:31 UTC
 | NAS100 S1 | 13 | 0.173 | 0.74 | 0.769 | PAPER |
 | NAS100 S2 | 11 | -0.004 | -0.03 | 0.545 | PAPER |
 | NAS100 S3 | 13 | 0.161 | 0.61 | 0.692 | PAPER |
-| NAS100 S4 | 13 | 0.111 | 0.64 | 0.692 | PAPER |
+| NAS100 S4 | 14 | 0.115 | 0.71 | 0.714 | PAPER |
 | NAS100 S5 | 13 | -0.001 | -0.0 | 0.615 | PAPER |
 | NAS100 S6 | 12 | 0.368 | 1.2 | 0.75 | PAPER |
 | NAS100 S7 | 8 | 0.048 | 0.12 | 0.5 | PAPER |
@@ -92,7 +92,7 @@ Updated 2026-12-22 14:31 UTC
 | XAGUSD S2 | 37 | -0.26 | -2.2 | 0.514 | PAPER |
 | XAGUSD S3 | 37 | 0.058 | 0.54 | 0.703 | PROMISING |
 | XAGUSD S4 | 38 | -0.271 | -2.73 | 0.5 | PAPER |
-| XAGUSD S5 | 22 | 0.021 | 0.15 | 0.727 | PROMISING |
+| XAGUSD S5 | 23 | -0.027 | -0.19 | 0.696 | PAPER |
 | XAGUSD S6 | 27 | -0.31 | -2.63 | 0.63 | PAPER |
 | XAGUSD S7 | 21 | -0.331 | -1.99 | 0.476 | PAPER |
 | XAUUSD S1 | 37 | 0.126 | 1.07 | 0.73 | PROMISING |
@@ -116,9 +116,9 @@ Updated 2026-12-22 14:31 UTC
 - 22 Dec 14:00 LINKUSD sell S5 @ 7.577 SL 7.6516 → open
 - 22 Dec 14:00 AVAXUSD sell S5 @ 5.607 SL 5.6565 → open
 - 22 Dec 14:00 XRPUSD sell S5 @ 0.739 SL 0.745464 → open
-- 22 Dec 13:45 NAS100 sell S4 @ 27509.56 SL 27595.65 → open
+- 22 Dec 13:45 NAS100 sell S4 @ 27509.56 SL 27595.65 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 277 closed, avg -0.04R, 62% won.
 - 22 Dec 14:00 BTCUSD sell S5 @ 45136.5 SL 45586.71 → open
-- 22 Dec 14:00 XAGUSD sell S5 @ 40.99 SL 41.345 → open
+- 22 Dec 14:00 XAGUSD sell S5 @ 40.99 SL 41.345 → closed SL -1.08R. Stopped out after 39 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 163 closed, avg +0.06R, 68% won.
 - 22 Dec 13:15 US30 sell S7 @ 49722.91 SL 49822.36 → closed SL -1.44R. Stopped out after 3 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 92 closed, avg -0.14R, 61% won.
 - 22 Dec 13:15 US30 buy S3 @ 49722.91 SL 49623.46 → void
 - 22 Dec 13:15 US30 sell S2 @ 49722.91 SL 49822.36 → closed SL -1.44R. Stopped out after 3 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 215 closed, avg -0.15R, 61% won.
