@@ -4399,3 +4399,12 @@ Market now: trend up, volatility normal, London session
 Market now: trend up, volatility normal, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-22 13:16:03 UTC
+🧪 Silver watch-list paper trade closed (target): +1.10% after costs
+
+## 2026-12-22 13:16:06 UTC
+⚡ Nasdaq 100: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~27478.97
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.

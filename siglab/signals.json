@@ -115808,7 +115808,7 @@
     49733.66
    ],
    "R": 99.71,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -115819,7 +115819,15 @@
    "basis": 405.1,
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 49876.85,
+   "outcome": "TP3",
+   "R_ladder": 1.257,
+   "R_tp1": 0.809,
+   "pips": 97.7,
+   "closed_ms": 1797944640000,
+   "source": "yahoo-YM=F-1m minus basis 405.2",
+   "review": "TP3 after 92 min (best 1.4R, worst -0.3R). Lesson so far: fib pullback against the trend: 236 closed, avg -0.11R, 65% won."
   },
   {
    "id": "US30-S1-1797940800000",
@@ -115843,7 +115851,7 @@
     50060.31
    ],
    "R": 99.76,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -115852,6 +115860,49 @@
    "day": "2026-12-22",
    "seen_ms": 1797941771408,
    "basis": 405.2,
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false,
+   "fill": 49871.75,
+   "outcome": "SL",
+   "R_ladder": -1.022,
+   "R_tp1": -1.022,
+   "pips": -93.8,
+   "closed_ms": 1797944400000,
+   "source": "yahoo-YM=F-1m minus basis 405.2",
+   "review": "Stopped out after 43 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.8R). Lesson so far: trend pullback with the trend: 505 closed, avg +0.02R, 66% won."
+  },
+  {
+   "id": "NAS100-S2-1797944400000",
+   "symbol": "NAS100",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1797944400000,
+   "ref_price": 27478.97,
+   "stop": 27565.06,
+   "targets": [
+    27440.75,
+    27406.23,
+    27343.9
+   ],
+   "R": 86.089,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-22",
+   "seen_ms": 1797945363562,
+   "basis": 289.0,
    "grade_at_issue": "PAPER",
    "sent": true,
    "plan_sent": false
@@ -116478,11 +116529,11 @@
     "grade": "PROMISING"
    },
    "US30 S1": {
-    "n": 11,
-    "avg_R": -0.306,
-    "t": -1.11,
-    "win": 0.455,
-    "total_R": -3.37,
+    "n": 12,
+    "avg_R": -0.366,
+    "t": -1.41,
+    "win": 0.417,
+    "total_R": -4.39,
     "grade": "PAPER"
    },
    "US30 S2": {
@@ -116502,12 +116553,12 @@
     "grade": "PAPER"
    },
    "US30 S4": {
-    "n": 14,
-    "avg_R": 0.14,
-    "t": 0.59,
-    "win": 0.714,
-    "total_R": 1.96,
-    "grade": "PAPER"
+    "n": 15,
+    "avg_R": 0.215,
+    "t": 0.92,
+    "win": 0.733,
+    "total_R": 3.22,
+    "grade": "PROMISING"
    },
    "US30 S5": {
     "n": 13,
@@ -116704,11 +116755,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 505,
-    "avg_R": 0.018,
-    "t": 0.48,
-    "win": 0.659,
-    "total_R": 8.96
+    "n": 506,
+    "avg_R": 0.016,
+    "t": 0.42,
+    "win": 0.658,
+    "total_R": 7.94
    },
    "S2": {
     "n": 504,
@@ -116725,11 +116776,11 @@
     "total_R": -9.76
    },
    "S4": {
-    "n": 514,
-    "avg_R": -0.075,
-    "t": -2.22,
-    "win": 0.636,
-    "total_R": -38.78
+    "n": 515,
+    "avg_R": -0.073,
+    "t": -2.14,
+    "win": 0.637,
+    "total_R": -37.53
    },
    "S5": {
     "n": 305,
@@ -116754,13 +116805,13 @@
    }
   },
   "all": {
-   "n": 2938,
+   "n": 2940,
    "avg_R": -0.017,
    "t": -1.14,
    "win": 0.662,
-   "total_R": -49.93
+   "total_R": -49.69
   },
-  "open": 2
+  "open": 1
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -116771,11 +116822,11 @@
    "total_R": 8.95
   },
   "S1 | London": {
-   "n": 63,
-   "avg_R": -0.114,
-   "t": -1.13,
-   "win": 0.635,
-   "total_R": -7.19
+   "n": 64,
+   "avg_R": -0.128,
+   "t": -1.28,
+   "win": 0.625,
+   "total_R": -8.21
   },
   "S1 | New York": {
    "n": 31,
@@ -116806,11 +116857,11 @@
    "total_R": 8.03
   },
   "S1 | normal": {
-   "n": 185,
-   "avg_R": 0.026,
-   "t": 0.42,
-   "win": 0.649,
-   "total_R": 4.88
+   "n": 186,
+   "avg_R": 0.021,
+   "t": 0.33,
+   "win": 0.645,
+   "total_R": 3.86
   },
   "S1 | vol high": {
    "n": 77,
@@ -116827,18 +116878,18 @@
    "total_R": -9.92
   },
   "S1 | vol normal": {
-   "n": 312,
-   "avg_R": 0.057,
-   "t": 1.17,
-   "win": 0.67,
-   "total_R": 17.75
+   "n": 313,
+   "avg_R": 0.053,
+   "t": 1.1,
+   "win": 0.668,
+   "total_R": 16.73
   },
   "S1 | with trend": {
-   "n": 505,
-   "avg_R": 0.018,
-   "t": 0.48,
-   "win": 0.659,
-   "total_R": 8.96
+   "n": 506,
+   "avg_R": 0.016,
+   "t": 0.42,
+   "win": 0.658,
+   "total_R": 7.94
   },
   "S2 | Asia": {
    "n": 359,
@@ -117016,11 +117067,11 @@
    "total_R": -47.4
   },
   "S4 | London": {
-   "n": 33,
-   "avg_R": 0.066,
-   "t": 0.54,
-   "win": 0.727,
-   "total_R": 2.18
+   "n": 34,
+   "avg_R": 0.101,
+   "t": 0.81,
+   "win": 0.735,
+   "total_R": 3.44
   },
   "S4 | New York": {
    "n": 12,
@@ -117030,11 +117081,11 @@
    "total_R": 3.32
   },
   "S4 | against trend": {
-   "n": 236,
-   "avg_R": -0.108,
-   "t": -2.31,
-   "win": 0.653,
-   "total_R": -25.53
+   "n": 237,
+   "avg_R": -0.102,
+   "t": -2.18,
+   "win": 0.654,
+   "total_R": -24.28
   },
   "S4 | compressed": {
    "n": 198,
@@ -117058,11 +117109,11 @@
    "total_R": 4.12
   },
   "S4 | normal": {
-   "n": 278,
-   "avg_R": -0.095,
-   "t": -2.05,
-   "win": 0.637,
-   "total_R": -26.36
+   "n": 279,
+   "avg_R": -0.09,
+   "t": -1.94,
+   "win": 0.638,
+   "total_R": -25.1
   },
   "S4 | vol high": {
    "n": 111,
@@ -117079,11 +117130,11 @@
    "total_R": -13.24
   },
   "S4 | vol normal": {
-   "n": 301,
-   "avg_R": -0.147,
-   "t": -3.21,
-   "win": 0.591,
-   "total_R": -44.37
+   "n": 302,
+   "avg_R": -0.143,
+   "t": -3.11,
+   "win": 0.593,
+   "total_R": -43.11
   },
   "S4 | with trend": {
    "n": 277,

@@ -1,39 +1,58 @@
 {
  "started_ms": 1797936363758,
- "balance": 1000.0,
+ "balance": 1009.78,
  "open": [
   {
    "signal": {
-    "id": "US30-S4-1797938100000",
-    "symbol": "US30",
-    "setup": "S4",
+    "id": "NAS100-S2-1797944400000",
+    "symbol": "NAS100",
+    "setup": "S2",
     "side": "sell",
-    "why": "bounced back half of a strong down-leg",
+    "why": "closed below the last 4 hours' low on a wide bar",
     "state": {
-     "trend": "up",
+     "trend": "down",
      "vol": "normal",
-     "shape": "normal",
+     "shape": "compressed",
      "session": "London",
-     "with_trend": false
+     "with_trend": true
     },
-    "logged_ms": 1797938100000,
-    "ref_price": 49854.91,
-    "stop": 49954.62,
+    "logged_ms": 1797944400000,
+    "ref_price": 27478.97,
+    "stop": 27565.06,
     "targets": [
-     49811.94,
-     49785.71,
-     49733.66
+     27440.75,
+     27406.23,
+     27343.9
     ],
-    "R": 99.71,
-    "basis": 405.1
+    "R": 86.089,
+    "basis": 289.0
    },
-   "placed_ms": 1797939066947,
-   "lots": 0.1,
-   "cell": "S4 against",
-   "fill": 49876.878125
+   "placed_ms": 1797945366867,
+   "lots": 0.11,
+   "cell": "S2 with"
   }
  ],
- "closed": [],
+ "closed": [
+  {
+   "id": "US30-S4-1797938100000",
+   "symbol": "US30",
+   "side": "sell",
+   "setup": "S4",
+   "cell": "S4 against",
+   "lots": 0.1,
+   "placed_ms": 1797939066947,
+   "fill": 49876.878125,
+   "stop": 49954.62,
+   "outcome": "TP3",
+   "closed_ms": 1797944640000,
+   "pips": 97.8,
+   "usd": 9.78,
+   "balance": 1009.78,
+   "R": 0.981,
+   "why_in": "bounced back half of a strong down-leg",
+   "why_out": "TP3 after 92 min (best 1.4R, worst -0.3R). Lesson so far: fib pullback against the trend: 237 closed, avg -0.10R, 65% won."
+  }
+ ],
  "skipped": [
   {
    "id": "US30-S1-1797940800000",
@@ -43,6 +62,7 @@
  ],
  "seen": [
   "US30-S4-1797938100000",
-  "US30-S1-1797940800000"
+  "US30-S1-1797940800000",
+  "NAS100-S2-1797944400000"
  ]
 }
