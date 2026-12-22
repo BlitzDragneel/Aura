@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 20:16 UTC
+Updated 2026-12-22 20:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-22 20:16 UTC
 
 ## Latest signals
 
+- 22 Dec 20:30 LTCUSD buy S7 @ 42.66 SL 42.156 → open
+- 22 Dec 20:30 LINKUSD buy S7 @ 7.735 SL 7.6595 → open
+- 22 Dec 20:30 SOLUSD buy S7 @ 59.11 SL 58.501 → open
 - 22 Dec 14:45 NAS100 sell S1 @ 27480.88 SL 27565.36 → void
 - 22 Dec 14:00 NAS100 buy S5 @ 27504.56 SL 27420.07 → void
 - 22 Dec 14:00 LINKUSD sell S5 @ 7.577 SL 7.6516 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won.
@@ -169,6 +172,3 @@ Updated 2026-12-22 20:16 UTC
 - 22 Dec 02:45 LINKUSD buy S2 @ 7.733 SL 7.6706 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 210 closed, avg -0.16R, 61% won.
 - 22 Dec 02:45 BNBUSD buy S7 @ 445.86 SL 443.15 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 90 closed, avg -0.15R, 60% won.
 - 22 Dec 02:45 BNBUSD sell S3 @ 445.86 SL 448.57 → closed TP3 +1.25R. TP3 after 162 min (best 2.3R, worst -0.6R). Lesson so far: stretch fade with the trend: 191 closed, avg +0.02R, 65% won.
-- 22 Dec 02:45 ETHUSD sell S3 @ 1504.49 SL 1518.08 → closed TP3 +1.27R. TP3 after 158 min (best 2.1R, worst -0.8R). Lesson so far: stretch fade with the trend: 191 closed, avg +0.02R, 65% won.
-- 22 Dec 02:45 ETHUSD buy S2 @ 1504.49 SL 1490.9 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 210 closed, avg -0.16R, 61% won.
-- 22 Dec 02:45 BTCUSD buy S7 @ 45530.1 SL 45183.31 → closed TP2+BE +0.43R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 91 closed, avg -0.15R, 60% won.
