@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 02:45 UTC
+Updated 2026-12-22 03:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Updated 2026-12-22 02:45 UTC
 | LINKUSD S6 | 26 | -0.16 | -1.16 | 0.654 | PAPER |
 | LINKUSD S7 | 20 | 0.053 | 0.32 | 0.75 | PROMISING |
 | LTCUSD S1 | 38 | 0.037 | 0.26 | 0.658 | PROMISING |
-| LTCUSD S2 | 36 | -0.215 | -1.68 | 0.583 | PAPER |
+| LTCUSD S2 | 37 | -0.205 | -1.65 | 0.595 | PAPER |
 | LTCUSD S3 | 33 | -0.046 | -0.33 | 0.667 | PAPER |
 | LTCUSD S4 | 37 | 0.096 | 0.7 | 0.703 | PROMISING |
 | LTCUSD S5 | 23 | -0.276 | -1.8 | 0.565 | PAPER |
@@ -70,7 +70,7 @@ Updated 2026-12-22 02:45 UTC
 | SOLUSD S1 | 37 | -0.059 | -0.42 | 0.622 | PAPER |
 | SOLUSD S2 | 36 | -0.029 | -0.22 | 0.667 | PAPER |
 | SOLUSD S3 | 30 | 0.036 | 0.23 | 0.667 | PROMISING |
-| SOLUSD S4 | 36 | -0.07 | -0.55 | 0.667 | PAPER |
+| SOLUSD S4 | 37 | -0.065 | -0.53 | 0.676 | PAPER |
 | SOLUSD S5 | 22 | 0.033 | 0.21 | 0.727 | PROMISING |
 | SOLUSD S6 | 26 | -0.1 | -0.54 | 0.538 | PAPER |
 | SOLUSD S7 | 17 | 0.085 | 0.5 | 0.765 | PROMISING |
@@ -121,7 +121,7 @@ Updated 2026-12-22 02:45 UTC
 - 22 Dec 02:45 BTCUSD sell S3 @ 45530.1 SL 45876.89 → open
 - 22 Dec 02:30 SUIUSD sell S4 @ 0.5584 SL 0.563293 → open
 - 22 Dec 02:30 LTCUSD sell S3 @ 42.1 SL 42.465 → open
-- 22 Dec 02:30 LTCUSD buy S2 @ 42.1 SL 41.735 → open
+- 22 Dec 02:30 LTCUSD buy S2 @ 42.1 SL 41.735 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 209 closed, avg -0.16R, 61% won.
 - 22 Dec 02:30 BNBUSD buy S2 @ 443.56 SL 440.85 → open
 - 22 Dec 02:30 BTCUSD buy S2 @ 45325.7 SL 44978.91 → open
 - 22 Dec 01:15 SUIUSD sell S2 @ 0.5558 SL 0.560757 → closed SL -1.07R. Stopped out after 78 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). Lesson so far: breakout with the trend: 284 closed, avg +0.09R, 73% won.
@@ -134,7 +134,7 @@ Updated 2026-12-22 02:45 UTC
 - 22 Dec 01:15 XAGUSD sell S7 @ 41.81 SL 42.019 → closed SL -1.14R. Stopped out after 20 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: big move with the trend: 162 closed, avg +0.24R, 79% won.
 - 22 Dec 01:15 XAUUSD buy S3 @ 3612.8 SL 3602.24 → closed TP2+BE +0.21R. Reached TP2 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 271 closed, avg -0.05R, 67% won.
 - 22 Dec 01:15 XAUUSD sell S2 @ 3612.8 SL 3623.36 → closed SL -1.02R. Stopped out after 24 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout with the trend: 283 closed, avg +0.09R, 73% won.
-- 22 Dec 01:00 SOLUSD buy S4 @ 57.82 SL 57.318 → open
+- 22 Dec 01:00 SOLUSD buy S4 @ 57.82 SL 57.318 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 234 closed, avg -0.10R, 65% won.
 - 22 Dec 00:45 DOGEUSD sell S1 @ 0.04758 SL 0.04797 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 495 closed, avg +0.03R, 67% won.
 - 22 Dec 00:45 BNBUSD buy S4 @ 440.86 SL 438.08 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 232 closed, avg -0.11R, 65% won.
 - 22 Dec 00:45 XAGUSD buy S4 @ 42.23 SL 42.027 → closed SL -1.15R. Stopped out after 15 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 225 closed, avg -0.10R, 65% won.
