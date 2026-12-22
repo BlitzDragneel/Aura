@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-22T21:15:52.334199+00:00",
+ "asof": "2026-12-22T21:30:57.462103+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3607.0,
-  "bar": "2026-12-22T21:00:00+00:00",
+  "price": 3605.9,
+  "bar": "2026-12-22T21:15:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 3607.0,
-    "ma20": 3599.8,
-    "ma50": 3598.9959999999996,
-    "slope_atr": -0.5,
-    "bar": "2026-12-22T21:00:00+00:00"
+    "close": 3605.9,
+    "ma20": 3600.12,
+    "ma50": 3598.954,
+    "slope_atr": -0.26,
+    "bar": "2026-12-22T21:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -94,18 +94,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.34,
   "spot": {
-   "price": 3600.0705,
-   "bid": 3599.753,
-   "ask": 3600.388,
-   "spread": 0.635,
-   "age_s": 3,
+   "price": 3597.815,
+   "bid": 3597.496,
+   "ask": 3598.134,
+   "spread": 0.638,
+   "age_s": 2,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.192
+   "perp_premium_pct": 0.225
   },
   "funding": {
-   "rate": 9.79043490598e-05,
+   "rate": 0.0001103034984658,
    "next_time": 1797984000000,
    "source": "okx-swap"
   },
@@ -257,9 +257,9 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3607.0; volatility regime normal (hourly ATR 0.405% of price, 53.3th percentile).",
+    "Price 3605.9; volatility regime normal (hourly ATR 0.405% of price, 53.3th percentile).",
     "CME daily break (21-22 UTC): spot quotes pause.",
-    "Spot XAUUSD 3600.07; the perpetual trades +0.19% from spot."
+    "Spot XAUUSD 3597.82; the perpetual trades +0.23% from spot."
    ]
   },
   {
@@ -269,6 +269,6 @@
    ]
   }
  ],
- "runs": 3646,
+ "runs": 3647,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
