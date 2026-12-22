@@ -4352,3 +4352,8 @@ Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
 
 🔁 Learning: trend pullback with the trend is now MUTED (no trade plans) after 503 live signals (204 separate moments) averaging -0.08R.
+
+## 2026-12-22 04:30:59 UTC
+⚡ Gold: BIG MOVE under way right now (moved -22.60 in the last hour, twice its normal hourly range), price ~3606.6
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.10R). Logged and scored anyway.

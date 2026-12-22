@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 04:16 UTC
+Updated 2026-12-22 04:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-22 04:16 UTC
 
 ## Latest signals
 
+- 22 Dec 04:30 AVAXUSD sell S1 @ 5.728 SL 5.7678 → open
+- 22 Dec 04:30 XAUUSD sell S7 @ 3606.6 SL 3617.49 → open
 - 22 Dec 03:15 LTCUSD buy S4 @ 41.96 SL 41.576 → open
 - 22 Dec 03:15 DOGEUSD buy S2 @ 0.04806 SL 0.047658 → open
 - 22 Dec 02:45 LINKUSD buy S2 @ 7.733 SL 7.6706 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 210 closed, avg -0.16R, 61% won.
@@ -170,5 +172,3 @@ Updated 2026-12-22 04:16 UTC
 - 21 Dec 09:00 BNBUSD buy S3 @ 441.25 SL 437.59 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 268 closed, avg -0.04R, 67% won.
 - 21 Dec 08:30 SUIUSD sell S2 @ 0.5775 SL 0.583621 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 280 closed, avg +0.09R, 73% won.
 - 21 Dec 08:30 LTCUSD buy S3 @ 41.95 SL 41.502 → closed SL -1.06R. Stopped out after 62 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 264 closed, avg -0.03R, 67% won.
-- 21 Dec 08:30 AVAXUSD buy S3 @ 5.858 SL 5.8063 → closed SL -1.07R. Stopped out after 26 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 263 closed, avg -0.03R, 68% won.
-- 21 Dec 08:30 XRPUSD sell S2 @ 0.7646 SL 0.7711 → closed TP3 +1.02R. TP3 after 290 min (best 2.2R, worst -0.2R). Lesson so far: breakout with the trend: 282 closed, avg +0.09R, 73% won.
