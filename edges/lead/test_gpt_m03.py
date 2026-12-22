@@ -64,6 +64,15 @@ class TestForward(unittest.TestCase):
         r = self.at('13:00')
         self.assertEqual((r['status'],r['locked']),('settled',lock))
 
+    def test_late_data_cutoff_and_partial_revision(self):
+        self.write(count=8); self.at('10:45'); self.at('12:31')
+        text = self.path.read_text()
+        self.write(); self.path.write_text(self.path.read_text().replace(',102,103,101,102\n',',102,104,101,102\n'))
+        self.assertEqual(self.at('13:00')['status'],'quarantined')      # an outcome bar already seen was changed
+        self.path.write_text(text); self.write()
+        now = datetime.fromisoformat(self.day+'T12:00').replace(tzinfo=NY)+timedelta(days=1)
+        self.assertEqual(run(self.root,now)['sessions'][self.day]['status'],'quarantined')
+
     def test_revised_stays_out(self):
         self.at('10:45'); self.at('12:00')
         self.path.write_text(self.path.read_text().replace(',100,101,99,100\n',',100,103,99,100\n'))

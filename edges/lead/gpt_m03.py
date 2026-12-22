@@ -98,7 +98,9 @@ def run(state, now=None):
         # Feed fix 2026-12-22 (not a rule change): Yahoo futures arrive 10 minutes late, so the 11:30 bar cannot exist at
         # 11:45. A session flagged only because that bar was not there yet returns to its original, untouched lock.
         if (r['status']=='quarantined' and r.get('reason')=='missing or revised outcome bars' and 'tail' not in r
-                and all(bars.get(t) for t in times)):
+                and now <= times[-1]+timedelta(hours=24)       # Astra, 22 Dec: late data has a cutoff, after it the session stays out
+                and all(bars.get(t) for t in times)
+                and all(p is None or p==bars.get(t) for p,t in zip(r.get('partial_tail',[]),times[4:]))):
             r.update(status='locked', reopened=stamp, first_flagged=r.pop('flagged'))
             r.pop('reason')
         if r['status'] not in ('locked','settled'):
@@ -112,7 +114,7 @@ def run(state, now=None):
         if not all(tail) and now < times[-1]+timedelta(minutes=60):
             continue                       # still inside the feed's delay: wait, do not judge
         if not all(tail) or ('tail' in r and tail!=r['tail']):
-            r.update(status='quarantined',reason='missing or revised outcome bars',flagged=stamp)
+            r.update(status='quarantined',reason='missing or revised outcome bars',flagged=stamp,partial_tail=tail)
         elif r['status']=='locked':
             r.update(status='settled', tail=tail, settled=stamp)
             if r['side']:

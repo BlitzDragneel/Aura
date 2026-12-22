@@ -793,3 +793,20 @@ Return on premium paid, sold after 4 h (primary), fees plus an assumed 3% of pre
 Holding to expiry: -7.6% / -16.4% net. The alert is right about size, but the market knows too: in the final period traded volatility
 is 54 at alerts against 36 a week earlier, and it falls to about 50 four hours later. Even before costs there is nothing to
 collect. Selling is not a mirror win: gross is about zero and costs are paid either way, with open-ended risk.
+
+## E187 / E187b The day's open as a map (22 Dec 2026): odds PASS as information, trade rules not proven
+E187's first run dropped Yahoo's zero-volume opening hour and with it ~80% of gold/index days. E187b keeps it: 4,500 days, five markets, ADR units.
+- **Bias odds** hold up out of sample. Test: price 0.25-0.5 ADR from the open at 08:00 New York closed on that side 80% of days (learn 77%), >0.75 ADR
+  94% (95%). Most of it is arithmetic: a random walk gives 73% / 95%. The excess over a random walk is 2-10 points for mid distances.
+- **Trend day** (24% of days) from distance, range, efficiency, crossings: test AUC 0.61 / 0.68 / 0.75 / 0.84 at 03/08/10/12 New York.
+  At 12:00 the top fifth said 71%, happened 70%. Distance from the open alone gives nearly all of it.
+- **Flip**: after a close back through the open from >= 0.3 ADR away, 62.6% (learn) and 62.6% (test) closed on the new side. Trading it: +0.036 ADR, t 1.2, FAIL.
+- **Fading a stretched day** (>= 1 ADR by 12:00) lost in both periods (-0.077, -0.098, t -3.2).
+- **F0** (03:00 New York, 04:00 UTC for BTC, follow the side if >= 0.25 ADR, stop at the open, exit at the close): learn +0.054 (t 2.2), test +0.075
+  (t 2.9), 5 of 5 markets. Meets the pass bar on the amended data. F1 (08:00) missed: test t 2.77; on days new to it +0.026, t 1.1.
+
+## E188 F0 on unseen data: FAIL
+Pooled 1,293 trades +0.020 ADR, t 1.1. BTC/ETH spot 2017-19 -0.017; ETH perp 2020-26 +0.045 (t 1.8); oil +0.084 (t 1.6); euro -0.035.
+Copper and silver futures not fetched (Yahoo rate limit). About 60% of trades lose, and without the best 5% it loses.
+Best on gold in known data: 237 trades, +0.085, t 2.8. Paper ledger only.
+Live: `edges/observer/daymap.py` writes `bot-state:bigpicture/DAYMAP.md`, logs each checkpoint on time and scores itself.

@@ -206,3 +206,8 @@ if __name__ == "__main__":
         record_index_reversal(sys.argv[1])
     except Exception as exc:
         print("M03 paper ledger error", type(exc).__name__, str(exc))
+    try:
+        from edges.observer.daymap import main as day_map
+        day_map(sys.argv[1])
+    except Exception as exc:
+        print("day map error", type(exc).__name__, str(exc))

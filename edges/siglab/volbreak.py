@@ -49,7 +49,7 @@ def run(root, px, now_ms):
         if r.get("fill") is not None and lab.too_late(s, r["fill"]):
             s.update(status="void", fill=r["fill"])
         elif r.get("status") == "closed":
-            s.update(status="closed", fill=r["fill"], outcome=r["tp1"]["outcome"], R_net=r["tp1"]["R"], pips=r["tp1"]["pips"], closed_ms=r["tp1"]["exit_ms"])
+            s.update(status="closed", fill=r["fill"], outcome=r["tp1"]["outcome"], R_net=r["tp1"]["R"], pips=r["tp1"]["pips"], closed_ms=r["tp1"]["exit_ms"], held_h=round((r["tp1"]["exit_ms"] - s["seen_ms"]) / HOUR, 2))
     if not any(s["status"] == "open" for s in L):
         n = detect(candles(px.c), now_ms)
         if n and all(n["id"] != s["id"] for s in L):
