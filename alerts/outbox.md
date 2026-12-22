@@ -4368,3 +4368,13 @@ Market now: trend down, volatility high, Asia session
 ⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~44830.2
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-22 10:00:59 UTC
+👀 Gold day: WATCH at 3,593.91. Big move likely, direction unknown. scout: 52% chance of a big move in 4 h (top of its range; direction unknown)
+
+👀 Silver day: WATCH at 41.30. Big move likely, direction unknown. scout: 53% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-22 10:02:56 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 8.66) while price moved -0.54% in 4h → SELL near 3,594.10, stop 3,604.81, target 3,572.67, 4h max.
+
+🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 7.68) while price moved -1.43% in 4h → SELL near 41.30, stop 41.54, target 40.81, 4h max.
