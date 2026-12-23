@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-23T18:15:51.917977+00:00",
+ "asof": "2026-12-23T18:30:51.609516+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 46851.3,
-  "bar": "2026-12-23T18:00:00+00:00",
+  "price": 46950.0,
+  "bar": "2026-12-23T18:15:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 46851.3,
-    "ma20": 46762.2,
-    "ma50": 47058.39800000001,
-    "slope_atr": -0.39,
-    "bar": "2026-12-23T18:00:00+00:00"
+    "close": 46950.0,
+    "ma20": 46745.275,
+    "ma50": 47055.575999999994,
+    "slope_atr": -0.37,
+    "bar": "2026-12-23T18:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 6.65,
   "funding": {
-   "rate": 8.93996222576e-05,
+   "rate": 8.69144900951e-05,
    "next_time": 1798070400000,
    "source": "okx-swap"
   },
@@ -100,10 +100,10 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.153,
+    "p_big_move": 0.155,
     "flag": false,
     "detail": {
-     "p_up_move": 0.073,
+     "p_up_move": 0.075,
      "p_down_move": 0.08
     },
     "trained_to": "2026-11-03",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 46851.3; volatility regime quiet (hourly ATR 0.844% of price, 18.9th percentile).",
+    "Price 46950.0; volatility regime quiet (hourly ATR 0.844% of price, 18.9th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 3733,
+ "runs": 3734,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
