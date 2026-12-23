@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 03:01 UTC
+Updated 2026-12-23 03:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -76,7 +76,7 @@ Updated 2026-12-23 03:01 UTC
 | SOLUSD S7 | 18 | 0.12 | 0.73 | 0.778 | PROMISING |
 | SUIUSD S1 | 38 | 0.133 | 1.01 | 0.737 | PROMISING |
 | SUIUSD S2 | 38 | 0.013 | 0.09 | 0.658 | PROMISING |
-| SUIUSD S3 | 36 | -0.029 | -0.22 | 0.667 | PAPER |
+| SUIUSD S3 | 37 | -0.027 | -0.21 | 0.676 | PAPER |
 | SUIUSD S4 | 37 | -0.067 | -0.52 | 0.649 | PAPER |
 | SUIUSD S5 | 21 | 0.098 | 0.56 | 0.714 | PROMISING |
 | SUIUSD S6 | 27 | -0.226 | -1.36 | 0.519 | PAPER |
@@ -112,6 +112,7 @@ Updated 2026-12-23 03:01 UTC
 
 ## Latest signals
 
+- 23 Dec 03:15 AVAXUSD sell S4 @ 5.704 SL 5.7842 → open
 - 23 Dec 03:00 LTCUSD sell S4 @ 41.86 SL 42.545 → open
 - 23 Dec 03:00 ETHUSD sell S4 @ 1527.9 SL 1550.77 → open
 - 23 Dec 03:00 ETHUSD buy S1 @ 1527.9 SL 1505.03 → open
@@ -123,7 +124,7 @@ Updated 2026-12-23 03:01 UTC
 - 23 Dec 02:15 US30 sell S2 @ 49743.64 SL 49853.28 → open
 - 23 Dec 02:15 NAS100 buy S3 @ 27389.84 SL 27272.68 → open
 - 23 Dec 02:15 NAS100 sell S2 @ 27389.84 SL 27507.0 → void
-- 23 Dec 02:15 SUIUSD buy S3 @ 0.5591 SL 0.549843 → open
+- 23 Dec 02:15 SUIUSD buy S3 @ 0.5591 SL 0.549843 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 280 closed, avg -0.06R, 66% won.
 - 23 Dec 02:15 SUIUSD sell S2 @ 0.5591 SL 0.568357 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 289 closed, avg +0.08R, 73% won.
 - 23 Dec 02:15 LINKUSD sell S2 @ 7.658 SL 7.7706 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 217 closed, avg -0.16R, 61% won.
 - 23 Dec 02:15 ADAUSD buy S3 @ 0.1258 SL 0.1237 → open
@@ -171,4 +172,3 @@ Updated 2026-12-23 03:01 UTC
 - 22 Dec 07:30 BNBUSD buy S5 @ 438.5 SL 435.34 → closed TP3 +0.79R. TP3 after 67 min (best 1.6R, worst -0.2R). Lesson so far: session drive against the trend: 139 closed, avg -0.03R, 69% won.
 - 22 Dec 07:30 SOLUSD buy S5 @ 56.88 SL 56.303 → closed TP3 +0.71R. TP3 after 82 min (best 1.1R, worst -0.4R). Lesson so far: session drive against the trend: 140 closed, avg -0.03R, 69% won.
 - 22 Dec 07:00 SUIUSD sell S6 @ 0.5493 SL 0.55455 → closed SL -1.06R. Stopped out after 88 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.9R). Lesson so far: daily bias with the trend: 253 closed, avg -0.02R, 69% won.
-- 22 Dec 07:00 LTCUSD sell S6 @ 41.32 SL 41.695 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 253 closed, avg -0.02R, 69% won.
