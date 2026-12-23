@@ -1,38 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 965.36,
- "open": [
-  {
-   "signal": {
-    "id": "NAS100-S7-1798037100000",
-    "symbol": "NAS100",
-    "setup": "S7",
-    "side": "buy",
-    "why": "moved +203.00 in the last hour, twice its normal hourly range",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "normal",
-     "session": "New York",
-     "with_trend": false
-    },
-    "logged_ms": 1798037100000,
-    "ref_price": 27668.24,
-    "stop": 27571.74,
-    "targets": [
-     27716.97,
-     27757.89,
-     27821.58
-    ],
-    "R": 96.5,
-    "basis": 290.0
-   },
-   "placed_ms": 1798037764523,
-   "lots": 0.1,
-   "cell": "S7 against",
-   "fill": 27654.29921875
-  }
- ],
+ "balance": 956.98,
+ "open": [],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -413,6 +382,25 @@
    "R": -0.583,
    "why_in": "moved -0.65 in the last hour, twice its normal hourly range",
    "why_out": "Stopped out after 9 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 171 closed, avg +0.20R, 77% won."
+  },
+  {
+   "id": "NAS100-S7-1798037100000",
+   "symbol": "NAS100",
+   "side": "buy",
+   "setup": "S7",
+   "cell": "S7 against",
+   "lots": 0.1,
+   "placed_ms": 1798037764523,
+   "fill": 27654.005859375,
+   "stop": 27571.74,
+   "outcome": "SL",
+   "closed_ms": 1798039140000,
+   "pips": -83.8,
+   "usd": -8.38,
+   "balance": 956.98,
+   "R": -0.868,
+   "why_in": "moved +203.00 in the last hour, twice its normal hourly range",
+   "why_out": "Stopped out after 22 min. The signal was against the 15-minute trend. Lesson so far: big move against the trend: 97 closed, avg -0.15R, 61% won."
   }
  ],
  "skipped": [

@@ -1,15 +1,15 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-23 15:16 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-23 15:31 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 965.36 USD** · today -16.24 USD from 15 closed trades · 1 open
-All trades: 20, 50% won, average -0.12R, t -0.8
+**Balance 956.98 USD** · today -24.62 USD from 16 closed trades · 0 open
+All trades: 21, 48% won, average -0.16R, t -1.06
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
 ## Open now
 
-- NAS100 BUY 0.1 lot, big move, placed 23 Dec 14:56, entry 27654.29921875, SL 27571.74, targets [27716.97, 27757.89, 27821.58]
+- none
 
 ## What it has learned
 
@@ -24,10 +24,12 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 | session drive, against the trend | 2 | 0% | -0.76 | normal |
 | session drive, with the trend | 2 | 0% | -1.02 | normal |
 | daily bias, with the trend | 1 | 0% | -0.78 | normal |
+| big move, against the trend | 1 | 0% | -0.87 | normal |
 | big move, with the trend | 1 | 0% | -0.58 | normal |
 
 ## Closed trades, newest first
 
+- 23 Dec 15:19 NAS100 BUY 0.1 lot: SL, -84 pips, -8.38 USD. In because: moved +203.00 in the last hour, twice its normal hourly range. Stopped out after 22 min. The signal was against the 15-minute trend. Lesson so far: big move against the trend: 97 closed, avg -0.15R, 61% won.
 - 23 Dec 14:41 XAGUSD SELL 0.01 lot: SL, -18 pips, -9.05 USD. In because: moved -0.65 in the last hour, twice its normal hourly range. Stopped out after 9 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 171 closed, avg +0.20R, 77% won.
 - 23 Dec 14:30 NAS100 BUY 0.09 lot: SL, -152 pips, -13.64 USD. In because: London open drive. Stopped out after 403 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 147 closed, avg -0.01R, 69% won.
 - 23 Dec 13:49 XAUUSD SELL 0.01 lot: TP1+BE, -2 pips, -0.15 USD. In because: closed below the last 4 hours' low on a wide bar. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 292 closed, avg +0.08R, 73% won.
