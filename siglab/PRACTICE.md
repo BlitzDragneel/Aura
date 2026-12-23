@@ -1,6 +1,6 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-23 08:31 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-23 08:46 UTC. Started 2026-12-22 with 1000 USD.
 
 **Balance 978.36 USD** · today -3.24 USD from 11 closed trades · 2 open
 All trades: 16, 56% won, average -0.09R, t -0.6
@@ -10,7 +10,7 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 ## Open now
 
 - US30 BUY 0.09 lot, trend pullback, placed 23 Dec 04:16, entry 49763.578125, SL 49662.2, targets [49839.64, 49872.85, 49912.38]
-- NAS100 BUY 0.09 lot, session drive, placed 23 Dec 07:46, entry 27576.75546875, SL 27426.76, targets [27585.12, 27630.2, 27686.26]
+- NAS100 BUY 0.09 lot, session drive, placed 23 Dec 07:46, entry 27576.802734375, SL 27426.76, targets [27585.12, 27630.2, 27686.26]
 
 ## What it has learned
 
