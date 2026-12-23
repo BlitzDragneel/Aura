@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 15:01 UTC
+Updated 2026-12-23 15:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Updated 2026-12-23 15:01 UTC
 | BNBUSD S6 | 28 | 0.03 | 0.2 | 0.714 | PROMISING |
 | BNBUSD S7 | 20 | -0.09 | -0.48 | 0.65 | PAPER |
 | BTCUSD S1 | 38 | -0.053 | -0.39 | 0.605 | PAPER |
-| BTCUSD S2 | 37 | 0.026 | 0.24 | 0.757 | PROMISING |
+| BTCUSD S2 | 38 | 0.035 | 0.32 | 0.763 | PROMISING |
 | BTCUSD S3 | 34 | -0.139 | -1.0 | 0.588 | PAPER |
 | BTCUSD S4 | 39 | 0.005 | 0.04 | 0.692 | PROMISING |
 | BTCUSD S5 | 22 | 0.024 | 0.14 | 0.682 | PROMISING |
