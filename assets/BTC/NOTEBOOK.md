@@ -15,17 +15,17 @@ Built automatically from the research findings, the approved rules and my own fo
 - | Plan (md5) | Horizon | Var. | Best / chosen | Luck (real vs null p95) | 2024 | 2025–26 | Verdict |
 - | E86 handoff rules 15m (856f2ace) | day | 5 | breakout / compression / comp+conf / retest / failed auction, one config each | all below random-entry p95 | −12…−17, t −3…−9 | −13…−17, t −7…−11 (n 800–3,200); gross ≈ 0 | FAIL |
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 901 readings scored; big moves followed 13% of them, 17% after a WATCH (179 WATCH readings).
+- My own record: 902 readings scored; big moves followed 13% of them, 17% after a WATCH (179 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 881 readings scored; big moves followed 21% of them, 21% after a WATCH (612 WATCH readings).
+- My own record: 882 readings scored; big moves followed 21% of them, 21% after a WATCH (613 WATCH readings).
 
 ## Holding (weeks-months)
 
 - Tested rule I can call: btc_gold_invvol (grade B, status paper). Evidence: edges/results/E94_result.json; edges/results/E97_result.json; edges/results/E97_leverage.json; edges/assets/BTC/FINDINGS.md
-- My own record: 729 readings scored; big moves followed 27% of them, 12% after a WATCH (347 WATCH readings).
+- My own record: 730 readings scored; big moves followed 27% of them, 11% after a WATCH (348 WATCH readings).
 
 ## Habits I measure myself
 
@@ -35,7 +35,7 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 47256.1; volatility regime active (hourly ATR 1.548% of price, 77.0th percentile).
+- Price 47191.7; volatility regime normal (hourly ATR 1.346% of price, 65.6th percentile).
 - Bitcoin trades 24/7.
 
 ## My calls so far

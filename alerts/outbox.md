@@ -4583,3 +4583,10 @@ Market now: trend down, volatility normal, London session
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-23 11:01:20 UTC
+🌅 OMEGA morning read
+Bitcoin 47,191.70 | 1h trend up | vol normal | typical day range 4.34% | big 4h move chance 19% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,613.40 | 1h trend flat | vol normal | typical day range 2.07% | big 4h move chance 24% | day WAIT · swing WAIT · hold WAIT
+Silver 41.51 | 1h trend flat | vol normal | typical day range 3.89% | big 4h move chance 22% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
