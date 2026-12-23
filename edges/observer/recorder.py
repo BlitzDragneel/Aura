@@ -32,6 +32,28 @@ def j(c, url, **p):
         return None
 
 
+def liquidations(c, fam, since_ms, pages=20):
+    """Every liquidation OKX lists since `since_ms`, newest first; None if it did not answer.
+    One answer holds at most 100. Until this was paged (rows written before the fix), a busy 15 minutes stopped at 100:
+    17% of the Bitcoin rows from 17 Nov to 23 Dec 2026 did, so their counts and sums are minimums."""
+    out, after = [], None
+    for _ in range(pages):
+        p = dict(instType="SWAP", uly=fam, state="filled", limit="100") | ({"after": str(after)} if after else {})
+        r = j(c, f"{OKX}/public/liquidation-orders", **p)
+        if not r or not r.get("data"):
+            return out if after or (r and r.get("code") == "0") else None
+        got = sorted((d for x in r["data"] for d in x.get("details", [])), key=lambda d: -int(d["ts"]))
+        if after and got and int(got[0]["ts"]) >= after:       # the page marker was ignored: never count anything twice
+            print("recorder: liquidation paging not honoured,", fam); return out
+        if after:
+            out = [d for d in out if int(d["ts"]) >= after]     # the oldest moment of the last page is read again, whole
+        out += got
+        if len(got) < 100 or int(got[-1]["ts"]) < since_ms or int(got[-1]["ts"]) + 1 == after:
+            break
+        after = int(got[-1]["ts"]) + 1; time.sleep(0.1)
+    return [d for d in out if int(d["ts"]) >= since_ms]
+
+
 def okx_row(c, sym, now_ms):
     inst, fam, ctv, sq = MK[sym]
     row = dict(market=sym)
@@ -58,12 +80,10 @@ def okx_row(c, sym, now_ms):
     f = j(c, f"{OKX}/public/funding-rate", instId=inst)
     if f and f.get("data"):
         row["funding"] = f["data"][0].get("fundingRate")
-    lq = j(c, f"{OKX}/public/liquidation-orders", instType="SWAP", uly=fam, state="filled", limit="100")
-    if lq and lq.get("data"):
+    lq = liquidations(c, fam, now_ms - 900_000)
+    if lq is not None:
         ln = ls = sn = ss = 0
-        for d in lq["data"][0].get("details", []):
-            if int(d["ts"]) < now_ms - 900_000:
-                continue
+        for d in lq:
             usd = float(d["sz"]) * ctv * float(d["bkPx"])
             if d.get("posSide") == "long":
                 ln += 1; ls += usd
