@@ -4488,3 +4488,17 @@ Market now: trend down, volatility normal, late session
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-23 01:16:00 UTC
+🧪 Gold watch-list paper trade closed (stop): -0.19% after costs
+
+🧪 Silver watch-list paper trade closed (stop): -0.38% after costs
+
+## 2026-12-23 01:16:05 UTC
+⚡ Gold: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~3604.4
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+⚡ Silver: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~41.56
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.

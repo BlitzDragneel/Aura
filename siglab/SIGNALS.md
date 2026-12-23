@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 01:05 UTC
+Updated 2026-12-23 01:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-23 01:05 UTC
 
 ## Latest signals
 
+- 23 Dec 01:15 LTCUSD buy S3 @ 41.84 SL 41.196 → open
+- 23 Dec 01:15 XAGUSD sell S1 @ 41.56 SL 41.85 → open
+- 23 Dec 01:15 XAUUSD sell S1 @ 3604.4 SL 3616.94 → open
 - 23 Dec 00:45 BNBUSD buy S1 @ 458.06 SL 453.06 → open
 - 23 Dec 00:30 NAS100 buy S4 @ 27580.71 SL 27469.5 → open
 - 23 Dec 00:30 SUIUSD sell S1 @ 0.5715 SL 0.58035 → open
@@ -169,6 +172,3 @@ Updated 2026-12-23 01:05 UTC
 - 22 Dec 05:30 XRPUSD sell S7 @ 0.7442 SL 0.749893 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 164 closed, avg +0.23R, 79% won.
 - 22 Dec 05:30 XRPUSD buy S3 @ 0.7442 SL 0.738507 → closed SL -1.08R. Stopped out after 69 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 276 closed, avg -0.05R, 67% won.
 - 22 Dec 05:30 XRPUSD sell S2 @ 0.7442 SL 0.749893 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 285 closed, avg +0.09R, 73% won.
-- 22 Dec 05:30 SOLUSD sell S2 @ 56.98 SL 57.504 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 285 closed, avg +0.09R, 73% won.
-- 22 Dec 05:30 ETHUSD sell S7 @ 1468.34 SL 1482.12 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 166 closed, avg +0.23R, 79% won.
-- 22 Dec 05:00 SUIUSD sell S1 @ 0.5592 SL 0.564093 → closed TP2+BE +0.78R. Reached TP2 then came back to the entry (best 2.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 504 closed, avg +0.02R, 66% won.
