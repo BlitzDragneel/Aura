@@ -864,3 +864,22 @@ NAS100/US30: 176 closed, only 8 scored since the 22 Dec data fix, so no verdict 
 - **How this got here**: the 23 Dec daily run could not push (its session had no write access). Plan, code and text were rebuilt from that
   run's own log the same day: the plan's md5 matches, and part A re-run on the pinned snapshot gives identical numbers (all 39 cells). Part B's
   numbers are copied from the log, not re-run (needs Binance 1m files). The 39 fixed-risk cells were never printed and are marked as lost.
+
+## E189-R Was the Bitcoin big-move alert early? (Astra's audit of E189's recall, 23 Dec 2026; md5 of the amended plan in registry.jsonl)
+Astra is right: E189's "catches 36-38% of big-move episodes" counted any alert up to 8 h after the episode's first bar. It means PRESENT, not
+warned. Timed on E173's exact data (bot-state ebf3dbb9; 238 / 217 alerts, 71.0% / 71.9% right, reproduced):
+
+| period | episodes | present | before the move | during it | after it was complete | before + during | chance (mean / 95th pct) |
+|---|---|---|---|---|---|---|---|
+| validation Sep 2024-Oct 2025 | 479 | 34.7% | 5.8% | 10.9% | 18.0% | 16.7% | 15.3% / 16.9% |
+| final Oct 2025-Dec 2026 | 490 | 30.0% | 5.3% | 6.1% | 18.6% | 11.4% | 12.2% / 13.9% |
+
+Chance = the same alerts moved by whole weeks. As a warning for an episode's FIRST move the alert is no better than its usual hours of the week.
+When it was before or during, a median 66% / 72% of the move was left; median entry over all caught episodes was 105 minutes after the onset.
+The alert's own claim stands: the 4 h AFTER an alert are big 71-72% of the time (base 21%). Looked at afterwards: 56% / 72% of alerts came when the
+last 4 h were already big; in the others (104 / 60 alerts) it was still right 61.5% / 58.3%. So it says "stay careful", rarely "it is about to start".
+The plan's first run used a wrong snapshot (244 / 216 alerts); the result was the same (17.3% / 10.6%). One candle less moved precision 71.0% -> 68.4%.
+Burst timing, gaps and fold ends need Binance minute data: E189-R2 is registered, coded and tested on made-up data only (top of IDEAS.md).
+
+Data fault 2: the Recorder asked OKX for at most 100 liquidations per snapshot. 582 of 3,323 BTC rows to 20 Dec (17.5%) hit that ceiling, exactly at the
+busiest moments, so E170's BTC liquidation rule (H2) was judged on cut-off sums and is not a valid test either way. Gold: 25 rows, silver: 2.
