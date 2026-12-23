@@ -1,67 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 981.6,
+ "balance": 982.72,
  "open": [
-  {
-   "signal": {
-    "id": "XAUUSD-S4-1797984000000",
-    "symbol": "XAUUSD",
-    "setup": "S4",
-    "side": "buy",
-    "why": "pulled back half of a strong up-leg",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "late",
-     "with_trend": false
-    },
-    "logged_ms": 1797984000000,
-    "ref_price": 3612.7,
-    "stop": 3600.06,
-    "targets": [
-     3615.86,
-     3618.46,
-     3625.1
-    ],
-    "R": 12.636,
-    "basis": null
-   },
-   "placed_ms": 1797984071831,
-   "lots": 0.01,
-   "cell": "S4 against",
-   "fill": 3611.9
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S4-1797984000000",
-    "symbol": "XAGUSD",
-    "setup": "S4",
-    "side": "buy",
-    "why": "pulled back half of a strong up-leg",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "normal",
-     "session": "late",
-     "with_trend": false
-    },
-    "logged_ms": 1797984000000,
-    "ref_price": 41.7,
-    "stop": 41.403,
-    "targets": [
-     41.79,
-     41.835,
-     42.01
-    ],
-    "R": 0.2971,
-    "basis": null
-   },
-   "placed_ms": 1797984071831,
-   "lots": 0.01,
-   "cell": "S4 against",
-   "fill": 41.7
-  },
   {
    "signal": {
     "id": "NAS100-S4-1797985800000",
@@ -188,6 +128,44 @@
    "R": -0.767,
    "why_in": "New York open drive",
    "why_out": "Stopped out after 97 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: session drive with the trend: 167 closed, avg +0.04R, 67% won."
+  },
+  {
+   "id": "XAUUSD-S4-1797984000000",
+   "symbol": "XAUUSD",
+   "side": "buy",
+   "setup": "S4",
+   "cell": "S4 against",
+   "lots": 0.01,
+   "placed_ms": 1797984071831,
+   "fill": 3611.9,
+   "stop": 3600.06,
+   "outcome": "TP1+BE",
+   "closed_ms": 1797987840000,
+   "pips": 11.2,
+   "usd": 1.12,
+   "balance": 982.72,
+   "R": 0.089,
+   "why_in": "pulled back half of a strong up-leg",
+   "why_out": "Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 240 closed, avg -0.10R, 65% won."
+  },
+  {
+   "id": "XAGUSD-S4-1797984000000",
+   "symbol": "XAGUSD",
+   "side": "buy",
+   "setup": "S4",
+   "cell": "S4 against",
+   "lots": 0.01,
+   "placed_ms": 1797984071831,
+   "fill": 41.7,
+   "stop": 41.403,
+   "outcome": "TP1+BE",
+   "closed_ms": 1797987840000,
+   "pips": -0.0,
+   "usd": -0.0,
+   "balance": 982.72,
+   "R": -0.0,
+   "why_in": "pulled back half of a strong up-leg",
+   "why_out": "Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 240 closed, avg -0.10R, 65% won."
   }
  ],
  "skipped": [
