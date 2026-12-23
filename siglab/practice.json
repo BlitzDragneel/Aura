@@ -1,67 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 988.05,
- "open": [
-  {
-   "signal": {
-    "id": "NAS100-S5-1798011000000",
-    "symbol": "NAS100",
-    "setup": "S5",
-    "side": "buy",
-    "why": "London open drive",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "normal",
-     "session": "London",
-     "with_trend": false
-    },
-    "logged_ms": 1798011000000,
-    "ref_price": 27532.34,
-    "stop": 27426.76,
-    "targets": [
-     27585.12,
-     27630.2,
-     27686.26
-    ],
-    "R": 105.571,
-    "basis": 290.2
-   },
-   "placed_ms": 1798011962172,
-   "lots": 0.09,
-   "cell": "S5 against",
-   "fill": 27576.802734375
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S7-1798036200000",
-    "symbol": "XAGUSD",
-    "setup": "S7",
-    "side": "sell",
-    "why": "moved -0.65 in the last hour, twice its normal hourly range",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "expanding",
-     "session": "New York",
-     "with_trend": true
-    },
-    "logged_ms": 1798036200000,
-    "ref_price": 40.84,
-    "stop": 41.151,
-    "targets": [
-     40.67,
-     40.49,
-     40.3
-    ],
-    "R": 0.3107,
-    "basis": null
-   },
-   "placed_ms": 1798036282556,
-   "lots": 0.01,
-   "cell": "S7 with"
-  }
- ],
+ "balance": 965.36,
+ "open": [],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -404,6 +344,44 @@
    "R": -0.013,
    "why_in": "closed below the last 4 hours' low on a wide bar",
    "why_out": "Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 292 closed, avg +0.08R, 73% won."
+  },
+  {
+   "id": "NAS100-S5-1798011000000",
+   "symbol": "NAS100",
+   "side": "buy",
+   "setup": "S5",
+   "cell": "S5 against",
+   "lots": 0.09,
+   "placed_ms": 1798011962172,
+   "fill": 27576.802734375,
+   "stop": 27426.76,
+   "outcome": "SL",
+   "closed_ms": 1798036200000,
+   "pips": -151.5,
+   "usd": -13.64,
+   "balance": 974.41,
+   "R": -1.435,
+   "why_in": "London open drive",
+   "why_out": "Stopped out after 403 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 147 closed, avg -0.01R, 69% won."
+  },
+  {
+   "id": "XAGUSD-S7-1798036200000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S7",
+   "cell": "S7 with",
+   "lots": 0.01,
+   "placed_ms": 1798036282556,
+   "fill": 41.0,
+   "stop": 41.151,
+   "outcome": "SL",
+   "closed_ms": 1798036860000,
+   "pips": -18.1,
+   "usd": -9.05,
+   "balance": 965.36,
+   "R": -0.583,
+   "why_in": "moved -0.65 in the last hour, twice its normal hourly range",
+   "why_out": "Stopped out after 9 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 171 closed, avg +0.20R, 77% won."
   }
  ],
  "skipped": [
