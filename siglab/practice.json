@@ -1,7 +1,66 @@
 {
  "started_ms": 1797936363758,
  "balance": 981.6,
- "open": [],
+ "open": [
+  {
+   "signal": {
+    "id": "XAUUSD-S4-1797984000000",
+    "symbol": "XAUUSD",
+    "setup": "S4",
+    "side": "buy",
+    "why": "pulled back half of a strong up-leg",
+    "state": {
+     "trend": "down",
+     "vol": "normal",
+     "shape": "compressed",
+     "session": "late",
+     "with_trend": false
+    },
+    "logged_ms": 1797984000000,
+    "ref_price": 3612.7,
+    "stop": 3600.06,
+    "targets": [
+     3615.86,
+     3618.46,
+     3625.1
+    ],
+    "R": 12.636,
+    "basis": null
+   },
+   "placed_ms": 1797984071831,
+   "lots": 0.01,
+   "cell": "S4 against"
+  },
+  {
+   "signal": {
+    "id": "XAGUSD-S4-1797984000000",
+    "symbol": "XAGUSD",
+    "setup": "S4",
+    "side": "buy",
+    "why": "pulled back half of a strong up-leg",
+    "state": {
+     "trend": "down",
+     "vol": "normal",
+     "shape": "normal",
+     "session": "late",
+     "with_trend": false
+    },
+    "logged_ms": 1797984000000,
+    "ref_price": 41.7,
+    "stop": 41.403,
+    "targets": [
+     41.79,
+     41.835,
+     42.01
+    ],
+    "R": 0.2971,
+    "basis": null
+   },
+   "placed_ms": 1797984071831,
+   "lots": 0.01,
+   "cell": "S4 against"
+  }
+ ],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -148,6 +207,8 @@
   "BTCUSD-S5-1797948000000",
   "NAS100-S4-1797947100000",
   "NAS100-S5-1797948000000",
-  "NAS100-S1-1797950700000"
+  "NAS100-S1-1797950700000",
+  "XAUUSD-S4-1797984000000",
+  "XAGUSD-S4-1797984000000"
  ]
 }

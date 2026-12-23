@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-22 23:45 UTC
+Updated 2026-12-23 00:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-22 23:45 UTC
 
 ## Latest signals
 
+- 23 Dec 00:00 ADAUSD buy S4 @ 0.1304 SL 0.128421 → open
+- 23 Dec 00:00 XAGUSD buy S4 @ 41.7 SL 41.403 → open
+- 23 Dec 00:00 XAUUSD buy S4 @ 3612.7 SL 3600.06 → open
 - 22 Dec 20:30 LTCUSD buy S7 @ 42.66 SL 42.156 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 94 closed, avg -0.15R, 61% won.
 - 22 Dec 20:30 LINKUSD buy S7 @ 7.735 SL 7.6595 → closed TP2+BE +0.30R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 93 closed, avg -0.16R, 60% won.
 - 22 Dec 20:30 SOLUSD buy S7 @ 59.11 SL 58.501 → closed TP3 +0.71R. TP3 after 25 min (best 1.2R, worst -0.5R). Lesson so far: big move against the trend: 94 closed, avg -0.15R, 61% won.
@@ -169,6 +172,3 @@ Updated 2026-12-22 23:45 UTC
 - 22 Dec 04:30 XAUUSD sell S7 @ 3606.6 SL 3617.49 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 163 closed, avg +0.23R, 78% won.
 - 22 Dec 03:15 LTCUSD buy S4 @ 41.96 SL 41.576 → closed SL -1.07R. Stopped out after 130 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 235 closed, avg -0.10R, 66% won.
 - 22 Dec 03:15 DOGEUSD buy S2 @ 0.04806 SL 0.047658 → closed SL -1.07R. Stopped out after 127 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 214 closed, avg -0.15R, 62% won.
-- 22 Dec 02:45 LINKUSD buy S2 @ 7.733 SL 7.6706 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 210 closed, avg -0.16R, 61% won.
-- 22 Dec 02:45 BNBUSD buy S7 @ 445.86 SL 443.15 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 90 closed, avg -0.15R, 60% won.
-- 22 Dec 02:45 BNBUSD sell S3 @ 445.86 SL 448.57 → closed TP3 +1.25R. TP3 after 162 min (best 2.3R, worst -0.6R). Lesson so far: stretch fade with the trend: 191 closed, avg +0.02R, 65% won.
