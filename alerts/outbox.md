@@ -4595,3 +4595,8 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3594.1
 Market now: trend down, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-23 14:31:22 UTC
+⚡ Silver: BIG MOVE under way right now (moved -0.65 in the last hour, twice its normal hourly range), price ~40.84
+Market now: trend down, volatility high, New York session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
