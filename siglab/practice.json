@@ -61,6 +61,35 @@
    "lots": 0.09,
    "cell": "S1 with",
    "fill": 49763.578125
+  },
+  {
+   "signal": {
+    "id": "XAUUSD-S6-1798009200000",
+    "symbol": "XAUUSD",
+    "setup": "S6",
+    "side": "sell",
+    "why": "with the 3-day drift",
+    "state": {
+     "trend": "down",
+     "vol": "normal",
+     "shape": "normal",
+     "session": "Asia",
+     "with_trend": true
+    },
+    "logged_ms": 1798009200000,
+    "ref_price": 3601.5,
+    "stop": 3611.71,
+    "targets": [
+     3598.68,
+     3590.34,
+     3581.74
+    ],
+    "R": 10.207,
+    "basis": null
+   },
+   "placed_ms": 1798009276207,
+   "lots": 0.01,
+   "cell": "S6 with"
   }
  ],
  "closed": [
@@ -387,6 +416,16 @@
    "id": "XAGUSD-S3-1798001100000",
    "ms": 1798001169883,
    "why": "already in a trade on this market"
+  },
+  {
+   "id": "XAGUSD-S6-1798009200000",
+   "ms": 1798009276207,
+   "why": "already in a trade on this market"
+  },
+  {
+   "id": "BTCUSD-S6-1798009200000",
+   "ms": 1798009276207,
+   "why": "three trades already open"
   }
  ],
  "seen": [
@@ -419,6 +458,9 @@
   "US30-S1-1797998400000",
   "US30-S4-1797998400000",
   "XAGUSD-S3-1798001100000",
-  "XAUUSD-S3-1798002000000"
+  "XAUUSD-S3-1798002000000",
+  "XAUUSD-S6-1798009200000",
+  "XAGUSD-S6-1798009200000",
+  "BTCUSD-S6-1798009200000"
  ]
 }
