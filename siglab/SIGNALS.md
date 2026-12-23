@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 12:16 UTC
+Updated 2026-12-23 12:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -68,7 +68,7 @@ Updated 2026-12-23 12:16 UTC
 | NAS100 S6 | 12 | 0.368 | 1.2 | 0.75 | PAPER |
 | NAS100 S7 | 8 | 0.048 | 0.12 | 0.5 | PAPER |
 | SOLUSD S1 | 37 | -0.059 | -0.42 | 0.622 | PAPER |
-| SOLUSD S2 | 37 | -0.025 | -0.19 | 0.676 | PAPER |
+| SOLUSD S2 | 38 | -0.051 | -0.4 | 0.658 | PAPER |
 | SOLUSD S3 | 32 | 0.04 | 0.26 | 0.688 | PROMISING |
 | SOLUSD S4 | 38 | -0.061 | -0.51 | 0.684 | PAPER |
 | SOLUSD S5 | 24 | 0.063 | 0.42 | 0.75 | PROMISING |
@@ -112,6 +112,7 @@ Updated 2026-12-23 12:16 UTC
 
 ## Latest signals
 
+- 23 Dec 12:30 LINKUSD sell S4 @ 7.716 SL 7.8016 → open
 - 23 Dec 11:00 SUIUSD buy S4 @ 0.5639 SL 0.554879 → open
 - 23 Dec 11:00 LTCUSD sell S1 @ 41.86 SL 42.418 → open
 - 23 Dec 10:15 DOGEUSD buy S4 @ 0.04979 SL 0.048958 → open
@@ -171,4 +172,3 @@ Updated 2026-12-23 12:16 UTC
 - 23 Dec 02:15 NAS100 buy S3 @ 27389.84 SL 27272.68 → closed TP3 +4.07R. TP3 after 299 min (best 2.1R, worst -0.2R). Lesson so far: stretch fade against the trend: 284 closed, avg -0.05R, 66% won.
 - 23 Dec 02:15 NAS100 sell S2 @ 27389.84 SL 27507.0 → void
 - 23 Dec 02:15 SUIUSD buy S3 @ 0.5591 SL 0.549843 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 280 closed, avg -0.06R, 66% won.
-- 23 Dec 02:15 SUIUSD sell S2 @ 0.5591 SL 0.568357 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 289 closed, avg +0.08R, 73% won.
