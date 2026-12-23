@@ -31,6 +31,35 @@
    "lots": 0.01,
    "cell": "S2 with",
    "fill": 41.4
+  },
+  {
+   "signal": {
+    "id": "US30-S1-1797998400000",
+    "symbol": "US30",
+    "setup": "S1",
+    "side": "buy",
+    "why": "uptrend, price closed back above its short average after a dip",
+    "state": {
+     "trend": "up",
+     "vol": "low",
+     "shape": "compressed",
+     "session": "Asia",
+     "with_trend": true
+    },
+    "logged_ms": 1797998400000,
+    "ref_price": 49767.63,
+    "stop": 49662.2,
+    "targets": [
+     49839.64,
+     49872.85,
+     49912.38
+    ],
+    "R": 105.429,
+    "basis": 402.4
+   },
+   "placed_ms": 1797999361448,
+   "lots": 0.09,
+   "cell": "S1 with"
   }
  ],
  "closed": [
@@ -328,6 +357,11 @@
    "id": "BTCUSD-S4-1797994800000",
    "ms": 1797994868974,
    "why": "already in a trade on this market"
+  },
+  {
+   "id": "US30-S4-1797998400000",
+   "ms": 1797999361448,
+   "why": "already in a trade on this market"
   }
  ],
  "seen": [
@@ -356,6 +390,8 @@
   "US30-S2-1797992100000",
   "BTCUSD-S1-1797994800000",
   "BTCUSD-S4-1797994800000",
-  "XAGUSD-S2-1797996600000"
+  "XAGUSD-S2-1797996600000",
+  "US30-S1-1797998400000",
+  "US30-S4-1797998400000"
  ]
 }

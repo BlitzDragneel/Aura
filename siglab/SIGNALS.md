@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 04:01 UTC
+Updated 2026-12-23 04:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-23 04:01 UTC
 
 ## Latest signals
 
+- 23 Dec 04:00 US30 sell S4 @ 49767.63 SL 49873.06 → open
+- 23 Dec 04:00 US30 buy S1 @ 49767.63 SL 49662.2 → open
 - 23 Dec 03:30 XAGUSD sell S2 @ 41.38 SL 41.679 → open
 - 23 Dec 03:15 AVAXUSD sell S4 @ 5.704 SL 5.7842 → open
 - 23 Dec 03:00 LTCUSD sell S4 @ 41.86 SL 42.545 → open
@@ -170,5 +172,3 @@ Updated 2026-12-23 04:01 UTC
 - 22 Dec 11:15 US30 sell S4 @ 49854.91 SL 49954.62 → closed TP3 +1.26R. TP3 after 92 min (best 1.4R, worst -0.3R). Lesson so far: fib pullback against the trend: 236 closed, avg -0.11R, 65% won.
 - 22 Dec 07:30 LTCUSD sell S5 @ 41.15 SL 41.525 → closed SL -1.07R. Stopped out after 48 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: session drive with the trend: 162 closed, avg +0.06R, 68% won.
 - 22 Dec 07:30 DOGEUSD buy S5 @ 0.04709 SL 0.046635 → closed TP3 +0.93R. TP3 after 105 min (best 1.5R, worst -0.4R). Lesson so far: session drive against the trend: 141 closed, avg -0.02R, 70% won.
-- 22 Dec 07:30 BNBUSD buy S5 @ 438.5 SL 435.34 → closed TP3 +0.79R. TP3 after 67 min (best 1.6R, worst -0.2R). Lesson so far: session drive against the trend: 139 closed, avg -0.03R, 69% won.
-- 22 Dec 07:30 SOLUSD buy S5 @ 56.88 SL 56.303 → closed TP3 +0.71R. TP3 after 82 min (best 1.1R, worst -0.4R). Lesson so far: session drive against the trend: 140 closed, avg -0.03R, 69% won.

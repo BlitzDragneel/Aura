@@ -4538,3 +4538,14 @@ Market now: trend up, volatility high, Asia session
 ⚡ Silver: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~41.38
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-23 04:16:01 UTC
+⚡ Dow 30: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~49767.63
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+⚡ Dow 30: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~49767.63
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
