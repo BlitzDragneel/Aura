@@ -1,38 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 956.98,
- "open": [
-  {
-   "signal": {
-    "id": "US30-S7-1798041600000",
-    "symbol": "US30",
-    "setup": "S7",
-    "side": "sell",
-    "why": "moved -184.00 in the last hour, twice its normal hourly range",
-    "state": {
-     "trend": "up",
-     "vol": "high",
-     "shape": "normal",
-     "session": "New York",
-     "with_trend": false
-    },
-    "logged_ms": 1798041600000,
-    "ref_price": 49793.12,
-    "stop": 49892.71,
-    "targets": [
-     49754.28,
-     49715.15,
-     49665.15
-    ],
-    "R": 99.586,
-    "basis": 401.9
-   },
-   "placed_ms": 1798042568101,
-   "lots": 0.09,
-   "cell": "S7 against",
-   "fill": 49792.08984375
-  }
- ],
+ "balance": 947.74,
+ "open": [],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -432,6 +401,25 @@
    "R": -0.868,
    "why_in": "moved +203.00 in the last hour, twice its normal hourly range",
    "why_out": "Stopped out after 22 min. The signal was against the 15-minute trend. Lesson so far: big move against the trend: 97 closed, avg -0.15R, 61% won."
+  },
+  {
+   "id": "US30-S7-1798041600000",
+   "symbol": "US30",
+   "side": "sell",
+   "setup": "S7",
+   "cell": "S7 against",
+   "lots": 0.09,
+   "placed_ms": 1798042568101,
+   "fill": 49792.0890625,
+   "stop": 49892.71,
+   "outcome": "SL",
+   "closed_ms": 1798045320000,
+   "pips": -102.6,
+   "usd": -9.24,
+   "balance": 947.74,
+   "R": -1.03,
+   "why_in": "moved -184.00 in the last hour, twice its normal hourly range",
+   "why_out": "Stopped out after 45 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 98 closed, avg -0.16R, 60% won."
   }
  ],
  "skipped": [

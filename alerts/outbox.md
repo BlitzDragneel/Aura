@@ -4612,3 +4612,6 @@ Market now: trend down, volatility normal, New York session
 Market now: trend up, volatility high, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-23 17:16:04 UTC
+🔁 Learning: big move against the trend is now MUTED (no trade plans) after 98 live signals (41 separate moments) averaging -0.18R.

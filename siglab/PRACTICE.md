@@ -1,15 +1,15 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-23 17:01 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-23 17:16 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 956.98 USD** · today -24.62 USD from 16 closed trades · 1 open
-All trades: 21, 48% won, average -0.16R, t -1.06
+**Balance 947.74 USD** · today -33.86 USD from 17 closed trades · 0 open
+All trades: 22, 46% won, average -0.20R, t -1.34
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
 ## Open now
 
-- US30 SELL 0.09 lot, big move, placed 23 Dec 16:16, entry 49792.08984375, SL 49892.71, targets [49754.28, 49715.15, 49665.15]
+- none
 
 ## What it has learned
 
@@ -24,11 +24,12 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 | session drive, against the trend | 2 | 0% | -0.76 | normal |
 | session drive, with the trend | 2 | 0% | -1.02 | normal |
 | daily bias, with the trend | 1 | 0% | -0.78 | normal |
-| big move, against the trend | 1 | 0% | -0.87 | normal |
+| big move, against the trend | 2 | 0% | -0.95 | normal |
 | big move, with the trend | 1 | 0% | -0.58 | normal |
 
 ## Closed trades, newest first
 
+- 23 Dec 17:02 US30 SELL 0.09 lot: SL, -103 pips, -9.24 USD. In because: moved -184.00 in the last hour, twice its normal hourly range. Stopped out after 45 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 98 closed, avg -0.16R, 60% won.
 - 23 Dec 15:19 NAS100 BUY 0.1 lot: SL, -84 pips, -8.38 USD. In because: moved +203.00 in the last hour, twice its normal hourly range. Stopped out after 22 min. The signal was against the 15-minute trend. Lesson so far: big move against the trend: 97 closed, avg -0.15R, 61% won.
 - 23 Dec 14:41 XAGUSD SELL 0.01 lot: SL, -18 pips, -9.05 USD. In because: moved -0.65 in the last hour, twice its normal hourly range. Stopped out after 9 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 171 closed, avg +0.20R, 77% won.
 - 23 Dec 14:30 NAS100 BUY 0.09 lot: SL, -152 pips, -13.64 USD. In because: London open drive. Stopped out after 403 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 147 closed, avg -0.01R, 69% won.

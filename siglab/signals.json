@@ -120182,7 +120182,7 @@
     49665.15
    ],
    "R": 99.586,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -120193,7 +120193,15 @@
    "basis": 401.9,
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 49792.12890625,
+   "outcome": "SL",
+   "R_ladder": -1.02,
+   "R_tp1": -1.02,
+   "pips": -102.6,
+   "closed_ms": 1798045320000,
+   "source": "yahoo-YM=F-1m minus basis 401.4",
+   "review": "Stopped out after 45 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 97 closed, avg -0.15R, 61% won."
   }
  ],
  "sent_day": {},
@@ -120865,11 +120873,11 @@
     "grade": "PAPER"
    },
    "US30 S7": {
-    "n": 12,
-    "avg_R": 0.405,
-    "t": 0.76,
-    "win": 0.5,
-    "total_R": 4.85,
+    "n": 13,
+    "avg_R": 0.295,
+    "t": 0.59,
+    "win": 0.462,
+    "total_R": 3.83,
     "grade": "PAPER"
    },
    "XAGUSD S1": {
@@ -121085,21 +121093,21 @@
     "total_R": -31.23
    },
    "S7": {
-    "n": 268,
-    "avg_R": 0.074,
-    "t": 1.44,
-    "win": 0.713,
-    "total_R": 19.82
+    "n": 269,
+    "avg_R": 0.07,
+    "t": 1.36,
+    "win": 0.71,
+    "total_R": 18.8
    }
   },
   "all": {
-   "n": 3042,
-   "avg_R": -0.019,
-   "t": -1.32,
+   "n": 3043,
+   "avg_R": -0.02,
+   "t": -1.34,
    "win": 0.663,
-   "total_R": -58.62
+   "total_R": -59.64
   },
-  "open": 1
+  "open": 0
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -121579,18 +121587,18 @@
    "total_R": 2.76
   },
   "S7 | New York": {
-   "n": 135,
-   "avg_R": -0.008,
-   "t": -0.1,
-   "win": 0.652,
-   "total_R": -1.03
+   "n": 136,
+   "avg_R": -0.015,
+   "t": -0.19,
+   "win": 0.647,
+   "total_R": -2.05
   },
   "S7 | against trend": {
-   "n": 97,
-   "avg_R": -0.15,
-   "t": -1.84,
-   "win": 0.608,
-   "total_R": -14.52
+   "n": 98,
+   "avg_R": -0.159,
+   "t": -1.96,
+   "win": 0.602,
+   "total_R": -15.54
   },
   "S7 | compressed": {
    "n": 14,
@@ -121614,18 +121622,18 @@
    "total_R": 4.4
   },
   "S7 | normal": {
-   "n": 155,
-   "avg_R": 0.109,
-   "t": 1.79,
-   "win": 0.742,
-   "total_R": 16.91
+   "n": 156,
+   "avg_R": 0.102,
+   "t": 1.67,
+   "win": 0.737,
+   "total_R": 15.89
   },
   "S7 | vol high": {
-   "n": 113,
-   "avg_R": 0.184,
-   "t": 2.19,
-   "win": 0.752,
-   "total_R": 20.77
+   "n": 114,
+   "avg_R": 0.173,
+   "t": 2.07,
+   "win": 0.746,
+   "total_R": 19.75
   },
   "S7 | vol low": {
    "n": 9,
@@ -121659,6 +121667,15 @@
    "win": 0.478,
    "total_R": -29.18,
    "signals": 225
+  },
+  "S7 against": {
+   "state": "muted",
+   "n": 41,
+   "avg_R": -0.18,
+   "t": -1.59,
+   "win": 0.512,
+   "total_R": -7.39,
+   "signals": 98
   }
  },
  "adapt_log": [
@@ -122030,6 +122047,15 @@
    "cell": "S1 with",
    "frm": "muted",
    "to": null
+  },
+  {
+   "ms": 1798046164078,
+   "cell": "S7 against",
+   "frm": null,
+   "to": "muted",
+   "n": 41,
+   "avg_R": -0.18,
+   "t": -1.59
   }
  ]
 }
