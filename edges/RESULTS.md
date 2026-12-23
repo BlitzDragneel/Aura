@@ -837,3 +837,30 @@ Live: `edges/observer/whales.py` logs bursts (BTC, gold, silver) to `bigpicture/
 
 Data fault: the Recorder saved OKX's UNFINISHED 5-minute taker volume (taker_buy / taker_sell) until 22 Dec 2026. Those columns before the fix
 are not usable, and the taker-flow hypothesis in E170 was therefore not validly tested there (E189 now covers it with Binance data). Fixed.
+
+## E192 Signal Lab forward review, 15 Nov to 23 Dec 2026 (md5 192f4088, bot-state e5808f3): FAIL, no setup has earned an edge
+2,970 closed signals, R after spread, t clustered by day. Rules frozen beforehand, so all of it is forward data.
+
+| market | closed | avg R | day t | before spread |
+|---|---|---|---|---|
+| Bitcoin | 212 | +0.009 | 0.2 | +0.029 |
+| Gold | 224 | -0.012 | -0.3 | +0.004 |
+| Silver | 222 | -0.164 | -4.0 | -0.064 |
+| 10 other coins | 2,136 | -0.017 | -0.5 | - |
+| signals sent with a trade plan | 15 | -0.638 | -3.5 | - |
+
+NAS100/US30: 176 closed, only 8 scored since the 22 Dec data fix, so no verdict (E182).
+- **Cells** (setup x trend side x market): none of the cells with 30+ signals has t >= 2. The luck bar (best of all cells by chance) is t 3.3.
+- **No repeat**: cell averages in the first and second half are unrelated (Spearman -0.12, 18 cells). Last week's winners do not carry over,
+  which also answers W52's questions on S2 with, S4 against and S7 with: no cell of theirs passes.
+- **Unmute rule**: only gold S1 with the trend qualifies (38 signals, +0.124R, t 1.1). Proposed, not applied; it would change the
+  alert's wording only, not give it trade plans.
+- **Silver** loses even before the spread, and the spread costs another 0.10R a trade.
+- **Is the record flattered by timing?** No. Signals are published a median 1.6 minutes after the candle close (99%: 2.5). Rescored on
+  Binance 1m candles (correlation with the record 0.97, 610 trades): -0.082 from the close, -0.011 from publication.
+  AMENDMENT, made after seeing that: R was divided by the smaller risk left when a late entry is nearer the stop (one trade showed +5.2R).
+  With risk fixed at issue and the 23 signals already past stop or TP1 counted as zero: -0.069 -> -0.031 (t of the difference 4.5).
+  Slightly less bad, still not positive. No scoring change needed. A waiting-entry test is in IDEAS.md, for new signals only.
+- **How this got here**: the 23 Dec daily run could not push (its session had no write access). Plan, code and text were rebuilt from that
+  run's own log the same day: the plan's md5 matches, and part A re-run on the pinned snapshot gives identical numbers (all 39 cells). Part B's
+  numbers are copied from the log, not re-run (needs Binance 1m files). The 39 fixed-risk cells were never printed and are marked as lost.

@@ -13,6 +13,11 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [ ] **Signal Lab forward review (weekly)**: read bot-state/siglab/signals.json; report per setup x market x trend side;
       if a muted cell has 30+ forward signals with avg > 0, unmute it in edges/siglab/priors.json; if a PAPER cell earns
       PROMISING/CONFIDENT, say so in RESULTS.md.
+      LAST DONE 23 Dec 2026 = E192: FAIL, no cell passes. Next: about 6 Jan, or when a cell reaches 60 signals. Until then skip to the next idea.
+- [ ] **Decide the gold S1-with-trend unmute (from E192)**: meets the written rule (38 signals, +0.12R, t 1.1) but is muted twice (own
+      market and "everywhere"), so it needs a per-market exception in lab.prior(); run on a copy of bot-state, note in issue #3. Wording only, no plans.
+- [ ] **Wait-for-a-pullback entry on lab signals (from E192, seen after the fact)**: entering 1.6 min late was ~0.04R better. New plan on signals
+      after 23 Dec only: fixed 5 and 15 minute delays and a 0.25R limit entry, unfilled = 0, money in units of the risk at issue.
 - [x] **Follow the BTC weekend move (from E172, 20 Dec)** — done as E175: FAIL on fresh 2019-22 data: fading CME gaps lost in 8 of 9 cells, i.e. the weekend move
   tended to continue. Register a NEW plan (follow the gap from the Sunday CME reopen, 1:1 bracket and 24h hold), use
   only weekends from 2019-2022 Binance data + forward weekends after 20 Dec 2026 (E172's 2022-26 sample is spent).
