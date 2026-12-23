@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-23T21:00:56.069823+00:00",
+ "asof": "2026-12-23T21:15:51.780890+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.06,
-  "bar": "2026-12-23T20:45:00+00:00",
+  "price": 42.09,
+  "bar": "2026-12-23T21:00:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 42.06,
-    "ma20": 41.7205,
-    "ma50": 41.4796,
-    "slope_atr": 2.0,
-    "bar": "2026-12-23T20:45:00+00:00"
+    "close": 42.09,
+    "ma20": 41.766000000000005,
+    "ma50": 41.4934,
+    "slope_atr": 2.25,
+    "bar": "2026-12-23T21:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -94,18 +94,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.58,
   "spot": {
-   "price": 42.04075,
-   "bid": 42.0174,
-   "ask": 42.0641,
-   "spread": 0.0467,
-   "age_s": 0,
+   "price": 41.98825,
+   "bid": 41.9662,
+   "ask": 42.0103,
+   "spread": 0.0441,
+   "age_s": 1,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.046
+   "perp_premium_pct": 0.242
   },
   "funding": {
-   "rate": 7.15249453979e-05,
+   "rate": 6.41225334017e-05,
    "next_time": 1798070400000,
    "source": "okx-swap"
   },
@@ -257,9 +257,9 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.06; volatility regime normal (hourly ATR 0.771% of price, 57.0th percentile).",
+    "Price 42.09; volatility regime normal (hourly ATR 0.771% of price, 57.0th percentile).",
     "CME daily break (21-22 UTC): spot quotes pause.",
-    "Spot XAGUSD 42.04; the perpetual trades +0.05% from spot."
+    "Spot XAGUSD 41.99; the perpetual trades +0.24% from spot."
    ]
   },
   {
@@ -269,6 +269,6 @@
    ]
   }
  ],
- "runs": 3745,
+ "runs": 3746,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
