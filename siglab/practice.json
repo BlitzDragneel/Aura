@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 976.12,
+ "balance": 982.77,
  "open": [
   {
    "signal": {
@@ -61,36 +61,6 @@
    "lots": 0.09,
    "cell": "S1 with",
    "fill": 49763.578125
-  },
-  {
-   "signal": {
-    "id": "XAUUSD-S3-1798002000000",
-    "symbol": "XAUUSD",
-    "setup": "S3",
-    "side": "buy",
-    "why": "stretched far below its 4-hour average",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": false
-    },
-    "logged_ms": 1798002000000,
-    "ref_price": 3590.1,
-    "stop": 3579.74,
-    "targets": [
-     3593.1,
-     3597.3,
-     3602.86
-    ],
-    "R": 10.364,
-    "basis": null
-   },
-   "placed_ms": 1798002072253,
-   "lots": 0.01,
-   "cell": "S3 against",
-   "fill": 3590.9
   }
  ],
  "closed": [
@@ -321,6 +291,25 @@
    "R": 0.178,
    "why_in": "stretched far below its 4-hour average",
    "why_out": "Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 197 closed, avg +0.03R, 65% won."
+  },
+  {
+   "id": "XAUUSD-S3-1798002000000",
+   "symbol": "XAUUSD",
+   "side": "buy",
+   "setup": "S3",
+   "cell": "S3 against",
+   "lots": 0.01,
+   "placed_ms": 1798002072253,
+   "fill": 3590.9,
+   "stop": 3579.74,
+   "outcome": "TP3",
+   "closed_ms": 1798005180000,
+   "pips": 66.5,
+   "usd": 6.65,
+   "balance": 982.77,
+   "R": 0.642,
+   "why_in": "stretched far below its 4-hour average",
+   "why_out": "TP3 after 51 min (best 1.2R, worst -0.1R). Lesson so far: stretch fade against the trend: 284 closed, avg -0.05R, 66% won."
   }
  ],
  "skipped": [

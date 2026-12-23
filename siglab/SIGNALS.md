@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 05:46 UTC
+Updated 2026-12-23 06:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -97,7 +97,7 @@ Updated 2026-12-23 05:46 UTC
 | XAGUSD S7 | 21 | -0.331 | -1.99 | 0.476 | PAPER |
 | XAUUSD S1 | 38 | 0.124 | 1.09 | 0.737 | PROMISING |
 | XAUUSD S2 | 37 | -0.163 | -1.45 | 0.622 | PAPER |
-| XAUUSD S3 | 36 | -0.055 | -0.56 | 0.75 | PAPER |
+| XAUUSD S3 | 37 | -0.035 | -0.36 | 0.757 | PAPER |
 | XAUUSD S4 | 38 | 0.068 | 0.6 | 0.711 | PROMISING |
 | XAUUSD S5 | 25 | -0.048 | -0.36 | 0.72 | PAPER |
 | XAUUSD S6 | 27 | -0.068 | -0.47 | 0.667 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-23 05:46 UTC
 ## Latest signals
 
 - 23 Dec 05:00 ADAUSD sell S1 @ 0.1262 SL 0.128471 → open
-- 23 Dec 05:00 XAUUSD buy S3 @ 3590.1 SL 3579.74 → open
+- 23 Dec 05:00 XAUUSD buy S3 @ 3590.1 SL 3579.74 → closed TP3 +0.70R. TP3 after 53 min (best 1.3R, worst -0.1R). Lesson so far: stretch fade against the trend: 283 closed, avg -0.06R, 66% won.
 - 23 Dec 04:45 LINKUSD buy S1 @ 7.702 SL 7.5818 → open
 - 23 Dec 04:45 XRPUSD buy S1 @ 0.7666 SL 0.755507 → open
 - 23 Dec 04:45 XAGUSD buy S3 @ 41.09 SL 40.788 → closed TP1+BE -0.01R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 282 closed, avg -0.06R, 67% won.
