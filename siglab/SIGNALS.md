@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 13:16 UTC
+Updated 2026-12-23 13:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -20,9 +20,9 @@ Updated 2026-12-23 13:16 UTC
 | AVAXUSD S7 | 19 | 0.001 | 0.01 | 0.684 | PROMISING |
 | BNBUSD S1 | 38 | -0.086 | -0.59 | 0.605 | PAPER |
 | BNBUSD S2 | 38 | 0.097 | 0.84 | 0.789 | PROMISING |
-| BNBUSD S3 | 35 | -0.166 | -1.16 | 0.543 | PAPER |
+| BNBUSD S3 | 36 | -0.159 | -1.14 | 0.556 | PAPER |
 | BNBUSD S4 | 39 | -0.313 | -2.59 | 0.538 | PAPER |
-| BNBUSD S5 | 20 | 0.078 | 0.45 | 0.75 | PROMISING |
+| BNBUSD S5 | 21 | 0.078 | 0.47 | 0.762 | PROMISING |
 | BNBUSD S6 | 28 | 0.03 | 0.2 | 0.714 | PROMISING |
 | BNBUSD S7 | 20 | -0.09 | -0.48 | 0.65 | PAPER |
 | BTCUSD S1 | 37 | -0.027 | -0.2 | 0.622 | PAPER |
@@ -127,7 +127,7 @@ Updated 2026-12-23 13:16 UTC
 - 23 Dec 07:30 ADAUSD buy S5 @ 0.1263 SL 0.124107 → closed TP3 +0.44R. TP3 after 155 min (best 0.8R, worst -0.2R). Lesson so far: session drive against the trend: 145 closed, avg -0.01R, 70% won.
 - 23 Dec 07:30 DOGEUSD buy S5 @ 0.04942 SL 0.048541 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 170 closed, avg +0.04R, 67% won.
 - 23 Dec 07:30 XRPUSD buy S5 @ 0.7701 SL 0.75935 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 168 closed, avg +0.04R, 67% won.
-- 23 Dec 07:30 BNBUSD buy S5 @ 450.93 SL 445.2 → open
+- 23 Dec 07:30 BNBUSD buy S5 @ 450.93 SL 445.2 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 171 closed, avg +0.04R, 67% won.
 - 23 Dec 07:30 SOLUSD buy S5 @ 58.95 SL 57.93 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 168 closed, avg +0.04R, 67% won.
 - 23 Dec 07:30 ETHUSD buy S5 @ 1526.91 SL 1504.51 → open
 - 23 Dec 07:15 US30 sell S3 @ 49835.64 SL 49935.31 → closed TP1+BE +0.37R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 285 closed, avg -0.04R, 67% won.
