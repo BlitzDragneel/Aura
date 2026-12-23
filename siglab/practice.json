@@ -1,36 +1,35 @@
 {
  "started_ms": 1797936363758,
- "balance": 973.48,
+ "balance": 974.86,
  "open": [
   {
    "signal": {
-    "id": "NAS100-S1-1797989400000",
-    "symbol": "NAS100",
-    "setup": "S1",
-    "side": "sell",
-    "why": "downtrend, price closed back below its short average after a bounce",
+    "id": "BTCUSD-S3-1797992100000",
+    "symbol": "BTCUSD",
+    "setup": "S3",
+    "side": "buy",
+    "why": "stretched far below its 4-hour average",
     "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "compressed",
+     "trend": "up",
+     "vol": "high",
+     "shape": "normal",
      "session": "Asia",
      "with_trend": true
     },
-    "logged_ms": 1797989400000,
-    "ref_price": 27520.59,
-    "stop": 27630.23,
+    "logged_ms": 1797992100000,
+    "ref_price": 46917.1,
+    "stop": 46208.13,
     "targets": [
-     27467.63,
-     27420.59,
-     27356.23
+     47163.82,
+     47331.85,
+     47752.27
     ],
-    "R": 109.643,
-    "basis": 290.2
+    "R": 708.971,
+    "basis": null
    },
-   "placed_ms": 1797990354324,
-   "lots": 0.08,
-   "cell": "S1 with",
-   "fill": 27472.302734375
+   "placed_ms": 1797992172948,
+   "lots": 0.01,
+   "cell": "S3 with"
   }
  ],
  "closed": [
@@ -223,6 +222,25 @@
    "R": 0.048,
    "why_in": "downtrend, price closed back below its short average after a bounce",
    "why_out": "Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 508 closed, avg +0.01R, 66% won."
+  },
+  {
+   "id": "NAS100-S1-1797989400000",
+   "symbol": "NAS100",
+   "side": "sell",
+   "setup": "S1",
+   "cell": "S1 with",
+   "lots": 0.08,
+   "placed_ms": 1797990354324,
+   "fill": 27472.25546875,
+   "stop": 27630.23,
+   "outcome": "TP2+BE",
+   "closed_ms": 1797991200000,
+   "pips": 17.3,
+   "usd": 1.38,
+   "balance": 974.86,
+   "R": 0.158,
+   "why_in": "downtrend, price closed back below its short average after a bounce",
+   "why_out": "Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 511 closed, avg +0.02R, 66% won."
   }
  ],
  "skipped": [
@@ -260,6 +278,11 @@
    "id": "NAS100-S1-1797950700000",
    "ms": 1797952465786,
    "why": "too late: price had passed the stop or first target"
+  },
+  {
+   "id": "BTCUSD-S2-1797992100000",
+   "ms": 1797992172948,
+   "why": "benched: breakout against the trend keeps losing"
   }
  ],
  "seen": [
@@ -280,6 +303,8 @@
   "NAS100-S4-1797985800000",
   "XAUUSD-S1-1797988500000",
   "XAGUSD-S1-1797988500000",
-  "NAS100-S1-1797989400000"
+  "NAS100-S1-1797989400000",
+  "BTCUSD-S2-1797992100000",
+  "BTCUSD-S3-1797992100000"
  ]
 }
