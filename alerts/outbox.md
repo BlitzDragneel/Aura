@@ -4477,3 +4477,8 @@ Market now: trend down, volatility normal, late session
 ⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~41.7
 Market now: trend down, volatility normal, late session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-23 00:30:57 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 7.6) while price moved +0.29% in 4h → BUY near 3,610.00, stop 3,604.43, target 3,621.14, 4h max.
+
+🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 6.79) while price moved +0.63% in 4h → BUY near 41.67, stop 41.55, target 41.92, 4h max.
