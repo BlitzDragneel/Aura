@@ -116967,14 +116967,22 @@
     59.838
    ],
    "R": 0.9671,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-23",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 58.9,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.068,
+   "R_tp1": 0.278,
+   "pips": 11.2,
+   "closed_ms": 1798017900000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 199 closed, avg +0.03R, 65% won."
   },
   {
    "id": "LINKUSD-S3-1797990300000",
@@ -119333,6 +119341,68 @@
    ],
    "day": "2026-12-23",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "SOLUSD-S4-1798018200000",
+   "symbol": "SOLUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1798018200000,
+   "ref_price": 58.83,
+   "stop": 57.819,
+   "targets": [
+    59.14,
+    59.38,
+    59.814
+   ],
+   "R": 1.0107,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-23",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "LTCUSD-S2-1798018200000",
+   "symbol": "LTCUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "London",
+    "with_trend": false
+   },
+   "logged_ms": 1798018200000,
+   "ref_price": 42.18,
+   "stop": 41.544,
+   "targets": [
+    42.44,
+    42.636,
+    42.978
+   ],
+   "R": 0.6364,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-23",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -119860,11 +119930,11 @@
     "grade": "PAPER"
    },
    "SOLUSD S3": {
-    "n": 31,
-    "avg_R": 0.039,
-    "t": 0.25,
-    "win": 0.677,
-    "total_R": 1.2,
+    "n": 32,
+    "avg_R": 0.04,
+    "t": 0.26,
+    "win": 0.688,
+    "total_R": 1.27,
     "grade": "PROMISING"
    },
    "SOLUSD S4": {
@@ -120196,11 +120266,11 @@
     "total_R": -11.99
    },
    "S3": {
-    "n": 485,
+    "n": 486,
     "avg_R": -0.011,
     "t": -0.3,
-    "win": 0.662,
-    "total_R": -5.42
+    "win": 0.663,
+    "total_R": -5.35
    },
    "S4": {
     "n": 525,
@@ -120232,13 +120302,13 @@
    }
   },
   "all": {
-   "n": 2994,
+   "n": 2995,
    "avg_R": -0.018,
    "t": -1.21,
    "win": 0.662,
-   "total_R": -53.43
+   "total_R": -53.36
   },
-  "open": 34
+  "open": 35
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -120403,11 +120473,11 @@
    "total_R": 24.15
   },
   "S3 | Asia": {
-   "n": 229,
-   "avg_R": -0.164,
+   "n": 230,
+   "avg_R": -0.163,
    "t": -2.92,
-   "win": 0.576,
-   "total_R": -37.57
+   "win": 0.578,
+   "total_R": -37.5
   },
   "S3 | London": {
    "n": 80,
@@ -120452,18 +120522,18 @@
    "total_R": 16.67
   },
   "S3 | normal": {
-   "n": 285,
+   "n": 286,
    "avg_R": -0.005,
-   "t": -0.1,
-   "win": 0.653,
-   "total_R": -1.42
+   "t": -0.09,
+   "win": 0.654,
+   "total_R": -1.36
   },
   "S3 | vol high": {
-   "n": 116,
-   "avg_R": -0.057,
-   "t": -0.96,
-   "win": 0.724,
-   "total_R": -6.64
+   "n": 117,
+   "avg_R": -0.056,
+   "t": -0.95,
+   "win": 0.726,
+   "total_R": -6.57
   },
   "S3 | vol low": {
    "n": 76,
@@ -120480,11 +120550,11 @@
    "total_R": 12.23
   },
   "S3 | with trend": {
-   "n": 199,
+   "n": 200,
    "avg_R": 0.028,
    "t": 0.46,
-   "win": 0.653,
-   "total_R": 5.6
+   "win": 0.655,
+   "total_R": 5.67
   },
   "S4 | Asia": {
    "n": 407,
