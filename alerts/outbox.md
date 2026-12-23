@@ -4615,3 +4615,6 @@ Market now: trend up, volatility high, New York session
 
 ## 2026-12-23 17:16:04 UTC
 🔁 Learning: big move against the trend is now MUTED (no trade plans) after 98 live signals (41 separate moments) averaging -0.18R.
+
+## 2026-12-23 18:01:10 UTC
+👀 Gold day: WATCH at 3,616.90. Big move likely, direction unknown. scout: 32% chance of a big move in 4 h (top of its range; direction unknown)
