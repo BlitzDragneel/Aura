@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 00:30 UTC
+Updated 2026-12-23 00:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-23 00:30 UTC
 
 ## Latest signals
 
+- 23 Dec 00:45 BNBUSD buy S1 @ 458.06 SL 453.06 → open
+- 23 Dec 00:30 NAS100 buy S4 @ 27580.71 SL 27469.5 → open
 - 23 Dec 00:30 SUIUSD sell S1 @ 0.5715 SL 0.58035 → open
 - 23 Dec 00:30 AVAXUSD sell S1 @ 5.763 SL 5.8384 → open
 - 23 Dec 00:00 ADAUSD buy S4 @ 0.1304 SL 0.128421 → closed SL -1.04R. Stopped out after 23 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback against the trend: 237 closed, avg -0.10R, 65% won.
@@ -170,5 +172,3 @@ Updated 2026-12-23 00:30 UTC
 - 22 Dec 05:30 SOLUSD sell S2 @ 56.98 SL 57.504 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 285 closed, avg +0.09R, 73% won.
 - 22 Dec 05:30 ETHUSD sell S7 @ 1468.34 SL 1482.12 → closed TP2+BE +0.56R. Reached TP2 then came back to the entry (best 1.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 166 closed, avg +0.23R, 79% won.
 - 22 Dec 05:00 SUIUSD sell S1 @ 0.5592 SL 0.564093 → closed TP2+BE +0.78R. Reached TP2 then came back to the entry (best 2.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 504 closed, avg +0.02R, 66% won.
-- 22 Dec 04:30 AVAXUSD sell S1 @ 5.728 SL 5.7678 → closed TP3 +1.50R. TP3 after 65 min (best 2.5R, worst -0.0R). Lesson so far: trend pullback with the trend: 503 closed, avg +0.01R, 66% won.
-- 22 Dec 04:30 XAUUSD sell S7 @ 3606.6 SL 3617.49 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 163 closed, avg +0.23R, 78% won.

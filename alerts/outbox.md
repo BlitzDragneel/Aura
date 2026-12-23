@@ -4482,3 +4482,9 @@ Market now: trend down, volatility normal, late session
 🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 7.6) while price moved +0.29% in 4h → BUY near 3,610.00, stop 3,604.43, target 3,621.14, 4h max.
 
 🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 6.79) while price moved +0.63% in 4h → BUY near 41.67, stop 41.55, target 41.92, 4h max.
+
+## 2026-12-23 00:46:05 UTC
+⚡ Nasdaq 100: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~27580.71
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
