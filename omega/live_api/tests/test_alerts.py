@@ -44,3 +44,37 @@ def test_info_off(monkeypatch):
     f = Fake(md); app = FastAPI(); app.include_router(router(f)); c = TestClient(app)
     c.get("/alerts/pump", params=dict(sha="b" * 40))
     assert f.posts == ["Gold SELL now ~1\nSL 2"]
+
+
+def _app(f):
+    app = FastAPI(); app.include_router(router(f)); return TestClient(app)
+
+
+def _md(*mins):
+    now = dt.datetime.now(dt.timezone.utc)
+    return "".join(f"\n## {now - dt.timedelta(minutes=m):%Y-%m-%d %H:%M:%S} UTC\nGold SELL now ~{m}\nSL 2\n" for m in mins)
+
+
+def test_restart_does_not_send_twice(monkeypatch):
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x"); monkeypatch.setenv("TELEGRAM_CHAT_ID", "1"); monkeypatch.delenv("TELEGRAM_INFO_CHAT_ID", raising=False)
+    f = Fake(_md(16)); c = _app(f)                                   # just woken up; that alert's own call was 15 minutes ago
+    assert c.get("/alerts/pump", params=dict(sha="a" * 40)).json()["forwarded"] == 0 and f.posts == []
+    f.md = _md(16, 1)
+    assert c.get("/alerts/pump", params=dict(sha="b" * 40)).json()["forwarded"] == 1 and len(f.posts) == 1
+    f.md = _md(16, 1, 20)                                            # awake: a late one within 45 minutes still goes out
+    assert c.get("/alerts/pump", params=dict(sha="c" * 40)).json()["forwarded"] == 1
+
+
+def test_refused_message_is_sent_again(monkeypatch):
+    monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x"); monkeypatch.setenv("TELEGRAM_CHAT_ID", "1"); monkeypatch.delenv("TELEGRAM_INFO_CHAT_ID", raising=False)
+    f = Fake(_md(1)); good = f.post; codes = [429]
+
+    def post(url, json=None, **k):
+        if codes:
+            class R: status_code = codes.pop()
+            return R
+        return good(url, json=json)
+    f.post = post; c = _app(f)
+    assert c.get("/alerts/pump", params=dict(sha="a" * 40)).status_code == 502 and f.posts == []
+    assert c.get("/alerts/pump", params=dict(sha="a" * 40)).json()["forwarded"] == 1 and len(f.posts) == 1
+    assert c.get("/alerts/pump", params=dict(sha="a" * 40)).json()["forwarded"] == 0
