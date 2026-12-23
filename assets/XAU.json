@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-23T16:15:58.287013+00:00",
+ "asof": "2026-12-23T16:31:21.481658+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3584.5,
-  "bar": "2026-12-23T16:00:00+00:00",
+  "price": 3594.3,
+  "bar": "2026-12-23T16:15:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 3584.5,
-    "ma20": 3597.15,
-    "ma50": 3602.394,
-    "slope_atr": -0.72,
-    "bar": "2026-12-23T16:00:00+00:00"
+    "close": 3594.3,
+    "ma20": 3596.325,
+    "ma50": 3602.244,
+    "slope_atr": -0.61,
+    "bar": "2026-12-23T16:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.49,
   "spot": {
-   "price": 3577.2200000000003,
-   "bid": 3576.901,
-   "ask": 3577.539,
+   "price": 3588.37,
+   "bid": 3588.051,
+   "ask": 3588.689,
    "spread": 0.638,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.204
+   "perp_premium_pct": 0.165
   },
   "funding": {
-   "rate": 0.0001204440635035,
+   "rate": 0.0001298419680078,
    "next_time": 1798070400000,
    "source": "okx-swap"
   },
@@ -256,8 +256,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3584.5; volatility regime normal (hourly ATR 0.385% of price, 50.8th percentile).",
-    "Spot XAUUSD 3577.22; the perpetual trades +0.20% from spot."
+    "Price 3594.3; volatility regime normal (hourly ATR 0.385% of price, 50.8th percentile).",
+    "Spot XAUUSD 3588.37; the perpetual trades +0.17% from spot."
    ]
   },
   {
@@ -267,6 +267,6 @@
    ]
   }
  ],
- "runs": 3725,
+ "runs": 3726,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
