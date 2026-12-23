@@ -1,12 +1,12 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 05:01 UTC
+Updated 2026-12-23 05:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 37 | 0.024 | 0.17 | 0.676 | PROMISING |
 | ADAUSD S2 | 38 | -0.056 | -0.44 | 0.658 | PAPER |
-| ADAUSD S3 | 32 | 0.118 | 0.81 | 0.719 | PROMISING |
+| ADAUSD S3 | 33 | 0.121 | 0.86 | 0.727 | PROMISING |
 | ADAUSD S4 | 39 | -0.24 | -1.93 | 0.564 | PAPER |
 | ADAUSD S5 | 16 | 0.094 | 0.44 | 0.688 | PROMISING |
 | ADAUSD S6 | 27 | -0.236 | -1.65 | 0.593 | PAPER |
@@ -135,7 +135,7 @@ Updated 2026-12-23 05:01 UTC
 - 23 Dec 02:15 SUIUSD buy S3 @ 0.5591 SL 0.549843 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 280 closed, avg -0.06R, 66% won.
 - 23 Dec 02:15 SUIUSD sell S2 @ 0.5591 SL 0.568357 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 289 closed, avg +0.08R, 73% won.
 - 23 Dec 02:15 LINKUSD sell S2 @ 7.658 SL 7.7706 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 217 closed, avg -0.16R, 61% won.
-- 23 Dec 02:15 ADAUSD buy S3 @ 0.1258 SL 0.1237 → open
+- 23 Dec 02:15 ADAUSD buy S3 @ 0.1258 SL 0.1237 → closed TP2+BE +0.22R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 197 closed, avg +0.03R, 65% won.
 - 23 Dec 02:15 DOGEUSD buy S3 @ 0.04955 SL 0.048694 → open
 - 23 Dec 02:15 XRPUSD sell S2 @ 0.7633 SL 0.773743 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 216 closed, avg -0.16R, 61% won.
 - 23 Dec 02:15 BNBUSD buy S3 @ 450.79 SL 445.47 → open
