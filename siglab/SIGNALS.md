@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 03:31 UTC
+Updated 2026-12-23 03:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Updated 2026-12-23 03:31 UTC
 | ADAUSD S7 | 16 | 0.135 | 0.68 | 0.75 | PROMISING |
 | AVAXUSD S1 | 37 | 0.041 | 0.27 | 0.649 | PROMISING |
 | AVAXUSD S2 | 37 | 0.045 | 0.33 | 0.703 | PROMISING |
-| AVAXUSD S3 | 37 | 0.15 | 1.15 | 0.757 | PROMISING |
+| AVAXUSD S3 | 38 | 0.152 | 1.19 | 0.763 | PROMISING |
 | AVAXUSD S4 | 37 | 0.057 | 0.42 | 0.676 | PROMISING |
 | AVAXUSD S5 | 23 | -0.227 | -1.52 | 0.609 | PAPER |
 | AVAXUSD S6 | 27 | -0.025 | -0.14 | 0.63 | PAPER |
@@ -119,7 +119,7 @@ Updated 2026-12-23 03:31 UTC
 - 23 Dec 03:00 ETHUSD buy S1 @ 1527.9 SL 1505.03 → open
 - 23 Dec 03:00 BTCUSD sell S4 @ 47449.5 SL 48195.6 → open
 - 23 Dec 03:00 BTCUSD buy S1 @ 47449.5 SL 46703.4 → open
-- 23 Dec 02:30 AVAXUSD buy S3 @ 5.67 SL 5.5918 → open
+- 23 Dec 02:30 AVAXUSD buy S3 @ 5.67 SL 5.5918 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 281 closed, avg -0.06R, 66% won.
 - 23 Dec 02:30 ADAUSD sell S2 @ 0.1248 SL 0.1269 → open
 - 23 Dec 02:30 XRPUSD buy S3 @ 0.76 SL 0.749557 → open
 - 23 Dec 02:15 US30 sell S2 @ 49743.64 SL 49853.28 → open
