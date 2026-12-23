@@ -8,7 +8,7 @@ let pass = 0, fail = 0; function ok(c, msg, x){ if(c){ pass++; console.log('ok  
 const T114 = /v6\.5\.1(1[4-9]|[2-9]\d) · build/.test(html);
 ok(/v6\.5\.1(1[3-9]|[2-9]\d) · build/.test(html), 'build v6.5.113 or later');
 ok(/<option value="heaven" selected>Heaven \(default\)<\/option>\s*<option value="neonglow">Neon Glow<\/option>\s*<option value="dark">Dark \(classic\)<\/option>/.test(html), 'Heaven first and selected; Neon Glow and Dark still offered');
-ok(!/<link[^>]+href="https:\/\/(?!fonts\.googleapis\.com)[^"]+"[^>]*stylesheet/.test(html) && (html.match(/<script src="https:/g) || []).length === 1, 'no new CDN: one external script (the chart library), no new stylesheet host');
+ok(!/<link[^>]+href="https:\/\/(?!fonts\.googleapis\.com)[^"]+"[^>]*stylesheet/.test(html) && (html.match(/<script src="https:/g) || []).length + (html.match(/l\.src="https:/g) || []).length === 1 /* v6.5.123: the library ships with the app, unpkg is its fallback */, 'no new CDN: one external script (the chart library), no new stylesheet host');
 function L(h){ const c = [1, 3, 5].map(i => parseInt(h.slice(i, i + 2), 16) / 255).map(x => x <= 0.03928 ? x / 12.92 : ((x + 0.055) / 1.055) ** 2.4); return 0.2126 * c[0] + 0.7152 * c[1] + 0.0722 * c[2]; }
 function cr(a, b){ const x = L(a), y = L(b); return (Math.max(x, y) + 0.05) / (Math.min(x, y) + 0.05); }
 function hex(rgb){ const m = rgb.match(/\d+/g); return '#' + m.slice(0, 3).map(n => (+n).toString(16).padStart(2, '0')).join(''); }
