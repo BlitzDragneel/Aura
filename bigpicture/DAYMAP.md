@@ -1,6 +1,6 @@
 # Day map
 
-Updated 2026-12-23 14:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-23 14:56 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
@@ -31,18 +31,18 @@ Updated 2026-12-23 14:46 UTC. Odds from 4,500 past days, not signals. Prices for
 
 ## NAS100
 
-**Open 27,890** · now 27,770 (below by 120) · a normal day moves 767 high to low, today 351 so far
+**Open 27,890** · now 27,958 (above by 69) · a normal day moves 767 high to low, today 388 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 21%, normal is 24%)
-- **Closes below the open:** 67% of similar days did
-- **What changes it:** a 1-hour close back above 27,890. Price is still near the open, so the side can flip easily.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 28,620 or a low near 26,901
+- **Day type:** RANGE / no trend yet (trend-day odds 16%, normal is 24%)
+- **Closes above the open:** 56% of similar days did
+- **What changes it:** a 1-hour close back below 27,890. Price is still near the open, so the side can flip easily.
+- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 28,620 or a low near 26,938
 
 ## US30
 
-**Open 50,207** · now 50,306 (above by 99) · a normal day moves 839 high to low, today 306 so far
+**Open 50,207** · now 50,369 (above by 162) · a normal day moves 839 high to low, today 306 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 20%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 25%, normal is 24%)
 - **Closes above the open:** 67% of similar days did
 - **What changes it:** a 1-hour close back below 50,207. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 51,250 or a low near 49,290

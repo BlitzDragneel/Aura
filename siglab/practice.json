@@ -1,7 +1,37 @@
 {
  "started_ms": 1797936363758,
  "balance": 965.36,
- "open": [],
+ "open": [
+  {
+   "signal": {
+    "id": "NAS100-S7-1798037100000",
+    "symbol": "NAS100",
+    "setup": "S7",
+    "side": "buy",
+    "why": "moved +203.00 in the last hour, twice its normal hourly range",
+    "state": {
+     "trend": "down",
+     "vol": "normal",
+     "shape": "normal",
+     "session": "New York",
+     "with_trend": false
+    },
+    "logged_ms": 1798037100000,
+    "ref_price": 27668.24,
+    "stop": 27571.74,
+    "targets": [
+     27716.97,
+     27757.89,
+     27821.58
+    ],
+    "R": 96.5,
+    "basis": 290.0
+   },
+   "placed_ms": 1798037764523,
+   "lots": 0.1,
+   "cell": "S7 against"
+  }
+ ],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -544,6 +574,7 @@
   "NAS100-S5-1798011000000",
   "US30-S5-1798011000000",
   "XAUUSD-S2-1798033500000",
-  "XAGUSD-S7-1798036200000"
+  "XAGUSD-S7-1798036200000",
+  "NAS100-S7-1798037100000"
  ]
 }

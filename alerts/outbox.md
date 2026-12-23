@@ -4600,3 +4600,9 @@ Market now: trend down, volatility normal, New York session
 ⚡ Silver: BIG MOVE under way right now (moved -0.65 in the last hour, twice its normal hourly range), price ~40.84
 Market now: trend down, volatility high, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.27R). Logged and scored anyway.
+
+## 2026-12-23 14:56:04 UTC
+⚡ Nasdaq 100: BIG MOVE under way right now (moved +203.00 in the last hour, twice its normal hourly range), price ~27668.24
+Market now: trend down, volatility normal, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
