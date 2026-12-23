@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 14:01 UTC
+Updated 2026-12-23 14:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -96,7 +96,7 @@ Updated 2026-12-23 14:01 UTC
 | XAGUSD S6 | 28 | -0.339 | -2.89 | 0.607 | PAPER |
 | XAGUSD S7 | 21 | -0.331 | -1.99 | 0.476 | PAPER |
 | XAUUSD S1 | 38 | 0.124 | 1.09 | 0.737 | PROMISING |
-| XAUUSD S2 | 37 | -0.163 | -1.45 | 0.622 | PAPER |
+| XAUUSD S2 | 38 | -0.155 | -1.41 | 0.632 | PAPER |
 | XAUUSD S3 | 37 | -0.035 | -0.36 | 0.757 | PAPER |
 | XAUUSD S4 | 38 | 0.068 | 0.6 | 0.711 | PROMISING |
 | XAUUSD S5 | 26 | -0.018 | -0.13 | 0.731 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-23 14:01 UTC
 - 23 Dec 14:00 LTCUSD sell S5 @ 41.47 SL 41.921 → open
 - 23 Dec 14:00 LINKUSD sell S5 @ 7.603 SL 7.6797 → open
 - 23 Dec 13:45 AVAXUSD sell S2 @ 5.638 SL 5.6931 → open
-- 23 Dec 13:45 XAUUSD sell S2 @ 3594.1 SL 3605.46 → open
+- 23 Dec 13:45 XAUUSD sell S2 @ 3594.1 SL 3605.46 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 292 closed, avg +0.08R, 73% won.
 - 23 Dec 12:30 LINKUSD sell S4 @ 7.716 SL 7.8016 → open
 - 23 Dec 11:00 SUIUSD buy S4 @ 0.5639 SL 0.554879 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 245 closed, avg -0.11R, 65% won.
 - 23 Dec 11:00 LTCUSD sell S1 @ 41.86 SL 42.418 → open
