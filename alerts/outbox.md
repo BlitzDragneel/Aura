@@ -4572,3 +4572,14 @@ Market now: trend down, volatility high, London session
 ⚡ Bitcoin: SESSION DRIVE right now (London open drive), price ~47380.9
 Market now: trend up, volatility normal, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-23 07:46:02 UTC
+⚡ Nasdaq 100: SESSION DRIVE right now (London open drive), price ~27532.34
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+⚡ Dow 30: SESSION DRIVE right now (London open drive), price ~49861.64
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.

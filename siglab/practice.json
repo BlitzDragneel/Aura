@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 987.44,
+ "balance": 978.36,
  "open": [
   {
    "signal": {
@@ -34,61 +34,31 @@
   },
   {
    "signal": {
-    "id": "XAUUSD-S6-1798009200000",
-    "symbol": "XAUUSD",
-    "setup": "S6",
-    "side": "sell",
-    "why": "with the 3-day drift",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798009200000,
-    "ref_price": 3601.5,
-    "stop": 3611.71,
-    "targets": [
-     3598.68,
-     3590.34,
-     3581.74
-    ],
-    "R": 10.207,
-    "basis": null
-   },
-   "placed_ms": 1798009276207,
-   "lots": 0.01,
-   "cell": "S6 with",
-   "fill": 3604.0
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S5-1798011000000",
-    "symbol": "XAGUSD",
+    "id": "NAS100-S5-1798011000000",
+    "symbol": "NAS100",
     "setup": "S5",
     "side": "buy",
     "why": "London open drive",
     "state": {
      "trend": "down",
-     "vol": "high",
+     "vol": "normal",
      "shape": "normal",
      "session": "London",
      "with_trend": false
     },
     "logged_ms": 1798011000000,
-    "ref_price": 41.38,
-    "stop": 41.125,
+    "ref_price": 27532.34,
+    "stop": 27426.76,
     "targets": [
-     41.47,
-     41.546,
-     41.71
+     27585.12,
+     27630.2,
+     27686.26
     ],
-    "R": 0.255,
-    "basis": null
+    "R": 105.571,
+    "basis": 290.2
    },
-   "placed_ms": 1798011068653,
-   "lots": 0.01,
+   "placed_ms": 1798011962172,
+   "lots": 0.09,
    "cell": "S5 against"
   }
  ],
@@ -358,6 +328,44 @@
    "R": 0.311,
    "why_in": "closed below the last 4 hours' low on a wide bar",
    "why_out": "Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 291 closed, avg +0.08R, 73% won."
+  },
+  {
+   "id": "XAUUSD-S6-1798009200000",
+   "symbol": "XAUUSD",
+   "side": "sell",
+   "setup": "S6",
+   "cell": "S6 with",
+   "lots": 0.01,
+   "placed_ms": 1798009276207,
+   "fill": 3604.0,
+   "stop": 3611.71,
+   "outcome": "SL",
+   "closed_ms": 1798011720000,
+   "pips": -79.1,
+   "usd": -7.91,
+   "balance": 979.53,
+   "R": -0.775,
+   "why_in": "with the 3-day drift",
+   "why_out": "Stopped out after 40 min. Lesson so far: daily bias with the trend: 267 closed, avg -0.06R, 66% won."
+  },
+  {
+   "id": "XAGUSD-S5-1798011000000",
+   "symbol": "XAGUSD",
+   "side": "buy",
+   "setup": "S5",
+   "cell": "S5 against",
+   "lots": 0.01,
+   "placed_ms": 1798011068653,
+   "fill": 41.45,
+   "stop": 41.125,
+   "outcome": "TP1+BE",
+   "closed_ms": 1798011180000,
+   "pips": -2.3,
+   "usd": -1.17,
+   "balance": 978.36,
+   "R": -0.09,
+   "why_in": "London open drive",
+   "why_out": "Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 143 closed, avg -0.01R, 69% won."
   }
  ],
  "skipped": [
@@ -470,6 +478,11 @@
    "id": "US30-S3-1798010100000",
    "ms": 1798011068653,
    "why": "already in a trade on this market"
+  },
+  {
+   "id": "US30-S5-1798011000000",
+   "ms": 1798011962172,
+   "why": "already in a trade on this market"
   }
  ],
  "seen": [
@@ -511,6 +524,8 @@
   "XAUUSD-S5-1798011000000",
   "XAGUSD-S5-1798011000000",
   "BTCUSD-S5-1798011000000",
-  "US30-S3-1798010100000"
+  "US30-S3-1798010100000",
+  "NAS100-S5-1798011000000",
+  "US30-S5-1798011000000"
  ]
 }
