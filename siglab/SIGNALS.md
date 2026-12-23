@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 05:15 UTC
+Updated 2026-12-23 05:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -90,7 +90,7 @@ Updated 2026-12-23 05:15 UTC
 | US30 S7 | 12 | 0.405 | 0.76 | 0.5 | PAPER |
 | XAGUSD S1 | 38 | -0.073 | -0.59 | 0.579 | PAPER |
 | XAGUSD S2 | 37 | -0.26 | -2.2 | 0.514 | PAPER |
-| XAGUSD S3 | 37 | 0.058 | 0.54 | 0.703 | PROMISING |
+| XAGUSD S3 | 38 | 0.056 | 0.54 | 0.684 | PROMISING |
 | XAGUSD S4 | 39 | -0.264 | -2.72 | 0.487 | PAPER |
 | XAGUSD S5 | 23 | -0.027 | -0.19 | 0.696 | PAPER |
 | XAGUSD S6 | 27 | -0.31 | -2.63 | 0.63 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-23 05:15 UTC
 - 23 Dec 05:00 XAUUSD buy S3 @ 3590.1 SL 3579.74 → open
 - 23 Dec 04:45 LINKUSD buy S1 @ 7.702 SL 7.5818 → open
 - 23 Dec 04:45 XRPUSD buy S1 @ 0.7666 SL 0.755507 → open
-- 23 Dec 04:45 XAGUSD buy S3 @ 41.09 SL 40.788 → open
+- 23 Dec 04:45 XAGUSD buy S3 @ 41.09 SL 40.788 → closed TP1+BE -0.01R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 282 closed, avg -0.06R, 67% won.
 - 23 Dec 04:00 US30 sell S4 @ 49767.63 SL 49873.06 → open
 - 23 Dec 04:00 US30 buy S1 @ 49767.63 SL 49662.2 → open
 - 23 Dec 03:30 XAGUSD sell S2 @ 41.38 SL 41.679 → open
