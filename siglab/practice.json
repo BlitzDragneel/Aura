@@ -1,37 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 982.77,
+ "balance": 987.44,
  "open": [
-  {
-   "signal": {
-    "id": "XAGUSD-S2-1797996600000",
-    "symbol": "XAGUSD",
-    "setup": "S2",
-    "side": "sell",
-    "why": "closed below the last 4 hours' low on a wide bar",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1797996600000,
-    "ref_price": 41.38,
-    "stop": 41.679,
-    "targets": [
-     41.28,
-     41.15,
-     40.902
-    ],
-    "R": 0.2986,
-    "basis": null
-   },
-   "placed_ms": 1797996667164,
-   "lots": 0.01,
-   "cell": "S2 with",
-   "fill": 41.4
-  },
   {
    "signal": {
     "id": "US30-S1-1797998400000",
@@ -91,6 +61,35 @@
    "lots": 0.01,
    "cell": "S6 with",
    "fill": 3604.0
+  },
+  {
+   "signal": {
+    "id": "XAGUSD-S5-1798011000000",
+    "symbol": "XAGUSD",
+    "setup": "S5",
+    "side": "buy",
+    "why": "London open drive",
+    "state": {
+     "trend": "down",
+     "vol": "high",
+     "shape": "normal",
+     "session": "London",
+     "with_trend": false
+    },
+    "logged_ms": 1798011000000,
+    "ref_price": 41.38,
+    "stop": 41.125,
+    "targets": [
+     41.47,
+     41.546,
+     41.71
+    ],
+    "R": 0.255,
+    "basis": null
+   },
+   "placed_ms": 1798011068653,
+   "lots": 0.01,
+   "cell": "S5 against"
   }
  ],
  "closed": [
@@ -340,6 +339,25 @@
    "R": 0.642,
    "why_in": "stretched far below its 4-hour average",
    "why_out": "TP3 after 51 min (best 1.2R, worst -0.1R). Lesson so far: stretch fade against the trend: 284 closed, avg -0.05R, 66% won."
+  },
+  {
+   "id": "XAGUSD-S2-1797996600000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S2",
+   "cell": "S2 with",
+   "lots": 0.01,
+   "placed_ms": 1797996667164,
+   "fill": 41.4,
+   "stop": 41.679,
+   "outcome": "TP2+BE",
+   "closed_ms": 1798010640000,
+   "pips": 9.3,
+   "usd": 4.67,
+   "balance": 987.44,
+   "R": 0.311,
+   "why_in": "closed below the last 4 hours' low on a wide bar",
+   "why_out": "Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 291 closed, avg +0.08R, 73% won."
   }
  ],
  "skipped": [
@@ -437,6 +455,21 @@
    "id": "US30-S6-1798009200000",
    "ms": 1798010166401,
    "why": "already in a trade on this market"
+  },
+  {
+   "id": "XAUUSD-S5-1798011000000",
+   "ms": 1798011068653,
+   "why": "already in a trade on this market"
+  },
+  {
+   "id": "BTCUSD-S5-1798011000000",
+   "ms": 1798011068653,
+   "why": "three trades already open"
+  },
+  {
+   "id": "US30-S3-1798010100000",
+   "ms": 1798011068653,
+   "why": "already in a trade on this market"
   }
  ],
  "seen": [
@@ -474,6 +507,10 @@
   "XAGUSD-S6-1798009200000",
   "BTCUSD-S6-1798009200000",
   "NAS100-S6-1798009200000",
-  "US30-S6-1798009200000"
+  "US30-S6-1798009200000",
+  "XAUUSD-S5-1798011000000",
+  "XAGUSD-S5-1798011000000",
+  "BTCUSD-S5-1798011000000",
+  "US30-S3-1798010100000"
  ]
 }
