@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 15:45 UTC
+Updated 2026-12-23 16:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -79,7 +79,7 @@ Updated 2026-12-23 15:45 UTC
 | SUIUSD S3 | 37 | -0.027 | -0.21 | 0.676 | PAPER |
 | SUIUSD S4 | 38 | -0.063 | -0.5 | 0.658 | PAPER |
 | SUIUSD S5 | 22 | 0.102 | 0.61 | 0.727 | PROMISING |
-| SUIUSD S6 | 27 | -0.226 | -1.36 | 0.519 | PAPER |
+| SUIUSD S6 | 28 | -0.203 | -1.26 | 0.536 | PAPER |
 | SUIUSD S7 | 17 | 0.06 | 0.3 | 0.706 | PROMISING |
 | US30 S1 | 13 | -0.259 | -0.99 | 0.462 | PAPER |
 | US30 S2 | 14 | -0.289 | -1.11 | 0.429 | PAPER |
@@ -145,7 +145,7 @@ Updated 2026-12-23 15:45 UTC
 - 23 Dec 07:15 SOLUSD buy S1 @ 58.65 SL 57.63 → closed TP2+BE +0.24R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 517 closed, avg +0.02R, 66% won.
 - 23 Dec 07:00 US30 buy S6 @ 49789.64 SL 49690.06 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 264 closed, avg -0.06R, 66% won.
 - 23 Dec 07:00 NAS100 buy S6 @ 27400.34 SL 27294.76 → void
-- 23 Dec 07:00 SUIUSD sell S6 @ 0.5608 SL 0.570557 → open
+- 23 Dec 07:00 SUIUSD sell S6 @ 0.5608 SL 0.570557 → closed TP2+BE +0.40R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 270 closed, avg -0.07R, 66% won.
 - 23 Dec 07:00 LTCUSD sell S6 @ 41.74 SL 42.415 → open
 - 23 Dec 07:00 LINKUSD sell S6 @ 7.659 SL 7.7746 → open
 - 23 Dec 07:00 AVAXUSD sell S6 @ 5.683 SL 5.7639 → closed TP3 +0.82R. TP3 after 455 min (best 1.4R, worst -0.6R). Lesson so far: daily bias with the trend: 268 closed, avg -0.07R, 66% won.
