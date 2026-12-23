@@ -1,15 +1,15 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-23 16:01 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-23 16:16 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 956.98 USD** · today -24.62 USD from 16 closed trades · 0 open
+**Balance 956.98 USD** · today -24.62 USD from 16 closed trades · 1 open
 All trades: 21, 48% won, average -0.16R, t -1.06
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
 ## Open now
 
-- none
+- US30 SELL 0.09 lot, big move, placed 23 Dec 16:16, entry filling, SL 49892.71, targets [49754.28, 49715.15, 49665.15]
 
 ## What it has learned
 

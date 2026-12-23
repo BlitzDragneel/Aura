@@ -4606,3 +4606,9 @@ Market now: trend down, volatility high, New York session
 Market now: trend down, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-23 16:16:08 UTC
+⚡ Dow 30: BIG MOVE under way right now (moved -184.00 in the last hour, twice its normal hourly range), price ~49793.12
+Market now: trend up, volatility high, New York session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.

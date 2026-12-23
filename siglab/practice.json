@@ -1,7 +1,37 @@
 {
  "started_ms": 1797936363758,
  "balance": 956.98,
- "open": [],
+ "open": [
+  {
+   "signal": {
+    "id": "US30-S7-1798041600000",
+    "symbol": "US30",
+    "setup": "S7",
+    "side": "sell",
+    "why": "moved -184.00 in the last hour, twice its normal hourly range",
+    "state": {
+     "trend": "up",
+     "vol": "high",
+     "shape": "normal",
+     "session": "New York",
+     "with_trend": false
+    },
+    "logged_ms": 1798041600000,
+    "ref_price": 49793.12,
+    "stop": 49892.71,
+    "targets": [
+     49754.28,
+     49715.15,
+     49665.15
+    ],
+    "R": 99.586,
+    "basis": 401.9
+   },
+   "placed_ms": 1798042568101,
+   "lots": 0.09,
+   "cell": "S7 against"
+  }
+ ],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -564,6 +594,7 @@
   "US30-S5-1798011000000",
   "XAUUSD-S2-1798033500000",
   "XAGUSD-S7-1798036200000",
-  "NAS100-S7-1798037100000"
+  "NAS100-S7-1798037100000",
+  "US30-S7-1798041600000"
  ]
 }
