@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 16:31 UTC
+Updated 2026-12-23 16:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -51,7 +51,7 @@ Updated 2026-12-23 16:31 UTC
 | LINKUSD S3 | 32 | -0.247 | -1.6 | 0.5 | PAPER |
 | LINKUSD S4 | 38 | -0.039 | -0.3 | 0.658 | PAPER |
 | LINKUSD S5 | 25 | 0.144 | 0.84 | 0.72 | PROMISING |
-| LINKUSD S6 | 27 | -0.194 | -1.41 | 0.63 | PAPER |
+| LINKUSD S6 | 28 | -0.174 | -1.3 | 0.643 | PAPER |
 | LINKUSD S7 | 21 | 0.065 | 0.4 | 0.762 | PROMISING |
 | LTCUSD S1 | 39 | 0.047 | 0.33 | 0.667 | PROMISING |
 | LTCUSD S2 | 38 | -0.227 | -1.85 | 0.579 | PAPER |
@@ -148,7 +148,7 @@ Updated 2026-12-23 16:31 UTC
 - 23 Dec 07:00 NAS100 buy S6 @ 27400.34 SL 27294.76 → void
 - 23 Dec 07:00 SUIUSD sell S6 @ 0.5608 SL 0.570557 → closed TP2+BE +0.40R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 270 closed, avg -0.07R, 66% won.
 - 23 Dec 07:00 LTCUSD sell S6 @ 41.74 SL 42.415 → closed TP2+BE +0.32R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 271 closed, avg -0.06R, 66% won.
-- 23 Dec 07:00 LINKUSD sell S6 @ 7.659 SL 7.7746 → open
+- 23 Dec 07:00 LINKUSD sell S6 @ 7.659 SL 7.7746 → closed TP2+BE +0.35R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 116 closed, avg -0.13R, 55% won.
 - 23 Dec 07:00 AVAXUSD sell S6 @ 5.683 SL 5.7639 → closed TP3 +0.82R. TP3 after 455 min (best 1.4R, worst -0.6R). Lesson so far: daily bias with the trend: 268 closed, avg -0.07R, 66% won.
 - 23 Dec 07:00 ADAUSD sell S6 @ 0.126 SL 0.128193 → closed SL -1.03R. Stopped out after 185 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 267 closed, avg -0.06R, 66% won.
 - 23 Dec 07:00 DOGEUSD sell S6 @ 0.04924 SL 0.050119 → closed TP3 +0.61R. TP3 after 498 min (best 1.0R, worst -0.8R). Lesson so far: daily bias against the trend: 115 closed, avg -0.13R, 55% won.
