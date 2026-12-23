@@ -1,41 +1,11 @@
 {
  "started_ms": 1797936363758,
- "balance": 981.72,
+ "balance": 973.48,
  "open": [
   {
    "signal": {
-    "id": "NAS100-S4-1797985800000",
+    "id": "NAS100-S1-1797989400000",
     "symbol": "NAS100",
-    "setup": "S4",
-    "side": "buy",
-    "why": "pulled back half of a strong up-leg",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": false
-    },
-    "logged_ms": 1797985800000,
-    "ref_price": 27580.71,
-    "stop": 27469.5,
-    "targets": [
-     27637.1,
-     27684.59,
-     27740.86
-    ],
-    "R": 111.214,
-    "basis": 290.0
-   },
-   "placed_ms": 1797986765212,
-   "lots": 0.08,
-   "cell": "S4 against",
-   "fill": 27578.45546875
-  },
-  {
-   "signal": {
-    "id": "XAUUSD-S1-1797988500000",
-    "symbol": "XAUUSD",
     "setup": "S1",
     "side": "sell",
     "why": "downtrend, price closed back below its short average after a bounce",
@@ -46,21 +16,20 @@
      "session": "Asia",
      "with_trend": true
     },
-    "logged_ms": 1797988500000,
-    "ref_price": 3604.4,
-    "stop": 3616.94,
+    "logged_ms": 1797989400000,
+    "ref_price": 27520.59,
+    "stop": 27630.23,
     "targets": [
-     3600.8,
-     3593.44,
-     3584.82
+     27467.63,
+     27420.59,
+     27356.23
     ],
-    "R": 12.536,
-    "basis": null
+    "R": 109.643,
+    "basis": 290.2
    },
-   "placed_ms": 1797988565052,
-   "lots": 0.01,
-   "cell": "S1 with",
-   "fill": 3603.2
+   "placed_ms": 1797990354324,
+   "lots": 0.08,
+   "cell": "S1 with"
   }
  ],
  "closed": [
@@ -215,6 +184,44 @@
    "R": -0.069,
    "why_in": "downtrend, price closed back below its short average after a bounce",
    "why_out": "Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 507 closed, avg +0.02R, 66% won."
+  },
+  {
+   "id": "NAS100-S4-1797985800000",
+   "symbol": "NAS100",
+   "side": "buy",
+   "setup": "S4",
+   "cell": "S4 against",
+   "lots": 0.08,
+   "placed_ms": 1797986765212,
+   "fill": 27578.502734375,
+   "stop": 27469.5,
+   "outcome": "SL",
+   "closed_ms": 1797989640000,
+   "pips": -110.5,
+   "usd": -8.84,
+   "balance": 972.88,
+   "R": -0.994,
+   "why_in": "pulled back half of a strong up-leg",
+   "why_out": "Stopped out after 47 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 241 closed, avg -0.11R, 65% won."
+  },
+  {
+   "id": "XAUUSD-S1-1797988500000",
+   "symbol": "XAUUSD",
+   "side": "sell",
+   "setup": "S1",
+   "cell": "S1 with",
+   "lots": 0.01,
+   "placed_ms": 1797988565052,
+   "fill": 3603.2,
+   "stop": 3616.94,
+   "outcome": "TP1+BE",
+   "closed_ms": 1797990120000,
+   "pips": 6.0,
+   "usd": 0.6,
+   "balance": 973.48,
+   "R": 0.048,
+   "why_in": "downtrend, price closed back below its short average after a bounce",
+   "why_out": "Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 508 closed, avg +0.01R, 66% won."
   }
  ],
  "skipped": [
@@ -271,6 +278,7 @@
   "XAGUSD-S4-1797984000000",
   "NAS100-S4-1797985800000",
   "XAUUSD-S1-1797988500000",
-  "XAGUSD-S1-1797988500000"
+  "XAGUSD-S1-1797988500000",
+  "NAS100-S1-1797989400000"
  ]
 }

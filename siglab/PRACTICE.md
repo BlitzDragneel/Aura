@@ -1,29 +1,30 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-23 01:31 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-23 01:45 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 981.72 USD** · today +0.12 USD from 3 closed trades · 2 open
-All trades: 8, 50% won, average -0.11R, t -0.47
+**Balance 973.48 USD** · today -8.12 USD from 5 closed trades · 1 open
+All trades: 10, 50% won, average -0.18R, t -0.89
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
 ## Open now
 
-- NAS100 BUY 0.08 lot, fib pullback, placed 23 Dec 00:46, entry 27578.45546875, SL 27469.5, targets [27637.1, 27684.59, 27740.86]
-- XAUUSD SELL 0.01 lot, trend pullback, placed 23 Dec 01:16, entry 3603.2, SL 3616.94, targets [3600.8, 3593.44, 3584.82]
+- NAS100 SELL 0.08 lot, trend pullback, placed 23 Dec 01:45, entry filling, SL 27630.23, targets [27467.63, 27420.59, 27356.23]
 
 ## What it has learned
 
 | setup | trades | won | avg R | size now |
 |---|---|---|---|---|
-| trend pullback, with the trend | 1 | 0% | -0.07 | normal |
+| trend pullback, with the trend | 2 | 50% | -0.01 | normal |
 | stretch fade, against the trend | 1 | 100% | +0.00 | normal |
-| fib pullback, against the trend | 3 | 67% | +0.36 | normal |
+| fib pullback, against the trend | 4 | 50% | +0.02 | normal |
 | fib pullback, with the trend | 1 | 100% | +0.15 | normal |
 | session drive, with the trend | 2 | 0% | -1.02 | normal |
 
 ## Closed trades, newest first
 
+- 23 Dec 01:42 XAUUSD SELL 0.01 lot: TP1+BE, +6 pips, +0.60 USD. In because: downtrend, price closed back below its short average after a bounce. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 508 closed, avg +0.01R, 66% won.
+- 23 Dec 01:34 NAS100 BUY 0.08 lot: SL, -110 pips, -8.84 USD. In because: pulled back half of a strong up-leg. Stopped out after 47 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 241 closed, avg -0.11R, 65% won.
 - 23 Dec 01:18 XAGUSD SELL 0.01 lot: TP1+BE, -2 pips, -1.00 USD. In because: downtrend, price closed back below its short average after a bounce. Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 507 closed, avg +0.02R, 66% won.
 - 23 Dec 01:04 XAGUSD BUY 0.01 lot: TP1+BE, -0 pips, -0.00 USD. In because: pulled back half of a strong up-leg. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 240 closed, avg -0.10R, 65% won.
 - 23 Dec 01:04 XAUUSD BUY 0.01 lot: TP1+BE, +11 pips, +1.12 USD. In because: pulled back half of a strong up-leg. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 240 closed, avg -0.10R, 65% won.
