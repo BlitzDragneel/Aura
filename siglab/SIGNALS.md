@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 01:16 UTC
+Updated 2026-12-23 01:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -88,7 +88,7 @@ Updated 2026-12-23 01:16 UTC
 | US30 S5 | 13 | 0.398 | 1.21 | 0.692 | PAPER |
 | US30 S6 | 12 | 0.246 | 0.66 | 0.667 | PAPER |
 | US30 S7 | 12 | 0.405 | 0.76 | 0.5 | PAPER |
-| XAGUSD S1 | 37 | -0.075 | -0.59 | 0.568 | PAPER |
+| XAGUSD S1 | 38 | -0.073 | -0.59 | 0.579 | PAPER |
 | XAGUSD S2 | 37 | -0.26 | -2.2 | 0.514 | PAPER |
 | XAGUSD S3 | 37 | 0.058 | 0.54 | 0.703 | PROMISING |
 | XAGUSD S4 | 39 | -0.264 | -2.72 | 0.487 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-23 01:16 UTC
 ## Latest signals
 
 - 23 Dec 01:15 LTCUSD buy S3 @ 41.84 SL 41.196 → open
-- 23 Dec 01:15 XAGUSD sell S1 @ 41.56 SL 41.85 → open
+- 23 Dec 01:15 XAGUSD sell S1 @ 41.56 SL 41.85 → closed TP1+BE +0.01R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 506 closed, avg +0.02R, 66% won.
 - 23 Dec 01:15 XAUUSD sell S1 @ 3604.4 SL 3616.94 → open
 - 23 Dec 00:45 BNBUSD buy S1 @ 458.06 SL 453.06 → open
 - 23 Dec 00:30 NAS100 buy S4 @ 27580.71 SL 27469.5 → open

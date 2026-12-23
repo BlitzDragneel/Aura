@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 982.72,
+ "balance": 981.72,
  "open": [
   {
    "signal": {
@@ -30,7 +30,7 @@
    "placed_ms": 1797986765212,
    "lots": 0.08,
    "cell": "S4 against",
-   "fill": 27578.502734375
+   "fill": 27578.45546875
   },
   {
    "signal": {
@@ -59,36 +59,8 @@
    },
    "placed_ms": 1797988565052,
    "lots": 0.01,
-   "cell": "S1 with"
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S1-1797988500000",
-    "symbol": "XAGUSD",
-    "setup": "S1",
-    "side": "sell",
-    "why": "downtrend, price closed back below its short average after a bounce",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1797988500000,
-    "ref_price": 41.56,
-    "stop": 41.85,
-    "targets": [
-     41.47,
-     41.35,
-     41.082
-    ],
-    "R": 0.29,
-    "basis": null
-   },
-   "placed_ms": 1797988565052,
-   "lots": 0.01,
-   "cell": "S1 with"
+   "cell": "S1 with",
+   "fill": 3603.2
   }
  ],
  "closed": [
@@ -224,6 +196,25 @@
    "R": -0.0,
    "why_in": "pulled back half of a strong up-leg",
    "why_out": "Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 240 closed, avg -0.10R, 65% won."
+  },
+  {
+   "id": "XAGUSD-S1-1797988500000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S1",
+   "cell": "S1 with",
+   "lots": 0.01,
+   "placed_ms": 1797988565052,
+   "fill": 41.5,
+   "stop": 41.85,
+   "outcome": "TP1+BE",
+   "closed_ms": 1797988680000,
+   "pips": -2.0,
+   "usd": -1.0,
+   "balance": 981.72,
+   "R": -0.069,
+   "why_in": "downtrend, price closed back below its short average after a bounce",
+   "why_out": "Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 507 closed, avg +0.02R, 66% won."
   }
  ],
  "skipped": [
