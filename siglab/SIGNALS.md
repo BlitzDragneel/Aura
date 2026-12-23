@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 11:01 UTC
+Updated 2026-12-23 11:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -102,7 +102,7 @@ Updated 2026-12-23 11:01 UTC
 | XAUUSD S5 | 26 | -0.018 | -0.13 | 0.731 | PAPER |
 | XAUUSD S6 | 28 | -0.102 | -0.71 | 0.643 | PAPER |
 | XAUUSD S7 | 23 | 0.05 | 0.38 | 0.783 | PROMISING |
-| XRPUSD S1 | 37 | 0.242 | 1.87 | 0.784 | PROMISING |
+| XRPUSD S1 | 38 | 0.242 | 1.92 | 0.789 | PROMISING |
 | XRPUSD S2 | 38 | 0.077 | 0.6 | 0.737 | PROMISING |
 | XRPUSD S3 | 35 | -0.124 | -0.91 | 0.629 | PAPER |
 | XRPUSD S4 | 37 | -0.058 | -0.44 | 0.649 | PAPER |
@@ -153,7 +153,7 @@ Updated 2026-12-23 11:01 UTC
 - 23 Dec 05:00 ADAUSD sell S1 @ 0.1262 SL 0.128471 → closed SL -1.03R. Stopped out after 312 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 513 closed, avg +0.02R, 66% won.
 - 23 Dec 05:00 XAUUSD buy S3 @ 3590.1 SL 3579.74 → closed TP3 +0.70R. TP3 after 53 min (best 1.3R, worst -0.1R). Lesson so far: stretch fade against the trend: 283 closed, avg -0.06R, 66% won.
 - 23 Dec 04:45 LINKUSD buy S1 @ 7.702 SL 7.5818 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 512 closed, avg +0.02R, 66% won.
-- 23 Dec 04:45 XRPUSD buy S1 @ 0.7666 SL 0.755507 → open
+- 23 Dec 04:45 XRPUSD buy S1 @ 0.7666 SL 0.755507 → closed TP2+BE +0.24R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 515 closed, avg +0.02R, 66% won.
 - 23 Dec 04:45 XAGUSD buy S3 @ 41.09 SL 40.788 → closed TP1+BE -0.01R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 282 closed, avg -0.06R, 67% won.
 - 23 Dec 04:00 US30 sell S4 @ 49767.63 SL 49873.06 → closed SL -1.02R. Stopped out after 194 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 244 closed, avg -0.10R, 65% won.
 - 23 Dec 04:00 US30 buy S1 @ 49767.63 SL 49662.2 → closed TP3 +1.02R. TP3 after 284 min (best 1.4R, worst -0.3R). Lesson so far: trend pullback with the trend: 511 closed, avg +0.02R, 66% won.
