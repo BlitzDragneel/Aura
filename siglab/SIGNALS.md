@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 11:16 UTC
+Updated 2026-12-23 11:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Updated 2026-12-23 11:16 UTC
 | ADAUSD S5 | 17 | 0.114 | 0.56 | 0.706 | PROMISING |
 | ADAUSD S6 | 28 | -0.264 | -1.88 | 0.571 | PAPER |
 | ADAUSD S7 | 16 | 0.135 | 0.68 | 0.75 | PROMISING |
-| AVAXUSD S1 | 37 | 0.041 | 0.27 | 0.649 | PROMISING |
+| AVAXUSD S1 | 38 | 0.063 | 0.43 | 0.658 | PROMISING |
 | AVAXUSD S2 | 37 | 0.045 | 0.33 | 0.703 | PROMISING |
 | AVAXUSD S3 | 38 | 0.152 | 1.19 | 0.763 | PROMISING |
 | AVAXUSD S4 | 38 | 0.059 | 0.45 | 0.684 | PROMISING |
