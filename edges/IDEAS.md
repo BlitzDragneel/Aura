@@ -10,7 +10,8 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [x] US index overnight drift — E83 FAIL after CFD costs (real gross +5 bp/night; ETF at a zero-commission broker +7.7%/yr, t 1.45)
 
 ## Next (queue from 15 Nov, top first)
-- [ ] **E189-R2: Astra's audit of E189 on minute data (do this first)**: plan registered 23 Dec (edges/plans/E189R2_minutes.md), code ready. Needs a
+- [x] **E189-R2: Astra's audit of E189 on minute data** — run 23 Dec: part C FAIL, bursts mark moves under way, not early (RESULTS.md).
+      Still to do: post the answer in issue #3. Original note: plan registered 23 Dec (edges/plans/E189R2_minutes.md), code ready. Needs a
       machine that reaches data.binance.vision. Run `python3 -m edges.lead.e189r_minutes /home/user/data/btc1m`, write the verdict the plan fixes
       into RESULTS.md, answer Astra in issue #3. Nothing to tune. About 1 minute after the download.
 - [ ] **Signal Lab forward review (weekly)**: read bot-state/siglab/signals.json; report per setup x market x trend side;

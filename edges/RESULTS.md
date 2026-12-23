@@ -883,3 +883,20 @@ Burst timing, gaps and fold ends need Binance minute data: E189-R2 is registered
 
 Data fault 2: the Recorder asked OKX for at most 100 liquidations per snapshot. 582 of 3,323 BTC rows to 20 Dec (17.5%) hit that ceiling, exactly at the
 busiest moments, so E170's BTC liquidation rule (H2) was judged on cut-off sums and is not a valid test either way. Gold: 25 rows, silver: 2.
+
+## E189-R2 E189's bursts and 15m model on minute data under Astra's rules (23 Dec 2026, md5 3e5bd53f): nothing tradeable; bursts mark moves under way
+Data check passed: 3,667,680 rows to 2026-12-21 23:59. 369 synthetic minutes; 1,170 of 244,512 15m rows fall in the gap windows.
+
+| period | episodes | bursts | present | before | during | after | before + during | chance (mean / 95th pct) |
+|---|---|---|---|---|---|---|---|---|
+| validation Jul 2023-Mar 2025 | 705 | 1,030 | 76.2% | 10.1% | 40.1% | 26.0% | 50.2% | 33.7% / 35.9% |
+| final Mar 2025-Dec 2026 | 761 | 1,043 | 76.3% | 9.2% | 41.4% | 25.8% | 50.6% | 33.7% / 36.1% |
+
+The plan's "no warning value" condition is not met: before + during beats chance in both periods. All of the excess is DURING. BEFORE is below the
+chance mean (11.1% / 12.0%), so bursts do not come early. Read afterwards, not in the plan: a burst needs a 3-std 5-minute move, so it falling
+inside a big move is partly by construction. Median entry 101 min after onset; for before + during, a median 52% / 51% of the move was left.
+This says nothing about direction or profit; E189 part B already failed there.
+Part C, stricter rows, net bp (weekly t), validation then final: flow 1h -3.15 (-3.6), +0.08 (0.2); price 1h -3.22 (-3.0), +0.43 (0.7);
+flow 4h -4.52 (-1.6), +0.63 (0.4); price 4h -9.23 (-2.4), +3.02 (1.5). All four FAIL, as in E189.
+Bursts, episodes and all timing shares were recounted with separate loop code: identical to three decimals. The chance draws and part C were not
+independently re-implemented.
