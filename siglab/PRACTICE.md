@@ -1,15 +1,15 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-23 03:16 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-23 03:31 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 974.86 USD** · today -6.74 USD from 6 closed trades · 1 open
-All trades: 11, 55% won, average -0.15R, t -0.8
+**Balance 976.12 USD** · today -5.48 USD from 7 closed trades · 1 open
+All trades: 12, 58% won, average -0.12R, t -0.71
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
 ## Open now
 
-- BTCUSD BUY 0.01 lot, stretch fade, placed 23 Dec 02:16, entry 47043.4, SL 46208.13, targets [47163.82, 47331.85, 47752.27]
+- XAGUSD SELL 0.01 lot, breakout, placed 23 Dec 03:31, entry filling, SL 41.679, targets [41.28, 41.15, 40.902]
 
 ## What it has learned
 
@@ -17,12 +17,14 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 |---|---|---|---|---|
 | trend pullback, with the trend | 3 | 67% | +0.05 | normal |
 | stretch fade, against the trend | 1 | 100% | +0.00 | normal |
+| stretch fade, with the trend | 1 | 100% | +0.18 | normal |
 | fib pullback, against the trend | 4 | 50% | +0.02 | normal |
 | fib pullback, with the trend | 1 | 100% | +0.15 | normal |
 | session drive, with the trend | 2 | 0% | -1.02 | normal |
 
 ## Closed trades, newest first
 
+- 23 Dec 03:25 BTCUSD BUY 0.01 lot: TP2+BE, +126 pips, +1.26 USD. In because: stretched far below its 4-hour average. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 197 closed, avg +0.03R, 65% won.
 - 23 Dec 02:00 NAS100 SELL 0.08 lot: TP2+BE, +17 pips, +1.38 USD. In because: downtrend, price closed back below its short average after a bounce. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 511 closed, avg +0.02R, 66% won.
 - 23 Dec 01:42 XAUUSD SELL 0.01 lot: TP1+BE, +6 pips, +0.60 USD. In because: downtrend, price closed back below its short average after a bounce. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 508 closed, avg +0.01R, 66% won.
 - 23 Dec 01:34 NAS100 BUY 0.08 lot: SL, -110 pips, -8.84 USD. In because: pulled back half of a strong up-leg. Stopped out after 47 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 241 closed, avg -0.11R, 65% won.

@@ -1,36 +1,35 @@
 {
  "started_ms": 1797936363758,
- "balance": 974.86,
+ "balance": 976.12,
  "open": [
   {
    "signal": {
-    "id": "BTCUSD-S3-1797992100000",
-    "symbol": "BTCUSD",
-    "setup": "S3",
-    "side": "buy",
-    "why": "stretched far below its 4-hour average",
+    "id": "XAGUSD-S2-1797996600000",
+    "symbol": "XAGUSD",
+    "setup": "S2",
+    "side": "sell",
+    "why": "closed below the last 4 hours' low on a wide bar",
     "state": {
-     "trend": "up",
+     "trend": "down",
      "vol": "high",
      "shape": "normal",
      "session": "Asia",
      "with_trend": true
     },
-    "logged_ms": 1797992100000,
-    "ref_price": 46917.1,
-    "stop": 46208.13,
+    "logged_ms": 1797996600000,
+    "ref_price": 41.38,
+    "stop": 41.679,
     "targets": [
-     47163.82,
-     47331.85,
-     47752.27
+     41.28,
+     41.15,
+     40.902
     ],
-    "R": 708.971,
+    "R": 0.2986,
     "basis": null
    },
-   "placed_ms": 1797992172948,
+   "placed_ms": 1797996667164,
    "lots": 0.01,
-   "cell": "S3 with",
-   "fill": 47043.4
+   "cell": "S2 with"
   }
  ],
  "closed": [
@@ -242,6 +241,25 @@
    "R": 0.158,
    "why_in": "downtrend, price closed back below its short average after a bounce",
    "why_out": "Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 511 closed, avg +0.02R, 66% won."
+  },
+  {
+   "id": "BTCUSD-S3-1797992100000",
+   "symbol": "BTCUSD",
+   "side": "buy",
+   "setup": "S3",
+   "cell": "S3 with",
+   "lots": 0.01,
+   "placed_ms": 1797992172948,
+   "fill": 47043.4,
+   "stop": 46208.13,
+   "outcome": "TP2+BE",
+   "closed_ms": 1797996300000,
+   "pips": 126.3,
+   "usd": 1.26,
+   "balance": 976.12,
+   "R": 0.178,
+   "why_in": "stretched far below its 4-hour average",
+   "why_out": "Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 197 closed, avg +0.03R, 65% won."
   }
  ],
  "skipped": [
@@ -336,6 +354,7 @@
   "NAS100-S3-1797992100000",
   "US30-S2-1797992100000",
   "BTCUSD-S1-1797994800000",
-  "BTCUSD-S4-1797994800000"
+  "BTCUSD-S4-1797994800000",
+  "XAGUSD-S2-1797996600000"
  ]
 }
