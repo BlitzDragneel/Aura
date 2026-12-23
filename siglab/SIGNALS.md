@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 06:31 UTC
+Updated 2026-12-23 06:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-23 06:31 UTC
 
 ## Latest signals
 
+- 23 Dec 06:45 BNBUSD buy S4 @ 449.63 SL 443.71 → open
 - 23 Dec 05:00 ADAUSD sell S1 @ 0.1262 SL 0.128471 → open
 - 23 Dec 05:00 XAUUSD buy S3 @ 3590.1 SL 3579.74 → closed TP3 +0.70R. TP3 after 53 min (best 1.3R, worst -0.1R). Lesson so far: stretch fade against the trend: 283 closed, avg -0.06R, 66% won.
 - 23 Dec 04:45 LINKUSD buy S1 @ 7.702 SL 7.5818 → open
@@ -171,4 +172,3 @@ Updated 2026-12-23 06:31 UTC
 - 22 Dec 13:15 US30 sell S7 @ 49722.91 SL 49822.36 → closed SL -1.44R. Stopped out after 3 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 92 closed, avg -0.14R, 61% won.
 - 22 Dec 13:15 US30 buy S3 @ 49722.91 SL 49623.46 → void
 - 22 Dec 13:15 US30 sell S2 @ 49722.91 SL 49822.36 → closed SL -1.44R. Stopped out after 3 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: breakout against the trend: 215 closed, avg -0.15R, 61% won.
-- 22 Dec 13:15 NAS100 buy S3 @ 27434.06 SL 27347.97 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 279 closed, avg -0.06R, 66% won.
