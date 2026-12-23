@@ -29,7 +29,37 @@
    },
    "placed_ms": 1797992172948,
    "lots": 0.01,
-   "cell": "S3 with"
+   "cell": "S3 with",
+   "fill": 47041.9
+  },
+  {
+   "signal": {
+    "id": "NAS100-S2-1797992100000",
+    "symbol": "NAS100",
+    "setup": "S2",
+    "side": "sell",
+    "why": "closed below the last 4 hours' low on a wide bar",
+    "state": {
+     "trend": "down",
+     "vol": "normal",
+     "shape": "normal",
+     "session": "Asia",
+     "with_trend": true
+    },
+    "logged_ms": 1797992100000,
+    "ref_price": 27389.84,
+    "stop": 27507.0,
+    "targets": [
+     27335.82,
+     27286.62,
+     27224.87
+    ],
+    "R": 117.161,
+    "basis": 290.2
+   },
+   "placed_ms": 1797993065757,
+   "lots": 0.08,
+   "cell": "S2 with"
   }
  ],
  "closed": [
@@ -283,6 +313,16 @@
    "id": "BTCUSD-S2-1797992100000",
    "ms": 1797992172948,
    "why": "benched: breakout against the trend keeps losing"
+  },
+  {
+   "id": "NAS100-S3-1797992100000",
+   "ms": 1797993065757,
+   "why": "already in a trade on this market"
+  },
+  {
+   "id": "US30-S2-1797992100000",
+   "ms": 1797993065757,
+   "why": "benched: breakout against the trend keeps losing"
   }
  ],
  "seen": [
@@ -305,6 +345,9 @@
   "XAGUSD-S1-1797988500000",
   "NAS100-S1-1797989400000",
   "BTCUSD-S2-1797992100000",
-  "BTCUSD-S3-1797992100000"
+  "BTCUSD-S3-1797992100000",
+  "NAS100-S2-1797992100000",
+  "NAS100-S3-1797992100000",
+  "US30-S2-1797992100000"
  ]
 }
