@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 988.2,
+ "balance": 988.05,
  "open": [
   {
    "signal": {
@@ -31,35 +31,6 @@
    "lots": 0.09,
    "cell": "S5 against",
    "fill": 27576.802734375
-  },
-  {
-   "signal": {
-    "id": "XAUUSD-S2-1798033500000",
-    "symbol": "XAUUSD",
-    "setup": "S2",
-    "side": "sell",
-    "why": "closed below the last 4 hours' low on a wide bar",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "normal",
-     "session": "New York",
-     "with_trend": true
-    },
-    "logged_ms": 1798033500000,
-    "ref_price": 3594.1,
-    "stop": 3605.46,
-    "targets": [
-     3588.96,
-     3581.5,
-     3574.04
-    ],
-    "R": 11.364,
-    "basis": null
-   },
-   "placed_ms": 1798033577630,
-   "lots": 0.01,
-   "cell": "S2 with"
   }
  ],
  "closed": [
@@ -385,6 +356,25 @@
    "R": 1.038,
    "why_in": "uptrend, price closed back above its short average after a dip",
    "why_out": "TP3 after 282 min (best 1.5R, worst -0.3R). Lesson so far: trend pullback with the trend: 512 closed, avg +0.02R, 66% won."
+  },
+  {
+   "id": "XAUUSD-S2-1798033500000",
+   "symbol": "XAUUSD",
+   "side": "sell",
+   "setup": "S2",
+   "cell": "S2 with",
+   "lots": 0.01,
+   "placed_ms": 1798033577630,
+   "fill": 3589.1,
+   "stop": 3605.46,
+   "outcome": "TP1+BE",
+   "closed_ms": 1798033740000,
+   "pips": -1.5,
+   "usd": -0.15,
+   "balance": 988.05,
+   "R": -0.013,
+   "why_in": "closed below the last 4 hours' low on a wide bar",
+   "why_out": "Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 292 closed, avg +0.08R, 73% won."
   }
  ],
  "skipped": [

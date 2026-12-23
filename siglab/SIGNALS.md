@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-23 13:45 UTC
+Updated 2026-12-23 14:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-23 13:45 UTC
 
 ## Latest signals
 
+- 23 Dec 14:00 SUIUSD sell S5 @ 0.5584 SL 0.565521 → open
+- 23 Dec 14:00 LTCUSD sell S5 @ 41.47 SL 41.921 → open
+- 23 Dec 14:00 LINKUSD sell S5 @ 7.603 SL 7.6797 → open
 - 23 Dec 13:45 AVAXUSD sell S2 @ 5.638 SL 5.6931 → open
 - 23 Dec 13:45 XAUUSD sell S2 @ 3594.1 SL 3605.46 → open
 - 23 Dec 12:30 LINKUSD sell S4 @ 7.716 SL 7.8016 → open
@@ -169,6 +172,3 @@ Updated 2026-12-23 13:45 UTC
 - 23 Dec 03:00 BTCUSD buy S1 @ 47449.5 SL 46703.4 → open
 - 23 Dec 02:30 AVAXUSD buy S3 @ 5.67 SL 5.5918 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 281 closed, avg -0.06R, 66% won.
 - 23 Dec 02:30 ADAUSD sell S2 @ 0.1248 SL 0.1269 → closed SL -1.04R. Stopped out after 123 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: breakout against the trend: 219 closed, avg -0.16R, 62% won.
-- 23 Dec 02:30 XRPUSD buy S3 @ 0.76 SL 0.749557 → closed TP3 +0.52R. TP3 after 288 min (best 0.9R, worst -0.2R). Lesson so far: stretch fade with the trend: 198 closed, avg +0.03R, 65% won.
-- 23 Dec 02:15 US30 sell S2 @ 49743.64 SL 49853.28 → closed SL -1.02R. Stopped out after 293 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 220 closed, avg -0.16R, 61% won.
-- 23 Dec 02:15 NAS100 buy S3 @ 27389.84 SL 27272.68 → closed TP3 +4.07R. TP3 after 299 min (best 2.1R, worst -0.2R). Lesson so far: stretch fade against the trend: 284 closed, avg -0.05R, 66% won.

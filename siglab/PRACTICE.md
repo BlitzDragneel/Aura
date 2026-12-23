@@ -1,23 +1,22 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-23 13:46 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-23 14:01 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 988.20 USD** · today +6.60 USD from 12 closed trades · 2 open
-All trades: 17, 59% won, average -0.02R, t -0.14
+**Balance 988.05 USD** · today +6.45 USD from 13 closed trades · 1 open
+All trades: 18, 56% won, average -0.02R, t -0.15
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
 ## Open now
 
 - NAS100 BUY 0.09 lot, session drive, placed 23 Dec 07:46, entry 27576.802734375, SL 27426.76, targets [27585.12, 27630.2, 27686.26]
-- XAUUSD SELL 0.01 lot, breakout, placed 23 Dec 13:46, entry filling, SL 3605.46, targets [3588.96, 3581.5, 3574.04]
 
 ## What it has learned
 
 | setup | trades | won | avg R | size now |
 |---|---|---|---|---|
 | trend pullback, with the trend | 4 | 75% | +0.29 | normal |
-| breakout, with the trend | 1 | 100% | +0.31 | normal |
+| breakout, with the trend | 2 | 50% | +0.15 | normal |
 | stretch fade, against the trend | 2 | 100% | +0.32 | normal |
 | stretch fade, with the trend | 1 | 100% | +0.18 | normal |
 | fib pullback, against the trend | 4 | 50% | +0.02 | normal |
@@ -28,6 +27,7 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 
 ## Closed trades, newest first
 
+- 23 Dec 13:49 XAUUSD SELL 0.01 lot: TP1+BE, -2 pips, -0.15 USD. In because: closed below the last 4 hours' low on a wide bar. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 292 closed, avg +0.08R, 73% won.
 - 23 Dec 09:00 US30 BUY 0.09 lot: TP3, +109 pips, +9.84 USD. In because: uptrend, price closed back above its short average after a dip. TP3 after 282 min (best 1.5R, worst -0.3R). Lesson so far: trend pullback with the trend: 512 closed, avg +0.02R, 66% won.
 - 23 Dec 07:33 XAGUSD BUY 0.01 lot: TP1+BE, -2 pips, -1.17 USD. In because: London open drive. Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 143 closed, avg -0.01R, 69% won.
 - 23 Dec 07:42 XAUUSD SELL 0.01 lot: SL, -79 pips, -7.91 USD. In because: with the 3-day drift. Stopped out after 40 min. Lesson so far: daily bias with the trend: 267 closed, avg -0.06R, 66% won.
