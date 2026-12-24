@@ -4675,3 +4675,11 @@ Market now: trend up, volatility normal, Asia session
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-24 03:01:15 UTC
+👀 Gold swing: WATCH at 3,639.60. Big move likely, direction unknown. scout: 40% chance of a big move in 24 h (top of its range; direction unknown)
+
+## 2026-12-24 03:01:22 UTC
+⚡ Silver: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~42.4
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
