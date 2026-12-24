@@ -1,12 +1,12 @@
 # Day map
 
-Updated 2026-12-24 14:31 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-24 14:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,627.40** · now 3,643.10 (above by 15.70) · a normal day moves 92.41 high to low, today 55.20 so far
+**Open 3,627.40** · now 3,637.70 (above by 10.30) · a normal day moves 92.41 high to low, today 55.20 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 20%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 17%, normal is 24%)
 - **Closes above the open:** 67% of similar days did
 - **What changes it:** a 1-hour close back below 3,627.40. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 3,737.25 or a low near 3,542.95
@@ -22,16 +22,16 @@ Updated 2026-12-24 14:31 UTC. Odds from 4,500 past days, not signals. Prices for
 
 ## Bitcoin
 
-**Open 47,044** · now 48,370 (above by 1,325) · a normal day moves 2,444 high to low, today 1,864 so far
+**Open 47,044** · now 48,460 (above by 1,416) · a normal day moves 2,444 high to low, today 1,864 so far
 
-- **Day type:** leaning UP, trend possible (trend-day odds 42%, normal is 24%)
+- **Day type:** leaning UP, trend possible (trend-day odds 46%, normal is 24%)
 - **Closes above the open:** 92% of similar days did
 - **What changes it:** a 1-hour close back below 47,044. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 50,189 or a low near 45,455
 
 ## NAS100
 
-**Open 28,218** · now 28,157 (below by 61) · a normal day moves 755 high to low, today 200 so far
+**Open 28,218** · now 28,152 (below by 66) · a normal day moves 755 high to low, today 200 so far
 
 Too early: the first reading comes at 03:00 New York.
 

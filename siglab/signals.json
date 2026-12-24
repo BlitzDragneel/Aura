@@ -121440,7 +121440,7 @@
     50123.64
    ],
    "R": 102.071,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -121449,7 +121449,15 @@
    "day": "2026-12-24",
    "seen_ms": 1798087563168,
    "basis": 399.4,
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 50244.58984375,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.065,
+   "R_tp1": 0.231,
+   "pips": 7.0,
+   "closed_ms": 1798122720000,
+   "source": "yahoo-YM=F-1m minus basis 399.4",
+   "review": "Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 293 closed, avg -0.05R, 67% won."
   },
   {
    "id": "SUIUSD-S2-1798089300000",
@@ -123859,11 +123867,11 @@
     "grade": "PAPER"
    },
    "US30 S3": {
-    "n": 14,
-    "avg_R": -0.121,
-    "t": -0.9,
-    "win": 0.714,
-    "total_R": -1.7,
+    "n": 15,
+    "avg_R": -0.109,
+    "t": -0.86,
+    "win": 0.733,
+    "total_R": -1.63,
     "grade": "PAPER"
    },
    "US30 S4": {
@@ -124083,11 +124091,11 @@
     "total_R": -12.86
    },
    "S3": {
-    "n": 497,
+    "n": 498,
     "avg_R": -0.013,
-    "t": -0.37,
-    "win": 0.664,
-    "total_R": -6.64
+    "t": -0.36,
+    "win": 0.665,
+    "total_R": -6.58
    },
    "S4": {
     "n": 545,
@@ -124119,13 +124127,13 @@
    }
   },
   "all": {
-   "n": 3113,
+   "n": 3114,
    "avg_R": -0.014,
    "t": -0.98,
    "win": 0.666,
-   "total_R": -44.12
+   "total_R": -44.06
   },
-  "open": 8
+  "open": 7
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -124290,11 +124298,11 @@
    "total_R": 26.29
   },
   "S3 | Asia": {
-   "n": 238,
-   "avg_R": -0.161,
+   "n": 239,
+   "avg_R": -0.16,
    "t": -2.94,
-   "win": 0.584,
-   "total_R": -38.21
+   "win": 0.586,
+   "total_R": -38.15
   },
   "S3 | London": {
    "n": 82,
@@ -124311,18 +124319,18 @@
    "total_R": 30.74
   },
   "S3 | against trend": {
-   "n": 293,
-   "avg_R": -0.047,
-   "t": -1.02,
-   "win": 0.666,
-   "total_R": -13.64
+   "n": 294,
+   "avg_R": -0.046,
+   "t": -1.01,
+   "win": 0.667,
+   "total_R": -13.57
   },
   "S3 | compressed": {
-   "n": 105,
-   "avg_R": -0.221,
-   "t": -3.19,
-   "win": 0.571,
-   "total_R": -23.2
+   "n": 106,
+   "avg_R": -0.218,
+   "t": -3.18,
+   "win": 0.575,
+   "total_R": -23.13
   },
   "S3 | expanding": {
    "n": 97,
@@ -124353,11 +124361,11 @@
    "total_R": -6.41
   },
   "S3 | vol low": {
-   "n": 77,
-   "avg_R": -0.141,
-   "t": -1.61,
-   "win": 0.584,
-   "total_R": -10.84
+   "n": 78,
+   "avg_R": -0.138,
+   "t": -1.6,
+   "win": 0.59,
+   "total_R": -10.78
   },
   "S3 | vol normal": {
    "n": 301,
@@ -124677,15 +124685,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S2 against": {
-   "state": "muted",
-   "n": 117,
-   "avg_R": -0.267,
-   "t": -4.1,
-   "win": 0.47,
-   "total_R": -31.26,
-   "signals": 227
-  },
   "S7 against": {
    "state": "muted",
    "n": 41,
@@ -124694,6 +124693,15 @@
    "win": 0.512,
    "total_R": -7.39,
    "signals": 98
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 117,
+   "avg_R": -0.267,
+   "t": -4.1,
+   "win": 0.47,
+   "total_R": -31.26,
+   "signals": 227
   }
  },
  "adapt_log": [
