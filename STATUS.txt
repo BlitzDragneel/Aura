@@ -1,4 +1,4 @@
-Updated 2026-12-24 18:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-24 19:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-24 18:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-24T17:00:00+00:00",
+ "last_bar": "2026-12-24T18:00:00+00:00",
  "resting_orders": [
   {
    "id": "4c689207936f4ce4",
@@ -290,58 +290,6 @@ Updated 2026-12-24 18:46 UTC - paper only, no keys, no real orders
  "recent_log": [
   {
    "t": "2026-12-24T17:01:33Z",
-   "event": "closed",
-   "mode": "paper",
-   "strategy": "panic_h1",
-   "sym": "UPUSDT",
-   "price": 0.0461,
-   "reason": "time",
-   "pnl_usdt": 1.989783
-  },
-  {
-   "t": "2026-12-24T17:01:33Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "ALLOUSDT",
-   "kind": "limit",
-   "qty": 32.289459,
-   "price": 0.1548493,
-   "ref": 0.1599,
-   "stop": 0.07742465,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-24T20:00:00+00:00",
-   "why": "r24 -13.7% <= own q10 -8.7%; sigma 1.60%"
-  },
-  {
-   "t": "2026-12-24T17:01:33Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "BSBUSDT",
-   "kind": "limit",
-   "qty": 78.615463,
-   "price": 0.06360072,
-   "ref": 0.06522,
-   "stop": 0.03180036,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-24T20:00:00+00:00",
-   "why": "r24 -9.4% <= own q10 -5.4%; sigma 1.26%"
-  },
-  {
-   "t": "2026-12-24T17:01:33Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "DNAUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-24T17:01:33Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -394,6 +342,40 @@ Updated 2026-12-24 18:46 UTC - paper only, no keys, no real orders
    "margin_usdt": 5.0,
    "expires": "2026-12-24T21:00:00+00:00",
    "why": "r24 -9.6% <= own q10 -6.1%; sigma 1.29%"
+  },
+  {
+   "t": "2026-12-24T19:01:39Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "BSBUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-24T19:01:39Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "DGAIUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-24T19:01:39Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "DNAUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-24T19:01:39Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "YBUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
   }
  ]
 }
