@@ -1029,3 +1029,9 @@ GC=F and SI=F 2000-2026, net, return a year at 1x (Newey-West t):
 | Silver long only | +1.3% (0.3) | +5.4 (0.8) | -2.1 (-0.4) | -0.4 (-0.1) | -0.5 | -74% | +7.2% (1.2) |
 With shorts: gold -3.9% (-1.3), silver -2.9% (-0.5). Platinum and palladium not needed. Trend following on metals is now closed on daily bars (E108, E125, E203).
 It also says the E200 result belongs to crypto, not to breakouts in general; E201 stays on paper.
+
+## E204 Does silver catch up after a gold breakout? (24 Dec 2026): FAIL
+Gold closes at a 20-day high, silver does not; buy silver. 2000-2026, net bp (weekly t): 1 day -6 (-0.5) n 449; 3 days -3 (-0.1) n 294; 5 days -4 (-0.1) n 233.
+One day late is worse (-26, -26, -29). Above silver's drift: +1, -4, -13. When both break out: -17, +2, +15.
+Mirror (gold at a 20-day low, silver not, short silver 3 days): -73 (-3.0), n 180: silver tended to RISE instead. By period, gross: -98, -55, -24 bp, so it has been
+fading, and against silver's drift t is only -1.95. Buying it would be a flip chosen after the fact on spent data, worth about 14 bp after costs lately: not pursued.

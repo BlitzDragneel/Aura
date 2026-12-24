@@ -32,7 +32,7 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Bitcoin, days to weeks: E200 FAIL, a near miss for the 20-day breakout (2023-26 t 1.93, needs 2); paper record E201 running. Do not re-test on past data
 - [x] Gold dips with a weak dollar: E202 FAIL (t 0.3 to 0.6). No more gold dip variants
 - [x] The 20/10-day breakout on gold and silver: E203 FAIL on both, worse than holding. Daily trend rules on metals are closed
-- [ ] Silver after gold: does silver catch up over 1-5 days when gold breaks out and silver has not
+- [x] Silver after gold: E204 FAIL, silver does not catch up; do not test the flip of the short side on past data
 - [ ] NAS100 around scheduled events: the day before and after Fed decisions, CPI and jobs reports
 - [ ] NAS100 options-expiry week and the week after
 - [ ] Bitcoin and NAS100: when NAS100 closes strong or weak, what Bitcoin does over the next 1-3 days
