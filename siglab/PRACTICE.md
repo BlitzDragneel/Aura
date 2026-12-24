@@ -1,16 +1,15 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-24 17:46 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-24 18:01 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 956.42 USD** · today +8.68 USD from 8 closed trades · 2 open
-All trades: 30, 50% won, average -0.10R, t -0.77
+**Balance 950.47 USD** · today +2.73 USD from 9 closed trades · 1 open
+All trades: 31, 48% won, average -0.12R, t -0.93
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
 ## Open now
 
-- NAS100 BUY 0.09 lot, big move, placed 24 Dec 15:31, entry 28058.00234375, SL 27992.69, targets [28134.5, 28172.44, 28255.79]
-- US30 BUY 0.09 lot, big move, placed 24 Dec 15:46, entry 50486.88125, SL 50354.95, targets [50533.66, 50566.05, 50629.83]
+- US30 BUY 0.09 lot, big move, placed 24 Dec 15:46, entry 50486.8609375, SL 50354.95, targets [50533.66, 50566.05, 50629.83]
 
 ## What it has learned
 
@@ -27,10 +26,11 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 | daily bias, against the trend | 2 | 50% | +0.15 | normal |
 | daily bias, with the trend | 1 | 0% | -0.78 | normal |
 | big move, against the trend | 2 | 0% | -0.95 | normal |
-| big move, with the trend | 1 | 0% | -0.58 | normal |
+| big move, with the trend | 2 | 0% | -0.64 | normal |
 
 ## Closed trades, newest first
 
+- 24 Dec 17:38 NAS100 BUY 0.09 lot: SL, -66 pips, -5.95 USD. In because: moved +219.75 in the last hour, twice its normal hourly range. Stopped out after 126 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 183 closed, avg +0.13R, 73% won.
 - 24 Dec 16:40 XAUUSD SELL 0.01 lot: TP3, +170 pips, +17.00 USD. In because: with the 3-day drift. TP3 after 578 min (best 2.1R, worst -0.6R). Lesson so far: daily bias against the trend: 124 closed, avg -0.15R, 54% won.
 - 24 Dec 15:10 NAS100 BUY 0.09 lot: TP1+BE, +6 pips, +0.55 USD. In because: closed above the last 4 hours' high on a wide bar. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 307 closed, avg +0.09R, 74% won.
 - 24 Dec 14:39 US30 BUY 0.09 lot: TP3, +94 pips, +8.49 USD. In because: pulled back half of a strong up-leg. TP3 after 802 min (best 1.8R, worst -0.3R). Lesson so far: fib pullback with the trend: 295 closed, avg -0.04R, 64% won.

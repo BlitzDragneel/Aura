@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 17:45 UTC
+Updated 2026-12-24 18:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -66,7 +66,7 @@ Updated 2026-12-24 17:45 UTC
 | NAS100 S4 | 16 | -0.026 | -0.15 | 0.625 | PAPER |
 | NAS100 S5 | 14 | -0.073 | -0.29 | 0.571 | PAPER |
 | NAS100 S6 | 12 | 0.368 | 1.2 | 0.75 | PAPER |
-| NAS100 S7 | 9 | -0.071 | -0.19 | 0.444 | PAPER |
+| NAS100 S7 | 10 | -0.166 | -0.47 | 0.4 | PAPER |
 | SOLUSD S1 | 39 | -0.028 | -0.21 | 0.641 | PAPER |
 | SOLUSD S2 | 39 | -0.048 | -0.38 | 0.667 | PAPER |
 | SOLUSD S3 | 33 | 0.044 | 0.3 | 0.697 | PROMISING |
@@ -113,7 +113,7 @@ Updated 2026-12-24 17:45 UTC
 ## Latest signals
 
 - 24 Dec 15:30 US30 buy S7 @ 50455.86 SL 50354.95 → open
-- 24 Dec 15:15 NAS100 buy S7 @ 28087.29 SL 27992.69 → open
+- 24 Dec 15:15 NAS100 buy S7 @ 28087.29 SL 27992.69 → closed SL -1.02R. Stopped out after 127 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 182 closed, avg +0.14R, 73% won.
 - 24 Dec 15:15 SUIUSD buy S7 @ 0.5942 SL 0.589614 → closed SL -1.08R. Stopped out after 1 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 172 closed, avg +0.21R, 77% won.
 - 24 Dec 15:15 LTCUSD buy S7 @ 42.58 SL 42.219 → closed SL -1.07R. Stopped out after 1 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: big move with the trend: 172 closed, avg +0.21R, 77% won.
 - 24 Dec 15:15 LINKUSD buy S7 @ 8.089 SL 8.0256 → closed SL -1.08R. Stopped out after 1 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 172 closed, avg +0.21R, 77% won.
