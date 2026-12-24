@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 12:01 UTC
+Updated 2026-12-24 12:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-24 12:01 UTC
 
 ## Latest signals
 
+- 24 Dec 12:15 DOGEUSD sell S4 @ 0.05022 SL 0.050607 → open
 - 24 Dec 11:30 XRPUSD buy S1 @ 0.7883 SL 0.782814 → open
 - 24 Dec 10:30 BNBUSD buy S4 @ 461.8 SL 458.97 → open
 - 24 Dec 09:00 ADAUSD sell S3 @ 0.1308 SL 0.131921 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 292 closed, avg -0.05R, 66% won.
@@ -171,4 +172,3 @@ Updated 2026-12-24 12:01 UTC
 - 24 Dec 01:45 XAUUSD sell S4 @ 3626.2 SL 3639.43 → closed SL -1.01R. Stopped out after 64 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 248 closed, avg -0.11R, 65% won.
 - 24 Dec 01:45 XAUUSD buy S1 @ 3626.2 SL 3612.97 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 521 closed, avg +0.01R, 66% won.
 - 24 Dec 01:30 XAGUSD sell S4 @ 41.81 SL 42.126 → closed SL -1.10R. Stopped out after 13 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 247 closed, avg -0.10R, 65% won.
-- 24 Dec 01:30 XAUUSD buy S3 @ 3613.5 SL 3600.27 → closed TP3 +0.79R. TP3 after 15 min (best 1.3R, worst -0.0R). Lesson so far: stretch fade with the trend: 203 closed, avg +0.03R, 66% won.
