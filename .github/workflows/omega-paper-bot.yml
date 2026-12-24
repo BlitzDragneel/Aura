@@ -48,6 +48,9 @@ jobs:
           python -m edges.bots run --mode paper --once > ../state/last_run.txt 2>&1 || echo "cycle exited with $?" >> ../state/last_run.txt
           { echo "Updated $(date -u '+%Y-%m-%d %H:%M UTC') - paper only, no keys, no real orders"; echo; python -m edges.bots status; } > ../state/STATUS.txt 2>&1 || true
           tail -n 40 ../state/last_run.txt
+      - name: Paper trades opened or closed since the last run (messages for the owner's private Telegram)
+        working-directory: code
+        run: mkdir -p ../state/alerts; python -m edges.alerts.paper_trades ../state || echo "$(date -u '+%Y-%m-%d %H:%M') alerts.paper_trades failed" | tee -a ../state/alerts/failures.log
       - name: Save state
         working-directory: state
         run: |
@@ -62,3 +65,16 @@ jobs:
             sleep $((RANDOM % 5 + 1))
           done
           [ -n "$saved" ] || { echo "::error::This run's records were NOT saved to bot-state"; exit 1; }   # show red, not green
+      - name: Deliver them (the Live API holds the Telegram details and refuses any chat that isn't private)
+        run: |
+          grep -q '"state": "new"' state/alerts/paper.json || exit 0
+          curl -s -m 170 --retry 2 -o answer.json "https://omega-live-api.onrender.com/alerts/paper?sha=$(git -C state rev-parse HEAD)" || true
+          (cd code && python -m edges.alerts.paper_trades ../state --answer ../answer.json)
+          cd state; git add -A; git diff --cached --quiet || git commit -q -m "paper messages $(date -u '+%Y-%m-%d %H:%M')"
+          saved=
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:bot-state && { saved=1; break; }
+            git pull -q --rebase origin bot-state || { git rebase --abort || true; break; }
+            sleep $((RANDOM % 5 + 1))
+          done
+          [ -n "$saved" ] || { echo "::error::What was delivered was NOT saved to bot-state"; exit 1; }
