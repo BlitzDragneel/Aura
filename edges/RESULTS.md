@@ -1119,3 +1119,13 @@ Lower weekly closes above the 40-week average, bought at the weekly close; two m
 | E 3 lower, 4 weeks | 88 | +52 | +1.0 (1.3) | +0.5 | +0.4 | +1.5 | 0.8 | +0.9 (2.1) |
 Luck 2.2%. B needs t 3 (has 2.5) and does not carry over to the other indices; more red weeks make it worse, not better, which a real dip effect should not do.
 Nearly half the entries fall inside a D3 trade, so it is partly the live rule again. Worst single trade -25% (October 1987). No paper record; do not re-test.
+
+## E210 The live NAS100 dip rule, unchanged, on Bitcoin (24 Dec 2026): FAIL, a near miss; paper record E211 running
+Third lower daily close in a row above the 200-day average, out above the 5-day average or after 10 days. Net a trade (weekly t), Bitcoin from 2014:
+| | n | won | net | 2015-18 | 2019-22 | 2023-26 | above drift |
+|---|---|---|---|---|---|---|---|
+| Bitcoin | 119 | 66% | +1.29% (3.2) | +1.54% (1.6) | +2.23% (2.4) | +0.61% (1.8, needs 2) | +0.63% (1.5, needs 2) |
+| 11 other coins | 549 | 62% | +1.24% (1.4, needs 2) | | | +0.28% (0.5) | +0.64% (0.7) |
+Luck 0.6%. Three of the bars missed: recent years, drift, other coins. About half the gain is simply being in Bitcoin during an uptrend. No stop; worst trade -13.7%, -58% on another coin.
+Not to be tuned or re-tested on past data. E211 keeps a paper record (siglab/BTCDIP.md), never sent; the rule is OFF now (47,013 against a 200-day average of 68,581).
+First live check of E195 and E198 after the 24 Dec half day: both ran 16 minutes after the close and logged correctly.
