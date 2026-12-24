@@ -1,11 +1,49 @@
+{"t": "2026-12-24T09:01:44Z", "event": "closed", "mode": "paper", "strategy": "panic_h1", "sym": "BTWUSDT", "price": 0.9942, "reason": "time", "pnl_usdt": 0.269548}
+{"t": "2026-12-24T09:01:44Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "CAPUSDT", "kind": "limit", "qty": 57.313357, "price": 0.0872397, "ref": 0.09122, "stop": 0.04361985, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-24T12:00:00+00:00", "why": "r24 -6.3% <= own q10 -5.4%; sigma 2.23%"}
+{"t": "2026-12-24T09:01:44Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "DGAIUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-24T09:01:44Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "BASEDUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-24T09:01:44Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "DNAUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-24T09:01:44Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "YBUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
- "bar": "2026-12-24T07:00:00+00:00",
+ "bar": "2026-12-24T08:00:00+00:00",
  "evaluated": {
-  "panic5m_watch": 1,
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
+  "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
  },
- "placed": [],
- "open": 5,
- "resting": 1
+ "placed": [
+  {
+   "id": "f842ab5e64524846",
+   "strategy": "panic_h1",
+   "sym": "CAPUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 57.313357,
+   "price": 0.0872397,
+   "placed_at": "2026-12-24T09:00:00+00:00",
+   "expires_at": "2026-12-24T12:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.04361985,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-24T08:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -6.3% <= own q10 -5.4%; sigma 2.23%",
+   "valid_for_bars": 3,
+   "ref_price": 0.09122,
+   "tf": "1h",
+   "src_tf": "1h"
+  }
+ ],
+ "open": 4,
+ "resting": 2
 }
