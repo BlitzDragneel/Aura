@@ -29,6 +29,8 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
       London range with the daily trend). All FAIL; costs are not the reason. One lead only, no tuning: the London range on the broker clock, to be read on days after 24 Dec 2026.
 - [x] Done 24 Dec, don't repeat (RESULTS.md, "Chart Rules"): double top with neckline retest, trend change retest, wick to support, pullback in a downtrend, strong close retest, spike base, climax base,
       bull flag retest, and the "beginner" side of each, on gold (4 time frames) and 8 other markets. All setups FAIL. Riding a 3-ATR candle on 4 hours is closed for past prices; forward days only.
+- [x] Done 24 Dec, don't repeat (RESULTS.md, "Taught chart ideas"): swing points, equal highs and lows, sweeps, change of character, order blocks, fair value gaps (first return, midpoint, rejection, inverse,
+      breakaway), day-hour-5-minute, yesterday's box, hanging man, the 10:00 and 10:15 opens, each with and without its conditions. Nothing usable alone. Confirmation entries don't improve our own rules.
 - [ ] **Crash bounce with the dead coins in it**: the 24 Dec pass is thin and used only coins that still trade. Same frozen rule on a list as it stood at the time (LUNA, FTT and the rest). One run, no tuning.
 - Every rule that buys at a close: score it at the next open as well, before calling it a pass.
 

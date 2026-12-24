@@ -1197,3 +1197,21 @@ Each trade sized so that a loss of three normal days costs R% of the account. Ab
 By rule at 1%: Bitcoin breakout +6.3% a year, turn of month +1.9%, Bitcoin dip +1.5%, NAS100 dip +0.6%. The two index rules alone: +2.5%, worst drop -7%.
 So more than half of it is the Bitcoin breakout. The whole account did best in 2016, 2017, 2020 and 2023 (+18 to +33% at 1%). What does hold up is the principle: several small, unrelated trades give a steadier account
 than one trade with bigger size. Nothing changes live. The paper records E195, E198, E201 and E211 decide.
+
+## Taught chart ideas as building blocks (24 Dec 2026; two plans locked first, 76 readings, 900 idea and condition pairs): two carry information, none pays
+Right = share of times price goes 1.5 ATR the idea's way before 1.5 ATR the other way, each idea with its mirror and against its exact opposite (coin = 50). Gold minutes 2006 to Nov 2026 without 2011, EURUSD GBPUSD USDJPY AUDUSD 1h,
+BTC ETH SOL 15m and 1h, US500 15m. Break-even after costs on gold: about 53 on 1h, 57 on 15m, 65 on 5m. One plain reading of each idea.
+| Idea | Gold 1h (t) | Gold 15m (t) | Others (t) |
+|---|---|---|---|
+| Fair value gap, first return | 53.2 (3.5) | 51.1 (2.3) | 51.3 (4.0) |
+| ... with the 100-candle trend, 2006-16 / 2017-26 | 53.8 (2.7) / 54.8 (3.0), net +0.01 R | | 51.5 (4.0) |
+| Displacement candle (1.5 ATR body), followed at once | 52.0 (3.1) | 49.9 (-0.3) | 52.7 (9.1) |
+| Range break, at once / after waiting for the gap | 52.5 (2.4) / 51.6 (1.2) | 50.2 / 50.4 | 53.2 (8.2) / 50.6 (1.2) |
+| Close beyond the previous day's high | 51.8 (2.5) | 50.1 (0.2) | 51.2 (3.1) |
+| Sweeps, equal lows, change of character, order blocks (with rejection, after a sweep, with a gap), hanging man, box, day-hour-5-minute, gap midpoints | 46 to 51 | 47 to 52 | 47 to 52 |
+Conditions (trend, four sessions, busy or quiet) that held in both halves: gap return with the trend on 1h; a break of the last swing high while under the 100-candle average turns back (15m 46.6, others 45.7, t -7.4); change of
+character in the New York afternoon turns back (gold 15m 45.6 only); selling an inverse gap's retest in a busy 1h market loses (43.9, others 49.1).
+Three kinds of gap by candle three's close (gold 15m, back at the gap within 20 candles): inside the wick 89%, beyond it ("breakaway") 78%, red inside the body 94%. At the same distance from the gap the difference is 1 point. No direction in any.
+10:00 New York open sequence on 1-minute gold: won 57.0%, needs 57.6%; every other hour 57.1% against 57.1%.
+As timing for trend riding, explosion day, first dip and crash buy: seven ways to wait, all earn less per signal than entering at once, in 2018-22 and in 2023-26.
+Follow-up locked first, both leading ideas with the trend on 76 coins: FAIL. Strong 4h candle with the trend: 26 large coins +0.05 R (t 2.6), 50 small +0.03 R (t 1.3); BTC, ETH, SOL +0.13 R (t 4.6) but +0.02 in 2025 and +0.07 in 2026. Closed for past prices.
