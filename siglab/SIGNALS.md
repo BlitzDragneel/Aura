@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 14:01 UTC
+Updated 2026-12-24 14:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -57,7 +57,7 @@ Updated 2026-12-24 14:01 UTC
 | LTCUSD S2 | 39 | -0.249 | -2.04 | 0.564 | PAPER |
 | LTCUSD S3 | 35 | -0.04 | -0.29 | 0.657 | PAPER |
 | LTCUSD S4 | 40 | 0.073 | 0.56 | 0.7 | PROMISING |
-| LTCUSD S5 | 25 | -0.291 | -2.0 | 0.56 | PAPER |
+| LTCUSD S5 | 26 | -0.276 | -1.96 | 0.577 | PAPER |
 | LTCUSD S6 | 29 | -0.088 | -0.56 | 0.621 | PAPER |
 | LTCUSD S7 | 15 | 0.526 | 3.28 | 0.933 | PROMISING |
 | NAS100 S1 | 14 | 0.169 | 0.78 | 0.786 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-24 14:01 UTC
 
 ## Latest signals
 
-- 24 Dec 14:00 LTCUSD sell S5 @ 41.75 SL 42.088 → open
+- 24 Dec 14:00 LTCUSD sell S5 @ 41.75 SL 42.088 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 148 closed, avg -0.01R, 70% won.
 - 24 Dec 13:45 LTCUSD buy S3 @ 41.77 SL 41.44 → open
 - 24 Dec 12:15 DOGEUSD sell S4 @ 0.05022 SL 0.050607 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 249 closed, avg -0.11R, 65% won.
 - 24 Dec 11:30 XRPUSD buy S1 @ 0.7883 SL 0.782814 → open
