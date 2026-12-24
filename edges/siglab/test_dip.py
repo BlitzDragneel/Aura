@@ -34,7 +34,7 @@ def test_timing_half_day_and_trend_filter(tmp_path):
 
 def test_safety_stop(tmp_path):
     x = world([24900, 24800, 24700, 20000]); n = len(x); box = []
-    go(tmp_path, x, n - 1, box); J = go(tmp_path, x, n, box); assert "safety stop" in box[1] and J["NAS100"]["closed"][0]["net_pct"] < -1
+    go(tmp_path, x, n - 1, box); J = go(tmp_path, x, n, box); assert "safety stop" in box[1] and "SELL NOW" not in box[1] and " closed: " in box[1] and J["NAS100"]["closed"][0]["net_pct"] < -1
 
 
 def test_matches_research_signals():

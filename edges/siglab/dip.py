@@ -40,7 +40,8 @@ def step(m, s, x, day, now, live):
             s["closed"].append(dict(p, exit=round(px, 1), exit_day=day, net_pct=round(net * 100, 2), why=why)); s["open"] = None
             C = [t["net_pct"] for t in s["closed"] if t["sent"]]
             if p["sent"]:
-                out.append(f"{'✅' if net > 0 else '❌'} {m} dip trade closed: SELL NOW, {why}. If you miss it, the next US open has been just as good.\n{(px - p['entry']):+,.0f} points ({net * 100:+.2f}% after costs), held {n} days.\nLive record: {sum(v > 0 for v in C)}/{len(C)} won, {sum(C):+.1f}% in total.")
+                act = f"{why}. Your stop should have closed it; check that it did." if len(hit) else f"SELL NOW, {why}. If you miss it, the next US open has been just as good."
+                out.append(f"{'✅' if net > 0 else '❌'} {m} dip trade closed: {act}\n{(px - p['entry']):+,.0f} points ({net * 100:+.2f}% after costs), held {n} days.\nLive record: {sum(v > 0 for v in C)}/{len(C)} won, {sum(C):+.1f}% in total.")
     elif len(x) >= 210 and c > x.s200.iloc[-1] and bool(x.d3.iloc[-1]):
         pts = round(3 * a); total = sum(t["net_pct"] for t in s["closed"] if t["sent"]) / 100; go = live and total > PAUSE
         s["open"] = dict(day=day, entry=round(c, 1), stop_pts=pts, sent=go, at=str(now)[:16])
