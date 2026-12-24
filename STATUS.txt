@@ -1,4 +1,4 @@
-Updated 2026-12-24 17:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-24 18:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,34 +28,8 @@ Updated 2026-12-24 17:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-24T16:00:00+00:00",
+ "last_bar": "2026-12-24T17:00:00+00:00",
  "resting_orders": [
-  {
-   "id": "51b2db6f3ab24873",
-   "strategy": "panic_h1",
-   "sym": "CAPUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 57.351571,
-   "price": 0.08718157,
-   "placed_at": "2026-12-24T15:00:00+00:00",
-   "expires_at": "2026-12-24T18:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 0.04359079,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-24T14:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r24 -6.8% <= own q10 -5.4%; sigma 1.67%",
-   "valid_for_bars": 3,
-   "ref_price": 0.09014,
-   "tf": "1h",
-   "src_tf": "1h"
-  },
   {
    "id": "4c689207936f4ce4",
    "strategy": "panic_h1",
@@ -123,6 +97,43 @@ Updated 2026-12-24 17:46 UTC - paper only, no keys, no real orders
     "enters": "if it falls to 0.06360 before Dec 24, 4:00 PM",
     "why": "fell 9.4% in 24 hours, among its own worst tenth of days (5.4% or more). Such falls often overshoot",
     "out": "at 0.03180 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "34 won, 58 lost, -3.98% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "7e2e5e148278400e",
+   "strategy": "panic_h1",
+   "sym": "DNAUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 39.13819,
+   "price": 0.12775246,
+   "placed_at": "2026-12-24T18:00:00+00:00",
+   "expires_at": "2026-12-24T21:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.06387623,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-24T17:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -9.6% <= own q10 -6.1%; sigma 1.29%",
+   "valid_for_bars": 3,
+   "ref_price": 0.1311,
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-24T18:01:33.110633+00:00",
+    "enters": "if it falls to 0.1278 before Dec 24, 5:00 PM",
+    "why": "fell 9.6% in 24 hours, among its own worst tenth of days (6.1% or more). Such falls often overshoot",
+    "out": "at 0.06388 (-50%), an emergency stop",
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "34 won, 58 lost, -3.98% average",
@@ -278,41 +289,6 @@ Updated 2026-12-24 17:46 UTC - paper only, no keys, no real orders
  "today_pnl_paper": 2.198858,
  "recent_log": [
   {
-   "t": "2026-12-24T16:01:43Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "upscout_watch",
-   "sym": "HBARUSDT",
-   "kind": "market",
-   "qty": 103.476822,
-   "price": null,
-   "ref": 0.04832,
-   "stop": 0.02416,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-24T17:00:00+00:00",
-   "why": "p_up_move 0.311 >= top-2% threshold 0.284"
-  },
-  {
-   "t": "2026-12-24T16:01:43Z",
-   "event": "filled",
-   "mode": "paper",
-   "strategy": "upscout_watch",
-   "sym": "HBARUSDT",
-   "qty": 103.476822,
-   "price": 0.04832,
-   "exit_due": "2026-12-25T16:00:00+00:00",
-   "stop": 0.02416
-  },
-  {
-   "t": "2026-12-24T17:01:33Z",
-   "event": "expired",
-   "order": "68f7156b762c4a9e",
-   "sym": "DNAUSDT",
-   "strategy": "panic_h1",
-   "price": 0.12610782
-  },
-  {
    "t": "2026-12-24T17:01:33Z",
    "event": "closed",
    "mode": "paper",
@@ -387,6 +363,37 @@ Updated 2026-12-24 17:46 UTC - paper only, no keys, no real orders
    "rule": "upscout_watch",
    "sym": "HBARUSDT",
    "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-24T18:01:32Z",
+   "event": "expired",
+   "order": "51b2db6f3ab24873",
+   "sym": "CAPUSDT",
+   "strategy": "panic_h1",
+   "price": 0.08718157
+  },
+  {
+   "t": "2026-12-24T18:01:33Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "BSBUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-24T18:01:33Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "DNAUSDT",
+   "kind": "limit",
+   "qty": 39.13819,
+   "price": 0.12775246,
+   "ref": 0.1311,
+   "stop": 0.06387623,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-24T21:00:00+00:00",
+   "why": "r24 -9.6% <= own q10 -6.1%; sigma 1.29%"
   }
  ]
 }
