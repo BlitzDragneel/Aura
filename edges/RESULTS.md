@@ -1085,3 +1085,14 @@ NAS100 moves of at least one 60-day standard deviation, Bitcoin entered at 00:00
 | short after weak, 1 day | 425 | -27 (-1.4) | -13 | -47 | -21 | +4 (0.2) |
 | short after weak, 3 days | 349 | -71 (-1.9) | -1 | -135 | -76 | -7 (-0.2) |
 By midnight UTC Bitcoin already holds whatever NAS100 told it. Its rise after weak NAS100 days is just its usual drift, not a dip to buy. ETH, LTC and XRP: also nothing.
+
+## Bold rules on fresh coins, planned entries, four pretend accounts (24 Dec 2026; PLAN_TIMING, seven amendments, 15 versions)
+Net of 0.18% a round trip and 0.03% a day unless said. 50 coins never used by these rules, first day to Dec 2026 (public minute copies of Binance spot).
+- **Trend riding with adding (20-day high in, 10-day low out, up to 4 units): PASS on the 50 fresh coins.** 4,457 units, +12.5%, t 2.8 by month of a daily curve, 2.5 after the coins' own average move, 2.7 a day late, 2.7 at 3x costs,
+  39 of 50 coins ahead. 2018-22 +21.3%, 2023-26 +7.2%, but 2025 -0.6% and 2026 -0.3%. The first 29 coins had missed (t 1.8). With BTC and ETH sold against it on those 29: t 1.96, FAIL.
+- **Only when over half the coins are above their 100-day average: dropped.** t falls (2.82 to 2.65 on the fresh coins) because it skips winners too.
+- **Planned entries (pullback to the break, buyers return, 14:00 UTC next day) on three rules: 0 of 9.** Trend, gain per signal 2018-22: at once 15.8%, 11.6%, 13.0%, 15.4%. In 3 of 10 signals the pullback never came, and those made 18% against 6%.
+- **Comeback** (down 70%, then a 60-day high): FAIL, no better than random days. **Broken parabola** (short after +60% in 7 days): FAIL, -10.3% and -5.2%. **First dip**, its mirror, on the fresh coins: +2.9%, 233 trades, t 1.8: near miss.
+  **Explosion day** on the fresh coins: +4.4%, 354 trades, t 1.9: near miss.
+- **On paper from 25 Dec 00:00 UTC, each a pretend 50 of its own:** `edges/bots/fifty.py` (trend riding, explosion day, first dip) and `edges/bots/crash_watch.py` (market crash, looks every minute while coins fall). Compared only from 30 finished trades
+  (12 crash days). Every paper trade of the bot now carries a plan written before its entry (`edges/alerts/plans.py`). Named versions so far: about 16,175.
