@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 09:16 UTC
+Updated 2026-12-24 09:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Updated 2026-12-24 09:16 UTC
 | ADAUSD S6 | 29 | -0.292 | -2.11 | 0.552 | PAPER |
 | ADAUSD S7 | 16 | 0.135 | 0.68 | 0.75 | PROMISING |
 | AVAXUSD S1 | 39 | 0.071 | 0.49 | 0.667 | PROMISING |
-| AVAXUSD S2 | 38 | 0.049 | 0.37 | 0.711 | PROMISING |
+| AVAXUSD S2 | 39 | 0.05 | 0.38 | 0.718 | PROMISING |
 | AVAXUSD S3 | 38 | 0.152 | 1.19 | 0.763 | PROMISING |
 | AVAXUSD S4 | 39 | 0.066 | 0.51 | 0.692 | PROMISING |
 | AVAXUSD S5 | 25 | -0.171 | -1.19 | 0.64 | PAPER |
@@ -43,7 +43,7 @@ Updated 2026-12-24 09:16 UTC
 | ETHUSD S2 | 39 | 0.044 | 0.38 | 0.744 | PROMISING |
 | ETHUSD S3 | 37 | 0.046 | 0.3 | 0.649 | PROMISING |
 | ETHUSD S4 | 40 | -0.088 | -0.75 | 0.675 | PAPER |
-| ETHUSD S5 | 23 | 0.092 | 0.51 | 0.696 | PROMISING |
+| ETHUSD S5 | 24 | 0.134 | 0.76 | 0.708 | PROMISING |
 | ETHUSD S6 | 29 | 0.025 | 0.15 | 0.655 | PROMISING |
 | ETHUSD S7 | 21 | 0.467 | 3.33 | 0.905 | PROMISING |
 | LINKUSD S1 | 38 | -0.245 | -1.8 | 0.526 | PAPER |
@@ -115,7 +115,7 @@ Updated 2026-12-24 09:16 UTC
 - 24 Dec 09:00 ADAUSD sell S3 @ 0.1308 SL 0.131921 → open
 - 24 Dec 08:15 SUIUSD sell S3 @ 0.5785 SL 0.583393 → open
 - 24 Dec 08:00 AVAXUSD sell S3 @ 5.921 SL 5.9689 → open
-- 24 Dec 08:00 AVAXUSD buy S2 @ 5.921 SL 5.8731 → open
+- 24 Dec 08:00 AVAXUSD buy S2 @ 5.921 SL 5.8731 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 302 closed, avg +0.09R, 74% won.
 - 24 Dec 07:30 SUIUSD buy S5 @ 0.5733 SL 0.568179 → closed TP3 +0.97R. TP3 after 62 min (best 1.8R, worst -0.0R). Lesson so far: session drive with the trend: 178 closed, avg +0.04R, 67% won.
 - 24 Dec 07:30 LINKUSD buy S5 @ 7.801 SL 7.7419 → open
 - 24 Dec 07:30 AVAXUSD buy S5 @ 5.88 SL 5.8324 → closed TP3 +0.90R. TP3 after 51 min (best 1.6R, worst -0.1R). Lesson so far: session drive with the trend: 177 closed, avg +0.03R, 67% won.
@@ -124,7 +124,7 @@ Updated 2026-12-24 09:16 UTC
 - 24 Dec 07:30 XRPUSD buy S5 @ 0.7872 SL 0.781464 → open
 - 24 Dec 07:30 BNBUSD buy S5 @ 458.71 SL 456.07 → closed TP3 +1.19R. TP3 after 61 min (best 2.1R, worst -0.1R). Lesson so far: session drive with the trend: 178 closed, avg +0.04R, 67% won.
 - 24 Dec 07:30 SOLUSD buy S5 @ 59.77 SL 59.254 → open
-- 24 Dec 07:30 ETHUSD buy S5 @ 1550.7 SL 1538.28 → open
+- 24 Dec 07:30 ETHUSD buy S5 @ 1550.7 SL 1538.28 → closed TP3 +1.11R. TP3 after 115 min (best 2.0R, worst -0.3R). Lesson so far: session drive with the trend: 181 closed, avg +0.05R, 68% won.
 - 24 Dec 07:30 BTCUSD buy S5 @ 47823.3 SL 47499.65 → open
 - 24 Dec 07:00 SUIUSD sell S6 @ 0.5719 SL 0.577021 → closed SL -1.07R. Stopped out after 65 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.9R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 119 closed, avg -0.14R, 55% won.
 - 24 Dec 07:00 LTCUSD sell S6 @ 42.4 SL 42.801 → open
