@@ -121440,7 +121440,7 @@
     47964.54
    ],
    "R": 319.279,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -121449,7 +121449,15 @@
    "day": "2026-12-24",
    "grade_at_issue": "PROMISING",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 47425.6,
+   "outcome": "TP3",
+   "R_ladder": 1.12,
+   "R_tp1": 0.661,
+   "pips": 357.7,
+   "closed_ms": 1798093260000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 51 min (best 1.7R, worst -0.3R). Lesson so far: breakout with the trend: 297 closed, avg +0.08R, 73% won."
   },
   {
    "id": "ETHUSD-S2-1798090200000",
@@ -121714,6 +121722,68 @@
    ],
    "day": "2026-12-24",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "SOLUSD-S3-1798093800000",
+   "symbol": "SOLUSD",
+   "setup": "S3",
+   "side": "sell",
+   "why": "stretched far above its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1798093800000,
+   "ref_price": 59.75,
+   "stop": 60.259,
+   "targets": [
+    59.39,
+    59.15,
+    58.87
+   ],
+   "R": 0.5093,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "LTCUSD-S2-1798093800000",
+   "symbol": "LTCUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798093800000,
+   "ref_price": 42.55,
+   "stop": 42.141,
+   "targets": [
+    42.784,
+    42.97,
+    43.268
+   ],
+   "R": 0.4086,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -121897,11 +121967,11 @@
     "grade": "PAPER"
    },
    "BTCUSD S2": {
-    "n": 38,
-    "avg_R": 0.035,
-    "t": 0.32,
-    "win": 0.763,
-    "total_R": 1.32,
+    "n": 39,
+    "avg_R": 0.063,
+    "t": 0.58,
+    "win": 0.769,
+    "total_R": 2.44,
     "grade": "PROMISING"
    },
    "BTCUSD S3": {
@@ -122570,11 +122640,11 @@
     "total_R": 9.82
    },
    "S2": {
-    "n": 524,
-    "avg_R": -0.03,
-    "t": -0.89,
+    "n": 525,
+    "avg_R": -0.027,
+    "t": -0.82,
     "win": 0.676,
-    "total_R": -15.48
+    "total_R": -14.36
    },
    "S3": {
     "n": 492,
@@ -122613,13 +122683,13 @@
    }
   },
   "all": {
-   "n": 3065,
+   "n": 3066,
    "avg_R": -0.02,
-   "t": -1.37,
+   "t": -1.35,
    "win": 0.663,
-   "total_R": -61.09
+   "total_R": -59.97
   },
-  "open": 20
+  "open": 21
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -122700,11 +122770,11 @@
    "total_R": 9.82
   },
   "S2 | Asia": {
-   "n": 374,
-   "avg_R": -0.008,
-   "t": -0.19,
-   "win": 0.698,
-   "total_R": -2.82
+   "n": 375,
+   "avg_R": -0.005,
+   "t": -0.12,
+   "win": 0.699,
+   "total_R": -1.7
   },
   "S2 | London": {
    "n": 93,
@@ -122749,11 +122819,11 @@
    "total_R": 5.22
   },
   "S2 | normal": {
-   "n": 266,
-   "avg_R": -0.012,
-   "t": -0.26,
-   "win": 0.699,
-   "total_R": -3.24
+   "n": 267,
+   "avg_R": -0.008,
+   "t": -0.17,
+   "win": 0.7,
+   "total_R": -2.12
   },
   "S2 | vol high": {
    "n": 89,
@@ -122763,11 +122833,11 @@
    "total_R": -10.95
   },
   "S2 | vol low": {
-   "n": 110,
-   "avg_R": -0.019,
-   "t": -0.27,
-   "win": 0.682,
-   "total_R": -2.09
+   "n": 111,
+   "avg_R": -0.009,
+   "t": -0.12,
+   "win": 0.685,
+   "total_R": -0.97
   },
   "S2 | vol normal": {
    "n": 325,
@@ -122777,11 +122847,11 @@
    "total_R": -2.44
   },
   "S2 | with trend": {
-   "n": 297,
-   "avg_R": 0.08,
-   "t": 1.8,
-   "win": 0.731,
-   "total_R": 23.68
+   "n": 298,
+   "avg_R": 0.083,
+   "t": 1.88,
+   "win": 0.732,
+   "total_R": 24.8
   },
   "S3 | Asia": {
    "n": 235,
