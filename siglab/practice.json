@@ -1,37 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 938.75,
+ "balance": 945.83,
  "open": [
-  {
-   "signal": {
-    "id": "BTCUSD-S1-1798070400000",
-    "symbol": "BTCUSD",
-    "setup": "S1",
-    "side": "buy",
-    "why": "uptrend, price closed back above its short average after a dip",
-    "state": {
-     "trend": "up",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "late",
-     "with_trend": true
-    },
-    "logged_ms": 1798070400000,
-    "ref_price": 47044.4,
-    "stop": 46651.77,
-    "targets": [
-     47278.8,
-     47428.78,
-     47639.62
-    ],
-    "R": 392.629,
-    "basis": null
-   },
-   "placed_ms": 1798070467959,
-   "lots": 0.02,
-   "cell": "S1 with",
-   "fill": 47085.0
-  },
   {
    "signal": {
     "id": "US30-S4-1798074000000",
@@ -538,6 +508,25 @@
    "R": -0.035,
    "why_in": "closed above the last 4 hours' high on a wide bar",
    "why_out": "Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 297 closed, avg +0.08R, 73% won."
+  },
+  {
+   "id": "BTCUSD-S1-1798070400000",
+   "symbol": "BTCUSD",
+   "side": "buy",
+   "setup": "S1",
+   "cell": "S1 with",
+   "lots": 0.02,
+   "placed_ms": 1798070467959,
+   "fill": 47085.0,
+   "stop": 46651.77,
+   "outcome": "TP3",
+   "closed_ms": 1798091460000,
+   "pips": 354.1,
+   "usd": 7.08,
+   "balance": 945.83,
+   "R": 0.902,
+   "why_in": "uptrend, price closed back above its short average after a dip",
+   "why_out": "TP3 after 349 min (best 2.0R, worst -0.5R). Lesson so far: trend pullback with the trend: 525 closed, avg +0.02R, 66% won."
   }
  ],
  "skipped": [
