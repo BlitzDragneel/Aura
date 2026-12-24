@@ -1953,5 +1953,67 @@
    },
    "after": {}
   }
+ },
+ {
+  "id": "20261224T2015Z-LTC",
+  "utc": "2026-12-24T20:15:00+00:00",
+  "market": "LTC",
+  "markets": [
+   "LTC"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.3,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-24T20:16:04.666249+00:00",
+   "minutes_after_alarm": 1.1,
+   "saw": {
+    "LTC": {
+     "m5": -0.36,
+     "m15": -0.38,
+     "h1": -0.76,
+     "h4": -1.18,
+     "h24": -1.39,
+     "volume_times_usual": 1.9
+    },
+    "BTC": {
+     "m5": -0.15,
+     "m15": -0.2,
+     "h1": -0.33,
+     "h4": -2.99,
+     "h24": 2.44,
+     "volume_times_usual": 1.7
+    },
+    "ETH": {
+     "m5": -0.08,
+     "m15": -0.18,
+     "h1": -0.46,
+     "h4": -3.38,
+     "h24": 0.9,
+     "volume_times_usual": 2.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.276,
+     "DOT": 0.213,
+     "XRP": 0.202,
+     "HBAR": 0.19,
+     "ADA": 0.185
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "LTC": 41.79,
+    "BTC": 48233.9,
+    "ETH": 1530.06
+   },
+   "after": {}
+  }
  }
 ]
