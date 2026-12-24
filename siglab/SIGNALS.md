@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 03:15 UTC
+Updated 2026-12-24 03:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-24 03:15 UTC
 
 ## Latest signals
 
+- 24 Dec 03:30 LINKUSD buy S4 @ 7.751 SL 7.6776 → open
 - 24 Dec 03:00 XAGUSD buy S2 @ 42.4 SL 42.059 → open
 - 24 Dec 02:15 LINKUSD sell S3 @ 7.799 SL 7.8749 → open
 - 24 Dec 02:15 SOLUSD buy S1 @ 59.24 SL 58.616 → open
@@ -171,4 +172,3 @@ Updated 2026-12-24 03:15 UTC
 - 23 Dec 07:15 SOLUSD buy S1 @ 58.65 SL 57.63 → closed TP2+BE +0.24R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 517 closed, avg +0.02R, 66% won.
 - 23 Dec 07:00 US30 buy S6 @ 49789.64 SL 49690.06 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 264 closed, avg -0.06R, 66% won.
 - 23 Dec 07:00 NAS100 buy S6 @ 27400.34 SL 27294.76 → void
-- 23 Dec 07:00 SUIUSD sell S6 @ 0.5608 SL 0.570557 → closed TP2+BE +0.40R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 270 closed, avg -0.07R, 66% won.
