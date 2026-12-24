@@ -4732,3 +4732,9 @@ Market now: trend up, volatility normal, New York session
 ⚡ Bitcoin: BIG MOVE under way right now (moved +1303.20 in the last hour, twice its normal hourly range), price ~49863.4
 Market now: trend up, volatility high, New York session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-24 15:31:06 UTC
+⚡ Nasdaq 100: BIG MOVE under way right now (moved +219.75 in the last hour, twice its normal hourly range), price ~28087.29
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
