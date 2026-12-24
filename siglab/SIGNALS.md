@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 10:01 UTC
+Updated 2026-12-24 10:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Updated 2026-12-24 10:01 UTC
 | ADAUSD S7 | 16 | 0.135 | 0.68 | 0.75 | PROMISING |
 | AVAXUSD S1 | 39 | 0.071 | 0.49 | 0.667 | PROMISING |
 | AVAXUSD S2 | 39 | 0.05 | 0.38 | 0.718 | PROMISING |
-| AVAXUSD S3 | 38 | 0.152 | 1.19 | 0.763 | PROMISING |
+| AVAXUSD S3 | 39 | 0.12 | 0.94 | 0.744 | PROMISING |
 | AVAXUSD S4 | 39 | 0.066 | 0.51 | 0.692 | PROMISING |
 | AVAXUSD S5 | 25 | -0.171 | -1.19 | 0.64 | PAPER |
 | AVAXUSD S6 | 29 | -0.032 | -0.19 | 0.621 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-24 10:01 UTC
 
 - 24 Dec 09:00 ADAUSD sell S3 @ 0.1308 SL 0.131921 → open
 - 24 Dec 08:15 SUIUSD sell S3 @ 0.5785 SL 0.583393 → open
-- 24 Dec 08:00 AVAXUSD sell S3 @ 5.921 SL 5.9689 → open
+- 24 Dec 08:00 AVAXUSD sell S3 @ 5.921 SL 5.9689 → closed SL -1.07R. Stopped out after 126 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade against the trend: 291 closed, avg -0.04R, 67% won.
 - 24 Dec 08:00 AVAXUSD buy S2 @ 5.921 SL 5.8731 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 302 closed, avg +0.09R, 74% won.
 - 24 Dec 07:30 SUIUSD buy S5 @ 0.5733 SL 0.568179 → closed TP3 +0.97R. TP3 after 62 min (best 1.8R, worst -0.0R). Lesson so far: session drive with the trend: 178 closed, avg +0.04R, 67% won.
 - 24 Dec 07:30 LINKUSD buy S5 @ 7.801 SL 7.7419 → closed TP3 +1.00R. TP3 after 143 min (best 1.8R, worst -0.1R). Lesson so far: session drive with the trend: 183 closed, avg +0.06R, 68% won.
