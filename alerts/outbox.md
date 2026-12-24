@@ -4711,3 +4711,10 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Bitcoin: SESSION DRIVE right now (London open drive), price ~47823.3
 Market now: trend up, volatility normal, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-24 11:01:04 UTC
+🌅 OMEGA morning read
+Bitcoin 48,200.20 | 1h trend up | vol quiet | typical day range 4.35% | big 4h move chance 26% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,651.80 | 1h trend up | vol normal | typical day range 2.07% | big 4h move chance 40% | day WAIT · swing WAIT · hold WAIT
+Silver 42.57 | 1h trend up | vol normal | typical day range 3.89% | big 4h move chance 32% | day WAIT · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
