@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 945.83,
+ "balance": 930.38,
  "open": [
   {
    "signal": {
@@ -61,36 +61,6 @@
    "lots": 0.01,
    "cell": "S6 against",
    "fill": 3660.3
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S6-1798095600000",
-    "symbol": "XAGUSD",
-    "setup": "S6",
-    "side": "sell",
-    "why": "with the 3-day drift",
-    "state": {
-     "trend": "up",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "Asia",
-     "with_trend": false
-    },
-    "logged_ms": 1798095600000,
-    "ref_price": 42.54,
-    "stop": 42.809,
-    "targets": [
-     42.38,
-     42.174,
-     41.964
-    ],
-    "R": 0.2693,
-    "basis": null
-   },
-   "placed_ms": 1798095676938,
-   "lots": 0.01,
-   "cell": "S6 against",
-   "fill": 42.53
   }
  ],
  "closed": [
@@ -587,6 +557,25 @@
    "R": 0.902,
    "why_in": "uptrend, price closed back above its short average after a dip",
    "why_out": "TP3 after 349 min (best 2.0R, worst -0.5R). Lesson so far: trend pullback with the trend: 525 closed, avg +0.02R, 66% won."
+  },
+  {
+   "id": "XAGUSD-S6-1798095600000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S6",
+   "cell": "S6 against",
+   "lots": 0.01,
+   "placed_ms": 1798095676938,
+   "fill": 42.53,
+   "stop": 42.809,
+   "outcome": "SL",
+   "closed_ms": 1798103460000,
+   "pips": -30.9,
+   "usd": -15.45,
+   "balance": 930.38,
+   "R": -1.147,
+   "why_in": "with the 3-day drift",
+   "why_out": "Stopped out after 129 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 122 closed, avg -0.16R, 53% won."
   }
  ],
  "skipped": [

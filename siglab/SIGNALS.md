@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 09:01 UTC
+Updated 2026-12-24 09:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -93,7 +93,7 @@ Updated 2026-12-24 09:01 UTC
 | XAGUSD S3 | 38 | 0.056 | 0.54 | 0.684 | PROMISING |
 | XAGUSD S4 | 40 | -0.285 | -2.94 | 0.475 | PAPER |
 | XAGUSD S5 | 24 | -0.027 | -0.2 | 0.667 | PAPER |
-| XAGUSD S6 | 28 | -0.339 | -2.89 | 0.607 | PAPER |
+| XAGUSD S6 | 29 | -0.366 | -3.15 | 0.586 | PAPER |
 | XAGUSD S7 | 22 | -0.366 | -2.26 | 0.455 | PAPER |
 | XAUUSD S1 | 39 | 0.125 | 1.12 | 0.744 | PROMISING |
 | XAUUSD S2 | 39 | -0.177 | -1.62 | 0.615 | PAPER |
@@ -139,7 +139,7 @@ Updated 2026-12-24 09:01 UTC
 - 24 Dec 07:00 ETHUSD buy S6 @ 1540.27 SL 1527.85 → closed TP3 +1.11R. TP3 after 66 min (best 2.2R, worst -0.0R). Lesson so far: daily bias with the trend: 272 closed, avg -0.06R, 66% won.
 - 24 Dec 07:00 BTCUSD buy S6 @ 47602.8 SL 47279.15 → closed TP3 +1.14R. TP3 after 91 min (best 1.8R, worst -0.0R). Lesson so far: daily bias with the trend: 274 closed, avg -0.05R, 66% won.
 - 24 Dec 07:00 BTCUSD buy S4 @ 47602.8 SL 47279.15 → closed TP3 +1.14R. TP3 after 91 min (best 1.8R, worst -0.0R). Lesson so far: fib pullback with the trend: 291 closed, avg -0.05R, 63% won.
-- 24 Dec 07:00 XAGUSD sell S6 @ 42.54 SL 42.809 → open
+- 24 Dec 07:00 XAGUSD sell S6 @ 42.54 SL 42.809 → closed SL -1.11R. Stopped out after 131 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 121 closed, avg -0.15R, 54% won.
 - 24 Dec 07:00 XAUUSD sell S6 @ 3658.8 SL 3670.59 → open
 - 24 Dec 06:30 LTCUSD buy S2 @ 42.55 SL 42.141 → open
 - 24 Dec 06:30 SOLUSD sell S3 @ 59.75 SL 60.259 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 288 closed, avg -0.04R, 67% won.
