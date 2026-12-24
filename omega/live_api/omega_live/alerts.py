@@ -13,6 +13,9 @@ GET /alerts/paper?sha=<commit> delivers the paper bot's trades (bot-state/alerts
 edges/alerts/paper_trades.py) to the owner's PRIVATE chat and to nothing else. The chat is TELEGRAM_PRIVATE_CHAT_ID when
 set, else TELEGRAM_CHAT_ID when that one is private, else the private chat of the person who created the channel the bot
 posts in. Telegram itself must say it is a private chat; a group or channel is refused, whatever the settings say.
+
+GET /alerts/alarm delivers the alarm's waiting messages (big days and "OMEGA cannot see the market") to the same private
+chat. It takes no text either: it reads them from the OMEGA site's own address (OMEGA_SITE), and only those.
 """
 from __future__ import annotations
 
@@ -57,6 +60,8 @@ def _status(call) -> int:
 
 PAPER_MARK = "\U0001F4C4 Paper"          # every paper message starts with this; anything else is never sent
 PAPER_MAX_AGE_H = 3
+ALARM_MARK = "\U0001F514 OMEGA alarm"
+SITE = os.environ.get("OMEGA_SITE", "https://omega-production-819457be.up.railway.app")
 
 
 def private_chat(c: httpx.Client, tok: str):
@@ -97,6 +102,13 @@ def router(client: httpx.Client | None = None) -> APIRouter:
     lock, state = threading.Lock(), dict(warm=False)
     paper_sent: dict = {}
     who: dict = {}
+    alarm_sent: dict = {}
+
+    def owner(tok):
+        if not who.get("id"):
+            who["id"], who["how"] = private_chat(c, tok)
+            print(f"private messages: {'private chat found, ' if who['id'] else 'NOT sending, '}{who['how']}", flush=True)
+        return who["id"]
 
     @r.get("/pump")
     def pump(sha: str = Query(..., pattern=r"^[0-9a-f]{40}$")):
@@ -163,9 +175,7 @@ def router(client: httpx.Client | None = None) -> APIRouter:
         now = dt.datetime.now(dt.timezone.utc)
         res = dict(sent=[], refused=[], chat=None)
         with lock:
-            if not who.get("id"):
-                who["id"], who["how"] = private_chat(c, tok)
-                print(f"paper trades: {'private chat found, ' if who['id'] else 'NOT sending, '}{who['how']}", flush=True)
+            owner(tok)
             res["chat"] = who["how"]
             if not who["id"]:
                 res["refused"] = [str(m.get("id")) for m in msgs if m.get("state") == "new"]
@@ -193,6 +203,43 @@ def router(client: httpx.Client | None = None) -> APIRouter:
                         break
             for k in [k for k, t in paper_sent.items() if (now - t).total_seconds() > 24 * 3600]:
                 del paper_sent[k]
+        return res
+
+    @r.get("/alarm")
+    def alarm():
+        """Answers which message ids went out, so the site can cross them off and never send one twice."""
+        tok = os.environ.get("TELEGRAM_BOT_TOKEN")
+        if not tok:
+            raise HTTPException(503, "the Telegram details are not on this service yet")
+        try:
+            g = c.get(f"{SITE}/watch/phone.json")
+            msgs = json.loads(g.text)["messages"] if g.status_code == 200 else None
+        except (httpx.HTTPError, ValueError, KeyError, TypeError):
+            msgs = None
+        if not isinstance(msgs, list):
+            raise HTTPException(502, "the site's waiting messages could not be read")
+        now = dt.datetime.now(dt.timezone.utc)
+        res = dict(sent=[], refused=[], chat=None)
+        with lock:
+            todo = [m for m in msgs[:10] if isinstance(m, dict) and isinstance(m.get("id"), int) and str(m.get("text", "")).startswith(ALARM_MARK)]
+            if todo and not owner(tok):
+                return dict(sent=[], refused=[m["id"] for m in todo], chat=who["how"])
+            res["chat"] = who.get("how")
+            for m in todo:
+                k = (m["id"], str(m.get("at")))
+                if k not in alarm_sent:
+                    code = _status(lambda: c.post(f"https://api.telegram.org/bot{tok}/sendMessage", json=dict(chat_id=who["id"], text=str(m["text"])[:4000])))
+                    if code != 200:
+                        res["refused"].append(m["id"])
+                        if code in (400, 403):
+                            res["chat"] = "Telegram refused it: open the bot's own chat and press Start"
+                            who.clear()
+                            break
+                        continue
+                    alarm_sent[k] = now
+                res["sent"].append(m["id"])
+            for k in [k for k, t in alarm_sent.items() if (now - t).total_seconds() > 24 * 3600]:
+                del alarm_sent[k]
         return res
 
     return r

@@ -318,5 +318,10 @@ h1{color:#fff;text-shadow:0 0 8px #22f3ff,0 0 20px #22f3ff}a{color:#22f3ff}code{
     app.include_router(auditor_router(auth))
     from .alerts import router as alerts_router
     app.include_router(alerts_router())
+    from .watch import enabled as look_enabled, keep_warm, router as watch_router
+    if look_enabled():                 # the Railway copy only: it has no public address
+        app.include_router(watch_router())
+        if start_background:
+            keep_warm()
     app.state.recorder, app.state.http = rec, http
     return app
