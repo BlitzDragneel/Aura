@@ -122240,14 +122240,22 @@
     5.758
    ],
    "R": 0.04757,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-24",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 5.857,
+   "outcome": "SL",
+   "R_ladder": -1.074,
+   "R_tp1": -1.074,
+   "pips": -87.3,
+   "closed_ms": 1798098420000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 47 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 118 closed, avg -0.13R, 55% won."
   },
   {
    "id": "LINKUSD-S6-1798095600000",
@@ -122661,6 +122669,68 @@
    ],
    "day": "2026-12-24",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "AVAXUSD-S2-1798099200000",
+   "symbol": "AVAXUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1798099200000,
+   "ref_price": 5.921,
+   "stop": 5.8731,
+   "targets": [
+    5.942,
+    5.963,
+    5.9978
+   ],
+   "R": 0.04786,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "AVAXUSD-S3-1798099200000",
+   "symbol": "AVAXUSD",
+   "setup": "S3",
+   "side": "sell",
+   "why": "stretched far above its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": false
+   },
+   "logged_ms": 1798099200000,
+   "ref_price": 5.921,
+   "stop": 5.9689,
+   "targets": [
+    5.884,
+    5.8614,
+    5.8268
+   ],
+   "R": 0.04786,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -122764,12 +122834,12 @@
     "grade": "PAPER"
    },
    "AVAXUSD S6": {
-    "n": 28,
-    "avg_R": 0.005,
-    "t": 0.03,
-    "win": 0.643,
-    "total_R": 0.15,
-    "grade": "PROMISING"
+    "n": 29,
+    "avg_R": -0.032,
+    "t": -0.19,
+    "win": 0.621,
+    "total_R": -0.92,
+    "grade": "PAPER"
    },
    "AVAXUSD S7": {
     "n": 19,
@@ -123545,11 +123615,11 @@
     "total_R": 3.84
    },
    "S6": {
-    "n": 390,
-    "avg_R": -0.083,
-    "t": -1.95,
-    "win": 0.628,
-    "total_R": -32.31
+    "n": 391,
+    "avg_R": -0.085,
+    "t": -2.01,
+    "win": 0.627,
+    "total_R": -33.38
    },
    "S7": {
     "n": 269,
@@ -123560,13 +123630,13 @@
    }
   },
   "all": {
-   "n": 3078,
+   "n": 3079,
    "avg_R": -0.019,
-   "t": -1.32,
+   "t": -1.35,
    "win": 0.664,
-   "total_R": -58.89
+   "total_R": -59.97
   },
-  "open": 34
+  "open": 35
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -123969,25 +124039,25 @@
    "total_R": 5.3
   },
   "S6 | Asia": {
-   "n": 390,
-   "avg_R": -0.083,
-   "t": -1.95,
-   "win": 0.628,
-   "total_R": -32.31
+   "n": 391,
+   "avg_R": -0.085,
+   "t": -2.01,
+   "win": 0.627,
+   "total_R": -33.38
   },
   "S6 | against trend": {
-   "n": 118,
-   "avg_R": -0.131,
-   "t": -1.54,
-   "win": 0.551,
-   "total_R": -15.51
+   "n": 119,
+   "avg_R": -0.139,
+   "t": -1.64,
+   "win": 0.546,
+   "total_R": -16.58
   },
   "S6 | compressed": {
-   "n": 204,
-   "avg_R": -0.067,
-   "t": -1.1,
-   "win": 0.623,
-   "total_R": -13.69
+   "n": 205,
+   "avg_R": -0.072,
+   "t": -1.18,
+   "win": 0.62,
+   "total_R": -14.76
   },
   "S6 | expanding": {
    "n": 19,
@@ -124018,11 +124088,11 @@
    "total_R": 6.47
   },
   "S6 | vol normal": {
-   "n": 248,
-   "avg_R": -0.133,
-   "t": -2.65,
-   "win": 0.617,
-   "total_R": -33.07
+   "n": 249,
+   "avg_R": -0.137,
+   "t": -2.73,
+   "win": 0.614,
+   "total_R": -34.15
   },
   "S6 | with trend": {
    "n": 272,
