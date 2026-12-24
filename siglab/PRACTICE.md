@@ -1,8 +1,8 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-24 06:48 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-24 07:01 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 945.83 USD** · today -1.91 USD from 4 closed trades · 1 open
+**Balance 945.83 USD** · today -1.91 USD from 4 closed trades · 3 open
 All trades: 26, 46% won, average -0.17R, t -1.26
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
@@ -10,6 +10,8 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 ## Open now
 
 - US30 BUY 0.09 lot, fib pullback, placed 24 Dec 01:16, entry 50169.59921875, SL 50043.91, targets [50224.58, 50256.83, 50316.47]
+- XAUUSD SELL 0.01 lot, daily bias, placed 24 Dec 07:01, entry filling, SL 3670.59, targets [3649.39, 3643.34, 3636.56]
+- XAGUSD SELL 0.01 lot, daily bias, placed 24 Dec 07:01, entry filling, SL 42.809, targets [42.38, 42.174, 41.964]
 
 ## What it has learned
 
@@ -58,6 +60,8 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 
 ## Not taken, newest first
 
+- 24 Dec 07:01 BTCUSD-S6: three trades already open
+- 24 Dec 07:01 BTCUSD-S4: three trades already open
 - 24 Dec 05:46 BTCUSD-S3: already in a trade on this market
 - 24 Dec 05:31 BTCUSD-S2: already in a trade on this market
 - 24 Dec 04:46 US30-S3: already in a trade on this market
@@ -86,5 +90,3 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 - 23 Dec 02:16 BTCUSD-S2: benched: breakout against the trend keeps losing
 - 22 Dec 15:14 NAS100-S1: too late: price had passed the stop or first target
 - 22 Dec 14:16 NAS100-S5: already in a trade on this market
-- 22 Dec 13:46 US30-S3: too late: price had passed the stop or first target
-- 22 Dec 13:31 US30-S7: already in a trade on this market
