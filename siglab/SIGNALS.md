@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 00:39 UTC
+Updated 2026-12-24 00:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Updated 2026-12-24 00:39 UTC
 | ETHUSD S1 | 38 | -0.101 | -0.74 | 0.605 | PAPER |
 | ETHUSD S2 | 38 | 0.042 | 0.35 | 0.737 | PROMISING |
 | ETHUSD S3 | 37 | 0.046 | 0.3 | 0.649 | PROMISING |
-| ETHUSD S4 | 39 | -0.092 | -0.77 | 0.667 | PAPER |
+| ETHUSD S4 | 40 | -0.088 | -0.75 | 0.675 | PAPER |
 | ETHUSD S5 | 23 | 0.092 | 0.51 | 0.696 | PROMISING |
 | ETHUSD S6 | 28 | -0.014 | -0.08 | 0.643 | PAPER |
 | ETHUSD S7 | 21 | 0.467 | 3.33 | 0.905 | PROMISING |
@@ -112,9 +112,11 @@ Updated 2026-12-24 00:39 UTC
 
 ## Latest signals
 
+- 24 Dec 00:45 ADAUSD buy S4 @ 0.1271 SL 0.125771 → open
+- 24 Dec 00:45 XRPUSD buy S4 @ 0.7727 SL 0.7663 → open
 - 24 Dec 00:30 LTCUSD buy S4 @ 42.1 SL 41.644 → open
 - 24 Dec 00:15 NAS100 buy S4 @ 27868.16 SL 27770.39 → open
-- 24 Dec 00:00 ETHUSD buy S4 @ 1525.63 SL 1510.65 → open
+- 24 Dec 00:00 ETHUSD buy S4 @ 1525.63 SL 1510.65 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 283 closed, avg -0.05R, 62% won.
 - 24 Dec 00:00 BTCUSD buy S1 @ 47044.4 SL 46651.77 → open
 - 23 Dec 16:00 US30 sell S7 @ 49793.12 SL 49892.71 → closed SL -1.02R. Stopped out after 45 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 97 closed, avg -0.15R, 61% won.
 - 23 Dec 14:45 NAS100 buy S7 @ 27668.24 SL 27571.74 → closed SL -1.02R. Stopped out after 23 min. The signal was against the 15-minute trend. Lesson so far: big move against the trend: 96 closed, avg -0.14R, 62% won.
@@ -170,5 +172,3 @@ Updated 2026-12-24 00:39 UTC
 - 23 Dec 04:45 XRPUSD buy S1 @ 0.7666 SL 0.755507 → closed TP2+BE +0.24R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 515 closed, avg +0.02R, 66% won.
 - 23 Dec 04:45 XAGUSD buy S3 @ 41.09 SL 40.788 → closed TP1+BE -0.01R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 282 closed, avg -0.06R, 67% won.
 - 23 Dec 04:00 US30 sell S4 @ 49767.63 SL 49873.06 → closed SL -1.02R. Stopped out after 194 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 244 closed, avg -0.10R, 65% won.
-- 23 Dec 04:00 US30 buy S1 @ 49767.63 SL 49662.2 → closed TP3 +1.02R. TP3 after 284 min (best 1.4R, worst -0.3R). Lesson so far: trend pullback with the trend: 511 closed, avg +0.02R, 66% won.
-- 23 Dec 03:30 XAGUSD sell S2 @ 41.38 SL 41.679 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 290 closed, avg +0.08R, 73% won.
