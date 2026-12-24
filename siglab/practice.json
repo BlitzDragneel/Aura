@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 947.74,
+ "balance": 938.78,
  "open": [
   {
    "signal": {
@@ -34,8 +34,37 @@
   },
   {
    "signal": {
-    "id": "NAS100-S4-1798071300000",
-    "symbol": "NAS100",
+    "id": "XAGUSD-S1-1798074900000",
+    "symbol": "XAGUSD",
+    "setup": "S1",
+    "side": "buy",
+    "why": "uptrend, price closed back above its short average after a dip",
+    "state": {
+     "trend": "up",
+     "vol": "normal",
+     "shape": "normal",
+     "session": "Asia",
+     "with_trend": true
+    },
+    "logged_ms": 1798074900000,
+    "ref_price": 42.04,
+    "stop": 41.724,
+    "targets": [
+     42.174,
+     42.3,
+     42.48
+    ],
+    "R": 0.3164,
+    "basis": null
+   },
+   "placed_ms": 1798074965423,
+   "lots": 0.01,
+   "cell": "S1 with"
+  },
+  {
+   "signal": {
+    "id": "US30-S4-1798074000000",
+    "symbol": "US30",
     "setup": "S4",
     "side": "buy",
     "why": "pulled back half of a strong up-leg",
@@ -46,21 +75,20 @@
      "session": "Asia",
      "with_trend": true
     },
-    "logged_ms": 1798071300000,
-    "ref_price": 27868.16,
-    "stop": 27770.39,
+    "logged_ms": 1798074000000,
+    "ref_price": 50147.62,
+    "stop": 50043.91,
     "targets": [
-     27914.01,
-     27951.07,
-     28032.31
+     50224.58,
+     50256.83,
+     50316.47
     ],
-    "R": 97.768,
-    "basis": 289.3
+    "R": 103.714,
+    "basis": 399.4
    },
-   "placed_ms": 1798072264073,
+   "placed_ms": 1798074965423,
    "lots": 0.09,
-   "cell": "S4 with",
-   "fill": 27868.459375
+   "cell": "S4 with"
   }
  ],
  "closed": [
@@ -481,6 +509,25 @@
    "R": -1.03,
    "why_in": "moved -184.00 in the last hour, twice its normal hourly range",
    "why_out": "Stopped out after 45 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 98 closed, avg -0.16R, 60% won."
+  },
+  {
+   "id": "NAS100-S4-1798071300000",
+   "symbol": "NAS100",
+   "side": "buy",
+   "setup": "S4",
+   "cell": "S4 with",
+   "lots": 0.09,
+   "placed_ms": 1798072264073,
+   "fill": 27868.459375,
+   "stop": 27770.39,
+   "outcome": "SL",
+   "closed_ms": 1798074300000,
+   "pips": -99.6,
+   "usd": -8.96,
+   "balance": 938.78,
+   "R": -1.019,
+   "why_in": "pulled back half of a strong up-leg",
+   "why_out": "Stopped out after 33 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Lesson so far: fib pullback with the trend: 285 closed, avg -0.05R, 62% won."
   }
  ],
  "skipped": [
@@ -653,6 +700,8 @@
   "US30-S7-1798041600000",
   "BTCUSD-S1-1798070400000",
   "NAS100-S4-1798071300000",
-  "XAUUSD-S2-1798074000000"
+  "XAUUSD-S2-1798074000000",
+  "XAGUSD-S1-1798074900000",
+  "US30-S4-1798074000000"
  ]
 }
