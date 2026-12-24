@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 24 Dec 12:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 24 Dec 12:45 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -8,9 +8,9 @@ Last 30 days: 15 alarms, 3 with a rule firing, 3 early paper trades.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 24 Dec 11:22 AM | BNB, BTC, ETH, DOGE and 5 more: one market, cause unknown | alarm | 9 min later | looked, no rule fired |  |  |  |
-| 24 Dec 11:21 AM | SUI, BTC, ETH, DOGE and 5 more: one market, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
-| 24 Dec 11:20 AM | ETH, BTC, DOGE, LINK and 5 more: one market, cause unknown | alarm | 11 min later | looked, no rule fired |  |  |  |
+| 24 Dec 11:22 AM | BNB, BTC, ETH, DOGE and 5 more: one market, cause unknown | alarm | 9 min later | looked, no rule fired | -0.27% |  |  |
+| 24 Dec 11:21 AM | SUI, BTC, ETH, DOGE and 5 more: one market, cause unknown | alarm | 10 min later | looked, no rule fired | -0.12% |  |  |
+| 24 Dec 11:20 AM | ETH, BTC, DOGE, LINK and 5 more: one market, cause unknown | alarm | 11 min later | looked, no rule fired | -0.98% |  |  |
 | 24 Dec 11:18 AM | GBPUSD: a slow big move | strong | 0 min later | looked, no rule fired | -0.30% |  |  |
 | 24 Dec 11:15 AM | DOT, ADA, WIF: one market, cause unknown | alarm | 1 min later | looked, no rule fired | -0.38% |  |  |
 | 24 Dec 11:14 AM | ADA, XLM, WIF, DOT: one market, cause unknown | alarm | 2 min later | looked, no rule fired | -0.67% |  |  |
