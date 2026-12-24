@@ -1,0 +1,148 @@
+"""Weak close on US500 and US30, on paper, in a book of its own (books/weak_close.json). It never touches the paper bot's own book.
+
+Rule, frozen 23 Dec 2026 (published idea, Pagonidis 2013): at the New York close, if the price finished in the lowest fifth of that day's range, buy.
+Sell at the first later close above the previous day's high, or after 10 trading days. Only buys. No stop, no size, no real money.
+Tested after costs, 2020 to 2026: US500 209 trades +0.48% (t 3.8), US30 218 trades +0.32% (t 2.6). Prices are the funds SPY and DIA, as in the test.
+Judged ONCE, at 40 finished US500 trades: average above zero, t of at least 2 (by week), and better than random days. Stops at a 20% fall.
+
+The close itself can only be bought a little before it, so each trade also keeps the price that could be had when this ran, minutes after the close
+(`reach_entry`, `reach_exit`, `reach_result`). A buy first seen more than 60 minutes after the close is written down as missed and not counted.
+
+  python -m edges.bots.weak_close <state_dir>
+"""
+from __future__ import annotations
+
+import json
+import os
+import sys
+from pathlib import Path
+
+import httpx
+import numpy as np
+import pandas as pd
+
+MARKETS = {"US500": ("SPY", "^GSPC"), "US30": ("DIA", "^DJI")}
+IBS, MAX_DAYS, SPREAD, NIGHT = .2, 10, 1.4e-4, .065 / 365
+START, JUDGE_AT, DROP = "2026-12-24", 40, -.20
+SETTLE, REACH = 10, 60                                        # minutes after the close: wait for the final print; last minute a buy could be had
+RULE, TITLE = "weak_close", "Weak close"
+
+
+def get(sym):
+    """daily bars by New York date, the end of today's regular session, and the newest traded price (after hours included) with its time"""
+    u, h = f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}", {"User-Agent": "Mozilla/5.0"}
+    j = httpx.get(u, params=dict(range="3mo", interval="1d"), headers=h, timeout=20).json()["chart"]["result"][0]
+    q = j["indicators"]["quote"][0]
+    d = pd.DataFrame(dict(h=q["high"], l=q["low"], c=q["close"]), index=pd.to_datetime(j["timestamp"], unit="s", utc=True).tz_convert("America/New_York").strftime("%Y-%m-%d")).dropna()
+    end = pd.Timestamp(j["meta"]["currentTradingPeriod"]["regular"]["end"], unit="s", tz="UTC")
+    m = httpx.get(u, params=dict(range="1d", interval="1m", includePrePost="true"), headers=h, timeout=20).json()["chart"]["result"][0]
+    c = pd.Series(m["indicators"]["quote"][0]["close"], index=pd.to_datetime(m["timestamp"], unit="s", utc=True)).dropna()
+    return d[~d.index.duplicated(keep="last")], end, (float(c.iloc[-1]), c.index[-1]) if len(c) else None
+
+
+def ended(d, end, now):
+    """only days whose close is final"""
+    return d[[k < f"{end.tz_convert('America/New_York'):%Y-%m-%d}" or now >= end + pd.Timedelta(minutes=SETTLE) for k in d.index]]
+
+
+def net(a, b, d0, d1):
+    return b / a - 1 - SPREAD - NIGHT * (pd.Timestamp(d1) - pd.Timestamp(d0)).days
+
+
+def step(s, m, d, end, reach, now, level=None):
+    """go through every finished day not seen yet, one decision a day"""
+    first = s.get("last") or max((k for k in d.index if k < START), default=d.index[0])
+    for day in [k for k in d.index if k > first]:
+        i = d.index.get_loc(day)
+        c, h, l = float(d.c.iloc[i]), float(d.h.iloc[i]), float(d.l.iloc[i])
+        close_at = end if day == f"{end.tz_convert('America/New_York'):%Y-%m-%d}" else pd.Timestamp(f"{day} 16:00", tz="America/New_York").tz_convert("UTC")
+        late = (now - close_at) / pd.Timedelta("1min")
+        px = reach[0] if reach and late <= REACH and reach[1] >= close_at - pd.Timedelta("5min") else None
+        s["last"], p = day, s.get("open")
+        if p:
+            held = i - d.index.get_loc(p["day"])
+            why = "closed above the day before's high" if c > float(d.h.iloc[i - 1]) else f"{MAX_DAYS} trading days were up" if held >= MAX_DAYS else None
+            if why:
+                r = p.get("reach_entry") and px and net(p["reach_entry"], px, p["day"], day)
+                s["closed"].append(dict(p, exit=round(c, 4), exit_day=day, days=held, closed=close_at.isoformat(), why=why, result=round(100 * net(p["fund_entry"], c, p["day"], day), 3),
+                                        reach_exit=px, reach_result=round(100 * r, 3) if r else None, exit_late_min=round(late)))
+                s["open"] = p = None
+        if p is None and h > l and (c - l) / (h - l) < IBS:
+            if late > REACH:
+                s["missed"].append(dict(day=day, close=c, late_min=round(late)))
+            elif not s.get("stopped"):
+                s["open"] = dict(id=f"weak-{m}-{day}", market=m, side="long", day=day, opened=close_at.isoformat(), entry=level or c, fund_entry=round(c, 4), stop=None, target=None, due=None,
+                                 low=l, high=h, share_of_range=round((c - l) / (h - l), 3), reach_entry=px, seen_min_after=round(late))
+        s["status"] = dict(day=day, close=c, share_of_range=round((c - l) / (h - l), 3) if h > l else None)
+    r = np.array([x["result"] / 100 for x in s["closed"]])
+    if len(r) and (np.cumprod(1 + r) / np.maximum.accumulate(np.r_[1, np.cumprod(1 + r)])[1:] - 1).min() <= DROP:
+        s["stopped"] = True
+
+
+def score(closed, key="result"):
+    x = pd.DataFrame([t for t in closed if t.get(key) is not None])
+    if not len(x):
+        return None
+    r, g = x[key] / 100, pd.PeriodIndex(x.day, freq="W").astype(str)
+    e = (r - r.mean()).groupby(g).sum()
+    se = (e ** 2).sum() ** .5 / len(r) * (len(e) / max(len(e) - 1, 1)) ** .5
+    return dict(n=len(r), avg=100 * r.mean(), won=100 * (r > 0).mean(), t=float(r.mean() / se) if se > 0 and len(e) > 4 else None)
+
+
+def said(q):
+    return "none yet" if not q else f"{q['n']} trades, {q['avg']:+.2f}% average, {q['won']:.0f}% won" + (f", t {q['t']:.1f}" if q["t"] is not None else "")
+
+
+def text(J, now):
+    L = ["# Weak close, on paper", "", f"Updated {now:%Y-%m-%d %H:%M} UTC. No real money. If the day closes in the lowest fifth of its range, buy that close; sell at the first close above the",
+         f"day before's high, or after {MAX_DAYS} trading days. Judged once, at {JUDGE_AT} finished US500 trades (about 30 a year).", ""]
+    for m, s in J["markets"].items():
+        q = s.get("status") or {}
+        L += [f"## {m}", "", f"- Last close seen: {q.get('day', 'none')}" + (f", in the lowest {q['share_of_range']:.0%} of its range (needs under 20%)" if q.get("share_of_range") is not None else ""),
+              f"- Open: {'bought ' + s['open']['day'] if s.get('open') else 'nothing'}", f"- Finished: {said(score(s['closed']))}",
+              f"- The same at prices that could be had minutes later: {said(score(s['closed'], 'reach_result'))}", f"- Buys missed because the job ran late: {len(s['missed'])}"]
+        L += ["- **Stopped: the record fell 20%.**"] * bool(s.get("stopped")) + [""]
+    if len(J["markets"].get("US500", {}).get("closed", [])) >= JUDGE_AT:
+        L += [f"**{JUDGE_AT} US500 trades are in: judge it now, once, on the first {JUDGE_AT}.**", ""]
+    return "\n".join(L)
+
+
+def main(state, now=None, get=get):
+    now = now or pd.Timestamp.now(tz="UTC")
+    root = Path(state) / "books"
+    root.mkdir(parents=True, exist_ok=True)
+    f = root / "weak_close.json"
+    J = json.loads(f.read_text(encoding="utf-8")) if f.exists() else dict(rule=RULE, title=TITLE, markets={})
+    ny, was = now.tz_convert("America/New_York"), json.dumps(J)
+    today = f"{ny:%Y-%m-%d}"
+    for m, (fund, index) in MARKETS.items():
+        s = J["markets"].setdefault(m, dict(last=None, open=None, closed=[], missed=[]))
+        if s["last"] == today or (s["last"] and ny.hour < 13 and s.get("asked") == today):
+            continue                                                                    # one look a morning for days that were missed, then from 1 PM on
+        try:
+            d, end, reach = get(fund)
+        except Exception as e:                                                          # no price: try again at the next run, never guess
+            print("weak close", m, "no prices:", type(e).__name__)
+            continue
+        s["asked"], d = today, ended(d, end, now)
+        if not len(d) or d.index[-1] == s["last"]:
+            continue
+        level = None
+        try:                                                                            # the index level, only so the message reads like the owner's chart
+            x = get(index)[0]
+            level = round(float(x.c[d.index[-1]]), 1)
+        except Exception:
+            pass
+        step(s, m, d, end, reach, now, level)
+    J["open"] = [s["open"] for s in J["markets"].values() if s.get("open")]
+    J["closed"] = [t for s in J["markets"].values() for t in s["closed"]]
+    if json.dumps(J) != was:
+        t = f.with_name(f.name + ".tmp")
+        t.write_text(json.dumps(J, indent=1), encoding="utf-8")
+        os.replace(t, f)
+        (root / "WEAK_CLOSE.md").write_text(text(J, now), encoding="utf-8")
+    return J
+
+
+if __name__ == "__main__":
+    main(sys.argv[1])
