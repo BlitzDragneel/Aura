@@ -1020,3 +1020,12 @@ GC=F 2000-2026, net bp (weekly t): three lower closes in an up-trend with a weak
 +6 (0.3), n 110. Above gold's drift: +3, +5, +1. With the dollar STRONG the same dips made +36 (1.3), +5 (0.2), +37 (1.4): the filter points the wrong way if anywhere.
 So the dollar link in E194 describes moves that happen together; it does not time dips. Platinum and palladium were not fetched (Yahoo limited the
 machine) and are not needed for a fail. Dip-buying after E193 and E202: works on stock indices, not on gold. No more gold dip variants.
+
+## E203 The Bitcoin 20/10-day breakout, unchanged, on gold and silver (24 Dec 2026): FAIL on both
+GC=F and SI=F 2000-2026, net, return a year at 1x (Newey-West t):
+| | all | to 2010 | 2011-18 | 2019-26 | alpha against holding, t | worst drop | holding |
+|---|---|---|---|---|---|---|---|
+| Gold long only | +1.6% (0.7) | +4.7 (1.2) | -1.4 (-0.4) | +0.6 (0.1) | -0.3 | -39% | +4.9% (1.5) |
+| Silver long only | +1.3% (0.3) | +5.4 (0.8) | -2.1 (-0.4) | -0.4 (-0.1) | -0.5 | -74% | +7.2% (1.2) |
+With shorts: gold -3.9% (-1.3), silver -2.9% (-0.5). Platinum and palladium not needed. Trend following on metals is now closed on daily bars (E108, E125, E203).
+It also says the E200 result belongs to crypto, not to breakouts in general; E201 stays on paper.
