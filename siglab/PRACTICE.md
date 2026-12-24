@@ -1,6 +1,6 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-24 07:16 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-24 07:31 UTC. Started 2026-12-22 with 1000 USD.
 
 **Balance 945.83 USD** · today -1.91 USD from 4 closed trades · 3 open
 All trades: 26, 46% won, average -0.17R, t -1.26
@@ -60,6 +60,7 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 
 ## Not taken, newest first
 
+- 24 Dec 07:31 BTCUSD-S5: three trades already open
 - 24 Dec 07:01 BTCUSD-S6: three trades already open
 - 24 Dec 07:01 BTCUSD-S4: three trades already open
 - 24 Dec 05:46 BTCUSD-S3: already in a trade on this market
@@ -89,4 +90,3 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 - 23 Dec 02:31 NAS100-S3: already in a trade on this market
 - 23 Dec 02:16 BTCUSD-S2: benched: breakout against the trend keeps losing
 - 22 Dec 15:14 NAS100-S1: too late: price had passed the stop or first target
-- 22 Dec 14:16 NAS100-S5: already in a trade on this market

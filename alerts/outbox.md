@@ -4706,3 +4706,8 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~47602.8
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-24 07:31:16 UTC
+⚡ Bitcoin: SESSION DRIVE right now (London open drive), price ~47823.3
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
