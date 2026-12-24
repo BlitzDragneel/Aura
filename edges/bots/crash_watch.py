@@ -145,3 +145,4 @@ def main(state, awake=13., clock=None, sleep=time.sleep, get=None):
 
 if __name__ == "__main__":
     main(sys.argv[1], float(sys.argv[2]) if len(sys.argv) > 2 else 13.)
+    F.rehearse(sys.argv[1], "crash", lambda t: main(t, 0.))

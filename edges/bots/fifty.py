@@ -303,6 +303,7 @@ def account(root, name, A, now, get):
         missing = [c for c in A["coins"] if c not in days or not len(days[c]) or days[c].index[-1] != y]
         J["tried"] = J["tried"] + 1 if J.get("asked") == today else 1
         J["asked"] = today
+        print(name, "finished days for", len(A["coins"]) - len(missing), "of", len(A["coins"]), "coins", "without: " + " ".join(missing) if missing else "")
         if set(missing) <= set(J["absent"]) or (J["tried"] >= 4 and len(missing) < len(A["coins"]) / 2 and not set(missing) & {p["market"] for p in J["open"]}):
             seen = {}
 
@@ -350,5 +351,28 @@ def main(state, now=None, get=None, only=None):
     return out
 
 
+def rehearse(state, name, run):
+    """Before the start: once, with real prices, in a throwaway folder. Only what it said is kept, so nothing counts and nothing is sent."""
+    import contextlib
+    import io
+    import tempfile
+    f = Path(state) / "books" / f"rehearsal_{name}.txt"
+    if pd.Timestamp.now(tz="UTC") >= pd.Timestamp(START, tz="UTC") or f.exists():
+        return
+    say = io.StringIO()
+    with contextlib.redirect_stdout(say), tempfile.TemporaryDirectory() as t:
+        try:
+            globals()["START"] = "2026-12-24"
+            run(t)
+            for x in sorted((Path(t) / "books").glob("*.md")):
+                print(x.read_text(encoding="utf-8"))
+        except Exception as e:
+            print("failed:", type(e).__name__, e)
+    f.parent.mkdir(parents=True, exist_ok=True)
+    f.write_text("A rehearsal before the start, on real prices. Nothing here counts.\n\n" + say.getvalue(), encoding="utf-8")
+
+
 if __name__ == "__main__":
     main(sys.argv[1])
+    g = prices(pd.Timestamp.now(tz="UTC"))
+    rehearse(sys.argv[1], "accounts", lambda t: [main(t, get=g) for _ in range(4)])
