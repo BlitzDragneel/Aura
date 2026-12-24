@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 03:46 UTC
+Updated 2026-12-24 04:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-24 03:46 UTC
 
 ## Latest signals
 
+- 24 Dec 04:00 LINKUSD buy S1 @ 7.739 SL 7.6722 → open
+- 24 Dec 04:00 ETHUSD buy S1 @ 1529.09 SL 1514.6 → open
 - 24 Dec 03:30 LINKUSD buy S4 @ 7.751 SL 7.6776 → open
 - 24 Dec 03:00 XAGUSD buy S2 @ 42.4 SL 42.059 → open
 - 24 Dec 02:15 LINKUSD sell S3 @ 7.799 SL 7.8749 → open
@@ -170,5 +172,3 @@ Updated 2026-12-24 03:46 UTC
 - 23 Dec 07:30 XAGUSD buy S5 @ 41.38 SL 41.125 → closed TP1+BE -0.01R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 142 closed, avg -0.01R, 70% won.
 - 23 Dec 07:30 XAUUSD buy S5 @ 3607.1 SL 3596.89 → closed TP3 +0.74R. TP3 after 91 min (best 1.3R, worst -0.1R). Lesson so far: session drive against the trend: 144 closed, avg -0.01R, 69% won.
 - 23 Dec 07:15 SOLUSD buy S1 @ 58.65 SL 57.63 → closed TP2+BE +0.24R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 517 closed, avg +0.02R, 66% won.
-- 23 Dec 07:00 US30 buy S6 @ 49789.64 SL 49690.06 → closed TP1+BE +0.03R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 264 closed, avg -0.06R, 66% won.
-- 23 Dec 07:00 NAS100 buy S6 @ 27400.34 SL 27294.76 → void
