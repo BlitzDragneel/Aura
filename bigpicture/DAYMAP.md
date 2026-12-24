@@ -1,10 +1,10 @@
 # Day map
 
-Updated 2026-12-24 14:26 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-24 14:31 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,627.40** · now 3,643.60 (above by 16.20) · a normal day moves 92.41 high to low, today 55.20 so far
+**Open 3,627.40** · now 3,643.10 (above by 15.70) · a normal day moves 92.41 high to low, today 55.20 so far
 
 - **Day type:** RANGE / no trend yet (trend-day odds 20%, normal is 24%)
 - **Closes above the open:** 67% of similar days did
@@ -13,18 +13,18 @@ Updated 2026-12-24 14:26 UTC. Odds from 4,500 past days, not signals. Prices for
 
 ## Silver
 
-**Open 42.12** · now 42.60 (above by 0.48) · a normal day moves 2.10 high to low, today 1.13 so far
+**Open 42.12** · now 42.51 (above by 0.39) · a normal day moves 2.10 high to low, today 1.13 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 25%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 22%, normal is 24%)
 - **Closes above the open:** 67% of similar days did
 - **What changes it:** a 1-hour close back below 42.12. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 44.59 or a low near 40.04
 
 ## Bitcoin
 
-**Open 47,044** · now 48,560 (above by 1,516) · a normal day moves 2,444 high to low, today 1,864 so far
+**Open 47,044** · now 48,370 (above by 1,325) · a normal day moves 2,444 high to low, today 1,864 so far
 
-- **Day type:** TREND UP likely (trend-day odds 50%, normal is 24%)
+- **Day type:** leaning UP, trend possible (trend-day odds 42%, normal is 24%)
 - **Closes above the open:** 92% of similar days did
 - **What changes it:** a 1-hour close back below 47,044. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 50,189 or a low near 45,455

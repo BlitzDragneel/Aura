@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 14:25 UTC
+Updated 2026-12-24 14:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Updated 2026-12-24 14:25 UTC
 | BNBUSD S1 | 39 | -0.056 | -0.39 | 0.615 | PAPER |
 | BNBUSD S2 | 39 | 0.125 | 1.08 | 0.795 | PROMISING |
 | BNBUSD S3 | 37 | -0.185 | -1.34 | 0.541 | PAPER |
-| BNBUSD S4 | 39 | -0.313 | -2.59 | 0.538 | PAPER |
+| BNBUSD S4 | 40 | -0.302 | -2.55 | 0.55 | PAPER |
 | BNBUSD S5 | 22 | 0.128 | 0.78 | 0.773 | PROMISING |
 | BNBUSD S6 | 29 | 0.07 | 0.46 | 0.724 | PROMISING |
 | BNBUSD S7 | 20 | -0.09 | -0.48 | 0.65 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-24 14:25 UTC
 - 24 Dec 13:45 LTCUSD buy S3 @ 41.77 SL 41.44 → open
 - 24 Dec 12:15 DOGEUSD sell S4 @ 0.05022 SL 0.050607 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 249 closed, avg -0.11R, 65% won.
 - 24 Dec 11:30 XRPUSD buy S1 @ 0.7883 SL 0.782814 → open
-- 24 Dec 10:30 BNBUSD buy S4 @ 461.8 SL 458.97 → open
+- 24 Dec 10:30 BNBUSD buy S4 @ 461.8 SL 458.97 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 293 closed, avg -0.04R, 64% won.
 - 24 Dec 09:00 ADAUSD sell S3 @ 0.1308 SL 0.131921 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 292 closed, avg -0.05R, 66% won.
 - 24 Dec 08:15 SUIUSD sell S3 @ 0.5785 SL 0.583393 → open
 - 24 Dec 08:00 AVAXUSD sell S3 @ 5.921 SL 5.9689 → closed SL -1.07R. Stopped out after 126 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade against the trend: 291 closed, avg -0.04R, 67% won.
