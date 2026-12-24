@@ -48,6 +48,9 @@ jobs:
           python -m edges.bots run --mode paper --once > ../state/last_run.txt 2>&1 || echo "cycle exited with $?" >> ../state/last_run.txt
           { echo "Updated $(date -u '+%Y-%m-%d %H:%M UTC') - paper only, no keys, no real orders"; echo; python -m edges.bots status; } > ../state/STATUS.txt 2>&1 || true
           tail -n 40 ../state/last_run.txt
+      - name: Weak close on US500 and US30 (a paper book of its own, books/)
+        working-directory: code
+        run: mkdir -p ../state/books; python -m edges.bots.weak_close ../state || echo "$(date -u '+%Y-%m-%d %H:%M') bots.weak_close failed" | tee -a ../state/books/failures.log
       - name: Paper trades opened or closed since the last run (messages for the owner's private Telegram)
         working-directory: code
         run: mkdir -p ../state/alerts; python -m edges.alerts.paper_trades ../state || echo "$(date -u '+%Y-%m-%d %H:%M') alerts.paper_trades failed" | tee -a ../state/alerts/failures.log
