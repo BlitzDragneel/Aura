@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-24T23:16:00.106473+00:00",
+ "asof": "2026-12-24T23:30:55.535163+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
   "price": 3642.3,
-  "bar": "2026-12-24T23:00:00+00:00",
+  "bar": "2026-12-24T23:15:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
     "close": 3642.3,
-    "ma20": 3641.815,
-    "ma50": 3643.29,
-    "slope_atr": 1.14,
-    "bar": "2026-12-24T23:00:00+00:00"
+    "ma20": 3641.71,
+    "ma50": 3643.1,
+    "slope_atr": 0.87,
+    "bar": "2026-12-24T23:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -97,7 +97,7 @@
    "bid": 3636.078,
    "ask": 3636.713,
    "spread": 0.635,
-   "age_s": 4560,
+   "age_s": 5455,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -266,6 +266,6 @@
    ]
   }
  ],
- "runs": 3854,
+ "runs": 3855,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
