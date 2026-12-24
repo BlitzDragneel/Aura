@@ -26,7 +26,7 @@ force-push, open a pull request. Get around a rate limit or block. Invent a numb
 A quiet hour: one line. Something real (a pass, a break, a correction, a decision only they can make): a few plain lines, first sentence first.
 
 ## Queue
-- [ ] E197 (registered): Monday dip and turn of the month on ten new indices. Data: `python -m edges.data.yahoo_daily <dir> ^FCHI ^STOXX50E ^IBEX ^SSMI ^AEX ^KS11 ^TWII ^BSESN ^BVSP ^MXX`
+- [x] E197: Monday dip FAILS, turn of the month passes on the line; paper record running (edges/siglab/turn.py)
 - [x] D3 at a small account: done 24 Dec, about +1% a year for each 1% risked; see RESULTS.md. It needs several more trades beside it to matter.
 - [ ] D3 entry time: 15, 30, 45 minutes after the close and at the 18:00 New York reopen, on NQ 1h data (how much a late entry costs)
 - [ ] Bitcoin, days to weeks: published trend rules (20/50/100-day breakouts, 28-day momentum) with real funding costs; fresh check on older coins' data

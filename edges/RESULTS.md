@@ -952,3 +952,17 @@ Average +0.09R a trade, about 9 a year, median stop 4.0% from entry. 9% of trade
 Resampled years (trades drawn at random, so crash clustering is understated): risk 1% a trade = about +1% a year, losing year 27%, worst historic drop -6%;
 risk 5% = about +5% (5-95%: -10 to +15), drop -27%; risk 10% = about +9%, drop -49%. So the rule is worth having but cannot carry a small account alone.
 The channel message now says to check the broker's contract size (0.01 lot = 0.01 USD a point is an assumption) and that gaps can exceed the stop.
+
+## E197 The two near misses on ten untouched indices, 2005+ (24 Dec 2026): Monday dip FAILS, turn of the month passes exactly on the line
+CAC, Euro Stoxx, IBEX, SMI, AEX, KOSPI, Taiwan, Sensex, Bovespa, Mexico. Net bp (weekly t); bar t 2.24 on both net and excess:
+
+| rule | net | above drift | 2005-15 | 2016-26 | positive |
+|---|---|---|---|---|---|
+| R7 Monday dip | +27 (2.22) | +25 (2.07) | +57 (3.9) | -4 (-0.2) | 10/10 | 
+| R5 turn of the month | +37 (2.40) | +34 (2.24) | +57 (2.2) | +17 (1.0) | 10/10 |
+| D3, information | +15 (2.28) | +15 (2.28) | +21 (2.2) | +10 (1.1) | 9/10 |
+
+Bug fixed before these numbers: the unfinished current month was treated as ended, adding one false R5 entry per market (E196 and E197 re-run; first E197 run gave
+2.45 / 2.29, no verdict changed). Same financing (6.5%) everywhere, which is too low for Brazil, India and Mexico, so their share is flattering.
+All three were weaker after 2016 outside the US. R5 goes on a paper record only (E198, `edges/siglab/turn.py`, first entry due at the 24 Dec close).
+D3 holding up on 9 of 10 fresh markets is real support for the live signal, although weaker than on NAS100.

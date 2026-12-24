@@ -17,7 +17,7 @@ def rules(x, vix, us=True):
     mon = pd.Series(T.year * 12 + T.month, index=T); pos = mon.groupby(mon).cumcount(); left = mon.groupby(mon).cumcount(ascending=False)
     return {"R1": (ok & up & (c <= c.rolling(7).min()), c >= c.rolling(7).max(), 20), "R2": (ok & up & st & st.shift(1, fill_value=False) & st.shift(2, fill_value=False), x.rsi > 65, 10),
             "R3": (ok & (v > v.rolling(20).mean() + 2 * v.rolling(20).std()), v < v.rolling(10).mean(), 10), "R4": (ok & ~up & x.d3, m5, 10),
-            "R5": (ok & (left == 4), pos == 2, 12), "R6": (ok & (r <= -2 * r.shift().rolling(20).std()), m5, 10), "R7": (ok & (wd == 0) & (wd.shift() == 4) & (r < 0) & (r.shift() < 0), m5, 10)}
+            "R5": (ok & (left == 4) & (mon != mon.iloc[-1]), pos == 2, 12), "R6": (ok & (r <= -2 * r.shift().rolling(20).std()), m5, 10), "R7": (ok & (wd == 0) & (wd.shift() == 4) & (r < 0) & (r.shift() < 0), m5, 10)}
 
 
 def run(x, r, late=0, stop=0.):

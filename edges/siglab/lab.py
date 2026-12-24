@@ -543,3 +543,8 @@ if __name__ == "__main__":
         dip.main(sys.argv[1])
     except Exception as e:
         print("dip error", type(e).__name__, str(e)[:200])
+    try:
+        from edges.siglab import turn
+        turn.main(sys.argv[1])
+    except Exception as e:
+        print("turn error", type(e).__name__, str(e)[:200])
