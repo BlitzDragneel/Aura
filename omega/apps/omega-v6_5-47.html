@@ -1991,7 +1991,7 @@ window.__omegaCostShare = function(commPct, plan){ var c = +commPct; if(!(c >= 0
 <!-- Mobile header (logo + hamburger) -->
 <header class="mobile-header">
 <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">☰</button>
-<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.126 · build 2026-12-24 12:00 UTC</small></div>
+<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.126 · build 2026-12-24 17:00 UTC</small></div>
 </header>
 <!-- Sidebar -->
 <nav class="sidebar" id="sidebar">
@@ -11789,7 +11789,7 @@ setInterval(renderOverview, 30000);
   // surviving a reload, repeats folded into one line), with what to do, and shown with the
   // self-test and storage state under Settings → Diagnostics. Anything that looks like a key or
   // token is blanked before it is stored.
-  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.126 \u00b7 build 2026-12-24 12:00 UTC';   // rewritten by the build stamp on every release
+  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.126 \u00b7 build 2026-12-24 17:00 UTC';   // rewritten by the build stamp on every release
   function redact(s){ return String(s==null?'':s).replace(/((?:api_?key|apikey|key|token|secret|auth|password)=)[^&\s"']+/gi,'$1…').replace(/sk-ant-[A-Za-z0-9_\-]+/g,'sk-ant-…').replace(/Bearer\s+[A-Za-z0-9._\-]+/g,'Bearer …').slice(0,300); }
   function fixFor(msg){ var m = String(msg);
     if(/quota|QuotaExceeded/i.test(m)) return 'Storage full: old simulated journal rows move to the archive automatically; export a backup if this repeats.';
@@ -17907,6 +17907,21 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     return { level:p.level, n:n, wins:w, R:R, tier:analogueTier(n) };
   }
 
+  // CREED keeps a confirmed setup for about four days. It is over once price has traded at its stop or target since the
+  // acceptance candle, or a day has gone by (CREED's own rule for a waiting entry); and it is out of reach while price is
+  // further from the entry than the stop is. Returns the reason, or null while the setup can still be taken.
+  window.OMEGA_OVER = function(dir, lv, rows, at, now){
+    if(!lv || !rows || !rows.length || !(Math.abs(lv.entry - lv.stop) > 0)) return null;
+    var up = dir === 'long', from = at == null ? rows.length - 1 : at + 1, p = +rows[rows.length-1].c;
+    for(var i = from; i < rows.length; i++){ var b = rows[i];
+      if(up ? b.l <= lv.stop : b.h >= lv.stop) return 'price has already hit its stop';
+      if(up ? b.h >= lv.target : b.l <= lv.target) return 'price has already reached its target'; }
+    if(up ? p <= lv.stop : p >= lv.stop) return 'price has already hit its stop';
+    if(up ? p >= lv.target : p <= lv.target) return 'price has already reached its target';
+    if(at != null && rows[at] && (now || Date.now())/1000 - rows[at].time > 86400 + 900) return 'it is more than a day old';
+    return Math.abs(p - lv.entry) > Math.abs(lv.entry - lv.stop) ? 'price is too far from the entry' : null;
+  };
+
   // ── CREED, read through its public surface ──
   function creedSlots(){
     var c = C(); if(!c || !c.slots) return [];
@@ -17918,15 +17933,16 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
                   sweptKind:(a&&a.sweep&&a.sweep.level)?a.sweep.level.kind:null,
                   bias:(a&&a.trend&&a.trend.dir)||null, verdict:a?a.verdict:null, dir:a?a.direction:null, levels:a?a.levels:null,
                   gate: a ? (a.verdict==='counter-trend' ? (a.flagReason==='session'?'outside session window':'4H trend disagrees') : (a.verdict==='void' ? (a.rejectGate||'invalid') : null)) : null };
+      if(row.verdict === 'ready'){ var ov = window.OMEGA_OVER(a.direction, a.levels, st.m15, a.acceptance && a.acceptance.at); if(ov){ row.verdict = 'over'; row.gate = ov; } }
       // lifecycle: where this market stands right now
       var stage = 'not loaded';
       if(row.loaded){
-        stage = row.err ? 'error' : ({ ready:'READY', armed:'VALIDATING', 'counter-trend':'REJECTED', void:'REJECTED', none:'WATCHING' })[row.verdict] || 'WATCHING';
+        stage = row.err ? 'error' : ({ ready:'READY', over:'OVER', armed:'VALIDATING', 'counter-trend':'REJECTED', void:'REJECTED', none:'WATCHING' })[row.verdict] || 'WATCHING';
         if(live && live.symbol === sl.symbol) stage = 'OPEN (you)';
         bots.forEach(function(b){ if(b.pos.symbol === sl.symbol) stage = 'OPEN (bot #'+b.n+')'; });
       }
       row.stage = stage;
-      row.permission = row.verdict==='ready' ? 'yes' : (row.verdict==='counter-trend'||row.verdict==='void') ? 'no' : (row.verdict==='armed' ? 'pending' : '\u2014');
+      row.permission = row.verdict==='ready' ? 'yes' : (row.verdict==='over'||row.verdict==='counter-trend'||row.verdict==='void') ? 'no' : (row.verdict==='armed' ? 'pending' : '\u2014');
       out.push(row);
     });
     return out;
@@ -17942,7 +17958,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       return '<button class="cmd-slot" type="button" data-slot="'+r.i+'">' +
         '<div class="cmd-slot-top"><b>'+esc(r.symbol)+'</b><span class="cmd-stage '+stCls+'">'+esc(r.stage)+'</span></div>' +
         '<div class="cmd-tri"><div><span>Bias</span><b>'+esc(r.bias||'\u2014')+'</b></div><div><span>Permission</span><b class="'+(r.permission==='yes'?'bull':r.permission==='no'?'bear':'')+'">'+esc(r.permission)+'</b></div><div><span>Data</span><b>'+(r.ts?esc(ago(r.ts)):'\u2014')+'</b></div></div>' +
-        (r.gate ? '<div class="cmd-why">Rejected: '+esc(r.gate)+'</div>' : '') + lv +
+        (r.gate ? '<div class="cmd-why">'+(r.verdict==='over'?'Over: ':'Rejected: ')+esc(r.gate)+'</div>' : '') + lv +
         (function(){ var an = creedAnalogue(r); if(!an) return '';
           return '<div class="cmd-analog">' + (an.n ? 'Past similar ('+esc(an.level)+'): '+an.n+' \u00b7 '+Math.round(100*an.wins/an.n)+'% won \u00b7 '+(an.R>=0?'+':'')+an.R.toFixed(2)+'R \u00b7 '+esc(an.tier)
                                                     : 'No similar CREED signals have resolved yet.') + '</div>'; })() + '</button>';
@@ -18360,7 +18376,9 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function budget(){ var b = lsGet(BUD_KEY, null); if(!b || b.day !== today()) b = { day:today(), used:0, errors:0 }; return b; }
   function spend(n){ var b = budget(); b.used += n; lsSet(BUD_KEY, b); return b; }
   function isForex(sym){ return /\//.test(sym); }
-  function proxyFor(sym){ return (!tdKey() && /^XAU\/USD$/i.test(sym)) ? 'PAXGUSDT' : null; }
+  var goldOut = false;                              // gold's own contract could not be read on this scan: PAXG stands in for all of it
+  function isGold(sym){ return !tdKey() && /^XAU\/USD$/i.test(sym); }
+  function proxyFor(sym){ return isGold(sym) && (goldOut || !(window.OMEGA_LAPI && window.OMEGA_LAPI.candles(sym))) ? 'PAXGUSDT' : null; }
   function sleep(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
   async function fetchBinance(sym, L){
     var url = 'https://data-api.binance.vision/api/v3/klines?symbol='+encodeURIComponent(sym)+'&interval='+L.bn+'&limit='+L.limit;
@@ -18386,11 +18404,11 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
             .filter(function(x){ return isFinite(x.time)&&isFinite(x.o)&&isFinite(x.c); });
   }
   async function getRows(sym, L, force){
-    var key = sym+'|'+L.tf, c = cache[key];
+    var proxy = proxyFor(sym) || (isGold(sym) && L.layer === 'macro' ? 'PAXGUSDT' : null);   // the gold contract is too young for the monthly view
+    var key = sym+'|'+L.tf+(proxy ? '|p' : ''), c = cache[key];
     var ttl = L.ttl || 0;
     if(c && !force && ttl && (Date.now()-c.t) < ttl) return c;
     var src, rows;
-    var proxy = proxyFor(sym);
     if(!isForex(sym)){ src='Binance'; rows = await fetchBinance(sym, L); }
     else if(proxy){ src='Binance '+proxy+' proxy'; rows = await fetchBinance(proxy, L); }
     else if(!tdKey() && !(window.OMEGA_LAPI && window.OMEGA_LAPI.candles(sym))) throw new Error('NO_KEY');
@@ -18428,10 +18446,12 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
 
   // ── one market ──
   var states = lsGet(ST_KEY, {});       // symbol -> last computed state (small; persisted)
+  Object.keys(states).forEach(function(k){ var x = states[k]; if(!x || !(Date.now() - x.t < 72e5)) delete states[k]; });   // a reading over two hours old is read again, not shown
   async function scanMarket(sym, opts){
     opts = opts || {};
     var st = { symbol:sym, asset: isForex(sym)?'forex':'crypto', t:Date.now(), tfs:{}, errors:[] , src:null };
     var rows = {};
+    if(isGold(sym)){ goldOut = false; try{ await getRows(sym, LADDER[5], true); }catch(eg){ goldOut = true; } }
     for(var i=0;i<LADDER.length;i++){
       var L = LADDER[i];
       var isExec = EXEC_TFS.indexOf(L.tf) > -1;
@@ -18452,6 +18472,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     // A market that could not be read must say so — never fall through to
     // NONE, which would read as 'scanned and quiet'.
     if(st.noKey){ st.level = alertLevel(st); states[sym] = st; persistStates(); return st; }
+    if(isGold(sym) && !goldOut && /Live API/.test(st.src || '')) st.src = 'Gold contract; long view from PAXG';
     st.tfs['1Y'] = yearState(rows['1M']);
     st.macro = combine([st.tfs['1Y'].dir, (st.tfs['1M']||{}).dir, (st.tfs['1W']||{}).dir]);
     st.structure = (st.tfs['1D']||{}).dir || 'unknown';
@@ -18467,6 +18488,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
                      sig: a.sweep ? (sym+'|'+a.sweep.time+'|'+a.direction) : null,
                      gate: a.verdict==='counter-trend' ? (a.flagReason==='session'?'outside session window':'4H trend disagrees') : a.verdict==='void' ? (a.rejectGate||'invalid') : null } : null;
     st.spot = rows['15M'] && rows['15M'].length ? rows['15M'][rows['15M'].length-1].c : null;
+    if(a && a.verdict === 'ready') st.over = window.OMEGA_OVER(a.direction, a.levels, rows['15M'], a.acceptance && a.acceptance.at);
     st.level = alertLevel(st);
     st.alignment = alignment(st);
     states[sym] = st; persistStates();
@@ -18483,6 +18505,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
 
   // ── alert levels: what the method itself says, plus proximity ──
   //  TRIGGERED  CREED confirmed a setup (every gate passed)
+  //  OVER       it was confirmed, but price has since finished it or left it behind
   //  DEVELOPING CREED saw a sweep and is waiting for acceptance
   //  WATCH      price is near a 4H liquidity objective — a sweep is possible
   //  REJECTED   a setup formed but a gate turned it down
@@ -18493,7 +18516,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(st.budgetHit) return 'BUDGET';
     var cr = st.creed;
     if(!cr){ return (st.errors && st.errors.length) ? 'NO DATA' : 'INSUFFICIENT'; }
-    if(cr.verdict === 'ready') return 'TRIGGERED';
+    if(cr.verdict === 'ready') return st.over ? 'OVER' : 'TRIGGERED';
     if(cr.verdict === 'armed') return 'DEVELOPING';
     if(cr.verdict === 'counter-trend' || cr.verdict === 'void') return 'REJECTED';
     if(cr.bf && st.spot != null && cr.bf.h > 0){
@@ -18697,8 +18720,8 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   }
 
   // ── page ──
-  var LEVEL_CLS = { TRIGGERED:'good', DEVELOPING:'warn', WATCH:'watch', REJECTED:'bad', NONE:'', 'NO KEY':'dim', 'NO DATA':'dim', INSUFFICIENT:'dim', BUDGET:'dim' };
-  var LEVEL_RANK = { TRIGGERED:0, DEVELOPING:1, WATCH:2, REJECTED:3, NONE:4, INSUFFICIENT:5, 'NO DATA':6, BUDGET:7, 'NO KEY':8 };
+  var LEVEL_CLS = { TRIGGERED:'good', DEVELOPING:'warn', WATCH:'watch', REJECTED:'bad', OVER:'dim', NONE:'', 'NO KEY':'dim', 'NO DATA':'dim', INSUFFICIENT:'dim', BUDGET:'dim' };
+  var LEVEL_RANK = { TRIGGERED:0, DEVELOPING:1, WATCH:2, REJECTED:3, OVER:3.5, NONE:4, INSUFFICIENT:5, 'NO DATA':6, BUDGET:7, 'NO KEY':8 };
   // TRIGGERED ranks 0, so `LEVEL_RANK[x] || 9` would push it to the bottom.
   function rankOf(l){ return (l in LEVEL_RANK) ? LEVEL_RANK[l] : 9; }
   function arrow(d){ return d==='bullish'?'\u25b2':d==='bearish'?'\u25bc':d==='mixed'?'\u25c6':'\u00b7'; }
@@ -18713,6 +18736,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(lvl==='TRIGGERED' && cr.levels) why = String(cr.direction).toUpperCase()+' \u00b7 E '+px(cr.levels.entry)+' \u00b7 S '+px(cr.levels.stop)+' \u00b7 T '+px(cr.levels.target)+' \u00b7 '+(isFinite(cr.levels.rr)?Number(cr.levels.rr).toFixed(2)+'R':'R:R n/a');
     else if(lvl==='DEVELOPING') why = 'Sweep seen \u2014 waiting for acceptance back inside. Invalidated if price accepts beyond the swept level.';
     else if(lvl==='WATCH') why = 'Price is near a 4H liquidity objective; a sweep is possible.';
+    else if(lvl==='OVER') why = 'A setup was confirmed here, but '+s.over+'. Not a trade now.';
     else if(lvl==='REJECTED') why = 'Setup turned down: '+(cr.gate||'gate');
     else if(lvl==='NO KEY') why = 'Not scanned: this pair has a free daily rate but no free candles. Its price is on the Forex page.';
     else if(lvl==='BUDGET') why = 'Today\u2019s forex allowance is used; resumes after 00:00 UTC.';
@@ -22241,6 +22265,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     } else unknown.push('The CREED Scanner has no reading for '+sym+'.');
     var C = window.OMEGA_CREED;
     safe(function(){ C.slots().forEach(function(sl, i){ if(norm(sl.symbol) !== N) return; var snap = C.snapshot(i), a = snap && snap.a; if(!a) return;
+      if(a.verdict === 'ready' && window.OMEGA_OVER(a.direction, a.levels, snap.m15, a.acceptance && a.acceptance.at)) return;
       if(a.verdict === 'ready'){ ev.push({ src:'CREED desk', product:'creed', dir:a.direction, w:2, text:'Your CREED desk shows a ready '+String(a.direction).toUpperCase()+' setup.' }); if(a.levels) levels = { from:'CREED desk', stop:a.levels.stop, entry:a.levels.entry }; }
       else if(a.verdict === 'armed') ev.push({ src:'CREED desk', product:'creed', dir:a.direction, w:1, text:'Your CREED desk is armed (sweep, waiting for acceptance).' }); }); });
     // OMEGA's own live signal, and what the Lab says about today's conditions
@@ -23676,7 +23701,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function lsSet(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
   var LAST_KEY = 'omega_research_pkg_last_v1';
   function L(){ return window.OMEGA_LAB; }
-  var BUILD = 'v6.5.126 \u00b7 build 2026-12-24 12:00 UTC';   // rewritten by the build stamp on every release
+  var BUILD = 'v6.5.126 \u00b7 build 2026-12-24 17:00 UTC';   // rewritten by the build stamp on every release
   function buildStamp(){ return BUILD; }
   function status(row){
     if(!row) return 'NOT TESTED';
@@ -23961,35 +23986,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     PROMPTS:{ analyst:ANALYST, adversary:ADVERSARY }, DAILY_CAP:DAILY_CAP, __reset:function(){ lsSet(LOG_KEY, []); lsSet(DAY_KEY, null); } };
 })();
 </script>
-<script>/* ═══ PATTERN ENGINE · PATTERN PREDICTIONS · SKEPTIC ═══
-   1. RECOGNISE — on closed 1H bars, with swings confirmed 3 bars later (no
-      hindsight): sweeps of a prior swing high/low, failed and accepted
-      breakouts of the 20-hour range, double tops/bottoms (equal highs/lows),
-      changes of character (CHoCH), and expansion out of compression. Recent
-      events are told as a sequence, not as isolated labels.
-   2. PREDICT — for each kind of event, what followed in stored history:
-      how often price went 1 ATR up first / down first / neither within 12h,
-      the average result of a long and a short (stop 1 ATR, target 1.5 ATR,
-      24h, stop first, after the Lab's own cost model), and the median hours a
-      winning trade took. Always beside the same numbers for EVERY hour, so a
-      pattern is only interesting if it differs from a random hour.
-   3. DOUBT — the skeptic lists every reason the prediction may be wrong and
-      says so plainly when the history is indistinguishable from chance.
-      The test counts TIME, not cases: twenty crypto markets sweeping a low in
-      the same hour are one event seen twenty times, and trades close together
-      in time share their luck. The average result per case is what is
-      tested, but its uncertainty is measured across WEEKS, not cases;
-      streaks of good weeks widen it, and the bar rises with the number of
-      things tested.
-   4. CONTEXT — the same pattern in different surroundings: with or against the
-      trend, on heavy or light volume, with aggressive flow agreeing or being
-      absorbed, in calm or wild volatility. "When does a double top actually
-      work?" is answered from history, under a stricter bar still, because
-      hundreds of pattern-and-context combinations are being tried at once.
-   A pattern's history speaks about entering at the close of the hour it
-   appeared. Hours later that entry is gone, so an older pattern is described
-   but never counted as a reason to trade.
-   Patterns are observations and hypotheses. They never create signals. */
+<script>/* ═══ PATTERN ENGINE · PATTERN PREDICTIONS · SKEPTIC ═══ */
 (function(){
   'use strict';
   function el(id){ return document.getElementById(id); }
@@ -25695,44 +25692,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   window.OMEGA_FLOW = { readNow:readNow, evidence:evidence, danger:danger, render:render, selected:selected, universe:universe, runs:function(){ return runs; }, last:function(){ return last; }, __reset:function(){ runs = {}; lsSet(RUN_KEY, runs); } };
 })();
 </script>
-<script>/* ═══ ENTRY QUALITY — was the direction right, and the entry or the stop wrong? ═══
-   A losing trade can be wrong in two different ways. Either the market went the
-   other way (direction wrong), or it went the right way only after first taking
-   the stop (direction right, entry or stop wrong). They need different fixes, and
-   a win rate cannot tell them apart. This measures it, trade by trade:
-   1. DIAGNOSIS. After every stop-out the bars that followed are read: did price
-      go on to the original target (within 24 hours, before running a further 1R
-      beyond the stop)? How far against did the trades that WON go first?
-   2. ALTERNATIVES on the very same setups, same target, same exit rules:
-        A  as taken
-        B  stop 0.5 ATR wider
-        C  stop just beyond the next swing point behind the stop (B when there is none)
-        D  limit order halfway to the stop, waiting up to 2 hours (unfilled = no trade)
-        E  wait for a 15-minute close 0.25 ATR in the trade's favour, up to 2 hours
-           (a stop touched first = no trade)
-        F  as taken, plus one re-entry if the stop is swept and price closes back
-           inside within an hour (stop beyond the sweep's extreme)
-      and two on the TARGET side — the question "the direction is right, the take
-      profit is the problem":
-        G  the 3-tier take profit: a third out at TP1, a third at TP2, the rest at the
-           target (CREED's own tier plan; breakeven after 1R as taught)
-        H  target at 1R
-      Every result is in R of that version's own risk, after costs, stop assumed
-      hit first when one bar holds both, and breakeven only where the product uses
-      it (CREED after 1R, as taught).
-   3. CHECK. Trades are put in time order; an alternative counts as better only
-      if it beats "as taken" on the LATER 30% of trades — paired trade by trade,
-      weeks as the sample, by enough to survive five alternatives being tried —
-      and was also ahead on the earlier 70%, and in each asset class with enough
-      trades. Anything less is reported as not proven. Seven alternatives are tried,
-      so the bar is set for seven.
-   4. CONTEXT. Every setup also carries what was true when it was decided (session,
-      weekday, 1H volatility, 4H trend against or with the trade, stop size, planned
-      R, the last 24 hours' move) — only from bars already closed — for the CREED
-      context study.
-   Samples: CREED replayed on stored history with your current rules (the large
-   sample), and your own journal trades — CREED and OMEGA kept apart.
-   Research only. Nothing here changes CREED's rules, OMEGA's signals, or any bot. */
+<script>/* ═══ ENTRY QUALITY — was the direction right, and the entry or the stop wrong? ═══ */
 (function(){
   'use strict';
   function el(id){ return document.getElementById(id); }
@@ -26533,12 +26493,15 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function collect(){
     if(Object.keys(EVC).length > 400) EVC = {};
     var items = [], now = Date.now();
-    function add(x){ if(!x.dir || !isFinite(x.entry) || !isFinite(x.stop) || !isFinite(x.target)) return; x.rr = rr(x.entry, x.stop, x.target); if(!(x.rr > 0)) return; items.push(x); }
+    function add(x){ if(!x.dir || !isFinite(x.entry) || !isFinite(x.stop) || !isFinite(x.target)) return; x.rr = rr(x.entry, x.stop, x.target); if(!(x.rr > 0)) return;
+      var q = x.now ? null : safe(function(){ return window.OMEGA_INTEL.rows(x.sym, '15M') || window.OMEGA_INTEL.rows(x.sym, '1H'); }); if(q && q.length) x.now = +q[q.length-1].c;
+      if(x.now > 0){ var up = x.dir === 'long'; if(up ? (x.now <= x.stop || x.now >= x.target) : (x.now >= x.stop || x.now <= x.target)) return; }
+      items.push(x); }
     // 1. CREED — the Scanner and the desk
     var R = safe(function(){ return window.OMEGA_RADAR.states(); }) || {};
-    Object.keys(R).forEach(function(sym){ var st = R[sym], c = st && st.creed; if(!c || c.verdict !== 'ready' || !c.levels) return; var t = st.t || now;
+    Object.keys(R).forEach(function(sym){ var st = R[sym], c = st && st.creed; if(!c || st.level !== 'TRIGGERED' || !c.levels || now - (st.t || 0) > 72e5) return; var t = st.t || now;
       var rec = creedRecord(sym), v = ctxLite(t, c.direction, c.levels.entry, c.levels.stop, c.levels.target, sym);
-      add({ sym:sym, dir:dirOf(c.direction), entry:c.levels.entry, stop:c.levels.stop, target:c.levels.target, src:'CREED Scanner', grade:'creed', t:t,
+      add({ sym:sym, dir:dirOf(c.direction), entry:c.levels.entry, stop:c.levels.stop, target:c.levels.target, src:'CREED Scanner', grade:'creed', t:t, now:st.spot,
         why:c.reason || 'Every CREED gate passed.', record: rec ? 'Replay on '+(rec.years ? rec.years.toFixed(1)+' yrs' : 'stored history')+': '+rec.n+(rec.onTime ? ' setups shown on time, ' : ' setups as taught (counts hindsight), ')+sgn(rec.avg)+' a setup'+(rec.onTime ? ' after costs' : '')+(rec.late && rec.late.n ? ' (latest 30%: '+sgn(rec.late.avg)+')' : '') : 'No replay on stored history for this market yet.',
         notes:contextNotes(v), open:'radar' }); });
     safe(function(){ (window.OMEGA_COMMAND.creedSlots() || []).forEach(function(r){ if(r.verdict !== 'ready' || !r.levels) return; if(items.some(function(x){ return x.sym === r.symbol && x.grade === 'creed'; })) return;
@@ -26582,7 +26545,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function card(x){ var g = gradeOf(x.grade), avoid = x.notes.some(function(n){ return n.dir === 'avoid'; });
     return '<div class="tb-item g-'+x.grade+'"><div class="tb-top"><b>'+esc(x.sym)+'</b> <span class="'+(x.dir === 'long' ? 'bull' : 'bear')+'">'+(x.dir === 'long' ? '▲ LONG' : '▼ SHORT')+'</span>' +
       ' <span class="tb-grade">'+esc(g.label)+'</span>'+(x.conflict ? ' <span class="tb-warn">CONFLICT</span>' : '')+(avoid ? ' <span class="tb-warn">CONTEXT SAYS AVOID</span>' : '')+'</div>' +
-      '<div class="tb-plan mono">Entry '+px(x.entry)+' · Stop '+px(x.stop)+' · Target '+px(x.target)+' · '+x.rr.toFixed(2)+'R</div>' +
+      '<div class="tb-plan mono">Entry '+px(x.entry)+' · Stop '+px(x.stop)+' · Target '+px(x.target)+' · '+x.rr.toFixed(2)+'R'+(x.now > 0 ? ' · Price now '+px(x.now) : '')+'</div>' +
       '<div class="tb-why">'+esc(x.src)+' — '+esc(x.why)+'</div><div class="tb-rec dim">'+esc(x.record)+'</div>' +
       (x.notes.length ? '<div class="tb-rec">'+x.notes.map(function(n){ return '<span class="'+(n.dir === 'favour' ? 'bull' : 'bear')+'">'+esc(n.text)+'</span>'; }).join('<br>')+'</div>' : '') +
       '<div class="tb-act"><button type="button" class="btn-ghost" data-tb-open="'+esc(x.open)+'">Open</button><button type="button" class="btn-ghost" data-tb-copy="'+esc(x.sym+' '+x.dir.toUpperCase()+' entry '+px(x.entry)+' stop '+px(x.stop)+' target '+px(x.target)+' ('+x.rr.toFixed(2)+'R) — '+x.src+', '+g.label)+'">Copy</button></div></div>'; }

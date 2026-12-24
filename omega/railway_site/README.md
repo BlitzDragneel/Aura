@@ -17,6 +17,8 @@ Change notes, 6.5.126 (24 December 2026)
 - Never shown openly, because their terms don't allow it: Binance, Bybit, OKX, Swissquote, Yahoo, Twelve Data. The app reads Binance from the owner's own browser.
 - `/open/*`, `/bots/feed`, `/assets*`, `/watch/now.json`, `/watch/next.json` and `/alarms.json` need no password. Saved exchange data still does.
 - The Signal Auditor still needs the owner's token: it writes to the owner's own server.
+- A CREED setup stays confirmed for up to four days in the engine. The Scanner, Home and Intelligence now drop it once price has traded at its stop or target, moved further from the entry than the stop distance, or a day has passed (`OMEGA_OVER`). On real candles of Nov 23 to Dec 24, 89 of 113 hourly looks with a confirmed setup were already past it.
+- Gold in the Scanner is read from the gold contract, as on the Forex page. PAXG is used for the monthly and weekly view, and for everything only if the contract doesn't answer.
 - CREED's logic is unchanged. Only words around it changed (`kits/original/tools/creedwords.js` proves it).
 
 Change notes, 24 December 2026
