@@ -1172,3 +1172,15 @@ Gold minutes 2006 to Nov 2026 (5m, 15m, 1h, 4h), EURUSD GBPUSD USDJPY AUDUSD 1h,
 Warnings, against a coin (gold 15m / 1h / others): shorting a flag's dip t -3.2 / -2.6 / -4.7 (holds); shorting a vertical rise +0.4 / -2.4 / -5.3 (mostly holds); buying a weak poke -2.2 / +0.4 / -1.6.
 Wrong way round: buying the second high +1.7 / +3.1 / +6.1, riding a 3-ATR candle +0.1 / +3.6 / +7.4. Moves go on a little more often than they turn; costs eat it.
 Follow-ups locked first: both on 50 fresh coins, 1h -0.06 and -0.16 R, 4h 0.00 and -0.06 R; spike ride 4h on 26 large coins 0.00 R (t -0.1). FAIL. (BTC, ETH, SOL 4h +0.18 R t 2.6, gold 4h +0.13 R t 2.0, seen first.)
+
+## E213 Gold after a hard NAS100 fall (24 Dec 2026): FAIL, no rush into gold you can still catch
+452 NAS100 falls of 1.5 deviations or more, 2001-2026; gold entered at its reopening the same evening. Net bp a trade (weekly t):
+| rule | n | all | 2001-10 | 2011-18 | 2019-26 | silver |
+|---|---|---|---|---|---|---|
+| buy, next session's close | 452 | -14 (-2.8) | -18 | -15 | -10 (-1.0) | -35 (-3.7) |
+| buy, 3 sessions | 381 | -6 (-0.6) | -7 | -18 | +9 (0.5) | -26 (-1.3) |
+| buy, 5 sessions | 314 | +5 (0.4) | +10 | -25 | +29 (1.1) | -12 (-0.4) |
+| short, next session's close | 452 | +5 (0.9) | +8 | +5 | +0 | +13 (1.4) |
+| short, 5 sessions | 314 | -25 (-1.7) | -30 | +5 | -49 | -20 |
+On the day of the fall gold gained just 6 bp on average, and it slips about 9 bp before costs in the next session: too little to short, and wrong for buying.
+Note for later work: GC=F's daily close is set BEFORE the US stock close, so a rule that buys gold at the same day's close on a stock signal looks ahead.
