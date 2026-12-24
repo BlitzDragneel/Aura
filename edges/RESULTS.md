@@ -1184,3 +1184,16 @@ Follow-ups locked first: both on 50 fresh coins, 1h -0.06 and -0.16 R, 4h 0.00 a
 | short, 5 sessions | 314 | -25 (-1.7) | -30 | +5 | -49 | -20 |
 On the day of the fall gold gained just 6 bp on average, and it slips about 9 bp before costs in the next session: too little to short, and wrong for buying.
 Note for later work: GC=F's daily close is set BEFORE the US stock close, so a rule that buys gold at the same day's close on a stock signal looks ahead.
+
+## E214 The four daily trades as one small account (24 Dec 2026): description, flattering by design
+NAS100 dip, turn of month, Bitcoin breakout, Bitcoin dip; May 2015 to Dec 2026, after costs. Chosen on these same years, and the two Bitcoin rules FAILED their bars.
+Each trade sized so that a loss of three normal days costs R% of the account. About 38 trades a year; weekly correlations between rules at most 0.12.
+| R | past return a year | worst drop | losing years | next year if the edge is HALF as good: middle | 1 year in 20 worse than | losing chance |
+|---|---|---|---|---|---|---|
+| 1% | +10.6% | -9% | 2 of 12 | +4.5% | -6.5% | 26% |
+| 2% | +21.7% | -16% | 2 of 12 | +8.7% | -13% | 27% |
+| 3% | +33.3% | -24% | 2 of 12 | +12% | -19% | 28% |
+| 5% | +57.4% | -37% | 2 of 12 | +18% | -31% | 31% |
+By rule at 1%: Bitcoin breakout +6.3% a year, turn of month +1.9%, Bitcoin dip +1.5%, NAS100 dip +0.6%. The two index rules alone: +2.5%, worst drop -7%.
+So more than half of it is the Bitcoin breakout, mostly 2016-17 and 2019-20. What does hold up is the principle: several small, unrelated trades give a steadier account
+than one trade with bigger size. Nothing changes live. The paper records E195, E198, E201 and E211 decide.
