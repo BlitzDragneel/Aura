@@ -1,31 +1,5 @@
 {
  "orders": {
-  "9131ea0b139f4b57": {
-   "id": "9131ea0b139f4b57",
-   "strategy": "panic_h1",
-   "sym": "ALLOUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 29.318923,
-   "price": 0.17053833,
-   "placed_at": "2026-12-24T08:00:00+00:00",
-   "expires_at": "2026-12-24T11:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 0.08526917,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-24T07:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r24 -11.4% <= own q10 -8.7%; sigma 1.47%",
-   "valid_for_bars": 3,
-   "ref_price": 0.17563,
-   "tf": "1h",
-   "src_tf": "1h"
-  },
   "f842ab5e64524846": {
    "id": "f842ab5e64524846",
    "strategy": "panic_h1",
@@ -49,6 +23,32 @@
    "note": "r24 -6.3% <= own q10 -5.4%; sigma 2.23%",
    "valid_for_bars": 3,
    "ref_price": 0.09122,
+   "tf": "1h",
+   "src_tf": "1h"
+  },
+  "36f13798f22449f7": {
+   "id": "36f13798f22449f7",
+   "strategy": "panic_h1",
+   "sym": "DGAIUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 7.25595,
+   "price": 0.68908967,
+   "placed_at": "2026-12-24T11:00:00+00:00",
+   "expires_at": "2026-12-24T14:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.34454484,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-24T10:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -11.8% <= own q10 -6.8%; sigma 0.99%",
+   "valid_for_bars": 3,
+   "ref_price": 0.7029,
    "tf": "1h",
    "src_tf": "1h"
   }
@@ -24467,11 +24467,8 @@
    "exit_reach_price": 0.9942
   }
  ],
- "last_bar": "2026-12-24T09:00:00+00:00",
+ "last_bar": "2026-12-24T10:00:00+00:00",
  "seen": [
-  "panic15m_watch|ATOMUSDT|2026-12-20T22:15:00+00:00",
-  "panic15m_watch|OPUSDT|2026-12-20T22:15:00+00:00",
-  "panic5m_watch|ATOMUSDT|2026-12-20T22:25:00+00:00",
   "panic5m_watch|OPUSDT|2026-12-20T22:25:00+00:00",
   "panic5m_watch|ATOMUSDT|2026-12-20T22:30:00+00:00",
   "panic5m_watch|OPUSDT|2026-12-20T22:30:00+00:00",
@@ -29468,17 +29465,20 @@
   "panic_h1|CAPUSDT|2026-12-24T09:00:00+00:00",
   "panic_h1|DGAIUSDT|2026-12-24T09:00:00+00:00",
   "panic_h1|BASEDUSDT|2026-12-24T09:00:00+00:00",
-  "panic_h1|DNAUSDT|2026-12-24T09:00:00+00:00"
+  "panic_h1|DNAUSDT|2026-12-24T09:00:00+00:00",
+  "panic_h1|CAPUSDT|2026-12-24T10:00:00+00:00",
+  "panic_h1|DGAIUSDT|2026-12-24T10:00:00+00:00",
+  "panic_h1|DNAUSDT|2026-12-24T10:00:00+00:00"
  ],
  "mode": "paper",
  "last_bars": {
-  "climax_a": "2026-12-24T09:00:00+00:00",
-  "panic_h1": "2026-12-24T09:00:00+00:00",
-  "panic_h3": "2026-12-24T09:00:00+00:00",
-  "upscout_watch": "2026-12-24T09:00:00+00:00",
-  "breadth15m_watch": "2026-12-24T10:30:00+00:00",
-  "panic15m_watch": "2026-12-24T10:30:00+00:00",
-  "panic5m_watch": "2026-12-24T10:40:00+00:00",
-  "btc_gold_invvol": "2026-12-24T09:00:00+00:00"
+  "climax_a": "2026-12-24T10:00:00+00:00",
+  "panic_h1": "2026-12-24T10:00:00+00:00",
+  "panic_h3": "2026-12-24T10:00:00+00:00",
+  "upscout_watch": "2026-12-24T10:00:00+00:00",
+  "breadth15m_watch": "2026-12-24T10:45:00+00:00",
+  "panic15m_watch": "2026-12-24T10:45:00+00:00",
+  "panic5m_watch": "2026-12-24T10:55:00+00:00",
+  "btc_gold_invvol": "2026-12-24T10:00:00+00:00"
  }
 }

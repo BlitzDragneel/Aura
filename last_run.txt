@@ -1,11 +1,47 @@
+{"t": "2026-12-24T11:01:28Z", "event": "expired", "order": "9131ea0b139f4b57", "sym": "ALLOUSDT", "strategy": "panic_h1", "price": 0.17053833}
+{"t": "2026-12-24T11:01:28Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "CAPUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-24T11:01:28Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "DGAIUSDT", "kind": "limit", "qty": 7.25595, "price": 0.68908967, "ref": 0.7029, "stop": 0.34454484, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-24T14:00:00+00:00", "why": "r24 -11.8% <= own q10 -6.8%; sigma 0.99%"}
+{"t": "2026-12-24T11:01:28Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "DNAUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
- "bar": "2026-12-24T09:00:00+00:00",
+ "bar": "2026-12-24T10:00:00+00:00",
  "evaluated": {
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
  },
- "placed": [],
+ "placed": [
+  {
+   "id": "36f13798f22449f7",
+   "strategy": "panic_h1",
+   "sym": "DGAIUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 7.25595,
+   "price": 0.68908967,
+   "placed_at": "2026-12-24T11:00:00+00:00",
+   "expires_at": "2026-12-24T14:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.34454484,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-24T10:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -11.8% <= own q10 -6.8%; sigma 0.99%",
+   "valid_for_bars": 3,
+   "ref_price": 0.7029,
+   "tf": "1h",
+   "src_tf": "1h"
+  }
+ ],
  "open": 4,
  "resting": 2
 }
