@@ -121278,6 +121278,74 @@
    ],
    "day": "2026-12-24",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "US30-S2-1798086600000",
+   "symbol": "US30",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798086600000,
+   "ref_price": 50250.62,
+   "stop": 50148.55,
+   "targets": [
+    50326.66,
+    50359.63,
+    50419.65
+   ],
+   "R": 102.071,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "seen_ms": 1798087563168,
+   "basis": 399.4,
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "US30-S3-1798086600000",
+   "symbol": "US30",
+   "setup": "S3",
+   "side": "sell",
+   "why": "stretched far above its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1798086600000,
+   "ref_price": 50250.62,
+   "stop": 50352.69,
+   "targets": [
+    50217.65,
+    50184.58,
+    50123.64
+   ],
+   "R": 102.071,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "seen_ms": 1798087563168,
+   "basis": 399.4,
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -122183,7 +122251,7 @@
    "win": 0.663,
    "total_R": -60.37
   },
-  "open": 15
+  "open": 17
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -122735,15 +122803,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S7 against": {
-   "state": "muted",
-   "n": 41,
-   "avg_R": -0.18,
-   "t": -1.59,
-   "win": 0.512,
-   "total_R": -7.39,
-   "signals": 98
-  },
   "S2 against": {
    "state": "muted",
    "n": 116,
@@ -122752,6 +122811,15 @@
    "win": 0.474,
    "total_R": -30.2,
    "signals": 226
+  },
+  "S7 against": {
+   "state": "muted",
+   "n": 41,
+   "avg_R": -0.18,
+   "t": -1.59,
+   "win": 0.512,
+   "total_R": -7.39,
+   "signals": 98
   }
  },
  "adapt_log": [

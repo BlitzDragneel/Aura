@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 04:31 UTC
+Updated 2026-12-24 04:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-24 04:31 UTC
 
 ## Latest signals
 
+- 24 Dec 04:30 US30 sell S3 @ 50250.62 SL 50352.69 → open
+- 24 Dec 04:30 US30 buy S2 @ 50250.62 SL 50148.55 → open
 - 24 Dec 04:30 XRPUSD sell S3 @ 0.7834 SL 0.789343 → open
 - 24 Dec 04:15 XRPUSD buy S2 @ 0.7809 SL 0.774957 → open
 - 24 Dec 04:00 LINKUSD buy S1 @ 7.739 SL 7.6722 → open
@@ -170,5 +172,3 @@ Updated 2026-12-24 04:31 UTC
 - 23 Dec 07:30 SOLUSD buy S5 @ 58.95 SL 57.93 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 168 closed, avg +0.04R, 67% won.
 - 23 Dec 07:30 ETHUSD buy S5 @ 1526.91 SL 1504.51 → closed SL -1.04R. Stopped out after 362 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 172 closed, avg +0.04R, 67% won.
 - 23 Dec 07:15 US30 sell S3 @ 49835.64 SL 49935.31 → closed TP1+BE +0.37R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 285 closed, avg -0.04R, 67% won.
-- 23 Dec 07:30 BTCUSD buy S5 @ 47380.9 SL 46624.95 → closed SL -1.01R. Stopped out after 420 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 174 closed, avg +0.03R, 67% won.
-- 23 Dec 07:30 XAGUSD buy S5 @ 41.38 SL 41.125 → closed TP1+BE -0.01R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 142 closed, avg -0.01R, 70% won.
