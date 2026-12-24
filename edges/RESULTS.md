@@ -1014,3 +1014,9 @@ Every rule misses t >= 2 in 2023-26. T1 passes all the rest (luck: any rule in 2
 Differences from E51/E92, which failed: daily closes and longer holds instead of 4h with ATR trails or 1-5 days. The second set leaves out dead coins, which flatters it.
 Even if real it is a holding-type trade: in the market 41% of the time, about 7 entries a year, and a -58% worst drop at 1x, so leverage would have ruined it.
 Paper record from 24 Dec: E201, `edges/siglab/btctrend.py`. Yahoo was limiting this machine; data came from Bitstamp and Binance's archive (plan amended first).
+
+## E202 Gold dips while the dollar is weak, held for days (24 Dec 2026): FAIL, nothing there
+GC=F 2000-2026, net bp (weekly t): three lower closes in an up-trend with a weak dollar +7 (0.4), n 117; without gold's own filter +9 (0.6), n 142; RSI(2) < 10
++6 (0.3), n 110. Above gold's drift: +3, +5, +1. With the dollar STRONG the same dips made +36 (1.3), +5 (0.2), +37 (1.4): the filter points the wrong way if anywhere.
+So the dollar link in E194 describes moves that happen together; it does not time dips. Platinum and palladium were not fetched (Yahoo limited the
+machine) and are not needed for a fail. Dip-buying after E193 and E202: works on stock indices, not on gold. No more gold dip variants.
