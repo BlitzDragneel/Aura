@@ -8,10 +8,16 @@ within a minute or two; the next one about 15 minutes later), so a restart canno
 sent only once the channel accepted it; otherwise the call answers 502 and the bots' retry sends it again. The channel credentials live only in this service's environment
 (TELEGRAM_BOT_TOKEN, TELEGRAM_CHAT_ID, optional WHATSAPP_PHONE, CALLMEBOT_APIKEY). The endpoint takes no message text,
 so calling it can only deliver the bots' own recent messages.
+
+GET /alerts/paper?sha=<commit> delivers the paper bot's trades (bot-state/alerts/paper.json, written by
+edges/alerts/paper_trades.py) to the owner's PRIVATE chat and to nothing else. The chat is TELEGRAM_PRIVATE_CHAT_ID when
+set, else TELEGRAM_CHAT_ID when that one is private, else the private chat of the person who created the channel the bot
+posts in. Telegram itself must say it is a private chat; a group or channel is refused, whatever the settings say.
 """
 from __future__ import annotations
 
 import datetime as dt
+import json
 import os
 import re
 import threading
@@ -49,11 +55,48 @@ def _status(call) -> int:
         return 0
 
 
+PAPER_MARK = "\U0001F4C4 Paper"          # every paper message starts with this; anything else is never sent
+PAPER_MAX_AGE_H = 3
+
+
+def private_chat(c: httpx.Client, tok: str):
+    """(chat id, how it was found) of the owner's private chat, or (None, what is missing). Never a group or channel."""
+    def ask(method, **p):
+        try:
+            r = c.post(f"https://api.telegram.org/bot{tok}/{method}", json=p)
+            return r.json().get("result") if r.status_code == 200 else None
+        except (httpx.HTTPError, ValueError):
+            return None
+    own, main = (os.environ.get("TELEGRAM_PRIVATE_CHAT_ID") or "").strip(), (os.environ.get("TELEGRAM_CHAT_ID") or "").strip()
+    if own:
+        cand, how = own, "set by the owner"
+    elif re.fullmatch(r"\d+", main):
+        cand, how = main, "the bot's usual chat, which is private"
+    else:
+        admins = ask("getChatAdministrators", chat_id=main)
+        if admins is None:
+            return None, "Telegram would not say who runs the channel"
+        made = [a["user"] for a in admins if a.get("status") == "creator" and not a.get("user", {}).get("is_bot")]
+        if len(made) != 1:
+            return None, "the channel's owner is hidden"
+        cand, how = str(made[0]["id"]), "the person who created the bot's channel"
+    if not re.fullmatch(r"\d+", cand):                              # groups and channels have negative ids or @names
+        return None, "that chat is a group or a channel, not a private one"
+    chat = ask("getChat", chat_id=int(cand))
+    if chat is None:
+        return None, "the owner has not pressed Start in the bot's own chat yet"
+    if chat.get("type") != "private":
+        return None, "that chat is a group or a channel, not a private one"
+    return int(cand), how
+
+
 def router(client: httpx.Client | None = None) -> APIRouter:
     r = APIRouter(prefix="/alerts")
     c = client or httpx.Client(timeout=20)
     sent: dict = {}           # what was forwarded, and when
     lock, state = threading.Lock(), dict(warm=False)
+    paper_sent: dict = {}
+    who: dict = {}
 
     @r.get("/pump")
     def pump(sha: str = Query(..., pattern=r"^[0-9a-f]{40}$")):
@@ -102,6 +145,54 @@ def router(client: httpx.Client | None = None) -> APIRouter:
             state["warm"] = state["warm"] or not failed
         if failed:
             raise HTTPException(502, f"{failed} message(s) not accepted by the channel; call again")
+        return res
+
+    @r.get("/paper")
+    def paper(sha: str = Query(..., pattern=r"^[0-9a-f]{40}$")):
+        """Answers which message ids went out, so the bots can mark them and never send one twice."""
+        tok = os.environ.get("TELEGRAM_BOT_TOKEN")
+        if not tok:
+            raise HTTPException(503, "no channel configured on this service")
+        g = c.get(f"{RAW}/{sha}/alerts/paper.json")
+        if g.status_code != 200:
+            raise HTTPException(404, "no paper messages at that commit")
+        try:
+            msgs = json.loads(g.text)["messages"]
+        except (ValueError, KeyError, TypeError):
+            raise HTTPException(422, "that file is not readable")
+        now = dt.datetime.now(dt.timezone.utc)
+        res = dict(sent=[], refused=[], chat=None)
+        with lock:
+            if not who.get("id"):
+                who["id"], who["how"] = private_chat(c, tok)
+                print(f"paper trades: {'private chat found, ' if who['id'] else 'NOT sending, '}{who['how']}", flush=True)
+            res["chat"] = who["how"]
+            if not who["id"]:
+                res["refused"] = [str(m.get("id")) for m in msgs if m.get("state") == "new"]
+                return res
+            for m in msgs[-60:]:
+                mid, text = str(m.get("id", "")), str(m.get("text", ""))
+                try:
+                    age = (now - dt.datetime.fromisoformat(str(m.get("at")))).total_seconds()
+                except (ValueError, TypeError):
+                    continue
+                if m.get("state") != "new" or not mid or not text.startswith(PAPER_MARK) or not -300 < age < PAPER_MAX_AGE_H * 3600:
+                    continue
+                if mid in paper_sent:
+                    res["sent"].append(mid)
+                    continue
+                code = _status(lambda: c.post(f"https://api.telegram.org/bot{tok}/sendMessage", json=dict(
+                    chat_id=who["id"], text=text[:4000], disable_notification=bool(m.get("quiet")))))
+                if code == 200:
+                    paper_sent[mid] = now
+                    res["sent"].append(mid)
+                else:
+                    res["refused"].append(mid)
+                    if code in (400, 403):                           # blocked, or the chat is gone: look again next time
+                        who.clear()
+                        break
+            for k in [k for k, t in paper_sent.items() if (now - t).total_seconds() > 24 * 3600]:
+                del paper_sent[k]
         return res
 
     return r
