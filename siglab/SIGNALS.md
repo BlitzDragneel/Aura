@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 06:01 UTC
+Updated 2026-12-24 06:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -49,7 +49,7 @@ Updated 2026-12-24 06:01 UTC
 | LINKUSD S1 | 37 | -0.255 | -1.83 | 0.514 | PAPER |
 | LINKUSD S2 | 39 | 0.156 | 1.32 | 0.795 | PROMISING |
 | LINKUSD S3 | 32 | -0.247 | -1.6 | 0.5 | PAPER |
-| LINKUSD S4 | 38 | -0.039 | -0.3 | 0.658 | PAPER |
+| LINKUSD S4 | 39 | -0.035 | -0.28 | 0.667 | PAPER |
 | LINKUSD S5 | 25 | 0.144 | 0.84 | 0.72 | PROMISING |
 | LINKUSD S6 | 28 | -0.174 | -1.3 | 0.643 | PAPER |
 | LINKUSD S7 | 21 | 0.065 | 0.4 | 0.762 | PROMISING |
@@ -128,7 +128,7 @@ Updated 2026-12-24 06:01 UTC
 - 24 Dec 04:15 XRPUSD buy S2 @ 0.7809 SL 0.774957 → open
 - 24 Dec 04:00 LINKUSD buy S1 @ 7.739 SL 7.6722 → open
 - 24 Dec 04:00 ETHUSD buy S1 @ 1529.09 SL 1514.6 → open
-- 24 Dec 03:30 LINKUSD buy S4 @ 7.751 SL 7.6776 → open
+- 24 Dec 03:30 LINKUSD buy S4 @ 7.751 SL 7.6776 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 290 closed, avg -0.05R, 63% won.
 - 24 Dec 03:00 XAGUSD buy S2 @ 42.4 SL 42.059 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 295 closed, avg +0.08R, 73% won.
 - 24 Dec 02:15 LINKUSD sell S3 @ 7.799 SL 7.8749 → open
 - 24 Dec 02:15 SOLUSD buy S1 @ 59.24 SL 58.616 → open
