@@ -1,37 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 930.38,
+ "balance": 938.87,
  "open": [
-  {
-   "signal": {
-    "id": "US30-S4-1798074000000",
-    "symbol": "US30",
-    "setup": "S4",
-    "side": "buy",
-    "why": "pulled back half of a strong up-leg",
-    "state": {
-     "trend": "up",
-     "vol": "normal",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798074000000,
-    "ref_price": 50147.62,
-    "stop": 50043.91,
-    "targets": [
-     50224.58,
-     50256.83,
-     50316.47
-    ],
-    "R": 103.714,
-    "basis": 399.4
-   },
-   "placed_ms": 1798074965423,
-   "lots": 0.09,
-   "cell": "S4 with",
-   "fill": 50169.61875
-  },
   {
    "signal": {
     "id": "XAUUSD-S6-1798095600000",
@@ -61,6 +31,35 @@
    "lots": 0.01,
    "cell": "S6 against",
    "fill": 3660.3
+  },
+  {
+   "signal": {
+    "id": "NAS100-S2-1798123500000",
+    "symbol": "NAS100",
+    "setup": "S2",
+    "side": "buy",
+    "why": "closed above the last 4 hours' high on a wide bar",
+    "state": {
+     "trend": "up",
+     "vol": "normal",
+     "shape": "normal",
+     "session": "New York",
+     "with_trend": true
+    },
+    "logged_ms": 1798123500000,
+    "ref_price": 28025.67,
+    "stop": 27926.33,
+    "targets": [
+     28072.66,
+     28111.5,
+     28194.15
+    ],
+    "R": 99.339,
+    "basis": 289.3
+   },
+   "placed_ms": 1798124479997,
+   "lots": 0.09,
+   "cell": "S2 with"
   }
  ],
  "closed": [
@@ -576,6 +575,25 @@
    "R": -1.147,
    "why_in": "with the 3-day drift",
    "why_out": "Stopped out after 129 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 122 closed, avg -0.16R, 53% won."
+  },
+  {
+   "id": "US30-S4-1798074000000",
+   "symbol": "US30",
+   "side": "buy",
+   "setup": "S4",
+   "cell": "S4 with",
+   "lots": 0.09,
+   "placed_ms": 1798074965423,
+   "fill": 50169.628125,
+   "stop": 50043.91,
+   "outcome": "TP3",
+   "closed_ms": 1798123140000,
+   "pips": 94.3,
+   "usd": 8.49,
+   "balance": 938.87,
+   "R": 0.909,
+   "why_in": "pulled back half of a strong up-leg",
+   "why_out": "TP3 after 802 min (best 1.8R, worst -0.3R). Lesson so far: fib pullback with the trend: 295 closed, avg -0.04R, 64% won."
   }
  ],
  "skipped": [
@@ -758,6 +776,11 @@
    "id": "BTCUSD-S5-1798097400000",
    "ms": 1798097476713,
    "why": "three trades already open"
+  },
+  {
+   "id": "NAS100-S3-1798123500000",
+   "ms": 1798124479997,
+   "why": "already in a trade on this market"
   }
  ],
  "seen": [
@@ -825,6 +848,8 @@
   "XAGUSD-S6-1798095600000",
   "BTCUSD-S4-1798095600000",
   "BTCUSD-S6-1798095600000",
-  "BTCUSD-S5-1798097400000"
+  "BTCUSD-S5-1798097400000",
+  "NAS100-S2-1798123500000",
+  "NAS100-S3-1798123500000"
  ]
 }
