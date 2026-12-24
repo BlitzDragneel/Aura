@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 08:46 UTC
+Updated 2026-12-24 09:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-24 08:46 UTC
 
 ## Latest signals
 
+- 24 Dec 09:00 ADAUSD sell S3 @ 0.1308 SL 0.131921 → open
 - 24 Dec 08:15 SUIUSD sell S3 @ 0.5785 SL 0.583393 → open
 - 24 Dec 08:00 AVAXUSD sell S3 @ 5.921 SL 5.9689 → open
 - 24 Dec 08:00 AVAXUSD buy S2 @ 5.921 SL 5.8731 → open
@@ -171,4 +172,3 @@ Updated 2026-12-24 08:46 UTC
 - 24 Dec 01:30 XAUUSD buy S3 @ 3613.5 SL 3600.27 → closed TP3 +0.79R. TP3 after 15 min (best 1.3R, worst -0.0R). Lesson so far: stretch fade with the trend: 203 closed, avg +0.03R, 66% won.
 - 24 Dec 01:15 SUIUSD buy S1 @ 0.5705 SL 0.56415 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 525 closed, avg +0.02R, 66% won.
 - 24 Dec 01:15 ADAUSD buy S1 @ 0.1272 SL 0.125907 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 523 closed, avg +0.02R, 66% won.
-- 24 Dec 01:15 DOGEUSD buy S1 @ 0.0497 SL 0.049242 → closed TP3 +0.97R. TP3 after 411 min (best 1.6R, worst -0.3R). Lesson so far: trend pullback with the trend: 531 closed, avg +0.02R, 67% won.

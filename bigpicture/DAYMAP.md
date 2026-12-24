@@ -1,19 +1,19 @@
 # Day map
 
-Updated 2026-12-24 08:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-24 09:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,627.40** · now 3,658.60 (above by 31.20) · a normal day moves 92.41 high to low, today 54.20 so far
+**Open 3,627.40** · now 3,661.00 (above by 33.60) · a normal day moves 92.41 high to low, today 54.20 so far
 
-- **Day type:** leaning UP, trend possible (trend-day odds 32%, normal is 24%)
+- **Day type:** leaning UP, trend possible (trend-day odds 34%, normal is 24%)
 - **Closes above the open:** 74% of similar days did
 - **What changes it:** a 1-hour close back below 3,627.40. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 3,737.25 or a low near 3,541.95
 
 ## Silver
 
-**Open 42.12** · now 42.71 (above by 0.59) · a normal day moves 2.10 high to low, today 1.05 so far
+**Open 42.12** · now 42.73 (above by 0.61) · a normal day moves 2.10 high to low, today 1.05 so far
 
 - **Day type:** leaning UP, trend possible (trend-day odds 31%, normal is 24%)
 - **Closes above the open:** 74% of similar days did
@@ -22,9 +22,9 @@ Updated 2026-12-24 08:46 UTC. Odds from 4,500 past days, not signals. Prices for
 
 ## Bitcoin
 
-**Open 47,044** · now 48,016 (above by 972) · a normal day moves 2,444 high to low, today 1,396 so far
+**Open 47,044** · now 48,066 (above by 1,021) · a normal day moves 2,444 high to low, today 1,396 so far
 
-- **Day type:** leaning UP, trend possible (trend-day odds 34%, normal is 24%)
+- **Day type:** leaning UP, trend possible (trend-day odds 36%, normal is 24%)
 - **Closes above the open:** 79% of similar days did
 - **What changes it:** a 1-hour close back below 47,044. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 50,189 or a low near 44,987
