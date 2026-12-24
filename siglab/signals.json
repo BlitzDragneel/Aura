@@ -121113,7 +121113,7 @@
     42.84
    ],
    "R": 0.3407,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -121122,7 +121122,15 @@
    "day": "2026-12-24",
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 42.39,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.064,
+   "R_tp1": 0.375,
+   "pips": 2.1,
+   "closed_ms": 1798090260000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 295 closed, avg +0.08R, 73% won."
   },
   {
    "id": "LINKUSD-S4-1798083000000",
@@ -121377,14 +121385,22 @@
     0.557302
    ],
    "R": 0.0051857,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-24",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 0.5681,
+   "outcome": "SL",
+   "R_ladder": -1.067,
+   "R_tp1": -1.067,
+   "pips": -95.5,
+   "closed_ms": 1798090260000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 16 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.9R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 226 closed, avg -0.17R, 61% won."
   },
   {
    "id": "BTCUSD-S2-1798090200000",
@@ -121565,14 +121581,22 @@
     0.1304
    ],
    "R": 0.0010786,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-24",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 0.1285,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.048,
+   "R_tp1": 0.274,
+   "pips": 4.4,
+   "closed_ms": 1798090320000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 295 closed, avg +0.08R, 73% won."
   },
   {
    "id": "AVAXUSD-S1-1798090200000",
@@ -121604,6 +121628,37 @@
    ],
    "day": "2026-12-24",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "BTCUSD-S3-1798091100000",
+   "symbol": "BTCUSD",
+   "setup": "S3",
+   "side": "sell",
+   "why": "stretched far above its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1798091100000,
+   "ref_price": 47550.0,
+   "stop": 47869.28,
+   "targets": [
+    47366.41,
+    47182.51,
+    46980.41
+   ],
+   "R": 319.279,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -121619,11 +121674,11 @@
     "grade": "PAPER"
    },
    "ADAUSD S2": {
-    "n": 38,
-    "avg_R": -0.056,
-    "t": -0.44,
-    "win": 0.658,
-    "total_R": -2.14,
+    "n": 39,
+    "avg_R": -0.054,
+    "t": -0.43,
+    "win": 0.667,
+    "total_R": -2.09,
     "grade": "PAPER"
    },
    "ADAUSD S3": {
@@ -122179,12 +122234,12 @@
     "grade": "PROMISING"
    },
    "SUIUSD S2": {
-    "n": 38,
-    "avg_R": 0.013,
-    "t": 0.09,
-    "win": 0.658,
-    "total_R": 0.48,
-    "grade": "PROMISING"
+    "n": 39,
+    "avg_R": -0.015,
+    "t": -0.11,
+    "win": 0.641,
+    "total_R": -0.59,
+    "grade": "PAPER"
    },
    "SUIUSD S3": {
     "n": 37,
@@ -122291,11 +122346,11 @@
     "grade": "PAPER"
    },
    "XAGUSD S2": {
-    "n": 38,
-    "avg_R": -0.246,
-    "t": -2.12,
-    "win": 0.526,
-    "total_R": -9.36,
+    "n": 39,
+    "avg_R": -0.238,
+    "t": -2.1,
+    "win": 0.538,
+    "total_R": -9.29,
     "grade": "PAPER"
    },
    "XAGUSD S3": {
@@ -122460,11 +122515,11 @@
     "total_R": 8.82
    },
    "S2": {
-    "n": 521,
-    "avg_R": -0.028,
-    "t": -0.84,
+    "n": 524,
+    "avg_R": -0.03,
+    "t": -0.89,
     "win": 0.676,
-    "total_R": -14.52
+    "total_R": -15.48
    },
    "S3": {
     "n": 491,
@@ -122503,13 +122558,13 @@
    }
   },
   "all": {
-   "n": 3059,
+   "n": 3062,
    "avg_R": -0.02,
-   "t": -1.36,
+   "t": -1.38,
    "win": 0.663,
-   "total_R": -60.22
+   "total_R": -61.18
   },
-  "open": 24
+  "open": 22
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -122590,11 +122645,11 @@
    "total_R": 8.82
   },
   "S2 | Asia": {
-   "n": 371,
-   "avg_R": -0.005,
-   "t": -0.13,
+   "n": 374,
+   "avg_R": -0.008,
+   "t": -0.19,
    "win": 0.698,
-   "total_R": -1.87
+   "total_R": -2.82
   },
   "S2 | London": {
    "n": 93,
@@ -122611,18 +122666,18 @@
    "total_R": -6.86
   },
   "S2 | against trend": {
-   "n": 226,
-   "avg_R": -0.169,
-   "t": -3.47,
-   "win": 0.606,
-   "total_R": -38.09
+   "n": 227,
+   "avg_R": -0.173,
+   "t": -3.55,
+   "win": 0.604,
+   "total_R": -39.16
   },
   "S2 | compressed": {
-   "n": 217,
-   "avg_R": -0.04,
-   "t": -0.79,
-   "win": 0.664,
-   "total_R": -8.77
+   "n": 219,
+   "avg_R": -0.045,
+   "t": -0.87,
+   "win": 0.662,
+   "total_R": -9.78
   },
   "S2 | expanding": {
    "n": 39,
@@ -122639,11 +122694,11 @@
    "total_R": 5.22
   },
   "S2 | normal": {
-   "n": 265,
+   "n": 266,
    "avg_R": -0.012,
-   "t": -0.27,
-   "win": 0.698,
-   "total_R": -3.3
+   "t": -0.26,
+   "win": 0.699,
+   "total_R": -3.24
   },
   "S2 | vol high": {
    "n": 89,
@@ -122653,25 +122708,25 @@
    "total_R": -10.95
   },
   "S2 | vol low": {
-   "n": 109,
-   "avg_R": -0.009,
-   "t": -0.13,
-   "win": 0.688,
-   "total_R": -1.02
+   "n": 110,
+   "avg_R": -0.019,
+   "t": -0.27,
+   "win": 0.682,
+   "total_R": -2.09
   },
   "S2 | vol normal": {
-   "n": 323,
-   "avg_R": -0.008,
-   "t": -0.18,
-   "win": 0.678,
-   "total_R": -2.55
+   "n": 325,
+   "avg_R": -0.007,
+   "t": -0.17,
+   "win": 0.68,
+   "total_R": -2.44
   },
   "S2 | with trend": {
-   "n": 295,
+   "n": 297,
    "avg_R": 0.08,
-   "t": 1.79,
-   "win": 0.729,
-   "total_R": 23.57
+   "t": 1.8,
+   "win": 0.731,
+   "total_R": 23.68
   },
   "S3 | Asia": {
    "n": 234,
@@ -123063,12 +123118,12 @@
  "adapt": {
   "S2 against": {
    "state": "muted",
-   "n": 116,
-   "avg_R": -0.26,
-   "t": -3.98,
-   "win": 0.474,
-   "total_R": -30.2,
-   "signals": 226
+   "n": 117,
+   "avg_R": -0.267,
+   "t": -4.1,
+   "win": 0.47,
+   "total_R": -31.26,
+   "signals": 227
   },
   "S7 against": {
    "state": "muted",

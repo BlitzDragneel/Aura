@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 939.35,
+ "balance": 938.75,
  "open": [
   {
    "signal": {
@@ -61,36 +61,6 @@
    "lots": 0.09,
    "cell": "S4 with",
    "fill": 50169.59921875
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S2-1798081200000",
-    "symbol": "XAGUSD",
-    "setup": "S2",
-    "side": "buy",
-    "why": "closed above the last 4 hours' high on a wide bar",
-    "state": {
-     "trend": "up",
-     "vol": "normal",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798081200000,
-    "ref_price": 42.4,
-    "stop": 42.059,
-    "targets": [
-     42.544,
-     42.64,
-     42.84
-    ],
-    "R": 0.3407,
-    "basis": null
-   },
-   "placed_ms": 1798081282712,
-   "lots": 0.01,
-   "cell": "S2 with",
-   "fill": 42.49
   }
  ],
  "closed": [
@@ -549,6 +519,25 @@
    "R": 0.035,
    "why_in": "uptrend, price closed back above its short average after a dip",
    "why_out": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 522 closed, avg +0.01R, 66% won."
+  },
+  {
+   "id": "XAGUSD-S2-1798081200000",
+   "symbol": "XAGUSD",
+   "side": "buy",
+   "setup": "S2",
+   "cell": "S2 with",
+   "lots": 0.01,
+   "placed_ms": 1798081282712,
+   "fill": 42.49,
+   "stop": 42.059,
+   "outcome": "TP1+BE",
+   "closed_ms": 1798090260000,
+   "pips": -1.2,
+   "usd": -0.6,
+   "balance": 938.75,
+   "R": -0.035,
+   "why_in": "closed above the last 4 hours' high on a wide bar",
+   "why_out": "Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 297 closed, avg +0.08R, 73% won."
   }
  ],
  "skipped": [
@@ -711,6 +700,11 @@
    "id": "BTCUSD-S2-1798090200000",
    "ms": 1798090268696,
    "why": "already in a trade on this market"
+  },
+  {
+   "id": "BTCUSD-S3-1798091100000",
+   "ms": 1798091165409,
+   "why": "already in a trade on this market"
   }
  ],
  "seen": [
@@ -772,6 +766,7 @@
   "XAGUSD-S2-1798081200000",
   "US30-S2-1798086600000",
   "US30-S3-1798086600000",
-  "BTCUSD-S2-1798090200000"
+  "BTCUSD-S2-1798090200000",
+  "BTCUSD-S3-1798091100000"
  ]
 }
