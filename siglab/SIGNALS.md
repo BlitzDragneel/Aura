@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 03:01 UTC
+Updated 2026-12-24 03:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Updated 2026-12-24 03:01 UTC
 | LTCUSD S1 | 39 | 0.047 | 0.33 | 0.667 | PROMISING |
 | LTCUSD S2 | 38 | -0.227 | -1.85 | 0.579 | PAPER |
 | LTCUSD S3 | 35 | -0.04 | -0.29 | 0.657 | PAPER |
-| LTCUSD S4 | 39 | 0.072 | 0.53 | 0.692 | PROMISING |
+| LTCUSD S4 | 40 | 0.073 | 0.56 | 0.7 | PROMISING |
 | LTCUSD S5 | 25 | -0.291 | -2.0 | 0.56 | PAPER |
 | LTCUSD S6 | 28 | -0.096 | -0.59 | 0.607 | PAPER |
 | LTCUSD S7 | 15 | 0.526 | 3.28 | 0.933 | PROMISING |
@@ -77,7 +77,7 @@ Updated 2026-12-24 03:01 UTC
 | SUIUSD S1 | 38 | 0.133 | 1.01 | 0.737 | PROMISING |
 | SUIUSD S2 | 38 | 0.013 | 0.09 | 0.658 | PROMISING |
 | SUIUSD S3 | 37 | -0.027 | -0.21 | 0.676 | PAPER |
-| SUIUSD S4 | 38 | -0.063 | -0.5 | 0.658 | PAPER |
+| SUIUSD S4 | 39 | -0.059 | -0.48 | 0.667 | PAPER |
 | SUIUSD S5 | 22 | 0.102 | 0.61 | 0.727 | PROMISING |
 | SUIUSD S6 | 28 | -0.203 | -1.26 | 0.536 | PAPER |
 | SUIUSD S7 | 17 | 0.06 | 0.3 | 0.706 | PROMISING |
@@ -128,12 +128,12 @@ Updated 2026-12-24 03:01 UTC
 - 24 Dec 01:15 BNBUSD buy S1 @ 453.54 SL 450.46 → open
 - 24 Dec 01:00 US30 buy S4 @ 50147.62 SL 50043.91 → open
 - 24 Dec 01:15 XAGUSD buy S1 @ 42.04 SL 41.724 → closed TP3 +0.79R. TP3 after 105 min (best 1.4R, worst -0.8R). Lesson so far: trend pullback with the trend: 522 closed, avg +0.01R, 66% won.
-- 24 Dec 01:00 SUIUSD buy S4 @ 0.5696 SL 0.56325 → open
+- 24 Dec 01:00 SUIUSD buy S4 @ 0.5696 SL 0.56325 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 285 closed, avg -0.05R, 62% won.
 - 24 Dec 01:00 AVAXUSD buy S4 @ 5.824 SL 5.7685 → open
 - 24 Dec 01:00 XAUUSD sell S2 @ 3617.9 SL 3631.13 → closed SL -1.01R. Stopped out after 64 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 225 closed, avg -0.17R, 61% won.
 - 24 Dec 00:45 ADAUSD buy S4 @ 0.1271 SL 0.125771 → open
 - 24 Dec 00:45 XRPUSD buy S4 @ 0.7727 SL 0.7663 → open
-- 24 Dec 00:30 LTCUSD buy S4 @ 42.1 SL 41.644 → open
+- 24 Dec 00:30 LTCUSD buy S4 @ 42.1 SL 41.644 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 285 closed, avg -0.05R, 62% won.
 - 24 Dec 00:15 NAS100 buy S4 @ 27868.16 SL 27770.39 → closed SL -1.01R. Stopped out after 33 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Lesson so far: fib pullback with the trend: 284 closed, avg -0.05R, 63% won.
 - 24 Dec 00:00 ETHUSD buy S4 @ 1525.63 SL 1510.65 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 283 closed, avg -0.05R, 62% won.
 - 24 Dec 00:00 BTCUSD buy S1 @ 47044.4 SL 46651.77 → open
