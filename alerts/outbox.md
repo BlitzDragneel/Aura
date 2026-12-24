@@ -4692,3 +4692,8 @@ Market now: trend up, volatility low, Asia session
 
 ## 2026-12-24 05:01:26 UTC
 👀 Gold day: WATCH at 3,647.20. Big move likely, direction unknown. scout: 38% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-24 05:31:08 UTC
+⚡ Bitcoin: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~47425.6
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
