@@ -1195,5 +1195,5 @@ Each trade sized so that a loss of three normal days costs R% of the account. Ab
 | 3% | +33.3% | -24% | 2 of 12 | +12% | -19% | 28% |
 | 5% | +57.4% | -37% | 2 of 12 | +18% | -31% | 31% |
 By rule at 1%: Bitcoin breakout +6.3% a year, turn of month +1.9%, Bitcoin dip +1.5%, NAS100 dip +0.6%. The two index rules alone: +2.5%, worst drop -7%.
-So more than half of it is the Bitcoin breakout, mostly 2016-17 and 2019-20. What does hold up is the principle: several small, unrelated trades give a steadier account
+So more than half of it is the Bitcoin breakout. The whole account did best in 2016, 2017, 2020 and 2023 (+18 to +33% at 1%). What does hold up is the principle: several small, unrelated trades give a steadier account
 than one trade with bigger size. Nothing changes live. The paper records E195, E198, E201 and E211 decide.
