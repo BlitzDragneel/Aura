@@ -7,9 +7,6 @@ import os
 import sys
 import time
 
-import numpy as np
-import pandas as pd
-
 from .providers import TF_MS, Crypto, ProviderError
 from .signals import REPO
 
@@ -33,6 +30,7 @@ class Scouts:
         return self._m[speed]
 
     def _bars(self, sym, tf):
+        import pandas as pd
         k = self.cx.klines(sym, tf, 500)
         df = pd.DataFrame([c for c in k["candles"] if c["closed"]])
         df.index = pd.to_datetime(df.pop("t"), unit="ms", utc=True)

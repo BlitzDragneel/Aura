@@ -518,7 +518,7 @@ This is an area where beliefs are strong and evidence is weak. OMEGA's November 
 - **Cross-sectional momentum and reversal:** none eligible; in April 2026 one short leg held a coin that rose about 50× in a week, and the book lost more than 100% in a day.
 - **BTC → alt lead-lag:** the catch-up is gone by the next bar's open.
 
-So: describing trend is useful context; **"buy because it is trending" was not an edge after costs** in these tests. The progress board (https://omega-board.onrender.com) lists every trend and structure test and its verdict — and you can test your own version (Module 7).
+So: describing trend is useful context; **"buy because it is trending" was not an edge after costs** in these tests. The progress board (https://omega-production-819457be.up.railway.app/board.html) lists every trend and structure test and its verdict — and you can test your own version (Module 7).
 
 ## Using structure honestly
 
@@ -617,7 +617,7 @@ Compare with your own zones. Where they agree, you have a clearer map. Where the
 
 ## Step 4 — Know the market's character
 
-From **Analysis** and **Market Read**, write four short notes on the market: *when it moves* (which hours had the biggest candles this week), *how it behaves* (trending or ranging lately, how often levels hold), *how to size it* (its hourly range and what that means for your stop and size), and *what was tested* (check the progress board at https://omega-board.onrender.com for tests on that market). Open **Intel** for scheduled events.
+From **Analysis** and **Market Read**, write four short notes on the market: *when it moves* (which hours had the biggest candles this week), *how it behaves* (trending or ranging lately, how often levels hold), *how to size it* (its hourly range and what that means for your stop and size), and *what was tested* (check the progress board at https://omega-production-819457be.up.railway.app/board.html for tests on that market). Open **Intel** for scheduled events.
 
 ## Step 5 — Write the scenario, not a prediction
 

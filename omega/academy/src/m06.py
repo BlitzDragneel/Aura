@@ -98,7 +98,7 @@ That's why the course keeps saying "tiny, unleveraged, forward record first". A 
 ## Exercise
 
 1. Open **OMEGA Signals** and read the explanation of *Signal score* versus *Evidence*. Write down why they are two separate numbers.
-2. On the progress board (https://omega-board.onrender.com), find a test that was judged against random entries (a no-skill baseline). Write in one sentence why a strategy must beat that baseline, not just make money.
+2. On the progress board (https://omega-production-819457be.up.railway.app/board.html), find a test that was judged against random entries (a no-skill baseline). Write in one sentence why a strategy must beat that baseline, not just make money.
 3. List three things a "grade A" result does *not* promise.
 """,
 "key_points": [
@@ -345,7 +345,7 @@ That is indistinguishable from zero. It doesn't prove the edge is dead — but i
 
 1. Write a "retirement rule" for any strategy you use or plan to use: how many forward trades, what minimum average, and what you will do if it fails.
 2. Compute t for: 200 trades, average +0.30%, standard deviation 5%. (SE = 5 / 14.1 = 0.35; t ≈ 0.85.)
-3. Open the public forward records linked from the progress board (https://omega-board.onrender.com) and note how many forward trades each rule has. Is it enough to judge?
+3. Open the public forward records linked from the progress board (https://omega-production-819457be.up.railway.app/board.html) and note how many forward trades each rule has. Is it enough to judge?
 """,
 "key_points": [
  "Panic bounce H1 fell from about +1.1–1.3% a trade (2020–23) to about +0.2% (2025–26); H3 to +6 bp.",

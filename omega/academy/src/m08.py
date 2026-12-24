@@ -536,7 +536,7 @@ Once a month, add:
 
 - **Journal** filters: *Real only*, then *Losses only*; then *Trades + setups not taken*.
 - **Growth** page: expectancy and the growth projection — check it uses enough trades.
-- **Progress board** (https://omega-board.onrender.com): the forward records of OMEGA's rules, to compare with your own.
+- **Progress board** (https://omega-production-819457be.up.railway.app/board.html): the forward records of OMEGA's rules, to compare with your own.
 
 
 ## Worked example: a full weekly review

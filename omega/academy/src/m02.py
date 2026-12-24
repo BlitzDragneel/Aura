@@ -565,7 +565,7 @@ OMEGA's research is mostly crypto, but some forex and gold work was done:
 
 - **E15**: forex majors tested hour by hour — **all five failed**.
 - Gold hourly methods, session splits per market and a gold weekend-gap fade are on the protocol's **failed** list.
-- Two breakout setups OMEGA tried also failed a clean test; the progress board (https://omega-board.onrender.com) keeps them as a record only.
+- Two breakout setups OMEGA tried also failed a clean test; the progress board (https://omega-production-819457be.up.railway.app/board.html) keeps them as a record only.
 
 That doesn't mean you can't trade gold or forex. It means you should **treat any gold or forex method as untested until you test it** (Module 7), and size it small.
 

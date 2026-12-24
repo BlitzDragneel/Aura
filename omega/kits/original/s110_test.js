@@ -16,7 +16,7 @@ const CAT = { title:'OMEGA Academy — Test', version:'1.0', disclaimer:'Educati
   { id:'m03', title:'Reading charts', summary:'C', free:false, lessons:[{ id:'m03-l01', title:'Preview', minutes:4, free:true, body_md:'Preview text', key_points:[], quiz:[] }, { id:'m03-l02', title:'Locked one', minutes:6, free:false }] }] };
 (async () => { const pw = require('playwright'), b = await pw.chromium.launch();
   async function open(opts){ opts = opts || {}; const ctx = await b.newContext({ viewport:{ width:412, height:915 } }), seen = { unlock:[], lesson:[] };
-    await ctx.route('**/*', async r => { const u = new URL(r.request().url()); if(u.protocol === 'file:') return r.continue();
+    await ctx.route('**/*', async r => { const u = new URL(r.request().url()); if(u.protocol === 'file:') return r.continue(); u.pathname = u.pathname.replace(/^\/live(?=\/)/, '');
       const j = (st, x) => r.fulfill({ status:st, contentType:'application/json', headers:{ 'access-control-allow-origin':'*' }, body:JSON.stringify(x) });
       if(/\/academy\//.test(u.pathname)){ if(opts.offline) return r.abort();
         if(u.pathname === '/academy/catalog') return j(200, opts.checkout ? Object.assign({}, CAT, { pricing:Object.assign({}, CAT.pricing, { checkout_url:opts.checkout }) }) : CAT);
@@ -80,7 +80,7 @@ const CAT = { title:'OMEGA Academy — Test', version:'1.0', disclaimer:'Educati
   const bad = await pg.evaluate(() => ({ m:document.getElementById('acadServerMsg').textContent, s:localStorage.getItem('omega_academy_server') }));
   await pg.fill('#acadServerInput', 'https://example.org/'); await pg.click('#acadServerSave');
   const good = await pg.evaluate(() => ({ s:localStorage.getItem('omega_academy_server'), u:window.OMEGA_ACADEMY.server() }));
-  ok(dv === 'https://omega-live-api.onrender.com' && /Not saved/.test(bad.m) && !bad.s && good.s === 'https://example.org' && good.u === 'https://example.org', 'Settings > Data: server URL defaults to the Live API, only https is accepted', { dv, bad, good });
+  ok(dv === 'https://omega-production-819457be.up.railway.app/live' && /Not saved/.test(bad.m) && !bad.s && good.s === 'https://example.org' && good.u === 'https://example.org', 'Settings > Data: server URL defaults to the Live API, only https is accepted', { dv, bad, good });
   await pg.click('#acadTourOpen'); await pg.waitForTimeout(300);
   ok(await pg.evaluate(() => !!document.querySelector('#page-command.active #omegaTour')), 'Settings reopens the tutorial on Home');
   await pg.evaluate(() => window.OMEGA_ACADEMY.tour.close('test')); await ctx.close();

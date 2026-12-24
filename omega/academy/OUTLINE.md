@@ -4,7 +4,7 @@ Version 1.0, updated 2026-11-08. 10 modules, 57 lessons, about 421 minutes of re
 
 **Free:** Modules 1–2 in full, plus the first lesson of every other module (19 lessons, about 145 minutes). **Premium:** the other 38 lessons (about 276 minutes).
 
-Minutes are estimated from lesson length (about 140 words a minute, plus time for the worked examples). Research results quoted in the course are listed, test by test, on the progress board: https://omega-board.onrender.com
+Minutes are estimated from lesson length (about 140 words a minute, plus time for the worked examples). Research results quoted in the course are listed, test by test, on the progress board: https://omega-production-819457be.up.railway.app/board.html
 
 ## Module 1. Start here — 41 min, FREE
 

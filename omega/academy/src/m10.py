@@ -286,7 +286,7 @@ Rules for week 2: maximum 2 trades a day, 0.5% risk, Risk Guard limits apply eve
 | 17 | Luck check: same number of random entries | — |
 | 18 | Validation: run once, record | — |
 | 19 | Final: run once, record; write verdict with caveats | — |
-| 20 | Compare two tests' discovery vs final results on the progress board | omega-board.onrender.com |
+| 20 | Compare two tests' discovery vs final results on the progress board | omega-production-819457be.up.railway.app/board.html |
 | 21 | **Weekly review #3** + continue daily paper trades (max 1 a day this week) | Journal |
 
 ## Week 4 — Routine, automation and the plan (days 22–30)

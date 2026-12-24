@@ -356,7 +356,7 @@ Those two survivors share a theme: **panic selling gets overdone**. It was the o
 
 Knowing what failed saves you money and years. When someone shows you a moving-average cross that "works", you will know that trend and breakout rules were tested on hundreds of coins and did no better than random entries with the same stop. When a bot promises 1% a day, you will know what "small wins every day" strategies did in the research.
 
-You will also learn the method. By Module 7 you will be able to write a plan, split your data, run a luck check and judge your own idea honestly — on paper, in a spreadsheet, or in code, and compare it with the tests listed on the progress board (https://omega-board.onrender.com).
+You will also learn the method. By Module 7 you will be able to write a plan, split your data, run a luck check and judge your own idea honestly — on paper, in a spreadsheet, or in code, and compare it with the tests listed on the progress board (https://omega-production-819457be.up.railway.app/board.html).
 
 ## The one-sentence philosophy
 
@@ -367,7 +367,7 @@ That line, from OMEGA's own research summary, is the backbone of the course.
 ## Exercise
 
 1. Open **OMEGA Signals** in the app. Read the header: *"only what has been tested — held out-of-sample → fires on a closed hour → signal → outcome → journal."* Notice it says signals are research signals and no order is placed.
-2. Visit the progress board (https://omega-board.onrender.com). It lists every test OMEGA has run and its verdict, with links to the public forward records. Find one test that failed and one that passed. Write down why judging a strategy against a no-skill baseline (random entries with the same reward:risk) is fairer than just looking at profit.
+2. Visit the progress board (https://omega-production-819457be.up.railway.app/board.html). It lists every test OMEGA has run and its verdict, with links to the public forward records. Find one test that failed and one that passed. Write down why judging a strategy against a no-skill baseline (random entries with the same reward:risk) is fairer than just looking at profit.
 """,
 "key_points": [
  "OMEGA's rules: never fabricate data, plan before data, count every try, report after costs, paper first.",
@@ -410,7 +410,7 @@ This course uses the OMEGA app for exercises. You do not need to use every page,
 | **Autopilot** | Scans and paper-trades on its own while the app is open; never real orders | Module 9 |
 | **Academy** | This course: lessons, quizzes and your progress | All |
 
-Research and evidence live outside the app, on the progress board (https://omega-board.onrender.com): every test, its plan, its verdict, and links to the public forward records. The course quotes those results throughout.
+Research and evidence live outside the app, on the progress board (https://omega-production-819457be.up.railway.app/board.html): every test, its plan, its verdict, and links to the public forward records. The course quotes those results throughout.
 
 ## Important honesty labels in the app
 

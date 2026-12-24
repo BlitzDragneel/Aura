@@ -7,6 +7,7 @@ the bot-state branch on GitHub (bot-state/assets/). Read-only and information on
 """
 from __future__ import annotations
 
+import datetime as dt
 import json
 import time
 
@@ -17,6 +18,11 @@ from .feed import RAW, station_home
 ASSETS = {"BTC": "Bitcoin", "XAU": "Gold", "XAG": "Silver"}
 ALIASES = {"BTCUSDT": "BTC", "BITCOIN": "BTC", "XAUUSDT": "XAU", "XAUUSD": "XAU", "GOLD": "XAU",
            "XAGUSDT": "XAG", "XAGUSD": "XAG", "SILVER": "XAG"}
+
+
+def _when(x) -> float:
+    t = dt.datetime.fromisoformat(str(x).strip().replace("Z", "+00:00").replace(" UTC", "+00:00"))
+    return (t if t.tzinfo else t.replace(tzinfo=dt.timezone.utc)).timestamp()
 
 
 def norm(asset: str) -> str:
@@ -65,7 +71,7 @@ class AssetDesks:
             else:
                 out.update(data)
                 try:
-                    age = time.time() - __import__("pandas").Timestamp(data.get("asof")).timestamp()
+                    age = time.time() - _when(data.get("asof"))
                     out["age_minutes"] = round(age / 60, 1)
                     out["stale"] = age > 3600
                 except Exception:

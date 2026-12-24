@@ -63,7 +63,7 @@ In short: use indicators as **measuring tools**, not as **oracles**.
 
 ## A note on OMEGA's own condition tests
 
-OMEGA tested its own conditions — trend, structure, RSI, volatility squeezes, range extremes, momentum, each also with the 4H trend required to agree — with fixed trade rules: entry at the hourly close, stop 1 ATR away, target 1.5 ATR, closed after 24 hours if neither is hit. A condition only reaches **OMEGA Signals** if it **held on a held-out test**. Most don't. The verdicts are on the progress board (https://omega-board.onrender.com), and you will design your own test in Module 7.
+OMEGA tested its own conditions — trend, structure, RSI, volatility squeezes, range extremes, momentum, each also with the 4H trend required to agree — with fixed trade rules: entry at the hourly close, stop 1 ATR away, target 1.5 ATR, closed after 24 hours if neither is hit. A condition only reaches **OMEGA Signals** if it **held on a held-out test**. Most don't. The verdicts are on the progress board (https://omega-production-819457be.up.railway.app/board.html), and you will design your own test in Module 7.
 
 ## Exercise
 
@@ -284,7 +284,7 @@ RSI and bands tell you a market is stretched. They don't tell you *how* stretche
 
 ## Exercise
 
-1. Visit the progress board (https://omega-board.onrender.com) and look for tests of RSI, volatility squeezes or range extremes. Note which, if any, held on the held-out test. Then open **OMEGA Signals** and read its Evidence note for any open signal.
+1. Visit the progress board (https://omega-production-819457be.up.railway.app/board.html) and look for tests of RSI, volatility squeezes or range extremes. Note which, if any, held on the held-out test. Then open **OMEGA Signals** and read its Evidence note for any open signal.
 2. On a 1h chart, find the last three times price closed below the lower Bollinger Band (or RSI under 30). Record the result 24 hours later, including the losing cases.
 3. Compute RSI by hand for: average gain 0.4%, average loss 0.8%. (Answer: RS 0.5 → RSI = 100 − 100/1.5 = 33.3.)
 """,
@@ -466,7 +466,7 @@ Some strategies look smooth until a single event: a short leg on a coin that ros
 
 ## Exercise
 
-1. Visit the progress board (https://omega-board.onrender.com). Count how many tests are marked PASS and how many FAIL, and open one forward record linked from it.
+1. Visit the progress board (https://omega-production-819457be.up.railway.app/board.html). Count how many tests are marked PASS and how many FAIL, and open one forward record linked from it.
 2. Pick one indicator rule you believed in before this course. Write it down exactly (entry, exit, timeframe, market). In Module 7 you will write a test plan for it.
 3. From the table above, choose the result that surprised you most and write two sentences on why.
 """,

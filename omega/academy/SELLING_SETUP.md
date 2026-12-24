@@ -1,7 +1,7 @@
 # Selling the OMEGA Academy — setup (about 20 minutes, once)
 
 Everything technical is already built: the free lessons show in the app, premium lessons live only on your server
-(https://omega-live-api.onrender.com) and open only with a license key from a real purchase. What's left is yours to do,
+(https://omega-production-819457be.up.railway.app/live) and open only with a license key from a real purchase. What's left is yours to do,
 because it involves your money, your name and your tax details.
 
 ## 1. Create the product on Gumroad (handles payment, VAT, receipts and license keys)

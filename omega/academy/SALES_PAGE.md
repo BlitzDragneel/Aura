@@ -15,7 +15,7 @@ That is the most useful thing a new trader can learn, and this course is built a
 - **10 modules and 57 lessons**, about 7 hours of reading plus hands-on exercises.
 - **Worked examples with real numbers**, done at a 100 USDT account size: fees, funding, margin, liquidation, and lot and pip sizing for gold and forex.
 - **Exercises in the OMEGA app** for every lesson: Home, Analysis, Market Read, Intel, Radar, the CREED desk, OMEGA Signals, the Position desk, the Futures calculator, Risk Guard, Growth Bot and Bots (paper), Autopilot and the Journal.
-- **The evidence, in the open:** every test quoted in the course is listed with its verdict on the progress board (https://omega-board.onrender.com), along with links to the public forward records.
+- **The evidence, in the open:** every test quoted in the course is listed with its verdict on the progress board (https://omega-production-819457be.up.railway.app/board.html), along with links to the public forward records.
 - **A quiz for every lesson**, with an explanation for each answer.
 - **Templates:** a pre-market checklist, a test plan, a weekly review, and a full trading plan with a worked example.
 - **A 30-day practice schedule and a capstone project.** You take one idea through planning, testing, risk design, paper practice and review.

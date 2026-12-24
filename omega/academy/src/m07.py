@@ -90,7 +90,7 @@ That trade-off — an afternoon versus months — is why every idea goes through
 ## Exercise
 
 1. Write down the indicator rule you chose in Module 4 (or a new idea) as one sentence.
-2. Visit the progress board (https://omega-board.onrender.com). Pick one test and find its plan, its periods and its verdict. Note which of the seven principles above you can see applied.
+2. Visit the progress board (https://omega-production-819457be.up.railway.app/board.html). Pick one test and find its plan, its periods and its verdict. Note which of the seven principles above you can see applied.
 3. A common shortcut is "half A, then half B": find a rule on one half of the data and check it on the other. Write how that relates to discovery and validation.
 """,
 "key_points": [
@@ -272,7 +272,7 @@ OMEGA's own conditions were tested **in-sample**, then on a **held-out test**, a
 ## Exercise
 
 1. For your plan from Lesson 2, write the exact discovery, validation and final dates. Check that each period should have enough occurrences of your setup.
-2. On the progress board (https://omega-board.onrender.com), pick two tests and compare their discovery and final results. Did the out-of-sample result shrink?
+2. On the progress board (https://omega-production-819457be.up.railway.app/board.html), pick two tests and compare their discovery and final results. Did the out-of-sample result shrink?
 3. Make a rule for yourself: "I will look at my final period once, and record the result whatever it is."
 """,
 "key_points": [
@@ -574,7 +574,7 @@ With small samples you'll probably get "not enough trades" — which is an hones
 
 ## Or study a test on the progress board
 
-Open the progress board (https://omega-board.onrender.com), pick one test, and record its discovery result, its validation result, its final result and its verdict. Compare the numbers. That's the same discovery → out-of-sample drop you saw in E45.
+Open the progress board (https://omega-production-819457be.up.railway.app/board.html), pick one test, and record its discovery result, its validation result, its final result and its verdict. Compare the numbers. That's the same discovery → out-of-sample drop you saw in E45.
 
 ## Exercise
 

@@ -12,8 +12,10 @@ import json
 import os
 import time
 from pathlib import Path
+from typing import TYPE_CHECKING
 
-import pandas as pd
+if TYPE_CHECKING:
+    import pandas as pd          # loaded only when a rule is run: it is most of this service's memory
 
 from .providers import TF_MS, Crypto, ProviderError
 
@@ -47,6 +49,7 @@ def load_strategy(rule_id: str):
 
 
 def to_frame(candles: list[dict]) -> pd.DataFrame:
+    import pandas as pd
     df = pd.DataFrame([c for c in candles if c.get("closed")])
     if df.empty:
         return df
@@ -82,6 +85,7 @@ class LiveSignals:
         return {s: have[s].iloc[-lookback:] for s in syms if s in have}
 
     def run(self) -> dict:
+        import pandas as pd
         rules = approved_rules()
         res = dict(asof=int(time.time() * 1000), rules=[], note="signals from tested rules only; nothing is ordered")
         for r in rules:

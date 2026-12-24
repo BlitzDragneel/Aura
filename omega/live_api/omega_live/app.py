@@ -29,9 +29,12 @@ from .feed import Feed
 from .assets import AssetDesks
 from .signals import LiveSignals, approved_rules
 from .scouts import Scouts
+from .heavy import HeavyScouts, heavy_signals, low_memory
 
 HOST = os.environ.get("OMEGA_API_HOST", "127.0.0.1")
 TOKEN = os.environ.get("OMEGA_API_TOKEN", "")
+if not TOKEN and os.environ.get("OMEGA_API_LOCKED_START") == "1":
+    TOKEN = __import__("secrets").token_hex(32)      # nobody knows it: the data stays locked until the owner sets OMEGA_API_TOKEN
 SYM_RE = __import__("re").compile(r"^[A-Za-z0-9/_\-]{2,20}$")
 
 
@@ -116,7 +119,7 @@ def create_app(http: Http | None = None, start_background: bool = True) -> FastA
     http = http or Http()
     crypto, fx, opt = Crypto(http), FX(http), Options(http)
     live = LiveSignals(crypto)
-    scouts = Scouts(crypto)
+    scouts = HeavyScouts() if low_memory() else Scouts(crypto)
     feed = Feed()
     desks = AssetDesks()
     cache = TTLCache()
@@ -126,7 +129,7 @@ def create_app(http: Http | None = None, start_background: bool = True) -> FastA
     app = FastAPI(title="OMEGA Live API", version=__version__,
                   description="Live crypto, forex/metals and options data for OMEGA. Read-only, places no orders.")
     origins = ["null", "http://localhost", "http://127.0.0.1", "http://localhost:8787", "http://127.0.0.1:8787",
-               "https://omega-board.onrender.com"]
+               "https://omega-board.onrender.com", "https://omega-production-819457be.up.railway.app"]
     origins += [o.strip() for o in os.environ.get("OMEGA_API_ORIGINS", "").split(",") if o.strip()]
     if not TOKEN:
         # No token = loopback only. Refuse any other Host header, so a web page cannot reach this service through
@@ -162,7 +165,8 @@ def create_app(http: Http | None = None, start_background: bool = True) -> FastA
     if start_background:
         @app.on_event("startup")
         def _start():
-            rec.start()
+            if rec.symbols:                # OMEGA_FX_RECORD="" switches it off: nothing in the app reads it
+                rec.start()
 
     @app.get("/", include_in_schema=False)
     def root():
@@ -174,7 +178,7 @@ h1{color:#fff;text-shadow:0 0 8px #22f3ff,0 0 20px #22f3ff}a{color:#22f3ff}code{
 <ul><li><a href="/health">/health</a>: status (open to anyone)</li>
 <li><a href="/docs">/docs</a>: the list of every endpoint</li>
 <li>Data endpoints need the header <code>Authorization: Bearer &lt;token&gt;</code></li>
-<li>Progress board and apps: <a href="https://omega-board.onrender.com">omega-board.onrender.com</a></li></ul>
+<li>OMEGA: <a href="https://omega-production-819457be.up.railway.app">omega-production-819457be.up.railway.app</a></li></ul>
 <p>Read-only: it never places orders.</p></body></html>""")
 
     @app.get("/health")
@@ -277,7 +281,7 @@ h1{color:#fff;text-shadow:0 0 8px #22f3ff,0 0 20px #22f3ff}a{color:#22f3ff}code{
 
     @app.get("/signals", dependencies=d)
     def signals():
-        return cache.get(("sig",), 60, live.run)
+        return guard(lambda: cache.get(("sig",), 60, heavy_signals if low_memory() else live.run))
 
     @app.get("/scouts", dependencies=d)
     def scouts_now(speed: str = Query("fast", pattern="^(fast|hourly)$"), symbols: str = Query("", max_length=400)):

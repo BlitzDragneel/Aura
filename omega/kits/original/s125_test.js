@@ -1,0 +1,47 @@
+// v6.5.125: the move from Render to Railway. usage: HARNESS=<kit>/tools node s125_test.js <build> [old build]   (Playwright)
+const fs = require('fs'), path = require('path'), os = require('os'), FILE = process.argv[2], html = fs.readFileSync(FILE, 'utf8');
+let pass = 0, fail = 0; function ok(c, m, x){ if(c){ pass++; console.log('ok   ' + m); } else { fail++; console.log('FAIL ' + m + (x !== undefined ? ' — ' + JSON.stringify(x).slice(0, 700) : '')); } }
+const ver = html.match(/v6\.5\.(\d+) · build/); ok(ver && +ver[1] >= 125, 'build v6.5.125 or later', ver && ver[0]);
+const OLD = 'https://omega-board.onrender.com', NEW = 'https://omega-production-819457be.up.railway.app', APP = '/omega-v6_5-47.html';
+ok(!/onrender\.com/.test(html.replace(/omega-live-api\\\.onrender\\\.com|'omega-board\.onrender\.com'/g, '')), 'nothing in the app points at Render any more');
+(async () => { const pw = require('playwright'), b = await pw.chromium.launch(), ctx = await b.newContext({ viewport:{ width:360, height:780 }, isMobile:true, hasTouch:true, acceptDownloads:true }), errs = [], asked = [], dialogs = [];
+  await ctx.addInitScript(() => { try{ if(!localStorage.getItem('omega_tutorial_v1')) localStorage.setItem('omega_tutorial_v1', '{"done":1}'); }catch(e){} });
+  await ctx.route('**/*', r => { const u = new URL(r.request().url()); if((u.origin === OLD || u.origin === NEW) && u.pathname === APP) return r.fulfill({ status:200, contentType:'text/html; charset=utf-8', body:html });
+    if(u.pathname.includes('/fx/') || u.pathname.includes('/live') || u.hostname.includes('live-api')) asked.push(u.origin + u.pathname); return r.fulfill({ status:200, contentType:'application/json', headers:{ 'access-control-allow-origin':'*' }, body:'[]' }); });
+  await ctx.routeWebSocket(/.*/, () => {});
+  const open = async u => { const p = await ctx.newPage(); p.on('pageerror', e => errs.push(String(e).slice(0, 200))); p.on('dialog', d => { dialogs.push(d.message()); d.accept(); }); await p.goto(u); await p.waitForTimeout(2500); return p; };
+  const a = await open(OLD + APP);
+  const seed = await a.evaluate(async () => { const S = {}; const put = (k, v) => { localStorage.setItem(k, v); S[k] = v; };
+    for(let i=0; i<40; i++) OMEGA_JOURNAL.add({ id:'mine' + i, ts:1766000000000 + i*36e5, strategy:'creed', source:'creed', simulated:false, taken:true, symbol:i % 2 ? 'BTCUSDT' : 'XAUUSDT', direction:'LONG', entry:100 + i, exit:101 + i, pnl:i - 20, result:i > 20 ? 'Win' : 'Loss', notes:'note ' + i + ' é ✓ "quoted"' });
+    await OMEGA_JOURNAL.archive.put([1,2,3].map(i => ({ id:'cold' + i, ts:1700000000000 + i, simulated:true, symbol:'ETHUSDT', result:'Win' })));
+    put('omega_signal_log', JSON.stringify([{ id:'s1', t:1 }])); put('omega_auditor_test', '{"signals":[1,2,3]}'); put('creed_extra_v1', '{"a":1}'); put('omega_academy_v1', '{"done":{"m1":1},"quiz":{}}'); put('omega_academy_server', 'https://omega-live-api.onrender.com');
+    localStorage.setItem('omega_live_token', 'secret-token-123456'); localStorage.setItem('omega_td_key', 'secret-td-key-123456');
+    const db = (n, s, rows) => new Promise((ok, no) => { const r = indexedDB.open(n, 1); r.onsuccess = () => { const t = r.result.transaction(s, 'readwrite'); rows.forEach(x => t.objectStore(s).put(x)); t.oncomplete = () => { r.result.close(); ok(); }; t.onerror = no; }; r.onerror = no; });
+    await db('omega_live', 'obs', [{ sym:'TESTUSDT', r:[[1, 2], [3, 4]] }]); await db('omega_deriv', 'series', [{ sym:'TESTUSDT', fund:[[1, 0.01]], oi:[[1, 5]], liq:{} }]); return S; });
+  await a.reload(); await a.waitForTimeout(2500);
+  ok(await a.isVisible('#moveCard') && /OMEGA has moved/.test(await a.innerText('#moveCard')), 'the old address shows the move card at the top');
+  ok(await a.evaluate(() => { const r = document.getElementById('moveCard').getBoundingClientRect(); return r.left >= 0 && r.right <= innerWidth && document.documentElement.scrollWidth <= innerWidth; }), 'the card fits a 360 px phone');
+  const [d] = await Promise.all([a.waitForEvent('download'), a.click('#mvSave')]), file = path.join(os.tmpdir(), 'omega-backup-test-' + process.pid + '.json'); await d.saveAs(file); await a.waitForTimeout(400);
+  const txt = fs.readFileSync(file, 'utf8'), B = JSON.parse(txt), msg = await a.innerText('#mvMsg'), rows = JSON.parse(B.data.omega_journal_v2).length + B.archive.length;
+  ok(new RegExp('Saved with ' + rows + ' journal rows').test(msg) && rows >= 43, 'step 1 saves the file and says how many journal rows it holds', msg); ok(!/secret-t/.test(txt), 'no key or token is in the file');
+  ok((await a.getAttribute('#mvGo', 'href')) === NEW + APP + '#bring', 'step 2 opens the new address');
+  const plain = await open(NEW + APP); ok(!(await plain.$('#moveCard')), 'the new address shows no card unless you came to bring a file'); await plain.close();
+  const n = await open(NEW + APP + '#bring'); ok(/Bring your journal/.test(await n.innerText('#moveCard')), 'the new address asks for the file');
+  ok(await n.evaluate(() => !OMEGA_JOURNAL.load().some(x => /^mine/.test(x.id))), 'the new address starts without the journal');
+  // a broken file changes nothing
+  const bad = file + '.bad.json'; fs.writeFileSync(bad, txt.slice(0, txt.length/2)); const [c0] = await Promise.all([n.waitForEvent('filechooser'), n.click('#moveCard label')]); await c0.setFiles(bad); await n.waitForTimeout(600);
+  ok(/nothing was changed/.test(await n.innerText('#mvMsg')) && await n.evaluate(() => !OMEGA_JOURNAL.load().some(x => /^mine/.test(x.id)) && !localStorage.getItem('creed_extra_v1')), 'half a file is refused, on the card, and nothing changes', await n.innerText('#mvMsg'));
+  const [c1] = await Promise.all([n.waitForEvent('filechooser'), n.click('#moveCard label')]); await Promise.all([n.waitForEvent('load', { timeout:15000 }), c1.setFiles(file)]); await n.waitForTimeout(3000);
+  ok(dialogs.some(x => /OVERWRITE/.test(x)), 'it asks before replacing'); ok(!(await n.$('#moveCard')) && !(await n.evaluate(() => location.hash)), 'the card is gone once the file is in');
+  const got = await n.evaluate(async () => { const o = {}; for(let i=0; i<localStorage.length; i++){ const k = localStorage.key(i); o[k] = localStorage.getItem(k); } const db = (n, s) => new Promise(ok => { const r = indexedDB.open(n, 1); r.onsuccess = () => { const q = r.result.transaction(s).objectStore(s).get('TESTUSDT'); q.onsuccess = () => ok(q.result || null); }; });
+    return { o, j:OMEGA_JOURNAL.load(), cold:await OMEGA_JOURNAL.archive.rows(), obs:await db('omega_live', 'obs'), der:await db('omega_deriv', 'series') }; });
+  const J = await a.evaluate(() => OMEGA_JOURNAL.load()), key = x => JSON.stringify(['id', 'ts', 'symbol', 'direction', 'entry', 'exit', 'pnl', 'result', 'taken', 'notes'].map(k => x[k])), want = J.filter(x => /^mine/.test(x.id)).map(key).sort(), have = got.j.filter(x => /^mine/.test(x.id)).map(key).sort();
+  ok(want.length === 40 && JSON.stringify(want) === JSON.stringify(have), 'all 40 journal rows arrive exactly as they were', [want.length, have.length, want.find(x => !have.includes(x))]);
+  ok([1,2,3].every(i => got.cold.some(x => x.id === 'cold' + i)), 'the archived rows arrive', got.cold.length); ok(Object.keys(seed).every(k => got.o[k] === seed[k]), 'settings, signals, Academy progress and other stores arrive', Object.keys(seed).filter(k => got.o[k] !== seed[k]));
+  const miss = Object.keys(B.data).filter(k => !(k in got.o) && !['omega_journal_v2_sum', 'omega_journal_archive_meta', 'omega_ls_quota_v1', 'omega_jpack_v1'].includes(k)); ok(!miss.length, 'no store in the file is missing afterwards', miss);
+  ok(got.obs && got.obs.r.length === 2 && got.der && got.der.oi.length === 1, 'the readings log and the positioning history arrive', [got.obs, got.der]); ok(!got.o.omega_live_token && !got.o.omega_td_key, 'keys and tokens stay behind');
+  asked.length = 0; await n.evaluate(() => { localStorage.setItem('omega_live_token', 'tok-test-123456'); }); await n.reload(); await n.waitForTimeout(1500); await n.evaluate(() => navigate('forex')); await n.waitForTimeout(2500);
+  ok(asked.some(x => x.startsWith(NEW + '/live/')) && !asked.some(x => /onrender/.test(x)), 'the forex board asks the Railway address, although the old server came with the backup', asked.slice(0, 5));
+  ok(await a.evaluate(() => OMEGA_JOURNAL.load().filter(x => /^mine/.test(x.id)).length) === 40, 'the old address still has everything');
+  ok(!errs.length, 'no page errors', errs.slice(0, 4)); [file, bad].forEach(f => fs.unlinkSync(f)); await b.close(); console.log(pass + ' passed, ' + fail + ' failed'); process.exit(fail ? 1 : 0);
+})().catch(e => { console.log('FAIL crashed', String(e).slice(0, 700)); process.exit(1); });

@@ -51,7 +51,7 @@ function desk(a){ const NAME = { BTC:'Bitcoin', XAU:'Gold', XAG:'Silver' }, PERP
     runs:42, honesty:'Calls come only from rules that passed a pre-registered test.', disclaimer:'information only: calls come only from rules that passed a pre-registered test; WAIT when nothing qualifies; never an order' }; }
 const DESKS = {};
 const calls = [], AUD = [];
-function handle(route){ let u; try{ u = new URL(route.request().url()); }catch(e){ return null; } if(u.hostname !== 'omega-live-api.onrender.com' && u.hostname !== 'live.test') return null;
+function handle(route){ let u; try{ u = new URL(route.request().url()); }catch(e){ return null; } if(!(u.hostname === 'omega-production-819457be.up.railway.app' && u.pathname.startsWith('/live/')) && u.hostname !== 'live.test') return null; u.pathname = u.pathname.replace(/^\/live(?=\/)/, '');
   const auth = route.request().headers()['authorization'] || '', q = u.searchParams; calls.push({ path:u.pathname, q:u.search, auth:!!auth });
   const j = (x, st) => route.fulfill({ status:st || 200, contentType:'application/json', headers:{ 'access-control-allow-origin':'*' }, body:JSON.stringify(x) });
   if(u.pathname === '/health') return j({ ok:true, version:'1.0.0', twelvedata_key:false, auth:true });

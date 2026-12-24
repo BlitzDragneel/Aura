@@ -40,7 +40,7 @@ if(prev){ const k = s => s.slice(s.indexOf('function analyseSeries('), s.indexOf
     hosts:['climaxSigBody', 'panicSigBody', 'dplanSigBody'].map(id => !!document.getElementById(id)), lab:!!document.getElementById('osigActive'),
     cards:['climaxSigBody', 'panicSigBody', 'dplanSigBody'].map(id => (document.getElementById(id) || {}).innerText || '').map(x => x.length), pb:!!document.getElementById('pbCss') }));
   ok(sig.cards.every(n => n > 100) && sig.pb && /GRADE B/i.test(sig.t), 'Signals: the climax, panic-bounce (with its styles) and Daily Plan cards render on this page alone', { cards:sig.cards, pb:sig.pb });
-  ok(sig.hosts.every(Boolean) && /grade C/.test(sig.t) && /Evidence — what passed and what failed/i.test(sig.t) && sig.a.some(h => /^https:\/\/omega-board\.onrender\.com/.test(h)) && !sig.lab,
+  ok(sig.hosts.every(Boolean) && /grade C/.test(sig.t) && /Evidence — what passed and what failed/i.test(sig.t) && sig.a.some(h => /^https:\/\/omega-production-819457be\.up\.railway\.app\/board\.html$/.test(h)) && !sig.lab,
     'Signals: climax, panic bounce, Daily Plan (grade C) and the Evidence note with the board link; the Lab lists are gone', { hosts:sig.hosts, a:sig.a });
   await pg.evaluate(() => navigate('intel')); await pg.waitForTimeout(1200);
   ok(await pg.evaluate(() => { const c = document.getElementById('clockBody'); return !!c && !!c.closest('#page-intel') && c.innerText.length > 50; }), 'Market Clock (sessions and the CPI/FOMC calendar) moved to Market Intelligence');

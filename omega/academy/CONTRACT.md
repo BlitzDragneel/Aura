@@ -34,7 +34,7 @@
 Premium text never ships inside the HTML app.
 
 ## App (original OMEGA) — Academy page
-Reads `/academy/catalog` (server URL from Settings, default `https://omega-live-api.onrender.com`), shows modules,
+Reads `/academy/catalog` (server URL from Settings, default `https://omega-production-819457be.up.railway.app/live`), shows modules,
 progress (localStorage `omega_academy_v1`: completed lesson ids, quiz scores, token), renders markdown safely
 (escape first; no raw HTML), quizzes, "Unlock the full course" → checkout URL from the catalog's pricing block,
 "I have a license key" → /academy/unlock. Offline: shows a bundled copy of the free lessons.

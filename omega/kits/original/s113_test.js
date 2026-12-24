@@ -31,7 +31,7 @@ function hex(rgb){ const m = rgb.match(/\d+/g); return '#' + m.slice(0, 3).map(n
   ok(ch.none || ch.bg === '#FFFFFF', 'charts made in Heaven get a white background', ch);
   await pg.evaluate(() => navigate('about')); await pg.waitForTimeout(600);
   const ab = await pg.evaluate(() => { const p = document.getElementById('page-about'); return { act:p.classList.contains('active'), n:p.querySelectorAll('details.ab-sec').length, open:p.querySelectorAll('details.ab-sec[open]').length,
-    sums:Array.from(p.querySelectorAll('details.ab-sec>summary')).map(s => s.textContent), all:p.textContent, link:!!p.querySelector('a[href="https://omega-board.onrender.com"]'), ver:document.getElementById('aboutVersion').textContent,
+    sums:Array.from(p.querySelectorAll('details.ab-sec>summary')).map(s => s.textContent), all:p.textContent, link:!!p.querySelector('a[href="https://omega-production-819457be.up.railway.app/board.html"]'), ver:document.getElementById('aboutVersion').textContent,
     menu:!!document.querySelector('.sidebar-menu li[data-page="about"]'), set:!!document.getElementById('setAboutBtn') }; });
   ok(ab.act && ab.n === 10 && ab.open === 0 && ab.menu && ab.set && ab.link && /v6\.5\.1\d\d/.test(ab.ver), 'About OMEGA: 10 dropdown sections, closed; reachable from the menu (More) and Settings; progress board linked', { n:ab.n, sums:ab.sums });
   ok(['What OMEGA is', 'Every page', 'Signals, grades', 'The bots', 'Data sources', 'Live API', 'Academy', 'Risk and leverage', 'Privacy and backups', 'progress board'].every(k => ab.sums.some(s => s.indexOf(k) > -1)), 'sections: what it is, pages, signals, bots, data, Live API, Academy, risk, privacy, board');

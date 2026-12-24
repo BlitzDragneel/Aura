@@ -487,7 +487,7 @@ Everything in this course points here. Whether manual or automated:
 ## Exercise
 
 1. Open **OMEGA Signals** → *Live results against the research*. Note the number of closed signals and how they compare with the research.
-2. Open the public forward records linked from the progress board (https://omega-board.onrender.com). Is any rule clearly above zero after costs? With how many trades?
+2. Open the public forward records linked from the progress board (https://omega-production-819457be.up.railway.app/board.html). Is any rule clearly above zero after costs? With how many trades?
 3. Take any public trading record you can find and score it against the six "trustworthy" criteria and the red-flag list.
 """,
 "key_points": [

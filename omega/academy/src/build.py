@@ -60,7 +60,7 @@ o = [f"# {course['title']} — course outline", "",
      f"**Free:** Modules 1–2 in full, plus the first lesson of every other module ({len(free)} lessons, about {fm} minutes). "
      f"**Premium:** the other {len(L_all)-len(free)} lessons (about {tot-fm} minutes).", "",
      "Minutes are estimated from lesson length (about 140 words a minute, plus time for the worked examples). "
-     "Research results quoted in the course are listed, test by test, on the progress board: https://omega-board.onrender.com", ""]
+     "Research results quoted in the course are listed, test by test, on the progress board: https://omega-production-819457be.up.railway.app/board.html", ""]
 for m in course["modules"]:
     mt = sum(l["minutes"] for l in m["lessons"])
     o += [f"## Module {int(m['id'][1:])}. {m['title']} — {mt} min, {'FREE' if m['free'] else 'premium (first lesson free)'}", "", m["summary"], "",
