@@ -35,5 +35,6 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Silver after gold: E204 FAIL, silver does not catch up; do not test the flip of the short side on past data
 - [x] NAS100 around Fed days and first Fridays: E205 FAIL, the Fed-day rise faded after 2015. CPI needs a calendar we are allowed to read
 - [x] NAS100 options-expiry week and the week after: E206 FAIL, no better than normal weeks. No more NAS100 calendar rules
-- [ ] Bitcoin and NAS100: when NAS100 closes strong or weak, what Bitcoin does over the next 1-3 days
+- [x] Bitcoin after strong or weak NAS100 closes: E207 FAIL, no follow-through over 1-3 days
 - [ ] Failed breakdowns on the daily chart (new 20-day low, then a close back above it) on all five
+- [ ] The dip idea on weekly closes: NAS100 and US30 after two or three lower weekly closes above the 40-week average, held 1-4 weeks (overlaps D3: report both)

@@ -1075,3 +1075,13 @@ within three years 2.6% of the time and loses nearly everything 97% of the time;
 | O3 short the week after | -26 (-1.9) | +1 | -41 | -59 (-2.4) | -37 (-4.5) |
 Expiry week is no better than a normal week (O1 trails NAS100's own drift by 10 bp), and shorting the week after loses. Luck 1.3% for the family. S&P, Russell and US30
 since 2016: -25, -17, -43. Calendar rules on NAS100 (E196, E197, E205, E206) are now mostly used up; only the turn of the month is on paper (E198).
+
+## E207 Bitcoin after a strong or weak NAS100 close (24 Dec 2026): FAIL, no follow-through
+NAS100 moves of at least one 60-day standard deviation, Bitcoin entered at 00:00 UTC, Sep 2014 - Dec 2026. Net bp a trade (weekly t):
+| rule | n | all | 2014-18 | 2019-22 | 2023-26 | above Bitcoin's drift |
+|---|---|---|---|---|---|---|
+| buy after strong, 1 day | 508 | -15 (-1.1) | +1 | -31 | -18 | -15 (-1.0) |
+| buy after strong, 3 days | 424 | -29 (-1.0) | +10 | -58 | -42 | -56 (-2.0) |
+| short after weak, 1 day | 425 | -27 (-1.4) | -13 | -47 | -21 | +4 (0.2) |
+| short after weak, 3 days | 349 | -71 (-1.9) | -1 | -135 | -76 | -7 (-0.2) |
+By midnight UTC Bitcoin already holds whatever NAS100 told it. Its rise after weak NAS100 days is just its usual drift, not a dip to buy. ETH, LTC and XRP: also nothing.
