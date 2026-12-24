@@ -1,23 +1,22 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-24 02:31 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-24 02:46 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 938.78 USD** · today -8.96 USD from 1 closed trades · 3 open
-All trades: 23, 44% won, average -0.23R, t -1.61
+**Balance 939.35 USD** · today -8.39 USD from 2 closed trades · 2 open
+All trades: 24, 46% won, average -0.22R, t -1.59
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
 ## Open now
 
 - BTCUSD BUY 0.02 lot, trend pullback, placed 24 Dec 00:01, entry 47085.0, SL 46651.77, targets [47278.8, 47428.78, 47639.62]
-- XAGUSD BUY 0.01 lot, trend pullback, placed 24 Dec 01:16, entry 42.05, SL 41.724, targets [42.174, 42.3, 42.48]
 - US30 BUY 0.09 lot, fib pullback, placed 24 Dec 01:16, entry 50169.59921875, SL 50043.91, targets [50224.58, 50256.83, 50316.47]
 
 ## What it has learned
 
 | setup | trades | won | avg R | size now |
 |---|---|---|---|---|
-| trend pullback, with the trend | 4 | 75% | +0.29 | normal |
+| trend pullback, with the trend | 5 | 80% | +0.24 | normal |
 | breakout, with the trend | 2 | 50% | +0.15 | normal |
 | stretch fade, against the trend | 2 | 100% | +0.32 | normal |
 | stretch fade, with the trend | 1 | 100% | +0.18 | normal |
@@ -31,6 +30,7 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 
 ## Closed trades, newest first
 
+- 24 Dec 02:38 XAGUSD BUY 0.01 lot: TP1+BE, +1 pips, +0.57 USD. In because: uptrend, price closed back above its short average after a dip. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 522 closed, avg +0.01R, 66% won.
 - 24 Dec 01:05 NAS100 BUY 0.09 lot: SL, -100 pips, -8.96 USD. In because: pulled back half of a strong up-leg. Stopped out after 33 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Lesson so far: fib pullback with the trend: 285 closed, avg -0.05R, 62% won.
 - 23 Dec 17:02 US30 SELL 0.09 lot: SL, -103 pips, -9.24 USD. In because: moved -184.00 in the last hour, twice its normal hourly range. Stopped out after 45 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 98 closed, avg -0.16R, 60% won.
 - 23 Dec 15:19 NAS100 BUY 0.1 lot: SL, -84 pips, -8.38 USD. In because: moved +203.00 in the last hour, twice its normal hourly range. Stopped out after 22 min. The signal was against the 15-minute trend. Lesson so far: big move against the trend: 97 closed, avg -0.15R, 61% won.
