@@ -1,4 +1,4 @@
-Updated 2026-12-24 09:45 UTC - paper only, no keys, no real orders
+Updated 2026-12-24 10:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-24 09:45 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-24T08:00:00+00:00",
+ "last_bar": "2026-12-24T09:00:00+00:00",
  "resting_orders": [
   {
    "id": "9131ea0b139f4b57",
@@ -197,52 +197,6 @@ Updated 2026-12-24 09:45 UTC - paper only, no keys, no real orders
  "today_pnl_paper": 0.209075,
  "recent_log": [
   {
-   "t": "2026-12-24T08:01:34Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "ALLOUSDT",
-   "kind": "limit",
-   "qty": 29.318923,
-   "price": 0.17053833,
-   "ref": 0.17563,
-   "stop": 0.08526917,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-24T11:00:00+00:00",
-   "why": "r24 -11.4% <= own q10 -8.7%; sigma 1.47%"
-  },
-  {
-   "t": "2026-12-24T08:01:34Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "CAPUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-24T08:01:34Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "DNAUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-24T08:01:34Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "YBUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
    "t": "2026-12-24T09:01:44Z",
    "event": "closed",
    "mode": "paper",
@@ -304,6 +258,43 @@ Updated 2026-12-24 09:45 UTC - paper only, no keys, no real orders
    "mode": "paper",
    "rule": "panic_h1",
    "sym": "YBUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-24T10:01:37Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "CAPUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-24T10:01:37Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "DGAIUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-24T10:01:37Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "BASEDUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-24T10:01:37Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "DNAUSDT",
    "reasons": [
     "3 positions/orders already open (max 3)"
    ]
