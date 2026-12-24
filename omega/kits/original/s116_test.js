@@ -32,7 +32,7 @@ const NEED = ['intel', 'scanner', 'positioning', 'live', 'journal', 'reason', 'd
     'new jobs ran: Forex quotes, bots feed, connections check (Live API up, token accepted, Binance down -> OKX, forex via the Live API)', { fx:r.res.fxboard, bf:r.res.botsfeed, c:r.cj });
   ok(/OMEGA is running itself/.test(r.card) && /\d+ of \d+\s*jobs on/.test(r.card) && /switched to OKX automatically/.test(r.card) && /works only while it is open/.test(r.card) && /laptop Station and the cloud bots/.test(r.card),
     'Home card: running itself, jobs on, last/next run, the OKX fallback said plainly, the honest note about 24/7', r.card.slice(0, 500));
-  ok(/Setup check/i.test(r.card) && /Server reachable\s*✓ done/.test(r.card) && /Live API token\s*✓ done/.test(r.card) && /Installed as an app\s*Install/.test(r.card), 'setup check: server and token done by themselves; install offered', r.card);
+  ok(/Setup check/i.test(r.card) && /Server reachable\s*✓ done/.test(r.card) && /Installed as an app\s*Install/.test(r.card), 'setup check: the server is done by itself, no token is asked for; install offered', r.card);
   await pg.evaluate(() => navigate('auto')); await pg.waitForTimeout(800);
   ok(await pg.evaluate(() => /OMEGA is running itself/.test(document.getElementById('selfRunAuto').innerText)), 'the same card leads the Autopilot page');
   // a reload keeps it running; switching off is respected
@@ -48,8 +48,8 @@ const NEED = ['intel', 'scanner', 'positioning', 'live', 'journal', 'reason', 'd
   await pg.waitForTimeout(9000);
   const n = await pg.evaluate(() => ({ heavy:window.OMEGA_SELFRUN.heavyOk(), why:window.OMEGA_SELFRUN.heavyWhy(), card:document.getElementById('selfRunHome').innerText, fx:(window.OMEGA_OPERATOR.state().jobs.fxboard || {}).result || '' }));
   ok(!n.heavy && /battery/.test(n.why) && /Heavy jobs .* wait: on battery/.test(n.card), 'on battery: heavy jobs wait, and the card says so', n);
-  ok(/No Live API token/.test(n.card) && /Open Settings/.test(n.card) && (!n.fx || /Waiting: no Live API token/.test(n.fx)), 'no token: the card says what is missing with "Open Settings"; the Forex job waits instead of failing', n.card.slice(0, 300));
-  await pg.click('#selfRunHome [data-srf="settings"]'); await pg.waitForTimeout(400);
+  ok(!/token|Twelve Data/i.test(n.card) && !/hit a problem/.test(n.card), 'no token (v6.5.126): nothing is asked for, and no job fails for want of one', n.card.slice(0, 300));
+  await pg.evaluate(() => window.OMEGA_SELFRUN.act('settings')); await pg.waitForTimeout(400);
   ok(await pg.evaluate(() => document.getElementById('page-settings').classList.contains('active') && document.getElementById('setData').classList.contains('active')), 'the fix opens Settings > Data & Keys');
   ok(!errs.length, 'no page errors (no token)', errs); await ctx.close();
   await b.close(); console.log('\n' + pass + ' passed, ' + fail + ' failed'); process.exit(fail ? 1 : 0); })();

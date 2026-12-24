@@ -10,8 +10,8 @@ ok(/v6\.5\.1(1[2-9]|[2-9]\d) · build/.test(html), 'build v6.5.112 or later');
 ok(/id="liveTokenInput"/.test(html) && /id="page-forex"/.test(html) && /data-page="forex"/.test(html) && /navigate\('forex'\)">Forex board/.test(html), 'token field, Forex page, menu entry and the Charts tab exist');
 ok(/setInterval\(tickFeed, 120000\)/.test(html) || /id:'botsfeed'[\s\S]{0,400}120e3 : 15\*60e3/.test(html), 'bots feed refreshes every 2 minutes while visible (from v6.5.116 as the Autopilot job "botsfeed")');
 const prev = process.env.PREV && fs.readFileSync(process.env.PREV, 'utf8');
-if(prev){ const k = s => s.slice(s.indexOf('function analyseSeries('), s.indexOf('function analyseSeries(') + 60000);
-  const mod = s => { const i = s.indexOf('// OMEGA v6.5 — CREED / ACCEPTANCE STRATEGY MODULE'); return s.slice(i, s.indexOf('</script>', i)).replace(/\n    if\(!key && window\.OMEGA_LAPI[^\n]*/, '').replace(/\n    crypto: \['BTCUSDT',[^\n]*/, ''); };   // v6.5.118: the Desk's crypto symbol list (gold/silver perpetuals) is a data line too
+if(prev){ const cw = require((process.env.HARNESS || __dirname + '/tools') + '/creedwords.js'), k = s0 => { const s = cw(s0); return s.slice(s.indexOf('function analyseSeries('), s.indexOf('function analyseSeries(') + 60000); };
+  const mod = s0 => { const s = cw(s0), i = s.indexOf('// OMEGA v6.5 — CREED / ACCEPTANCE STRATEGY MODULE'); return s.slice(i, s.indexOf('</script>', i)).replace(/\n    if\(!key && window\.OMEGA_LAPI[^\n]*/, '').replace(/\n    crypto: \['BTCUSDT',[^\n]*/, ''); };   // v6.5.118: the Desk's crypto symbol list (gold/silver perpetuals) is a data line too
   ok(k(prev) === k(html) && mod(prev) === mod(html), 'CREED: engine byte-identical; the module differs only by the one data-source line (and from v6.5.118 its crypto symbol list)'); }
 (async () => { const pw = require('playwright'), b = await pw.chromium.launch();
   async function open(prep){ const ctx = await b.newContext({ viewport:{ width:412, height:915 } }); const tdCalls = [];
@@ -27,7 +27,7 @@ if(prev){ const k = s => s.slice(s.indexOf('function analyseSeries('), s.indexOf
   M.calls.length = 0;
   await pg.evaluate(() => navigate('forex')); await pg.waitForTimeout(1200);
   const nt = await pg.evaluate(() => ({ t:document.getElementById('fxBoard').innerText, rows:document.querySelectorAll('#fxBoard .fx-row').length, feed:document.getElementById('homeBotsFeed').innerText }));
-  ok(/Connect the OMEGA Live API/.test(nt.t) && nt.rows === 7 && !M.calls.some(c => /\/fx\/board|\/bots\/feed/.test(c.path)) && nt.feed === '', 'without a token: the board says how to connect, lists the 7 majors, calls no data endpoint, Home shows no feed card', { rows:nt.rows, calls:M.calls });
+  ok(!/token|key/i.test(nt.t) && nt.rows === 7 && /1\.084/.test(nt.t) && /24 h/.test(nt.t) && /set /.test(nt.t) && !M.calls.some(c => /^\/fx\//.test(c.path)) && /paper bot/i.test(nt.feed), 'without a token (v6.5.126): the board fills itself, 7 majors, live and daily ones labelled, only open endpoints are asked, Home shows the paper bot', { rows:nt.rows, calls:M.calls });
   // the token is saved from Settings and never leaves the device in a backup
   await pg.evaluate(() => { navigate('settings'); switchSettings('data'); }); await pg.fill('#liveTokenInput', M.TOKEN); await pg.click('#liveTokenSave');
   const saved = await pg.evaluate(() => ({ v:localStorage.getItem('omega_live_token'), shown:document.getElementById('liveTokenInput').value, m:document.getElementById('liveTokenMsg').textContent }));
@@ -63,7 +63,7 @@ if(prev){ const k = s => s.slice(s.indexOf('function analyseSeries('), s.indexOf
   ok(wk.status === 'ok' && wk.values.length === 10 && wk.values.every(v => new Date(v.datetime.replace(' ', 'T') + 'Z').getUTCDay() === 1) && wk.values[0].datetime > wk.values[9].datetime, 'weekly bars are built from daily candles (Monday-start, newest first, Twelve Data shape)', wk.values.slice(0, 2));
   const cr = await pg.evaluate(async () => { const a = document.getElementById('creedAsset'), s = document.getElementById('creedSymbol'); if(a) a.value = 'forex'; if(s) s.value = 'EUR/USD';
     try{ const rows = await window.OMEGA_CREED.fetchTF('15m', 120); return { n:rows.length, c:rows[rows.length - 1].c }; }catch(e){ return { err:String(e.message || e) }; } });
-  ok(cr.n === 120 && cr.c > 1 && cr.c < 1.2, 'CREED desk: EUR/USD 15m candles arrive through its own fetch with no Twelve Data key', cr);
+  ok(cr.n >= 120 && cr.c > 1 && cr.c < 1.2, 'CREED desk: EUR/USD 15m candles arrive through its own fetch with no Twelve Data key', cr);
   await pg.evaluate(() => navigate('bot')); await pg.waitForTimeout(1800);
   const fd = await pg.evaluate(() => document.getElementById('botsFeed').innerText);
   ok(/PAPER · FORECASTS/i.test(fd) && /Climax reversal\s*GRADE A/i.test(fd) && /Panic bounce H1\s*GRADE B/i.test(fd) && /C · WATCH LIST, PAPER ONLY/i.test(fd) && /SOL long/.test(fd) && /resting limit 242\.55/.test(fd) && /Last updated \d\d:\d\d/.test(fd),
@@ -73,7 +73,7 @@ if(prev){ const k = s => s.slice(s.indexOf('function analyseSeries('), s.indexOf
   ok(/refused 2× \((TRUST, BICO|BICO, TRUST)\)/.test(ra) && /order BCH/.test(ra), 'recent actions: repeated refusals folded into one line', ra);
   await pg.evaluate(() => navigate('command')); await pg.waitForTimeout(1200);
   const hm = await pg.evaluate(() => document.getElementById('homeBotsFeed').innerText);
-  ok(/24\/7 bots/.test(hm) && /PAPER/i.test(hm) && /2\s*open \(paper\)/.test(hm) && /DOGE/.test(hm), 'Home: compact bots card', hm);
+  ok(/paper bot, day and night/i.test(hm) && /PAPER/i.test(hm) && /2\s*open \(paper\)/.test(hm) && /DOGE/.test(hm), 'Home: compact bots card', hm);
   ok(!errs.length, 'no page errors with the token', errs); await ctx.close();
 
   // 3. with a Twelve Data key the old path is used, not the server

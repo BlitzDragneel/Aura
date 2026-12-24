@@ -44,7 +44,7 @@ function hex(rgb){ const m = rgb.match(/\d+/g); return '#' + m.slice(0, 3).map(n
     await pg.evaluate(() => navigate('command')); await pg.waitForTimeout(800);
     const hm = await pg.evaluate(() => { const p = document.getElementById('page-command'), f = Array.from(p.querySelectorAll('details.cmd-card'));
       return { n:f.length, open:f.filter(d => d.open).map(d => d.querySelector('h3').textContent), first:Array.from(p.children).filter(e => e.offsetHeight > 0).slice(0, 3).map(e => e.id || e.className), about:p.querySelectorAll('details.om-about').length, prod:!!p.querySelector('details.om-about .cmd-products') }; });
-    ok(hm.n === 8 && hm.open.length === 2 && hm.about === 1 && hm.prod && hm.first[1] === 'cmdFive', 'Home: hero, then the verdict; 8 detail cards as dropdowns (2 open); the explainer cards in "About this page"', hm);
+    ok(hm.n === 9 && hm.open.length === 2 && hm.about === 1 && hm.prod && hm.first[1] === 'homeNow' && hm.first[2] === 'homeBotsFeed', 'Home (v6.5.126): hero, what is moving and what is next, the paper bot; 9 detail cards as dropdowns (2 open); the explainer cards in "About this page"', hm);
     await pg.evaluate(() => navigate('analysis')); await pg.waitForTimeout(1500);
     const an = await pg.evaluate(() => { const p = document.getElementById('page-analysis'), w = p.querySelector('details.wl-room'); return { wl:!!w && !w.open, cards:document.querySelectorAll('#wlGrid .wl-card, #wlGrid > *').length, last:!!p.querySelector('#truthBody'), about:p.querySelectorAll('details.om-about').length }; });
     ok(an.wl && an.last && an.about === 1, 'Charts: the scan of every market is a closed dropdown; one "About this page"', an);
@@ -56,7 +56,7 @@ function hex(rgb){ const m = rgb.match(/\d+/g); return '#' + m.slice(0, 3).map(n
     await pg.mouse.click(box.x, box.y); await pg.waitForTimeout(200);
     ok(await pg.evaluate(() => { const c = document.getElementById('climaxSigBody'); return c.classList.contains('hv-open') && c.offsetHeight >= c.scrollHeight - 2; }), 'tapping "Show the full evidence" opens the whole card');
     await pg.evaluate(() => navigate('bot')); await pg.waitForTimeout(1200);
-    const bt = await pg.evaluate(() => { const p = document.getElementById('page-bot'); return { hdr:Array.from(p.querySelectorAll('.page-title')).filter(e => e.offsetHeight > 0 && /Trading Bots/.test(e.textContent)).length, paper:p.querySelectorAll('.paper-banner').length, fold:!!p.querySelector('details.hv-fold #omegaBotCard'), about:p.querySelectorAll('details.om-about').length }; });
+    const bt = await pg.evaluate(() => { const p = document.getElementById('page-bot'); return { hdr:Array.from(p.querySelectorAll('.page-title')).filter(e => e.offsetHeight > 0 && /Trading Bots/.test(e.textContent)).length, paper:p.querySelectorAll('.paper-banner').length, fold:!!p.querySelector('details.hv-fold #omegaBotCard'), about:Array.from(p.querySelectorAll('details.om-about > summary')).filter(e => /About this page/.test(e.textContent)).length }; });
     ok(bt.hdr === 0 && bt.paper === 1 && bt.fold && bt.about === 1, 'Bots: no duplicate header, one paper notice, in-app bot details folded, "About this page"', bt);
   }
   ok(!errs.length, 'no page errors in Heaven', errs); await ctx.close();

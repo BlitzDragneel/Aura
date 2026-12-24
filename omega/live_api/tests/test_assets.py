@@ -75,8 +75,9 @@ def test_index(monkeypatch, no_station):
     assert d["available"] and d["XAU"]["states"]["day"] == "WAIT" and set(d["assets"]) == {"BTC", "XAU", "XAG"}
 
 
-def test_assets_need_token_when_set(monkeypatch, no_station):
+def test_assets_are_open_read_only(monkeypatch, no_station):
     monkeypatch.setattr(appmod, "TOKEN", "s3cret")
     c, _ = make_client(monkeypatch, {"XAU.json": DESK})
-    assert c.get("/assets/XAU").status_code == 401
+    assert c.get("/assets/XAU").status_code == 200                  # the bots' public record: no token needed
+    assert c.post("/assets/XAU").status_code == 405
     assert c.get("/assets/XAU", headers={"Authorization": "Bearer s3cret"}).status_code == 200

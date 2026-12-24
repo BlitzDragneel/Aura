@@ -1,0 +1,34 @@
+// the market-wide crash recorder on a pretend market with its own clock: no network, no waiting. The definition itself is checked on
+// real prices by check_crash_real.ts
+import { Database } from 'bun:sqlite'; import { makeCrash } from '../crash_site.ts'; import { depth, COINS } from '../crash_core.ts';
+let pass = 0, fail = 0; const ok = (c: any, m: string, x?: any) => { if (c) { pass++; console.log('ok   ' + m); } else { fail++; console.log('FAIL ' + m + (x !== undefined ? ' — ' + JSON.stringify(x).slice(0, 500) : '')); } };
+const M = 6e4, T0 = Date.parse('2026-12-24T12:00:00Z'); let T = T0, down = false, asks = 0, order: string[] = []; const now = () => T, coins = COINS.slice(0, 20), hash = (s: string) => [...s].reduce((h, c) => (h * 31 + c.charCodeAt(0)) % 9973, 7);
+let crashK = 1e12, many = 6; const K0 = Math.floor(T0 / 3e5);
+const px = (s: string, k: number) => { let p = 100 * (1 + .002 * Math.sin(k / 7 + hash(s)) + .001 * Math.sin(k / 3.1 + hash(s))); const i = coins.indexOf(s); if (i < many && k >= crashK) p *= 1 - .12 * Math.min(1, (k - crashK + 1) / 4); return p; };
+const J = async (u: string) => { asks++; if (down) throw new Error('HTTP 503'); const q = new URL(u), s = q.searchParams.get('symbol')!; if (q.pathname.endsWith('klines')) { if (s === coins[19]) throw new Error('HTTP 400'); const a = +q.searchParams.get('startTime')! / 3e5, n = +q.searchParams.get('limit')!, out: any[] = []; for (let k = a; k < a + n && k * 3e5 <= T; k++) { const c = px(s, k), fall = coins.indexOf(s) < many && k >= crashK; out.push([k * 3e5, '0', '0', '0', String(c), '1', 0, '1000', 9, '1', String(fall ? 200 : 500 + 100 * Math.sin(k / 5 + hash(s)))]); } return out; }
+  if (q.pathname.endsWith('bookTicker')) return JSON.parse(q.searchParams.get('symbols')!).map((s: string) => { const p = px(s, Math.floor(T / 3e5)); return { symbol: s, bidPrice: String(p * .999), bidQty: '2', askPrice: String(p * 1.001), askQty: '3' }; });
+  if (q.pathname.endsWith('depth')) { const p = px(s, Math.floor(T / 3e5)), L = (d: number) => Array.from({ length: 100 }, (_, i) => [String(p * (1 + d * (.001 + i * .0002))), '1']); return { bids: L(-1), asks: L(1) }; } throw new Error('unexpected ' + u); };
+const db = new Database(':memory:'), facts: string[] = [], quiet = () => {};
+/* the clock moves only when someone waits, and never past a stop the test sets */
+let stop = 0; const wait = async (ms: number) => { T += ms; await 0; if (T >= stop) await new Promise(r => holds.push(r)); }; let holds: any[] = []; const go = () => { const h = holds; holds = []; h.forEach(f => f()); };
+const mk = (d: any) => makeCrash({ db: d, log: quiet, SPOT: 'http://x', J, now, wait: async (ms: number) => { if (ms > 3000) await new Promise(() => {}); }, fact: (k, w) => facts.push(k + ': ' + w), coins });
+const c = mk(db); await c.load(); ok(c.health().coins === 19 && c.health().ready, 'learns 19 coins; the one the exchange doesn’t know is left out', c.health());
+const to = async (k: number) => { T = (k + 1) * 3e5 + 4e3; await c.look(); };
+for (let k = K0; k < K0 + 24; k++) await to(k); ok(c.list().length === 0 && !c.happening(), 'an ordinary two hours: nothing', c.list());
+// three coins falling are fewer than a fifth of 19
+many = 3; crashK = K0 + 24; for (let k = K0 + 24; k < K0 + 36; k++) await to(k); ok(c.list().length === 0, 'three of 19 coins falling is not a market-wide crash', c.list());
+// a real one, on a fresh watcher with a saving clock
+const db2 = new Database(':memory:'); many = 6; crashK = K0 + 50; T = (K0 + 40) * 3e5 + 4e3; const w = makeCrash({ db: db2, log: quiet, SPOT: 'http://x', J, now, wait, fact: (k, s) => facts.push(k + ': ' + s), coins }); stop = 1e15; await w.load(); T = (K0 + 40) * 3e5 + 4e3;
+for (let k = K0 + 40; k < K0 + 60 && !w.happening(); k++) { stop = 0; T = (k + 1) * 3e5 + 4e3; stop = T + 1; await w.look(); } const E: any = db2.query('SELECT * FROM crash').get();
+ok(E && E.falling >= 4 && E.of === 19 && facts.some(f => /^crash: market-wide crash: \d+ of 19 coins/.test(f)), 'six of 19 falling hard, pushed by sellers: named a market-wide crash', E); const t1 = T;
+ok(w.happening()!.title === 'Market-wide crash.' && !/\b(buy|sell|long|short|opportunit|bounce)\b/i.test(w.happening()!.title + w.happening()!.body), 'the words say what happened, and nothing about buying', w.happening());
+stop = t1 + 241 * M; go(); for (let i = 0; i < 4000 && T < stop && w.happening(); i++) { await Bun.sleep(0); go(); } await Bun.sleep(5);
+const R = db2.query('SELECT * FROM cbk ORDER BY T').all() as any[], times = [...new Set(R.map(r => r.T))], fastN = times.filter(t => t < E.fast).length, slow = times.filter(t => t >= E.fast);
+ok(fastN >= 100 && fastN <= 125 && slow.length >= 215 && slow.length <= 240, 'every 5 seconds for 10 minutes, then every minute for 4 hours', { fastN, slow: slow.length }); ok(new Set(R.map(r => r.sym)).size === 19, 'every coin is saved, falling or not', new Set(R.map(r => r.sym)).size);
+ok(R.length < 9000 && R.filter(r => r.b10 != null).length > R.length * .7, 'depth with most rows, and the whole event stays small', { rows: R.length, depth: R.filter(r => r.b10 != null).length }); ok(!w.happening() && w.list()[0].saving === false && w.list()[0].saved === R.length, 'after 4 hours it stops by itself', w.list());
+const X = w.csv().trim().split('\n'), H = X[0].split(','), r1 = Object.fromEntries(X[1].split(',').map((v, i) => [H[i], v])); ok(X.length === R.length + 1 && X.every(l => l.split(',').length === H.length) && Math.abs(+r1.spread_percent - .2) < .001 && +r1.best_ask > +r1.best_bid && +r1.coins_counted === 19, 'the file: one row per coin and moment, the spread is right', r1);
+// a second wave inside the 4 hours belongs to the same event; a restart picks the saving up
+const db3 = new Database(':memory:'); T = T0; stop = 1e15; const a = mk(db3); crashK = K0 + 8; await a.load(); for (let k = K0; k < K0 + 14; k++) { T = (k + 1) * 3e5 + 4e3; stop = 0; await a.look(); } const e1: any = db3.query('SELECT * FROM crash').all(); ok(e1.length === 1, 'one event, however many candles it takes', e1);
+down = true; const n0 = asks; const b = makeCrash({ db: db3, log: quiet, SPOT: 'http://x', J, now, wait, fact: quiet, coins }); stop = T + 3e4; b.start().catch(() => {}); for (let i = 0; i < 20; i++) await Bun.sleep(1); ok(b.happening() && asks > n0 && b.health().problem === 'HTTP 503', 'after a restart it goes on saving, and says when the exchange doesn’t answer', b.health());
+const d = depth([['99.95', '10'], ['99.6', '10'], ['99', '10']], [['100.05', '1'], ['100.4', '2'], ['100.9', '3']])!; ok(d.b.join() === '1000,1996,2986' && d.a.join() === '100,301,604' && d.far.join() === '1,0.9' && depth([], []) === null, 'dollars standing within 0.1%, 0.5% and 1%, and how far the answer reached', d);
+console.log('\n' + pass + ' passed, ' + fail + ' failed'); process.exit(fail ? 1 : 0);

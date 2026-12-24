@@ -21,7 +21,7 @@ ok(html.split('id="page-auditor"').length === 2 && /data-page="auditor"/.test(ht
   let { ctx, pg, errs } = await open({ prep:{ omega_live_token:M.TOKEN } });
   const home = await pg.evaluate(() => { const p = document.getElementById('page-command'); return { nav:Array.from(document.querySelectorAll('.omega-bottomnav button span')).map(s => s.textContent), line:document.getElementById('homeAuditor').innerText.replace(/\n/g, ' '),
     cards:p.querySelectorAll('details.cmd-card').length, menu:document.querySelectorAll('.sidebar-menu li[data-page="auditor"]').length }; });
-  ok(JSON.stringify(home.nav) === JSON.stringify(['Home', 'Charts', 'Signals', 'CREED', 'Bots', 'Academy', 'More']) && home.menu === 1 && home.cards === 8 && /Signal Auditor · check a signal provider against real prices/.test(home.line), 'bottom bar and Home cards unchanged; reachable from Home (a line) and the menu (More)', home);
+  ok(JSON.stringify(home.nav) === JSON.stringify(['Home', 'Charts', 'Signals', 'CREED', 'Bots', 'Academy', 'More']) && home.menu === 1 && home.cards === 9 && /Signal Auditor · check a signal provider against real prices/.test(home.line), 'bottom bar and Home cards unchanged; reachable from Home (a line) and the menu (More)', home);
   await pg.click('#homeAuditor [data-sago]'); await pg.waitForTimeout(600);
   ok(await pg.evaluate(() => document.querySelector('.page.active').id === 'page-auditor'), 'the Home line opens the page');
   // log three signals
@@ -64,7 +64,7 @@ ok(html.split('id="page-auditor"').length === 2 && /data-page="auditor"/.test(ht
   await ctx.close();
   ({ ctx, pg, errs } = await open({}));
   await pg.evaluate(() => navigate('auditor')); await pg.waitForTimeout(500); t = await body(pg);
-  ok(/Connect the OMEGA Live API to log and score signals/.test(t) && await pg.evaluate(() => document.querySelector('[data-saadd]').disabled), 'no token: says how to connect; logging is disabled', t.slice(0, 200));
+  ok(/this one page needs your token once/.test(t) && await pg.evaluate(() => document.querySelector('[data-saadd]').disabled), 'no token: says how to connect; logging is disabled', t.slice(0, 200));
   ok(!errs.length, 'no page errors without a token', errs); await ctx.close();
   ({ ctx, pg, errs } = await open({ w:1280, h:900, prep:{ omega_live_token:M.TOKEN } }));
   await pg.evaluate(() => navigate('auditor')); await pg.waitForTimeout(500); await pg.fill('#saText', 'XAUUSD BUY NOW 4105 SL 4095 TP1 4110'); await pg.fill('#saProv', 'Gold Kings'); await pg.click('[data-saadd]'); await pg.waitForTimeout(700); await pg.click('[data-sascore]'); await pg.waitForTimeout(900);

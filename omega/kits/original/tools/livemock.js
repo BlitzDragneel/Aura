@@ -50,14 +50,20 @@ function desk(a){ const NAME = { BTC:'Bitcoin', XAU:'Gold', XAG:'Silver' }, PERP
     notebook:[{ title:'What the research found', lines:['The research on ' + NAME[a] + ' is still running.'] }, { title:'Day trades', lines:['No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.'] }, { title:'Habits I measure myself', lines:['A typical day ranges 2.5% from low to high (last 60 days).'] }],
     runs:42, honesty:'Calls come only from rules that passed a pre-registered test.', disclaimer:'information only: calls come only from rules that passed a pre-registered test; WAIT when nothing qualifies; never an order' }; }
 const DESKS = {};
-const calls = [], AUD = [];
+const calls = [], AUD = [], M = { OPEN_UP:true };
 function handle(route){ let u; try{ u = new URL(route.request().url()); }catch(e){ return null; } if(!(u.hostname === 'omega-production-819457be.up.railway.app' && u.pathname.startsWith('/live/')) && u.hostname !== 'live.test') return null; u.pathname = u.pathname.replace(/^\/live(?=\/)/, '');
   const auth = route.request().headers()['authorization'] || '', q = u.searchParams; calls.push({ path:u.pathname, q:u.search, auth:!!auth });
   const j = (x, st) => route.fulfill({ status:st || 200, contentType:'application/json', headers:{ 'access-control-allow-origin':'*' }, body:JSON.stringify(x) });
   if(u.pathname === '/health') return j({ ok:true, version:'1.0.0', twelvedata_key:false, auth:true });
   if(u.pathname === '/fx/list') return j(Object.assign({}, LIST, { candles:'...', quotes:'Swissquote live bid/ask' }));
   if(u.pathname.startsWith('/academy')) return j({ detail:'no course' }, 404);
-  if(auth !== 'Bearer ' + TOKEN) return j({ detail:'missing or wrong token' }, 401);
+  // v6.5.126: prices the pages show without a token (/open/*); the bots' own records are open too
+  const free = s => ['EURUSD','GBPUSD','USDJPY'].includes(s) || s[0] === 'X', oq = s => ({ symbol:s, price:px(s), change_pct:0.12, stale:false, ts:Date.now(), ...(free(s) ? { state:'live', market_open:true, source:'Hyperliquid contract' } : { state:'daily', date:new Date().toISOString().slice(0, 10), source:'central bank rate' }) }), sy = (q.get('symbol') || 'EURUSD').replace('/', '').toUpperCase();
+  if(u.pathname.startsWith('/open/') && !M.OPEN_UP) return j({ detail:'the free price source did not answer' }, 502);
+  if(u.pathname === '/open/board') return j({ group:q.get('group'), quotes:(LIST[q.get('group')] || []).map(oq), missing:[], open:true });
+  if(u.pathname === '/open/quote') return j(oq(sy));
+  if(u.pathname === '/open/candles') return free(sy) ? j(Object.assign(klines(sy, q.get('tf') || '1h', Math.min(+q.get('limit') || 200, 1500)), { source:'Hyperliquid contract, trades day and night' })) : j({ detail:'no free source may show candles for this pair here' }, 404);
+  if(auth !== 'Bearer ' + TOKEN && !/^\/(bots\/feed$|assets)/.test(u.pathname)) return j({ detail:'missing or wrong token' }, 401);
   if(u.pathname === '/fx/board'){ const g = q.get('group') || 'majors'; const syms = g === 'all' ? [].concat(LIST.majors, LIST.minors, LIST.exotics, LIST.metals) : LIST[g] || []; return j({ group:g, quotes:syms.map(quote), missing:[] }); }
   if(u.pathname === '/fx/quote') return j(quote((q.get('symbol') || 'EURUSD').replace('/', '').toUpperCase()));
   if(u.pathname === '/fx/klines') return j(klines((q.get('symbol') || 'EURUSD').replace('/', '').toUpperCase(), q.get('tf') || '1h', Math.min(+q.get('limit') || 200, 1500)));
@@ -84,4 +90,4 @@ function handle(route){ let u; try{ u = new URL(route.request().url()); }catch(e
   if(u.pathname === '/assets') return j({ available:true, source:'cloud bots (GitHub bot-state)', assets:{ BTC:'Bitcoin', XAU:'Gold', XAG:'Silver' } });
   const am = u.pathname.match(/^\/assets\/(BTC|XAU|XAG)$/i); if(am){ const a = am[1].toUpperCase(); return j(DESKS[a] || desk(a)); }
   return j({ detail:'Not Found' }, 404); }
-module.exports = { handle, TOKEN, calls, LIST, DESKS, desk, PERP_PX, AUD };
+module.exports = { M, handle, TOKEN, calls, LIST, DESKS, desk, PERP_PX, AUD };

@@ -1560,7 +1560,7 @@ transition:transform .16s ease, border-color .2s ease, box-shadow .2s ease; min-
     if(q.kind === 'ticker/price') return { symbol:q.sym, price:String(t.last) };
     var o = +t.open24h, l = +t.last; return { symbol:q.sym, lastPrice:String(l), openPrice:String(o), highPrice:String(t.high24h), lowPrice:String(t.low24h),
       priceChange:String(l - o), priceChangePercent:String(o > 0 ? Math.round((l / o - 1) * 1e5) / 1e3 : 0), volume:String(t.volCcy24h), quoteVolume:String((+t.volCcy24h || 0) * l), closeTime:+t.ts }; }
-  async function viaLive(q){ var LA = window.OMEGA_LAPI; if(!LA || !LA.on()) throw new Error('no Live API token');
+  async function viaLive(q){ var LA = window.OMEGA_LAPI; if(!LA) throw new Error('no Live API'); if(!LA.token()) return viaOpen(q, LA);
     if(q.kind === 'klines'){ if(!LIVE_TF[q.iv]) throw new Error('the Live API has no ' + q.iv + ' candles'); if(q.from || q.to) throw new Error('the Live API has only the latest candles');
       var j = await LA.get('/crypto/klines?symbol=' + q.sym + '&tf=' + q.iv + '&limit=' + q.limit, 45000);
       return (j && j.candles || []).map(function(c){ return bnRow(c.t, c.o, c.h, c.l, c.c, c.v || 0, c.qv || 0, q.iv); }); }
@@ -1568,6 +1568,10 @@ transition:transform .16s ease, border-color .2s ease, box-shadow .2s ease; min-
     var last = cs[cs.length - 1].c; if(q.kind === 'ticker/price') return { symbol:q.sym, price:String(last) };
     var op = cs[0].o, hi = Math.max.apply(null, cs.map(function(c){ return c.h; })), lo = Math.min.apply(null, cs.map(function(c){ return c.l; })), vol = cs.reduce(function(a, c){ return a + (+c.v || 0); }, 0);
     return { symbol:q.sym, lastPrice:String(last), openPrice:String(op), highPrice:String(hi), lowPrice:String(lo), priceChange:String(last - op), priceChangePercent:String(Math.round((last / op - 1) * 1e5) / 1e3), volume:String(vol), quoteVolume:String(vol * last) }; }
+  // v6.5.126: without a token, OMEGA's open prices (a gold or silver contract on Hyperliquid)
+  async function viaOpen(q, LA){ var P = PERP[q.sym]; if(q.from || q.to || (q.kind === 'klines' && !LIVE_TF[q.iv])) throw new Error('OMEGA has only the latest candles');
+    if(q.kind === 'klines') return ((await LA.get('/fx/klines?symbol=' + P.spot + '&tf=' + q.iv + '&limit=' + q.limit, 45000)).candles || []).map(function(c){ return bnRow(c.t, c.o, c.h, c.l, c.c, c.v || 0, (c.v || 0) * c.c, q.iv); });
+    var x = await LA.get('/fx/quote?symbol=' + P.spot, 30000), was = x.change_pct != null ? x.price / (1 + x.change_pct / 100) : NaN; return q.kind === 'ticker/price' ? { symbol:q.sym, price:String(x.price) } : { symbol:q.sym, lastPrice:String(x.price), openPrice:String(was), priceChangePercent:String(x.change_pct) }; }
   function answer(body, src){ return new Response(JSON.stringify(body), { status:200, headers:{ 'content-type':'application/json', 'x-omega-source':src } }); }
   function fb(input, init){ var u = typeof input === 'string' ? input : (input && input.url), q = u ? parse(u) : null;
     if(!q) return f0.call(this, input, init);
@@ -1577,6 +1581,12 @@ transition:transform .16s ease, border-color .2s ease, box-shadow .2s ease; min-
         .catch(function(e2){ return viaLive(q).then(function(b){ if(q.kind === 'klines' && !b.length) throw new Error('Live API: empty'); ST.live++; ST.last = 'live'; ST.lastSym = q.sym; return answer(b, 'omega-live-api'); })
           .catch(function(e3){ ST.failed++; ST.err = [e1, e2, e3].map(function(e){ return String(e && e.message || e).slice(0, 80); }).join(' | '); throw new Error('Gold/silver data: Binance, OKX and the Live API all failed (' + ST.err + ')'); }); }); }); }
   if(f0 && !f0.__gsfb){ fb.__gsfb = true; fb.__metals = !!f0.__metals; fb.__guard = !!f0.__guard; window.fetch = fb; }
+  // v6.5.126: Market Read, Charts and the daily plan ask Binance futures; when it does not answer they read the coin's spot market instead, and say so
+  var SPOT = window.__omegaSpot = {};
+  window.__omegaFJ = async function(url){ var e0; try{ var r = await window.fetch(url); if(r.ok){ var j0 = await r.json(), s0 = /klines\?symbol=([A-Z0-9]+)/.exec(url); if(s0) delete SPOT[s0[1]]; return j0; } e0 = new Error('HTTP ' + r.status); }catch(e){ e0 = e; }
+    var m = /^https:\/\/fapi\.binance\.com\/fapi\/v1\/(klines|depth)\?symbol=([A-Z0-9]+USDT)(&.*)?$/.exec(url); if(!m || PERP[m[2]] || /startTime|endTime/.test(url)) throw e0;
+    var q = await window.fetch('https://data-api.binance.vision/api/v3/' + m[1] + '?symbol=' + m[2] + (m[3] || '')); if(!q.ok) throw e0; var j = await q.json(); if(m[1] === 'klines') SPOT[m[2]] = Date.now(); return j; };
+  window.__omegaSpotNote = function(sym){ return SPOT[sym] ? ' Binance futures did not answer, so this reads the coin\u2019s spot market; crowding and open interest are missing.' : ''; };
   window.OMEGA_GSDATA = { PERP:PERP, parse:parse, state:function(){ return ST; }, viaOkx:viaOkx, viaLive:viaLive };
 })();
 </script>
@@ -1981,7 +1991,7 @@ window.__omegaCostShare = function(commPct, plan){ var c = +commPct; if(!(c >= 0
 <!-- Mobile header (logo + hamburger) -->
 <header class="mobile-header">
 <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">☰</button>
-<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.125 · build 2026-12-24 02:55 UTC</small></div>
+<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.126 · build 2026-12-24 12:00 UTC</small></div>
 </header>
 <!-- Sidebar -->
 <nav class="sidebar" id="sidebar">
@@ -2052,14 +2062,15 @@ window.__omegaCostShare = function(commPct, plan){ var c = +commPct; if(!(c >= 0
 <button class="cmd-search" id="cmdPaletteBtn" type="button"><span>⌕ Search or run a command</span><kbd>Ctrl K</kbd></button>
 </div>
 </div>
-<div id="cmdFive" class="cmd-five"></div>
-<div id="pulseCard"></div>
-<div id="selfRunHome" class="sr-host"></div>
-<div id="homeDesks" class="dk-home"></div>
-<div id="homeAuditor"></div>
+<div id="homeNow" class="hn-grid"></div>
 <div id="homeBotsFeed" class="om-feed om-feed-sm"></div>
+<div id="homeDesks" class="dk-home"></div>
 <section class="lower-grid" style="grid-template-columns:1fr; margin-top:14px;"><div class="card tb-card"><h2 style="color:var(--gold);">Trades OMEGA sees now</h2><p class="hint" style="margin:0 0 8px;">Every live setup the app is watching, strongest evidence first. Each shows where it came from and how well it has been tested.</p><div id="tradeBoard"></div></div></section>
 <div id="opPill" class="op-pill" onclick="navigate('auto')"></div>
+<details class="card cmd-card cmd-wide hv-fold" id="homeFive"><summary class="cmd-card-head"><h3>Five questions, answered from the app’s own records</h3></summary><div id="cmdFive" class="cmd-five"></div></details>
+<div id="pulseCard"></div>
+<div id="selfRunHome" class="sr-host"></div>
+<div id="homeAuditor"></div>
 <div class="cmd-grid">
 <details class="card cmd-card cmd-wide hv-fold" open>
 <summary class="cmd-card-head"><h3>CREED — three markets</h3>
@@ -2099,7 +2110,7 @@ window.__omegaCostShare = function(commPct, plan){ var c = +commPct; if(!(c >= 0
 </details>
 </div>
 <details class="om-about"><summary>About this page</summary><div class="om-about-body">
-<p>Home answers five questions from what the app actually holds. The cards below each open with a tap; nothing is hidden for good.</p>
+<p>Home starts with what is moving now, how far the next hour usually goes, what is due next and what the paper bot is doing. Below that it answers five questions from what the app actually holds. The cards below each open with a tap; nothing is hidden for good.</p>
 <div class="cmd-products">
 <div class="cmd-product creed-p"><span>CREED</span><b>Your method</b><em>The course&rsquo;s fixed gates, your three markets, the CREED Scanner and the CREED bots. It decides only by its own rules.</em></div>
 <div class="cmd-product intel-p"><span>OMEGA Intelligence</span><b>Its own engine</b><em>Reads 20 markets with its own measurements &mdash; no CREED, no SMC &mdash; and will only signal what it has proven on unseen data.</em></div>
@@ -2457,7 +2468,7 @@ The Daily Plan is grade C. Research, backtests and forward records now run outsi
 <span class="field-label">Market</span>
 <select id="assetClass">
 <option value="crypto">Crypto (multi-exchange, live)</option>
-<option value="forex">Forex (Twelve Data)</option>
+<option value="forex">Forex</option>
 <option value="metals">Gold &amp; Silver</option>
 </select>
 </div>
@@ -2467,7 +2478,7 @@ The Daily Plan is grade C. Research, backtests and forward records now run outsi
 </div>
 <div id="apikeyRow" style="display:none; align-items:center; gap:8px;">
 <span class="field-label">TD Key</span>
-<input type="password" id="apikey" placeholder="Twelve Data key" oninput="updateKeyStatusHint()" />
+<input type="password" id="apikey" placeholder="Twelve Data key (optional)" oninput="updateKeyStatusHint()" />
 </div>
 <div>
 <span class="field-label">Timeframes</span>
@@ -2520,11 +2531,11 @@ The Daily Plan is grade C. Research, backtests and forward records now run outsi
 </div>
 <div class="evidence-panel">
 <h2 style="color:var(--gold); font-family:'Space Grotesk',sans-serif; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; margin:0 0 8px;">Evidence Breakdown — SMC Pattern Agent</h2>
-<div id="evidenceBars"><div class="hint">Run an analysis to populate.</div></div>
+<div id="evidenceBars"><div class="hint">Fills in when a market is analysed.</div></div>
 </div>
 <div class="evidence-panel">
 <h2 style="color:var(--violet); font-family:'Space Grotesk',sans-serif; font-size:10.5px; letter-spacing:.1em; text-transform:uppercase; margin:0 0 8px;">Technical Indicators — Entry Timeframe</h2>
-<div id="indicatorReadout"><div class="hint">Run an analysis to populate. Toggle which count toward the score in Settings → Indicators.</div></div>
+<div id="indicatorReadout"><div class="hint">Fills in when a market is analysed. Toggle which count toward the score in Settings → Indicators.</div></div>
 </div>
 </section>
 <aside class="analysis-panel">
@@ -2596,7 +2607,7 @@ The Daily Plan is grade C. Research, backtests and forward records now run outsi
 <h2 style="color:var(--text-dim);">Liquidity Pools — Entry Timeframe</h2>
 <table>
 <thead><tr><th>Side</th><th>Level</th><th>Touches</th><th>Status</th></tr></thead>
-<tbody id="liqTable"><tr><td colspan="4" class="dim">Run an analysis to populate.</td></tr></tbody>
+<tbody id="liqTable"><tr><td colspan="4" class="dim">Fills in when a market is analysed.</td></tr></tbody>
 </table>
 <div class="journal-actions">
 <button class="btn-ghost" id="narrateBtn">AI Narrative &amp; Debate</button>
@@ -2935,9 +2946,8 @@ The Daily Plan is grade C. Research, backtests and forward records now run outsi
 <div id="page-bot" class="page">
 <div id="botsFeed" class="om-feed"></div>
 <div id="botsHub"></div>
-<details class="hv-fold hv-box"><summary class="hv-sum">OMEGA bot and Portfolio bot <span>controls, equity and trades</span></summary>
+<details class="hv-fold hv-box"><summary class="hv-sum">OMEGA bot <span>controls, equity and trades</span></summary>
 <div id="omegaBotCard"></div>
-<div id="portfolioBot"></div>
 </details>
 <div class="paper-banner" role="status">
 <div class="paper-banner-badge">PAPER TRADING</div>
@@ -3097,25 +3107,25 @@ The Daily Plan is grade C. Research, backtests and forward records now run outsi
 </div>
 </div>
 <details class="om-about"><summary>About this page</summary><div class="om-about-body">
-<p>One strategy, run as taught: 4H battlefield &rarr; 1H pullback zone &rarr; 15M sweep &rarr; acceptance. Market, symbol and key below are CREED&rsquo;s own, separate from the Charts page. Without a Twelve Data key, forex comes from the OMEGA Live API and gold from its PAXG proxy.</p>
+<p>One strategy, run as taught: 4H battlefield &rarr; 1H pullback zone &rarr; 15M sweep &rarr; acceptance. Market, symbol and key below are CREED&rsquo;s own, separate from the Charts page. Without a Twelve Data key, forex comes from OMEGA&rsquo;s free prices and gold from its PAXG proxy.</p>
 <p>Read the reality check first: measured on about 11,000 setups, CREED behaves like a coin flip after costs. Use its verdict as structure, not as a promise.</p>
 </div></details>
 <div class="analysis-controls-bar" style="display:flex; align-items:center; gap:14px; flex-wrap:wrap; background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:14px 16px; margin-bottom:18px;">
 <div><span class="field-label">Market</span>
 <select id="creedAsset">
-<option value="metals">Gold &amp; Silver (Twelve Data key)</option>
-<option value="forex" selected>Forex (Twelve Data key)</option>
-<option value="crypto">Crypto (Binance, no key)</option>
+<option value="metals">Gold &amp; Silver</option>
+<option value="forex" selected>Forex</option>
+<option value="crypto">Crypto</option>
 </select>
 </div>
 <div><span class="field-label">Symbol</span><select id="creedSymbol" style="min-width:130px;"></select></div>
-<div><span class="field-label">TD key</span><input type="password" id="creedKey" placeholder="Twelve Data key" style="width:150px;">
+<div><span class="field-label">TD key</span><input type="password" id="creedKey" placeholder="optional" style="width:150px;">
 <p class="hint" id="creedProxyNote" style="display:none; margin-top:10px; border-left:2px solid var(--gold); padding-left:10px;"></p></div>
 <button class="btn" id="creedRunBtn">Run CREED</button>
 <span id="creedSpot" style="font-size:11px; color:var(--text-dim); font-family:'IBM Plex Mono',monospace;">—</span>
 </div>
 <div id="creedStatusBar" class="creed-note" style="display:none;"></div>
-<p class="hint" id="creedStatus" style="margin:-8px 0 14px;">Idle. Set to forex by default — the method itself is instrument-agnostic, only the objective levels change. Forex and Gold &amp; Silver need a Twelve Data key; Crypto does not. Your key is saved in this browser only.</p>
+<p class="hint" id="creedStatus" style="margin:-8px 0 14px;">Idle. Set to forex by default — the method itself is instrument-agnostic, only the objective levels change. Euro, pound, yen, gold, silver and crypto run with free prices. Other pairs need a free Twelve Data key, saved in this browser only.</p>
 <div class="card" id="creedEngineStatus" style="margin-bottom:16px; padding:13px 16px;">
 <div style="display:flex; flex-wrap:wrap; gap:22px 26px; align-items:flex-start;">
 <div>
@@ -3139,7 +3149,7 @@ The Daily Plan is grade C. Research, backtests and forward records now run outsi
 </div>
 <div class="creed-verdict" id="creedVerdict" data-v="none">
 <div class="cv-word" id="creedVWord">Not run yet</div>
-<div class="cv-text" id="creedVText">Pick your market above, add a Twelve Data key if it is gold or forex, then run. Nothing on this page is simulated — when data is missing it says so instead of filling in.</div>
+<div class="cv-text" id="creedVText">CREED runs by itself when you open this page. Pick another market above and press Run CREED to change it. Nothing on this page is simulated — when data is missing it says so instead of filling in.</div>
 <div id="creedLevelsStrip" style="display:none; margin-top:12px; padding-top:12px; border-top:1px solid var(--border);">
 <div style="display:flex; flex-wrap:wrap; gap:18px 26px;">
 <div><div class="field-label" style="margin-bottom:3px;">Direction</div><div id="clDir" style="font-family:'IBM Plex Mono',monospace; font-size:16px; font-weight:600;">—</div></div>
@@ -3501,7 +3511,7 @@ The Daily Plan is grade C. Research, backtests and forward records now run outsi
 <dl class="ab-dl">
 <dt>Home</dt><dd>The start of every session: what is happening, what is actionable, what needs you, the bots at a glance, and the trades OMEGA sees now. A strong bias with no permission is a reason to wait.</dd>
 <dt>Charts (Analysis)</dt><dd>One market in depth: candles, structure, liquidity, a trade plan and its reasoning (the classic SMC engine, not a tested OMEGA idea), the Daily Plan, events ahead, the market cockpit and a scan of every market.</dd>
-<dt>Forex board</dt><dd>Every major, minor and exotic pair and the metals, live from Swissquote through the Live API: price, spread and whether the market is open. Tap a pair to chart it.</dd>
+<dt>Forex board</dt><dd>Every major, minor and exotic pair and the metals, with free prices: live where a free source allows it, otherwise the day&rsquo;s central bank rate. Tap a pair to chart it.</dd>
 <dt>Market Read (mark-up)</dt><dd>What is going on now, which side to trade, today&rsquo;s plan, and where liquidity sits (stops above and below, resting orders, who is crowded).</dd>
 <dt>Market Intelligence</dt><dd>OMEGA&rsquo;s own engine reading many markets on several timeframes, with its own conclusions; also the market clock (sessions, CPI/FOMC calendar).</dd>
 <dt>Live Market Data</dt><dd>Beyond candles: order books, other venues, options volatility and crowd positioning, checked later against what price did.</dd>
@@ -3535,7 +3545,7 @@ The Daily Plan is grade C. Research, backtests and forward records now run outsi
 <p>Daily-trading rules (12,480 tried, E28), order-book depth and crowd positioning (E30), a neural network (E32), funding harvest (E34: +8.8% a year in 2021&ndash;24, &minus;17% a year in 2025&ndash;26), forex majors hour by hour (E15), trend, momentum and funding rules (E50&ndash;E55), new data sources (E63&ndash;E70) and exit tweaks (E80: the original exits were best). The lesson: size is predictable, direction is not; panic selling gets overdone.</p>
 </div></details>
 <details class="ab-sec"><summary>The bots</summary><div class="ab-body">
-<p><b>In-app bots</b> (Bots page): the OMEGA bot, CREED bots 1 and 2, the Confluence bot and the Portfolio bot, and the Growth Bot on the Risk Guard page. All trade on paper against real prices and run only while the app is open.</p>
+<p><b>In-app bots</b> (Bots page): the OMEGA bot, CREED bots 1 and 2, the Confluence bot, and the Growth Bot on the Risk Guard page. All trade on paper against real prices and run only while the app is open.</p>
 <p><b>24/7 cloud bots</b>: a paper bot runs every hour on GitHub and trades only the approved rules (A, B, and the C watch list on paper). Its positions, resting orders and recent actions are published on the bot-state branch. The <b>laptop Station</b> runs the same bot and scouts when the laptop is on; the Live API reads the Station when it runs next to it, otherwise the cloud record.</p>
 <p><b>Scouts</b>: UpScout and DownScout forecast a big move in the next 24 hours from hourly candles (E81), the fast scouts the next 4 hours from 15-minute candles (E82). They see big moves coming but failed as trading rules, so they are scored forward against the base rate and feed no bot.</p>
 <p>Everything the bots show is <b>paper or forecast information</b>, never an order.</p>
@@ -3852,7 +3862,7 @@ The Daily Plan is grade C. Research, backtests and forward records now run outsi
 <div class="journal-actions" style="margin-top:8px;"><button class="btn-ghost" type="button" id="acadServerSave">Save server</button>
 <button class="btn-ghost" type="button" id="acadTourOpen">Open the tutorial</button></div>
 <p class="hint" id="acadServerMsg" style="margin-bottom:0;">Lessons, unlocking and premium lessons come from this address. Free lessons are also built into the app for offline reading.</p>
-<div class="settings-grid" style="margin-top:12px;"><div class="field"><label>Live API token (forex prices and candles, the bots feed)</label>
+<div class="settings-grid" style="margin-top:12px;"><div class="field"><label>Live API token (optional: every page works without it. It adds live quotes for all 50 forex pairs and scoring in the Signal Auditor)</label>
 <input type="password" id="liveTokenInput" autocomplete="off" spellcheck="false" placeholder="Paste the token for this server" /></div></div>
 <div class="journal-actions" style="margin-top:8px;"><button class="btn-ghost" type="button" id="liveTokenSave">Save token</button>
 <button class="btn-ghost" type="button" id="liveTokenTest">Test connection</button><button class="btn-ghost" type="button" id="liveTokenClear">Remove token</button></div>
@@ -4094,7 +4104,7 @@ const tdInterval = TF_MAP_TWELVE[interval];
 const url = 'https://api.twelvedata.com/time_series?symbol=' + encodeURIComponent(symbol) + '&interval=' + tdInterval + '&outputsize=' + outputsize + '&apikey=' + encodeURIComponent(apikey);
 let res, data;
 try{ res = await fetch(url); data = await res.json(); }
-catch(e){ throw new Error('Network error reaching Twelve Data — check your connection.'); }
+catch(e){ throw new Error(viaLive ? 'OMEGA\u2019s server did not answer. Check your connection.' : 'Network error reaching Twelve Data — check your connection.'); }
 
 // Explicit, human-readable error handling
 if(data && data.status === 'error'){
@@ -4102,7 +4112,7 @@ const msg = (data.message||'').toLowerCase();
 if(msg.includes('api key') || data.code===401) throw new Error('Twelve Data rejected the API key. Check it is correct and active.');
 if(msg.includes('limit') || data.code===429) throw new Error('Twelve Data rate limit hit (free tier = 8/min). Wait ~60s, or upgrade your plan. OMEGA caches to reduce calls.');
 if(msg.includes('not found') || msg.includes('symbol')) throw new Error('Symbol "'+symbol+'" not available on your Twelve Data plan (some pairs/metals need a paid tier).');
-throw new Error('Twelve Data: ' + (data.message||'request failed'));
+throw new Error(viaLive ? data.message || 'no free price came back' : 'Twelve Data: ' + (data.message||'request failed'));
 }
 if(!data || !data.values || !data.values.length) throw new Error('Twelve Data returned no data for '+symbol+' '+interval+'.');
 
@@ -4158,13 +4168,13 @@ if(symbol) assetClass = !/\//.test(symbol) ? 'crypto' : /^(XAU|XAG)\//.test(symb
 if(assetClass === 'crypto') return fetchCryptoWithFailover(symbol, interval, 300);
 if(!apikey){ try{ apikey = localStorage.getItem(TD_KEY_STORAGE) || ''; }catch(e){} }
 // Gold without a key: tokenised gold on Binance (PAXGUSDT) — real structure, prices carry a small premium to spot.
-if(!apikey && symbol === 'XAU/USD'){ const rp = await fetchCryptoWithFailover('PAXGUSDT', interval, 300); return { candles: rp.candles, source: (rp.source || 'Binance') + ' \u00b7 PAXGUSDT gold proxy (no Twelve Data key)' }; }
+if(!apikey && symbol === 'XAU/USD'){ try{ return { candles: await fetchTwelveData(symbol, interval, window.OMEGA_LAPI.KEY, 300), source: 'OMEGA free prices \u00b7 ' + window.OMEGA_LAPI.sourceOf(symbol) }; }catch(e0){} const rp = await fetchCryptoWithFailover('PAXGUSDT', interval, 300); return { candles: rp.candles, source: (rp.source || 'Binance') + ' \u00b7 PAXGUSDT gold proxy (no Twelve Data key)' }; }
 // forex + metals both use Twelve Data
 const LK = window.OMEGA_LAPI ? window.OMEGA_LAPI.KEY : null;
 if(!apikey && window.OMEGA_LAPI && window.OMEGA_LAPI.on()) apikey = LK;   // v6.5.112: no Twelve Data key -> OMEGA Live API
 if(!apikey) throw new Error('Enter a Twelve Data API key, or the OMEGA Live API token (Settings > Data & Keys), to analyze ' + (assetClass==='metals'?'gold/silver':'forex') + ' pairs.');
 const candles = await fetchTwelveData(symbol, interval, apikey, 300);
-return { candles: candles, source: apikey === LK ? 'OMEGA Live API \u00b7 ' + window.OMEGA_LAPI.sourceOf(symbol) : 'Twelve Data' };
+return { candles: candles, source: apikey === LK ? (window.OMEGA_LAPI.token() ? 'OMEGA Live API \u00b7 ' : 'OMEGA free prices \u00b7 ') + window.OMEGA_LAPI.sourceOf(symbol) : 'Twelve Data' };
 }
 
 // ============================================================
@@ -4915,7 +4925,7 @@ let headlines = (manualHeadlines||'').trim();
 if(!headlines){
 try{ headlines = await tryFetchCryptoPanic(symbol) || ''; }catch(e){ headlines = ''; }
 }
-if(!headlines){ return { available:false, mode:'none', reason:'No headlines available — auto-fetch needs a CryptoPanic token in Settings, or paste headlines manually.' }; }
+if(!headlines){ return { available:false, mode:'none', reason:'No headlines answered just now. You can paste some here.' }; }
 const sys = 'You are a market sentiment classifier. Read the provided headlines about ' + symbol + ' and respond with STRICT JSON only, no prose, no markdown fences, in exactly this shape: {"direction":"bullish|bearish|neutral","confidence":0.0,"rationale":"one short sentence"}';
 try{
 const raw = await callClaude(sys, headlines, 300);
@@ -5412,7 +5422,7 @@ const isTD = (assetClass === 'forex' || assetClass === 'metals');
 // Timeframe trio from the preset selector (HTF, MTF, LTF)
 const tfPreset = ((el('tfPreset')||{}).value || '1h,15m,5m').split(',');
 const tfHTF = tfPreset[0], tfMTF = tfPreset[1], tfLTF = tfPreset[2];
-if(isTD) setStatus('Fetching '+tfHTF+' via Twelve Data (throttled for free-tier limits — ~20s)…');
+if(isTD) setStatus(apikey || localStorage.getItem('omega_td_key') ? 'Fetching '+tfHTF+' via Twelve Data (throttled for free-tier limits — ~20s)…' : 'Fetching '+tfHTF+' candles…');
 const r1h  = await fetchCandles(assetClass, symbol, tfHTF, apikey);
 if(isTD) setStatus('Got '+tfHTF+'… fetching '+tfMTF+'…');
 const r15m = await fetchCandles(assetClass, symbol, tfMTF, apikey);
@@ -5518,12 +5528,12 @@ console.error(err);
 setStatus('Error: ' + err.message);
 // Margaret's find: the TradingView embed is keyless even for forex/metals.
 // If analysis failed only because the Twelve Data key is missing, still show a live chart.
-if(/Twelve Data/i.test(err.message||'')){
+if(/Twelve Data|free (price|source)|server did not answer/i.test(err.message||'')){
 var tvT = el('tvToggle');
 if(tvT && !tvT.checked && typeof window.toggleTradingView==='function'){
 tvT.checked = true;
 window.toggleTradingView();
-setStatus('No Twelve Data key — showing the live TradingView chart instead (keyless). OMEGA\'s analysis engine still needs a key for forex/metals candles.');
+setStatus('Live chart by TradingView. ' + err.message);
 }
 }
 }finally{
@@ -5566,8 +5576,8 @@ const hint = el('keyStatusHint');
 if(!hint) return;
 if(ac==='crypto'){ hint.textContent=''; return; }
 const key = el('apikey') ? el('apikey').value.trim() : '';
-if(!key && ac==='metals' && (el('symbol')||{}).value === 'XAU/USD'){ hint.textContent = 'Gold works without a key (read through PAXGUSDT on Binance, close to spot). Silver and forex need a free Twelve Data key.'; hint.style.color='var(--text-dim)'; return; }
-if(!key && window.OMEGA_LAPI && window.OMEGA_LAPI.on()){ hint.textContent = '✓ No Twelve Data key: forex and metals candles come from your OMEGA Live API (gold keeps its PAXG proxy).'; hint.style.color='var(--text-dim)'; return; }
+if(!key && ac==='metals' && (el('symbol')||{}).value === 'XAU/USD'){ hint.textContent = 'Gold is read with free prices. No key needed.'; hint.style.color='var(--text-dim)'; return; }
+if(!key && window.OMEGA_LAPI && window.OMEGA_LAPI.on()){ hint.textContent = window.OMEGA_LAPI.candles((el('symbol')||{}).value) ? 'Read with free prices. No key needed.' : 'This pair has a free daily rate but no free candles, so you get the live TradingView chart. A free Twelve Data key would let OMEGA analyse it too.'; hint.style.color='var(--text-dim)'; return; }
 if(!key){ hint.innerHTML = '⚠ No Twelve Data key — forex &amp; silver need one (or the OMEGA Live API token in Settings). <a href="https://twelvedata.com/pricing" target="_blank" rel="noopener" style="color:var(--gold);">Get a free key</a> (free tier: 8 requests/min, 800/day).'; hint.style.color='var(--amber)'; }
 else { hint.textContent = '✓ Key set — free tier is rate-limited to 8 req/min; OMEGA caches and throttles to stay within it.'; hint.style.color='var(--text-dim)'; }
 }
@@ -11779,7 +11789,7 @@ setInterval(renderOverview, 30000);
   // surviving a reload, repeats folded into one line), with what to do, and shown with the
   // self-test and storage state under Settings → Diagnostics. Anything that looks like a key or
   // token is blanked before it is stored.
-  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.125 \u00b7 build 2026-12-24 02:55 UTC';   // rewritten by the build stamp on every release
+  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.126 \u00b7 build 2026-12-24 12:00 UTC';   // rewritten by the build stamp on every release
   function redact(s){ return String(s==null?'':s).replace(/((?:api_?key|apikey|key|token|secret|auth|password)=)[^&\s"']+/gi,'$1…').replace(/sk-ant-[A-Za-z0-9_\-]+/g,'sk-ant-…').replace(/Bearer\s+[A-Za-z0-9._\-]+/g,'Bearer …').slice(0,300); }
   function fixFor(msg){ var m = String(msg);
     if(/quota|QuotaExceeded/i.test(m)) return 'Storage full: old simulated journal rows move to the archive automatically; export a backup if this repeats.';
@@ -13199,7 +13209,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(c && (Date.now()-c.t) < 30000) return c.rows;
     var key = keyNow();
     if(!key && window.OMEGA_LAPI && window.OMEGA_LAPI.on()) key = window.OMEGA_LAPI.KEY;   // v6.5.112: data source only
-    if(!key) throw new Error('No Twelve Data key. Paste one into the TD key field above — gold and forex cannot be fetched without it. Crypto needs no key.');
+    if(!key) throw new Error('No prices for this market.');
     await throttle();
     var url = 'https://api.twelvedata.com/time_series?symbol='+encodeURIComponent(symbol)+
               '&interval='+TD_MAP[interval]+'&outputsize='+size+'&apikey='+encodeURIComponent(key);
@@ -13701,7 +13711,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(!a){
       if(v) v.setAttribute('data-v','none');
       if(w) w.textContent = S.err ? 'Could not run' : 'Not run yet';
-      if(t) t.textContent = S.err || 'Pick your market above, add a Twelve Data key if it is gold or forex, then run.';
+      if(t) t.textContent = S.err || 'CREED runs by itself when you open this page. Pick another market above and press Run CREED to change it.';
       var lsEarly = el('creedLevelsStrip'); if(lsEarly) lsEarly.style.display = 'none';
       return;
     }
@@ -13913,7 +13923,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(db){
       if(S.ran && S.spot!=null){
         db.className = 'creed-badge good';
-        db.textContent = symbolNow() + ' via ' + (isCrypto()?'Binance':'Twelve Data') +
+        db.textContent = symbolNow() + ' via ' + (isCrypto()?'Binance':window.OMEGA_LAPI.srcName()) +
           (lastFetchVia==='proxy' ? ' (via CORS proxy)' : '');
       } else if(S.err){
         db.className = 'creed-badge bad'; db.textContent = 'Last attempt failed';
@@ -14171,7 +14181,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
 
     var meta = el('creedChartMeta');
     if(meta) meta.textContent = symbolNow() + ' · ' + rows.length + ' bars · ' +
-      (isCrypto() ? 'Binance' : 'Twelve Data') +
+      (isCrypto() ? 'Binance' : window.OMEGA_LAPI.srcName()) +
       (drew ? '' : ' · fallback chart (Lightweight Charts unavailable)');
   }
 
@@ -16231,7 +16241,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
 
     // source
     var proxy = usingProxy();
-    var srcLabel = isCrypto() ? 'Binance' : (proxy ? proxy + ' proxy' : 'Twelve Data');
+    var srcLabel = isCrypto() ? 'Binance' : (proxy ? proxy + ' proxy' : window.OMEGA_LAPI.srcName());
     bits.push('<span class="es-chip">' + esc(symbolNow()) + ' \u00b7 ' + esc(srcLabel) + '</span>');
 
     // freshness
@@ -17352,7 +17362,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       resolveSignals();
       resolveRejected();
       banner(null);
-      status(symbolNow() + ' · ' + (isCrypto() ? 'Binance' : 'Twelve Data') + ' · ' + new Date(S.ts).toLocaleTimeString());
+      status(symbolNow() + ' · ' + (isCrypto() ? 'Binance' : window.OMEGA_LAPI.srcName()) + ' · ' + new Date(S.ts).toLocaleTimeString());
     }catch(e){
       S.err = e && e.message ? e.message : String(e);
       S.a = null;
@@ -17487,7 +17497,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     else if(v === 'metals' && !looksMetal) s.value = 'XAU/USD';
     else if(v === 'forex' && !looksFx) s.value = 'EUR/USD';
     var kr = el('creedKey');
-    if(kr) kr.placeholder = (v === 'crypto') ? 'not needed for crypto' : 'Twelve Data key';
+    if(kr) kr.placeholder = 'optional';
 
     // No real price yet at this point — a representative one for the new
     // asset class stands in until the first run refines it against the
@@ -18383,7 +18393,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     var proxy = proxyFor(sym);
     if(!isForex(sym)){ src='Binance'; rows = await fetchBinance(sym, L); }
     else if(proxy){ src='Binance '+proxy+' proxy'; rows = await fetchBinance(proxy, L); }
-    else if(!tdKey() && !(window.OMEGA_LAPI && window.OMEGA_LAPI.on())) throw new Error('NO_KEY');
+    else if(!tdKey() && !(window.OMEGA_LAPI && window.OMEGA_LAPI.candles(sym))) throw new Error('NO_KEY');
     else { src = tdKey() ? 'Twelve Data' : 'OMEGA Live API'; rows = await fetchTD(sym, L); }
     cache[key] = { t:Date.now(), rows:rows, src:src };
     return cache[key];
@@ -18644,8 +18654,8 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   // Proposals only. Nothing here changes any rule or setting by itself.
   function diagnostics(){
     var out = [], b = budget(), plan = forexPlan(), st = obsStats(), c = C();
-    var noKey = universe.forex.filter(function(s){ return !tdKey() && !proxyFor(s); });
-    if(noKey.length) out.push({ p:'HIGH', title:'Blind to '+noKey.length+' forex market(s)', evidence:noKey.join(', ')+' cannot be read without a Twelve Data key (gold uses a keyless proxy).', ask:'Add a free Twelve Data key in CREED or Analysis.' });
+    var noKey = universe.forex.filter(function(s){ return !tdKey() && !proxyFor(s) && !(window.OMEGA_LAPI && window.OMEGA_LAPI.candles(s)); });
+    if(noKey.length) out.push({ p:'LOW', title:noKey.length+' forex market(s) are not scanned', evidence:noKey.join(', ')+': no free source may show candles for them. Their daily rates are on the Forex page.', ask:'Nothing to do. A free Twelve Data key would add them.' });
     if(plan.cap && b.used >= plan.cap*0.9) out.push({ p:'HIGH', title:'Today\u2019s forex allowance is nearly used', evidence:b.used+' of '+plan.cap+' calls used today.', ask:'Watch fewer forex markets, or a paid plan for faster refreshes.' });
     if(b.errors >= 5) out.push({ p:'MEDIUM', title:'Repeated Twelve Data failures', evidence:b.errors+' failed calls today.', ask:'Check the key and the rate limit; CREED and Analysis share the same allowance.' });
     Object.keys(states).forEach(function(sym){ var s = states[sym]; if(!s || !s.tfs) return;
@@ -18704,7 +18714,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     else if(lvl==='DEVELOPING') why = 'Sweep seen \u2014 waiting for acceptance back inside. Invalidated if price accepts beyond the swept level.';
     else if(lvl==='WATCH') why = 'Price is near a 4H liquidity objective; a sweep is possible.';
     else if(lvl==='REJECTED') why = 'Setup turned down: '+(cr.gate||'gate');
-    else if(lvl==='NO KEY') why = 'Needs a Twelve Data key.';
+    else if(lvl==='NO KEY') why = 'Not scanned: this pair has a free daily rate but no free candles. Its price is on the Forex page.';
     else if(lvl==='BUDGET') why = 'Today\u2019s forex allowance is used; resumes after 00:00 UTC.';
     else if(lvl==='NO DATA') why = (s.errors&&s.errors[0])||'Fetch failed.';
     else if(lvl==='INSUFFICIENT') why = 'Not enough bars to read structure.';
@@ -18752,10 +18762,10 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(window.OMEGA_MARKETS) window.OMEGA_MARKETS.refresh();
   }
   function forexNoKeyText(){
-    var fx = universe.forex, prox = fx.filter(function(x){ return proxyFor(x); }), blind = fx.length - prox.length;
+    var fx = universe.forex, prox = fx.filter(function(x){ return proxyFor(x) || (window.OMEGA_LAPI && window.OMEGA_LAPI.candles(x)); }), blind = fx.length - prox.length;
     if(!fx.length) return '<span>No forex markets in the watchlist</span>';
-    if(!prox.length) return '<span class="rd-warn">Forex: no Twelve Data key \u2014 none of your '+fx.length+' forex market(s) can be read</span>';
-    return '<span>Forex: no key \u2014 '+prox.join(', ')+' read keyless via the PAXG proxy; '+blind+' other market(s) need a key</span>';
+    if(!prox.length) return '<span>Forex: none of your '+fx.length+' pairs has free candles. Their daily rates are on the Forex page.</span>';
+    return '<span>Forex and metals: '+prox.join(', ')+' are read with free prices'+(blind ? '; '+blind+' other pair(s) have only a daily rate, on the Forex page' : '')+'.</span>';
   }
   function saveUniverse(){
     var ui = el('radarUniCrypto'), uf = el('radarUniForex');
@@ -18915,7 +18925,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       rows = d.map(function(k){ return { time:Math.floor(k[0]/1000), o:+k[1], h:+k[2], l:+k[3], c:+k[4], v:+k[5], tb:+k[9] }; });
     } else {
       var LV = !tdKey() && window.OMEGA_LAPI && window.OMEGA_LAPI.on();   // v6.5.112: OMEGA Live API, no Twelve Data budget
-      if(!tdKey() && !LV) throw new Error('NO_KEY');
+      if(!tdKey() && !(LV && window.OMEGA_LAPI.candles(sym))) throw new Error('NO_KEY');
       if(!LV){ var b=budget(); if(b.used >= cap()) throw new Error('BUDGET');
       if(window.OMEGA_TD) await window.OMEGA_TD.acquire('intel');
       b=budget(); b.used++; lsSet(BUD_KEY,b); }
@@ -19113,13 +19123,13 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function tile(sym){
     var s = states[sym];
     if(!s) return '<div class="in-tile"><div class="rd-top"><b>'+esc(sym)+'</b><span class="rd-level dim">not read</span></div></div>';
-    if(s.status !== 'READ') return '<div class="in-tile"><div class="rd-top"><b>'+esc(sym)+'</b><span class="rd-level dim">'+esc(s.status)+'</span></div><div class="rd-why">'+esc(s.noKey?'Needs a Twelve Data key.':s.budget?'Today\u2019s share of the forex allowance is used.':(s.errors&&s.errors[0])||'')+'</div></div>';
+    if(s.status !== 'READ') return '<div class="in-tile"><div class="rd-top"><b>'+esc(sym)+'</b><span class="rd-level dim">'+esc(s.status)+'</span></div><div class="rd-why">'+esc(s.noKey?'Daily rate only, on the Forex page. No free candles for this pair.':s.budget?'Today\u2019s share of the forex allowance is used.':(s.errors&&s.errors[0])||'')+'</div></div>';
     var h1 = s.f['1H']||{};
     return '<div class="in-tile"><div class="rd-top"><b>'+esc(sym)+'</b><span class="rd-level '+(BIAS_CLS[s.bias]||'')+'">'+esc(s.bias)+'</span></div>' +
       '<div class="in-ladder"><span>1M</span>'+cell(s.f['1M'])+'<span>1W</span>'+cell(s.f['1W'])+'<span>1D</span>'+cell(s.f['1D'])+'<span>4H</span>'+cell(s.f['4H'])+'<span>1H</span>'+cell(s.f['1H'])+
       '<em>vol '+esc(h1.volState||'\u2014')+(s.nov?' \u00b7 novelty '+s.nov.score:'')+'</em></div>' +
       (s.notes.length ? '<div class="rd-why">'+esc(s.notes.slice(0,3).join(' '))+'</div>' : '') +
-      '<div class="rd-foot"><span>'+(s.asset==='forex'?'Twelve Data':'Binance')+'</span><span>'+esc(ago(s.t))+' ago</span></div></div>';
+      '<div class="rd-foot"><span>'+(s.asset==='forex'?window.OMEGA_LAPI.srcName():'Binance')+'</span><span>'+esc(ago(s.t))+' ago</span></div></div>';
   }
   function render(){
     var g = el('intelGrid'); if(!g) return;
@@ -19129,7 +19139,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     var s = el('intelStatus');
     if(s) s.innerHTML = '<span class="rd-pill '+(mode==='autonomous'?'good':'')+'">'+(mode==='autonomous'?'AUTONOMOUS':'MANUAL')+'</span>' +
       '<span>Crypto every '+cryptoEvery()+' min (keyless)</span>' +
-      (keyed ? '<span>Forex every '+fe+' min \u2014 '+b.used+' of '+cap()+' calls used today (35% share)</span>' : '<span class="rd-warn">Forex: no Twelve Data key \u2014 the '+universe.forex.length+' forex markets cannot be read</span>') +
+      (keyed ? '<span>Forex every '+fe+' min \u2014 '+b.used+' of '+cap()+' calls used today (35% share)</span>' : '<span>Forex: euro, pound, yen, gold and silver are read with free prices; the other pairs have a daily rate on the Forex page</span>') +
       '<span class="rd-pill">TRADE EXECUTION: NONE</span>';
     var att = el('intelAttention');
     if(att){
@@ -22132,7 +22142,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       '<div><span>Held out-of-sample</span><b class="bull">'+(k ? k.held.length : 0)+'</b><em>survived unseen data</em></div><div><span>Notes kept</span><b>'+obsN+'</b><em>observations</em></div></div>';
     // knowledge ladder
     var ladder;
-    if(!k) ladder = '<p class="hint" style="margin:0;">No research has run yet. Download history on the Research Lab page and run it; this fills in by itself.</p>';
+    if(!k) ladder = '<p class="hint" style="margin:0;">No research has run yet. This fills in by itself while the app is open: the Autopilot downloads history and runs it.</p>';
     else { var tot = TIERS.reduce(function(s,t){ return s + (k.counts[t]||0); },0) || 1;
       ladder = '<div class="bd-stack">'+TIERS.map(function(t){ var n = k.counts[t]||0; return n ? '<i class="'+TCLS[t]+'" style="width:'+(100*n/tot).toFixed(1)+'%" title="'+esc(t+': '+n)+'"></i>' : ''; }).join('')+'</div>' +
         '<div class="bd-legend">'+TIERS.map(function(t){ return '<span><i class="'+TCLS[t]+'"></i>'+esc(t)+' <b>'+(k.counts[t]||0)+'</b></span>'; }).join('')+'</div>' +
@@ -22712,7 +22722,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(sc){
       var s = stats(), B = basis;
       var nb = Object.keys(lsGet(TAB_KEY, {}) || {}).length;
-      if(!s.n) sc.innerHTML = '<p class="hint" style="margin:0;">'+(nb ? 'Forecasting from history for '+nb+' market(s). No forecast has resolved yet \u2014 each takes up to 12 hours.' : 'No forecast basis yet. It needs stored history: download it on the Research Lab page, then press \u201cBuild forecast basis\u201d (it also rebuilds after every research run).')+(s.open ? ' '+s.open+' forecast(s) waiting for their outcome.' : '')+'</p>';
+      if(!s.n) sc.innerHTML = '<p class="hint" style="margin:0;">'+(nb ? 'Forecasting from history for '+nb+' market(s). No forecast has resolved yet \u2014 each takes up to 12 hours.' : 'No forecast basis yet. It needs stored history, which the Autopilot downloads by itself while the app is open, one market at a time. It is built after that.')+(s.open ? ' '+s.open+' forecast(s) waiting for their outcome.' : '')+'</p>';
       else {
         var verdict = s.long ? s.long.verdict : s.n < 50 ? 'Too few resolved forecasts to judge skill ('+s.n+').' : s.skill > 0.02 ? 'Better than predicting the averages \u2014 the forecasts carry some information.' : s.skill < -0.02 ? 'Worse than predicting the averages \u2014 the forecasts are adding noise.' : 'No better than predicting the averages \u2014 no forecasting skill yet.';
         sc.innerHTML = '<div class="fl-sum"><div><span>Resolved</span><b>'+s.n+'</b><em>'+s.open+' open \u00b7 '+s.amb+' unscorable</em></div><div><span>Accuracy (Brier)</span><b>'+s.brier.toFixed(3)+'</b><em>lower is better</em></div><div><span>Averages would score</span><b>'+s.climo.toFixed(3)+'</b><em>the baseline</em></div><div><span>Skill</span><b class="'+(s.skill>0?'bull':'bear')+'">'+(s.skill>=0?'+':'')+Math.round(100*s.skill)+'%</b><em>vs the baseline</em></div></div>' +
@@ -23666,7 +23676,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function lsSet(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
   var LAST_KEY = 'omega_research_pkg_last_v1';
   function L(){ return window.OMEGA_LAB; }
-  var BUILD = 'v6.5.125 \u00b7 build 2026-12-24 02:55 UTC';   // rewritten by the build stamp on every release
+  var BUILD = 'v6.5.126 \u00b7 build 2026-12-24 12:00 UTC';   // rewritten by the build stamp on every release
   function buildStamp(){ return BUILD; }
   function status(row){
     if(!row) return 'NOT TESTED';
@@ -25212,7 +25222,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   async function refresh(force){
     var L = LIVE(); if(!L || busy) return events(); if(!force && cache && Date.now() - cache.at < REFRESH) return events();
     busy = true;
-    try{ var d = null; try{ d = await L.get('Economic calendar', URL_); }catch(e){ try{ d = await L.get('Economic calendar (via proxy)', PROXY + encodeURIComponent(URL_)); }catch(e2){ d = null; } }
+    try{ var d = null; try{ d = await L.get('Economic calendar', URL_); }catch(e){ try{ var o = await L.get('Official dates (OMEGA)', window.OMEGA_LAPI.root() + '/watch/next.json'); d = o && o.events && o.events.length ? o.events : null; }catch(e1){} if(!d) try{ d = await L.get('Economic calendar (via proxy)', PROXY + encodeURIComponent(URL_)); }catch(e2){ d = null; } }
       var list = parse(d); if(list && list.length){ cache = { at:Date.now(), list:list }; lsSet(KEY, cache); } }
     finally{ busy = false; }
     render(); return events();
@@ -25225,7 +25235,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     return { risk:false, text: w.next ? 'No high-impact release for this market in the next 2 hours; the next is '+w.next.ccy+' '+w.next.title+' in '+(w.hours < 48 ? Math.round(w.hours)+' hours' : Math.round(w.hours/24)+' days')+'.' : 'No further high-impact release for this market in this week’s calendar.' }; }
   function render(sym){
     var host = el('eventPanel'); if(!host) return; var ev = events(), L = LIVE();
-    if(!ev){ host.innerHTML = '<p class="hint"><span class="rd-warn">The economic calendar has not been loaded'+(cache ? ' recently' : '')+'.</span> Event risk is unknown — not clear. Press “Read live data now”.</p>'; return; }
+    if(!ev){ host.innerHTML = '<p class="hint"><span class="rd-warn">The economic calendar has not been loaded'+(cache ? ' recently' : '')+'.</span> Event risk is unknown — not clear. It is asked for again by itself.</p>'; return; }
     sym = sym || host.getAttribute('data-sym') || ''; if(sym && host.setAttribute) host.setAttribute('data-sym', sym);
     var now = Date.now(), cs = sym ? currencies(sym) : null, hi = ev.filter(function(e){ return e.impact === 'High' && e.t > now - AFTER; }), mine = cs ? hi.filter(function(e){ return cs.indexOf(e.ccy) > -1 || e.ccy === 'ALL'; }) : hi;
     var tx = sym ? text(sym) : null;
@@ -26722,7 +26732,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     var dot = { off:'#7a8494', other:'#C9A24B', busy:'#25D38B', idle:'#25D38B' }[s.mode];
     var main = s.mode === 'off' ? 'Autopilot off' : s.mode === 'other' ? 'Autopilot running in another tab' : s.lanes.length ? s.lanes.map(function(x){ return x.label; }).join(' · ') : 'Autopilot on — waiting for the next job';
     return '<span class="ost-dot" style="background:'+dot+'"></span><span class="ost-main">'+esc(main)+'</span>' +
-      (s.td != null ? '<span class="ost-td">TD '+s.td+'/'+s.plan+'</span>' : '') +
+      (s.td != null && safe(function(){ return localStorage.getItem('omega_td_key'); }) ? '<span class="ost-td">TD '+s.td+'/'+s.plan+'</span>' : '') +
       (s.needs.length ? '<span class="ost-need">'+s.needs.length+' need'+(s.needs.length > 1 ? '' : 's')+' you</span>' : '') + '<span class="ost-chev">'+(open ? '▾' : '▴')+'</span>';
   }
   function sheet(s){
@@ -27534,10 +27544,10 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     var dCls = !D || !D.total ? 'warn' : D.running ? 'busy' : D.behind.length ? 'warn' : 'ok';
     var dVal = D && D.total ? D.current + ' of ' + D.total + ' markets current' : 'no history stored yet';
     if(D && D.missing.length) dCls = 'warn';
-    var dSub = D && D.missing.length ? D.missing.length + ' have no history yet (' + D.missing.slice(0, 4).map(function(m){ return esc(m.sym); }).join(', ') + (D.missing.length > 4 ? ', \u2026' : '') + ')' + (D.running ? '; downloading now.' : '.') : D && D.running ? 'Downloading now.' : D && D.behind.length ? D.behind.length + ' behind; the oldest is ' + esc(D.behind[0].sym) + ' (last bar ' + day(D.behind[0].last) + ').' : D && D.total ? 'Every stored market has recent bars.' : 'The first top-up downloads it.';
+    var dSub = D && D.missing.length ? 'Downloading by itself, one market at a time. ' + D.missing.length + ' still to do (' + D.missing.slice(0, 4).map(function(m){ return esc(m.sym); }).join(', ') + (D.missing.length > 4 ? ', \u2026' : '') + ')' + (D.running ? '; downloading now.' : '.') : D && D.running ? 'Downloading now.' : D && D.behind.length ? D.behind.length + ' behind; the oldest is ' + esc(D.behind[0].sym) + ' (last bar ' + day(D.behind[0].last) + ').' : D && D.total ? 'Every stored market has recent bars.' : 'The first top-up downloads it.';
     var rCls = Rs && Rs.running ? 'busy' : !Rs || !Rs.at ? 'warn' : Date.now() - Rs.at > 48*3600e3 ? 'warn' : 'ok';
     var rVal = Rs ? Rs.ideas + ' ideas, ' + Rs.retired + ' retired' : '—';
-    var rSub = Rs && Rs.running ? 'Running now.' : Rs && Rs.at ? 'Last run ' + ago(Rs.at) + (Rs.seeded ? ' (built-in results from your export; the first run here replaces them)' : '') + '.' : 'Not run on this device yet.';
+    var rSub = Rs && Rs.running ? 'Running now.' : Rs && Rs.at ? 'Last run ' + ago(Rs.at) + (Rs.seeded ? ' (built-in results from your export; the first run here replaces them)' : '') + '.' : 'Runs by itself once history is stored.';
     var AB = window.OMEGA_AUTOBT, abS = AB ? safe(function(){ return AB.summary(); }) : null, crS = AB ? safe(function(){ return AB.creed(); }) : null;   // v6.5.32
     if(abS && abS.total) rSub += ' Shortlist backtests: ' + abS.current + ' of ' + abS.total + ' up to date' + (abS.labels && Object.keys(abS.labels).length ? ' (' + ['HOLDS','PROMISING','UNSEEN','FAILS','LOSES','FEW'].filter(function(k){ return abS.labels[k]; }).map(function(k){ return abS.labels[k] + ' ' + ({ HOLDS:'hold', PROMISING:'promising', UNSEEN:'unseen only', FAILS:'fail on unseen data', LOSES:'lose', FEW:'too few' })[k]; }).join(', ') + ')' : '') + '.'; else if(AB) rSub += ' Shortlist backtests start once history is stored.';
     var PFs = safe(function(){ return window.OMEGA_PORTFOLIO.state().res; });   // v6.5.41
@@ -27810,9 +27820,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
 @media (prefers-reduced-motion: reduce){ .btn-primary, .ad-btn, .btn-outline, .an-seg button, .bt-filter button, .ad-link, button{ transition:none !important; } .hub-dot.on{ animation:none; } }
 </style>
 <script>/* ═══ BOTS HUB, PORTFOLIO BOT AND MARKET PULSE (v6.5.42) ═══
-   Bots page: every bot in one row (OMEGA bot, the Portfolio bot, CREED bots 1 and 2) with its state, then the Portfolio
-   bot: the four portfolio strategies paper-traded from 15 Oct 2026 at the real account size (only positions of at
-   least 5 USDT, rescaled), rebalanced weekly, updated every time the Autopilot runs the Portfolio Lab. Command page:
+   Bots page: every bot in one row (OMEGA bot, CREED bots 1 and 2) with its state. Command page:
    a pulse of every market OMEGA reads (direction, volatility, the strongest and weakest by daily RSI, where funding is
    crowded, open signals, data problems), so the app says what is happening before you open anything else. */
 (function(){
@@ -27826,24 +27834,12 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function day(t){ return t ? new Date(t).toISOString().slice(0, 10) : '\u2014'; }
   var NAMES = { P1:'Trend, long or short', P2:'Trend, long only', P3:'Strength ranking', P4:'Funding carry' };
   function hub(){ var host = el('botsHub'); if(!host) return; var ob = safe(function(){ return window.OMEGA_BOT.state(); }), obEq = safe(function(){ return window.OMEGA_BOT.equity(); }), obS = safe(function(){ return window.OMEGA_BOT.stats(); }) || {};
-    var pf = safe(function(){ return window.OMEGA_PORTFOLIO.state().res; }), best = null;
-    if(pf && pf.strategies) ['P1','P2','P3','P4'].forEach(function(k){ var x = pf.strategies[k]; if(x && x.book && (!best || x.book.eq > best.x.book.eq)) best = { k:k, x:x }; });
     function creed(n){ var b = lsJ(n === 1 ? 'creed_bot_v1' : 'creed_bot_v1_2') || {}; return { on: !!(b.running || b.enabled || b.on), streak: b.lossStreak || 0 }; }
     var c1 = creed(1), c2 = creed(2), ap = safe(function(){ return window.OMEGA_AUTOPILOT.cfg(); }) || {};
     host.innerHTML = '<section class="ad-card" style="margin:0 0 14px;"><h3>Your bots</h3><p class="ad-lede">All paper. OMEGA\u2019s bots trade only what OMEGA has tested; CREED\u2019s bots trade CREED\u2019s method. ' + (ap.brain ? 'The Autopilot is on: everything below updates by itself while the app is open.' : 'The Autopilot is off: turn it on and every bot and test runs by itself.') + '</p><div class="hub-row">' +
       '<div class="hub-bot"><b><i class="hub-dot ' + (ob && ob.on ? 'on' : '') + '"></i>OMEGA bot</b><span>' + (ob && ob.on ? 'Running' : 'Paused') + ' \u00b7 ' + money(obEq) + ' \u00b7 ' + (obS.n || 0) + ' closed, ' + (ob ? ob.open.length : 0) + ' open</span><span>OMEGA\u2019s own signals, tested and trial</span></div>' +
-      '<div class="hub-bot"><b><i class="hub-dot ' + (pf ? 'on' : 'warn') + '"></i>Portfolio bot</b><span>' + (best ? 'Leading: ' + esc(NAMES[best.k]) + ', ' + money(best.x.book.eq) + ' from ' + money(best.x.book.start) : 'Waits for the first Portfolio Lab run') + '</span><span>Four research strategies, weekly</span></div>' +
       '<div class="hub-bot"><b><i class="hub-dot ' + (c1.on ? 'on' : '') + '"></i>CREED bot 1</b><span>' + (c1.on ? 'Running' : 'Stopped') + (c1.streak ? ' \u00b7 ' + c1.streak + ' losses in a row' : '') + '</span><span>Controls further down</span></div>' +
       '<div class="hub-bot"><b><i class="hub-dot ' + (c2.on ? 'on' : '') + '"></i>CREED bot 2</b><span>' + (c2.on ? 'Running' : 'Stopped') + (c2.streak ? ' \u00b7 ' + c2.streak + ' losses in a row' : '') + '</span><span>Controls further down</span></div></div></section>'; }
-  function pfBot(){ var host = el('portfolioBot'); if(!host) return; var pf = safe(function(){ return window.OMEGA_PORTFOLIO.state().res; });
-    if(!pf || !pf.strategies){ host.innerHTML = '<section class="ad-card" style="margin:0 0 14px;"><h3>Portfolio bot</h3><p class="ad-lede">Paper-trades the four portfolio strategies from 15 Oct 2026, rebalancing weekly at the account size you set. It starts after the first Portfolio Lab run (the Autopilot runs it once a day, or press Run on the OMEGA Strategy page).</p></section>'; return; }
-    var h = '<section class="ad-card" style="margin:0 0 14px;"><h3>Portfolio bot</h3><p class="ad-lede">The four strategies from the Portfolio Lab, paper-traded from 15 Oct 2026 with only the positions your account can actually place (5 USDT each), rebalanced weekly after fees and funding. Updated every time the Autopilot runs the lab.</p><ul class="ni-list">';
-    ['P1','P2','P3','P4'].forEach(function(k){ var x = pf.strategies[k]; if(!x || !x.book) return; var b = x.book, wk = b.weeks || [], last = wk[wk.length - 1], pos = b.positions || {}, ks = Object.keys(pos).sort(function(a, c){ return Math.abs(pos[c]) - Math.abs(pos[a]); });
-      h += '<li class="ni-item"><div class="bt-row-head"><b style="font-size:14.5px;color:var(--text);">' + esc(NAMES[k]) + '</b><span class="bt-src">' + k + '</span></div>' +
-        '<div class="pl-grid"><div><b>' + money(b.eq) + '</b><span>paper equity from ' + money(b.start) + '</span></div><div><b>' + wk.length + '</b><span>weeks traded</span></div><div><b>' + (last ? pct(last.r) : '\u2014') + '</b><span>last week</span></div><div><b>' + ks.length + '</b><span>positions now</span></div></div>' +
-        '<div class="ad-note" style="color:var(--text);">' + (ks.length ? ks.slice(0, 8).map(function(s){ return esc(s) + ' ' + (pos[s] > 0 ? 'long' : 'short') + ' ' + money(Math.abs(pos[s])*b.eq); }).join(' \u00b7 ') + (ks.length > 8 ? ' \u00b7 \u2026' : '') : 'No position is big enough to place at this account size.') + '</div>' +
-        '<p class="ad-note">Next rebalance ' + day(b.nextRebalance) + '. Research label: ' + esc(({ HOLDS:'holds', PROMISING:'promising', UNSEEN:'later part only', FAILS:'fails on the later part', LOSES:'loses', FEW:'too few later weeks' })[x.label] || x.label) + '.</p></li>'; });
-    host.innerHTML = h + '</ul></section>'; }
   function pulse(){ var host = el('pulseCard'); if(!host) return; var I = safe(function(){ return window.OMEGA_INTEL.states(); }) || {}, ks = Object.keys(I).filter(function(s){ return I[s] && I[s].status === 'READ' && I[s].f; });
     if(!ks.length){ host.innerHTML = '<section class="ad-card" style="margin:0 0 14px;"><h3>Market pulse</h3><p class="ad-lede">No market has been read yet. With the Autopilot on, Market Intelligence reads every market and this fills in.</p></section>'; return; }
     var up = 0, dn = 0, mx = 0, hv = 0, tr = 0, rs = [];
@@ -27858,7 +27854,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       (rs.length ? '<p class="ad-note" style="color:var(--text);">Strongest by daily RSI: ' + rs.slice(0, 3).map(function(x){ return esc(x[0]) + ' ' + Math.round(x[1]); }).join(', ') + (rs.length > 3 ? '. Weakest: ' + rs.slice(3).slice(-3).reverse().map(function(x){ return esc(x[0]) + ' ' + Math.round(x[1]); }).join(', ') : '') + '.</p>' : '') +
       (crowd.length ? '<p class="ad-note" style="color:var(--amber);">Crowded longs (funding in the top tenth of the last 90 days): ' + crowd.map(esc).join(', ') + '. In the research, high carry tends to come before falls.</p>' : '') +
       (bad ? '<p class="ad-note" style="color:var(--bear);">' + bad + ' market' + (bad > 1 ? 's have' : ' has') + ' a data problem; see the Strategy Scanner.</p>' : '') + '</section>'; }
-  function renderAll(){ try{ hub(); }catch(e){} try{ pfBot(); }catch(e){} try{ pulse(); }catch(e){} }
+  function renderAll(){ try{ hub(); window.OMEGA_FLEET.render(); }catch(e){} try{ pulse(); }catch(e){} }
   var nav0 = window.navigate; if(typeof nav0 === 'function') window.navigate = function(p){ var r = nav0.apply(this, arguments); if(p === 'bot' || p === 'command') setTimeout(renderAll, 60); return r; };
   setInterval(function(){ if(!document.hidden) renderAll(); }, 60000); setTimeout(renderAll, 2500);
   window.OMEGA_HUB = { render:renderAll };
@@ -28017,7 +28013,6 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
             { name:'ETH, 30-day trend', ann:74, z:2.54, worst:-75, fundingCost:9.8, years:[['2019*', 13], ['2020', 138], ['2021', 141], ['2022', 54], ['2023', 11], ['2024', -25], ['2025', 147], ['2026*', 35]] } ] };
   var PLAN7 = { rules:[ 'T1 carry-k5: the frozen carry rule, on the fresh coins', 'T2 carry-k8: the same with 8 coins a side (smaller falls on the 25 coins: −39% instead of −59%)', 'T3 harvest-30d: long spot + short perpetual in the 5 coins paying the most funding over 30 days (market-neutral; +12% a year on the 25 coins, worst fall under 1%, but about 1.5% a year in 2025–26)' ],
     bar:'positive, positive with costs doubled, and z ≥ 2.13 (one-sided 5%, Bonferroni over 3)', written:'18 Oct 2026, before any fresh-coin data existed' };
-  var CELL_ROW = { high:'crowded', mid:'neutral', low:'uncrowded' }, CELL_COL = { low:'weak', mid:'middle', high:'strong' };
   function safe(f){ try{ return f(); }catch(e){ return null; } }
   function el(id){ return document.getElementById(id); }
   function esc(s){ return String(s == null ? '' : s).replace(/[&<>"]/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; }); }
@@ -28025,36 +28020,8 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
   function pct(v, d){ return v == null || !isFinite(v) ? '—' : (v >= 0 ? '+' : '−') + Math.abs(v).toFixed(d == null ? 1 : d) + '%'; }   // v already in percent
   var pref = lsGet(KEY, null) || { scale:2 }, live = null, busy = false, err = '';
-  function tercile(p){ return p <= 1/3 ? 'low' : (p <= 2/3 ? 'mid' : 'high'); }
-  function pctRanks(vals){ var ks = Object.keys(vals).filter(function(k){ return isFinite(vals[k]); }), n = ks.length, out = {};
-    var ord = ks.slice().sort(function(a, b){ return vals[a] - vals[b]; }), i = 0;
-    while(i < n){ var j = i; while(j + 1 < n && vals[ord[j + 1]] === vals[ord[i]]) j++; for(var q=i; q<=j; q++) out[ord[q]] = ((i + j)/2 + 1)/n; i = j + 1; }   // like pandas rank(pct=True)
-    return out; }
-  // ── live readings from the carry module's data (daily closes + funding) ──
-  function analyse(data, now){ now = now || Date.now(); var rows = {}, coins = Object.keys(data || {});
-    coins.forEach(function(s){ var x = data[s]; if(!x || !x.c || !x.c.length) return; var last = x.c.length - 1; while(last >= 0 && !(x.c[last] > 0)) last--; if(last < 28) return;
-      var c0 = x.c[last], c7 = x.c[last - 7], c14 = x.c[last - 14], c28 = x.c[last - 28], f = x.fund || [], f7 = 0, f30 = 0, n7 = 0, n30 = 0, fl = f.length ? f[f.length - 1][0] : null;
-      for(var i=f.length-1; i>=0; i--){ var t = f[i][0]; if(t <= now - 30*DAY) break; f30 += f[i][1]; n30++; if(t > now - 7*DAY){ f7 += f[i][1]; n7++; } }
-      rows[s] = { day:x.k0 + last, f7:n7 ? f7/7*365*100 : null, f30:n30 >= 30 ? f30/30*365*100 : null, m7:c7 > 0 ? (c0/c7 - 1)*100 : null, m14:c14 > 0 ? (c0/c14 - 1)*100 : null, m28:c28 > 0 ? (c0/c28 - 1)*100 : null, lastFunding:fl }; });
-    var ks = Object.keys(rows).filter(function(s){ return rows[s].f7 != null && rows[s].m7 != null && rows[s].lastFunding > now - 2*DAY; });
-    var pf = pctRanks(ks.reduce(function(o, s){ o[s] = rows[s].f7; return o; }, {})), pm = pctRanks(ks.reduce(function(o, s){ o[s] = rows[s].m7; return o; }, {}));
-    ks.forEach(function(s){ rows[s].F = tercile(pf[s]); rows[s].M = tercile(pm[s]); rows[s].cell = rows[s].F + '/' + rows[s].M; });
-    var mf = ks.length ? ks.reduce(function(a, s){ return a + rows[s].f7; }, 0)/ks.length : null, dec = null;
-    if(mf != null){ dec = 1; STATIC.mktFundingDeciles.forEach(function(q){ if(mf > q) dec++; }); }
-    // the average coin over the last 14 days (equal weight, daily, compounded), as in the research
-    var m14 = null; (function(){ var lastDay = Math.max.apply(null, ks.map(function(s){ return rows[s].day; }).concat([-Infinity])); if(!isFinite(lastDay)) return; var eq = 1, okd = 0;
-      for(var d=lastDay-13; d<=lastDay; d++){ var sum = 0, n = 0; coins.forEach(function(s){ var x = data[s], i = d - x.k0; if(i >= 1 && i < x.c.length && x.c[i] > 0 && x.c[i-1] > 0){ sum += x.c[i]/x.c[i-1] - 1; n++; } }); if(n){ eq *= 1 + sum/n; okd++; } }
-      if(okd >= 12) m14 = (eq - 1)*100; })();
-    var top30 = ks.filter(function(s){ return rows[s].f30 != null && rows[s].f30 > 0; }).sort(function(a, b){ return rows[b].f30 - rows[a].f30; }).slice(0, 5);
-    var harvest = top30.length ? top30.reduce(function(a, s){ return a + rows[s].f30; }, 0)/top30.length : null;
-    return { at:now, rows:rows, ranked:ks, mktFunding:mf, mktDecile:dec, m14:m14, rally:m14 != null && m14 >= STATIC.afterRally.cutHiPct, harvestTop:top30, harvestYield:harvest }; }
-  async function refresh(force){ if(busy) return; var X = window.OMEGA_CARRYXS; if(!X || !X.getData){ err = 'carry module not ready'; render(); return; }
-    busy = true; err = ''; render();
-    try{ var d = await X.getData(force ? 1 : 3600e3); live = analyse(d, Date.now()); if(!live.ranked.length) err = 'No coin has both stored daily closes and funding from the last two days yet. The Autopilot’s history and positioning jobs fill these.'; }
-    catch(e){ err = (e && e.message) || String(e); }
-    finally{ busy = false; render(); } }
+  function refresh(){ render(); }
   // ── drawing ──
-  function cellTint(v){ var a = Math.min(1, Math.abs(v)/1.0)*0.35; return v >= 0 ? 'rgba(37,211,139,' + a.toFixed(2) + ')' : 'rgba(255,77,94,' + a.toFixed(2) + ')'; }
   function yearsRow(obj, fmt){ return Object.keys(obj).map(function(y){ return '<td class="mono">' + fmt(obj[y]) + '</td>'; }).join(''); }
   function yearsHead(obj){ return Object.keys(obj).map(function(y){ return '<th>' + esc(y) + '</th>'; }).join(''); }
   function card(title, body, id){ return '<div class="card" style="margin-bottom:14px;"' + (id ? ' id="' + id + '"' : '') + '><h2 style="color:var(--gold);">' + title + '</h2>' + body + '</div>'; }
@@ -28077,40 +28044,13 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       '<ol start="7" class="hint" style="margin:0;padding-left:18px;line-height:1.6;"><li><b>Until round 16 only one thing had passed an untouched test: being paid for supplying leverage. (Round 16\u2019s climax reversal, buying a flush as buyers step in, was the second.)</b> On 51 coins nothing had seen, the funding harvest (hold the coin, short its perpetual, collect what leveraged buyers pay) made +12% a year (z 4.14, worst fall \u22122.3%). Carry and trend made money on average but failed, with falls of \u221265% to \u221283%: they pay for taking crash risk, they are not edges.</li><li><b>And again on 90 more coins:</b> of ten new strategies, only the 10-coin harvest passed (+8.8% a year, z 3.38). The crowding rules that worked on the big coins <b>reversed</b> on the newer ones (\u221220% to \u221236% a year, falls near \u221290%), and trend made about nothing. What a coin\u2019s crowd does is not a law; being paid for supplying leverage held up longer, until E34 (Nov 2026) found it lost 17% a year in 2025\u201326.</li><li><b>A different strategy per coin did not hold up.</b> Picking each coin\u2019s best strategy from its past, every quarter, across 166 coins: a coin\u2019s best strategy of one year did <i>worse</i> than its typical strategy the next year 60% of the time. The picker\u2019s profit came from choosing the harvest on most coins, not from coin-specific skill.</li></ol>' +
       '<p class="hint"><b>So the approach changes:</b> read positioning (who is crowded, who pays whom), not chart patterns. Earn from what the market structurally pays, not from guessing direction. Choose the size for the falls, not for the average. Test every new rule once on data nothing has seen, either other coins or future weeks, before believing it.</p>');
     // 1b. BTC and ETH first
-    var be = BTCETH, bl = live && !err ? ['BTCUSDT', 'ETHUSDT'].map(function(s){ var r0 = live.rows[s]; return r0 ? '<b>' + s.slice(0, 3) + '</b>: buyers are paying ' + pct(r0.f7, 1) + ' a year over 7 days, ' + pct(r0.f30, 1) + ' over 30 days; holding it and shorting its perpetual would collect about that, before costs' : ''; }).filter(Boolean).join('. ') : '';
-    var btr = safe(function(){ return window.OMEGA_BTCTREND.state().res; }), btl = btr && !btr.error && btr.now ? '<p class="hint"><b>BTC trend benchmark</b> (14-day direction sized to volatility; frozen by another assistant; not proven): <b>' + (btr.now.held > 0 ? 'long' : btr.now.held < 0 ? 'short' : 'flat') + ' ' + Math.abs(btr.now.held).toFixed(2) + '\u00d7</b> after the close of ' + esc(new Date(btr.lastDay*DAY).toISOString().slice(0, 10)) + '. Its card and forward record are on OMEGA Strategy.</p>' : '';
-    h += card('BTC and ETH first', '<p class="hint" style="margin-top:0;">' + (bl ? bl + '.' : 'Live funding appears here once the stored funding is read.') + '</p>' + btl +
+    var be = BTCETH;
+    h += card('BTC and ETH first', '<p class="hint" style="margin-top:0;">' + 'Funding right now is on Market Read.</p>' +
       '<p class="hint"><b>The steady thing:</b> a short perpetual collected funding in every year since 2019, on both (% of the position a year; * = part year):</p><div style="overflow-x:auto;"><table class="creed-events"><thead><tr><th></th>' + be.funding.BTC.map(function(y){ return '<th>' + esc(y[0]) + '</th>'; }).join('') + '</tr></thead><tbody>' +
       ['BTC', 'ETH'].map(function(k){ return '<tr><td>' + k + '</td>' + be.funding[k].map(function(y){ return '<td class="mono">' + pct(y[1], 1) + '</td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' +
       '<p class="hint"><b>Trend, with funding counted</b> (long or short by the sign of the last 14 or 30 days, 1\u00d7, fees and funding; in-sample, horizons picked after looking):</p><div style="overflow-x:auto;"><table class="creed-events"><thead><tr><th></th>' + be.trend[0].years.map(function(y){ return '<th>' + esc(y[0]) + '</th>'; }).join('') + '<th>A year</th><th>Worst fall</th></tr></thead><tbody>' +
       be.trend.map(function(t){ return '<tr><td>' + esc(t.name) + '</td>' + t.years.map(function(y){ return '<td class="mono">' + pct(y[1], 0) + '</td>'; }).join('') + '<td class="mono">' + pct(t.ann, 0) + '</td><td class="mono">' + pct(t.worst, 0) + '</td></tr>'; }).join('') + '</tbody></table></div>' +
       '<p class="hint">Trend made money in most years, but funding cost it ' + be.trend[0].fundingCost + '% (BTC) and ' + be.trend[1].fundingCost + '% (ETH) a year. It fell 62% and 75% at its worst, and the same 14-day rule failed on the 51 fresh coins (z 1.58). For BTC and ETH, the dependable part is the funding, not the direction.</p>');
-    // 2. crowding map now
-    var mapBody;
-    var cur = safe(function(){ return window.OMEGA_CARRYXS.state().res.current; });
-    if(!live){ mapBody = '<p class="hint">' + (busy ? 'Reading stored closes and funding…' : esc(err || 'Not read yet.')) + '</p>'; }
-    else if(err){ mapBody = '<p class="hint">' + esc(err) + '</p>'; }
-    else { var R = live.rows, ks = live.ranked.slice().sort(function(a, b){ return R[b].f7 - R[a].f7; });
-      mapBody = '<p class="hint" style="margin-top:0;">Each coin by the funding its longs paid over the last 7 days (as a yearly rate) and its 7-day move against the other coins. The last column is what that kind of coin did the next week, on average from ' + esc(S.period) + ', compared with the average coin, and in how many of the ' + S.cells['high/low'].years + ' years it went that way. A typical coin moves several percent in a week either way; these averages are small next to that.</p>' +
-        '<div style="overflow-x:auto;"><table class="creed-events"><thead><tr><th>Coin</th><th>Funding 7d a year</th><th>30d</th><th>7-day move</th><th>Kind</th><th>Next week, history</th><th>Carry' + (cur && cur.a != null ? ' (decided ' + esc(new Date(cur.a*DAY).toISOString().slice(5, 10)) + ')' : '') + '</th></tr></thead><tbody>' +
-        ks.map(function(s){ var r = R[s], c = S.cells[r.cell], w = cur && cur.w ? cur.w[s] : 0;
-          return '<tr><td class="mono">' + esc(s.replace(/USDT$/, '')) + '</td><td class="mono">' + pct(r.f7, 1) + '</td><td class="mono">' + pct(r.f30, 1) + '</td><td class="mono">' + pct(r.m7, 1) + '</td><td>' + esc(CELL_ROW[r.F] + ' · ' + CELL_COL[r.M]) + '</td>' +
-            '<td class="mono" style="background:' + cellTint(c.rel) + ';">' + pct(c.rel, 2) + ' <span class="dim">' + c.yearsSame + '/' + c.years + '</span></td><td class="mono">' + (w < 0 ? '<b style="color:var(--bear);">short</b>' : w > 0 ? '<b style="color:var(--bull);">long</b>' : '') + '</td></tr>'; }).join('') + '</tbody></table></div>';
-      var cnt = {}; ks.forEach(function(s){ cnt[R[s].cell] = (cnt[R[s].cell] || 0) + 1; });
-      mapBody += '<h3 style="font-size:14px;margin:12px 0 4px;">The map: next-week return against the average coin, ' + esc(S.period) + '</h3><div style="overflow-x:auto;"><table class="creed-events"><thead><tr><th>Funding ↓ · 7-day move →</th><th>weak</th><th>middle</th><th>strong</th></tr></thead><tbody>' +
-        ['high', 'mid', 'low'].map(function(f){ return '<tr><td><b>' + CELL_ROW[f] + '</b></td>' + ['low', 'mid', 'high'].map(function(m){ var c = S.cells[f + '/' + m], k = cnt[f + '/' + m] || 0;
-          return '<td class="mono" style="background:' + cellTint(c.rel) + ';">' + pct(c.rel, 2) + '<br><span class="dim">' + c.yearsSame + ' of ' + c.years + ' years · now ' + k + '</span></td>'; }).join('') + '</tr>'; }).join('') + '</tbody></table></div>' +
-        '<p class="hint">The steadiest cell is <b>crowded · weak</b>: coins whose longs pay the most while the price lags. They trailed the average coin in every one of the ' + S.cells['high/low'].years + ' years (' + pct(S.cells['high/low'].rel, 2) + ' a week). Even that is a tilt, not a sure thing: z ' + (S.cells['high/low'].t < 0 ? '\u2212' : '') + Math.abs(S.cells['high/low'].t).toFixed(2) + ' over ' + S.weeks + ' weeks.</p>'; }
-    h += card('Crowding map now', mapBody + '<p class="hint">' + (live ? 'Read ' + new Date(live.at).toISOString().slice(0, 16).replace('T', ' ') + ' UTC from the stored daily closes and funding. ' : '') + '<button class="btn-outline" type="button" id="posdeskRefresh"' + (busy ? ' disabled' : '') + '>' + (busy ? 'Reading…' : 'Read again') + '</button></p>');
-    // 3. market state
-    var ms;
-    if(live && !err){ var A = S.afterRally;
-      ms = '<ul class="hint" style="margin:0;padding-left:18px;line-height:1.7;">' +
-        '<li><b>Market funding:</b> longs are paying ' + pct(live.mktFunding, 1) + ' a year on average across ' + live.ranked.length + ' coins. That is decile ' + live.mktDecile + ' of 10 since Sep 2020 (median ' + pct(S.mktFundingMedian, 1) + '). ' + (live.mktDecile >= 9 ? 'Crowded market: leveraged buyers are paying a lot.' : live.mktDecile <= 2 ? 'Shorts are crowded: funding is unusually low or negative.' : 'Ordinary.') + '</li>' +
-        '<li><b>The average coin, last 14 days:</b> ' + pct(live.m14, 1) + '. ' + (live.rally ? '<b style="color:var(--amber);">A hard altcoin rally (top fifth since 2020).</b> After such fortnights carry still averaged ' + pct(A.carryNextWeekHi, 1) + ' the next week, but its worst week (' + pct(A.worstHi, 0) + ') came after one. Its short side is exposed while this lasts.' : 'Not a hard rally (the top fifth since 2020 starts at ' + pct(A.cutHiPct, 1) + ').') + '</li>' +
-        '<li><b>Funding income on offer:</b> the 5 coins paying the most over 30 days pay ' + (live.harvestYield == null ? 'nothing positive' : pct(live.harvestYield, 1) + ' a year (' + live.harvestTop.map(function(s){ return esc(s.replace(/USDT$/, '')); }).join(', ') + ')') + ', before costs (about 0.34% to enter and leave each coin). Holding the coin and shorting its perpetual collects that without price risk, apart from the small gap between their prices. In 2021 that paid ' + pct(S.harvestYears['2021'], 0) + ', and in 2025–26 about ' + pct((S.harvestYears['2025'] + S.harvestYears['2026'])/2, 1) + ' a year.</li></ul>'; }
-    else ms = '<p class="hint">' + (busy ? 'Reading…' : esc(err || 'Not read yet.')) + '</p>';
-    h += card('The market’s state, against its own history', ms);
     // 4. risk you choose
     var sc = pref.scale || 2, eq = safe(function(){ return window.OMEGA_AUTOPILOT.cfg().startEquity; }) || 100, dial = S.riskDial, fwd = safe(function(){ return (window.OMEGA_CARRYXS.state().res.weeks || []).filter(function(q){ return q[7]; }); }) || [];
     var fcum = fwd.reduce(function(e, q){ return e*(1 + q[1]*sc/2); }, 1) - 1;
@@ -28161,7 +28101,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     window.OMEGA_BRAIN.feedObservation({ pinned:true, strat:'omega', tf:'1w', symbol:'*', text:'Positioning Desk (what 2019–2026 data say, 25 coins, in-sample): 148 chart rules in six rounds, none survived fees and a fresh test. Crowding is the steadiest signal: coins whose longs pay the most funding lagged the least-crowded ones in most years (carry ' + Object.keys(STATIC.carryYears).map(function(y){ return y + ' ' + STATIC.carryYears[y] + '%'; }).join(', ') + '), but it fell 48% and 59% in the late-2020 and late-2023 altcoin rallies, and no warning light was found. Crowded and weak coins trailed the average coin in all 7 years. Funding income shrank (longs paid 35.9% a year in 2021, about 0% in 2026). Momentum faded and reversed in 2026. Approach: read positioning, size for the falls, test every new rule once on unseen coins or future weeks.' }); localStorage.setItem(K, '1'); }catch(e){} }
   var nav0 = window.navigate; if(typeof nav0 === 'function') window.navigate = function(p){ var r = nav0.apply(this, arguments); if(p === 'posdesk'){ setTimeout(function(){ render(); if(!live || Date.now() - live.at > 3600e3) refresh(false); }, 60); } return r; };
   setTimeout(function(){ note(); var pg = el('page-posdesk'); if(pg && pg.classList.contains('active')){ render(); refresh(false); } }, 2000);
-  window.OMEGA_POSDESK = { analyse:analyse, refresh:refresh, render:render, report:report, STATIC:STATIC, PLAN7:PLAN7, state:function(){ return { live:live, pref:pref, err:err }; } };
+  window.OMEGA_POSDESK = { refresh:refresh, render:render, report:report, STATIC:STATIC, PLAN7:PLAN7, state:function(){ return { live:live, pref:pref, err:err }; } };
 })();
 </script>
 <script>/* ═══ CLIMAX REVERSAL (v6.5.78) — round 16's rule, the first direction rule to pass all three stages, on paper ═══
@@ -28558,7 +28498,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function fmtP(x){ if(x == null || !isFinite(x)) return '—'; var a = Math.abs(x); return a >= 1000 ? x.toLocaleString('en-US', { maximumFractionDigits:0 }) : a >= 10 ? x.toFixed(2) : a >= 1 ? x.toFixed(3) : x.toPrecision(4); }
   function pct(x, d){ return x == null || !isFinite(x) ? '—' : (x > 0 ? '+' : '') + (x*100).toFixed(d == null ? 2 : d) + '%'; }
   function money(x){ if(!(x >= 0)) return '—'; return x >= 1e9 ? '$' + (x/1e9).toFixed(2) + 'B' : x >= 1e6 ? '$' + (x/1e6).toFixed(1) + 'M' : x >= 1e3 ? '$' + Math.round(x/1e3) + 'k' : '$' + Math.round(x); }
-  async function getJSON(url){ var r = await fetch(url); if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
+  async function getJSON(url){ return window.__omegaFJ(url); }
   async function fetchAll(sym){ var out = { sym:sym, at:Date.now() };
     out.kl = await getJSON(FAPI + '/fapi/v1/klines?symbol=' + sym + '&interval=1h&limit=500');
     try{ out.depth = await getJSON(FAPI + '/fapi/v1/depth?symbol=' + sym + '&limit=500'); }catch(e){ out.depth = null; }
@@ -28639,7 +28579,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     var good = Object.keys(out.days).filter(function(d){ return out.days[d] >= 0.8; }).map(Number).sort(); save(DAYS, out); out.good = good; return out; }
   async function read(sym, quiet){ var D = await fetchAll(sym), A = analyze(sym, D); state.reads[sym] = A; if(!A.err){ remember(A); resolve(sym, D.kl); } if(!quiet) render(); return A; }
   async function refresh(){ if(state.busy) return; state.busy = true; state.msg = 'Reading the market…'; render(); var c = cfg();
-    try{ await read(c.sel, true); state.msg = 'Read at ' + new Date().toISOString().slice(11, 16) + ' UTC from Binance’s public data.'; }catch(e){ state.msg = 'Could not read live data (' + (e.message || e) + '). Offline?'; }
+    try{ await read(c.sel, true); state.msg = 'Read at ' + new Date().toISOString().slice(11, 16) + ' UTC from Binance’s public data.' + window.__omegaSpotNote(c.sel); }catch(e){ state.msg = 'Could not read live data (' + (e.message || e) + '). Offline?'; }
     state.busy = false; state.at = Date.now(); render(); }
   // ── the page ──
   function ladder(A){ var W = 360, Hh = 300, top = 12, bot = 12, lv = A.above.slice(0, 5).concat(A.below.slice(0, 5)), walls = A.book ? A.book.bidWalls.concat(A.book.askWalls) : [];
@@ -28715,7 +28655,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function save(v){ try{ localStorage.setItem(KEY, JSON.stringify(v)); }catch(e){} }
   function fmtP(x){ if(x == null || !isFinite(x)) return '—'; var a = Math.abs(x); return a >= 1000 ? x.toLocaleString('en-US', { maximumFractionDigits:0 }) : a >= 10 ? x.toFixed(2) : a >= 1 ? x.toFixed(3) : x.toPrecision(4); }
   function pct(x, d){ return x == null || !isFinite(x) ? '—' : (x > 0 ? '+' : '') + (x*100).toFixed(d == null ? 1 : d) + '%'; }
-  async function getJSON(url){ var r = await fetch(url); if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
+  async function getJSON(url){ return window.__omegaFJ(url); }
   // ── market state (pure): daily closes per coin → E8 state ──
   function marketState(daily, nowMs){ var nowD = Math.floor((nowMs || Date.now())/864e5), byDay = {};
     Object.keys(daily).forEach(function(s){ var prev = null; (daily[s] || []).forEach(function(k){ var d = Math.floor(+k[0]/864e5), c = +k[4]; if(d >= nowD || !(c > 0)) return; if(prev != null){ var r = Math.log(c/prev); (byDay[d] = byDay[d] || []).push(Math.max(-0.5, Math.min(0.5, r))); } prev = c; }); });
@@ -28768,7 +28708,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
         rec = follow(rec, s, MR._.rowsOf(D.kl, nowH), nowH);
         var P = planFor(A, state.S), old = rec.plans[s];
         var hasOpen = rec.open.some(function(t){ return t.sym === s; }); if(!hasOpen){ P.h = nowH - 1; rec.plans[s] = P; } else if(old){ P = old; } if(P.side !== 'none') made++; }
-      save(rec); state.at = Date.now(); state.msg = 'Read at ' + new Date().toISOString().slice(11, 16) + ' UTC: ' + made + ' plan' + (made === 1 ? '' : 's') + ' today.'; return state.msg; }
+      save(rec); state.at = Date.now(); state.msg = 'Read at ' + new Date().toISOString().slice(11, 16) + ' UTC: ' + made + ' plan' + (made === 1 ? '' : 's') + ' today.' + window.__omegaSpotNote('BTCUSDT'); return state.msg; }
     catch(e){ state.msg = 'Could not read the market (' + (e.message || e) + ').'; return state.msg; }
     finally{ state.busy = false; render(); } }
   // ── the cards ──
@@ -28948,7 +28888,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function markets(){ return (window.OMEGA_MREAD && window.OMEGA_MREAD.MARKETS) || ['BTCUSDT', 'ETHUSDT', 'SOLUSDT', 'BNBUSDT', 'XRPUSDT']; }
   function fmtP(x){ if(x == null || !isFinite(x)) return '—'; var a = Math.abs(x); return a >= 1000 ? x.toLocaleString('en-US', { maximumFractionDigits:0 }) : a >= 10 ? x.toFixed(2) : a >= 1 ? x.toFixed(3) : x.toPrecision(4); }
   function pct(x, d){ return x == null || !isFinite(x) ? '—' : (x > 0 ? '+' : '') + (x*100).toFixed(d == null ? 2 : d) + '%'; }
-  async function getJSON(url){ var r = await fetch(url); if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }
+  async function getJSON(url){ return window.__omegaFJ(url); }
   // ── pure helpers ──
   function bars(kl){ return (kl || []).map(function(k){ var v = +k[5], tb = +k[9]; return { t:+k[0], o:+k[1], h:+k[2], l:+k[3], c:+k[4], v:v, buy:v > 0 && tb >= 0 ? Math.min(1, tb/v) : null, qv:+k[7] || 0, qb:+k[10] }; }).filter(function(b){ return b.c > 0 && b.h >= b.l; }); }
   function spread(items, top, bottom, gap){ items.sort(function(a, b){ return a.y - b.y; }); var i;
@@ -29015,7 +28955,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       try{ D.depth = await getJSON(FAPI + '/fapi/v1/depth?symbol=' + c.sym + '&limit=500'); }catch(e){} try{ D.prem = await getJSON(FAPI + '/fapi/v1/premiumIndex?symbol=' + c.sym); }catch(e){}
       try{ D.oi = await getJSON(FAPI + '/futures/data/openInterestHist?symbol=' + c.sym + '&period=1h&limit=25'); }catch(e){} try{ D.ls = await getJSON(FAPI + '/futures/data/globalLongShortAccountRatio?symbol=' + c.sym + '&period=1h&limit=25'); }catch(e){}
       var MR = window.OMEGA_MREAD; state.A = MR && MR._ ? MR._.analyze(c.sym, { kl:h1, depth:D.depth, prem:D.prem, oi:D.oi, ls:D.ls }) : null; state.D = D; state.at = Date.now();
-      state.msg = 'Read at ' + new Date().toISOString().slice(11, 16) + ' UTC.'; }
+      state.msg = 'Read at ' + new Date().toISOString().slice(11, 16) + ' UTC.' + window.__omegaSpotNote(c.sym); }
     catch(e){ state.msg = 'Could not read live data (' + (e.message || e) + ').'; }
     state.busy = false; render(); return state.msg; }
   function planOf(sym){ try{ var r = JSON.parse(localStorage.getItem('omega_dplan_v1') || 'null'); return r && r.plans ? r.plans[sym] : null; }catch(e){ return null; } }
@@ -29483,18 +29423,22 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function okServer(u){ return /^https:\/\/[a-z0-9.-]+(:\d+)?(\/[^\s"'<>]*)?$/i.test(u) || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?(\/[^\s"'<>]*)?$/i.test(u); }
   function server(){ var u = ''; try{ u = localStorage.getItem(SKEY) || ''; }catch(e){} u = String(u).trim().replace(/\/+$/, ''); return okServer(u) && !/omega-live-api\.onrender\.com$/i.test(u) ? u : DEF; }
   function token(){ try{ return String(localStorage.getItem(TOK) || '').trim(); }catch(e){ return ''; } }
-  function on(){ return !!token(); }
+  function on(){ return true; }   // v6.5.126: the open price pages answer everyone; a token adds the private ones
+  var OPENC = { EURUSD:1, GBPUSD:1, USDJPY:1, XAUUSD:1, XAGUSD:1, XPTUSD:1, XPDUSD:1 }, NOFREE = 'Daily rate only: no free source may show candles for this pair. Its live chart is on Charts.';
+  function candlesFor(sym){ return !!token() || !!OPENC[plain(sym)]; }
+  function openPath(p){ return p.replace(/^\/fx\/klines/, '/open/candles').replace(/^\/fx\/(quote|board)/, '/open/$1'); }
   var f0 = window.fetch;   // the fetch underneath this module (data guard and metals rewrite included)
   function fetchT(url, opt, ms){ var c = typeof AbortController !== 'undefined' ? new AbortController() : null; opt = opt || {}; if(c) opt.signal = c.signal;
     var t = setTimeout(function(){ try{ c && c.abort(); }catch(e){} }, ms || 30000);
     return f0.call(window, url, opt).finally(function(){ clearTimeout(t); }); }
   function clean(m){ return String(m || '').replace(/symbol/gi, 'pair').replace(/api key/gi, 'token').replace(/not found/gi, 'missing').replace(/limit/gi, 'cap').slice(0, 160); }
   async function get(path, ms){
-    var h = { 'Accept':'application/json' }, t = token(); if(t) h.Authorization = 'Bearer ' + t;
+    var h = { 'Accept':'application/json' }, t = token(); if(t) h.Authorization = 'Bearer ' + t; else path = openPath(path);
     var r; try{ r = await fetchT(server() + path, { headers:h }, ms || 30000); }
     catch(e){ throw new Error(e && e.name === 'AbortError' ? 'the server did not answer in time (a sleeping server takes about a minute to wake)' : 'the server could not be reached'); }
     var j = null; try{ j = await r.json(); }catch(e){}
-    if(r.status === 401) throw new Error('the Live API token is missing or wrong (Settings > Data & Keys)');
+    if(r.status === 401 && t && openPath(path) !== path){ r = await fetchT(server() + openPath(path), {}, ms || 30000); j = null; try{ j = await r.json(); }catch(e){} }   // a refused token still gets the open prices
+    if(r.status === 401) throw new Error('this one needs the Live API token (Settings > Data & Keys)');
     if(!r.ok) throw new Error((j && (j.detail || j.message)) ? clean(typeof j.detail === 'string' ? j.detail : JSON.stringify(j.detail)) : 'HTTP ' + r.status);
     return j; }
 
@@ -29516,7 +29460,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     return out; }
   function dt(t){ return new Date(t).toISOString().slice(0, 19).replace('T', ' '); }
   async function tdSeries(sym, iv, size, from, to){
-    var p = tdPlan(iv), S = plain(sym); if(!p) return { status:'error', code:400, message:'Live API: interval ' + clean(iv) + ' is not offered' };
+    var p = tdPlan(iv), S = plain(sym); if(!candlesFor(S)) return { status:'error', code:0, message:NOFREE }; if(!p) return { status:'error', code:400, message:'Live API: interval ' + clean(iv) + ' is not offered' };
     var mult = p.k === 'W' ? 7 : p.k === 'M' ? 31 : p.k, lim = Math.max(1, Math.min(5000, Math.ceil((+size || 300) * mult) + mult));
     var ck = S + '|' + p.tf + '|' + lim, hit = kc[ck], j;
     try{ if(hit && Date.now() - hit.t < 30000) j = hit.j; else { j = await get('/fx/klines?symbol=' + encodeURIComponent(S) + '&tf=' + p.tf + '&limit=' + lim, 45000); kc[ck] = { t:Date.now(), j:j }; } }
@@ -29527,7 +29471,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     if(from) rows = rows.filter(function(r){ return r.t >= from; }); if(to) rows = rows.filter(function(r){ return r.t <= to; });
     rows = rows.slice(-(+size || 300));
     lastSrc[S] = String((j && j.source) || 'server');
-    if(!rows.length) return { status:'error', code:0, message:'Live API: no candles for ' + clean(sym) + ' at ' + clean(iv) + ' (the free source keeps 5 days of 1-5 minute bars, 60 days of 15-minute bars)' };
+    if(!rows.length) return { status:'error', code:0, message:'Live API: no candles for ' + clean(sym) + ' at ' + clean(iv) + ' (the free source keeps its latest 5,000 bars of each size)' };
     return { meta:{ symbol:sym, interval:iv, type:'Physical Currency', source:'OMEGA Live API: ' + lastSrc[S] }, status:'ok',
       values:rows.slice().reverse().map(function(r){ return { datetime:dt(r.t), open:String(r.o), high:String(r.h), low:String(r.l), close:String(r.c), volume:String(r.v || 0) }; }) }; }
   function sourceOf(sym){ var s = (lastSrc[plain(sym)] || 'server').replace(/^yahoo/i, 'Yahoo').replace(/^twelvedata/i, 'Twelve Data'); return /futures proxy/i.test(s) ? s.replace(/\(futures proxy ([^)]+)\)/i, '\u2014 futures $1 as a proxy, not spot') : s; }
@@ -29576,17 +29520,19 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function renderFx(){ var host = el('fxBoard'); if(!host) return; var g = FX.group, rows = LIST[g] || [], d = FX.data[g] || {};
     var tabs = '<div class="om-tabs" role="tablist">' + GROUPS.map(function(x){ return '<button type="button" role="tab" data-fxg="' + x[0] + '" class="' + (x[0] === g ? 'on' : '') + '" aria-selected="' + (x[0] === g) + '">' + x[1] + '<em>' + (LIST[x[0]] || []).length + '</em></button>'; }).join('') + '</div>';
     var status;
-    if(!on()) status = '<div class="om-card om-empty"><b style="color:var(--text)">Connect the OMEGA Live API to see live prices.</b><br>Add the token in Settings &rsaquo; Data &amp; Keys. The pairs below still open on Charts.<br><button class="btn-outline" type="button" data-fxset="1">Open Settings</button></div>';
-    else status = '<p class="om-meta" id="fxStatus" style="margin:0 0 8px;">' + (FX.busy ? 'Updating\u2026 ' : '') + (FX.at[g] ? 'Swissquote live quotes \u00b7 updated ' + hhmm(FX.at[g]) : (FX.busy ? '' : 'Not loaded yet.')) + (FX.err ? ' <span style="color:var(--bear)">\u00b7 ' + esc(FX.err) + '</span>' : '') + '</p>';
+    var free = rows.some(function(s){ return d[s] && d[s].state; }), nd = rows.filter(function(s){ return d[s] && d[s].state === 'daily'; }).length;
+    status = '<p class="om-meta" id="fxStatus" style="margin:0 0 8px;">' + (FX.busy ? 'Updating\u2026 ' : '') + (FX.at[g] ? (!free ? 'Swissquote live quotes' : nd === rows.length ? 'Central bank rates, set once a day' : 'Live prices, updated every minute' + (nd ? '. Pairs marked with a date are central bank rates, set once a day' : '')) + ' \u00b7 updated ' + hhmm(FX.at[g]) : (FX.busy ? '' : 'Not loaded yet.')) + (FX.err ? ' <span style="color:var(--bear)">\u00b7 ' + esc(FX.err) + '</span>' : '') + '</p>';
     var list = '<div class="fx-list">' + rows.map(function(s){ var q = d[s], p = q && +q.price, st = q && q.stale, sp = q && q.bid != null && q.ask != null ? (+q.ask - +q.bid) : null, metal = /^X(AU|AG|PT|PD)/.test(s);
         var spT = sp == null ? '' : metal ? 'spread $' + sp.toFixed(s === 'XAGUSD' ? 3 : 2) : 'spread ' + (sp / pip(s)).toFixed(1) + ' pips';
-        var dot = '<i class="fx-dot' + (!q ? '' : st ? ' off' : ' on') + '" title="' + (!q ? 'no quote' : st ? 'market closed' : 'live') + '"></i>';
+        var S0 = q && q.state, off = st || S0 === 'daily' || S0 === 'off_hours', chg = q && q.change_pct != null && isFinite(+q.change_pct) ? '<span style="color:var(--' + (+q.change_pct >= 0 ? 'bull' : 'bear') + ')">' + (+q.change_pct > 0 ? '+' : '') + (+q.change_pct).toFixed(2) + '%</span> ' : '';
+        var word = !S0 ? '' : S0 === 'daily' ? chg + 'set ' + esc(new Date(q.date + 'T12:00:00Z').toLocaleDateString([], { month:'short', day:'numeric' })) : S0 === 'stale' ? '<span class="fx-closed">Price has stopped moving</span>' : chg + (S0 === 'off_hours' ? '24 h \u00b7 market closed' : '24 h');
+        var dot = '<i class="fx-dot' + (!q ? '' : off ? ' off' : ' on') + '" title="' + (!q ? 'no quote' : S0 === 'daily' ? 'set once a day' : off ? 'market closed' : 'live') + '"></i>';
         return '<button type="button" class="fx-row' + (st ? ' stale' : '') + '" data-fx="' + s + '"><div class="fx-nm">' + dot + '<div><b>' + nice(s) + '</b><small>' + esc(names(s)) + '</small></div></div>' +
-          '<div class="fx-px"><b>' + (p > 0 ? p.toFixed(dec(s, p)) : '\u2014') + '</b><small>' + (st ? '<span class="fx-closed">Market closed</span>' : q && q.bid != null ? esc(spT) : (on() ? '' : 'tap to chart')) + '</small></div></button>'; }).join('') + '</div>';
+          '<div class="fx-px"><b>' + (p > 0 ? p.toFixed(dec(s, p)) : '\u2014') + '</b><small>' + (word || (st ? '<span class="fx-closed">Market closed</span>' : q && q.bid != null ? esc(spT) : '')) + '</small></div></button>'; }).join('') + '</div>';
     host.innerHTML = tabs + status + (g === 'metals' && window.OMEGA_GS ? window.OMEGA_GS.boardNote() : '') + list;   // v6.5.118: the 24/7 perpetuals
     Array.prototype.forEach.call(host.querySelectorAll('[data-fxg]'), function(b){ b.onclick = function(){ FX.group = b.getAttribute('data-fxg'); try{ localStorage.setItem('omega_fx_group', FX.group); }catch(e){} renderFx(); loadBoard(false); }; });
     Array.prototype.forEach.call(host.querySelectorAll('[data-fx]'), function(b){ b.onclick = function(){ openOnCharts(b.getAttribute('data-fx')); }; });
-    var st = host.querySelector('[data-fxset]'); if(st) st.onclick = openSettings; }
+  }
   function openSettings(){ window.navigate('settings'); try{ window.switchSettings && window.switchSettings('data'); }catch(e){} setTimeout(function(){ var i = el('liveTokenInput'); if(i){ i.scrollIntoView({ block:'center' }); try{ i.focus(); }catch(e){} } }, 120); }
   function openOnCharts(s){ if(window.OMEGA_GS && window.OMEGA_GS.perpFor(s)) return window.OMEGA_GS.openPerp(window.OMEGA_GS.perpFor(s));   // v6.5.118: gold/silver -> the 24/7 perpetual, spot shown beside it
     var sym = nice(plain(s)), metal = /^X(AU|AG|PT|PD)/.test(sym); window.navigate('analysis');
@@ -29597,7 +29543,8 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     var ac = el('assetClass'); if(ac){ var want = metal ? 'metals' : 'forex'; if(ac.value !== want){ ac.value = want; try{ ac.dispatchEvent(new Event('change')); }catch(e){} sel.value = sym; try{ sel.dispatchEvent(new Event('change')); }catch(e){} } }
     setTimeout(function(){ var d = el('anDeep') || sel; try{ d.scrollIntoView({ block:'start' }); }catch(e){} }, 60);
     var hasKey = false; try{ hasKey = !!localStorage.getItem('omega_td_key') || !!((el('apikey') || {}).value); }catch(e){}
-    if((hasKey || on() || sym === 'XAU/USD') && typeof window.runAnalysis === 'function') setTimeout(function(){ try{ window.runAnalysis(); }catch(e){} }, 150); }
+    if(!hasKey && !candlesFor(sym)){ var tv = el('tvToggle'); if(tv && !tv.checked && window.toggleTradingView){ tv.checked = true; window.toggleTradingView(); } var m = el('statusText'); if(m) m.textContent = 'Live chart by TradingView. OMEGA has only the daily rate for ' + sym + ', so it does not analyse it.'; return; }
+    if(typeof window.runAnalysis === 'function') setTimeout(function(){ try{ window.runAnalysis(); }catch(e){} }, 150); }
 
   // ── bots feed ──
   var RULES = { climax_a:['Climax reversal','A'], panic_h1:['Panic bounce H1','B'], panic_h3:['Panic bounce H3, market-wide','B'], panic5m_watch:['Panic bounce 5m','C'],
@@ -29632,10 +29579,12 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       '<div class="om-meta" style="margin-top:6px">Strongest down</div>' + dn.map(function(x){ return '<div class="bf-call"><span>' + esc(x.s) + '</span><b style="color:var(--bear)">' + pct(x.d) + '</b></div>'; }).join('') +
       '<p class="bf-score">Forward record: ' + (sc.scored || 0) + ' of ' + (sc.predictions || 0) + ' forecasts scored. Up calls ' + (uf.flagged || 0) + ', hit ' + (uf.hit_rate == null ? '\u2014' : pct(uf.hit_rate)) +
       ' vs base rate ' + (sc.base_rate_up == null ? '\u2014' : pct(sc.base_rate_up)) + '. Down calls ' + (df.flagged || 0) + ', hit ' + (df.hit_rate == null ? '\u2014' : pct(df.hit_rate)) + '.</p></div>'; }
-  function feedHead(small){ return '<div class="om-ch"><h3>' + (small ? '24/7 bots' : 'The 24/7 bots, live') + '</h3><span class="om-tag paper">Paper \u00b7 forecasts</span></div>'; }
+  function feedHead(small){ return '<div class="om-ch"><h3>' + (small ? 'Your paper bot, day and night' : 'The 24/7 bots, live') + '</h3><span class="om-tag paper">Paper \u00b7 forecasts</span></div>'; }
   function feedStatus(){ var j = BF.j; return '<p class="om-meta" style="margin:0 0 10px;">' + (BF.busy ? 'Updating\u2026 ' : '') + (BF.at ? 'Last updated ' + hm(BF.at) + (j && j.source ? ' \u00b7 from the ' + esc(j.source) : '') : (BF.busy ? '' : 'Not loaded yet.')) + (BF.err ? ' <span style="color:var(--bear)">\u00b7 ' + esc(BF.err) + '</span>' : '') + '</p>'; }
+  function botLine(p){ var a = actions(p)[0], o = (p.open_positions || []).slice(0, 3).map(function(x){ return coin(x.sym) + ' ' + (x.side || ''); }).join(', ');
+    return (o ? 'Holding ' + o + '. ' : 'Holding nothing. ') + (+p.closed_trades || 0) + ' paper trades closed' + (p.today_pnl_paper != null ? ', today ' + (p.today_pnl_paper > 0 ? '+' : '') + num(p.today_pnl_paper, 2) + ' USDT' : '') + '.' + (a ? ' Last: ' + a.ev + ' ' + a.sym + ', ' + when(a.t) + '.' : '') + ' Pretend money.'; }
   function renderFeeds(){ var big = el('botsFeed'), small = el('homeBotsFeed');
-    if(big){ if(!on()) big.innerHTML = '<div class="om-card">' + feedHead(false) + '<p class="om-meta" style="margin:0">The paper bot and the scouts run 24/7 in the cloud (and on the laptop Station). Add the Live API token in Settings &rsaquo; Data &amp; Keys to see their positions, orders and forecasts here.</p><div class="journal-actions" style="margin-top:10px"><button class="btn-outline" type="button" data-bfset="1">Open Settings</button></div></div>';
+    if(big){ if(!BF.j && !BF.busy && BF.err) big.innerHTML = '<div class="om-card">' + feedHead(false) + feedStatus() + '<p class="om-meta" style="margin:0">It tries again by itself every 2 minutes.</p></div>';
       else { var j = BF.j || {}, pb = j.paper_bot || {}, R = byRule(pb), ids = Object.keys(R).sort(function(a, b){ return (rule(a).g + a).localeCompare(rule(b).g + b); });
         var idle = ids.filter(function(id){ return !R[id].open.length && !R[id].rest.length; }); ids = ids.filter(function(id){ return idle.indexOf(id) < 0; });
         var rules = ids.map(function(id){ var r = rule(id), x = R[id];
@@ -29651,8 +29600,8 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
             '<details class="om-about" style="margin:12px 0 0"><summary>Recent actions</summary><div class="om-about-body">' + (acts || 'None yet.') + '</div></details>' +
             '<h3 style="margin:16px 0 8px">Scouts</h3><div class="om-grid2">' + scoutBlock('Hourly scouts (24 h ahead)', j.scouts_hourly) + scoutBlock('Fast scouts (4 h ahead)', j.scouts_fast) + '</div>' +
             '<p class="om-meta" style="margin:10px 0 0">' + esc(j.note || 'Paper records and forecasts; information only, never an order.') + ' Grade C rules are a watch list: they failed their final test and trade on paper only. The scouts failed as trading rules (E81, E82) and are scored forward.</p>' : '') + '</div>'; } }
-    if(small){ if(!on()) small.innerHTML = ''; else { var jj = BF.j || {}, p2 = jj.paper_bot || {}, sh = jj.scouts_hourly, top = sh && (sh.latest || []).slice().sort(function(a, b){ return +b.p_up_move - +a.p_up_move; })[0];
-        small.innerHTML = '<div class="om-card">' + feedHead(true) + feedStatus() + (BF.j ? '<div class="bf-mini"><div><b>' + (p2.open_positions || []).length + '</b><span>open (paper)</span></div><div><b>' + (p2.resting_orders || []).length + '</b><span>resting orders</span></div><div><b>' + (top ? esc(coin(top.sym)) : '\u2014') + '</b><span>' + (top ? 'strongest up call ' + pct(top.p_up_move) : 'no forecast') + '</span></div></div>' : '') +
+    if(small){ { var jj = BF.j || {}, p2 = jj.paper_bot || {}, sh = jj.scouts_hourly, top = sh && (sh.latest || []).slice().sort(function(a, b){ return +b.p_up_move - +a.p_up_move; })[0];
+        small.innerHTML = '<div class="om-card">' + feedHead(true) + feedStatus() + (BF.j ? '<div class="bf-mini"><div><b>' + (p2.open_positions || []).length + '</b><span>open (paper)</span></div><div><b>' + (p2.resting_orders || []).length + '</b><span>resting orders</span></div><div><b>' + (top ? esc(coin(top.sym)) : '\u2014') + '</b><span>' + (top ? 'strongest up call ' + pct(top.p_up_move) : 'no forecast') + '</span></div></div><p class="om-meta" style="margin:8px 0 0">' + esc(botLine(p2)) + '</p>' : '') +
           '<div class="journal-actions"><button class="btn-ghost" type="button" onclick="navigate(\'bot\')">Open Bots</button></div></div>'; } }
     Array.prototype.forEach.call(document.querySelectorAll('[data-bfset]'), function(b){ b.onclick = openSettings; }); }
 
@@ -29663,13 +29612,13 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     function say(t, bad){ if(msg){ msg.textContent = t; msg.style.color = bad ? 'var(--bear)' : ''; } }
     if(sv) sv.onclick = function(){ var v = String(inp.value || '').trim(); if(inp.getAttribute('data-masked')){ say('The saved token is unchanged.'); return; }
       if(!v){ say('Paste the token first.', true); return; } if(v.length < 8 || /\s/.test(v)){ say('That does not look like a token (no spaces, at least 8 characters).', true); return; }
-      try{ localStorage.setItem(TOK, v); }catch(e){} inp.value = '\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022'; inp.setAttribute('data-masked', '1'); say('Saved on this device. Forex and the bots feed now use ' + server() + '.'); FX.at = {}; BF.at = 0; kc = {}; };
+      try{ localStorage.setItem(TOK, v); }catch(e){} inp.value = '\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022'; inp.setAttribute('data-masked', '1'); say('Saved on this device. Forex now has live quotes for every pair, and the Signal Auditor can score.'); FX.at = {}; BF.at = 0; kc = {}; };
     if(cl) cl.onclick = function(){ try{ localStorage.removeItem(TOK); }catch(e){} inp.value = ''; inp.setAttribute('data-masked', ''); say('Token removed from this device.'); renderFx(); renderFeeds(); };
     if(ts) ts.onclick = async function(){ say('Testing ' + server() + '\u2026 (a sleeping server takes about a minute to wake)');
       try{ var h = await get('/health', 70000); var extra = '';
-        if(on()){ try{ var q = await get('/fx/quote?symbol=EURUSD', 30000); extra = ' Token accepted: EUR/USD ' + (+q.price).toFixed(5) + (q.stale ? ' (market closed)' : '') + '.'; }catch(e){ extra = ' ' + e.message.charAt(0).toUpperCase() + e.message.slice(1) + '.'; } }
-        else extra = ' No token saved yet: forex and the bots feed need one.';
-        say('Server answers (version ' + esc(h && h.version || '?') + (h && h.twelvedata_key ? ', Twelve Data on the server' : ', candles from Yahoo') + ').' + extra, /missing|wrong|could not/.test(extra)); }
+        if(token()){ try{ var q = await get('/fx/quote?symbol=EURUSD', 30000); extra = q.state ? ' The token was refused, so the pages use the free prices.' : ' Token accepted: EUR/USD ' + (+q.price).toFixed(5) + (q.stale ? ' (market closed)' : '') + '.'; }catch(e){ extra = ' ' + e.message.charAt(0).toUpperCase() + e.message.slice(1) + '.'; } }
+        else extra = ' No token saved, and none is needed: the pages use the free prices.';
+        say('Server answers (version ' + esc(h && h.version || '?') + ').' + extra, /missing|wrong|could not/.test(extra)); }
       catch(e){ say('No answer: ' + (e && e.message || e), true); } }; }
 
   // ── when the pages show ──
@@ -29684,7 +29633,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     // v6.5.116: refreshed by the Autopilot's jobs "fxboard" and "botsfeed" (one scheduler)
     document.addEventListener('visibilitychange', function(){ if(!document.hidden){ if(active('forex')) loadBoard(false); if(active('bot') || active('command')) loadFeed(false); } }); }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else setTimeout(boot, 0);
-  window.OMEGA_LAPI = { KEY:KEY, on:on, server:server, token:function(){ return !!token(); }, get:get, tdSeries:tdSeries, tdPlan:tdPlan, sourceOf:sourceOf,
+  window.OMEGA_LAPI = { srcName:function(){ return localStorage.getItem('omega_td_key') ? 'Twelve Data' : 'OMEGA free prices'; }, KEY:KEY, on:on, server:server, token:function(){ return !!token(); }, candles:candlesFor, get:get, root:function(){ return server().replace(/\/live$/, ''); }, tdSeries:tdSeries, tdPlan:tdPlan, sourceOf:sourceOf,
     fx:{ list:function(){ return LIST; }, state:function(){ return FX; }, load:loadBoard, render:renderFx, open:openOnCharts }, tick:tick, tickFeed:tickFeed, active:active,
     feed:{ state:function(){ return BF; }, load:loadFeed, render:renderFeeds, actions:actions, rule:rule } };
 })();
@@ -29842,10 +29791,10 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
     if(c.token && c.server){ try{ await LA.get('/fx/quote?symbol=EURUSD', 30000); c.tokenOk = true; }catch(e){ c.tokenOk = false; c.tokenErr = String(e && e.message || e); } }
     c.binance = await timed('https://data-api.binance.vision/api/v3/ping', 10000);
     c.okx = c.binance ? null : await timed('https://www.okx.com/api/v5/public/time', 10000);
-    var td = ''; try{ td = localStorage.getItem('omega_td_key') || ''; }catch(e){} c.tdKey = !!td; c.forex = c.tdKey ? 'twelvedata' : (c.tokenOk ? 'liveapi' : 'none');
+    var td = ''; try{ td = localStorage.getItem('omega_td_key') || ''; }catch(e){} c.tdKey = !!td; c.forex = c.tdKey ? 'twelvedata' : (c.tokenOk ? 'liveapi' : c.server ? 'open' : 'none');
     S.conn = c; save(); draw();
-    var p = []; p.push('Live API ' + (c.server ? 'up' : 'not reachable')); p.push(c.token ? (c.tokenOk ? 'token accepted' : c.tokenOk === false ? 'token refused' : 'token not checked') : 'no token');
-    p.push(c.binance ? 'Binance reachable' : c.okx ? 'Binance down, OKX in use' : 'Binance and OKX not reachable'); p.push('forex via ' + (c.forex === 'twelvedata' ? 'Twelve Data' : c.forex === 'liveapi' ? 'the Live API' : 'nothing yet (no key, no token)'));
+    var p = []; p.push('Live API ' + (c.server ? 'up' : 'not reachable')); if(c.token) p.push(c.tokenOk ? 'token accepted' : c.tokenOk === false ? 'token refused, free prices in use' : 'token not checked');
+    p.push(c.binance ? 'Binance reachable' : c.okx ? 'Binance down, OKX in use' : 'Binance and OKX not reachable'); p.push('forex via ' + (c.forex === 'twelvedata' ? 'Twelve Data' : c.forex === 'none' ? 'nothing: the server did not answer' : 'OMEGA\u2019s own server'));
     if(!c.binance && !c.okx && !c.server) return { error:'no data source answered (offline?)' };
     return p.join('; ') + '.'; }
   var JOBS = [
@@ -29859,11 +29808,11 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
         await LA.feed.load(true); var B = LA.feed.state(); if(B.err) return { error:B.err }; var pb = (B.j || {}).paper_bot || {};
         return 'Paper bot: ' + (pb.open_positions || []).length + ' open, ' + (pb.resting_orders || []).length + ' resting.'; } },
     { id:'scouts', lane:'live', prio:2, label:'Fast scouts reading', what:'The fast scouts’ reading from the latest closed 15-minute candle (/scouts?speed=fast). Forecast information, never an order.', every:15*60e3,
-      run:async function(){ var LA = L(); if(!LA || !LA.on()) return { skip:true, text:'no Live API token', retryIn:30*60e3 };
+      run:async function(){ var LA = L(); if(!LA || !LA.token()) return { skip:true, text:'the Bots feed already carries this reading; a separate one is only for people with a token', retryIn:6*3600e3 };
         var j = await LA.get('/scouts?speed=fast', 60000); var rows = (j && (j.rows || j.latest || j.predictions)) || []; S.scouts = { at:Date.now(), n:Array.isArray(rows) ? rows.length : 0 }; save(); return 'Read ' + S.scouts.n + ' coin(s).'; } },
     { id:'academy', lane:'live', prio:1, label:'Academy catalog', what:'Refreshes the course list from the server once a day (lessons stay readable offline).', every:24*3600e3,
       run:async function(){ var AC = window.OMEGA_ACADEMY; if(!AC || !AC.load) return 'Academy not available.'; await AC.load(true); var st = AC.state(); return st.src === 'server' ? 'Course loaded from the server.' : (st.err || 'Built-in lessons in use.'); } },
-    { id:'connections', lane:'live', prio:4, label:'Connections check', what:'Every 30 minutes: the Live API answers, the token is present and accepted, Binance is reachable (or OKX is used), forex has Twelve Data or the Live API.', every:30*60e3,
+    { id:'connections', lane:'live', prio:4, label:'Connections check', what:'Every 30 minutes: the Live API answers, Binance is reachable (or OKX is used), and forex has a source.', every:30*60e3,
       run:connections } ];
   function register(){ var Op = O(); if(!Op || !Op.jobs) return false; var J = Op.jobs(); JOBS.forEach(function(j){ if(!J.some(function(x){ return x.id === j.id; })) J.push(j); }); return true; }
   // ── first launch: switch the Autopilot on once ──
@@ -29879,18 +29828,15 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
     return { n:on.length, all:jobs.length, last:last, next:next, fails:fails }; }
   function problems(){ var out = [], c = S.conn, a = A(), on = !!(a && a.cfg && a.cfg().brain), LA = L(), st = stats();
     if(!on) out.push({ t:'The Autopilot is off: nothing refreshes by itself.', b:'Switch on', f:'on' });
-    if(LA && !LA.token()) out.push({ t:'No Live API token: no forex board, no bots feed.', b:'Open Settings', f:'settings' });
-    else if(c && c.tokenOk === false) out.push({ t:'The Live API refused the token.', b:'Open Settings', f:'settings' });
-    if(c && !c.server) out.push({ t:'Live API not reachable (a sleeping server takes about a minute to wake).', b:'Check again', f:'conn' });
+    if(LA && LA.token() && c && c.tokenOk === false) out.push({ t:'The token was refused, so the pages use the free prices.', b:'Open Settings', f:'settings' });
+    if(c && !c.server) out.push({ t:'OMEGA\u2019s server did not answer. It is asked again by itself.', b:'Check again', f:'conn' });
     if(c && !c.binance && c.okx) out.push({ t:'Binance not reachable: switched to OKX automatically.', b:'', f:'' });
     if(c && !c.binance && !c.okx) out.push({ t:'Neither Binance nor OKX answers: are you offline?', b:'Check again', f:'conn' });
-    if(c && c.forex === 'none') out.push({ t:'Forex has no source: add a Twelve Data key or the Live API token.', b:'Open Settings', f:'settings' });
     if(st && st.fails.length) out.push({ t:st.fails.length + ' job(s) hit a problem and back off: ' + st.fails.slice(0, 3).map(function(j){ return j.label; }).join(', ') + '.', b:'Retry now', f:'retry' });
     var hw = heavyWhy(); if(on && hw && /battery/.test(hw)) out.push({ t:'Heavy jobs (forecasts, reflection, journal review) wait: ' + hw + '.', b:'', f:'' });
     return out; }
   function checklist(){ var c = S.conn || {}, a = A(), I = window.OMEGA_INSTALL, ist = I && I.state ? I.state() : {};
-    return [ { t:'Server reachable', ok:!!c.server, f:'conn', b:'Check' }, { t:'Live API token', ok:!!(L() && L().token() && c.tokenOk !== false), f:'settings', b:'Add token' },
-      { t:'Theme', ok:true, note:document.documentElement.getAttribute('data-theme') === 'heaven' ? 'Heaven' : 'your choice' },
+    return [ { t:'Server reachable', ok:!!c.server, f:'conn', b:'Check' },       { t:'Theme', ok:true, note:document.documentElement.getAttribute('data-theme') === 'heaven' ? 'Heaven' : 'your choice' },
       { t:'Installed as an app', ok:!!ist.installed, f:'install', b:'Install' }, { t:'Autopilot on', ok:!!(a && a.cfg && a.cfg().brain), f:'on', b:'Switch on' } ]; }
   function cardHtml(where){ var a = A(), on = !!(a && a.cfg && a.cfg().brain), st = stats() || { n:0, all:0 }, pr = problems(), ck = checklist(), todo = ck.filter(function(x){ return !x.ok; });
     var h = '<div class="sr-card" data-sr="' + where + '"><div class="sr-top"><h3><i class="sr-dot ' + (on ? (pr.length ? 'warn' : 'on') : '') + '"></i>' + (on ? 'OMEGA is running itself' : 'OMEGA is paused') + '</h3>' +
@@ -29961,8 +29907,7 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
   // ── prices: perpetual through the fetch chain (Binance -> OKX -> Live API), spot through the Live API ──
   async function perpPrice(p){ var r = await fetch('https://fapi.binance.com/fapi/v1/ticker/24hr?symbol=' + p), j = await r.json();
     return { price:+j.lastPrice, chg:+j.priceChangePercent, src:r.headers && r.headers.get('x-omega-source') || 'binance', at:Date.now() }; }
-  async function spotQuote(p){ var LA = L(); if(!LA || !LA.on()) return { none:'needs the Live API token (Settings > Data & Keys)' };
-    var q = await LA.get('/fx/quote?symbol=' + PERP[p].spot, 30000); return { price:+q.price, bid:q.bid, ask:q.ask, stale:!!q.stale, age:q.age_s, src:q.source || 'swissquote', at:Date.now() }; }
+  async function spotQuote(p){ var LA = L(); var q = await LA.get('/fx/quote?symbol=' + PERP[p].spot, 30000); return { price:+q.price, bid:q.bid, ask:q.ask, stale:!!q.stale, age:q.age_s, src:q.source || 'swissquote', c:!!q.state, st:q.state, at:Date.now() }; }
   async function load(p){ var out = {}; try{ S.perp[p] = await perpPrice(p); }catch(e){ S.perp[p] = { err:String(e && e.message || e).slice(0, 140) }; }
     try{ S.spot[p] = await spotQuote(p); }catch(e){ S.spot[p] = { err:String(e && e.message || e).slice(0, 140) }; } S.at = Date.now(); return out; }
   function srcName(s){ return s === 'okx' ? 'OKX (Binance did not answer)' : s === 'omega-live-api' ? 'OMEGA Live API (Binance and OKX did not answer)' : 'Binance'; }
@@ -29970,13 +29915,13 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
     var pp = S.perp[p] || {}, sp = S.spot[p] || {}, P = PERP[p];
     var prem = pp.price > 0 && sp.price > 0 && !sp.stale ? (pp.price / sp.price - 1) * 100 : null;
     host.innerHTML = '<div class="gs-cell"><span class="gs-k">' + P.name + ' · perpetual ' + p + '</span><b>' + fmt(pp.price, p) + '</b><span class="gs-sub">' + (pp.err ? esc(pp.err) : pp.price ? (isFinite(pp.chg) ? (pp.chg >= 0 ? '+' : '') + pp.chg.toFixed(2) + '% 24h · ' : '') + '24/7 · ' + esc(srcName(pp.src)) : 'loading…') + '</span></div>' +
-      '<div class="gs-cell"><span class="gs-k">Spot ' + P.sym + '</span><b>' + (sp.price ? fmt(sp.price, p) : '—') + '</b><span class="gs-sub">' + (sp.none ? esc(sp.none) : sp.err ? esc(sp.err) : sp.stale ? '<span class="gs-closed">Market closed</span> (weekend or CME break) · last quote' : sp.price ? 'Swissquote live' + (sp.bid != null && sp.ask != null ? ' · spread $' + (+sp.ask - +sp.bid).toFixed(/XAG/.test(p) ? 3 : 2) : '') : 'loading…') + '</span></div>' +
-      '<div class="gs-cell"><span class="gs-k">Perp vs spot</span><b>' + (prem == null ? '—' : (prem >= 0 ? '+' : '') + prem.toFixed(2) + '%') + '</b><span class="gs-sub">' + (prem == null ? (sp.stale ? 'not compared while spot is closed' : 'needs both prices') : 'premium of the perpetual') + '</span></div>' +
+      '<div class="gs-cell"><span class="gs-k">' + (sp.c ? 'Second price, ' : 'Spot ') + P.sym + '</span><b>' + (sp.price ? fmt(sp.price, p) : '—') + '</b><span class="gs-sub">' + (sp.none ? esc(sp.none) : sp.err ? esc(sp.err) : sp.stale ? '<span class="gs-closed">Market closed</span> (weekend or CME break) · last quote' : sp.c ? 'Hyperliquid contract, day and night' : sp.price ? 'Swissquote live' + (sp.bid != null && sp.ask != null ? ' · spread $' + (+sp.ask - +sp.bid).toFixed(/XAG/.test(p) ? 3 : 2) : '') : 'loading…') + '</span></div>' +
+      '<div class="gs-cell"><span class="gs-k">' + (sp.c ? 'Gap between the two' : 'Perp vs spot') + '</span><b>' + (prem == null ? '—' : (prem >= 0 ? '+' : '') + prem.toFixed(2) + '%') + '</b><span class="gs-sub">' + (prem == null ? (sp.stale ? 'not compared while spot is closed' : 'needs both prices') : sp.c ? 'close means both can be trusted' : 'premium of the perpetual') + '</span></div>' +
       '<div class="gs-acts">' + (perpFor(chartSym()) !== plain(chartSym()) ? '<button class="btn-outline" type="button" data-gsperp="' + p + '">24/7 perpetual chart</button>' : '') + (el('page-desks') ? '<button class="btn-ghost" type="button" data-gsdesk="' + (p === 'XAUUSDT' ? 'XAU' : 'XAG') + '">' + P.name + ' desk</button>' : '') + '</div>'; }
   async function refresh(){ var p = perpFor(chartSym()); strip(); if(!p) return 'No gold/silver chart open.'; await load(p); strip(); var pp = S.perp[p] || {}, sp = S.spot[p] || {};
     if(pp.err && (sp.err || sp.none)) return { error:pp.err };
     return PERP[p].name + ': perpetual ' + (pp.price ? fmt(pp.price, p) : 'n/a') + ', spot ' + (sp.price ? fmt(sp.price, p) + (sp.stale ? ' (closed)' : '') : 'n/a') + '.'; }
-  function boardNote(){ return '<div class="gs-note"><b>Gold and silver also trade around the clock</b> as Binance perpetuals (XAUUSDT, XAGUSDT). The spot quotes below pause at weekends and in the daily CME break (21:00–22:00 UTC); the perpetuals keep trading, though thinly then. Tapping gold or silver opens the 24/7 perpetual chart with the spot quote beside it.' +
+  function boardNote(){ return '<div class="gs-note"><b>Gold and silver also trade around the clock</b> as Binance perpetuals (XAUUSDT, XAGUSDT). The real market pauses at weekends and in the daily break (21:00–22:00 UTC); the perpetuals keep trading, though thinly then. Tapping gold or silver opens the 24/7 chart.' +
       '<div class="gs-btns"><button class="btn-outline" type="button" data-gsperp="XAUUSDT">Gold 24/7 chart</button><button class="btn-outline" type="button" data-gsperp="XAGUSDT">Silver 24/7 chart</button>' + (el('page-desks') ? '<button class="btn-ghost" type="button" data-gsdesks="1">Bitcoin, gold &amp; silver desks</button>' : '') + '</div></div>'; }
   document.addEventListener('click', function(e){ var t = e.target && e.target.closest ? e.target.closest('[data-gsperp],[data-gsdesk],[data-gsdesks]') : null; if(!t) return;
     if(t.hasAttribute('data-gsperp')) openPerp(t.getAttribute('data-gsperp'));
@@ -30040,12 +29985,12 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
   function ago(t){ var d = typeof t === 'number' ? t : Date.parse(t); if(!isFinite(d)) return '—'; var m = Math.round((Date.now() - d) / 6e4); return m < 1 ? 'just now' : m < 90 ? m + ' min ago' : m < 48 * 60 ? Math.round(m / 60) + ' h ago' : Math.round(m / 1440) + ' days ago'; }
   function when(t){ var d = new Date(t); return isFinite(d) ? d.toLocaleString([], { month:'short', day:'numeric', hour:'2-digit', minute:'2-digit' }) : '—'; }
   // ── data ──
-  async function loadDesk(a, force){ var LA = L(); if(!LA || !LA.on()) return null; var c = S.desks[a];
+  async function loadDesk(a, force){ var LA = L(); if(!LA) return null; var c = S.desks[a];
     if(!force && c && Date.now() - c.at < 60e3) return c.j;
     var j = await LA.get('/assets/' + a, 45000); S.desks[a] = { at:Date.now(), j:j }; save(); return j; }
   async function loadPrice(a){ var M = META[a];
     try{ var r = await fetch('https://fapi.binance.com/fapi/v1/ticker/24hr?symbol=' + M.perp), j = await r.json(); if(+j.lastPrice > 0) LIVE[a] = { price:+j.lastPrice, chg:+j.priceChangePercent, src:(r.headers && r.headers.get('x-omega-source')) || 'binance', at:Date.now() }; }catch(e){}
-    if(M.spot && L() && L().on()){ try{ var q = await L().get('/fx/quote?symbol=' + M.spot.replace('/', ''), 30000); (LIVE[a] = LIVE[a] || {}).spot = { price:+q.price, stale:!!q.stale, bid:q.bid, ask:q.ask }; }catch(e){} } }
+    if(M.spot && L() && L().on()){ try{ var q = await L().get('/fx/quote?symbol=' + M.spot.replace('/', ''), 30000); (LIVE[a] = LIVE[a] || {}).spot = { price:+q.price, stale:!!q.stale, bid:q.bid, ask:q.ask, c:!!q.state }; }catch(e){} } }
   async function refresh(force, which){ if(busy) return 'busy'; busy = true; err = null; var list = which ? [which] : A, got = 0;
     try{ for(var i = 0; i < list.length; i++){ try{ if(await loadDesk(list[i], force)) got++; }catch(e){ err = String(e && e.message || e).slice(0, 160); } await loadPrice(list[i]); } }
     finally{ busy = false; } draw(); return got; }
@@ -30089,11 +30034,10 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
   function priceCard(a, j){ var M = META[a], lv = LIVE[a] || {}, r = (j && j.read) || {}, p = lv.price || r.price, chg = lv.price ? lv.chg : r.change_24h_pct, sp = lv.spot || r.spot;
     var src = lv.price ? (lv.src === 'okx' ? 'OKX (Binance did not answer)' : lv.src === 'omega-live-api' ? 'OMEGA Live API' : 'Binance') + ', live' : r.price ? 'the bot’s last reading' : '';
     return '<div class="om-card"><div class="dk-price"><div><span class="dk-k">' + M.name + ' · perpetual ' + M.perp + ' · 24/7</span><span class="dk-big">' + num(p, M.d) + '</span><span class="dk-sub"> ' + (isFinite(+chg) && chg != null ? '<span class="' + (+chg >= 0 ? 'dk-up' : 'dk-dn') + '">' + pct(chg) + '</span> 24h · ' : '') + esc(src) + '</span></div>' +
-      (M.spot ? '<div><span class="dk-k">Spot ' + M.spot + '</span><b style="font-size:18px;color:var(--text)">' + (sp && sp.price ? num(sp.price, M.d) : '—') + '</b><span class="dk-sub"> ' + (sp && sp.price ? (sp.stale ? '<span class="dk-warn">market closed</span> (weekend or CME break)' : 'Swissquote, live') : (L() && L().on() ? 'no quote yet' : 'needs the Live API token')) + '</span></div>' : '') + '</div></div>'; }
+      (M.spot ? '<div><span class="dk-k">' + (sp && sp.c ? 'Second price, ' : 'Spot ') + M.spot + '</span><b style="font-size:18px;color:var(--text)">' + (sp && sp.price ? num(sp.price, M.d) : '—') + '</b><span class="dk-sub"> ' + (sp && sp.price ? (sp.stale ? '<span class="dk-warn">market closed</span> (weekend or CME break)' : sp.c ? 'Hyperliquid contract' : 'Swissquote, live') : 'no quote yet') + '</span></div>' : '') + '</div></div>'; }
   function deskHtml(a){ var M = META[a], c = S.desks[a], j = c && c.j, LA = L(), on = !!(LA && LA.on());
     var out = priceCard(a, j);
-    if(!on) out += '<div class="om-card om-empty"><b style="color:var(--text)">Connect the OMEGA Live API to see the ' + M.name.toLowerCase() + ' bot’s desk.</b><br>Add the token in Settings &rsaquo; Data &amp; Keys. Prices above still update.<br><button class="btn-outline" type="button" data-dkset="1">Open Settings</button></div>';
-    else if(!j && busy) out += '<div class="om-card"><p class="dk-say">Loading the ' + M.name.toLowerCase() + ' desk…</p></div>';
+    if(!j && busy) out += '<div class="om-card"><p class="dk-say">Loading the ' + M.name.toLowerCase() + ' desk…</p></div>';
     else if(!j) out += '<div class="om-card"><p class="dk-say">The ' + M.name.toLowerCase() + ' desk could not be loaded' + (err ? ': ' + esc(err) : '') + '.</p></div>';
     else if(!j.available) out += '<div class="om-card"><p class="dk-say">The ' + M.name.toLowerCase() + ' bot has not written a desk yet.<small>' + esc(j.note || 'The asset bots run every 15 minutes once their job is switched on.') + '</small></p></div>';
     else { var stale = j.age_minutes > 60;
@@ -30160,7 +30104,7 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
   function el(id){ return document.getElementById(id); }
   function esc(t){ return String(t == null ? '' : t).replace(/[&<>"']/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]; }); }
   function L(){ return window.OMEGA_LAPI; }
-  function on(){ return !!(L() && L().on()); }
+  function on(){ return !!(L() && L().token()); }
   function when(t){ var d = new Date(+t); return isFinite(d) ? d.toLocaleString([], { month:'short', day:'numeric', hour:'2-digit', minute:'2-digit' }) : '—'; }
   function n(x, d){ x = +x; return isFinite(x) ? x.toFixed(d == null ? 1 : d) : '—'; }
   function sg(x, d, u){ x = +x; return isFinite(x) ? '<span class="' + (x > 0 ? 'sa-win' : x < 0 ? 'sa-loss' : '') + '">' + (x > 0 ? '+' : '') + x.toFixed(d) + (u || '') + '</span>' : '—'; }
@@ -30229,7 +30173,7 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
       '<input id="saLots" type="number" inputmode="decimal" min="0" step="any" placeholder="Lots (e.g. 0.05)" aria-label="Lots" value="' + esc(UI.rl) + '"><button class="btn-outline" type="button" data-sarisk="1">Check</button></div></div>' +
       (UI.riskMsg ? '<p class="sa-msg' + (/No answer|Enter/.test(UI.riskMsg) ? ' bad' : '') + '">' + esc(UI.riskMsg) + '</p>' : '') + out + '</div>'; }
   function draw(){ var host = el('auditorBody'); if(host){ var out = '';
-      if(!on()) out += '<div class="om-card om-empty"><b style="color:var(--text)">Connect the OMEGA Live API to log and score signals.</b><br>Add the token in Settings &rsaquo; Data &amp; Keys. Signals already logged stay on this device.<br><button class="btn-outline" type="button" data-saset="1">Open Settings</button></div>';
+      if(!on()) out += '<div class="om-card om-empty"><b style="color:var(--text)">This page checks a signal seller against real prices.</b><br>Logging and scoring use your own private server, so this one page needs your token once (Settings &rsaquo; Data &amp; Keys). Everything else in OMEGA works without it.<br><button class="btn-outline" type="button" data-saset="1">Open Settings</button></div>';
       out += '<div class="om-card"><div class="om-ch"><h3>Log a signal</h3><span class="om-tag">' + S.signals.length + ' logged</span></div><div class="sa-form">' +
         '<textarea id="saText" placeholder="Paste the message exactly as it arrived, e.g. XAUUSD BUY NOW 4105 SL 4095 TP1 4110 TP2 4120" aria-label="Signal message">' + esc(UI.draft) + '</textarea>' +
         '<div class="sa-row"><input id="saProv" type="text" maxlength="60" placeholder="Who sent it (provider or channel)" aria-label="Provider" value="' + esc(S.provider) + '"><button class="btn" type="button" data-saadd="1"' + (UI.busy || !on() ? ' disabled' : '') + '>Log it now</button>' +
@@ -30251,6 +30195,58 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
   function boot(){ home(); if(el('page-auditor') && el('page-auditor').classList.contains('active')) draw(); }
   if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ setTimeout(boot, 0); }); else setTimeout(boot, 0);
   window.OMEGA_AUDITOR = { onShow:onShow, draw:draw, add:add, scoreAll:scoreAll, del:del, canDelete:canDelete, risk:risk, state:function(){ return S; } };
+})();
+</script>
+<style id="homeNowCss">
+.hn-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 12px}@media(max-width:900px){.hn-grid{grid-template-columns:1fr}}
+.hn-say{margin:0 0 8px;font-size:15px;line-height:1.45;color:var(--text)}.hn-row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--border);font-size:13px;color:var(--text)}.hn-row span{color:var(--text-dim);text-align:right}
+</style>
+<script>/* ═══ HOME, WHAT MATTERS FIRST; PAGES THAT START THEMSELVES (v6.5.126) ═══
+   Moving now, next hour and what is next come from OMEGA's own server (/watch/now.json, /watch/next.json: percentages and
+   official dates, no key). It says what and how far, never which way. Information only. */
+(function(){
+  'use strict';
+  var N = null, R = null, PX = {}, err = false, busy = false, at = 0, tried = {};
+  function el(id){ return document.getElementById(id); }
+  function esc(t){ return String(t == null ? '' : t).replace(/[&<>"']/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]; }); }
+  function on(p){ var e = el('page-' + p); return !!(e && e.classList.contains('active')); }
+  function pc(x){ return '<b style="color:var(--' + (x >= 0 ? 'bull' : 'bear') + ')">' + (x > 0 ? '+' : '') + (+x).toFixed(2) + '%</b>'; }
+  function when(e){ if(!e.utc) return new Date(e.day + 'T12:00:00Z').toLocaleDateString([], { weekday:'short', month:'short', day:'numeric' }); var d = new Date(e.utc), days = Math.round((new Date(d).setHours(0,0,0,0) - new Date().setHours(0,0,0,0)) / 864e5);
+    return (days === 0 ? 'Today' : days === 1 ? 'Tomorrow' : d.toLocaleDateString([], { weekday:'short', month:'short', day:'numeric' })) + ' ' + d.toLocaleTimeString([], { hour:'numeric', minute:'2-digit' }); }
+  function card(t, tag, body){ return '<div class="om-card"><div class="om-ch"><h3>' + t + '</h3><span class="om-tag">' + tag + '</span></div>' + body + '</div>'; }
+  function wait(){ return '<p class="om-meta" style="margin:0">' + (err ? 'OMEGA\u2019s server did not answer. It is asked again every minute.' : 'Loading\u2026') + '</p>'; }
+  function moving(){ if(!N) return wait(); var L = (N.moving || []).filter(function(m){ return m.times_usual != null; }), t = L[0], h = N.health || {}, say;
+    if(h.checked_seconds_ago == null || h.checked_seconds_ago > 300) return '<p class="hn-say">The alarm can\u2019t see the market right now. That is not the same as a quiet market.</p>';
+    if(N.happening) say = '<b>' + esc(N.happening.title) + '.</b> ' + esc(N.happening.body);
+    else if(!t) return '<p class="hn-say">No alarm has rung in the last hours.</p>';
+    else if(t.times_usual < 1.5) say = 'Quiet: no market is moving much more than usual.';
+    else say = '<b>' + esc(t.name) + '</b> is moving most: ' + pc(t.hour_pct) + ' in the last hour, ' + t.times_usual + ' times its usual hour.';
+    var show = L.filter(function(m, i){ return m.main || i < 3; }).slice(0, 5);
+    return '<p class="hn-say">' + say + '</p>' + show.map(function(m){ return '<div class="hn-row"><b>' + esc(m.name) + '</b><span>' + pc(m.hour_pct) + ' in an hour \u00b7 ' + m.times_usual + '\u00d7 usual' + (m.day_pct != null ? '<br>' + pc(m.day_pct) + ' in 24 hours' : '') + '</span></div>'; }).join(''); }
+  function hour(){ if(!R) return wait(); var S = R.markets.filter(function(m){ return m.range && m.range.show; }), W = R.markets.filter(function(m){ return m.range && !m.range.show && m.range.live; });
+    return (S.length ? S.map(function(m){ var g = m.range, p = PX[m.id]; return '<p class="hn-say"><b>' + esc(m.market) + ':</b> within ' + g.b80.toFixed(2) + '%' + (p ? ' (about $' + (p * g.b80 / 100).toLocaleString('en-US', { maximumFractionDigits:p > 5000 ? 0 : 1 }) + ')' : '') + ' of where the hour began, in 8 hours out of 10.' + (g.state ? ' A ' + g.state.replace('busier than usual', 'busier') + ' hour.' : '') + '</p>'; }).join('') : '<p class="hn-say">No range for this hour yet.</p>') +
+      '<p class="om-meta" style="margin:0">It says how far, never which way.' + (W.length ? ' ' + W.map(function(m){ return esc(m.market); }).join(', ') + ' are still being checked on live prices.' : '') + '</p>'; }
+  function due(){ if(!R) return wait(); var K = {}, L = []; R.markets.forEach(function(m){ [m.next, m.big].forEach(function(e){ if(!e) return; var k = e.what + (e.utc || e.day), x = K[k]; if(!x){ x = K[k] = Object.assign({ m:[] }, e); L.push(x); } if(e.size && !x.size) x.size = e.size; x.big = x.big || e.big; x.m.push(m.market); }); });
+    L.sort(function(a, b){ return Date.parse(a.utc || a.day) - Date.parse(b.utc || b.day); }); if(!L.length) return '<p class="hn-say">Nothing on the official calendar.</p>';
+    return L.slice(0, 4).map(function(e){ return '<div class="hn-row"' + (e === L[0] ? ' style="border-top:0"' : '') + '><div><b>' + esc(e.what) + '</b><br><small class="om-meta">' + (e.m.length > 5 ? 'Every market' : esc(e.m.join(', '))) + (e.big ? ' \u00b7 can move them a lot' : '') + '</small></div><span>' + esc(when(e)) + (e.expected ? '<br>expected' : '') + '</span></div>'; }).join(''); }
+  function draw(){ var h = el('homeNow'); if(!h) return; var x = card('Moving now', 'all day and night', moving()) + card('The next hour', 'a range', hour()) + card('What\u2019s next', 'official dates', due()); if(h.__h !== x){ h.__h = x; h.innerHTML = x; } }
+  async function j(u){ var r = await fetch(u, { cache:'no-store' }); if(!r.ok) throw 0; return r.json(); }
+  async function pull(){ if(busy || document.hidden || !window.OMEGA_LAPI) return; busy = true; var b = window.OMEGA_LAPI.root(), ok = 0;
+    await Promise.all([j(b + '/watch/now.json').then(function(x){ if(!x || !x.health) return; N = x; ok++; }, function(){}), j(b + '/watch/next.json').then(function(x){ if(!Array.isArray(x.markets)) return; R = x; ok++; }, function(){})].concat(['BTCUSDT', 'ETHUSDT'].map(function(s){ return j('https://data-api.binance.vision/api/v3/ticker/price?symbol=' + s).then(function(x){ if(+x.price > 0) PX[s] = +x.price; }, function(){}); })));
+    err = !ok; if(ok) at = Date.now(); else if(Date.now() - at > 5*60e3){ N = R = null; } busy = false; draw(); }
+  // ── pages that used to wait for a button ──
+  function again(k, min){ var t = Date.now(); if(tried[k] && t - tried[k] < min*60e3) return false; tried[k] = t; return true; }
+  function start(p){ if(!on(p) || document.hidden) return; var b;
+    if(p === 'analysis'){ var A = window.__getLastAnalysis && window.__getLastAnalysis(), s = (el('symbol') || {}).value, st = (el('statusText') || {}).textContent || ''; b = el('runBtn'); if(!b || b.disabled || /TradingView/.test(st) || (A && A.symbol === s && !again('an', 10))) return;
+      if(localStorage.getItem('omega_claude_key') && el('statusText')){ if(!A) el('statusText').textContent = 'Press Run analysis. It does not start by itself here because it uses your Claude key.'; return; } tried.an = Date.now(); window.runAnalysis(); }
+    if(p === 'creed'){ var w = (el('creedVWord') || {}).textContent || ''; b = el('creedRunBtn'); if(b && !b.disabled && /Not run|Could not/.test(w) && again('creed', 2)) b.click(); }
+    if(p === 'flow'){ var F = window.OMEGA_FLOW, r = F && F.runs() || {}; b = el('flowRead'); if(b && !b.disabled && Date.now() - (r.book || 0) > 15*60e3 && again('flow', 5)) b.click(); } }
+  var prevAfter = window.__omegaAfterNav;
+  window.__omegaAfterNav = function(p){ try{ if(typeof prevAfter === 'function') prevAfter(p); }catch(e){} if(p === 'command'){ draw(); if(Date.now() - at > 50e3) pull(); } if(p === 'analysis' || p === 'creed' || p === 'flow') setTimeout(function(){ try{ start(p); }catch(e){} }, 1200); };
+  function boot(){ draw(); pull(); setInterval(function(){ if(on('command')) pull(); }, 60e3); document.addEventListener('visibilitychange', function(){ if(!document.hidden && on('command') && Date.now() - at > 50e3) pull(); });
+    setTimeout(function(){ ['analysis', 'creed', 'flow'].forEach(function(p){ try{ start(p); }catch(e){} }); if(window.OMEGA_EVENTS && !window.OMEGA_EVENTS.events()) window.OMEGA_EVENTS.refresh(); }, 5000); setInterval(function(){ if(!document.hidden && window.OMEGA_EVENTS && !window.OMEGA_EVENTS.events()) window.OMEGA_EVENTS.refresh(); }, 10*60e3); }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ setTimeout(boot, 0); }); else setTimeout(boot, 0);
+  window.OMEGA_HOMENOW = { pull:pull, draw:draw, start:start, state:function(){ return { now:N, next:R, px:PX, err:err }; }, __set:function(n, x){ N = n; R = x; draw(); } };
 })();
 </script>
 <script>/* ═══ SIGNAL LAB (v6.5.121) ═══ reads the public record of the cloud Signal Lab; information only */
@@ -30394,8 +30390,8 @@ if(!split && s <= 2 && !nan(a[i])) return false;
 if(s === 4 && !split) return false;
 if(nan(s) || s === 4) a[i + X.cov] = 0;
 a[i] = +k[1]; a[i + 1] = +k[2]; a[i + 2] = +k[3]; a[i + 3] = +k[4]; a[i + X.buy] = split ? tb : NaN; a[i + X.sell] = split ? Math.max(0, q - tb) : NaN; a[i + X.n] = split ? +k[8] : NaN; a[i + X.src] = split ? 3 : 4; return true; }
-async function fill(){ if(busy) return 'Already filling.'; if(!leader()) return 'Another open tab of OMEGA keeps the record.'; busy = true; var got = 0, err = '', split = true;
-try{ await ready; settle(); var to = Math.floor(now()/M) - 2, from = to - cfg.back*1440, syms = cfg.syms.slice();
+async function fill(back){ if(busy) return 'Already filling.'; if(!leader()) return 'Another open tab of OMEGA keeps the record.'; busy = true; var got = 0, err = '', split = true;
+try{ await ready; settle(); var to = Math.floor(now()/M) - 2, from = to - (back || cfg.back)*1440, syms = cfg.syms.slice();
 for(var si=0; si<syms.length; si++){ var sym = syms[si], days = {}, runs = [], cur = null;
 for(var d = Math.floor(from/1440); d <= Math.floor(to/1440); d++) days[d] = await recA(sym, d);
 for(var m = from; m <= to; m++){ var day = Math.floor(m/1440), want = need(days[day].a, m - day*1440) || m > to - 120; if(!want) continue; if(cur && m - cur[1] <= 200 && m - cur[0] < 1000) cur[1] = m; else runs.push(cur = [m, m]); }
@@ -30403,7 +30399,7 @@ for(var ri=0; ri<runs.length; ri++){ var u = FAPI + 'klines?symbol=' + sym + '&i
 try{ K = await getJSON(u); if(!Array.isArray(K)) throw new Error('no candles'); }catch(e){ err = MARKETS[sym] + ': ' + (e && e.name === 'AbortError' ? 'no answer' : (e && e.message) || e); break; }
 var seen = {}, real = false; K.forEach(function(k){ var mm = Math.floor(+k[0]/M); if(mm < runs[ri][0] || mm > runs[ri][1] || !(+k[4] > 0)) return; seen[mm] = 1; if(isFinite(+k[10]) && k[10] != null) real = true; else split = false; var dd = Math.floor(mm/1440); if(applyCandle(days[dd], mm - dd*1440, k, stDay())){ got++; dirty[days[dd].k] = 1; } });
 if(real) for(var x = runs[ri][0]; x <= runs[ri][1] - 10; x++){ var xd = Math.floor(x/1440), xi = (x - xd*1440)*NF; if(!seen[x] && nan(days[xd].a[xi + X.src])){ days[xd].a[xi + X.src] = 5; days[xd].a[xi + X.cov] = 0; dirty[days[xd].k] = 1; } }
-await sleep(PACE); } }
+await sleep(PACE); } draw(); }
 lastFill = Date.now(); }catch(e){ err = String(e && e.message || e); }finally{ busy = false; }
 lsSet(ST_KEY, stDay()); await flush();
 fillMsg = (err ? 'Not all filled. ' + err + '. ' : '') + (got ? got.toLocaleString() + (got === 1 ? ' minute' : ' minutes') + ' filled or corrected' : 'No minutes were missing') + (split ? '.' : '; Binance did not answer for some, so those have prices without the buy and sell split.'); draw(); return fillMsg; }
@@ -30438,14 +30434,14 @@ R.forEach(function(x){ if(!x) return; if(x[X.maxB] > big){ big = x[X.maxB]; bs =
 var d = L ? L.buy - L.sell : 0;
 return '<div class="tp-row' + (sym === pick() ? ' on' : '') + '" data-tpsym="' + sym + '" role="button" tabindex="0"><div class="tp-top"><span><b>' + esc(MARKETS[sym]) + '</b> ' + (p ? price(p) : '—') + '</span><span>' + (L ? '<span class="' + (d >= 0 ? 'tp-up">▲ ' : 'tp-dn">▼ ') + usd(d) + (d >= 0 ? ' more bought' : ' more sold') + '</span>' : '—') + '</span></div>' +
 '<div class="tp-sub">' + (L ? 'Last ' + L.n + ' min: bought ' + usd(L.buy) + ', sold ' + usd(L.sell) + (u && L.n === 5 ? ', ' + ((L.buy + L.sell)/u).toFixed(1) + '× the usual volume' : '') + '. ' : 'No buy and sell volume yet. ') + (big ? 'Largest order this hour: ' + usd(big) + (bs > 0 ? ' bought' : ' sold') + '. ' : '') + (liq ? 'Forced closes this hour: at least ' + usd(liq) + '. ' : '') + 'Kept: ' + Math.round(kept/14.4) + '% of the last 24 hours.</div></div>'; }
-function status(){ var st = stDay(), s = conn.state === 'live' ? '<span class="tp-up">● Recording</span> from ' + (conn.src === 1 ? 'Binance futures.' : 'OKX (Binance is not answering).') : !cfg.on ? 'Off.' : why ? 'Waiting: ' + esc(why) + '.' : mute[1] && mute[2] ? '<span class="tp-dn">Neither Binance nor OKX is sending live trades here.</span> Still trying; minutes are filled from candles when one answers.' : mute[1] ? 'Binance is not answering. Connecting to OKX…' : 'Connecting…';
+function status(){ var st = stDay(), s = conn.state === 'live' ? '<span class="tp-up">● Recording</span> from ' + (conn.src === 1 ? 'Binance futures.' : 'OKX (Binance is not answering).') : !cfg.on ? 'Showing buying and selling from Binance\u2019s minute candles. Start recording to add every live trade.' : why ? 'Waiting: ' + esc(why) + '.' : mute[1] && mute[2] ? '<span class="tp-dn">Neither Binance nor OKX is sending live trades here.</span> Still trying; minutes are filled from candles when one answers.' : mute[1] ? 'Binance is not answering. Connecting to OKX…' : 'Connecting…';
 if(cfg.on || st.bytes) s += ' Data used today: ' + (st.bytes/1048576).toFixed(st.bytes > 1e7 ? 0 : 1) + ' MB.';
 if(st.chkN) s += '<br>Checked against Binance’s own candles today: ' + (100*Math.min(st.live, st.off)/Math.max(st.live, st.off)).toFixed(1) + '% match over ' + st.chkN.toLocaleString() + ' minutes' + (st.fixed ? ', ' + st.fixed + ' corrected' : '') + '.';
 if(dbErr) s += '<br><span class="tp-dn">Storage problem: ' + esc(dbErr) + '.</span>'; return s; }
 function bigList(sym){ var t = Math.floor(now()/DAY), L = []; [t - 1, t].forEach(function(d){ var b = bigs[key(sym, d)]; if(b) L = L.concat(b.rows); }); var r = recs[key(sym, t)], lim = r && r.thr; L = L.filter(function(x){ return x[0] > now() - DAY; });
 return '<p class="tp-sub">' + (lim ? 'Single market orders of ' + usd(lim) + ' or more in ' + esc(MARKETS[sym]) + ', heard live in the last 24 hours: ' + L.length.toLocaleString() + '.' : 'The size that counts as large is not known yet.') + '</p>' + L.slice(-12).reverse().map(function(x){ return '<div class="tp-sub"><span class="' + (x[3] > 0 ? 'tp-up">▲ bought ' : 'tp-dn">▼ sold ') + usd(x[2]) + '</span> at ' + price(x[1]) + ' · ' + hhmm(x[0]) + '</div>'; }).join(''); }
 function active(){ var p = el('page-flow'); return !!(p && p.classList.contains('active')) && !document.hidden; }
-function draw(){ var h = el('tapePanel'); if(!h || !active()) return; if(!el('tapeLive')){
+function draw(){ var h = el('tapePanel'); if(!h || !active()) return; if(!ui.auto && !cfg.on){ ui.auto = 1; setTimeout(function(){ fill(1); draw(); }, 400); } if(!el('tapeLive')){
 h.innerHTML = '<p class="hint" style="margin-top:0">Every trade has a buyer and a seller. This records which side was in a hurry: the dollars bought and sold <b>at market</b>, minute by minute, and keeps them on this device.</p>' +
 '<div class="journal-actions" style="margin:0 0 6px"><button class="btn-primary" type="button" id="tapeOn"></button><button class="btn-outline" type="button" id="tapeFill">Fill missing minutes</button></div><p class="tp-sub" id="tapeStat" role="status"></p><div id="tapeLive"></div><div id="tapeChart"></div><p class="tp-read" id="tapeRead"></p>' +
 '<details class="dk-fold"><summary>Large orders</summary><div class="tp-body" id="tapeBig"></div></details>' +
