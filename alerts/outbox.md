@@ -4689,3 +4689,6 @@ Market now: trend up, volatility normal, Asia session
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-24 05:01:26 UTC
+👀 Gold day: WATCH at 3,647.20. Big move likely, direction unknown. scout: 38% chance of a big move in 4 h (top of its range; direction unknown)
