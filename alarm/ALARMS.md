@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 24 Dec 1:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 24 Dec 1:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -20,6 +20,6 @@ Last 30 days: 15 alarms, 3 with a rule firing, 3 early paper trades.
 | 24 Dec 10:55 AM | BCH, XRP: one market, cause unknown | alarm | 7 min later | looked, no rule fired | +0.70% |  |  |
 | 24 Dec 10:53 AM | XRP, BCH: one market, cause unknown | alarm | 9 min later | panic_h1 fired on CAP | +1.06% |  |  |
 | 24 Dec 9:52 AM | TRX: one market, cause unknown | alarm | 10 min later | panic_h1 fired on DNA | +0.36% |  |  |
-| 24 Dec 9:06 AM | HBAR: one market, cause unknown | alarm | 10 min later | looked, no rule fired | +0.59% |  |  |
+| 24 Dec 9:06 AM | HBAR: one market, cause unknown | alarm | 10 min later | looked, no rule fired | +0.59% | +1.84% |  |
 | 24 Dec 7:54 AM | INJ, ARB: one market, cause unknown | alarm | 8 min later | panic_h1 fired on CAP | -0.86% | -0.97% |  |
 | 24 Dec 7:45 AM | EURUSD: one market, cause unknown | alarm | 2 min later | looked, no rule fired | +0.37% | +2.13% |  |
