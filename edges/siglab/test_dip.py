@@ -17,7 +17,7 @@ def go(tmp, x, k, box, hhmm="16:16", end="16:00"):
 def test_buy_hold_sell_once_and_reaches_signal_channel(tmp_path):
     x = world([24900, 24800, 24700, 24650, 25100]); n = len(x); box = []
     J = go(tmp_path, x, n - 3, box); assert not box and J["NAS100"]["open"] is None      # only two lower closes
-    J = go(tmp_path, x, n - 2, box); go(tmp_path, x, n - 2, box, "16:31"); assert len(box) == 1 and "NAS100 BUY" in box[0] and "check this first" in box[0] and "gap past the stop" in box[0] and J["US30"]["open"]["sent"] is False
+    J = go(tmp_path, x, n - 2, box); go(tmp_path, x, n - 2, box, "16:31"); assert len(box) == 1 and "NAS100 BUY" in box[0] and "check this first" in box[0] and "gap past the stop" in box[0] and "skip this one" in box[0] and J["US30"]["open"]["sent"] is False
     go(tmp_path, x, n - 1, box); assert len(box) == 1
     J = go(tmp_path, x, n, box); assert len(box) == 2 and "closed: SELL NOW" in box[1] and J["NAS100"]["closed"][0]["net_pct"] > 0
     p = Path(__file__).resolve().parents[2] / "omega/live_api/omega_live/alerts.py"; src = p.read_text(); a = src.index("def kind"); ns = {}
@@ -34,7 +34,7 @@ def test_timing_half_day_and_trend_filter(tmp_path):
 
 def test_safety_stop(tmp_path):
     x = world([24900, 24800, 24700, 20000]); n = len(x); box = []
-    go(tmp_path, x, n - 1, box); J = go(tmp_path, x, n, box); assert "safety stop" in box[1] and J["NAS100"]["closed"][0]["net_pct"] < -1
+    go(tmp_path, x, n - 1, box); J = go(tmp_path, x, n, box); assert "safety stop" in box[1] and "SELL NOW" not in box[1] and " closed: " in box[1] and J["NAS100"]["closed"][0]["net_pct"] < -1
 
 
 def test_matches_research_signals():

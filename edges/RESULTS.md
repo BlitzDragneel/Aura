@@ -966,3 +966,72 @@ Bug fixed before these numbers: the unfinished current month was treated as ende
 2.45 / 2.29, no verdict changed). Same financing (6.5%) everywhere, which is too low for Brazil, India and Mexico, so their share is flattering.
 All three were weaker after 2016 outside the US. R5 goes on a paper record only (E198, `edges/siglab/turn.py`, first entry due at the 24 Dec close).
 D3 holding up on 9 of 10 fresh markets is real support for the live signal, although weaker than on NAS100.
+
+## Daily book, two locked plans (24 Dec 2026; md5 5359347f and 223ce303, trading-research/daily_book): month-end bond buying PASSES to paper, seven others FAIL, the book misses by one mark
+Daily bars 2007-26, one version each, chosen to 2019 (coins to 2022), judged after. Net bp a trade (weekly t, all markets of a test in one week counted together):
+
+| Test | choosing | judged | all, t | Verdict |
+|---|---|---|---|---|
+| Weak close, 12 country funds | +14 (1.5) | +24 (2.2), 12 of 12 up | 2.5 | FAIL, near |
+| Weak close, 5 commodity funds | -21 | -10 | -2.0 | FAIL |
+| Weak close both ways, 7 pairs | +12 (4.6) | +7 (2.7) | 5.3 | VOID: wrong daily closes for EUR/USD and GBP/USD; on hourly prices -0.5 and -0.2 |
+| Weak close, 29 coins | +33 (0.6) | -32 (-0.7) | -0.2 | FAIL |
+| Slow trend 21/63/252 days, 32 markets | -1.1%/yr | -2.8%/yr | -0.9 | FAIL |
+| Strong close under the 200-day average, short, 16 share funds | +17 (0.9) | -14 (-0.5) | 0.4 | FAIL |
+| Bonds and gold 5 days after SPY -2% | +7 (0.4) | +2 (0.1) | 0.4 | FAIL |
+| **Month-end: buy IEF TLT IEI TLH 5 trading days before the last, sell the last close** | +31 (4.4) | +24 (2.0) | 4.6 | **PASS, paper** (`edges/bots/month_end_bonds.py`) |
+
+Month-end checks: beats 100% of same-month random windows in both periods; next open +31 / +18; a day late +26 / +17; without its best 5% +19 / +8; at 6.5% a year for nights +18 / +11; 2020-22 weak (t 0.8).
+It is 12 trades a year, and its monthly result does not move with the share rules (-0.06).
+**Book** (weak close US500 and US30, D3 and R5 on NAS100, month-end bonds; one usual day = 0.25% of the account): 2020-26 +7.3% a year, t 3.1, 7 of 7 years, worst fall 6%, a buy or sell on 49% of days.
+After the markets' own moves t 1.9, needed 2: **missed**. Three members were chosen with 2020-26 in view, so it is flattered.
+
+## E199 What a late entry costs on the live dip signal (24 Dec 2026, description; NAS100 D3 with the 3-ATR stop, net bp, weekly t)
+| | 2005-15 (103) | 2016-26 (95) |
+|---|---|---|
+| enter at the signal close | +42 (2.0) | +37 (1.8) |
+| enter at the next US open | +33 (1.7) | +9 (0.5) |
+| enter at the next close | +31 (1.8) | -11 (-0.6) |
+| signal close, leave one open later | +40 (1.8) | +43 (2.0) |
+
+Overnight after the signal the index rose +9 bp, then +28 bp: since 2016 most of the gain comes before the next US open. NQ futures on 21 trades since Aug 2024 (few):
+16:00 +78, 17:00 +67, 19:00 +70, 10:00 next day +61 bp gross. So the same evening looks fine, the next morning fails the plan's 75% test, and the message now says to
+skip a missed entry. The rule itself is unchanged. It also means the live signal depends on the message arriving the same evening.
+
+## E200 Bitcoin trend trades, days to weeks (24 Dec 2026): FAIL, with a real near miss (20-day breakout)
+Bitstamp BTC daily Sep 2014 to 23 Dec 2026, net of 0.07% a side and 11% a year on longs. Return a year (simple, 1x), daily Newey-West t:
+
+| rule | all | to 2018 | 2019-22 | 2023-26 | timing alpha t | 11 other coins t / alpha t | worst drop |
+|---|---|---|---|---|---|---|---|
+| T1 20-day breakout, 10-day exit | +45% (3.4) | 2.5 | 1.5 | **+31% (1.93)** | 2.9 | 2.5 / 2.7 | -58% |
+| T2 55/20 | +44% (3.5) | 2.1 | 2.3 | +24% (1.6) | 2.8 | 2.2 / 2.1 | -55% |
+| T3 100/50 | +46% (3.4) | 2.3 | 2.4 | +11% (0.8) | 2.4 | 1.8 / 1.5 | -54% |
+| T4 28-day momentum | +50% (3.5) | 2.5 | 2.0 | +24% (1.5) | 2.6 | 2.1 / 2.1 | -71% |
+| T5 T1 plus shorts | +40% (2.3) | 1.8 | 1.2 | +21% (1.0) | 2.5 | 2.0 / 2.1 | -67% |
+| holding | +50% (2.6) | | | +27% | | | -85% |
+
+Every rule misses t >= 2 in 2023-26. T1 passes all the rest (luck: any rule in 2.8% of 1,000 shifted draws). At 25% a year financing T1 keeps +25% in 2023-26.
+Differences from E51/E92, which failed: daily closes and longer holds instead of 4h with ATR trails or 1-5 days. The second set leaves out dead coins, which flatters it.
+Even if real it is a holding-type trade: in the market 41% of the time, about 7 entries a year, and a -58% worst drop at 1x, so leverage would have ruined it.
+Paper record from 24 Dec: E201, `edges/siglab/btctrend.py`. Yahoo was limiting this machine; data came from Bitstamp and Binance's archive (plan amended first).
+
+## E202 Gold dips while the dollar is weak, held for days (24 Dec 2026): FAIL, nothing there
+GC=F 2000-2026, net bp (weekly t): three lower closes in an up-trend with a weak dollar +7 (0.4), n 117; without gold's own filter +9 (0.6), n 142; RSI(2) < 10
++6 (0.3), n 110. Above gold's drift: +3, +5, +1. With the dollar STRONG the same dips made +36 (1.3), +5 (0.2), +37 (1.4): the filter points the wrong way if anywhere.
+So the dollar link in E194 describes moves that happen together; it does not time dips. Platinum and palladium were not fetched (Yahoo limited the
+machine) and are not needed for a fail. Dip-buying after E193 and E202: works on stock indices, not on gold. No more gold dip variants.
+
+## E203 The Bitcoin 20/10-day breakout, unchanged, on gold and silver (24 Dec 2026): FAIL on both
+GC=F and SI=F 2000-2026, net, return a year at 1x (Newey-West t):
+| | all | to 2010 | 2011-18 | 2019-26 | alpha against holding, t | worst drop | holding |
+|---|---|---|---|---|---|---|---|
+| Gold long only | +1.6% (0.7) | +4.7 (1.2) | -1.4 (-0.4) | +0.6 (0.1) | -0.3 | -39% | +4.9% (1.5) |
+| Silver long only | +1.3% (0.3) | +5.4 (0.8) | -2.1 (-0.4) | -0.4 (-0.1) | -0.5 | -74% | +7.2% (1.2) |
+With shorts: gold -3.9% (-1.3), silver -2.9% (-0.5). Platinum and palladium not needed. Trend following on metals is now closed on daily bars (E108, E125, E203).
+It also says the E200 result belongs to crypto, not to breakouts in general; E201 stays on paper.
+
+## E204 Does silver catch up after a gold breakout? (24 Dec 2026): FAIL
+Gold closes at a 20-day high, silver does not; buy silver. 2000-2026, net bp (weekly t): 1 day -6 (-0.5) n 449; 3 days -3 (-0.1) n 294; 5 days -4 (-0.1) n 233.
+One day late is worse (-26, -26, -29). Above silver's drift: +1, -4, -13. When both break out: -17, +2, +15.
+Mirror (gold at a 20-day low, silver not, short silver 3 days): -73 (-3.0), n 180: silver tended to RISE instead. By period, gross: -98, -55, -24 bp, so it has been
+fading, and against silver's drift t is only -1.95. Buying it would be a flip chosen after the fact on spent data, worth about 14 bp after costs lately: not pursued.

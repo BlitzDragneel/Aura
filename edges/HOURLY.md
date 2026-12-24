@@ -28,10 +28,11 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 ## Queue
 - [x] E197: Monday dip FAILS, turn of the month passes on the line; paper record running (edges/siglab/turn.py)
 - [x] D3 at a small account: done 24 Dec, about +1% a year for each 1% risked; see RESULTS.md. It needs several more trades beside it to matter.
-- [ ] D3 entry time: 15, 30, 45 minutes after the close and at the 18:00 New York reopen, on NQ 1h data (how much a late entry costs)
-- [ ] Bitcoin, days to weeks: published trend rules (20/50/100-day breakouts, 28-day momentum) with real funding costs; fresh check on older coins' data
-- [ ] Gold, days to weeks: buy dips only in up-trends when the dollar index is under its 200-day average (E194 link); fresh check on platinum and palladium
-- [ ] Silver after gold: does silver catch up over 1-5 days when gold breaks out and silver has not
+- [x] D3 entry time: E199, 24 Dec. Same evening is fine, the next US open is too late (2016-26: +37 bp becomes +9); a late exit costs nothing
+- [x] Bitcoin, days to weeks: E200 FAIL, a near miss for the 20-day breakout (2023-26 t 1.93, needs 2); paper record E201 running. Do not re-test on past data
+- [x] Gold dips with a weak dollar: E202 FAIL (t 0.3 to 0.6). No more gold dip variants
+- [x] The 20/10-day breakout on gold and silver: E203 FAIL on both, worse than holding. Daily trend rules on metals are closed
+- [x] Silver after gold: E204 FAIL, silver does not catch up; do not test the flip of the short side on past data
 - [ ] NAS100 around scheduled events: the day before and after Fed decisions, CPI and jobs reports
 - [ ] NAS100 options-expiry week and the week after
 - [ ] Bitcoin and NAS100: when NAS100 closes strong or weak, what Bitcoin does over the next 1-3 days

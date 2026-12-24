@@ -7,6 +7,18 @@ and edges/PROTOCOL.md) bind every step: never fabricate; plan before data (write
 count every variant (bt.log_attempt); luck-check; DISCOVERY 2020–23 / VALIDATION 2024 / FINAL 2025→ judged once;
 costs from bt.round_trip_cost; leverage table for anything that passes; paper first.
 
+## The goal since 24 December 2026 (the owner's words: "don't stop until u find me something for everyday multiple different currencies coins commodities", and "even when u find something
+## that's valuable but not every day store it upgrade it")
+Something that gives a trade on most days across coins, forex, gold, silver and indices, from SEVERAL modest, different rules run as one book. On paper. Where it stands:
+- The book so far (weak close US500/US30, three-day dip NAS100, turn of the month NAS100, month-end bonds): 2020-26 +7.3% a year at small size, t 3.1, 7 of 7 years up, worst fall 6%, a buy or sell on
+  49% of days. It missed one mark: after taking out what the markets themselves did, t 1.9 where 2 was needed. Shares supply most of it.
+- So the next member must be DIFFERENT: it earns when shares fall, or doesn't care. A small steady rule of that kind is worth more than another dip rule.
+- Bar for every new rule: one version, plan locked first; positive with t >= 2 in both the choosing years (to 2019; coins to 2022) and the judged years, t >= 3 over all, better than 95% of
+  random days held as long. That earns PAPER. About 16,000 named versions have been tried, so nothing is "ready to discuss" under t 4.5 or without a pass on paper.
+- A result that looks superb is a price fault until checked against a second source: Twelve Data's daily EUR/USD and GBP/USD closes are wrong and faked a t of 5.3 on 24 December.
+- Every find that holds even in part gets a row in RESULTS.md with how often it trades, its score, its weakness and what would improve it.
+- Yahoo's daily bars (see `edges/siglab/dip.py`) work from GitHub's machines for indices, funds and futures.
+
 ## Each run (one idea per day; stop early if the usage limit is near and push what exists)
 0a. On MONDAYS read `journal/weekly-<year>-W<week>.md` first: the live record per setup vs its backtest, the sent-signal
    record, and the Recorder studies. Answer its "Questions for the research session" (register a test for any that has

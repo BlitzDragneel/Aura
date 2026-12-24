@@ -548,3 +548,8 @@ if __name__ == "__main__":
         turn.main(sys.argv[1])
     except Exception as e:
         print("turn error", type(e).__name__, str(e)[:200])
+    try:
+        from edges.siglab import btctrend
+        btctrend.main(sys.argv[1])
+    except Exception as e:
+        print("btctrend error", type(e).__name__, str(e)[:200])
