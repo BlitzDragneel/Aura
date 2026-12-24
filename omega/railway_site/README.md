@@ -1,5 +1,21 @@
 # OMEGA site on Railway
-`source.ts` is the readable source; `index.tsx` is the packed copy that runs (the same code without spare spaces). Railway starts a
+`source.ts` is the readable start; `index.tsx` is the packed copy that runs (the same code without spare spaces). Railway starts a
 short loader that fetches `index.tsx` at one exact commit, checks its fingerprint, keeps a copy on the volume and runs it.
 It serves the app, the progress board and OMEGA Prime, records the market, and passes `/live` on to the Live API.
 No secrets here: the owner's password and tokens are variables in Railway.
+
+| Files | What |
+|---|---|
+| `alarm_core.ts` | the alarm's rules, with no clock or network: past days are replayed through the code that runs live |
+| `alarm_site.ts`, `alarm_page.ts` | asks for prices every minute, logs, wakes the paper bot, chooses at most three phone alerts a day, page `/alarm` |
+| `range_core.ts`, `range_models.ts`, `range/` | the next hour's likely range (how far, never which way) and how it was learned |
+| `next_core.ts`, `next_site.ts`, `next_page.ts`, `calendar.ts` | what is due next in each market, page `/next` |
+
+Change notes, 24 December 2026
+- Phone alerts are messages waiting at `/watch/phone.json`; the Live API's `/alerts/alarm` sends them to the owner's own private chat only.
+- One false price no longer sounds the alarm, neither going nor coming back, and cannot stretch the day's high or low.
+- The range is shown for bitcoin and ether, whose test prices come from the exchange OMEGA reads. The euro, pound, yen, gold and silver were
+  tested on other makers' prices, so they are checked quietly for 300 hours first and show only if they hold.
+- The note before big events (60 minutes before) is a choice, NOT a tested window. The spread note (30 minutes after) is backed by the test.
+- The official dates (`calendar.ts`, to July 2027) win over the weekly calendar. Refresh monthly; relearn the range every three months.
+- Not built, because it was not in the brief: anything that says up, down, buy or sell. Every such rule failed its test.
