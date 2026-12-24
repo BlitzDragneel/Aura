@@ -52,5 +52,96 @@
    },
    "after": {}
   }
+ },
+ {
+  "id": "20261224T1154Z-INJ",
+  "utc": "2026-12-24T11:54:00+00:00",
+  "market": "INJ",
+  "markets": [
+   "INJ",
+   "ARB"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 9.2,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-24T12:01:42.442290+00:00",
+   "minutes_after_alarm": 7.7,
+   "saw": {
+    "INJ": {
+     "m5": -0.41,
+     "m15": 0.41,
+     "h1": 0.3,
+     "h4": 3.85,
+     "h24": 7.42,
+     "volume_times_usual": 7.9
+    },
+    "ARB": {
+     "m5": 0.1,
+     "m15": 0.45,
+     "h1": 0.3,
+     "h4": 0.43,
+     "h24": 6.65,
+     "volume_times_usual": 4.5
+    },
+    "BTC": {
+     "m5": 0.1,
+     "m15": 0.03,
+     "h1": 0.21,
+     "h4": 1.05,
+     "h24": 2.3,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": 0.23,
+     "m15": 0.09,
+     "h1": -0.21,
+     "h4": 0.62,
+     "h24": 2.91,
+     "volume_times_usual": 1.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "INJ": 0.205,
+     "TRX": 0.195,
+     "AVAX": 0.183,
+     "AAVE": 0.179,
+     "HBAR": 0.169
+    },
+    "firing": []
+   },
+   "did": "panic_h1 fired on CAP",
+   "trades": [
+    {
+     "key": "panic_h1|CAPUSDT|2026-12-24T11:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "CAPUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.08759052,
+     "signal_bar": "2026-12-24T11:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-24T12:01:42.442290+00:00",
+     "price_then": 0.09102,
+     "exit_due": "2026-12-25T15:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-24T15:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "INJ": 5.345,
+    "ARB": 0.11194,
+    "BTC": 48301.5,
+    "ETH": 1563.17
+   },
+   "after": {}
+  }
  }
 ]
