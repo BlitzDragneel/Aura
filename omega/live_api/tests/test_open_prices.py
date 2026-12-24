@@ -163,3 +163,15 @@ def test_warm_up_stays_inside_the_allowance():
     w.o.warm(sleep=lambda s: setattr(w, "now", w.now + s))
     assert len(w.o.long) == len(LIVE) * 5                     # every market and size collected, none refused
     assert w.now - THU < 600
+
+
+def test_a_market_that_failed_is_not_asked_again_at_once():
+    w = World()
+    w.down.add("api.hyperliquid.xyz")
+    for _ in range(20):
+        with pytest.raises(Exception):
+            w.o.candles("XAGUSD", "1h", 300)
+    assert len(w.calls) <= 2                                  # the rest of the allowance is left for the other markets
+    w.down.clear()
+    w.now += 120
+    assert len(w.o.candles("XAGUSD", "1h", 300)["candles"]) == 300

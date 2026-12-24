@@ -43,6 +43,7 @@ class Open:
         mk.src["frankfurter"] = dict(last_ok=None, last_error=None, error_at=None, until=0.0)
         mk.allow["hyperliquid"].per_min = 700                      # their limit is 1,200 a minute for one address
         self.spare = type(mk.allow["ecb"])(540, None, mk.clock)   # candles never use up what the price board needs
+        self.no: dict = {}                                         # (pair, tf) -> (until, why): a market that has just failed isn't asked again at once
         self.long: dict = {}                                       # (pair, tf) -> six columns, asked once, then only topped up
 
     # every contract's price and its price a day ago, in one question
@@ -169,8 +170,12 @@ class Open:
             now = self.mk.clock()
             if not h or h["depth"] < limit or now - h["got"] >= KEEP[tf]:
                 try:
+                    if self.no.get((s, tf), (0, ""))[0] > now:
+                        raise Silent(self.no[(s, tf)][1])
                     h = self._top_up(s, tf, limit, h)
-                except Silent:                             # a short wait shows the last answer, with its time on it
+                except Silent as e:                        # a short wait shows the last answer, with its time on it
+                    if "allowance" not in str(e) and self.no.get((s, tf), (0, ""))[0] <= now:
+                        self.no[(s, tf)] = (now + 45, str(e))
                     if not h or h["depth"] < limit or now - h["got"] > max(180, 2 * TF_S[tf]):
                         raise
             c, n = h["cols"], len(h["cols"][0])

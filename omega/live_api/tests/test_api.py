@@ -19,7 +19,7 @@ def handler(blocked=("fapi.binance.com",)):
             return httpx.Response(451, json={"msg": "restricted location"})
         if host == "fapi.binance.com" and path == "/fapi/v1/klines":
             k = [[NOW - 7200000, "1", "2", "0.5", "1.5", "10", NOW - 3600001, "15", 5, "1", "1", "0"],
-                 [NOW - 3600000, "1.5", "2", "1", "1.8", "10", NOW + 1000, "18", 5, "1", "1", "0"]]
+                 [NOW - 3600000, "1.5", "2", "1", "1.8", "10", NOW + 600000, "18", 5, "1", "1", "0"]]
             return httpx.Response(200, json=k)
         if host == "www.okx.com" and path == "/api/v5/market/candles":
             return httpx.Response(200, json={"code": "0", "data": [
