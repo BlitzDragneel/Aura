@@ -900,3 +900,31 @@ Part C, stricter rows, net bp (weekly t), validation then final: flow 1h -3.15 (
 flow 4h -4.52 (-1.6), +0.63 (0.4); price 4h -9.23 (-2.4), +3.02 (1.5). All four FAIL, as in E189.
 Bursts, episodes and all timing shares were recounted with separate loop code: identical to three decimals. The chance draws and part C were not
 independently re-implemented.
+
+## E193 Daily dip-buying on indices (24 Dec 2026, md5 in registry): D3 PASSES, the first rule to clear its bar; NAS100 carries it
+D3 = three lower closes in a row above the 200-day average, buy that close, sell the first close above the 5-day average or after 10 days. Published
+settings, no tuning. Net of 3 bp and 6.5%/yr financing, bp per trade (weekly t):
+
+| | to 2004 | 2005-15 | 2016-26 |
+|---|---|---|---|
+| NAS100 + US30 | +41 (2.5) | +31 (2.2) | +30 (2.4) |
+| NAS100 | +49 (1.9) | +51 (3.2) | +52 (3.2) |
+| US30 | +29 (2.5) | +5 (0.2) | +10 (0.6) |
+
+Above the market's own drift: +29 (3.0). Eight other indices 2005+: +15 (2.0), 7 of 8 positive. D1 (RSI2 < 10) fails narrowly (2005-15 t 1.65, others t 1.0);
+D2, D4, D5 fail. Gold and silver: nothing reliable.
+**Weak points:** picking NAS100 alone is a choice after the results. One day late it fades (2016-26: +4, t 0.4), so the entry must be at the close.
+With a 3-ATR stop NAS100 is +42 (2.0) / +37 (1.8). The unseen t of 2.03 only just passes. ~9 trades a year, worst trade -5.7% (2005+), worst run -11.9%.
+**E193-V:** 400 shifted-signal draws, any of the five rules met the main bar in 0.5%. On real NQ futures at 16:00-17:00 New York, 21 trades since Aug 2024:
++60 bp gross vs +65 on the index. 16 of 22 years positive or flat-positive on NAS100. US30 without its best 5% loses.
+**E195 live:** `edges/siglab/dip.py`, NAS100 sent as a signal at the owner's request, US30 on paper. OFF today: NAS100 27,865 is under its average 28,284.
+
+## E194 How the five markets change (description only)
+Trend = 2% above/below the 200-day average. Switches a year: NAS100 2.4, US30 2.3, gold 2.0, silver 4.0, Bitcoin 3.6. Same trend a month later: 82-87%.
+Up phases last a median 111 / 74 / 104 / 27 / 86 trading days, down phases 26 / 30 / 37 / 29 / 21. Mood (calm/normal/wild) changes 15-31 times a year, but a
+wild day is followed by another wild-mood day 92-95% of the time.
+Stocks below the average did not fall on average (NAS100 +7 bp a day vs +6 above); they swung 1.8x as much. After NAS100 turned DOWN it was lower 20
+days later only 35% of the time (US30 31%). Bitcoin: +21 bp a day in UP, 0 in DOWN; 9 of 11 UP switches kept going 20 days (few cases, 2020+).
+Moved with switches: VIX +39% / +33% in the 20 days into NAS100 / US30 DOWN switches; dollar +1.6% into gold DOWN, -0.6% into gold UP.
+Links that changed: stocks vs 10-year yield +0.5 (2010-12) to about -0.1 (2022-24); gold vs yields 0 before 2013, about -0.4 since 2016 (weaker in 2025+);
+gold vs dollar steady at -0.3 to -0.5; Bitcoin vs NAS100 up from 0.36 to 0.46. Moving together is not proof of cause.
