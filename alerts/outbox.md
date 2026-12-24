@@ -4744,3 +4744,6 @@ Market now: trend up, volatility normal, New York session
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-24 17:15:54 UTC
+👀 Bitcoin day: WATCH at 49,739.40. Big move likely, direction unknown. scout: 36% chance of a big move in 4 h (top of its range; direction unknown)
