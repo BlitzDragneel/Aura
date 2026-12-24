@@ -1,57 +1,11 @@
-{"t": "2026-12-24T18:01:32Z", "event": "expired", "order": "51b2db6f3ab24873", "sym": "CAPUSDT", "strategy": "panic_h1", "price": 0.08718157}
-{"t": "2026-12-24T18:01:33Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "BSBUSDT", "note": "the rule already holds this coin (as in the research)"}
-{"t": "2026-12-24T18:01:33Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "DNAUSDT", "kind": "limit", "qty": 39.13819, "price": 0.12775246, "ref": 0.1311, "stop": 0.06387623, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-24T21:00:00+00:00", "why": "r24 -9.6% <= own q10 -6.1%; sigma 1.29%"}
 {
  "bar": "2026-12-24T17:00:00+00:00",
  "evaluated": {
-  "climax_a": 1,
-  "panic_h1": 1,
-  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1,
-  "upscout_watch": 1,
-  "btc_gold_invvol": 1
+  "breadth15m_watch": 1
  },
- "placed": [
-  {
-   "id": "7e2e5e148278400e",
-   "strategy": "panic_h1",
-   "sym": "DNAUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 39.13819,
-   "price": 0.12775246,
-   "placed_at": "2026-12-24T18:00:00+00:00",
-   "expires_at": "2026-12-24T21:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 0.06387623,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-24T17:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r24 -9.6% <= own q10 -6.1%; sigma 1.29%",
-   "valid_for_bars": 3,
-   "ref_price": 0.1311,
-   "tf": "1h",
-   "src_tf": "1h",
-   "plan": {
-    "written": "2026-12-24T18:01:33.110633+00:00",
-    "enters": "if it falls to 0.1278 before Dec 24, 5:00 PM",
-    "why": "fell 9.6% in 24 hours, among its own worst tenth of days (6.1% or more). Such falls often overshoot",
-    "out": "at 0.06388 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "34 won, 58 lost, -3.98% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  }
- ],
+ "placed": [],
  "open": 5,
  "resting": 3
 }
