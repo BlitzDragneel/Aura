@@ -1,37 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 939.42,
+ "balance": 956.42,
  "open": [
-  {
-   "signal": {
-    "id": "XAUUSD-S6-1798095600000",
-    "symbol": "XAUUSD",
-    "setup": "S6",
-    "side": "sell",
-    "why": "with the 3-day drift",
-    "state": {
-     "trend": "up",
-     "vol": "normal",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": false
-    },
-    "logged_ms": 1798095600000,
-    "ref_price": 3658.8,
-    "stop": 3670.59,
-    "targets": [
-     3649.39,
-     3643.34,
-     3636.56
-    ],
-    "R": 11.786,
-    "basis": null
-   },
-   "placed_ms": 1798095676938,
-   "lots": 0.01,
-   "cell": "S6 against",
-   "fill": 3660.3
-  },
   {
    "signal": {
     "id": "NAS100-S7-1798125300000",
@@ -60,7 +30,7 @@
    "placed_ms": 1798126266538,
    "lots": 0.09,
    "cell": "S7 with",
-   "fill": 28057.2515625
+   "fill": 28057.280078125
   },
   {
    "signal": {
@@ -90,7 +60,7 @@
    "placed_ms": 1798127168179,
    "lots": 0.09,
    "cell": "S7 with",
-   "fill": 50486.88125
+   "fill": 50486.93984375
   }
  ],
  "closed": [
@@ -644,6 +614,25 @@
    "R": 0.061,
    "why_in": "closed above the last 4 hours' high on a wide bar",
    "why_out": "Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 307 closed, avg +0.09R, 74% won."
+  },
+  {
+   "id": "XAUUSD-S6-1798095600000",
+   "symbol": "XAUUSD",
+   "side": "sell",
+   "setup": "S6",
+   "cell": "S6 against",
+   "lots": 0.01,
+   "placed_ms": 1798095676938,
+   "fill": 3660.3,
+   "stop": 3670.59,
+   "outcome": "TP3",
+   "closed_ms": 1798130400000,
+   "pips": 170.0,
+   "usd": 17.0,
+   "balance": 956.42,
+   "R": 1.442,
+   "why_in": "with the 3-day drift",
+   "why_out": "TP3 after 578 min (best 2.1R, worst -0.6R). Lesson so far: daily bias against the trend: 124 closed, avg -0.15R, 54% won."
   }
  ],
  "skipped": [

@@ -1,17 +1,16 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-24 16:31 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-24 16:46 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 939.42 USD** · today -8.32 USD from 7 closed trades · 3 open
-All trades: 29, 48% won, average -0.16R, t -1.21
+**Balance 956.42 USD** · today +8.68 USD from 8 closed trades · 2 open
+All trades: 30, 50% won, average -0.10R, t -0.77
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
 ## Open now
 
-- XAUUSD SELL 0.01 lot, daily bias, placed 24 Dec 07:01, entry 3660.3, SL 3670.59, targets [3649.39, 3643.34, 3636.56]
-- NAS100 BUY 0.09 lot, big move, placed 24 Dec 15:31, entry 28057.2515625, SL 27992.69, targets [28134.5, 28172.44, 28255.79]
-- US30 BUY 0.09 lot, big move, placed 24 Dec 15:46, entry 50486.88125, SL 50354.95, targets [50533.66, 50566.05, 50629.83]
+- NAS100 BUY 0.09 lot, big move, placed 24 Dec 15:31, entry 28057.280078125, SL 27992.69, targets [28134.5, 28172.44, 28255.79]
+- US30 BUY 0.09 lot, big move, placed 24 Dec 15:46, entry 50486.93984375, SL 50354.95, targets [50533.66, 50566.05, 50629.83]
 
 ## What it has learned
 
@@ -25,13 +24,14 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 | fib pullback, with the trend | 3 | 67% | +0.01 | normal |
 | session drive, against the trend | 2 | 0% | -0.76 | normal |
 | session drive, with the trend | 2 | 0% | -1.02 | normal |
-| daily bias, against the trend | 1 | 0% | -1.15 | normal |
+| daily bias, against the trend | 2 | 50% | +0.15 | normal |
 | daily bias, with the trend | 1 | 0% | -0.78 | normal |
 | big move, against the trend | 2 | 0% | -0.95 | normal |
 | big move, with the trend | 1 | 0% | -0.58 | normal |
 
 ## Closed trades, newest first
 
+- 24 Dec 16:40 XAUUSD SELL 0.01 lot: TP3, +170 pips, +17.00 USD. In because: with the 3-day drift. TP3 after 578 min (best 2.1R, worst -0.6R). Lesson so far: daily bias against the trend: 124 closed, avg -0.15R, 54% won.
 - 24 Dec 15:10 NAS100 BUY 0.09 lot: TP1+BE, +6 pips, +0.55 USD. In because: closed above the last 4 hours' high on a wide bar. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 307 closed, avg +0.09R, 74% won.
 - 24 Dec 14:39 US30 BUY 0.09 lot: TP3, +94 pips, +8.49 USD. In because: pulled back half of a strong up-leg. TP3 after 802 min (best 1.8R, worst -0.3R). Lesson so far: fib pullback with the trend: 295 closed, avg -0.04R, 64% won.
 - 24 Dec 09:11 XAGUSD SELL 0.01 lot: SL, -31 pips, -15.45 USD. In because: with the 3-day drift. Stopped out after 129 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 122 closed, avg -0.16R, 53% won.
