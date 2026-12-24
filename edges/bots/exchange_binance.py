@@ -154,9 +154,9 @@ class MarketData:
                 errors.append(f"{name}: {type(e).__name__}: {e}")
         else:
             raise BinanceError("no candle provider answered: " + "; ".join(errors))
-        self.source = k.get("source", "fallback")
+        self.source = src = k.get("source", "fallback")
         return [(c["t"], c["o"] * mult, c["h"] * mult, c["l"] * mult, c["c"] * mult, c["v"] / mult, c["qv"])
-                for c in k["candles"] if c.get("closed")]
+                for c in k["candles"] if c.get("closed")], src
 
     def history(self, sym, tf="1h", n=1000, now_ms=None):
         """The last `n` CLOSED bars (fewer if the coin is younger), paging as needed."""
@@ -164,12 +164,15 @@ class MarketData:
         n = max(1, int(n))
         try:
             rows = self._binance_rows(sym, tf, n, now_ms)
-            self.source = "binance"
+            self.source = src = "binance"
         except (BinanceError, httpx.HTTPError):
             if not self.fallback:
                 raise
-            rows = [r for r in self._alt_rows(sym, tf, n + 1) if r[0] + self.TF_MS[tf] <= now_ms]
-        return self._frame(rows).iloc[-n:]
+            got, src = self._alt_rows(sym, tf, n + 1)
+            rows = [r for r in got if r[0] + self.TF_MS[tf] <= now_ms]
+        d = self._frame(rows).iloc[-n:]
+        d.attrs["source"] = src                 # travels with the frame: self.source is shared by the fetch threads
+        return d
 
     def klines(self, sym, tf="1h", limit=1000, now_ms=None):
         df = self.history(sym, tf, limit, now_ms)

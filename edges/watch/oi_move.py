@@ -3,7 +3,8 @@
 Rule (fixed, as tested): on a closed 15-minute bar, if the 4-hour change of open interest has z >= 2 against the last
 7 days AND price moved >= 2 ATR14 over those 4 hours, follow the move. Paper trade: entry at the next bar's open,
 stop 1.5 ATR, target 3 ATR, closed after 4 hours. NOT a passed rule; E145 failed to replicate it on nine other markets, so treat it as unproven. Logged to see whether it holds up.
-Open interest: Binance (as tested) when reachable, else OKX's own XAU/XAG swap (a different venue: labelled).
+Open interest: OKX's own XAU/XAG swap only (the backtest used Binance, which GitHub's machines can rarely reach).
+State: watch/oi_okx_*.csv and watch/oi_move_okx_*.json. The older oi_*.csv and oi_move_*.json mixed two venues and are kept as they were.
 
 Usage: python -m edges.watch.oi_move <state_dir>
 """
@@ -24,33 +25,24 @@ ASSETS = {"XAU": ("Gold", "XAUUSDT", "XAU-USDT-SWAP", 0.0002), "XAG": ("Silver",
 M15 = 900_000
 
 
-def oi_history(c, sym, okx, have: pd.Series) -> tuple[pd.Series, str]:
+def oi_history(c, okx, have: pd.Series) -> tuple[pd.Series, str]:
+    """OKX only. Binance's open interest is several times larger; until 23 Dec 2026 the two were mixed in one series, and
+    every switch looked like a jump (21 of the 22 paper trades in oi_move_XAU/XAG.json came from that)."""
     start = int(have.index[-1]) + 1 if len(have) else int(time.time() * 1000) - 8 * 86_400_000
-    try:
-        rows, t = [], start
-        while t < time.time() * 1000 - 300_000 and len(rows) < 3000:
-            r = c.get("https://fapi.binance.com/futures/data/openInterestHist", params=dict(symbol=sym, period="5m", limit=500, startTime=t))
-            r.raise_for_status()
-            d = r.json()
-            if not d:
-                break
-            rows += [(int(x["timestamp"]), float(x["sumOpenInterest"])) for x in d]
-            t = rows[-1][0] + 1
-        src = "binance"
-    except (httpx.HTTPError, KeyError, ValueError):
-        rows, end, src = [], None, "okx"
-        for _ in range(30):
-            p = dict(instId=okx, period="5m", limit="100")
-            if end:
-                p["end"] = str(end)
-            d = c.get("https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history", params=p).json().get("data") or []
-            if not d:
-                break
-            rows += [(int(x[0]), float(x[2])) for x in d]
-            end = int(d[-1][0]) - 1
-            if end < start:
-                break
-            time.sleep(0.25)
+    rows, end = [], None
+    for _ in range(30):
+        p = dict(instId=okx, period="5m", limit="100")
+        if end:
+            p["end"] = str(end)
+        d = c.get("https://www.okx.com/api/v5/rubik/stat/contracts/open-interest-history", params=p).json().get("data") or []
+        if not d:
+            break
+        rows += [(int(x[0]), float(x[2])) for x in d if float(x[2]) > 0]      # the feed sometimes answers 0
+        end = int(d[-1][0]) - 1
+        if end < start:
+            break
+        time.sleep(0.25)
+    src = "okx"
     new = pd.Series(dict(rows), dtype=float)
     s = pd.concat([have, new[new.index >= start]]) if len(have) else new
     s = s[~s.index.duplicated()].sort_index()
@@ -86,9 +78,9 @@ def step(asset, root: Path, c):
     name, sym, okx, cost = ASSETS[asset]
     w = root / "watch"
     w.mkdir(parents=True, exist_ok=True)
-    hf, sf = w / f"oi_{asset}.csv", w / f"oi_move_{asset}.json"
+    hf, sf = w / f"oi_okx_{asset}.csv", w / f"oi_move_okx_{asset}.json"
     have = pd.read_csv(hf, index_col=0).oi if hf.exists() else pd.Series(dtype=float)
-    oi, src = oi_history(c, sym, okx, have)
+    oi, src = oi_history(c, okx, have)
     oi.rename("oi").to_csv(hf)
     k = candles(c, okx)
     st = json.loads(sf.read_text()) if sf.exists() else dict(asset=asset, open=None, closed=[], last_bar=0)

@@ -396,11 +396,36 @@ def scout_flags(state_root: Path, S: dict) -> list[str]:
             + f"\nUpScout record: {fr('up_move')}. DownScout record: {fr('down_move')}."]
 
 
+KEEP = 5000                                 # signals held in signals.json; older closed ones move to archive.jsonl
+
+
+def load_all(root: Path, S: dict) -> list:
+    """Archived signals first, then the current ones, each id once: every statistic is taken over the whole record."""
+    a = root / "archive.jsonl"
+    old = [json.loads(x) for x in a.read_text().splitlines() if x.strip()] if a.exists() else []
+    have = {s["id"] for s in S["signals"]}
+    return [s for s in old if s["id"] not in have] + S["signals"]
+
+
+def split_archive(root: Path, signals: list, keep: int | None = None) -> list:
+    """Append signals beyond the newest `keep` to archive.jsonl (never an open one) and return the rest."""
+    k = max(0, len(signals) - (keep or KEEP))
+    old, new = [s for s in signals[:k] if s["status"] != "open"], [s for s in signals[:k] if s["status"] == "open"] + signals[k:]
+    a = root / "archive.jsonl"
+    done = {json.loads(x)["id"] for x in a.read_text().splitlines() if x.strip()} if a.exists() else set()
+    add = [s for s in old if s["id"] not in done]
+    if add:
+        with a.open("a") as f:
+            f.writelines(json.dumps(s) + "\n" for s in add)
+    return new
+
+
 def main(state_dir, prices=None, now_ms=None, client=None):
     root = Path(state_dir) / "siglab"
     root.mkdir(parents=True, exist_ok=True)
     sf = root / "signals.json"
     S = json.loads(sf.read_text()) if sf.exists() else dict(signals=[], sent_day={}, digest_day="")
+    S["signals"] = load_all(root, S)
     px = prices or Prices()
     now_ms = now_ms or int(time.time() * 1000)
     msgs, new = adapt(S), []
@@ -469,7 +494,6 @@ def main(state_dir, prices=None, now_ms=None, client=None):
     msgs += adapt(S)
     # Scouts cover 30 coins the owner does not trade: logged on the bot-state branch, not sent
     S["signals"] += new
-    S["signals"] = S["signals"][-5000:]
     table = {f"{k[0]} {k[1]}": dict(stats(v), grade=grade(stats(v))) for k, v in sorted(by.items())}
     per_setup = {}
     for (sym, st), v in by.items():
@@ -494,6 +518,7 @@ def main(state_dir, prices=None, now_ms=None, client=None):
         good = [f"{k} ({v['grade']}, {v['n']} closed, {v['avg_R']:+.2f}R)" for k, v in table.items() if v["grade"] != "PAPER"]
         lines.append("Earning trust: " + (", ".join(good) if good else "none yet (needs 15+ closed and a positive average)"))
         msgs.append("\n".join(lines))
+    S["signals"] = split_archive(root, S["signals"])
     sf.write_text(json.dumps(S, indent=1))
     md = ["# OMEGA Signal Lab (paper signals, every one scored)", "", f"Updated {time.strftime('%Y-%m-%d %H:%M UTC', time.gmtime(now_ms / 1000))}", "",
           "| setup · market | closed | avg R | t | won | grade |", "|---|---|---|---|---|---|"]

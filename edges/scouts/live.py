@@ -35,8 +35,15 @@ COST = 0.0014  # round trip for liquid coins (2 x (0.05% taker + 0.02% slippage)
 
 
 def candles(cx, sym, n=500):
-    k = cx.klines(sym, TF, n)
+    try:
+        k, mult = cx.klines(sym, TF, n), 1.0
+    except (ProviderError, ValueError, KeyError):
+        if not sym.startswith("1000"):
+            raise
+        k, mult = cx.klines(sym[4:], TF, n), 1000.0        # Binance 1000PEPE is PEPE on OKX and Gate (price per coin)
     df = pd.DataFrame([c for c in k["candles"] if c["closed"]])
+    df[["o", "h", "l", "c"]] *= mult
+    df["v"] /= mult
     df.index = pd.to_datetime(df.pop("t"), unit="ms", utc=True)
     return df[["o", "h", "l", "c", "v", "qv"]], k["source"]
 

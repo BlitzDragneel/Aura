@@ -57,7 +57,12 @@ def calendar(state_dir, client=None, max_age_s=3 * 3600):
     """This week's economic calendar (Forex Factory feed), cached in <state>/alerts/calendar.json: the free feed blocks
     callers that ask too often, so it is fetched at most every 3 hours."""
     f = Path(state_dir) / "alerts" / "calendar.json" if state_dir else None
-    if f and f.exists() and time.time() - f.stat().st_mtime < max_age_s:
+    at = f.with_name("calendar_fetched.txt") if f else None      # a checkout resets file times, so the fetch time is written down
+    try:
+        age = time.time() - float(at.read_text())
+    except (AttributeError, OSError, ValueError):
+        age = float("inf")
+    if f and f.exists() and 0 <= age < max_age_s:
         try:
             return json.loads(f.read_text())
         except ValueError:
@@ -68,6 +73,7 @@ def calendar(state_dir, client=None, max_age_s=3 * 3600):
         if isinstance(ev, list) and f:
             f.parent.mkdir(parents=True, exist_ok=True)
             f.write_text(json.dumps(ev))
+            at.write_text(str(int(time.time())))
         return ev if isinstance(ev, list) else []
     except Exception:
         if f and f.exists():

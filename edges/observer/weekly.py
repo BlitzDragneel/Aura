@@ -69,7 +69,8 @@ def main(state_dir, force=False):
             L.append(f"\n**Signals sent with a trade plan this week:** {clustered(sent)}")
         lg = [x for x in S.get("adapt_log", []) if x.get("ms", 0) >= t0]
         L.append(f"**Learning changes this week:** {lg if lg else 'none'}")
-    rec = sorted((root / "recorder").glob("*.csv")) if (root / "recorder").exists() else []
+    # dated market files only: options_*.csv sits in the same folder with other columns
+    rec = sorted((root / "recorder").glob("20*.csv")) if (root / "recorder").exists() else []
     frames = []
     for f in rec[-8:]:
         try:

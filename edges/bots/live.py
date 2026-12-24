@@ -59,11 +59,19 @@ class PaperBroker:
         return dict(DEFAULT_INFO)
 
     def price(self, sym, tf=None):
-        for t in ([tf] if tf else []) + ["5m", "15m", "1h"]:
-            d = self.frame(sym, t)
+        """The newest close in any candle size held for this coin (the finest one can be missing or older)."""
+        if tf:
+            d = self.frame(sym, tf)
             if d is not None and len(d.c.dropna()):
                 return float(d.c.dropna().iloc[-1])
-        return None
+        best = None
+        for t in ("5m", "15m", "1h"):
+            d = self.frame(sym, t)
+            if d is not None and len(d.c.dropna()):
+                c = d.c.dropna()
+                if best is None or c.index[-1] + tf_delta(t) > best[0]:
+                    best = (c.index[-1] + tf_delta(t), float(c.iloc[-1]))
+        return best[1] if best else None
 
     def entry(self, o):
         if o["kind"] == "market":
@@ -402,16 +410,25 @@ class Runner:
         if span_ok and d.index[-1] >= bar - step * 900:
             k = int((bar - d.index[-1]) / step) + 3
             new = self._fetch(s, tf, k)
-            d = pd.concat([d, new]).sort_index()
-            d = d[~d.index.duplicated(keep="last")]
+            src = new.attrs.get("source")
+            if src != d.attrs.get("source"):                    # another venue answered: its volumes and prices differ,
+                d = self._fetch(s, tf, n)                       # so never join the two in one history
+                src = d.attrs.get("source")
+            else:
+                d = pd.concat([d, new]).sort_index()
+                d = d[~d.index.duplicated(keep="last")]
         else:
             d = self._fetch(s, tf, n)
+            src = d.attrs.get("source")
             if 0 < len(d) < n:                                  # a young coin: its whole history is this
                 self._short[(tf, s)] = d.index[0]
         d = d[d.index <= bar]
         if not len(d):
             return None, False
-        return dense(d, tf).iloc[-(n + 50):], True
+        d = dense(d, tf).iloc[-(n + 50):]
+        if src is not None:
+            d.attrs["source"] = src
+        return d, True
 
     def refresh(self, need, now):
         """Fetch what `need` asks for, only where a new bar has closed since the last fetch; in parallel threads
@@ -562,17 +579,31 @@ class Runner:
         d = p.__dict__.copy()
         d["entry_bar"] = iso(fill_bar)
         d["tf"], d["src_tf"] = o.get("tf", "1h"), o.get("src_tf") or o.get("tf", "1h")
+        if self.mode == "paper":
+            d.update(self._reach(p.sym, fill_bar + step, "entry"))
         self.state.positions[p.id] = d
         C.log("filled", mode=self.mode, strategy=p.strategy, sym=p.sym, qty=p.qty, price=p.entry, exit_due=p.exit_due,
               stop=p.stop_price)
 
+    def _reach(self, sym, price_time, side):
+        """What this run could really have got: when it woke up, how old the recorded price already was, and the newest
+        price it can see. Extra fields only; the recorded entry, exit and pnl stay exactly as before."""
+        real = pd.Timestamp(self.now_fn())
+        return {f"{side}_acted_at": iso(real), f"{side}_late_min": round((real - ts(price_time)).total_seconds() / 60, 1),
+                f"{side}_reach_price": self.broker.price(sym)}
+
     def _close(self, pid, px, reason, now):
         p = self.state.positions.pop(pid)
+        if self.mode == "paper":
+            p.update(self._reach(p["sym"], p["exit_due"] if reason == "time" else now, "exit"))
         sgn = 1 if p["side"] == "long" else -1
         pnl = None
         if px:
             fee = (FEES["limit"] if p["entry_kind"] == "limit" else FEES["market"]) + FEES["market"]
             pnl = round(sgn * (px / p["entry"] - 1) * p["qty"] * p["entry"] - fee * p["qty"] * p["entry"], 6)
+        if self.mode == "paper" and p.get("entry_reach_price") and p.get("exit_reach_price"):
+            a, b = p["entry_reach_price"], p["exit_reach_price"]
+            p["pnl_reach_usdt"] = round((sgn * (b / a - 1) - 2 * FEES["market"]) * p["qty"] * p["entry"], 6)
         p.update(status="closed", exit=px, exit_time=iso(now), exit_reason=reason, pnl_usdt=pnl)
         self.state.d["closed"].append(p)
         C.log("closed", mode=self.mode, strategy=p["strategy"], sym=p["sym"], price=px, reason=reason, pnl_usdt=pnl)
