@@ -1,0 +1,57 @@
+# The paper bot's alarm look: every 15 minutes it reads the server's alarms, checks the 30 coins' candles for jolts and big
+# days, and for each new one looks at the market, runs the paper rules on a copy of the book and saves what it saw in
+# 'alarm/' on the 'bot-state' branch. PAPER ONLY: no keys exist here, and the regular book (home/) is only read.
+name: OMEGA alarm look (every 15 minutes)
+on:
+  workflow_dispatch: {}          # started by the on-time job omega-assets.yml
+permissions:
+  contents: write
+concurrency:
+  group: omega-alarm-look
+  cancel-in-progress: false
+env:
+  CODE_REF: claude/trading-edge-research-bots-gpkvi1
+  FEED: https://omega-production-819457be.up.railway.app/alarms.json
+jobs:
+  look:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ env.CODE_REF }}", path: code }
+      - uses: actions/checkout@v4
+        with: { ref: bot-state, path: state }
+      - name: The regular bot's candles (a private copy, never saved back)
+        uses: actions/cache/restore@v4
+        with:
+          path: state/home/bars
+          key: paperbars-none
+          restore-keys: paperbars-
+      - name: This job's own 5-minute candles
+        uses: actions/cache@v4
+        with:
+          path: cache
+          key: alarmbars-${{ github.run_id }}
+          restore-keys: alarmbars-
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet httpx pandas numpy pyarrow lightgbm scikit-learn
+      - name: Look
+        working-directory: code
+        run: |
+          set -o pipefail
+          mkdir -p ../cache ../state/home/bars
+          python -W ignore -m edges.bots.alarm --home ../state/alarm --feed "$FEED" --main-state ../state/home/state.json --bars ../state/home/bars --cache ../cache | tail -n 60
+        shell: bash
+      - name: Save
+        working-directory: state
+        run: |
+          git config user.name "omega-alarm-look"; git config user.email "omega-alarm-look@users.noreply.github.com"
+          git add -A alarm; git diff --cached --quiet || git commit -q -m "alarm look $(date -u '+%Y-%m-%d %H:%M')"
+          saved=
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:bot-state && { saved=1; break; }
+            git pull -q --rebase origin bot-state || { git rebase --abort || true; break; }
+            sleep $((RANDOM % 5 + 1))
+          done
+          [ -n "$saved" ] || { echo "::error::This run's records were NOT saved to bot-state"; exit 1; }

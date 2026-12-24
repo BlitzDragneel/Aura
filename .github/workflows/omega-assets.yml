@@ -20,9 +20,11 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
-      - name: Start the paper bot now (GitHub's own schedule skips most of its runs; this job is started on time)
+      - name: Start the paper bot and the alarm look now (GitHub's own schedule skips most of its runs; this job is started on time)
         env: { GH_TOKEN: "${{ github.token }}" }
-        run: gh workflow run omega-paper-bot.yml --repo "$GITHUB_REPOSITORY" --ref main || true
+        run: |
+          gh workflow run omega-paper-bot.yml --repo "$GITHUB_REPOSITORY" --ref main || true
+          gh workflow run omega-alarm-look.yml --repo "$GITHUB_REPOSITORY" --ref main || true
       - uses: actions/checkout@v4
         with: { ref: "${{ env.CODE_REF }}", path: code }
       - uses: actions/checkout@v4
