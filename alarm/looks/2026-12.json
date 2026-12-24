@@ -419,7 +419,14 @@
     "BTC": 49039.5,
     "ETH": 1574.55
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "XRP": 1.23,
+     "BCH": 1.18,
+     "BTC": 1.68,
+     "ETH": 1.59
+    }
+   }
   }
  },
  {
@@ -491,7 +498,14 @@
     "BTC": 49039.5,
     "ETH": 1574.55
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "BCH": 1.18,
+     "XRP": 1.23,
+     "BTC": 1.68,
+     "ETH": 1.59
+    }
+   }
   }
  },
  {
@@ -563,7 +577,14 @@
     "BTC": 48897,
     "ETH": 1572.93
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "XRP": 0.43,
+     "BCH": 0.05,
+     "BTC": 1.25,
+     "ETH": 1.13
+    }
+   }
   }
  },
  {
@@ -617,7 +638,12 @@
     "BTC": 49039.5,
     "ETH": 1574.55
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "BTC": 1.68,
+     "ETH": 1.59
+    }
+   }
   }
  },
  {
@@ -873,6 +899,432 @@
     "WIF": 0.1195,
     "BTC": 49863.4,
     "ETH": 1599.66
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261224T1518Z-GBPUSD",
+  "utc": "2026-12-24T15:18:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD"
+  ],
+  "cause": "slow",
+  "size": "strong",
+  "times_usual": null,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-24T15:18:08.154870+00:00",
+   "minutes_after_alarm": 0.1,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "BTC": {
+     "m5": 0.74,
+     "m15": 1.69,
+     "h1": 2.7,
+     "h4": 3.44,
+     "h24": 7.35,
+     "volume_times_usual": 10.1
+    },
+    "ETH": {
+     "m5": 0.57,
+     "m15": 1.61,
+     "h1": 1.83,
+     "h4": 2.32,
+     "h24": 6.91,
+     "volume_times_usual": 12.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "HBAR": 0.281,
+     "XRP": 0.258,
+     "XLM": 0.245,
+     "TRX": 0.236,
+     "AVAX": 0.216
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49868.6,
+    "ETH": 1599.75
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261224T1520Z-ETH",
+  "utc": "2026-12-24T15:20:00+00:00",
+  "market": "ETH",
+  "markets": [
+   "ETH",
+   "BTC",
+   "DOGE",
+   "LINK",
+   "LTC",
+   "HBAR",
+   "ARB",
+   "SUI",
+   "BNB"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.9,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-24T15:31:13.414544+00:00",
+   "minutes_after_alarm": 11.2,
+   "saw": {
+    "ETH": {
+     "m5": 0.5,
+     "m15": -0.39,
+     "h1": 1.78,
+     "h4": 2.0,
+     "h24": 6.85,
+     "volume_times_usual": 8.9
+    },
+    "BTC": {
+     "m5": 0.19,
+     "m15": -0.65,
+     "h1": 2.42,
+     "h4": 2.73,
+     "h24": 6.91,
+     "volume_times_usual": 9.2
+    },
+    "DOGE": {
+     "m5": 0.27,
+     "m15": -0.54,
+     "h1": 1.97,
+     "h4": 2.4,
+     "h24": 5.91,
+     "volume_times_usual": 7.2
+    },
+    "LINK": {
+     "m5": 0.4,
+     "m15": -0.32,
+     "h1": 2.3,
+     "h4": 2.27,
+     "h24": 6.34,
+     "volume_times_usual": 6.5
+    },
+    "LTC": {
+     "m5": 0.07,
+     "m15": -0.7,
+     "h1": 1.27,
+     "h4": 0.0,
+     "h24": 1.93,
+     "volume_times_usual": 5.8
+    },
+    "HBAR": {
+     "m5": 0.46,
+     "m15": 0.1,
+     "h1": 2.74,
+     "h4": 3.66,
+     "h24": 8.86,
+     "volume_times_usual": 7.0
+    },
+    "ARB": {
+     "m5": 0.17,
+     "m15": -0.72,
+     "h1": 1.16,
+     "h4": -0.36,
+     "h24": 7.71,
+     "volume_times_usual": 3.8
+    },
+    "SUI": {
+     "m5": 0.41,
+     "m15": -0.39,
+     "h1": 2.56,
+     "h4": 1.98,
+     "h24": 6.06,
+     "volume_times_usual": 7.8
+    },
+    "BNB": {
+     "m5": 0.23,
+     "m15": -0.44,
+     "h1": 1.31,
+     "h4": 1.73,
+     "h24": 5.05,
+     "volume_times_usual": 7.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "HBAR": 0.269,
+     "XRP": 0.257,
+     "XLM": 0.25,
+     "TRX": 0.245,
+     "LTC": 0.213
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ETH": 1593.46,
+    "BTC": 49541.0,
+    "DOGE": 0.05124,
+    "LINK": 8.063,
+    "LTC": 42.28,
+    "HBAR": 0.04839,
+    "ARB": 0.11135,
+    "SUI": 0.5919,
+    "BNB": 469.21
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261224T1521Z-SUI",
+  "utc": "2026-12-24T15:21:00+00:00",
+  "market": "SUI",
+  "markets": [
+   "SUI",
+   "BTC",
+   "ETH",
+   "DOGE",
+   "LINK",
+   "LTC",
+   "HBAR",
+   "ARB",
+   "BNB"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.3,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-24T15:31:13.417960+00:00",
+   "minutes_after_alarm": 10.2,
+   "saw": {
+    "SUI": {
+     "m5": 0.41,
+     "m15": -0.39,
+     "h1": 2.56,
+     "h4": 1.98,
+     "h24": 6.06,
+     "volume_times_usual": 7.8
+    },
+    "BTC": {
+     "m5": 0.19,
+     "m15": -0.65,
+     "h1": 2.42,
+     "h4": 2.73,
+     "h24": 6.91,
+     "volume_times_usual": 9.2
+    },
+    "ETH": {
+     "m5": 0.5,
+     "m15": -0.39,
+     "h1": 1.78,
+     "h4": 2.0,
+     "h24": 6.85,
+     "volume_times_usual": 8.9
+    },
+    "DOGE": {
+     "m5": 0.27,
+     "m15": -0.54,
+     "h1": 1.97,
+     "h4": 2.4,
+     "h24": 5.91,
+     "volume_times_usual": 7.2
+    },
+    "LINK": {
+     "m5": 0.4,
+     "m15": -0.32,
+     "h1": 2.3,
+     "h4": 2.27,
+     "h24": 6.34,
+     "volume_times_usual": 6.5
+    },
+    "LTC": {
+     "m5": 0.07,
+     "m15": -0.7,
+     "h1": 1.27,
+     "h4": 0.0,
+     "h24": 1.93,
+     "volume_times_usual": 5.8
+    },
+    "HBAR": {
+     "m5": 0.46,
+     "m15": 0.1,
+     "h1": 2.74,
+     "h4": 3.66,
+     "h24": 8.86,
+     "volume_times_usual": 7.0
+    },
+    "ARB": {
+     "m5": 0.17,
+     "m15": -0.72,
+     "h1": 1.16,
+     "h4": -0.36,
+     "h24": 7.71,
+     "volume_times_usual": 3.8
+    },
+    "BNB": {
+     "m5": 0.23,
+     "m15": -0.44,
+     "h1": 1.31,
+     "h4": 1.73,
+     "h24": 5.05,
+     "volume_times_usual": 7.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "HBAR": 0.269,
+     "XRP": 0.257,
+     "XLM": 0.25,
+     "TRX": 0.245,
+     "LTC": 0.213
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "SUI": 0.5919,
+    "BTC": 49541.0,
+    "ETH": 1593.46,
+    "DOGE": 0.05124,
+    "LINK": 8.063,
+    "LTC": 42.28,
+    "HBAR": 0.04839,
+    "ARB": 0.11135,
+    "BNB": 469.21
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261224T1522Z-BNB",
+  "utc": "2026-12-24T15:22:00+00:00",
+  "market": "BNB",
+  "markets": [
+   "BNB",
+   "BTC",
+   "ETH",
+   "DOGE",
+   "LINK",
+   "LTC",
+   "HBAR",
+   "ARB",
+   "SUI"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-24T15:31:13.421041+00:00",
+   "minutes_after_alarm": 9.2,
+   "saw": {
+    "BNB": {
+     "m5": 0.23,
+     "m15": -0.44,
+     "h1": 1.31,
+     "h4": 1.73,
+     "h24": 5.05,
+     "volume_times_usual": 7.0
+    },
+    "BTC": {
+     "m5": 0.19,
+     "m15": -0.65,
+     "h1": 2.42,
+     "h4": 2.73,
+     "h24": 6.91,
+     "volume_times_usual": 9.2
+    },
+    "ETH": {
+     "m5": 0.5,
+     "m15": -0.39,
+     "h1": 1.78,
+     "h4": 2.0,
+     "h24": 6.85,
+     "volume_times_usual": 8.9
+    },
+    "DOGE": {
+     "m5": 0.27,
+     "m15": -0.54,
+     "h1": 1.97,
+     "h4": 2.4,
+     "h24": 5.91,
+     "volume_times_usual": 7.2
+    },
+    "LINK": {
+     "m5": 0.4,
+     "m15": -0.32,
+     "h1": 2.3,
+     "h4": 2.27,
+     "h24": 6.34,
+     "volume_times_usual": 6.5
+    },
+    "LTC": {
+     "m5": 0.07,
+     "m15": -0.7,
+     "h1": 1.27,
+     "h4": 0.0,
+     "h24": 1.93,
+     "volume_times_usual": 5.8
+    },
+    "HBAR": {
+     "m5": 0.46,
+     "m15": 0.1,
+     "h1": 2.74,
+     "h4": 3.66,
+     "h24": 8.86,
+     "volume_times_usual": 7.0
+    },
+    "ARB": {
+     "m5": 0.17,
+     "m15": -0.72,
+     "h1": 1.16,
+     "h4": -0.36,
+     "h24": 7.71,
+     "volume_times_usual": 3.8
+    },
+    "SUI": {
+     "m5": 0.41,
+     "m15": -0.39,
+     "h1": 2.56,
+     "h4": 1.98,
+     "h24": 6.06,
+     "volume_times_usual": 7.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "HBAR": 0.269,
+     "XRP": 0.257,
+     "XLM": 0.25,
+     "TRX": 0.245,
+     "LTC": 0.213
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BNB": 469.21,
+    "BTC": 49541.0,
+    "ETH": 1593.46,
+    "DOGE": 0.05124,
+    "LINK": 8.063,
+    "LTC": 42.28,
+    "HBAR": 0.04839,
+    "ARB": 0.11135,
+    "SUI": 0.5919
    },
    "after": {}
   }
