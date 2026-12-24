@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 04:01 UTC
+Updated 2026-12-24 04:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-24 04:01 UTC
 
 ## Latest signals
 
+- 24 Dec 04:15 XRPUSD buy S2 @ 0.7809 SL 0.774957 → open
 - 24 Dec 04:00 LINKUSD buy S1 @ 7.739 SL 7.6722 → open
 - 24 Dec 04:00 ETHUSD buy S1 @ 1529.09 SL 1514.6 → open
 - 24 Dec 03:30 LINKUSD buy S4 @ 7.751 SL 7.6776 → open
@@ -171,4 +172,3 @@ Updated 2026-12-24 04:01 UTC
 - 23 Dec 07:30 BTCUSD buy S5 @ 47380.9 SL 46624.95 → closed SL -1.01R. Stopped out after 420 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 174 closed, avg +0.03R, 67% won.
 - 23 Dec 07:30 XAGUSD buy S5 @ 41.38 SL 41.125 → closed TP1+BE -0.01R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 142 closed, avg -0.01R, 70% won.
 - 23 Dec 07:30 XAUUSD buy S5 @ 3607.1 SL 3596.89 → closed TP3 +0.74R. TP3 after 91 min (best 1.3R, worst -0.1R). Lesson so far: session drive against the trend: 144 closed, avg -0.01R, 69% won.
-- 23 Dec 07:15 SOLUSD buy S1 @ 58.65 SL 57.63 → closed TP2+BE +0.24R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 517 closed, avg +0.02R, 66% won.
