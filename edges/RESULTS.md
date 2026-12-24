@@ -1065,3 +1065,13 @@ Net of costs. Needed: both periods above zero, judged t 2, overall t 3.
 - **Explosion day** (day +15%, top fifth of range, 3x volume; out under the previous day's low or after 10 days): judged +3.3%, 117 trades, t 1.0: **FAIL**.
 **Growing a small account 200 times:** resampled in 30 and 90 day blocks with forced close-outs and smallest orders. With each past gain halved, the best way on an exchange (trend with adding at 5x) gets there
 within three years 2.6% of the time and loses nearly everything 97% of the time; every other rule is under 1.5%. More size only reaches zero sooner. Named versions so far: about 16,025.
+
+## E206 NAS100 in options-expiry week and the week after (24 Dec 2026): FAIL
+494 expiry weeks 1985-2026, net bp a trade (weekly t):
+| trade | all | to 2004 | 2005-15 | 2016-26 | other weeks |
+|---|---|---|---|---|---|
+| O1 buy the whole expiry week | +7 (0.5) | +19 | +7 | -14 (-0.5) | +18 (2.3) |
+| O2 the same, out on Thursday | +28 (2.1) | +51 (2.3) | +7 | +8 (0.4) | +14 (2.0) |
+| O3 short the week after | -26 (-1.9) | +1 | -41 | -59 (-2.4) | -37 (-4.5) |
+Expiry week is no better than a normal week (O1 trails NAS100's own drift by 10 bp), and shorting the week after loses. Luck 1.3% for the family. S&P, Russell and US30
+since 2016: -25, -17, -43. Calendar rules on NAS100 (E196, E197, E205, E206) are now mostly used up; only the turn of the month is on paper (E198).
