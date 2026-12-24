@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 07:01 UTC
+Updated 2026-12-24 07:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -53,7 +53,7 @@ Updated 2026-12-24 07:01 UTC
 | LINKUSD S5 | 25 | 0.144 | 0.84 | 0.72 | PROMISING |
 | LINKUSD S6 | 28 | -0.174 | -1.3 | 0.643 | PAPER |
 | LINKUSD S7 | 21 | 0.065 | 0.4 | 0.762 | PROMISING |
-| LTCUSD S1 | 39 | 0.047 | 0.33 | 0.667 | PROMISING |
+| LTCUSD S1 | 40 | 0.049 | 0.35 | 0.675 | PROMISING |
 | LTCUSD S2 | 38 | -0.227 | -1.85 | 0.579 | PAPER |
 | LTCUSD S3 | 35 | -0.04 | -0.29 | 0.657 | PAPER |
 | LTCUSD S4 | 40 | 0.073 | 0.56 | 0.7 | PROMISING |
@@ -151,7 +151,7 @@ Updated 2026-12-24 07:01 UTC
 - 24 Dec 02:15 SOLUSD buy S1 @ 59.24 SL 58.616 → open
 - 24 Dec 02:00 LINKUSD buy S2 @ 7.764 SL 7.6881 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 294 closed, avg +0.08R, 73% won.
 - 24 Dec 01:45 NAS100 buy S1 @ 27864.66 SL 27764.41 → open
-- 24 Dec 01:45 LTCUSD buy S1 @ 42.32 SL 41.859 → open
+- 24 Dec 01:45 LTCUSD buy S1 @ 42.32 SL 41.859 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 528 closed, avg +0.02R, 66% won.
 - 24 Dec 01:45 XAUUSD sell S4 @ 3626.2 SL 3639.43 → closed SL -1.01R. Stopped out after 64 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 248 closed, avg -0.11R, 65% won.
 - 24 Dec 01:45 XAUUSD buy S1 @ 3626.2 SL 3612.97 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 521 closed, avg +0.01R, 66% won.
 - 24 Dec 01:30 XAGUSD sell S4 @ 41.81 SL 42.126 → closed SL -1.10R. Stopped out after 13 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 247 closed, avg -0.10R, 65% won.
