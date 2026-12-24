@@ -55,4 +55,10 @@ jobs:
           git config user.email "omega-paper-bot@users.noreply.github.com"
           git add -A
           git diff --cached --quiet || git commit -q -m "paper cycle $(date -u '+%Y-%m-%d %H:%M')"
-          for i in 1 2 3; do git push -q origin HEAD:bot-state && break; git pull -q --rebase origin bot-state; done
+          saved=
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:bot-state && { saved=1; break; }
+            git pull -q --rebase origin bot-state || { git rebase --abort || true; break; }
+            sleep $((RANDOM % 5 + 1))
+          done
+          [ -n "$saved" ] || { echo "::error::This run's records were NOT saved to bot-state"; exit 1; }   # show red, not green

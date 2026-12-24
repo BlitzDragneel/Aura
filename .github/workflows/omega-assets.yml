@@ -8,6 +8,7 @@ on:
       retrain: { description: "retrain the metal scouts now", type: boolean, default: false }
 permissions:
   contents: write
+  actions: write      # only so this on-time job can start the paper bot below
 concurrency:
   group: omega-assets
   cancel-in-progress: false
@@ -19,6 +20,9 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 30
     steps:
+      - name: Start the paper bot now (GitHub's own schedule skips most of its runs; this job is started on time)
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: gh workflow run omega-paper-bot.yml --repo "$GITHUB_REPOSITORY" --ref main || true
       - uses: actions/checkout@v4
         with: { ref: "${{ env.CODE_REF }}", path: code }
       - uses: actions/checkout@v4
@@ -42,37 +46,43 @@ jobs:
         run: python -W ignore -m edges.assetbots run ../state | tail -n 10
       - name: Alerts (morning read, WATCH, tested-rule calls)
         working-directory: code
-        run: python -m edges.alerts.notify ../state || true
+        run: python -m edges.alerts.notify ../state || echo "$(date -u '+%Y-%m-%d %H:%M') alerts.notify failed" | tee -a ../state/alerts/failures.log
       - name: Watch-list rule (OI-confirmed move on gold and silver, paper log)
         working-directory: code
-        run: python -W ignore -m edges.watch.oi_move ../state || true
+        run: python -W ignore -m edges.watch.oi_move ../state || echo "$(date -u '+%Y-%m-%d %H:%M') watch.oi_move failed" | tee -a ../state/alerts/failures.log
       - name: Signal Lab (event alerts and paper signals, scored)
         working-directory: code
-        run: python -W ignore -m edges.siglab.lab ../state || true
+        run: python -W ignore -m edges.siglab.lab ../state || echo "$(date -u '+%Y-%m-%d %H:%M') siglab.lab failed" | tee -a ../state/alerts/failures.log
       - name: Recorder (saves what nobody archives - depth, liquidations, spreads, OI, funding)
         working-directory: code
-        run: python -W ignore -m edges.observer.recorder ../state || true
+        run: python -W ignore -m edges.observer.recorder ../state || echo "$(date -u '+%Y-%m-%d %H:%M') observer.recorder failed" | tee -a ../state/alerts/failures.log
       - name: Candle memory (predicts each 15m candle, scores itself, explains every wrong call, retrains every run; info only)
         working-directory: code
-        run: python -W ignore -m edges.memory.live ../state || true
+        run: python -W ignore -m edges.memory.live ../state || echo "$(date -u '+%Y-%m-%d %H:%M') memory.live failed" | tee -a ../state/alerts/failures.log
       - name: Candle memory self-review (daily; re-tunes itself only when the change holds on fresh data)
         working-directory: code
-        run: python -W ignore -m edges.memory.review ../state || true
+        run: python -W ignore -m edges.memory.review ../state || echo "$(date -u '+%Y-%m-%d %H:%M') memory.review failed" | tee -a ../state/alerts/failures.log
       - name: Big picture (daily; week/month trend, phase, money flow in/out of crypto, dollar, yields)
         working-directory: code
-        run: python -W ignore -m edges.observer.bigpicture ../state || true
+        run: python -W ignore -m edges.observer.bigpicture ../state || echo "$(date -u '+%Y-%m-%d %H:%M') observer.bigpicture failed" | tee -a ../state/alerts/failures.log
       - name: Weekly review (Mondays)
         working-directory: code
-        run: python -W ignore -m edges.observer.weekly ../state || true
+        run: python -W ignore -m edges.observer.weekly ../state || echo "$(date -u '+%Y-%m-%d %H:%M') observer.weekly failed" | tee -a ../state/alerts/failures.log
       - name: Observer (daily market journal for the research session)
         working-directory: code
-        run: python -W ignore -m edges.observer.journal ../state || true
+        run: python -W ignore -m edges.observer.journal ../state || echo "$(date -u '+%Y-%m-%d %H:%M') observer.journal failed" | tee -a ../state/alerts/failures.log
       - name: Save
         working-directory: state
         run: |
           git config user.name "omega-assets"; git config user.email "omega-assets@users.noreply.github.com"
           git add -A assets alerts watch siglab journal recorder memory bigpicture; git diff --cached --quiet || git commit -q -m "asset desks $(date -u '+%Y-%m-%d %H:%M')"
-          for i in 1 2 3; do git push -q origin HEAD:bot-state && break; git pull -q --rebase origin bot-state; done
+          saved=
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:bot-state && { saved=1; break; }
+            git pull -q --rebase origin bot-state || { git rebase --abort || true; break; }
+            sleep $((RANDOM % 5 + 1))
+          done
+          [ -n "$saved" ] || { echo "::error::This run's records were NOT saved to bot-state"; exit 1; }   # show red, not green
       - name: Deliver alerts (the Live API holds the Telegram / WhatsApp details)
         working-directory: state
         run: curl -s -m 150 --retry 2 "https://omega-live-api.onrender.com/alerts/pump?sha=$(git rev-parse HEAD)" || true
