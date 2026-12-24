@@ -1715,6 +1715,12 @@
      "DOT": 0.18,
      "BTC": 0.07,
      "ETH": 0.04
+    },
+    "1h": {
+     "HBAR": -0.8,
+     "DOT": -1.36,
+     "BTC": -0.58,
+     "ETH": -0.66
     }
    }
   }
@@ -1773,6 +1779,10 @@
     "15m": {
      "ETH": 0.04,
      "BTC": 0.07
+    },
+    "1h": {
+     "ETH": -0.66,
+     "BTC": -0.58
     }
    }
   }
@@ -1843,6 +1853,105 @@
      "ETH": 0.01
     }
    }
+  }
+ },
+ {
+  "id": "20261224T1953Z-AAVE",
+  "utc": "2026-12-24T19:53:00+00:00",
+  "market": "AAVE",
+  "markets": [
+   "AAVE"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-24T20:01:36.591128+00:00",
+   "minutes_after_alarm": 8.6,
+   "saw": {
+    "AAVE": {
+     "m5": 0.03,
+     "m15": -0.81,
+     "h1": -1.46,
+     "h4": -3.25,
+     "h24": 1.16,
+     "volume_times_usual": 3.3
+    },
+    "BTC": {
+     "m5": 0.04,
+     "m15": -0.02,
+     "h1": -0.67,
+     "h4": -2.06,
+     "h24": 2.67,
+     "volume_times_usual": 1.2
+    },
+    "ETH": {
+     "m5": 0.04,
+     "m15": -0.1,
+     "h1": -0.8,
+     "h4": -2.83,
+     "h24": 1.18,
+     "volume_times_usual": 0.9
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.276,
+     "DOT": 0.213,
+     "XRP": 0.202,
+     "HBAR": 0.19,
+     "ADA": 0.185
+    },
+    "firing": []
+   },
+   "did": "panic_h1 fired on DGAI, CT",
+   "trades": [
+    {
+     "key": "panic_h1|DGAIUSDT|2026-12-24T19:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "DGAIUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.64144427,
+     "signal_bar": "2026-12-24T19:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-24T20:01:36.591128+00:00",
+     "price_then": 0.6543,
+     "exit_due": "2026-12-25T23:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-24T23:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic_h1|CTUSDT|2026-12-24T19:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "CTUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.14428874,
+     "signal_bar": "2026-12-24T19:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-24T20:01:36.591128+00:00",
+     "price_then": 0.14684,
+     "exit_due": "2026-12-25T23:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-24T23:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "AAVE": 92.67,
+    "BTC": 48331.6,
+    "ETH": 1532.89
+   },
+   "after": {}
   }
  }
 ]
