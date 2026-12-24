@@ -1,0 +1,38 @@
+# Hourly research (the owner's request, 24 Dec 2026: "have this chat upgrading every hour, testing new and improved ideas until you find something, even when I sleep")
+One small, finished step per hour. The aim: more trades that hold up, on XAUUSD, XAGUSD, BTCUSD, NAS100, US30.
+
+## Each hour, in this order
+1. `cd /home/user/Aura` (if it is gone: clone the repository, check out claude/trading-edge-research-bots-gpkvi1). Fetch and merge. Fetch bot-state.
+2. Health, quickly: is the newest "asset desks" commit on bot-state under 45 minutes old; does siglab/DIP.md look right after the last US close; any run failing?
+   Something broken comes before research: fix it with a test.
+3. New comments from Astra in issue #3: answer, or fix what they found. Take nothing they have claimed.
+4. Otherwise ONE idea: the first open line in the queue below. Read edges/RESULTS.md for it first; never repeat a test.
+5. Record the result in RESULTS.md, tick the queue, add at most two ideas the result suggests, run the tests, commit, fetch, merge, push.
+
+## The bar, because an hourly search WILL find luck
+Thousands of rule variants have been tried, and 24 runs a day adds many more. About 1 in 20 useless ideas looks good at t 2. So:
+- Plan written and registered (edges.lib.bt.register_plan) before outcomes are seen. Every variant logged. At most 5 variants an idea.
+- PASS = positive after costs in every period, t >= 3 on all data since 2005 (or all data, if shorter), t >= 2 in the last period, luck check < 5% for the whole
+  family tried, AND a second, untouched set of markets or years with t >= 2.
+- A near miss is a FAIL. Do not loosen a bar or re-test on data already seen.
+- A pass goes to a paper record and to Astra for replication. It goes to the signals channel only after both the replication and 10 paper trades or the owner's own word.
+- Never change a live rule because of a few trades.
+
+## Never
+Place orders. Touch keys or print secrets. Change the CREED engine. Touch Fair Line or other sessions' scheduled tasks. Message the owner's private chat. Merge to main,
+force-push, open a pull request. Get around a rate limit or block. Invent a number.
+
+## What to tell the owner
+A quiet hour: one line. Something real (a pass, a break, a correction, a decision only they can make): a few plain lines, first sentence first.
+
+## Queue
+- [ ] E197 (registered): Monday dip and turn of the month on ten new indices. Data: `python -m edges.data.yahoo_daily <dir> ^FCHI ^STOXX50E ^IBEX ^SSMI ^AEX ^KS11 ^TWII ^BSESN ^BVSP ^MXX`
+- [ ] D3 at a small account: worst losing streaks, risk per trade and lot size from 100 to 1,000 USD, margin and nightly financing at the owner's kind of broker
+- [ ] D3 entry time: 15, 30, 45 minutes after the close and at the 18:00 New York reopen, on NQ 1h data (how much a late entry costs)
+- [ ] Bitcoin, days to weeks: published trend rules (20/50/100-day breakouts, 28-day momentum) with real funding costs; fresh check on older coins' data
+- [ ] Gold, days to weeks: buy dips only in up-trends when the dollar index is under its 200-day average (E194 link); fresh check on platinum and palladium
+- [ ] Silver after gold: does silver catch up over 1-5 days when gold breaks out and silver has not
+- [ ] NAS100 around scheduled events: the day before and after Fed decisions, CPI and jobs reports
+- [ ] NAS100 options-expiry week and the week after
+- [ ] Bitcoin and NAS100: when NAS100 closes strong or weak, what Bitcoin does over the next 1-3 days
+- [ ] Failed breakdowns on the daily chart (new 20-day low, then a close back above it) on all five

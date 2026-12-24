@@ -1,5 +1,6 @@
 # Edge Hunter backlog (top = next). Tick with the verdict when done; add new ideas below.
 Working branch: claude/trading-edge-research-bots-gpkvi1
+The hourly job in the owner's main chat has its own queue in edges/HOURLY.md; do not take ideas from there.
 Owner's priority (15 Nov): DIRECTION signals on gold, silver, BTC (+ NAS100, US30, the lab's coins) that beat
 Profit4Life; alerts when moves happen. Done since 13 Nov: E140–E153 (all FAIL except timing: WATCH and news size).
 Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edges/siglab) and its forward record

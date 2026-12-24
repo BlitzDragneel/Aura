@@ -928,3 +928,21 @@ days later only 35% of the time (US30 31%). Bitcoin: +21 bp a day in UP, 0 in DO
 Moved with switches: VIX +39% / +33% in the 20 days into NAS100 / US30 DOWN switches; dollar +1.6% into gold DOWN, -0.6% into gold UP.
 Links that changed: stocks vs 10-year yield +0.5 (2010-12) to about -0.1 (2022-24); gold vs yields 0 before 2013, about -0.4 since 2016 (weaker in 2025+);
 gold vs dollar steady at -0.3 to -0.5; Bitcoin vs NAS100 up from 0.36 to 0.46. Moving together is not proof of cause.
+
+## E196 Seven more published daily rules on NAS100 (24 Dec 2026): all FAIL the plan's bar; nothing goes live
+Net bp per trade (weekly t) on NAS100, then the eight other indices 2005+:
+
+| rule | 2005-15 | 2016-26 | other indices | fails on |
+|---|---|---|---|---|
+| R1 Double 7 | +34 (1.4) | +55 (2.0) | +3 (0.3) | validation, excess, others |
+| R2 VIX stretch | +17 (0.7) | +16 (0.6) | +5 (0.5) | everything recent |
+| R3 fear spike | +24 (0.7) | +40 (1.1) | +11 (0.5) | everything recent |
+| R4 D3 under the 200-day average | +127 (3.7) | +82 (2.3) | +18 (0.9) | others (n 78 on NAS100, seen before) |
+| R5 turn of the month | +52 (1.9) | +59 (2.1) | +31 (2.0), 8 of 8 up | validation and excess, narrowly |
+| R6 shock day | +40 (1.8) | +68 (2.8) | +3 (0.2) | validation, others |
+| R7 Monday dip | +77 (3.5) | +70 (4.3) | +24 (1.7), 7 of 8 up | others, narrowly |
+
+Luck: any of the seven met the NAS100 bar in 2 of 300 shifted draws. The pattern: buying dips works on NAS100 and the S&P far better than elsewhere, so "NAS100
+is special" and "chosen because it did well" cannot be told apart from this data. R5 and R7 get one more test on untouched indices (E197).
+**Note on D3 as sent (E195):** the pass was for NAS100 + US30 pooled, without a stop. The live version is NAS100 only, chosen afterwards, with a 3-ATR stop: t 2.0 in
+2005-15, 1.8 in 2016-26, 2.7 for 2005-26. That is good evidence, not proof.
