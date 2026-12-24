@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 00:16 UTC
+Updated 2026-12-24 00:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-24 00:16 UTC
 
 ## Latest signals
 
+- 24 Dec 00:30 LTCUSD buy S4 @ 42.1 SL 41.644 → open
+- 24 Dec 00:15 NAS100 buy S4 @ 27868.16 SL 27770.39 → open
 - 24 Dec 00:00 ETHUSD buy S4 @ 1525.63 SL 1510.65 → open
 - 24 Dec 00:00 BTCUSD buy S1 @ 47044.4 SL 46651.77 → open
 - 23 Dec 16:00 US30 sell S7 @ 49793.12 SL 49892.71 → closed SL -1.02R. Stopped out after 45 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 97 closed, avg -0.15R, 61% won.
@@ -170,5 +172,3 @@ Updated 2026-12-24 00:16 UTC
 - 23 Dec 04:00 US30 sell S4 @ 49767.63 SL 49873.06 → closed SL -1.02R. Stopped out after 194 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 244 closed, avg -0.10R, 65% won.
 - 23 Dec 04:00 US30 buy S1 @ 49767.63 SL 49662.2 → closed TP3 +1.02R. TP3 after 284 min (best 1.4R, worst -0.3R). Lesson so far: trend pullback with the trend: 511 closed, avg +0.02R, 66% won.
 - 23 Dec 03:30 XAGUSD sell S2 @ 41.38 SL 41.679 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 290 closed, avg +0.08R, 73% won.
-- 23 Dec 03:15 AVAXUSD sell S4 @ 5.704 SL 5.7842 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 278 closed, avg -0.04R, 63% won.
-- 23 Dec 03:00 LTCUSD sell S4 @ 41.86 SL 42.545 → closed TP2+BE +0.30R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 242 closed, avg -0.11R, 65% won.

@@ -4634,3 +4634,9 @@ Earning trust: ADAUSD S3 (PROMISING, 33 closed, +0.12R), ADAUSD S5 (PROMISING, 1
 ⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~47044.4
 Market now: trend up, volatility normal, late session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
+
+## 2026-12-24 00:31:04 UTC
+⚡ Nasdaq 100: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~27868.16
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
