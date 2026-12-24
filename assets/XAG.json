@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-24T20:09:49.118680+00:00",
+ "asof": "2026-12-24T20:15:53.660414+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.7,
-  "bar": "2026-12-24T19:45:00+00:00",
+  "price": 42.67,
+  "bar": "2026-12-24T20:00:00+00:00",
   "trend": {
    "15m": {
-    "state": "up",
-    "close": 42.7,
-    "ma20": 42.675,
-    "ma50": 42.6342,
-    "slope_atr": 0.33,
-    "bar": "2026-12-24T19:45:00+00:00"
+    "state": "flat",
+    "close": 42.67,
+    "ma20": 42.665000000000006,
+    "ma50": 42.637,
+    "slope_atr": 0.24,
+    "bar": "2026-12-24T20:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -97,13 +97,13 @@
    "bid": 42.5472,
    "ask": 42.5998,
    "spread": 0.0526,
-   "age_s": 6189,
+   "age_s": 6554,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
   },
   "funding": {
-   "rate": 1.9653963185e-05,
+   "rate": 3.5354296412e-06,
    "next_time": 1798156800000,
    "source": "okx-swap"
   },
@@ -255,7 +255,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.7; volatility regime normal (hourly ATR 0.537% of price, 30.7th percentile).",
+    "Price 42.67; volatility regime normal (hourly ATR 0.537% of price, 30.7th percentile).",
     "Spot XAGUSD 42.57 (stale: market closed)."
    ]
   },
@@ -266,6 +266,6 @@
    ]
   }
  ],
- "runs": 3841,
+ "runs": 3842,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
