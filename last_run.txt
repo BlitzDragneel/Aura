@@ -1,11 +1,99 @@
+{"t": "2026-12-24T17:01:33Z", "event": "expired", "order": "68f7156b762c4a9e", "sym": "DNAUSDT", "strategy": "panic_h1", "price": 0.12610782}
+{"t": "2026-12-24T17:01:33Z", "event": "closed", "mode": "paper", "strategy": "panic_h1", "sym": "UPUSDT", "price": 0.0461, "reason": "time", "pnl_usdt": 1.989783}
+{"t": "2026-12-24T17:01:33Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "ALLOUSDT", "kind": "limit", "qty": 32.289459, "price": 0.1548493, "ref": 0.1599, "stop": 0.07742465, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-24T20:00:00+00:00", "why": "r24 -13.7% <= own q10 -8.7%; sigma 1.60%"}
+{"t": "2026-12-24T17:01:33Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "BSBUSDT", "kind": "limit", "qty": 78.615463, "price": 0.06360072, "ref": 0.06522, "stop": 0.03180036, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-24T20:00:00+00:00", "why": "r24 -9.4% <= own q10 -5.4%; sigma 1.26%"}
+{"t": "2026-12-24T17:01:33Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "DNAUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-24T17:01:33Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "YBUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-24T17:01:35Z", "event": "ignored_busy", "rule": "upscout_watch", "sym": "XLMUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-24T17:01:35Z", "event": "ignored_busy", "rule": "upscout_watch", "sym": "HBARUSDT", "note": "the rule already holds this coin (as in the research)"}
 {
- "bar": "2026-12-24T15:00:00+00:00",
+ "bar": "2026-12-24T16:00:00+00:00",
  "evaluated": {
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
  },
- "placed": [],
- "open": 6,
- "resting": 2
+ "placed": [
+  {
+   "id": "4c689207936f4ce4",
+   "strategy": "panic_h1",
+   "sym": "ALLOUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 32.289459,
+   "price": 0.1548493,
+   "placed_at": "2026-12-24T17:00:00+00:00",
+   "expires_at": "2026-12-24T20:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.07742465,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-24T16:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -13.7% <= own q10 -8.7%; sigma 1.60%",
+   "valid_for_bars": 3,
+   "ref_price": 0.1599,
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-24T17:01:33.483956+00:00",
+    "enters": "if it falls to 0.1548 before Dec 24, 4:00 PM",
+    "why": "fell 13.7% in 24 hours, among its own worst tenth of days (8.7% or more). Such falls often overshoot",
+    "out": "at 0.07742 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "34 won, 58 lost, -3.98% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "807e0c01eaa640ab",
+   "strategy": "panic_h1",
+   "sym": "BSBUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 78.615463,
+   "price": 0.06360072,
+   "placed_at": "2026-12-24T17:00:00+00:00",
+   "expires_at": "2026-12-24T20:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.03180036,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-24T16:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -9.4% <= own q10 -5.4%; sigma 1.26%",
+   "valid_for_bars": 3,
+   "ref_price": 0.06522,
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-24T17:01:33.485903+00:00",
+    "enters": "if it falls to 0.06360 before Dec 24, 4:00 PM",
+    "why": "fell 9.4% in 24 hours, among its own worst tenth of days (5.4% or more). Such falls often overshoot",
+    "out": "at 0.03180 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "34 won, 58 lost, -3.98% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  }
+ ],
+ "open": 5,
+ "resting": 3
 }

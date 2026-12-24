@@ -102877,3 +102877,11 @@
 {"t": "2026-12-24T16:01:43Z", "event": "filled", "mode": "paper", "strategy": "upscout_watch", "sym": "XLMUSDT", "qty": 41.517895, "price": 0.12043, "exit_due": "2026-12-25T16:00:00+00:00", "stop": 0.060215}
 {"t": "2026-12-24T16:01:43Z", "event": "order", "mode": "paper", "rule": "upscout_watch", "sym": "HBARUSDT", "kind": "market", "qty": 103.476822, "price": null, "ref": 0.04832, "stop": 0.02416, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-24T17:00:00+00:00", "why": "p_up_move 0.311 >= top-2% threshold 0.284"}
 {"t": "2026-12-24T16:01:43Z", "event": "filled", "mode": "paper", "strategy": "upscout_watch", "sym": "HBARUSDT", "qty": 103.476822, "price": 0.04832, "exit_due": "2026-12-25T16:00:00+00:00", "stop": 0.02416}
+{"t": "2026-12-24T17:01:33Z", "event": "expired", "order": "68f7156b762c4a9e", "sym": "DNAUSDT", "strategy": "panic_h1", "price": 0.12610782}
+{"t": "2026-12-24T17:01:33Z", "event": "closed", "mode": "paper", "strategy": "panic_h1", "sym": "UPUSDT", "price": 0.0461, "reason": "time", "pnl_usdt": 1.989783}
+{"t": "2026-12-24T17:01:33Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "ALLOUSDT", "kind": "limit", "qty": 32.289459, "price": 0.1548493, "ref": 0.1599, "stop": 0.07742465, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-24T20:00:00+00:00", "why": "r24 -13.7% <= own q10 -8.7%; sigma 1.60%"}
+{"t": "2026-12-24T17:01:33Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "BSBUSDT", "kind": "limit", "qty": 78.615463, "price": 0.06360072, "ref": 0.06522, "stop": 0.03180036, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-24T20:00:00+00:00", "why": "r24 -9.4% <= own q10 -5.4%; sigma 1.26%"}
+{"t": "2026-12-24T17:01:33Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "DNAUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-24T17:01:33Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "YBUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-24T17:01:35Z", "event": "ignored_busy", "rule": "upscout_watch", "sym": "XLMUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-24T17:01:35Z", "event": "ignored_busy", "rule": "upscout_watch", "sym": "HBARUSDT", "note": "the rule already holds this coin (as in the research)"}
