@@ -966,3 +966,22 @@ Bug fixed before these numbers: the unfinished current month was treated as ende
 2.45 / 2.29, no verdict changed). Same financing (6.5%) everywhere, which is too low for Brazil, India and Mexico, so their share is flattering.
 All three were weaker after 2016 outside the US. R5 goes on a paper record only (E198, `edges/siglab/turn.py`, first entry due at the 24 Dec close).
 D3 holding up on 9 of 10 fresh markets is real support for the live signal, although weaker than on NAS100.
+
+## Daily book, two locked plans (24 Dec 2026; md5 5359347f and 223ce303, trading-research/daily_book): month-end bond buying PASSES to paper, seven others FAIL, the book misses by one mark
+Daily bars 2007-26, one version each, chosen to 2019 (coins to 2022), judged after. Net bp a trade (weekly t, all markets of a test in one week counted together):
+
+| Test | choosing | judged | all, t | Verdict |
+|---|---|---|---|---|
+| Weak close, 12 country funds | +14 (1.5) | +24 (2.2), 12 of 12 up | 2.5 | FAIL, near |
+| Weak close, 5 commodity funds | -21 | -10 | -2.0 | FAIL |
+| Weak close both ways, 7 pairs | +12 (4.6) | +7 (2.7) | 5.3 | VOID: wrong daily closes for EUR/USD and GBP/USD; on hourly prices -0.5 and -0.2 |
+| Weak close, 29 coins | +33 (0.6) | -32 (-0.7) | -0.2 | FAIL |
+| Slow trend 21/63/252 days, 32 markets | -1.1%/yr | -2.8%/yr | -0.9 | FAIL |
+| Strong close under the 200-day average, short, 16 share funds | +17 (0.9) | -14 (-0.5) | 0.4 | FAIL |
+| Bonds and gold 5 days after SPY -2% | +7 (0.4) | +2 (0.1) | 0.4 | FAIL |
+| **Month-end: buy IEF TLT IEI TLH 5 trading days before the last, sell the last close** | +31 (4.4) | +24 (2.0) | 4.6 | **PASS, paper** (`edges/bots/month_end_bonds.py`) |
+
+Month-end checks: beats 100% of same-month random windows in both periods; next open +31 / +18; a day late +26 / +17; without its best 5% +19 / +8; at 6.5% a year for nights +18 / +11; 2020-22 weak (t 0.8).
+It is 12 trades a year, and its monthly result does not move with the share rules (-0.06).
+**Book** (weak close US500 and US30, D3 and R5 on NAS100, month-end bonds; one usual day = 0.25% of the account): 2020-26 +7.3% a year, t 3.1, 7 of 7 years, worst fall 6%, a buy or sell on 49% of days.
+After the markets' own moves t 1.9, needed 2: **missed**. Three members were chosen with 2020-26 in view, so it is flattered.
