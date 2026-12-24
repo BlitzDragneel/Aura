@@ -985,3 +985,15 @@ Month-end checks: beats 100% of same-month random windows in both periods; next 
 It is 12 trades a year, and its monthly result does not move with the share rules (-0.06).
 **Book** (weak close US500 and US30, D3 and R5 on NAS100, month-end bonds; one usual day = 0.25% of the account): 2020-26 +7.3% a year, t 3.1, 7 of 7 years, worst fall 6%, a buy or sell on 49% of days.
 After the markets' own moves t 1.9, needed 2: **missed**. Three members were chosen with 2020-26 in view, so it is flattered.
+
+## E199 What a late entry costs on the live dip signal (24 Dec 2026, description; NAS100 D3 with the 3-ATR stop, net bp, weekly t)
+| | 2005-15 (103) | 2016-26 (95) |
+|---|---|---|
+| enter at the signal close | +42 (2.0) | +37 (1.8) |
+| enter at the next US open | +33 (1.7) | +9 (0.5) |
+| enter at the next close | +31 (1.8) | -11 (-0.6) |
+| signal close, leave one open later | +40 (1.8) | +43 (2.0) |
+
+Overnight after the signal the index rose +9 bp, then +28 bp: since 2016 most of the gain comes before the next US open. NQ futures on 21 trades since Aug 2024 (few):
+16:00 +78, 17:00 +67, 19:00 +70, 10:00 next day +61 bp gross. So the same evening looks fine, the next morning fails the plan's 75% test, and the message now says to
+skip a missed entry. The rule itself is unchanged. It also means the live signal depends on the message arriving the same evening.

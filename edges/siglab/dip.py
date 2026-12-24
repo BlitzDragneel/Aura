@@ -40,12 +40,12 @@ def step(m, s, x, day, now, live):
             s["closed"].append(dict(p, exit=round(px, 1), exit_day=day, net_pct=round(net * 100, 2), why=why)); s["open"] = None
             C = [t["net_pct"] for t in s["closed"] if t["sent"]]
             if p["sent"]:
-                out.append(f"{'✅' if net > 0 else '❌'} {m} dip trade closed: SELL NOW, {why}.\n{(px - p['entry']):+,.0f} points ({net * 100:+.2f}% after costs), held {n} days.\nLive record: {sum(v > 0 for v in C)}/{len(C)} won, {sum(C):+.1f}% in total.")
+                out.append(f"{'✅' if net > 0 else '❌'} {m} dip trade closed: SELL NOW, {why}. If you miss it, the next US open has been just as good.\n{(px - p['entry']):+,.0f} points ({net * 100:+.2f}% after costs), held {n} days.\nLive record: {sum(v > 0 for v in C)}/{len(C)} won, {sum(C):+.1f}% in total.")
     elif len(x) >= 210 and c > x.s200.iloc[-1] and bool(x.d3.iloc[-1]):
         pts = round(3 * a); total = sum(t["net_pct"] for t in s["closed"] if t["sent"]) / 100; go = live and total > PAUSE
         s["open"] = dict(day=day, entry=round(c, 1), stop_pts=pts, sent=go, at=str(now)[:16])
         if go:
-            out.append(f"🟢 {m} BUY (swing trade, about 5 days)\nIndex at {c:,.0f}. Enter now, before 5pm New York.\nSL {pts:,} points below your entry (about {c - pts:,.0f})\nTP: none. I will message you when to close.\n"
+            out.append(f"🟢 {m} BUY (swing trade, about 5 days)\nIndex at {c:,.0f}. Enter now, before 5pm New York. If you miss it, skip this one: by the next morning's open most of the profit has been gone.\nSL {pts:,} points below your entry (about {c - pts:,.0f})\nTP: none. I will message you when to close.\n"
                        f"Why: 3 lower closes in a row inside a long-term uptrend.\nTested 2005-2026: 198 trades, 72% won, average +0.4%. NEW live, so keep it small.\n"
                        f"Size: 0.01 lot risks about ${pts * .01:,.0f} at the stop if 1 lot = $1 a point at your broker (check this first). Risk 1% of your account, 2% at most.\n"
                        f"The market can gap past the stop overnight: the worst case since 2005 lost 2.8 times the planned risk.")
