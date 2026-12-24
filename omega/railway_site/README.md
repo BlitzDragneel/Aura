@@ -10,6 +10,14 @@ No secrets here: the owner's password and tokens are variables in Railway.
 | `alarm_site.ts`, `alarm_page.ts` | asks for prices every minute, logs, wakes the paper bot, chooses at most three phone alerts a day, page `/alarm` |
 | `range_core.ts`, `range_models.ts`, `range/` | the next hour's likely range (how far, never which way) and how it was learned |
 | `next_core.ts`, `next_site.ts`, `next_page.ts`, `calendar.ts` | what is due next in each market, page `/next` |
+| `crash_core.ts`, `crash_site.ts` | when many coins fall sharply at once, saves each coin's real buying and selling prices (`/download/crash.csv`) |
+
+Change notes, 6.5.126 (24 December 2026)
+- Every page fills itself with no key and no token. The Live API has open, read-only prices at `/open/board`, `/open/quote`, `/open/candles`: Hyperliquid contracts (EUR, GBP, JPY, gold, silver, platinum, palladium and three crosses) and Frankfurter's once-a-day central bank rates, with their date, for every other pair.
+- Never shown openly, because their terms don't allow it: Binance, Bybit, OKX, Swissquote, Yahoo, Twelve Data. The app reads Binance from the owner's own browser.
+- `/open/*`, `/bots/feed`, `/assets*`, `/watch/now.json`, `/watch/next.json` and `/alarms.json` need no password. Saved exchange data still does.
+- The Signal Auditor still needs the owner's token: it writes to the owner's own server.
+- CREED's logic is unchanged. Only words around it changed (`kits/original/tools/creedwords.js` proves it).
 
 Change notes, 24 December 2026
 - Phone alerts are messages waiting at `/watch/phone.json`; the Live API's `/alerts/alarm` sends them to the owner's own private chat only.
