@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 09:45 UTC
+Updated 2026-12-24 10:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -50,7 +50,7 @@ Updated 2026-12-24 09:45 UTC
 | LINKUSD S2 | 39 | 0.156 | 1.32 | 0.795 | PROMISING |
 | LINKUSD S3 | 33 | -0.235 | -1.56 | 0.515 | PAPER |
 | LINKUSD S4 | 39 | -0.035 | -0.28 | 0.667 | PAPER |
-| LINKUSD S5 | 25 | 0.144 | 0.84 | 0.72 | PROMISING |
+| LINKUSD S5 | 26 | 0.177 | 1.06 | 0.731 | PROMISING |
 | LINKUSD S6 | 29 | -0.205 | -1.55 | 0.621 | PAPER |
 | LINKUSD S7 | 21 | 0.065 | 0.4 | 0.762 | PROMISING |
 | LTCUSD S1 | 40 | 0.049 | 0.35 | 0.675 | PROMISING |
@@ -117,7 +117,7 @@ Updated 2026-12-24 09:45 UTC
 - 24 Dec 08:00 AVAXUSD sell S3 @ 5.921 SL 5.9689 → open
 - 24 Dec 08:00 AVAXUSD buy S2 @ 5.921 SL 5.8731 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 302 closed, avg +0.09R, 74% won.
 - 24 Dec 07:30 SUIUSD buy S5 @ 0.5733 SL 0.568179 → closed TP3 +0.97R. TP3 after 62 min (best 1.8R, worst -0.0R). Lesson so far: session drive with the trend: 178 closed, avg +0.04R, 67% won.
-- 24 Dec 07:30 LINKUSD buy S5 @ 7.801 SL 7.7419 → open
+- 24 Dec 07:30 LINKUSD buy S5 @ 7.801 SL 7.7419 → closed TP3 +1.00R. TP3 after 143 min (best 1.8R, worst -0.1R). Lesson so far: session drive with the trend: 183 closed, avg +0.06R, 68% won.
 - 24 Dec 07:30 AVAXUSD buy S5 @ 5.88 SL 5.8324 → closed TP3 +0.90R. TP3 after 51 min (best 1.6R, worst -0.1R). Lesson so far: session drive with the trend: 177 closed, avg +0.03R, 67% won.
 - 24 Dec 07:30 ADAUSD buy S5 @ 0.1288 SL 0.1277 → closed TP3 +0.85R. TP3 after 62 min (best 1.8R, worst -0.2R). Lesson so far: session drive with the trend: 178 closed, avg +0.04R, 67% won.
 - 24 Dec 07:30 DOGEUSD buy S5 @ 0.0501 SL 0.049701 → open

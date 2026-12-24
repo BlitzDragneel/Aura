@@ -1,28 +1,28 @@
 # Day map
 
-Updated 2026-12-24 09:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-24 10:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,627.40** · now 3,658.00 (above by 30.60) · a normal day moves 92.41 high to low, today 55.20 so far
+**Open 3,627.40** · now 3,659.30 (above by 31.90) · a normal day moves 92.41 high to low, today 55.20 so far
 
-- **Day type:** leaning UP, trend possible (trend-day odds 32%, normal is 24%)
+- **Day type:** leaning UP, trend possible (trend-day odds 33%, normal is 24%)
 - **Closes above the open:** 74% of similar days did
 - **What changes it:** a 1-hour close back below 3,627.40. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 3,737.25 or a low near 3,542.95
 
 ## Silver
 
-**Open 42.12** · now 42.63 (above by 0.51) · a normal day moves 2.10 high to low, today 1.08 so far
+**Open 42.12** · now 42.69 (above by 0.57) · a normal day moves 2.10 high to low, today 1.08 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 29%, normal is 24%)
-- **Closes above the open:** 64% of similar days did
+- **Day type:** leaning UP, trend possible (trend-day odds 30%, normal is 24%)
+- **Closes above the open:** 74% of similar days did
 - **What changes it:** a 1-hour close back below 42.12. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 44.59 or a low near 39.99
 
 ## Bitcoin
 
-**Open 47,044** · now 48,205 (above by 1,160) · a normal day moves 2,444 high to low, today 1,454 so far
+**Open 47,044** · now 48,227 (above by 1,182) · a normal day moves 2,444 high to low, today 1,454 so far
 
 - **Day type:** leaning UP, trend possible (trend-day odds 40%, normal is 24%)
 - **Closes above the open:** 79% of similar days did
