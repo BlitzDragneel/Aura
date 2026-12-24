@@ -1129,3 +1129,20 @@ Third lower daily close in a row above the 200-day average, out above the 5-day 
 Luck 0.6%. Three of the bars missed: recent years, drift, other coins. About half the gain is simply being in Bitcoin during an uptrend. No stop; worst trade -13.7%, -58% on another coin.
 Not to be tuned or re-tested on past data. E211 keeps a paper record (siglab/BTCDIP.md), never sent; the rule is OFF now (47,013 against a 200-day average of 68,581).
 First live check of E195 and E198 after the 24 Dec half day: both ran 16 minutes after the close and logged correctly.
+
+## 150 to 500 pips a day: nine published gold rules, word for word (24 Dec 2026; plan locked first, 9 versions): FAIL
+Minute gold 2006 to Nov 2026 (2011 left out). Cost 0.025% there and back. "Today's pips": 1% = 364 pips at gold 3,635. Days without a trade count as zero. Unseen = years before the author's own data.
+| Rule | Trades unseen | Per day unseen | t by week | Years up | Per day 2025-26 | Worst day 2025-26 |
+|---|---|---|---|---|---|---|
+| First-hour breakout, half-range target | 4,855 | -5.0 | -1.3 | 5/14 | -11.9 | -806 |
+| The same, no target | 2,800 | +7.2 | 1.3 | 5/14 | +3.7 | -806 |
+| New York first hour, Jan 2026 settings | 1,369 | -4.5 | -3.9 | 2/13 | -0.1 | -193 |
+| The same, Apr 2026 settings | 1,236 | -5.5 | -4.7 | 0/13 | -0.7 | -452 |
+| 8:45 New York range with the overnight gap | 924 | -0.4 | -0.3 | 7/17 | +4.7 | -498 |
+| London range, broker clock (New York + 7) | 2,484 | +2.4 | 0.9 | 9/15 | +19.5 | -227 |
+| London range, London clock | 2,476 | -1.3 | -0.5 | 6/15 | +1.8 | -228 |
+| Night range with hourly EMA(100) | 2,731 | +1.3 | 0.7 | 10/17 | +10.2 | -818 |
+| London range with the daily trend, held for days | 1,150 | -8.8 | -0.9 | 4/13 | +35.7 | -1,441 |
+Pass needed t 2.5, 60% of years, above zero at double cost and better than the reversed trades. None. Free of all costs the best is +39 a day in 2025-26.
+A coin flip with a 500 pip stop and target has a +150 day 28% of the time and a -150 day 31%: such days say nothing about skill.
+Author's years flatter: the daily-trend rule made +47 a day in its shown years 2023-25 and -9 in 2006-20.
