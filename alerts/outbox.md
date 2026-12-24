@@ -4724,3 +4724,11 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 Market now: trend up, volatility normal, New York session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-24 15:15:58 UTC
+👀 Bitcoin day: WATCH at 49,863.40. Big move likely, direction unknown. scout: 43% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-24 15:16:03 UTC
+⚡ Bitcoin: BIG MOVE under way right now (moved +1303.20 in the last hour, twice its normal hourly range), price ~49863.4
+Market now: trend up, volatility high, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).

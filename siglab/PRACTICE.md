@@ -1,8 +1,8 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-24 15:01 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-24 15:16 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 938.87 USD** · today -8.87 USD from 6 closed trades · 2 open
+**Balance 938.87 USD** · today -8.87 USD from 6 closed trades · 3 open
 All trades: 28, 46% won, average -0.17R, t -1.23
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
@@ -10,7 +10,8 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 ## Open now
 
 - XAUUSD SELL 0.01 lot, daily bias, placed 24 Dec 07:01, entry 3660.3, SL 3670.59, targets [3649.39, 3643.34, 3636.56]
-- NAS100 BUY 0.09 lot, breakout, placed 24 Dec 15:01, entry filling, SL 27926.33, targets [28072.66, 28111.5, 28194.15]
+- NAS100 BUY 0.09 lot, breakout, placed 24 Dec 15:01, entry 28047.9546875, SL 27926.33, targets [28072.66, 28111.5, 28194.15]
+- BTCUSD BUY 0.02 lot, big move, placed 24 Dec 15:16, entry filling, SL 49460.73, targets [50150.5, 50323.25, 50669.95]
 
 ## What it has learned
 
