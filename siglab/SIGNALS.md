@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 15:30 UTC
+Updated 2026-12-24 15:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-24 15:30 UTC
 
 ## Latest signals
 
+- 24 Dec 15:30 US30 buy S7 @ 50455.86 SL 50354.95 → open
 - 24 Dec 15:15 NAS100 buy S7 @ 28087.29 SL 27992.69 → open
 - 24 Dec 15:15 SUIUSD buy S7 @ 0.5942 SL 0.589614 → closed SL -1.08R. Stopped out after 1 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 172 closed, avg +0.21R, 77% won.
 - 24 Dec 15:15 LTCUSD buy S7 @ 42.58 SL 42.219 → closed SL -1.07R. Stopped out after 1 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: big move with the trend: 172 closed, avg +0.21R, 77% won.
@@ -171,4 +172,3 @@ Updated 2026-12-24 15:30 UTC
 - 24 Dec 05:30 DOGEUSD buy S2 @ 0.05017 SL 0.049768 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 303 closed, avg +0.09R, 74% won.
 - 24 Dec 05:30 BNBUSD buy S2 @ 455.56 SL 453.02 → closed TP3 +1.18R. TP3 after 155 min (best 2.1R, worst -0.2R). Lesson so far: breakout with the trend: 300 closed, avg +0.08R, 73% won.
 - 24 Dec 05:30 SOLUSD buy S2 @ 59.44 SL 58.913 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 298 closed, avg +0.08R, 73% won.
-- 24 Dec 05:30 ETHUSD buy S2 @ 1540.2 SL 1527.32 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 298 closed, avg +0.08R, 73% won.
