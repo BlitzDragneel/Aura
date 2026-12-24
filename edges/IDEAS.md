@@ -27,6 +27,8 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [x] Done 24 Dec, don't repeat (RESULTS.md, last section): planned entries on bold rules, comeback coins, shorting broken runs, first dip, trend riding with a market switch or hedged with BTC and ETH.
 - [x] Done 24 Dec, don't repeat (RESULTS.md, "150 to 500 pips a day"): nine published gold day-trading rules word for word (first-hour, initial balance, 8:45 New York, London range on two clocks, night range,
       London range with the daily trend). All FAIL; costs are not the reason. One lead only, no tuning: the London range on the broker clock, to be read on days after 24 Dec 2026.
+- [x] Done 24 Dec, don't repeat (RESULTS.md, "Chart Rules"): double top with neckline retest, trend change retest, wick to support, pullback in a downtrend, strong close retest, spike base, climax base,
+      bull flag retest, and the "beginner" side of each, on gold (4 time frames) and 8 other markets. All setups FAIL. Riding a 3-ATR candle on 4 hours is closed for past prices; forward days only.
 - [ ] **Crash bounce with the dead coins in it**: the 24 Dec pass is thin and used only coins that still trade. Same frozen rule on a list as it stood at the time (LUNA, FTT and the rest). One run, no tuning.
 - Every rule that buys at a close: score it at the next open as well, before calling it a pass.
 

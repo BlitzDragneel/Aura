@@ -1156,3 +1156,19 @@ Gap moves of at least 1.5 deviations over 5 or 20 days; both legs, equal money. 
 | widens, 5 days | -34 (-3.7) | -15 | -56 | -26 | -42 | -32 (-7.7) |
 | widens, 20 days | -69 (-2.2) | -11 | -197 | -27 | -105 | -80 (-7.0) |
 Large gaps do close a little within a week, on every pair, but by less than it costs to hold both sides at a retail broker. Do not chase the index that just ran ahead.
+
+## Chart Rules: eight chart setups and the "beginner" trades they warn against (24 Dec 2026; readings locked first, 245 versions): FAIL, two warnings hold
+Gold minutes 2006 to Nov 2026 (5m, 15m, 1h, 4h), EURUSD GBPUSD USDJPY AUDUSD 1h, BTC ETH SOL 15m and 1h, US500 15m. Each with its mirror. R = amount risked. Coin = same moment, stop and target, side by coin flip.
+| Setup | Gold 15m n, net R (t) | Gold 1h n, net R (t) | Against a coin, gold 1h t | Against a coin, 11 other series t |
+|---|---|---|---|---|
+| Double top, neckline retest | 799, -0.19 (-5.5) | 175, +0.06 (0.8) | +2.3 | -1.7 |
+| Trend change, retest | 826, -0.36 (-7.0) | 199, -0.25 (-2.5) | -0.5 | -2.8 |
+| Long wick, buy support | 685, -0.32 (-5.7) | 174, -0.21 (-2.0) | -2.0 | -0.5 |
+| Pullback in a downtrend | 3,514, -0.26 (-12.1) | 898, -0.09 (-2.1) | +1.1 | -1.7 |
+| Strong close, retest | 372, -0.18 (-3.6) | 62, +0.09 (0.7) | +1.1 | +0.6 |
+| Spike, base | 19, +0.16 (0.6) | 11, +0.33 (0.9) | +1.4 | -0.5 |
+| Climax, base | 1,775, -0.05 (-2.4) | 349, -0.06 (-1.2) | -0.2 | +0.7 |
+| Bull flag, retest | 600, -0.34 (-6.2) | 196, -0.08 (-0.8) | +0.3 | -2.7 |
+Warnings, against a coin (gold 15m / 1h / others): shorting a flag's dip t -3.2 / -2.6 / -4.7 (holds); shorting a vertical rise +0.4 / -2.4 / -5.3 (mostly holds); buying a weak poke -2.2 / +0.4 / -1.6.
+Wrong way round: buying the second high +1.7 / +3.1 / +6.1, riding a 3-ATR candle +0.1 / +3.6 / +7.4. Moves go on a little more often than they turn; costs eat it.
+Follow-ups locked first: both on 50 fresh coins, 1h -0.06 and -0.16 R, 4h 0.00 and -0.06 R; spike ride 4h on 26 large coins 0.00 R (t -0.1). FAIL. (BTC, ETH, SOL 4h +0.18 R t 2.6, gold 4h +0.13 R t 2.0, seen first.)
