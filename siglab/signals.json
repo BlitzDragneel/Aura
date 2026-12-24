@@ -120402,6 +120402,101 @@
    ],
    "day": "2026-12-24",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "XAUUSD-S2-1798074000000",
+   "symbol": "XAUUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1798074000000,
+   "ref_price": 3617.9,
+   "stop": 3631.13,
+   "targets": [
+    3608.75,
+    3602.34,
+    3595.09
+   ],
+   "R": 13.229,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "AVAXUSD-S4-1798074000000",
+   "symbol": "AVAXUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798074000000,
+   "ref_price": 5.824,
+   "stop": 5.7685,
+   "targets": [
+    5.846,
+    5.866,
+    5.8994
+   ],
+   "R": 0.0555,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "SUIUSD-S4-1798074000000",
+   "symbol": "SUIUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798074000000,
+   "ref_price": 0.5696,
+   "stop": 0.56325,
+   "targets": [
+    0.572197,
+    0.574318,
+    0.578782
+   ],
+   "R": 0.00635,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -121307,7 +121402,7 @@
    "win": 0.663,
    "total_R": -59.57
   },
-  "open": 5
+  "open": 8
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -121859,15 +121954,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S7 against": {
-   "state": "muted",
-   "n": 41,
-   "avg_R": -0.18,
-   "t": -1.59,
-   "win": 0.512,
-   "total_R": -7.39,
-   "signals": 98
-  },
   "S2 against": {
    "state": "muted",
    "n": 115,
@@ -121876,6 +121962,15 @@
    "win": 0.478,
    "total_R": -29.18,
    "signals": 225
+  },
+  "S7 against": {
+   "state": "muted",
+   "n": 41,
+   "avg_R": -0.18,
+   "t": -1.59,
+   "win": 0.512,
+   "total_R": -7.39,
+   "signals": 98
   }
  },
  "adapt_log": [

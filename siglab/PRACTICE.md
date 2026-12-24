@@ -1,6 +1,6 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-24 00:46 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-24 01:01 UTC. Started 2026-12-22 with 1000 USD.
 
 **Balance 947.74 USD** · today +0.00 USD from 0 closed trades · 2 open
 All trades: 22, 46% won, average -0.20R, t -1.34
@@ -10,7 +10,7 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 ## Open now
 
 - BTCUSD BUY 0.02 lot, trend pullback, placed 24 Dec 00:01, entry 47085.0, SL 46651.77, targets [47278.8, 47428.78, 47639.62]
-- NAS100 BUY 0.09 lot, fib pullback, placed 24 Dec 00:31, entry 27868.437890625, SL 27770.39, targets [27914.01, 27951.07, 28032.31]
+- NAS100 BUY 0.09 lot, fib pullback, placed 24 Dec 00:31, entry 27868.459375, SL 27770.39, targets [27914.01, 27951.07, 28032.31]
 
 ## What it has learned
 
@@ -55,6 +55,7 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 
 ## Not taken, newest first
 
+- 24 Dec 01:01 XAUUSD-S2: benched: breakout against the trend keeps losing
 - 23 Dec 07:46 US30-S5: already in a trade on this market
 - 23 Dec 07:31 US30-S3: already in a trade on this market
 - 23 Dec 07:31 BTCUSD-S5: three trades already open
