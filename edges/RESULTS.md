@@ -997,3 +997,20 @@ After the markets' own moves t 1.9, needed 2: **missed**. Three members were cho
 Overnight after the signal the index rose +9 bp, then +28 bp: since 2016 most of the gain comes before the next US open. NQ futures on 21 trades since Aug 2024 (few):
 16:00 +78, 17:00 +67, 19:00 +70, 10:00 next day +61 bp gross. So the same evening looks fine, the next morning fails the plan's 75% test, and the message now says to
 skip a missed entry. The rule itself is unchanged. It also means the live signal depends on the message arriving the same evening.
+
+## E200 Bitcoin trend trades, days to weeks (24 Dec 2026): FAIL, with a real near miss (20-day breakout)
+Bitstamp BTC daily Sep 2014 to 23 Dec 2026, net of 0.07% a side and 11% a year on longs. Return a year (simple, 1x), daily Newey-West t:
+
+| rule | all | to 2018 | 2019-22 | 2023-26 | timing alpha t | 11 other coins t / alpha t | worst drop |
+|---|---|---|---|---|---|---|---|
+| T1 20-day breakout, 10-day exit | +45% (3.4) | 2.5 | 1.5 | **+31% (1.93)** | 2.9 | 2.5 / 2.7 | -58% |
+| T2 55/20 | +44% (3.5) | 2.1 | 2.3 | +24% (1.6) | 2.8 | 2.2 / 2.1 | -55% |
+| T3 100/50 | +46% (3.4) | 2.3 | 2.4 | +11% (0.8) | 2.4 | 1.8 / 1.5 | -54% |
+| T4 28-day momentum | +50% (3.5) | 2.5 | 2.0 | +24% (1.5) | 2.6 | 2.1 / 2.1 | -71% |
+| T5 T1 plus shorts | +40% (2.3) | 1.8 | 1.2 | +21% (1.0) | 2.5 | 2.0 / 2.1 | -67% |
+| holding | +50% (2.6) | | | +27% | | | -85% |
+
+Every rule misses t >= 2 in 2023-26. T1 passes all the rest (luck: any rule in 2.8% of 1,000 shifted draws). At 25% a year financing T1 keeps +25% in 2023-26.
+Differences from E51/E92, which failed: daily closes and longer holds instead of 4h with ATR trails or 1-5 days. The second set leaves out dead coins, which flatters it.
+Even if real it is a holding-type trade: in the market 41% of the time, about 7 entries a year, and a -58% worst drop at 1x, so leverage would have ruined it.
+Paper record from 24 Dec: E201, `edges/siglab/btctrend.py`. Yahoo was limiting this machine; data came from Bitstamp and Binance's archive (plan amended first).
