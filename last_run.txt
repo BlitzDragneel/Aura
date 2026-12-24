@@ -1,77 +1,11 @@
-{"t": "2026-12-24T16:01:40Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "ALLOUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-24T16:01:40Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "CAPUSDT", "note": "the rule already holds this coin (as in the research)"}
-{"t": "2026-12-24T16:01:40Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "DNAUSDT", "note": "the rule already holds this coin (as in the research)"}
-{"t": "2026-12-24T16:01:40Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "YBUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-24T16:01:43Z", "event": "order", "mode": "paper", "rule": "upscout_watch", "sym": "XLMUSDT", "kind": "market", "qty": 41.517895, "price": null, "ref": 0.12043, "stop": 0.060215, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-24T17:00:00+00:00", "why": "p_up_move 0.307 >= top-2% threshold 0.284"}
-{"t": "2026-12-24T16:01:43Z", "event": "filled", "mode": "paper", "strategy": "upscout_watch", "sym": "XLMUSDT", "qty": 41.517895, "price": 0.12043, "exit_due": "2026-12-25T16:00:00+00:00", "stop": 0.060215}
-{"t": "2026-12-24T16:01:43Z", "event": "order", "mode": "paper", "rule": "upscout_watch", "sym": "HBARUSDT", "kind": "market", "qty": 103.476822, "price": null, "ref": 0.04832, "stop": 0.02416, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-24T17:00:00+00:00", "why": "p_up_move 0.311 >= top-2% threshold 0.284"}
-{"t": "2026-12-24T16:01:43Z", "event": "filled", "mode": "paper", "strategy": "upscout_watch", "sym": "HBARUSDT", "qty": 103.476822, "price": 0.04832, "exit_due": "2026-12-25T16:00:00+00:00", "stop": 0.02416}
 {
  "bar": "2026-12-24T15:00:00+00:00",
  "evaluated": {
-  "climax_a": 1,
-  "panic_h1": 1,
-  "panic_h3": 1,
-  "panic5m_watch": 1,
+  "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1,
-  "upscout_watch": 1,
-  "btc_gold_invvol": 1
+  "breadth15m_watch": 1
  },
- "placed": [
-  {
-   "id": "30ff7ef085d24c96",
-   "strategy": "upscout_watch",
-   "sym": "XLMUSDT",
-   "side": "long",
-   "kind": "market",
-   "qty": 41.517895,
-   "price": null,
-   "placed_at": "2026-12-24T16:00:00+00:00",
-   "expires_at": "2026-12-24T17:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 0.060215,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-24T15:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "p_up_move 0.307 >= top-2% threshold 0.284",
-   "valid_for_bars": 1,
-   "ref_price": 0.12043,
-   "tf": "1h",
-   "src_tf": "1h"
-  },
-  {
-   "id": "31c2727e5f0a4340",
-   "strategy": "upscout_watch",
-   "sym": "HBARUSDT",
-   "side": "long",
-   "kind": "market",
-   "qty": 103.476822,
-   "price": null,
-   "placed_at": "2026-12-24T16:00:00+00:00",
-   "expires_at": "2026-12-24T17:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 0.02416,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-24T15:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "p_up_move 0.311 >= top-2% threshold 0.284",
-   "valid_for_bars": 1,
-   "ref_price": 0.04832,
-   "tf": "1h",
-   "src_tf": "1h"
-  }
- ],
+ "placed": [],
  "open": 6,
  "resting": 2
 }
