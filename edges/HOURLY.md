@@ -27,7 +27,7 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 
 ## Queue
 - [ ] E197 (registered): Monday dip and turn of the month on ten new indices. Data: `python -m edges.data.yahoo_daily <dir> ^FCHI ^STOXX50E ^IBEX ^SSMI ^AEX ^KS11 ^TWII ^BSESN ^BVSP ^MXX`
-- [ ] D3 at a small account: worst losing streaks, risk per trade and lot size from 100 to 1,000 USD, margin and nightly financing at the owner's kind of broker
+- [x] D3 at a small account: done 24 Dec, about +1% a year for each 1% risked; see RESULTS.md. It needs several more trades beside it to matter.
 - [ ] D3 entry time: 15, 30, 45 minutes after the close and at the 18:00 New York reopen, on NQ 1h data (how much a late entry costs)
 - [ ] Bitcoin, days to weeks: published trend rules (20/50/100-day breakouts, 28-day momentum) with real funding costs; fresh check on older coins' data
 - [ ] Gold, days to weeks: buy dips only in up-trends when the dollar index is under its 200-day average (E194 link); fresh check on platinum and palladium

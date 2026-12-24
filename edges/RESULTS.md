@@ -946,3 +946,9 @@ Luck: any of the seven met the NAS100 bar in 2 of 300 shifted draws. The pattern
 is special" and "chosen because it did well" cannot be told apart from this data. R5 and R7 get one more test on untouched indices (E197).
 **Note on D3 as sent (E195):** the pass was for NAS100 + US30 pooled, without a stop. The live version is NAS100 only, chosen afterwards, with a 3-ATR stop: t 2.0 in
 2005-15, 1.8 in 2016-26, 2.7 for 2005-26. That is good evidence, not proof.
+
+### D3 at a small account (24 Dec 2026; description of the live version, NAS100, 3-ATR stop, 198 trades 2005-2026)
+Average +0.09R a trade, about 9 a year, median stop 4.0% from entry. 9% of trades ended at or near a full loss; the worst was -2.8R (gap through the stop). Longest losing run 3.
+Resampled years (trades drawn at random, so crash clustering is understated): risk 1% a trade = about +1% a year, losing year 27%, worst historic drop -6%;
+risk 5% = about +5% (5-95%: -10 to +15), drop -27%; risk 10% = about +9%, drop -49%. So the rule is worth having but cannot carry a small account alone.
+The channel message now says to check the broker's contract size (0.01 lot = 0.01 USD a point is an assumption) and that gaps can exceed the stop.

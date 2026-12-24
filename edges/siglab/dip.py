@@ -47,7 +47,8 @@ def step(m, s, x, day, now, live):
         if go:
             out.append(f"🟢 {m} BUY (swing trade, about 5 days)\nIndex at {c:,.0f}. Enter now, before 5pm New York.\nSL {pts:,} points below your entry (about {c - pts:,.0f})\nTP: none. I will message you when to close.\n"
                        f"Why: 3 lower closes in a row inside a long-term uptrend.\nTested 2005-2026: 198 trades, 72% won, average +0.4%. NEW live, so keep it small.\n"
-                       f"Size: 0.01 lot risks about ${pts * .01:,.0f} at the stop. Risk 1% of your account, 2% at most.")
+                       f"Size: 0.01 lot risks about ${pts * .01:,.0f} at the stop if 1 lot = $1 a point at your broker (check this first). Risk 1% of your account, 2% at most.\n"
+                       f"The market can gap past the stop overnight: the worst case since 2005 lost 2.8 times the planned risk.")
     return out
 
 
