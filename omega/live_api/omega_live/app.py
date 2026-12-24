@@ -323,5 +323,7 @@ h1{color:#fff;text-shadow:0 0 8px #22f3ff,0 0 20px #22f3ff}a{color:#22f3ff}code{
         app.include_router(watch_router())
         if start_background:
             keep_warm()
+    from .markets import mount as mount_markets       # /market/...: forex, metals, US index and stock prices
+    app.state.markets = mount_markets(app, auth, http.c, check=start_background)
     app.state.recorder, app.state.http = rec, http
     return app

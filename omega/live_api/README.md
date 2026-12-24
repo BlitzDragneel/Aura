@@ -28,6 +28,14 @@ Optional forex candles: before step 2, `setx TWELVEDATA_API_KEY yourkey` (new ke
 `/assets` · `/assets/{BTC|XAU|XAG}` (the asset bots' desks: market read, day/swing/hold state WAIT/WATCH/SETUP/TRIGGERED/CONFIRMED/INVALIDATED/EXPIRED, calls only from tested rules, forward record, notebook — Station folder if present, else bot-state/assets/) · `/bots/feed` (paper bot positions/orders/actions and the scouts' latest calls and forward scores — from the laptop Station if present, else the cloud bots) · `/signals` · `/scouts?speed=fast|hourly` (UpScout/DownScout reading from the latest closed 15m or 1h candle, any time; information only) · `/stream` (Server-Sent Events: crypto + forex prices every 5 s).
 Candles: `{t (open, ms UTC), o, h, l, c, v, qv, closed}` — `closed:false` marks the bar still forming; rules only use closed bars.
 
+## Forex, metals, US index and US stock prices: `/market/...`
+One shape for every market, with the source, the time of the price and a `state` (live, closed, off_hours, stale, daily) in every answer.
+`/market/list` · `/market/price?symbol=USDJPY,XAUUSD` · `/market/candles?symbol=USDJPY&tf=1m&limit=200` · `/market/health`.
+Add `source=hyperliquid` (or bybit, twelvedata, ecb) to pin one source, so a series never mixes two. If nothing answers the reply is
+an error (503), never an old price. No key is needed for EURUSD, GBPUSD, USDJPY, gold, silver, S&P 500, Nasdaq 100 and seven big
+stocks (contract prices); `TWELVEDATA_API_KEY` adds live AUDUSD, USDCAD, USDCHF, DIA and the real US stock and fund prices.
+Price data only. Personal use only: keep it behind the token. Tests: `python -m pytest tests/test_markets.py`.
+
 ## Phone access
 The service listens on 127.0.0.1 only. To use it from the phone on the same Wi-Fi:
 `set OMEGA_API_HOST=0.0.0.0` and `set OMEGA_API_TOKEN=<long random text>` (the service refuses to start on the network
