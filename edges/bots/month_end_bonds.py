@@ -17,6 +17,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from edges.alerts import plans
 from edges.bots.weak_close import REACH, SETTLE, get, said, score
 from edges.siglab.turn import sessions
 
@@ -88,7 +89,9 @@ def main(state, now=None, get=get):
                 if late > REACH:
                     J["missed"].append(dict(day=buy, late_min=round(late)))
                 else:
-                    J["open"] = [dict(id=f"monthend-{buy}", market=NAME, side="long", day=buy, sell_day=sell, opened=end.isoformat(), entry=c["TLT"], entries=c, reach_entries=r, stop=None, target=None,
+                    plan = plans.make(now.isoformat(), "at the close, 5 trading days before the month's last", "big funds have to buy US government bonds as each month closes", "no stop: sells at the month's last close whatever the price",
+                                      f"at the close of {sell}", "the whole move of one pretend position, no size set", [x["result"] for x in J["closed"]], "price should be higher at the month's last close")
+                    J["open"] = [dict(plan=plan, id=f"monthend-{buy}", market=NAME, side="long", day=buy, sell_day=sell, opened=end.isoformat(), entry=c["TLT"], entries=c, reach_entries=r, stop=None, target=None,
                                       due=pd.Timestamp(f"{sell} 16:00", tz="America/New_York").tz_convert("UTC").isoformat(), seen_min_after=round(late))]
     except Exception as e:                                              # no price: try again at the next run, never guess
         print("month-end bonds, no prices:", type(e).__name__)

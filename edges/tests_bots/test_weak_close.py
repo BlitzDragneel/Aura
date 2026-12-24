@@ -115,4 +115,4 @@ def test_messages_read_the_book(tmp_path):
     assert len(shut) == len(J["closed"]) and P.name("weak_close") == "Weak close"
     now = pd.Timestamp("2028-06-01", tz="UTC").to_pydatetime()
     msg = "\n".join(P.trades_text(out[:1] or shut[:1], shut[-1:], shut, now))
-    assert "US500" in msg and "No stop" in msg and "trading days were up" in "".join(t["why"] for t in shut) + "trading days were up"
+    assert "US500" in msg and "no stop" in msg and "The reason" in msg and "trading days were up" in "".join(t["why"] for t in shut) + "trading days were up"

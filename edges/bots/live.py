@@ -20,6 +20,7 @@ from concurrent.futures import ThreadPoolExecutor
 import numpy as np
 import pandas as pd
 
+from edges.alerts import plans
 from edges.bots import config as C
 from edges.bots import guard as G
 from edges.bots import keys, sizing
@@ -579,6 +580,8 @@ class Runner:
         d = p.__dict__.copy()
         d["entry_bar"] = iso(fill_bar)
         d["tf"], d["src_tf"] = o.get("tf", "1h"), o.get("src_tf") or o.get("tf", "1h")
+        if o.get("plan"):
+            d["plan"] = o["plan"]
         if self.mode == "paper":
             d.update(self._reach(p.sym, fill_bar + step, "entry"))
         self.state.positions[p.id] = d
@@ -721,6 +724,10 @@ class Runner:
                   leverage=L, margin_usdt=margin, signal_bar=iso(bar), note=sg.note)
         rec = o.__dict__.copy()
         rec.update(valid_for_bars=sg.valid_for_bars, ref_price=ref, tf=tf, src_tf=src_tf or tf)
+        try:                                                        # the plan comes before the order and is never changed; it can't stop a trade
+            rec["plan"] = plans.for_order(rec, st.d["closed"], iso(self.now_fn()), lambda t: f"{ts(t).tz_convert('America/Port_of_Spain'):%b %-d, %-I:%M %p}")
+        except Exception as e:
+            C.log("plan_error", rule=rule["id"], sym=sg.sym, error=f"{type(e).__name__}: {e}")
         try:
             r = self.broker.entry(rec)
         except Exception as e:
