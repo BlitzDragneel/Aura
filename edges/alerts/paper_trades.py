@@ -1,0 +1,264 @@
+"""Paper trades as short Telegram messages for the owner's private chat (nobody else's, and never the channel).
+
+  python -m edges.alerts.paper_trades <state_dir>                      look for trades opened or closed since the last run
+  python -m edges.alerts.paper_trades <state_dir> --answer FILE        mark what the Live API says it delivered
+
+It only reads the paper books and writes <state_dir>/alerts/paper.json. The paper bot's job commits that file, calls the
+Live API's /alerts/paper with the commit, and commits the answer. Each message has an id and a state, so none goes out
+twice: "new" (to send) -> "sent"; "unknown" when no answer came back (it may have gone out, so it is not sent again; the
+evening summary covers it); "too old" after 3 hours. All trades of one run go in one message. Evening summary: first run
+after 8 PM in Trinidad.
+"""
+from __future__ import annotations
+
+import datetime as dt
+import json
+import math
+import os
+import sys
+from pathlib import Path
+
+MARK = "\U0001F4C4 Paper"
+UTC, LOCAL = dt.timezone.utc, dt.timezone(dt.timedelta(hours=-4))          # Trinidad has no summer time
+FIXED = dt.datetime(2026, 12, 24, 2, 45, tzinfo=UTC)                       # from here on the bot runs on time
+SPLIT, MAX_AGE_H, EVENING = 3500, 3, 20
+RULES = {"upscout_watch": "UpScout", "panic_h1": "Panic bounce, 1-hour", "panic_h3": "Market panic, 1-hour",
+         "panic5m_watch": "Panic bounce, 5-minute", "panic15m_watch": "Panic bounce, 15-minute",
+         "breadth15m_watch": "Market panic, 15-minute", "climax_a": "Climax reversal", "btc_gold_invvol": "Bitcoin and gold mix",
+         "oi_move": "Gold and silver, open interest"}
+WHY = {"time": "time was up", "stop": "hit the stop", "target": "hit the target", "kill": "switched off"}
+
+
+def when(x):
+    if x is None or x == "":
+        return None
+    if isinstance(x, (int, float)):
+        return dt.datetime.fromtimestamp(x / 1000, UTC)
+    t = dt.datetime.fromisoformat(str(x).replace("Z", "+00:00"))
+    return t if t.tzinfo else t.replace(tzinfo=UTC)
+
+
+def price(p):
+    if p is None:
+        return "?"
+    if p >= 1000:
+        return f"{p:,.0f}"
+    return f"{p:.{max(2, 3 - int(math.floor(math.log10(abs(p)))))}f}" if p else "0"
+
+
+def clock(t, now):
+    t, n = t.astimezone(LOCAL), now.astimezone(LOCAL)
+    h = t.strftime("%I:%M %p").lstrip("0")
+    return h if t.date() == n.date() else f"{t:%b} {t.day}, {h}"
+
+
+def coin(sym):
+    s = sym[:-4] if sym.endswith("USDT") else sym
+    return s[4:] if s.startswith("1000") else s
+
+
+# ---------------------------------------------------------------- the paper books
+def bot_book(root):
+    f = Path(root) / "home" / "state.json"
+    if not f.exists():
+        return [], []
+    d = json.loads(f.read_text(encoding="utf-8"))
+
+    def row(p):
+        size = (p.get("qty") or 0) * (p.get("entry") or 0)
+        x1000 = 1000 if p["sym"].startswith("1000") else 1
+        res = None if p.get("pnl_usdt") is None or not size else 100 * p["pnl_usdt"] / size
+        return dict(id=p["id"], rule=p["strategy"], market=coin(p["sym"]), side=p["side"], entry=p["entry"] / x1000,
+                    stop=p["stop_price"] / x1000 if p.get("stop_price") else None,
+                    stop_far=bool(p.get("stop_price")) and abs(p["stop_price"] / p["entry"] - 1) > .3,
+                    target=p.get("target_price"), due=p.get("exit_due"), opened=p.get("entry_acted_at") or p.get("entry_time"),
+                    closed=p.get("exit_acted_at") or p.get("exit_time"), result=res, why=p.get("exit_reason"))
+    return [row(p) for p in d["positions"].values()], [row(p) for p in d["closed"]]
+
+
+def metals_book(root):
+    out, shut = [], []
+    for a, name in (("XAU", "Gold"), ("XAG", "Silver")):
+        f = Path(root) / "watch" / f"oi_move_okx_{a}.json"
+        if not f.exists():
+            continue
+        d = json.loads(f.read_text(encoding="utf-8"))
+        for o, to in ([(d.get("open"), out)] if d.get("open") else []) + [(x, shut) for x in d.get("closed") or []]:
+            if o.get("entry") is None:
+                continue
+            to.append(dict(id=f"oi-{a}-{o['bar']}", rule="oi_move", market=name, side="long" if o["dir"] == 1 else "short",
+                           entry=o["entry"], stop=o.get("stop"), stop_far=False, target=o.get("target"),
+                           due=o["entry_t"] + 4 * 3600_000, opened=o["entry_t"], closed=o.get("exit_t"), result=o.get("net_pct"), why=o.get("why")))
+    return out, shut
+
+
+def extra_books(root):
+    """Any other paper book saved as state/books/<name>.json: {"rule","title","open":[...],"closed":[...]} in the same rows."""
+    out, shut = [], []
+    for f in sorted((Path(root) / "books").glob("*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        RULES.setdefault(d["rule"], d.get("title", d["rule"]))
+        out += [dict(x, rule=d["rule"]) for x in d.get("open") or []]
+        shut += [dict(x, rule=d["rule"]) for x in d.get("closed") or []]
+    return out, shut
+
+
+def books(root):
+    out, shut = [], []
+    for fn in (bot_book, metals_book, extra_books):
+        try:
+            a, b = fn(root)
+            out += a
+            shut += b
+        except (KeyError, ValueError, TypeError, OSError) as e:             # one unreadable book must not silence the others
+            print(f"paper messages: {fn.__name__} could not be read: {type(e).__name__}: {e}")
+    return out, shut
+
+
+# ---------------------------------------------------------------- the words
+def record(shut, rule, since=None):
+    r = [t["result"] for t in shut if t["rule"] == rule and t.get("result") is not None and (since is None or when(t["opened"]) >= since)]
+    if not r:
+        return None
+    return dict(n=len(r), avg=sum(r) / len(r), won=100 * sum(x > 0 for x in r) / len(r))
+
+
+def said(r):
+    return f"{r['n']} trade{'s' if r['n'] != 1 else ''}, {r['avg']:+.2f}% average, {r['won']:.0f}% won"
+
+
+def name(rule):
+    return RULES.get(rule, rule.replace("_", " "))
+
+
+def opened_line(t, now):
+    stop = "no stop" if t.get("stop") is None else f"stop {price(t['stop'])}" + (" (emergency only)" if t.get("stop_far") else "")
+    goal = f"target {price(t['target'])}" if t.get("target") else "no target"
+    due = when(t.get("due"))
+    return f"• {t['market']} {t['side']} at {price(t['entry'])}\n  {name(t['rule'])}. {stop[0].upper() + stop[1:]}, {goal}" + (f", ends {clock(due, now)}." if due else ".")
+
+
+def closed_line(t, shut):
+    r = record(shut, t["rule"])
+    res = "result unknown" if t.get("result") is None else f"{t['result']:+.2f}%"
+    return f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n  {name(t['rule'])} so far: {said(r) if r else 'no finished trades'}."
+
+
+def pieces(head, blocks, tail):
+    """One message, or several only when Telegram's length limit forces it."""
+    out, cur = [], head
+    for b in blocks:
+        if len(cur) + len(b) > SPLIT:
+            out.append(cur)
+            cur = head + " (more)"
+        cur += "\n" + b
+    return out + [cur + "\n\n" + tail]
+
+
+def trades_text(new, done, shut, now):
+    a = [f"{len(new)} opened"] * bool(new) + [f"{len(done)} closed"] * bool(done)
+    one = len(new) + len(done) == 1
+    head = f"{MARK} trade {'opened' if new else 'closed'}" if one else f"{MARK} trades: {', '.join(a)}"
+    blocks = ([] if one or not new else ["\nOpened"]) + [opened_line(t, now) for t in new] + ([] if one or not done else ["\nClosed"]) + [closed_line(t, shut) for t in done]
+    return pieces(head, blocks, "No real money.")
+
+
+def evening_text(out, shut, now):
+    end = now.astimezone(LOCAL).replace(hour=EVENING, minute=0, second=0, microsecond=0)
+    beg = end - dt.timedelta(days=1)
+    inn = lambda x: x is not None and beg <= x.astimezone(LOCAL) < end
+    o = [t for t in out + shut if inn(when(t["opened"]))]
+    c = [t for t in shut if inn(when(t["closed"])) and t.get("result") is not None]
+    head = f"{MARK} day, {end:%a %b} {end.day}: {len(o)} opened, {len(c)} closed"
+    B = []
+    if c:
+        best, worst = max(c, key=lambda t: t["result"]), min(c, key=lambda t: t["result"])
+        B.append(f"Today's closed trades: {sum(t['result'] for t in c) / len(c):+.2f}% average, {sum(t['result'] > 0 for t in c)} of {len(c)} won."
+                 + (f"\nBest {best['market']} {best['result']:+.1f}%, worst {worst['market']} {worst['result']:+.1f}%." if len(c) > 1 else ""))
+    B.append(f"Open now: {len(out)}" + (f" ({', '.join(sorted({t['market'] for t in out})[:12])})" if out else ""))
+    B.append("\nEach rule since the bot runs on time (Dec 23):")
+    rules = sorted({t["rule"] for t in out + shut}, key=name)
+    fresh = [(r, record(shut, r, FIXED)) for r in rules]
+    B += [f"• {name(r)}: {said(x)}" for r, x in fresh if x] or ["• no finished trades yet"]
+    B.append("\nBefore that, with late prices:")
+    old = [(r, record([t for t in shut if when(t['opened']) < FIXED], r)) for r in rules]
+    B += [f"• {name(r)}: {said(x)}" for r, x in old if x]
+    return pieces(head, B, "No real money. No rule here has passed for real trading.")
+
+
+# ---------------------------------------------------------------- one run
+def run(root, now=None):
+    now = now or dt.datetime.now(UTC)
+    f = Path(root) / "alerts" / "paper.json"
+    out, shut = books(root)
+    first = not f.exists()
+    m = json.loads(f.read_text(encoding="utf-8")) if not first else dict(v=1, open=[], closed=[], messages=[])
+    know_o, know_c = set(m["open"]), set(m["closed"])
+    local = now.astimezone(LOCAL)
+    quiet = local.hour >= 23 or local.hour < 7                              # no sound at night
+
+    def add(kind, texts):
+        for i, t in enumerate(texts):
+            m["messages"].append(dict(id=f"{kind}-{now:%Y%m%dT%H%M%S}-{i}", at=now.isoformat(), state="new", quiet=quiet, text=t))
+    if first:
+        add("test", [f"{MARK} trade TEST\nThis is only a test, no trade was made.\n\nFrom now on you get one message here each time the paper bot "
+                     f"opens or closes trades, and a summary at 8 PM. Right now {len(out)} paper trades are open.\n\nNo real money."])
+        m["evening"] = str(local.date() if local.hour >= EVENING else local.date() - dt.timedelta(days=1))
+    else:
+        done = [t for t in shut if t["id"] not in know_c]
+        new = [t for t in out if t["id"] not in know_o] + [t for t in done if t["id"] not in know_o]   # opened and closed between two runs
+        if new or done:
+            add("trades", trades_text(new, done, shut, now))
+        if local.hour >= EVENING and m.get("evening") != str(local.date()):
+            add("evening", evening_text(out, shut, now))
+            m["evening"] = str(local.date())
+    m["open"] = sorted(t["id"] for t in out) if out or not know_o else sorted(know_o)
+    m["closed"] = [t["id"] for t in shut] if len(shut) >= len(know_c) else m["closed"]           # a book that could not be read forgets nothing
+    for x in m["messages"]:
+        if x["state"] == "new" and now - when(x["at"]) > dt.timedelta(hours=MAX_AGE_H):
+            x["state"] = "too old"
+    m["messages"] = m["messages"][-200:]
+    save(f, m)
+    return m
+
+
+def answer(root, reply_file):
+    """Mark what was delivered. No readable answer: it may have gone out, so it is never sent again."""
+    f = Path(root) / "alerts" / "paper.json"
+    m = json.loads(f.read_text(encoding="utf-8"))
+    try:
+        raw = Path(reply_file).read_text(encoding="utf-8")
+        a = json.loads(raw)
+    except (OSError, ValueError):
+        raw, a = "", None
+    waiting = [x for x in m["messages"] if x["state"] == "new"]
+    for x in waiting:
+        x["tries"] = x.get("tries", 0) + 1
+        if isinstance(a, dict) and x["id"] in (a.get("sent") or []):
+            x["state"] = "sent"
+        elif a is None:
+            x["state"] = "unknown"
+        # an answer that says "refused", or an error page of the service itself, means it did not go out: tried again
+    m["last_answer"] = dict(at=dt.datetime.now(UTC).isoformat(), said=(a.get("chat") or a.get("detail")) if isinstance(a, dict) else "no answer")
+    save(f, m)
+    return m
+
+
+def save(f, m):
+    f.parent.mkdir(parents=True, exist_ok=True)
+    t = f.with_name(f.name + ".tmp")
+    t.write_text(json.dumps(m, indent=0, ensure_ascii=False), encoding="utf-8")
+    os.replace(t, f)
+
+
+def main(argv):
+    if len(argv) == 3 and argv[1] == "--answer":
+        m = answer(argv[0], argv[2])
+        print("paper messages:", m["last_answer"], {s: sum(x["state"] == s for x in m["messages"]) for s in ("new", "sent", "unknown", "too old")})
+        return
+    m = run(argv[0])
+    print("paper messages waiting:", sum(x["state"] == "new" for x in m["messages"]))
+
+
+if __name__ == "__main__":
+    main(sys.argv[1:])
