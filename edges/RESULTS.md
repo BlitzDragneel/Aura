@@ -1096,3 +1096,14 @@ Net of 0.18% a round trip and 0.03% a day unless said. 50 coins never used by th
   **Explosion day** on the fresh coins: +4.4%, 354 trades, t 1.9: near miss.
 - **On paper from 25 Dec 00:00 UTC, each a pretend 50 of its own:** `edges/bots/fifty.py` (trend riding, explosion day, first dip) and `edges/bots/crash_watch.py` (market crash, looks every minute while coins fall). Compared only from 30 finished trades
   (12 crash days). Every paper trade of the bot now carries a plan written before its entry (`edges/alerts/plans.py`). Named versions so far: about 16,175.
+
+## E208 Failed breakdowns and breakouts on daily closes, all five markets (24 Dec 2026): FAIL
+A close beyond the 20-day low (or high), then back inside within 3 days; trade the return. Pooled, since 2005, in units of each market's daily deviation (weekly t):
+| rule | n | all | 2005-11 | 2012-18 | 2019-26 | above drift | 29 other markets |
+|---|---|---|---|---|---|---|---|
+| buy the failed low, 5 days | 498 | +0.07 (0.7) | -0.02 | -0.04 | +0.22 (1.3) | +0.01 (0.1) | +0.07 (0.7) |
+| buy the failed low, 10 days | 426 | +0.07 (0.4) | +0.10 | -0.23 | +0.29 (1.1) | -0.10 (-0.5) | +0.19 (1.4) |
+| short the failed high, 5 days | 596 | -0.14 (-1.4) | -0.09 | -0.14 | -0.16 | +0.14 (1.5) | -0.16 (-2.4) |
+| short the failed high, 10 days | 522 | -0.32 (-2.1) | -0.26 | -0.33 | -0.35 | +0.20 (1.3) | -0.31 (-2.9) |
+Luck 1.3% (300 draws). US30 alone, buy for 5 days, shows t 2.45: one of 20 cells, so expected by chance, and NAS100 beside it shows nothing. Not pursued.
+Shorting a "bull trap" on the daily chart loses money. The 15-minute version had already failed.
