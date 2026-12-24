@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 01:30 UTC
+Updated 2026-12-24 01:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -91,7 +91,7 @@ Updated 2026-12-24 01:30 UTC
 | XAGUSD S1 | 38 | -0.073 | -0.59 | 0.579 | PAPER |
 | XAGUSD S2 | 38 | -0.246 | -2.12 | 0.526 | PAPER |
 | XAGUSD S3 | 38 | 0.056 | 0.54 | 0.684 | PROMISING |
-| XAGUSD S4 | 39 | -0.264 | -2.72 | 0.487 | PAPER |
+| XAGUSD S4 | 40 | -0.285 | -2.94 | 0.475 | PAPER |
 | XAGUSD S5 | 24 | -0.027 | -0.2 | 0.667 | PAPER |
 | XAGUSD S6 | 28 | -0.339 | -2.89 | 0.607 | PAPER |
 | XAGUSD S7 | 22 | -0.366 | -2.26 | 0.455 | PAPER |
@@ -112,7 +112,10 @@ Updated 2026-12-24 01:30 UTC
 
 ## Latest signals
 
-- 24 Dec 01:30 XAGUSD sell S4 @ 41.81 SL 42.126 → open
+- 24 Dec 01:45 LTCUSD buy S1 @ 42.32 SL 41.859 → open
+- 24 Dec 01:45 XAUUSD sell S4 @ 3626.2 SL 3639.43 → open
+- 24 Dec 01:45 XAUUSD buy S1 @ 3626.2 SL 3612.97 → open
+- 24 Dec 01:30 XAGUSD sell S4 @ 41.81 SL 42.126 → closed SL -1.10R. Stopped out after 13 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: fib pullback against the trend: 247 closed, avg -0.10R, 65% won.
 - 24 Dec 01:30 XAUUSD buy S3 @ 3613.5 SL 3600.27 → open
 - 24 Dec 01:15 SUIUSD buy S1 @ 0.5705 SL 0.56415 → open
 - 24 Dec 01:15 ADAUSD buy S1 @ 0.1272 SL 0.125907 → open
@@ -169,6 +172,3 @@ Updated 2026-12-24 01:30 UTC
 - 23 Dec 07:00 AVAXUSD sell S6 @ 5.683 SL 5.7639 → closed TP3 +0.82R. TP3 after 455 min (best 1.4R, worst -0.6R). Lesson so far: daily bias with the trend: 268 closed, avg -0.07R, 66% won.
 - 23 Dec 07:00 ADAUSD sell S6 @ 0.126 SL 0.128193 → closed SL -1.03R. Stopped out after 185 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 267 closed, avg -0.06R, 66% won.
 - 23 Dec 07:00 DOGEUSD sell S6 @ 0.04924 SL 0.050119 → closed TP3 +0.61R. TP3 after 498 min (best 1.0R, worst -0.8R). Lesson so far: daily bias against the trend: 115 closed, avg -0.13R, 55% won.
-- 23 Dec 07:00 XRPUSD sell S6 @ 0.7664 SL 0.77715 → closed TP3 +0.72R. TP3 after 455 min (best 1.2R, worst -0.8R). Lesson so far: daily bias against the trend: 113 closed, avg -0.14R, 54% won.
-- 23 Dec 07:00 BNBUSD buy S6 @ 450.05 SL 444.32 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 264 closed, avg -0.06R, 66% won.
-- 23 Dec 07:00 SOLUSD sell S6 @ 58.54 SL 59.56 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 114 closed, avg -0.14R, 54% won.
