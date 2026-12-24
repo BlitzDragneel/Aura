@@ -104,7 +104,7 @@ def text(J, now):
          f"day before's high, or after {MAX_DAYS} trading days. Judged once, at {JUDGE_AT} finished US500 trades (about 30 a year).", ""]
     for m, s in J["markets"].items():
         q = s.get("status") or {}
-        L += [f"## {m}", "", f"- Last close seen: {q.get('day', 'none')}" + (f", in the lowest {q['share_of_range']:.0%} of its range (needs under 20%)" if q.get("share_of_range") is not None else ""),
+        L += [f"## {m}", "", f"- Last close seen: {q.get('day', 'none')}" + (f", closed {q['share_of_range']:.0%} of the way up its day's range (a buy needs under 20%)" if q.get("share_of_range") is not None else ""),
               f"- Open: {'bought ' + s['open']['day'] if s.get('open') else 'nothing'}", f"- Finished: {said(score(s['closed']))}",
               f"- The same at prices that could be had minutes later: {said(score(s['closed'], 'reach_result'))}", f"- Buys missed because the job ran late: {len(s['missed'])}"]
         L += ["- **Stopped: the record fell 20%.**"] * bool(s.get("stopped")) + [""]
