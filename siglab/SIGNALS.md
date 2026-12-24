@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 12:31 UTC
+Updated 2026-12-24 12:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Updated 2026-12-24 12:31 UTC
 | LINKUSD S6 | 29 | -0.205 | -1.55 | 0.621 | PAPER |
 | LINKUSD S7 | 21 | 0.065 | 0.4 | 0.762 | PROMISING |
 | LTCUSD S1 | 40 | 0.049 | 0.35 | 0.675 | PROMISING |
-| LTCUSD S2 | 38 | -0.227 | -1.85 | 0.579 | PAPER |
+| LTCUSD S2 | 39 | -0.249 | -2.04 | 0.564 | PAPER |
 | LTCUSD S3 | 35 | -0.04 | -0.29 | 0.657 | PAPER |
 | LTCUSD S4 | 40 | 0.073 | 0.56 | 0.7 | PROMISING |
 | LTCUSD S5 | 25 | -0.291 | -2.0 | 0.56 | PAPER |
@@ -144,7 +144,7 @@ Updated 2026-12-24 12:31 UTC
 - 24 Dec 07:00 BTCUSD buy S4 @ 47602.8 SL 47279.15 → closed TP3 +1.14R. TP3 after 91 min (best 1.8R, worst -0.0R). Lesson so far: fib pullback with the trend: 291 closed, avg -0.05R, 63% won.
 - 24 Dec 07:00 XAGUSD sell S6 @ 42.54 SL 42.809 → closed SL -1.11R. Stopped out after 131 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 121 closed, avg -0.15R, 54% won.
 - 24 Dec 07:00 XAUUSD sell S6 @ 3658.8 SL 3670.59 → open
-- 24 Dec 06:30 LTCUSD buy S2 @ 42.55 SL 42.141 → open
+- 24 Dec 06:30 LTCUSD buy S2 @ 42.55 SL 42.141 → closed SL -1.06R. Stopped out after 375 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 304 closed, avg +0.09R, 74% won.
 - 24 Dec 06:30 SOLUSD sell S3 @ 59.75 SL 60.259 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 288 closed, avg -0.04R, 67% won.
 - 24 Dec 06:00 BNBUSD sell S3 @ 457.19 SL 459.74 → closed SL -1.11R. Stopped out after 97 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 290 closed, avg -0.04R, 67% won.
 - 24 Dec 05:45 BTCUSD sell S3 @ 47550.0 SL 47869.28 → closed SL -1.03R. Stopped out after 7 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 287 closed, avg -0.04R, 67% won.
