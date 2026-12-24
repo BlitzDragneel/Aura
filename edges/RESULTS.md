@@ -1215,3 +1215,11 @@ Three kinds of gap by candle three's close (gold 15m, back at the gap within 20 
 10:00 New York open sequence on 1-minute gold: won 57.0%, needs 57.6%; every other hour 57.1% against 57.1%.
 As timing for trend riding, explosion day, first dip and crash buy: seven ways to wait, all earn less per signal than entering at once, in 2018-22 and in 2023-26.
 Follow-up locked first, both leading ideas with the trend on 76 coins: FAIL. Strong 4h candle with the trend: 26 large coins +0.05 R (t 2.6), 50 small +0.03 R (t 1.3); BTC, ETH, SOL +0.13 R (t 4.6) but +0.02 in 2025 and +0.07 in 2026. Closed for past prices.
+
+## E215 The turn-of-month rule, unchanged, on Bitcoin (25 Dec 2026): FAIL
+147 months, held 10 days on average, net a trade (weekly t):
+| | all | 2014-18 | 2019-22 | 2023-26 | above drift |
+|---|---|---|---|---|---|
+| Bitcoin | +2.2% (2.3) | +2.7% (1.4) | +3.8% (2.3) | **-0.1% (-0.1)** | +0.9% (0.9) |
+| 11 other coins, monthly average | +2.3% (1.7) | | | +0.8% (0.5) | +1.6% (1.1) |
+One in eight sets of randomly moved windows did better, so most of the gain is Bitcoin's own rise. Nothing since 2023. No paper record; E198 stays on NAS100 and US30.

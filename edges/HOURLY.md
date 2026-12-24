@@ -42,5 +42,5 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] NAS100 against US30 after a big gap: E212 FAIL both ways; it closes by about 15 bp and costs 19
 - [x] Gold after a hard NAS100 fall: E213 FAIL, buying loses the next day, shorting earns less than its cost needs
 - [x] The paper trades as one small book: E214, described; steadier together, but more than half the gain is the Bitcoin breakout, which failed its bar
-- [ ] The turn-of-month rule (E198, unchanged) on Bitcoin, other coins as the second set
+- [x] The turn-of-month rule on Bitcoin: E215 FAIL, nothing since 2023
 - [ ] The 20/10-day breakout, unchanged, on NAS100 and US30, long only (it failed on metals; other indices as the second set)
