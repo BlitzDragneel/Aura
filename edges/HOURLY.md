@@ -39,4 +39,6 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Failed daily breaks on all five: E208 FAIL; do not pick out US30 (t 2.45, one of 20 cells)
 - [x] The dip idea on weekly closes, NAS100 and US30: E209 FAIL (best t 2.5 of 3, nothing on 18 other indices)
 - [x] The dip rule D3 on Bitcoin: E210 FAIL, a near miss (2023-26 t 1.8; other coins 1.4); paper record E211 running. Do not re-test on past data
-- [ ] NAS100 against US30: when one has run far ahead of the other over 5 or 20 days, does the gap close or widen over the next 1-4 weeks
+- [x] NAS100 against US30 after a big gap: E212 FAIL both ways; it closes by about 15 bp and costs 19
+- [ ] Gold after a hard NAS100 fall (one day of 1.5 deviations or more), held 1-5 days: does money move into gold, or is gold sold too
+- [ ] Description, not a test: the paper trades as one small book (NAS100 dip, turn of month, Bitcoin breakout, Bitcoin dip) at 1% risk each: yearly return, worst drop, months with no trade

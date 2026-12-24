@@ -1146,3 +1146,13 @@ Minute gold 2006 to Nov 2026 (2011 left out). Cost 0.025% there and back. "Today
 Pass needed t 2.5, 60% of years, above zero at double cost and better than the reversed trades. None. Free of all costs the best is +39 a day in 2025-26.
 A coin flip with a 500 pip stop and target has a +150 day 28% of the time and a -150 day 31%: such days say nothing about skill.
 Author's years flatter: the daily-trend rule made +47 a day in its shown years 2023-25 and -9 in 2006-20.
+
+## E212 NAS100 against US30: does a big gap close or widen? (24 Dec 2026): FAIL both ways
+Gap moves of at least 1.5 deviations over 5 or 20 days; both legs, equal money. Net bp a trade (weekly t); trading and financing cost about 19 bp for 5 days, 58 bp for 20:
+| bet | since 2005 | before costs | to 2004 | 2005-15 | 2016-26 | 6 other pairs |
+|---|---|---|---|---|---|---|
+| closes, 5 days | -4 (-0.4) | +15 | +19 | -12 | +4 (0.3) | -6 (-1.4), +13 before costs |
+| closes, 20 days | -47 (-1.5) | +11 | +82 | -89 | -10 | -37 (-3.2) |
+| widens, 5 days | -34 (-3.7) | -15 | -56 | -26 | -42 | -32 (-7.7) |
+| widens, 20 days | -69 (-2.2) | -11 | -197 | -27 | -105 | -80 (-7.0) |
+Large gaps do close a little within a week, on every pair, but by less than it costs to hold both sides at a retail broker. Do not chase the index that just ran ahead.
