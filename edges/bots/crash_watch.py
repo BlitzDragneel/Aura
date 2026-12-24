@@ -1,7 +1,7 @@
 """HIGH RISK, ON PAPER ONLY: buys a market-wide coin crash in a pretend 50 dollar account of its own (books/fifty_crash.json). No keys, no orders.
 
 Rule, frozen 24 Dec 2026: 29 coins. A coin crashes when its last 60 minutes fell 8 times its own usual hour (30 days). When at least a fifth of the coins (of 8 or more
-that can be measured) have crashed within the last 30 minutes, buy each of them at the price of that moment, a tenth of the account each, hardest hit first, no borrowed money,
+that can be measured) have crashed within the last 30 minutes, buy each of them at the price of that moment, a tenth of the account each (5 dollars at least, the exchange's smallest order), hardest hit first, no borrowed money,
 and sell 4 hours later. No stop. 0.5% costs a round trip, because spreads are wide in a crash.
 On past prices this simple form made +2.0% a crash day after costs in 2023-26 (42 days) and +2.5% in 2018-22, if it buys within 5 minutes; half of that after 30 minutes.
 Those years had been looked at before, so only new crashes count. About 10 crash days a year. Compared with the other accounts from 12 crash days.
@@ -51,22 +51,24 @@ def look(five, use):
 def sell_due(J, now, price):
     for p in list(J["open"]):
         if now >= pd.Timestamp(p["due"]):
-            x = price(p["market"])
+            x, late = price(p["market"]), round((now - pd.Timestamp(p["due"])) / pd.Timedelta("1min"))
             p["best"], p["worst"] = max(p["best"], x), min(p["worst"], x)
-            F.shut(J, p, x, now, f"4 hours were up ({round((now - pd.Timestamp(p['due'])) / pd.Timedelta('1min'))} min late)", COST)
+            F.shut(J, p, x, now, "4 hours were up" + (f", sold {late} min late" if late > 5 else ""), COST)
 
 
 def buy_crash(J, hit, share, n, use, now, price):
     held, e, res = {p["market"] for p in J["open"]}, F.equity(J), [t["result"] for t in J["closed"]]
-    usd = e / SLOTS
+    usd = max(e / SLOTS, F.MIN)                                                      # a tenth of 49 dollars is under the smallest order: then the smallest order, while it has the money
     for c in sorted(hit, key=hit.get):
         if c in held or len(J["open"]) >= SLOTS:
             continue
-        if usd < F.MIN - 1e-9:
-            J["left_out"].append(dict(day=f"{now:%Y-%m-%d}", market=c, usd=round(usd, 2), why="under the exchange's smallest order"))
+        if usd > F.equity(J) - sum(p["usd"] for p in J["open"]) + .15:               # nothing borrowed (15 cents for what the costs of this same crash took)
+            x = dict(day=f"{now:%Y-%m-%d}", market=c, usd=round(usd, 2), why="no money left for the exchange's smallest order")
+            if x not in J["left_out"]:
+                J["left_out"].append(x)
             continue
         plan = P.make(now.isoformat(), "at once: the price of this minute", f"{share:.0%} of {n} coins crashed within half an hour, and this one fell {-hit[c]:.0f} times its usual hour. Forced selling "
-                      "across the whole market often overshoots, then buyers return within hours", "no stop, only the clock: a stop here sells at the bottom", "sells after 4 hours", f"{usd:.2f} dollars, a tenth of the {e:.2f} it has, nothing borrowed",
+                      "across the whole market often overshoots, then buyers return within hours", "no stop, only the clock: a stop here sells at the bottom", "sells after 4 hours", f"{usd:.2f} dollars of the {e:.2f} it has, nothing borrowed",
                       res, "price should be higher 4 hours later")
         x = price(c)
         F.buy(J, NAME, c, usd, x, now, now.floor("D"), plan, cost=COST)
@@ -145,4 +147,4 @@ def main(state, awake=13., clock=None, sleep=time.sleep, get=None):
 
 if __name__ == "__main__":
     main(sys.argv[1], float(sys.argv[2]) if len(sys.argv) > 2 else 13.)
-    F.rehearse(sys.argv[1], "crash", lambda t: main(t, 0.))
+    F.rehearse(sys.argv[1], "crash_2", lambda t: main(t, 0.))

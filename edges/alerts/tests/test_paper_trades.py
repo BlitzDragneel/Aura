@@ -108,3 +108,42 @@ def test_the_test_message_waits_and_old_trades_do_not(tmp_path):
     book(tmp_path, [pos("a")], []); P.run(tmp_path, T0 + dt.timedelta(minutes=15))
     m = P.run(tmp_path, T0 + dt.timedelta(hours=4))
     assert [x["state"] for x in m["messages"]] == ["new", "too old"] and P.when(m["messages"][0]["at"]) == T0 + dt.timedelta(hours=4)
+
+
+def extra(root, name, open_=(), closed=()):
+    (root / "books").mkdir(exist_ok=True)
+    (root / "books" / f"{name}.json").write_text(json.dumps(dict(rule=name, title=name.title(), open=list(open_), closed=list(closed))))
+
+
+def row(i, **k):
+    return dict(dict(id=i, market="SOL", side="long", entry=100., opened="2026-12-24T15:00:00+00:00"), **k)
+
+
+def test_one_unreadable_book_hides_no_other_and_nothing_goes_out_twice(tmp_path):
+    book(tmp_path, [], [])
+    extra(tmp_path, "aa", [row("a1")], [row("a0", closed="2026-12-24T14:00:00+00:00", result=1., exit=101.)])
+    extra(tmp_path, "zz", [row("z1")])
+    P.run(tmp_path, T0)
+    good = (tmp_path / "books" / "aa.json").read_text()
+    (tmp_path / "books" / "aa.json").write_text("{broken")
+    extra(tmp_path, "zz", [], [row("z1", closed="2026-12-24T15:10:00+00:00", result=2., exit=102.)])
+    for k in range(1, 4):
+        m = P.run(tmp_path, T0 + dt.timedelta(minutes=15 * k))
+    assert len(m["messages"]) == 2 and "SOL long +2.00%" in m["messages"][-1]["text"]           # the readable book's trade, told once
+    (tmp_path / "books" / "aa.json").write_text(good)
+    assert len(P.run(tmp_path, T0 + dt.timedelta(minutes=75))["messages"]) == 2                 # and the other book's old trades aren't news again
+
+
+def test_a_rules_record_is_said_once_a_message(tmp_path):
+    book(tmp_path, [pos("a"), pos("b"), pos("c", strat="panic_h1")], [])
+    P.run(tmp_path, T0)
+    book(tmp_path, [], [shut("a", 1.), shut("c", 3., strat="panic_h1"), shut("b", -1.)])
+    t = P.run(tmp_path, T0 + dt.timedelta(minutes=15))["messages"][-1]["text"]
+    assert t.count("UpScout so far: 2 trades") == 1 and t.count("so far") == 2 and "3 closed" in t
+
+
+def test_the_first_evening_lists_the_crash_account_before_its_own_job_has_saved(tmp_path):
+    extra(tmp_path, "fifty_trend")
+    assert any(x.startswith("Crash buy, HIGH RISK") for x in P.waiting_for(tmp_path, T0))
+    extra(tmp_path, "fifty_crash")
+    assert not any("7% or more" in x for x in P.waiting_for(tmp_path, T0))

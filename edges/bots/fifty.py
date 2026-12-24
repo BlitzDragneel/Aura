@@ -102,46 +102,55 @@ def dip(d):
     return out
 
 
-def why_trend(d, unit):
+def why_trend(d, unit, joined=False):
     rng, hi, lo = trend_parts(d)
     c, low = float(d.c.iloc[-1]), float(pd.Series(d.c.values).rolling(10).min().iloc[-1])
-    first = f"closed at {P.px(c)}, above its 20-day high of {P.px(hi[-1])}" if unit == 1 else f"closed at {P.px(c)}, another day's range above the last buy, so unit {unit} goes on the winner"
+    first = f"closed at {P.px(c)}, above its 20-day high of {P.px(hi[-1])}" if unit == 1 else f"closed at {P.px(c)}, another day's range above the last buy" + (f". The trend was already running, so this account joins it at unit {unit}" if joined else f", so unit {unit} goes on the winner")
     return dict(why=first + ". A few coins make huge runs and this gets on early", out=f"a day closes under its 10-day low, now {P.px(low)} ({(low / c - 1) * 100:+.0f}%)", gain=NIL,
                 holds=f"it should get another day's range higher, to {P.px(c + rng[-1])}", level=c + float(rng[-1]))
 
 
-def why_boom(d, unit):
+def why_boom(d, unit, joined=False):
     c, l, v = d.c.values, d.l.values, d.qv.values
     rng = float((d.h - d.l).iloc[-15:-1].mean())
     return dict(why=f"jumped {(c[-1] / c[-2] - 1) * 100:.0f}% in a day on {v[-1] / v[-21:-1].mean():.0f} times its usual volume. Attention brings late buyers", out=f"a day closes under the low of the day before, now {P.px(l[-1])} ({(l[-1] / c[-1] - 1) * 100:+.0f}%)",
                 gain="no fixed price, 10 days at most", holds=f"it should get another usual day's range higher, to {P.px(c[-1] + rng)}", level=float(c[-1] + rng))
 
 
-def why_dip(d, unit):
+def why_dip(d, unit, joined=False):
     up, top = dip_parts(d)
     c = float(d.c.iloc[-1])
     return dict(why=f"rose {up[-1] * 100:.0f}% in a week, then closed under the low of the day before: the first dip, when late buyers are shaken out", out="no stop: sells after 7 days whatever the price",
                 gain=f"a day closes above the top of the run, {P.px(top[-1])} ({(top[-1] / c - 1) * 100:+.0f}%)", holds=f"it should close above the top of the run, {P.px(top[-1])}", level=float(top[-1]))
 
 
-def near_trend(c, d, held):
-    """what this coin waits for: (how far away, in words)"""
-    if held:
-        return None
-    hi, now = float(pd.Series(d.c.values).rolling(20).max().iloc[-1]), float(d.c.iloc[-1])
-    return hi / now - 1, f"{c} closes a day above {P.px(hi)} (now {P.px(now)}, {(hi / now - 1) * 100:.1f}% away)"
+def near_trend(c, d, lst):
+    """what this coin waits for: (how far away, in words). In a running trend a new high is no signal: the next buy is one more daily range above the last"""
+    now, run = float(d.c.iloc[-1]), [x for x in lst if x[1] is None]
+    if not run:
+        at, more = float(pd.Series(d.c.values).rolling(20).max().iloc[-1]), ""
+    elif len(run) >= 4:
+        return None                                                                  # four units is the most: nothing more to buy in this trend
+    else:
+        i, last = run[0][0] - 1, run[-1][0]
+        if last >= len(d):                                                           # bought just now
+            ref = float(d.c.values[last - 1])
+        else:
+            ref = float(d.o.values[last]) if len(run) == 1 else float(d.c.values[last - 1])
+        at, more = ref + float(trend_parts(d)[0][i]), f", for unit {len(run) + 1} of a trend that is already running"
+    return at / now - 1, f"{c} closes a day above {P.px(at)}{more} (now {P.px(now)}, {(at / now - 1) * 100:.1f}% away)"
 
 
-def near_boom(c, d, held):
+def near_boom(c, d, lst):
     now, day = float(d.c.iloc[-1]), float(d.c.iloc[-1] / d.c.iloc[-2] - 1)
-    return None if held else (-day, f"{c} closes a day above {P.px(now * 1.15)}, up 15%, on heavy volume")
+    return None if any(x[1] is None for x in lst) else (-day, f"{c} closes a day above {P.px(now * 1.15)}, up 15%, on heavy volume")
 
 
-def near_dip(c, d, held):
+def near_dip(c, d, lst):
     up, _ = dip_parts(d)
     now, c5 = float(d.c.iloc[-1]), d.c.values
     run = max(c5[-k] / c5[-k - 7] - 1 for k in range(1, 5))
-    return None if held or run < .6 else (now / float(d.l.iloc[-1]) - 1, f"{c}, up {run * 100:.0f}% in a week, closes a day under {P.px(float(d.l.iloc[-1]))}")
+    return None if any(x[1] is None for x in lst) or run < .6 else (now / float(d.l.iloc[-1]) - 1, f"{c}, up {run * 100:.0f}% in a week, closes a day under {P.px(float(d.l.iloc[-1]))}")
 
 
 ACCOUNTS = {
@@ -203,6 +212,13 @@ def hours(J, bars, now):
 def day(J, A, days, price, now):
     """the daily decision, once, in the first run after 00:00 UTC that has the finished day"""
     today, U = now.floor("D"), {}
+
+    def last(p):                                                                     # a coin whose prices stopped is carried and sold at the last one seen
+        try:
+            return price(p["market"])
+        except Exception as e:
+            print(J["rule"], p["market"], "no price now:", type(e).__name__)
+            return p["mark"]
     for c in A["coins"]:
         d = days.get(c)
         if d is None or len(d) < 40 or d.index[-1] != today - pd.Timedelta("1D"):
@@ -213,10 +229,13 @@ def day(J, A, days, price, now):
             continue
         lst, n, d = U[p["market"]]
         i = d.index.get_indexer([pd.Timestamp(p["day"])])[0]
-        if any(b == i and s is not None and s <= n for b, s, k in lst if k == p["unit"]):
-            shut(J, p, price(p["market"]), now, "its rule for getting out")
+        mine = [s for b, s, k in lst if b == i and k == p["unit"]]
+        if any(s is not None and s <= n for s in mine):
+            shut(J, p, last(p), now, "its rule for getting out")
+        elif not mine and i >= 0:                                                    # the exchange corrected its past prices: never keep a coin no rule watches
+            shut(J, p, last(p), now, "corrected prices: its rule no longer shows this buy")
     for p in J["open"]:
-        p["mark"] = price(p["market"])
+        p["mark"] = last(p)
     if (now - today) / pd.Timedelta("1h") <= LATE_H:
         res = [t["result"] for t in J["closed"]]
         for c, (lst, n, d) in U.items():
@@ -228,15 +247,22 @@ def day(J, A, days, price, now):
                 if usd < SMALLEST.get(c, MIN):
                     J["left_out"].append(dict(day=f"{today:%Y-%m-%d}", market=c, usd=round(usd, 2), why="under the exchange's smallest order"))
                     continue
-                y = A["why"](d, k)                                                   # the plan comes first, only from finished days; the price is asked for afterwards
+                y = A["why"](d, k, k > 1 and not any(p["market"] == c for p in J["open"]))                                                   # the plan comes first, only from finished days; the price is asked for afterwards
                 plan = P.make(now.isoformat(), f"at the first price after the day closed at 8 PM, near {P.px(float(d.c.iloc[-1]))}", y["why"], y["out"], y["gain"],
                               f"{usd:.2f} dollars of coins, {A['size'] / A['slots']:.0%} of the {e:.2f} it has", res, y["holds"], y["level"])
-                buy(J, J["rule"], c, usd, price(c), now, today, plan, k)
+                try:
+                    x = price(c)
+                except Exception as err:                                             # one coin without a price must not stop the others
+                    J["left_out"].append(dict(day=f"{today:%Y-%m-%d}", market=c, usd=round(usd, 2), why=f"no price at that moment ({type(err).__name__})"))
+                    continue
+                buy(J, J["rule"], c, usd, x, now, today, plan, k)
     else:
         J["late"] += 1
-    held = {p["market"] for p in J["open"]}
-    w = sorted(x for x in (A["near"](c, d, c in held) for c, (lst, n, d) in U.items()) if x)
+    usd = equity(J) * A["size"] / A["slots"]
+    w = sorted(x for x in (A["near"](c, d, lst) for c, (lst, n, d) in U.items() if usd >= SMALLEST.get(c, MIN)) if x)
     J["waiting"] = dict(day=f"{today:%Y-%m-%d}", list=[x[1] for x in w[:2]], more=max(0, len(w) - 2), none=A["none"])
+    if len(J["open"]) >= A["slots"]:
+        J["waiting"] = dict(day=f"{today:%Y-%m-%d}", list=[], more=0, none=f"all its {A['slots']} places are taken, so it buys nothing until it sells one")
     J["day"] = f"{today:%Y-%m-%d}"
 
 
@@ -290,7 +316,15 @@ def account(root, name, A, now, get):
     was = json.dumps(J)
     if J["open"] and pd.Timestamp(J["hour"]) + pd.Timedelta("1h") <= now.floor("h"):
         n = int((now.floor("h") - pd.Timestamp(J["hour"])) / pd.Timedelta("1h")) + 1
-        hours(J, {c: get(c, "1h", n) for c in {p["market"] for p in J["open"]}}, now)
+        bars, bad = {}, None
+        for c in {p["market"] for p in J["open"]}:
+            try:
+                bars[c] = get(c, "1h", n)
+            except Exception as e:                                                   # one coin that stopped must not freeze the account
+                bars[c], bad = pd.DataFrame(columns=list("ohlc"), index=pd.DatetimeIndex([], tz="UTC")), e
+        if not any(len(b) for b in bars.values()):
+            raise bad or RuntimeError("no hourly prices")                            # nothing at all: that is the connection, so look again next time
+        hours(J, bars, now)
     today = f"{now:%Y-%m-%d}"
     if J["day"] != today and not J.get("finished"):
         days = {}
@@ -304,12 +338,16 @@ def account(root, name, A, now, get):
         J["tried"] = J["tried"] + 1 if J.get("asked") == today else 1
         J["asked"] = today
         print(name, "finished days for", len(A["coins"]) - len(missing), "of", len(A["coins"]), "coins", "without: " + " ".join(missing) if missing else "")
-        if set(missing) <= set(J["absent"]) or (J["tried"] >= 4 and len(missing) < len(A["coins"]) / 2 and not set(missing) & {p["market"] for p in J["open"]}):
+        held = set(missing) & {p["market"] for p in J["open"]}                           # a coin it holds is waited for longer, but not for ever
+        if set(missing) <= set(J["absent"]) or (J["tried"] >= (16 if held else 4) and len(missing) < len(A["coins"]) / 2):
             seen = {}
 
             def price(c):
                 if c not in seen:
-                    seen[c] = float(get(c, "1m", 1).c.iloc[-1])
+                    m = get(c, "1m", 1)
+                    if now - m.index[-1] > pd.Timedelta("30min"):
+                        raise LookupError(f"the newest price is from {m.index[-1]}")
+                    seen[c] = float(m.c.iloc[-1])
                 return seen[c]
             day(J, A, days, price, now)
             J["tried"], J["absent"] = 0, missing                                     # a coin that is gone is waited for only once
@@ -375,4 +413,4 @@ def rehearse(state, name, run):
 if __name__ == "__main__":
     main(sys.argv[1])
     g = prices(pd.Timestamp.now(tz="UTC"))
-    rehearse(sys.argv[1], "accounts", lambda t: [main(t, get=g) for _ in range(4)])
+    rehearse(sys.argv[1], "accounts_2", lambda t: [main(t, get=g) for _ in range(4)])

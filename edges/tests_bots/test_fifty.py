@@ -106,7 +106,7 @@ def test_forced_close_out(tmp_path, monkeypatch):
     x = coin(1, drift=.01, vol=.005)
     x.loc["2026-06-10 07:00":, ["o", "h", "l", "c"]] *= .6
     H = {"AAA": x}
-    monkeypatch.setitem(F.ACCOUNTS["fifty_trend"], "units", lambda d: [(len(d), None, 1)] if d.index[-1] == pd.Timestamp("2026-06-04", tz="UTC") else [])
+    monkeypatch.setitem(F.ACCOUNTS["fifty_trend"], "units", lambda d: [(d.index.get_loc(pd.Timestamp("2026-06-04", tz="UTC")) + 1, None, 1)] if pd.Timestamp("2026-06-04", tz="UTC") in d.index else [])
     J = run(tmp_path, H, "2026-06-01", "2026-06-12")
     assert J["finished"] == "gone" and F.equity(J) == 0 and not J["open"]
     assert J["closed"][-1]["why"] == "the exchange would have closed everything" and J["closed"][-1]["closed"].startswith("2026-06-10T08")
@@ -249,3 +249,62 @@ def test_verdicts():
     assert plans.verdict(q) == "The reason didn't hold: price went the other way."
     assert plans.verdict(dict(q, side="short", result=4.8)) == "The reason held: price went its way."
     assert plans.verdict(dict(entry=1, exit=2)) is None
+
+
+def test_the_waiting_list_names_the_next_real_buy():
+    """in a running trend a new high is no signal: the next buy is one more daily range above the last one"""
+    lines = wrong = run = 0
+    for s in range(12):
+        d = daily(coin(s, 500, drift=.004))
+        for e in range(320, len(d)):
+            w = d.iloc[:e]
+            lst = F.trend(w)
+            q, bought = F.near_trend("AAA", w, lst), any(b == e + 1 for b, _, _ in F.trend(d.iloc[:e + 1]))
+            if q is None:
+                assert not bought
+                continue
+            lines, run = lines + 1, run + ("already running" in q[1])
+            wrong += (d.c.iloc[e] >= (q[0] + 1) * w.c.iloc[-1] * (1 + 1e-12)) != bought
+    assert lines > 500 and run > 50 and wrong <= 1
+
+
+def test_joining_a_running_trend_is_said_and_a_full_account_waits_for_a_place(tmp_path, monkeypatch):
+    monkeypatch.setattr(F, "START", "2026-06-01")
+    monkeypatch.setitem(F.ACCOUNTS["fifty_trend"], "coins", ["AAA", "BBB"])
+    monkeypatch.setitem(F.ACCOUNTS["fifty_trend"], "slots", 1)
+    monkeypatch.setitem(F.ACCOUNTS["fifty_trend"], "units", lambda d: [(len(d) - 3, None, 1), (len(d), None, 2)])
+    now = pd.Timestamp("2026-06-01 00:01", tz="UTC")
+    J = F.main(tmp_path, now=now, get=feed({"AAA": coin(1), "BBB": coin(2)}, now), only=TREND)["fifty_trend"]
+    assert len(J["open"]) == 1 and "joins it at unit 2" in J["open"][0]["plan"]["why"] and "goes on the winner" not in J["open"][0]["plan"]["why"]
+    assert J["waiting"]["list"] == [] and "places are taken" in J["waiting"]["none"]
+
+
+def test_a_held_coin_that_stops_trading_does_not_freeze_the_account(tmp_path, monkeypatch):
+    monkeypatch.setattr(F, "START", "2026-06-01")
+    monkeypatch.setitem(F.ACCOUNTS["fifty_trend"], "coins", ["AAA", "BBB", "CCC"])
+    d0 = pd.Timestamp("2026-06-01", tz="UTC")
+    monkeypatch.setitem(F.ACCOUNTS["fifty_trend"], "units", lambda d: [(d.index.get_loc(d0 - pd.Timedelta("1D")) + 1, None, 1)])
+    H = {c: coin(s, vol=.01) for s, c in enumerate(["AAA", "BBB", "CCC"])}
+    for now in pd.date_range("2026-06-01", "2026-06-05", freq="15min", tz="UTC") + pd.Timedelta(minutes=1):
+        g = feed(H, now)
+
+        def get(c, tf, n):
+            if c == "BBB" and now > pd.Timestamp("2026-06-02 12:00", tz="UTC"):
+                raise RuntimeError("not listed any more")
+            return g(c, tf, n)
+        J = F.main(tmp_path, now=now, get=get, only=TREND)["fifty_trend"]
+    assert J["day"] == "2026-06-05" and len(J["open"]) == 3 and pd.Timestamp(J["hour"]) >= pd.Timestamp("2026-06-04 11:00", tz="UTC")
+
+
+def test_an_old_price_is_never_bought(tmp_path, monkeypatch):
+    monkeypatch.setattr(F, "START", "2026-06-01")
+    monkeypatch.setitem(F.ACCOUNTS["fifty_trend"], "coins", ["AAA", "BBB"])
+    monkeypatch.setitem(F.ACCOUNTS["fifty_trend"], "units", lambda d: [(len(d), None, 1)])
+    now = pd.Timestamp("2026-06-01 00:01", tz="UTC")
+    g = feed({"AAA": coin(1), "BBB": coin(2)}, now)
+
+    def get(c, tf, n):
+        x = g(c, tf, n)
+        return x.set_axis(x.index - pd.Timedelta("2h")) if c == "AAA" and tf == "1m" else x
+    J = F.main(tmp_path, now=now, get=get, only=TREND)["fifty_trend"]
+    assert [p["market"] for p in J["open"]] == ["BBB"] and "no price" in J["left_out"][0]["why"]

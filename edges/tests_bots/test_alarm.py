@@ -233,3 +233,10 @@ def test_a_look_the_server_already_ran_is_copied_not_repeated(tmp_path, monkeypa
     monkeypatch.setattr(A, "run_rules", lambda *a, **k: 1 / 0)
     w.look()
     assert w.rows()[0]["look"]["trades"] == done["trades"] and "follow_problem" not in w.rows()[0]
+
+
+def test_the_page_never_shows_bitcoins_move_as_another_markets():
+    r = dict(utc="2026-12-24T11:45:00+00:00", market="EURUSD", markets=["EURUSD"], cause="one_market", size="alarm", look=dict(minutes_after_alarm=2, did="looked", after={"1h": {"BTC": .37, "ETH": .2}}))
+    q = dict(r, market="BNB", markets=["BNB", "BTC"], look=dict(r["look"], after={"1h": {"BNB": -.27, "BTC": 1.}}))
+    t = A.page([r, q], dict(feed="ok", own="ok"), pd.Timestamp("2026-12-24 15:00", tz="UTC"))
+    assert "| BTC +0.37% |" in t and "| -0.27% |" in t and "BNB, BTC: several coins together" in t and "EURUSD: one market" in t

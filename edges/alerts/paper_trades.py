@@ -28,6 +28,7 @@ RULES = {"upscout_watch": "UpScout", "panic_h1": "Panic bounce, 1-hour", "panic_
          "panic5m_watch": "Panic bounce, 5-minute", "panic15m_watch": "Panic bounce, 15-minute",
          "breadth15m_watch": "Market panic, 15-minute", "climax_a": "Climax reversal", "btc_gold_invvol": "Bitcoin and gold mix",
          "oi_move": "Gold and silver, open interest"}
+UNREAD = []                                                                # books that could not be read in this run
 WHY = {"time": "time was up", "stop": "hit the stop", "target": "hit the target", "kill": "switched off"}
 
 
@@ -99,15 +100,22 @@ def extra_books(root):
     """Any other paper book saved as state/books/<name>.json: {"rule","title","open":[...],"closed":[...]} in the same rows."""
     out, shut = [], []
     for f in sorted((Path(root) / "books").glob("*.json")):
-        d = json.loads(f.read_text(encoding="utf-8"))
-        RULES.setdefault(d["rule"], d.get("title", d["rule"]))
-        out += [dict(x, rule=d["rule"]) for x in d.get("open") or []]
-        shut += [dict(x, rule=d["rule"]) for x in d.get("closed") or []]
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            RULES.setdefault(d["rule"], d.get("title", d["rule"]))
+            a, b = [dict(x, rule=d["rule"]) for x in d.get("open") or []], [dict(x, rule=d["rule"]) for x in d.get("closed") or []]
+        except (KeyError, ValueError, TypeError, OSError) as e:             # one unreadable book must not silence the other books
+            print(f"paper messages: {f.name} could not be read: {type(e).__name__}: {e}")
+            UNREAD.append(f.name)
+            continue
+        out += a
+        shut += b
     return out, shut
 
 
 def books(root):
     out, shut = [], []
+    UNREAD.clear()
     for fn in (bot_book, metals_book, extra_books):
         try:
             a, b = fn(root)
@@ -115,6 +123,7 @@ def books(root):
             shut += b
         except (KeyError, ValueError, TypeError, OSError) as e:             # one unreadable book must not silence the others
             print(f"paper messages: {fn.__name__} could not be read: {type(e).__name__}: {e}")
+            UNREAD.append(fn.__name__)
     return out, shut
 
 
@@ -132,6 +141,8 @@ def waiting_for(root, now):
             L.append(f"{d['title']}: this pretend 50 has ended")
         elif w.get("list") or w.get("none"):
             L.append(f"{d['title']}: " + ("; or ".join(w["list"]) if w.get("list") else w["none"]) + (f"; and {w['more']} more further away" if w.get("more") else ""))
+    if (root / "books" / "fifty_trend.json").exists() and not (root / "books" / "fifty_crash.json").exists():       # its own job saves its first look a minute later
+        L.insert(0, "Crash buy, HIGH RISK pretend 50: at least 6 of 29 coins fall about 7% or more within an hour")
     d = load("home/state.json")
     by = {}
     for o in (d.get("orders") or {}).values():
@@ -191,12 +202,13 @@ def opened_line(t, now, short=False):
     return f"• {t['market']} {t['side']} at {price(t['entry'])}\n  {name(t['rule'])}. {stop[0].upper() + stop[1:]}, {goal}" + (f", ends {clock(due, now)}." if due else ".")
 
 
-def closed_line(t, shut):
+def closed_line(t, shut, sofar=True):
     r = record(shut, t["rule"])
     v = t.get("verdict") or plans.verdict(t)
     held = f"  {v}\n" if v else ""
     res = "result unknown" if t.get("result") is None else f"{t['result']:+.2f}%"
-    return f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n{held}  {name(t['rule'])} so far: {said(r) if r else 'no finished trades'}."
+    line = f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n{held}"
+    return line + f"  {name(t['rule'])} so far: {said(r) if r else 'no finished trades'}." if sofar else line.rstrip("\n")
 
 
 def pieces(head, blocks, tail):
@@ -214,7 +226,9 @@ def trades_text(new, done, shut, now):
     a = [f"{len(new)} opened"] * bool(new) + [f"{len(done)} closed"] * bool(done)
     one = len(new) + len(done) == 1
     head = f"{MARK} trade {'opened' if new else 'closed'}" if one else f"{MARK} trades: {', '.join(a)}"
-    blocks = ([] if one or not new else ["\nOpened"]) + [opened_line(t, now, len(new) > FULL) for t in new] + ([] if one or not done else ["\nClosed"]) + [closed_line(t, shut) for t in done]
+    done = sorted(done, key=lambda t: t["rule"])                            # the rule's record once, under its last trade
+    ends = {t["rule"]: t["id"] for t in done}
+    blocks = ([] if one or not new else ["\nOpened"]) + [opened_line(t, now, len(new) > FULL) for t in new] + ([] if one or not done else ["\nClosed"]) + [closed_line(t, shut, ends[t["rule"]] == t["id"]) for t in done]
     return pieces(head, blocks, "No real money.")
 
 
@@ -230,7 +244,8 @@ def evening_text(out, shut, now, waiting=()):
         best, worst = max(c, key=lambda t: t["result"]), min(c, key=lambda t: t["result"])
         B.append(f"Today's closed trades: {sum(t['result'] for t in c) / len(c):+.2f}% average, {sum(t['result'] > 0 for t in c)} of {len(c)} won."
                  + (f"\nBest {best['market']} {best['result']:+.1f}%, worst {worst['market']} {worst['result']:+.1f}%." if len(c) > 1 else ""))
-    B.append(f"Open now: {len(out)}" + (f" ({', '.join(sorted({t['market'] for t in out})[:12])})" if out else ""))
+    coins = sorted({t["market"] for t in out})
+    B.append(f"Open now: {len(out)}" + (f" ({', '.join(coins[:12])}{f' and {len(coins) - 12} more' if len(coins) > 12 else ''})" if out else ""))
     if waiting:
         B.append("\nWaiting for, before the next buy:")
         B += [f"• {x}" for x in waiting]
@@ -275,8 +290,9 @@ def run(root, now=None):
                 wait = []
             add("evening", evening_text(out, shut, now, wait))
             m["evening"] = str(local.date())
-    m["open"] = sorted(t["id"] for t in out) if out or not know_o else sorted(know_o)
-    m["closed"] = [t["id"] for t in shut] if len(shut) >= len(know_c) else m["closed"]           # a book that could not be read forgets nothing
+    have, gone = {t["id"] for t in out}, {t["id"] for t in shut}             # a book that could not be read forgets nothing, and nothing goes out twice
+    m["open"] = sorted(have | (know_o - gone if UNREAD or not out else set()))
+    m["closed"] = m["closed"] + [t["id"] for t in shut if t["id"] not in know_c]
     for x in m["messages"]:
         if x["state"] == "new" and x["id"].startswith("test-"):
             x.update(at=now.isoformat(), quiet=quiet)                       # the test waits until the messenger is ready for it

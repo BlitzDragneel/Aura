@@ -91,3 +91,16 @@ def test_no_prices_means_no_trade(tmp_path):
 
 def test_not_before_the_start(tmp_path):
     assert W.main(tmp_path, clock=Clock("2026-12-24 12:00+00:00")) is None
+
+
+def test_after_a_loss_it_still_buys_the_next_crash_with_its_own_money(tmp_path):
+    """found on 24 Dec: a tenth of 49 dollars is under the smallest order, so after one loss it would never have bought again"""
+    H = market(F.COINS, F.COINS[:12])
+    f = tmp_path / "books" / "fifty_crash.json"
+    f.parent.mkdir()
+    J = dict(F.fresh(W.NAME, W.TITLE, HIT - pd.Timedelta("2h")), days=[], cash=46.)
+    f.write_text(json.dumps(J))
+    J, _ = go(tmp_path, H, "2027-02-01 09:45", "2027-02-01 11:00")
+    assert len(J["open"]) == 9 and all(p["usd"] == 5. for p in J["open"]) and sum(p["usd"] for p in J["open"]) <= 46
+    seen = [(x["day"], x["market"]) for x in J["left_out"]]
+    assert seen and len(seen) == len(set(seen))                                                # written down once a day, not every minute

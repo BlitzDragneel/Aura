@@ -209,6 +209,8 @@ def test_upscout_scan_equals_bar_by_bar():
     pytest.importorskip("lightgbm")
     st = S.load("upscout_watch")
     syms = [s for s in UP_COINS if os.path.exists(f"{bt.DATA}/1h/{s}.parquet")]
+    if not syms:
+        pytest.skip("no saved candles on this machine")
     data = {s: B.load_coin(s)[0] for s in syms}
     data = {s: d[(d.index >= U0 - pd.Timedelta(hours=st.lookback)) & (d.index < U1)] for s, d in data.items()}
     full = st.scan(data, U0, U1)
