@@ -51,6 +51,9 @@ jobs:
       - name: Weak close on US500 and US30 (a paper book of its own, books/)
         working-directory: code
         run: mkdir -p ../state/books; python -m edges.bots.weak_close ../state || echo "$(date -u '+%Y-%m-%d %H:%M') bots.weak_close failed" | tee -a ../state/books/failures.log
+      - name: Month-end bonds (a paper book of its own, books/)
+        working-directory: code
+        run: python -m edges.bots.month_end_bonds ../state || echo "$(date -u '+%Y-%m-%d %H:%M') bots.month_end_bonds failed" | tee -a ../state/books/failures.log
       - name: Paper trades opened or closed since the last run (messages for the owner's private Telegram)
         working-directory: code
         run: mkdir -p ../state/alerts; python -m edges.alerts.paper_trades ../state || echo "$(date -u '+%Y-%m-%d %H:%M') alerts.paper_trades failed" | tee -a ../state/alerts/failures.log
