@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 24 Dec 3:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 24 Dec 3:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -11,10 +11,10 @@ Last 30 days: 19 alarms, 3 with a rule firing, 3 early paper trades.
 | 24 Dec 3:12 PM | OP: one market, cause unknown | alarm | 4 min later | looked, no rule fired |  |  |  |
 | 24 Dec 2:41 PM | ETH: one market, cause unknown | alarm | 5 min later | looked, no rule fired |  |  |  |
 | 24 Dec 2:38 PM | HBAR, DOT: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
-| 24 Dec 2:27 PM | OIL: one market, cause unknown | alarm | 4 min later | looked, no rule fired |  |  |  |
-| 24 Dec 11:22 AM | BNB, BTC, ETH, DOGE and 5 more: several coins together, cause unknown | alarm | 9 min later | looked, no rule fired | -0.27% |  |  |
-| 24 Dec 11:21 AM | SUI, BTC, ETH, DOGE and 5 more: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | -0.12% |  |  |
-| 24 Dec 11:20 AM | ETH, BTC, DOGE, LINK and 5 more: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired | -0.98% |  |  |
+| 24 Dec 2:27 PM | OIL: one market, cause unknown | alarm | 4 min later | looked, no rule fired | BTC -0.96% |  |  |
+| 24 Dec 11:22 AM | BNB, BTC, ETH, DOGE and 5 more: several coins together, cause unknown | alarm | 9 min later | looked, no rule fired | -0.27% | -2.25% |  |
+| 24 Dec 11:21 AM | SUI, BTC, ETH, DOGE and 5 more: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | -0.12% | -3.43% |  |
+| 24 Dec 11:20 AM | ETH, BTC, DOGE, LINK and 5 more: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired | -0.98% | -3.53% |  |
 | 24 Dec 11:18 AM | GBPUSD: a slow big move | strong | 0 min later | looked, no rule fired | BTC -0.30% | BTC -2.96% |  |
 | 24 Dec 11:15 AM | DOT, ADA, WIF: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | -0.38% | -4.02% |  |
 | 24 Dec 11:14 AM | ADA, XLM, WIF, DOT: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired | -0.67% | -3.65% |  |
