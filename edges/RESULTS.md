@@ -1035,3 +1035,14 @@ Gold closes at a 20-day high, silver does not; buy silver. 2000-2026, net bp (we
 One day late is worse (-26, -26, -29). Above silver's drift: +1, -4, -13. When both break out: -17, +2, +15.
 Mirror (gold at a 20-day low, silver not, short silver 3 days): -73 (-3.0), n 180: silver tended to RISE instead. By period, gross: -98, -55, -24 bp, so it has been
 fading, and against silver's drift t is only -1.95. Buying it would be a flip chosen after the fact on spent data, worth about 14 bp after costs lately: not pursued.
+
+## E205 NAS100 around Fed decisions and first Fridays (24 Dec 2026): FAIL; the Fed-day effect was real and has faded
+263 scheduled decision days 1994-2026 from federalreserve.gov (`edges/data/fomc_dates.csv`, with 2027 dates). Net bp a trade (weekly t):
+| trade (one day) | all | 1994-2004 | 2005-15 | 2016-26 |
+|---|---|---|---|---|
+| F1 close before to decision-day close | +32 (3.2) | +33 (1.6) | +48 (3.3) | **+16 (1.0)** |
+| F2 the day before that | +2 (0.2) | -4 | +2 | +8 (0.6) |
+| F3 the day after the decision | +2 (0.2) | +49 (1.8) | -27 (-1.6) | -16 (-1.0) |
+| J1 first Friday (stand-in for the jobs report) | +12 (1.3) | +42 (2.0) | -4 | -3 |
+F1 clears the all-years bar, luck (0.2%) and excess (3.0) but not the recent period; S&P, Russell and US30 together are -3 bp since 2016. It matches a known paper's
+effect fading after publication. CPI not tested: bls.gov refuses automated visits. A time-zone bug and six missed month-crossing meetings were fixed mid-run (noted in the plan).
