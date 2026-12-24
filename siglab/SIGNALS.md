@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-24 12:46 UTC
+Updated 2026-12-24 13:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ Updated 2026-12-24 12:46 UTC
 | DOGEUSD S1 | 39 | 0.256 | 2.21 | 0.821 | CONFIDENT |
 | DOGEUSD S2 | 39 | 0.018 | 0.14 | 0.692 | PROMISING |
 | DOGEUSD S3 | 37 | 0.061 | 0.44 | 0.703 | PROMISING |
-| DOGEUSD S4 | 38 | -0.163 | -1.24 | 0.579 | PAPER |
+| DOGEUSD S4 | 39 | -0.156 | -1.21 | 0.59 | PAPER |
 | DOGEUSD S5 | 22 | -0.046 | -0.26 | 0.636 | PAPER |
 | DOGEUSD S6 | 29 | -0.056 | -0.41 | 0.69 | PAPER |
 | DOGEUSD S7 | 20 | -0.009 | -0.06 | 0.75 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-24 12:46 UTC
 
 ## Latest signals
 
-- 24 Dec 12:15 DOGEUSD sell S4 @ 0.05022 SL 0.050607 → open
+- 24 Dec 12:15 DOGEUSD sell S4 @ 0.05022 SL 0.050607 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 249 closed, avg -0.11R, 65% won.
 - 24 Dec 11:30 XRPUSD buy S1 @ 0.7883 SL 0.782814 → open
 - 24 Dec 10:30 BNBUSD buy S4 @ 461.8 SL 458.97 → open
 - 24 Dec 09:00 ADAUSD sell S3 @ 0.1308 SL 0.131921 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 292 closed, avg -0.05R, 66% won.
