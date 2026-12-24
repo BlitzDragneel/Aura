@@ -25,6 +25,7 @@ jobs:
         run: |
           gh workflow run omega-paper-bot.yml --repo "$GITHUB_REPOSITORY" --ref main || true
           gh workflow run omega-alarm-look.yml --repo "$GITHUB_REPOSITORY" --ref main || true
+          gh workflow run omega-crash-watch.yml --repo "$GITHUB_REPOSITORY" --ref main || true
       - uses: actions/checkout@v4
         with: { ref: "${{ env.CODE_REF }}", path: code }
       - uses: actions/checkout@v4

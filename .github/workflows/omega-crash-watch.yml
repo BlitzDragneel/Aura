@@ -1,0 +1,43 @@
+# The crash watch: every 15 minutes it checks how hard 29 coins are falling. In a calm market it looks once and ends. When the market is falling hard it
+# looks every minute until the next start, and buys a market-wide crash in a pretend 50 dollar account (books/fifty_crash.json on 'bot-state').
+# PAPER ONLY: no keys exist here, so no order can ever be placed.
+name: OMEGA crash watch (every 15 minutes, on paper)
+on:
+  workflow_dispatch: {}          # started by the on-time job omega-assets.yml
+permissions:
+  contents: write
+concurrency:
+  group: omega-crash-watch
+  cancel-in-progress: false
+env:
+  CODE_REF: claude/trading-edge-research-bots-gpkvi1
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+        with: { ref: "${{ env.CODE_REF }}", path: code }
+      - uses: actions/checkout@v4
+        with: { ref: bot-state, path: state }
+      - uses: actions/setup-python@v5
+        with: { python-version: "3.12" }
+      - run: pip install --quiet httpx pandas numpy pyarrow
+      - name: Watch
+        working-directory: code
+        run: |
+          mkdir -p ../state/books
+          python -W ignore -m edges.bots.crash_watch ../state 12 || echo "$(date -u '+%Y-%m-%d %H:%M') bots.crash_watch failed" | tee -a ../state/books/crash_failures.log
+      - name: Save
+        working-directory: state
+        run: |
+          git config user.name "omega-crash-watch"; git config user.email "omega-crash-watch@users.noreply.github.com"
+          git add -A books
+          git diff --cached --quiet || git commit -q -m "crash watch $(date -u '+%Y-%m-%d %H:%M')"
+          saved=
+          for i in 1 2 3 4 5; do
+            git push -q origin HEAD:bot-state && { saved=1; break; }
+            git pull -q --rebase origin bot-state || { git rebase --abort || true; break; }
+            sleep $((RANDOM % 5 + 1))
+          done
+          [ -n "$saved" ] || { echo "::error::This run's records were NOT saved to bot-state"; exit 1; }
