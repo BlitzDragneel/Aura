@@ -14,7 +14,9 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Inter:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet" media="print" onload="this.media='all'">
 <script src="./lightweight-charts-5.0.2.js"></script>
-<script>if(!window.LightweightCharts)(function(){var l=document.createElement("script");l.src="https://unpkg.com/lightweight-charts@5.0.2/dist/lightweight-charts.standalone.production.js";l.integrity="sha384-NWTHVp/2n1SsvFhrMDcsRGYu71Cla1UgKADA6+ErV2oklVI3DLjsnXK92nl4Cm+J";l.crossOrigin="anonymous";l.onload=function(){try{OMEGA_HEAVEN.lib()}catch(e){}};document.head.appendChild(l)})()</script>
+<script>if(!window.LightweightCharts)(function g(){if(window.LightweightCharts)return;var l=document.createElement("script");l.src="https://unpkg.com/lightweight-charts@5.0.2/dist/lightweight-charts.standalone.production.js";l.integrity="sha384-NWTHVp/2n1SsvFhrMDcsRGYu71Cla1UgKADA6+ErV2oklVI3DLjsnXK92nl4Cm+J";l.crossOrigin="anonymous";l.onload=function(){try{OMEGA_HEAVEN.lib()}catch(e){}};l.onerror=function(){l.remove();addEventListener('online',g,{once:true});setTimeout(g,60000)};document.head.appendChild(l)})();
+/* v6.5.126: no answer, or an error page in place of data, is said in plain words wherever OMEGA shows it */
+(function(){var f=window.fetch,j=Response.prototype.json;if(f)window.fetch=function(){return f.apply(this,arguments).catch(function(e){throw e instanceof TypeError?new TypeError('no answer'):e})};Response.prototype.json=function(){return j.apply(this,arguments).catch(function(e){throw e instanceof SyntaxError?new Error('the answer was not data'):e})}})()</script>
 <style>
 :root{
 --bg:#0A0D12; --panel:#11151B; --panel2:#161B23; --border:#212834;
@@ -278,6 +280,8 @@ details.settings-panel summary{cursor:pointer; font-family:'Space Grotesk',sans-
 @media (max-width:1020px){ .grid{grid-template-columns:1fr;} }
 .chart-panel{background:var(--panel); border:1px solid var(--border); border-radius:10px; padding:16px; display:flex; flex-direction:column;}
 .chart-header{display:flex; justify-content:space-between; align-items:center; margin-bottom:10px; font-size:11.5px; color:var(--text-dim); font-family:'IBM Plex Mono',monospace;}
+.grid>*{min-width:0;}
+@media (max-width:640px){ .chart-header{flex-wrap:wrap; gap:6px;} .chart-header>span{min-width:0; max-width:100%;} }
 .chart-header b{color:var(--text); font-family:'Space Grotesk',sans-serif; letter-spacing:.04em;}
 #chart{height:400px; border-radius:6px; overflow:hidden;}
 .mtf-strip{display:flex; gap:10px; margin-top:14px;}
@@ -1991,7 +1995,7 @@ window.__omegaCostShare = function(commPct, plan){ var c = +commPct; if(!(c >= 0
 <!-- Mobile header (logo + hamburger) -->
 <header class="mobile-header">
 <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">☰</button>
-<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.126 · build 2026-12-24 17:00 UTC</small></div>
+<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.126 · build 2026-12-24 21:00 UTC</small></div>
 </header>
 <!-- Sidebar -->
 <nav class="sidebar" id="sidebar">
@@ -11789,7 +11793,7 @@ setInterval(renderOverview, 30000);
   // surviving a reload, repeats folded into one line), with what to do, and shown with the
   // self-test and storage state under Settings → Diagnostics. Anything that looks like a key or
   // token is blanked before it is stored.
-  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.126 \u00b7 build 2026-12-24 17:00 UTC';   // rewritten by the build stamp on every release
+  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.126 \u00b7 build 2026-12-24 21:00 UTC';   // rewritten by the build stamp on every release
   function redact(s){ return String(s==null?'':s).replace(/((?:api_?key|apikey|key|token|secret|auth|password)=)[^&\s"']+/gi,'$1…').replace(/sk-ant-[A-Za-z0-9_\-]+/g,'sk-ant-…').replace(/Bearer\s+[A-Za-z0-9._\-]+/g,'Bearer …').slice(0,300); }
   function fixFor(msg){ var m = String(msg);
     if(/quota|QuotaExceeded/i.test(m)) return 'Storage full: old simulated journal rows move to the archive automatically; export a backup if this repeats.';
@@ -12737,8 +12741,8 @@ window.omegaTfEntryClass = function(tf){
       return d.innerHTML.indexOf('<img')===-1;
     });
     /* 7. charting library present (external CDN dependency) */
-    t('LightweightCharts loaded', function(){
-      return (typeof LightweightCharts!=='undefined') || WARN('Not loaded — Analysis/Simulation/Growth charts will not render (offline or CDN blocked). CREED still works: its chart, gates, journal and backtest do not depend on this library.');
+    t('Chart library loaded', function(){
+      return (typeof LightweightCharts!=='undefined') || WARN('Not loaded: no signal when OMEGA opened. It is tried again every minute; charts appear when it arrives. CREED works without it.');
     });
     /* 8. clock sanity (guards against wildly wrong device time corrupting ts fields) */
     t('clock sanity', function(){
@@ -12897,13 +12901,10 @@ window.omegaTfEntryClass = function(tf){
       RESULTS.forEach(function(r){ console.log((r.status==='fail'?'✗':r.status==='warn'?'!':'✓')+' '+r.name+(r.note?' — '+r.note:'')); });
       console.groupEnd();
     }catch(e){}
-    if(fails.length || warns.length){
+    if(fails.length){
       var bn=document.createElement('div');
-      bn.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99999;padding:8px 14px;font:600 12px Inter,system-ui,sans-serif;display:flex;gap:12px;align-items:center;justify-content:space-between;'
-        + (fails.length? 'background:#3a0f16;color:#FF8A94;border-top:1px solid #FF4D5E;' : 'background:#3a2c0f;color:#F0C97B;border-top:1px solid #F0A93B;');
-      var msg = fails.length
-        ? 'SELF-TEST FAILED: ' + fails.map(function(r){return r.name+(r.note?' ('+r.note+')':'');}).join(' · ')
-        : 'Self-test warning: ' + warns.map(function(r){return r.name+' — '+r.note;}).join(' · ');
+      bn.style.cssText='position:fixed;left:0;right:0;bottom:0;z-index:99999;padding:8px 14px;font:600 12px Inter,system-ui,sans-serif;display:flex;gap:12px;align-items:center;justify-content:space-between;background:#3a0f16;color:#FF8A94;border-top:1px solid #FF4D5E;';
+      var msg = 'SELF-TEST FAILED: ' + fails.map(function(r){return r.name+(r.note?' ('+r.note+')':'');}).join(' · ');
       var s=document.createElement('span'); s.textContent=msg; bn.appendChild(s);
       var x=document.createElement('button'); x.textContent='dismiss';
       x.style.cssText='background:transparent;border:1px solid currentColor;color:inherit;border-radius:4px;padding:2px 10px;cursor:pointer;font:inherit';
@@ -13717,8 +13718,9 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     }
     var words = { ready:'Setup confirmed', armed:'Swept — waiting', none:'Stand down', void:'No trade',
                   'counter-trend': a.flagReason==='session' ? 'Confirmed — off session' : 'Confirmed — against trend' };
-    if(v) v.setAttribute('data-v', a.verdict);
-    if(w) w.textContent = words[a.verdict] || '—';
+    var ov = a.verdict === 'ready' && isOver(a);   // still a CREED setup, but price has finished it: the page says so too
+    if(v) v.setAttribute('data-v', ov ? 'void' : a.verdict);
+    if(w) w.textContent = ov ? 'Confirmed earlier, over now' : words[a.verdict] || '—';
     if(t) t.textContent = a.reasons.join(' ');
 
     // Entry/stop/target/RR attached directly to the verdict, right at the
@@ -13740,7 +13742,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
           try{ var fb = el('clFill'); if(!fb){ fb = document.createElement('div'); fb.id = 'clFill'; fb.style.margin = '10px 0 0'; strip.insertBefore(fb, strip.firstChild); }
             var trk = null; pendingSignals.forEach(function(p){ if(p.symbol === symbolNow() && p.dir === a.direction && Math.abs(p.entry - a.levels.entry) <= Math.abs(a.levels.entry)*1e-6) trk = p; });
             var sgF = a.direction === 'long' ? 1 : -1, reached = trk ? trk.fillAt != null : (pxNow > 0 && sgF*(pxNow - a.levels.entry) <= 0);
-            fb.innerHTML = reached ? '<span class="es-chip good">Active</span> <span class="hint">Price has traded at the entry ' + px(a.levels.entry) + (trk && trk.fillAt ? ' (' + new Date(trk.fillAt).toLocaleTimeString() + ')' : '') + '.</span>'
+            fb.innerHTML = ov ? '<span class="es-chip bad">Over</span> <span class="hint">Not a trade now: ' + ov + '.</span>' : reached ? '<span class="es-chip good">Active</span> <span class="hint">Price has traded at the entry ' + px(a.levels.entry) + (trk && trk.fillAt ? ' (' + new Date(trk.fillAt).toLocaleTimeString() + ')' : '') + '.</span>'
               : '<span class="es-chip warn">Waiting to fill</span> <span class="hint">Limit at ' + px(a.levels.entry) + ', price now ' + px(pxNow) + '. Not a trade until price trades there; dropped if the target trades first or after a day.</span>'; }catch(eF){}
           if(nB > 0 && pxNow > 0){ var rk = Math.abs(a.levels.entry - a.levels.stop), sg = a.direction === 'long' ? 1 : -1, mv = rk > 0 ? sg*(pxNow - a.levels.entry)/rk : 0, thru = sg*(pxNow - a.levels.stop) <= 0, done = sg*(pxNow - a.levels.target) >= 0, rrNow = Math.abs(a.levels.target - pxNow)/Math.max(1e-12, Math.abs(pxNow - a.levels.stop));
             stl.style.display = 'block'; stl.innerHTML = '<b>The entry above is the close of the acceptance candle, ' + (nB*15 >= 60 ? (nB*15/60).toFixed(1) + ' hours' : (nB*15) + ' minutes') + ' ago.</b> Price now: ' + px(pxNow) + ' (' + (mv >= 0 ? '+' : '') + mv.toFixed(2) + 'R from that entry). ' + (thru ? 'It is already through the stop.' : done ? 'It has already reached the target.' : 'Taken at this price with the same stop and target, the R:R is ' + fmt(rrNow, 2) + ' : 1.') + ' In the 3-year replays, setups shown late did far worse taken at the price when shown than the headline (which counts them from the acceptance close) — see Autopilot → CREED history.'; }
@@ -15058,7 +15060,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
            (function(){ var t3 = tierPlanIfOn(a.direction, a.levels.entry, a.levels.target, Math.abs(a.levels.entry-a.levels.stop));
              return t3 ? 'TP1    ' + fmt(t3.tp1, d) + '  (' + fmt(t3.r1,2) + 'R, 1/3)\n' + 'TP2    ' + fmt(t3.tp2, d) + '  (' + fmt(t3.r2,2) + 'R, 1/3)\n' + 'TP3    ' + fmt(t3.tp3, d) + '  (' + fmt(t3.r3,2) + 'R, 1/3)\n' : 'Target ' + fmt(a.levels.target, d) + '\n'; })() +
            'R:R    ' + fmt(a.levels.rr,2) + ' : 1\n' +
-           'Swept  ' + (a.sweep ? a.sweep.level.name : '-') + '\n' +
+           'Swept  ' + (a.sweep ? a.sweep.level.name : '-') + '\n' + (isOver(a) ? 'NOT A LIVE SETUP: ' + isOver(a) + '\n' : '') +
            'Score  ' + sc + '/100' + (a.verdict!=='ready' ? '  (' + a.verdict + ')' : '') + '\n' +
            'Trend  ' + (a.trend ? a.trend.dir : '-') + '  ' + (sessionOf(Math.floor(Date.now()/1000))||'') + '\n' +
            new Date().toLocaleString();
@@ -15128,7 +15130,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     var msg = el('creedLiveMsg'), a = S.a;
     if(livePos){ if(msg) msg.textContent = 'A live trade is already open. Close or discard it before taking another — the method takes one at a time.'; return; }
     if(!a || !a.levels){ if(msg) msg.textContent = 'No confirmed setup with resolved levels to take.'; return; }
-    var offMethod = a.verdict === 'ready' ? null : a.verdict === 'counter-trend' ? (a.flagReason === 'session' ? 'outside your session window' : 'against the 4-hour trend') : 'not a confirmed setup';
+    var offMethod = isOver(a) ? 'over: ' + isOver(a) : a.verdict === 'ready' ? null : a.verdict === 'counter-trend' ? (a.flagReason === 'session' ? 'outside your session window' : 'against the 4-hour trend') : 'not a confirmed setup';
     if(offMethod && typeof window.confirm === 'function' && !window.confirm('This setup is ' + offMethod + '. CREED as taught would not take it. Record it as a live trade anyway?')){ if(msg) msg.textContent = 'Not taken.'; return; }
     var bd = creedBreakdown(a);
     livePos = {
@@ -16470,6 +16472,8 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     slotQueue = p.catch(function(){});
     return p;
   }
+  var mktGen = 0;   // rises when the market is changed, so a load that was already running throws its candles away
+  function isOver(a){ return a && a.levels && window.OMEGA_OVER ? window.OMEGA_OVER(a.direction, a.levels, S.m15, a.acceptance && a.acceptance.at) : null; }
   function snapshotS(){ return { ran:S.ran, m4:S.m4, m1:S.m1, m15:S.m15, spot:S.spot, ts:S.ts, a:S.a, err:S.err, sym:S.sym }; }
   function emptyS(){ return { ran:false, m4:null, m1:null, m15:null, spot:null, ts:null, a:null, err:null, sym:null }; }
   function applySlotInputs(i){
@@ -16532,6 +16536,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(!st || !st.ran) return { sym:sl.symbol, verdict:'not loaded', cls:'', dir:'', age:'' };
     var a = st.a || {};
     var v = st.err ? 'error' : (a.verdict || 'none');
+    if(v === 'ready' && window.OMEGA_OVER(a.direction, a.levels, st.m15, a.acceptance && a.acceptance.at)) v = 'over';
     var ageS = st.ts ? Math.round((Date.now()-st.ts)/1000) : null;
     return {
       sym: sl.symbol, verdict: v,
@@ -16575,7 +16580,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
             var a = S.a;
             if(a && a.verdict === 'ready' && a.levels && a.sweep){
               var sig = symbolNow() + '|' + a.sweep.time + '|' + a.direction;
-              if(sig !== slotAlertSig[i]){
+              if(sig !== slotAlertSig[i] && !isOver(a)){
                 slotAlertSig[i] = sig;
                 found.push(symbolNow() + ' ' + a.direction.toUpperCase());
                 notify('CREED setup confirmed \u2014 ' + symbolNow() + ' (slot ' + (i+1) + ')',
@@ -16600,14 +16605,19 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   // market — and its old candles are discarded rather than shown under the
   // new name.
   function onSlotInputsChanged(){
-    var sl = slots[activeSlot];
-    sl.asset = (el('creedAsset')||{}).value || sl.asset;
-    sl.symbol = symbolNow();
-    saveSlots();
-    Object.assign(S, emptyS());
-    slotState[activeSlot] = null;
+    var asset = (el('creedAsset')||{}).value, sym = symbolNow(), away = SUPPRESS_RENDER;   // away: another slot is being refreshed behind the page
+    mktGen++;
+    function take(){
+      var sl = slots[activeSlot];
+      sl.asset = asset || sl.asset;
+      sl.symbol = sym;
+      saveSlots();
+      Object.assign(S, emptyS());
+      slotState[activeSlot] = null;
+    }
+    if(!away) take();
     renderWatch();
-    return queued(run).then(function(){ renderWatch(); });
+    return queued(function(){ if(away){ take(); applySlotInputs(activeSlot); } return run(); }).then(function(){ renderWatch(); });
   }
 
   // ── journal narrative ─────────────────────────────────────────────
@@ -16871,7 +16881,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     var a = S.a;
     var open = livePos ? 1 : 0;
     try{ BOTS.forEach(function(x){ if(x.state() && x.state().pos) open++; }); }catch(e){}
-    if(a && a.verdict==='ready') setBadge('creedPaneBadge-trade', 'setup', 'good');
+    if(a && a.verdict==='ready' && !isOver(a)) setBadge('creedPaneBadge-trade', 'setup', 'good');
     else if(open) setBadge('creedPaneBadge-trade', open + ' open', 'good');
     else setBadge('creedPaneBadge-trade', '', '');
     var ns = 0, nr = 0; try{ ns = pendingSignals.length; nr = pendingRejected.length; }catch(e){}
@@ -17325,11 +17335,12 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     var btn = el('creedRunBtn');
     if(btn) btn.disabled = true;
     S.err = null;
+    var gen = mktGen, m4, m1, m15;
     try{
       status('Fetching 4H…');
-      S.m4 = await fetchTF('4h', Math.max(60, rule.lookback|0));
+      m4 = await fetchTF('4h', Math.max(60, rule.lookback|0));
       status('Fetching 1H…');
-      S.m1 = await fetchTF('1h', 250);
+      m1 = await fetchTF('1h', 250);
       status('Fetching 15M…');
       // Must cover the configured scan window, not a fixed 200 — the whole
       // point of widening the multi-event scan to scanBars (default 400)
@@ -17337,7 +17348,9 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       // some level failed. Fetching only 200 bars here would silently cap
       // the live page's effective reach at half of what Settings says,
       // no matter how far back the engine is told to look.
-      S.m15 = await fetchTF('15m', Math.max(200, (rule.scanBars|0 || 400) + 20));
+      m15 = await fetchTF('15m', Math.max(200, (rule.scanBars|0 || 400) + 20));
+      if(gen !== mktGen) throw new Error('changed');
+      S.m4 = m4; S.m1 = m1; S.m15 = m15;
       S.spot = S.m15[S.m15.length-1].c;
       S.ts = Date.now();
       S.sym = symbolNow();   // which market these bars belong to
@@ -17364,6 +17377,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       banner(null);
       status(symbolNow() + ' · ' + (isCrypto() ? 'Binance' : window.OMEGA_LAPI.srcName()) + ' · ' + new Date(S.ts).toLocaleTimeString());
     }catch(e){
+      if(gen !== mktGen){ Object.assign(S, emptyS()); S.err = 'the market was changed while it was loading'; if(btn) btn.disabled = false; return; }   // the new market is next in the queue
       S.err = e && e.message ? e.message : String(e);
       S.a = null;
       status(S.err);
@@ -17371,6 +17385,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     }
     if(btn) btn.disabled = false;
     render();
+    if(!SUPPRESS_RENDER) renderWatch();   // whoever started the run, the market's own tab says so
   }
 
   function logTrade(result){
@@ -23304,7 +23319,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function wire(){
     var host = el('opJobs');
     if(host) host.addEventListener('click', function(e){ var t = e.target; if(!t || !t.getAttribute) return;
-      var r = t.getAttribute('data-op-run'); if(r){ runNow(r); return; }
+      var r = t.getAttribute('data-op-run'); if(r){ var oj = byId(r), w = oj && LANES[laneOf(oj)].busy; t.disabled = true; t.textContent = w ? 'Next in line' : 'Started'; runNow(r).then(render); return; }   // the press is answered at once
       var en = t.getAttribute('data-op-en'); if(en){ setEnabled(en, t.checked); } });
     if(host) host.addEventListener('change', function(e){ var t = e.target; var en = t && t.getAttribute && t.getAttribute('data-op-en'); if(en) setEnabled(en, t.checked); });
     var b = el('opChoose'); if(b) b.addEventListener('change', function(){ st.chooseWl = b.checked; save(); record('analysis', 'setting', b.checked ? 'Allowed to choose the Analysis watchlist (the 10 markets with the most going on).' : 'Analysis watchlist left to you.'); render(); });
@@ -23701,7 +23716,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function lsSet(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
   var LAST_KEY = 'omega_research_pkg_last_v1';
   function L(){ return window.OMEGA_LAB; }
-  var BUILD = 'v6.5.126 \u00b7 build 2026-12-24 17:00 UTC';   // rewritten by the build stamp on every release
+  var BUILD = 'v6.5.126 \u00b7 build 2026-12-24 21:00 UTC';   // rewritten by the build stamp on every release
   function buildStamp(){ return BUILD; }
   function status(row){
     if(!row) return 'NOT TESTED';
@@ -26909,7 +26924,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     return { mode: c.mode === 'risk' ? 'risk' : 'margin', start: c.equity > 0 ? +c.equity : 100, marginPct: c.marginPct > 0 ? clamp(+c.marginPct, 0.5, 100) : 5,
              lev: c.lev > 0 ? clamp(Math.round(+c.lev), 1, MAX_LEV) : 10, riskPct: c.riskPct > 0 ? clamp(+c.riskPct, 0.1, 50) : 1,
              takerPct: c.takerPct > 0 ? +c.takerPct : feeDefault(), ownFee: c.takerPct > 0, mmr:ASSUMED_MMR, maxPos: c.maxPos > 0 ? +c.maxPos : MAX_POS }; }
-  function setCfg(k, v){ var c = lsGet(CFG_KEY, {}); if(k === 'mode') c.mode = v; else if(v > 0 && isFinite(v)) c[k] = +v; else delete c[k]; lsSet(CFG_KEY, c); invalidate(); render(); }
+  function setCfg(k, v){ var c = lsGet(CFG_KEY, {}); if(k === 'mode') c.mode = v; else if(v > 0 && isFinite(v)) c[k] = +v; else delete c[k]; lsSet(CFG_KEY, c); invalidate(); setTimeout(function(){ var f = (document.activeElement || {}).id; render(); f = f && el(f); if(f && f !== document.activeElement) f.focus(); }, 0); }
   function labelOf(S){ return S.mode === 'risk' ? S.riskPct+'% risk a trade' : S.marginPct+'% margin × '+S.lev+'×'; }
 
   function floorStep(q, step){ var n = Math.floor(q/step + 1e-9); return +(n*step).toFixed(10); }
@@ -28244,22 +28259,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     _:{ sigmaAt:sigmaAt, medianAt:medianAt, zAt:zAt, measure:measure, firesAt:firesAt, book:book, settle:settle, hourlyPnl:hourlyPnl, marketPnl:marketPnl, forward:forward, weekOf:weekOf, align:align, topUp:topUp, html:html } };
 })();
 </script>
-<script>/* ═══ PANIC BOUNCE (v6.5.98, v6.5.99) — plan E22's two passes, H1 and H3, grade B: passed fair tests, not yet confirmed (paper) ═══
-   H1: a coin's 24-hour return falls into its own bottom 10% (thresholds from the previous 720 hours, set at 00:00 UTC);
-       a buy limit 2σ below the close (σ = the 168 hourly returns before, at least 120); filled only if a candle in the next
-       3 hours trades below it; sold at the close 24 hours after the fill hour; 0.12% round trip.
-   H3: the 24-hour return in the bottom 5% while at least 20% of the watched coins are in their own bottom 10% in the same
-       hour; bought at the close, sold 24 hours later; 0.20% round trip.
-   Evidence: E22 on 324 perpetuals, 2024 → Oct 2026: H1 +0.36% a trade after costs (t 4.34), H3 +0.22% (t 3.63).
-   E25, the survivorship test, with the 143 delisted perpetuals put back (883 coins, Binance's own archive): H1 +0.32%
-   (t 4.54), H3 +0.30% (t 4.08), both positive in 2024, 2025 and 2026 (H1's 2025 only +0.03%).
-   Caveats: it lives on the big rebounds (without the best 5% of trades each loses about 0.7% a trade) and single trades have
-   lost 77–93%. Run as a 100 USDT account of 5 or 10 USDT seats with a −10% stop (E26, 2021 → Oct 2026, v6.5.99): FAILED,
-   drawdowns of 56–59% and gains in 4 of 6 years; 2021 made most of it and since 2022 the trades average +0.1–0.4% (2026
-   negative). So it stays a paper record. Breadth here counts the 40 watched coins (the test used every perpetual).
-   A volume-0 candle counts as missing (trading halts; Binance keeps writing flat ones after a delisting).
-   Same rules and code as OMEGA Prime's watch (trade-for-trade parity with the research engine). Its own record is stored
-   under omega_panic_v1. Paper only: OMEGA places no orders; it runs while the app is open. */
+<script>/* ═══ PANIC BOUNCE (v6.5.98, v6.5.99) — plan E22's two passes, H1 and H3, grade B: passed fair tests, not yet confirmed (paper) ═══ */
 (function(){
   'use strict';
   var H = 3600e3, FAPI = 'https://fapi.binance.com', KEY = 'omega_panic_v1', XKEY = 'omega_panic_xinfo_v1', N = 40;
@@ -28431,20 +28431,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   window.OMEGA_AUTOCOV = { JOBS:JOBS, register:register };
 })();
 </script>
-<script>/* ═══ MARKET READ (v6.5.89) — the app's own read of a market, and where its liquidity lies ═══
-   For BTC, ETH, SOL, BNB, XRP, gold, DOGE, LINK, LTC, ADA, AVAX (Binance USD-M perpetuals, keyless public data):
-   1. Liquidity where stops gather: yesterday's and last week's highs and lows, today's so far, the 24- and 72-hour range,
-      equal highs/lows (two or more hourly swing points within a small band) and round numbers. Above price: buy stops of
-      shorts and breakout orders; below: sell stops of longs.
-   2. Liquidity that rests in the order book: depth within 0.5%, 1% and 2% each side, and the biggest walls within 2%.
-   3. Who is crowded: funding, open-interest change over 24 hours, the accounts' long/short ratio.
-   4. A plain read that ends with what the research supports (plan E12: stops just beyond obvious highs/lows are swept and
-      reversed only slightly more than elsewhere, about 1 stop-out in 100; trading breakouts and fakeouts lost after costs;
-      the one rule that passed is the climax reversal). It describes; it does not predict.
-   5. Level memory: every hour (Autopilot) the nearest pools of BTC and ETH (and any market read) are remembered and, after
-      24 hours, checked: did price reach them? The page shows how often each kind of level was reached — the app's own,
-      forward measurement. Also: Market Watch's finished days are checked, and a full recorded day prompts an export.
-   OMEGA places no orders. */
+<script>/* ═══ MARKET READ (v6.5.89) — the app's own read of a market, and where its liquidity lies ═══ */
 (function(){
   'use strict';
   var H = 3600e3, FAPI = 'https://fapi.binance.com', CFG = 'omega_mread_cfg_v1', MEM = 'omega_mread_mem_v1', DAYS = 'omega_mwdays_v1';
@@ -28596,18 +28583,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   window.OMEGA_MREAD = { render:render, onShow:onShow, refresh:refresh, read:read, state:function(){ return state; }, MARKETS:MARKETS, JOBS:JOBS, _:{ analyze:analyze, rowsOf:rowsOf, remember:remember, resolve:resolve, checkDays:checkDays, roundStep:roundStep, html:html } };
 })();
 </script>
-<script>/* ═══ DAILY PLAN (v6.5.91) — the market now, which side to trade, and a plan per coin, followed to its result ═══
-   For BTC, ETH, SOL, BNB, XRP. The market state uses plan E8's definitions on the five coins' own daily index (Binance
-   USD-M daily closes): DEPRESSED (below the 200-day average and −15% in 30 days), BOOMING (above it and +25%), CORRECTING
-   (above it and −8% in 7 days), CONSOLIDATING (quiet: 30-day volatility below its yearly median and |30-day| < 10%),
-   NORMAL otherwise; plus uptrend/downtrend (above/below the 200-day average) and "falling this week" (7-day ≤ −5%).
-   Side: BOOMING → longs; DEPRESSED → shorts; CORRECTING → longs at the liquidity below (a dip in an uptrend); otherwise
-   follow the trend when the coin agrees (above its 200-hour average for longs, below for shorts), else stand aside.
-   Plan: entry at the nearest liquidity pool on the with-trend side (Market Read's levels, within 3 hourly ranges), stop
-   half a range beyond it, target the nearest pool on the other side; shown only at reward-to-risk ≥ 1.5.
-   GRADE C, UNPROVEN: the trend and sweep rules this resembles failed fair tests. Plan E16 (md5 884bd4e2…) follows every plan
-   to its result on paper (touch of the entry → stop, target or 48 hours; 0.12% costs; R) and judges it once after 50
-   trades or 26 weeks. Grade A signals come only from the climax watch (the one rule that passed). OMEGA places no orders. */
+<script>/* ═══ DAILY PLAN (v6.5.91) — the market now, which side to trade, and a plan per coin, followed to its result ═══ */
 (function(){
   'use strict';
   var H = 3600e3, FAPI = 'https://fapi.binance.com', KEY = 'omega_dplan_v1', COINS = ['BTCUSDT', 'ETHUSDT', 'SOLUSDT', 'BNBUSDT', 'XRPUSDT'], COST = 0.0012;
@@ -28708,20 +28684,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   window.OMEGA_DPLAN = { run:run, render:render, onShow:onShow, state:function(){ return state; }, COINS:COINS, JOB:JOB, _:{ marketState:marketState, planFor:planFor, follow:follow, stats:stats, html:html } };
 })();
 </script>
-<script>/* ═══ RISK GUARD AND GROWTH BOT (v6.5.92) — rules that protect the account, a 100 USDT bot that follows them, automatic exports ═══
-   Risk is what makes money; how it is sized, managed and learned from decides whether it does (in the spirit of Sharran
-   Srivatsaa's teaching on risk). The rules: 0.5% of equity risked per trade (1% after 30 trades without a rule break), at
-   most 2 open, no new trades after −2% in a UTC day or −5% in a week, a pause for review at 20% below the peak.
-   1. Growth Bot (plan E17, md5 27f13c9a…): a paper account of 100 USDT, forward only, that takes every NEW climax-watch trade
-      (grade A) and every NEW Daily Plan paper trade (grade C) under those rules — not frightened: every valid signal within
-      the limits is taken. It only READS the signals' own records (net of their costs); it never changes a signal.
-      Climax trades have no stop, so their risk counts against a 10% adverse move; Daily Plan trades risk the distance to
-      their stop. Binance's 5 USDT minimum order is respected (a smaller trade is skipped and the reason recorded).
-   2. My trades: a pre-trade check for real trades (the size that keeps risk inside the rule, the limits now) and a journal
-      that counts rule breaks, kept separate from the strategy's results.
-   3. Automatic exports: when Market Watch has 3 new full days, or the metals/forex download is complete, the Autopilot
-      saves the research file (browsers may ask for a tap; the page keeps a one-tap button and a notification is sent).
-   OMEGA places no orders. */
+<script>/* ═══ RISK GUARD AND GROWTH BOT (v6.5.92) — rules that protect the account, a 100 USDT bot that follows them, automatic exports ═══ */
 (function(){
   'use strict';
   var H = 3600e3, KB = 'omega_rguard_bot_v1', KM = 'omega_rguard_mine_v1', KX = 'omega_rguard_exports_v1';

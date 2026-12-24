@@ -29,3 +29,8 @@ Change notes, 24 December 2026
 - The note before big events (60 minutes before) is a choice, NOT a tested window. The spread note (30 minutes after) is backed by the test.
 - The official dates (`calendar.ts`, to July 2027) win over the weekly calendar. Refresh monthly; relearn the range every three months.
 - Not built, because it was not in the brief: anything that says up, down, buy or sell. Every such rule failed its test.
+
+## 24 December, debugging round (in the private build with OMEGA 6.5.126)
+- The alarm line only joins alarms of the same kind: a coin's five-minute jolt is no longer told as part of the day's move.
+- The next-hour range is worked out as soon as a late partner market's candle arrives, instead of being missing for that hour.
+- Known and left: the US labor office refuses an address after 25 questions a day. OMEGA asks about six times, but Railway's address is shared, so it can be refused. It asks again four hours later.
