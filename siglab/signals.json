@@ -120720,14 +120720,22 @@
     3629.18
    ],
    "R": 13.229,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-24",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 3613.5,
+   "outcome": "TP3",
+   "R_ladder": 0.793,
+   "R_tp1": 0.452,
+   "pips": 104.9,
+   "closed_ms": 1798076700000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 15 min (best 1.3R, worst -0.0R). Lesson so far: stretch fade with the trend: 203 closed, avg +0.03R, 66% won."
   },
   {
    "id": "XAGUSD-S4-1798075800000",
@@ -120858,6 +120866,72 @@
     43.07
    ],
    "R": 0.4607,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "NAS100-S1-1798076700000",
+   "symbol": "NAS100",
+   "setup": "S1",
+   "side": "buy",
+   "why": "uptrend, price closed back above its short average after a dip",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798076700000,
+   "ref_price": 27864.66,
+   "stop": 27764.41,
+   "targets": [
+    27911.78,
+    27954.08,
+    28033.48
+   ],
+   "R": 100.25,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-24",
+   "seen_ms": 1798077657845,
+   "basis": 289.3,
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "LINKUSD-S2-1798077600000",
+   "symbol": "LINKUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798077600000,
+   "ref_price": 7.764,
+   "stop": 7.6881,
+   "targets": [
+    7.8014,
+    7.828,
+    7.864
+   ],
+   "R": 0.07593,
    "status": "open",
    "target_odds": [
     60,
@@ -121617,11 +121691,11 @@
     "grade": "PAPER"
    },
    "XAUUSD S3": {
-    "n": 37,
-    "avg_R": -0.035,
-    "t": -0.36,
-    "win": 0.757,
-    "total_R": -1.29,
+    "n": 38,
+    "avg_R": -0.013,
+    "t": -0.14,
+    "win": 0.763,
+    "total_R": -0.5,
     "grade": "PAPER"
    },
    "XAUUSD S4": {
@@ -121729,11 +121803,11 @@
     "total_R": -13.61
    },
    "S3": {
-    "n": 489,
-    "avg_R": -0.01,
-    "t": -0.27,
+    "n": 490,
+    "avg_R": -0.008,
+    "t": -0.22,
     "win": 0.665,
-    "total_R": -4.82
+    "total_R": -4.03
    },
    "S4": {
     "n": 534,
@@ -121765,13 +121839,13 @@
    }
   },
   "all": {
-   "n": 3046,
+   "n": 3047,
    "avg_R": -0.02,
-   "t": -1.39,
+   "t": -1.37,
    "win": 0.662,
-   "total_R": -61.68
+   "total_R": -60.89
   },
-  "open": 17
+  "open": 18
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -121936,11 +122010,11 @@
    "total_R": 23.46
   },
   "S3 | Asia": {
-   "n": 232,
-   "avg_R": -0.161,
-   "t": -2.9,
-   "win": 0.582,
-   "total_R": -37.34
+   "n": 233,
+   "avg_R": -0.157,
+   "t": -2.83,
+   "win": 0.584,
+   "total_R": -36.55
   },
   "S3 | London": {
    "n": 80,
@@ -121985,11 +122059,11 @@
    "total_R": 16.67
   },
   "S3 | normal": {
-   "n": 288,
-   "avg_R": -0.004,
-   "t": -0.08,
-   "win": 0.656,
-   "total_R": -1.19
+   "n": 289,
+   "avg_R": -0.001,
+   "t": -0.03,
+   "win": 0.657,
+   "total_R": -0.4
   },
   "S3 | vol high": {
    "n": 119,
@@ -122006,18 +122080,18 @@
    "total_R": -11.01
   },
   "S3 | vol normal": {
-   "n": 294,
-   "avg_R": 0.043,
-   "t": 0.83,
-   "win": 0.66,
-   "total_R": 12.59
+   "n": 295,
+   "avg_R": 0.045,
+   "t": 0.88,
+   "win": 0.661,
+   "total_R": 13.38
   },
   "S3 | with trend": {
-   "n": 203,
-   "avg_R": 0.031,
-   "t": 0.51,
-   "win": 0.66,
-   "total_R": 6.2
+   "n": 204,
+   "avg_R": 0.034,
+   "t": 0.57,
+   "win": 0.662,
+   "total_R": 6.99
   },
   "S4 | Asia": {
    "n": 410,
@@ -122323,15 +122397,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S2 against": {
-   "state": "muted",
-   "n": 115,
-   "avg_R": -0.254,
-   "t": -3.87,
-   "win": 0.478,
-   "total_R": -29.18,
-   "signals": 225
-  },
   "S7 against": {
    "state": "muted",
    "n": 41,
@@ -122340,6 +122405,15 @@
    "win": 0.512,
    "total_R": -7.39,
    "signals": 98
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 115,
+   "avg_R": -0.254,
+   "t": -3.87,
+   "win": 0.478,
+   "total_R": -29.18,
+   "signals": 225
   }
  },
  "adapt_log": [
