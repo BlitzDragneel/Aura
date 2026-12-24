@@ -14,13 +14,18 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [x] Weak close on 12 country funds (t 2.5, near miss), 5 commodity funds, 29 coins, 7 currency pairs; slow trend on 32 markets; strong-close shorts below the 200-day average; bonds and gold after
       a 2% share fall: all FAIL. Month-end bond buying: PASS, on paper (`edges/bots/month_end_bonds.py`). 24 Dec.
 - [ ] **Weak close on foreign indices at their OWN close** (Yahoo ^GDAXI ^FTSE ^FCHI ^N225 ^HSI ^AXJO ^KS11, from 1990 where served): the New York funds were a near miss, one frozen rule, fresh prices.
-- [ ] **Month-end bonds abroad**: the same buying by funds in German, UK and Japanese government bond futures or funds. A second market for the only non-share rule that passed.
+- [ ] **Month-end bonds abroad** (two funds outside the US done 24 Dec, right direction, judged t 1.5: only prices of the German, UK or Japanese bonds themselves add anything): the same buying by funds in German, UK and Japanese government bond futures or funds. A second market for the only non-share rule that passed.
 - [ ] **Treasury auction cycle**: US 10- and 30-year bonds sag into an auction and recover after it (published). Auction dates from treasurydirect.gov. Buy the auction-day close, hold 5 days.
 - [ ] **Gold around the US 10-year auction and Fed days**: only if the auction rule passes.
 - [ ] **Bitcoin after its own 5% day**: +4.47% a trade for UpScout after such days, but only 25 weeks and seen afterwards. Lock the plan now, judge on days after 24 Dec 2026 only.
 - [ ] **Oil and gas around weekly stock reports** (Wednesday and Thursday 15:30 UTC; dates are fixed): the day after a big surprise, follow or fade, one version each. A commodity rule with a cause.
 - [ ] **Fear gauge switch for the whole book**: hold the share rules only while ^VIX is under ^VIX3M. One version, judged on the book, not on single rules.
 - [ ] **Currency fix-to-fix**: hourly prices only (never Twelve Data daily). Tokyo 9:55 dollar/yen on days ending in 5 or 0 (published "gotobi").
+
+- [x] Done 24 Dec, don't repeat (RESULTS.md, last two sections): funding income on BTC and ETH, 60/40 rebalancing, oil and gas near against far, VIX near against far, crash bounce on the hardest hit coins,
+      trend with adding, explosion day after a 15% jump.
+- [ ] **Crash bounce with the dead coins in it**: the 24 Dec pass is thin and used only coins that still trade. Same frozen rule on a list as it stood at the time (LUNA, FTT and the rest). One run, no tuning.
+- Every rule that buys at a close: score it at the next open as well, before calling it a pass.
 
 ## Next (queue from 15 Nov, top first)
 - [x] **E189-R2: Astra's audit of E189 on minute data** — run 23 Dec: part C FAIL, bursts mark moves under way, not early (RESULTS.md).

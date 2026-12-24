@@ -1046,3 +1046,22 @@ fading, and against silver's drift t is only -1.95. Buying it would be a flip ch
 | J1 first Friday (stand-in for the jobs report) | +12 (1.3) | +42 (2.0) | -4 | -3 |
 F1 clears the all-years bar, luck (0.2%) and excess (3.0) but not the recent period; S&P, Russell and US30 together are -3 bp since 2016. It matches a known paper's
 effect fading after publication. CPI not tested: bls.gov refuses automated visits. A time-zone bug and six missed month-crossing meetings were fixed mid-run (noted in the plan).
+
+## Daily book, round 3 (24 Dec 2026; plan md5 1ad9404a plus two amendments): nothing new joins the book
+Net of costs. Needed: both periods above zero, judged t 2, overall t 3.
+- **Funding, coin held against a sold perpetual (BTC and ETH, half each):** 14.5% a year 2020-22, 5.7% 2023 to Apr 2026, **2.9% since 2025**, before a 4% cash rate. Meets its marks by the letter (t 4.8, 2.03, 4.7),
+  asleep since 2025. The perpetual rose up to 134% (BTC) and 203% (ETH) in 30 days, so margin needs topping up. Look again when it pays over 10% a year for a month.
+- **60/40 rebalancing pressure (Harvey, Mazzoleni, Melone 2025), SPY against IEF daily:** to 2019 t 4.0, judged t 1.8: **FAIL**. The book with it met all marks, then the pass was withdrawn by a check fixed beforehand:
+  at the next open the book is t 2.55, and the rule alone made nothing in 2023-26. Any rule bought at the close should be scored at the next open too.
+- **Near against far funds:** oil and gas (USO/USL, UNG/UNL) -6.6% a year, **FAIL**. VIXY/VIXM t 0.5, **FAIL**.
+- **Month-end bonds outside the US (BNDX, IAGG):** to 2019 t 2.7, judged 1.5: not confirmed. Index rolls closed on published evidence (gone since about 2012).
+- Twelve Data's DAILY closes for EUR/USD and GBP/USD are wrong (they faked t 5.3). Use hourly.
+
+## Three bold styles, one version each (24 Dec 2026; plan md5 ffc3db0c plus one amendment): one thin pass, two FAIL
+29 coins, hourly, 0.18% round trip plus 0.03% a day funding, entry at the next open.
+- **Crash bounce** (BTC -8% in 24h: buy the 5 hardest hit, hold 48h, one round at a time). Found in 2024-26, judged on 2018-23: +1.89%, 516 trades, weekly t 2.5, beats 100% of random days: **PASS, thin**.
+  Bought an hour later t 1.6; with a dead coin every 40 rounds, 3x costs and an hour late together +0.5%, t 0.6; BTC alone +0.05%, ETH alone +0.5%. Coins that died are not in the data.
+- **Trend with adding** (close over the 20-day high, up to 4 units an ATR14 apart, out under the 10-day low): 2018-22 +9.4%, judged 2023-26 +2.9%, 837 trades, t 1.8: **FAIL**. Lost in 2025 and 2026. Cousin of E200.
+- **Explosion day** (day +15%, top fifth of range, 3x volume; out under the previous day's low or after 10 days): judged +3.3%, 117 trades, t 1.0: **FAIL**.
+**Growing a small account 200 times:** resampled in 30 and 90 day blocks with forced close-outs and smallest orders. With each past gain halved, the best way on an exchange (trend with adding at 5x) gets there
+within three years 2.6% of the time and loses nearly everything 97% of the time; every other rule is under 1.5%. More size only reaches zero sooner. Named versions so far: about 16,025.
