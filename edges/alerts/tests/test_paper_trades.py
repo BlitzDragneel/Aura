@@ -101,3 +101,10 @@ def test_metal_trades_are_told_too(tmp_path):
     (tmp_path / "watch" / "oi_move_okx_XAU.json").write_text(json.dumps(dict(open=o, closed=[])))
     t = P.run(tmp_path, T0 + dt.timedelta(minutes=15))["messages"][-1]["text"]
     assert "Gold short at 3,640" in t and "Stop 3,650, target 3,620" in t
+
+
+def test_the_test_message_waits_and_old_trades_do_not(tmp_path):
+    book(tmp_path, [], []); P.run(tmp_path, T0)
+    book(tmp_path, [pos("a")], []); P.run(tmp_path, T0 + dt.timedelta(minutes=15))
+    m = P.run(tmp_path, T0 + dt.timedelta(hours=4))
+    assert [x["state"] for x in m["messages"]] == ["new", "too old"] and P.when(m["messages"][0]["at"]) == T0 + dt.timedelta(hours=4)
