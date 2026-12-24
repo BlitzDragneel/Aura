@@ -156,8 +156,76 @@
      "ARB": -0.38,
      "BTC": -0.07,
      "ETH": -0.01
+    },
+    "1h": {
+     "INJ": -0.86,
+     "ARB": -0.75,
+     "BTC": 0.39,
+     "ETH": 0.35
     }
    }
+  }
+ },
+ {
+  "id": "20261224T1306Z-HBAR",
+  "utc": "2026-12-24T13:06:00+00:00",
+  "market": "HBAR",
+  "markets": [
+   "HBAR"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.6,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-24T13:16:17.604901+00:00",
+   "minutes_after_alarm": 10.3,
+   "saw": {
+    "HBAR": {
+     "m5": 0.38,
+     "m15": 0.83,
+     "h1": 0.55,
+     "h4": 0.9,
+     "h24": 5.17,
+     "volume_times_usual": 3.5
+    },
+    "BTC": {
+     "m5": -0.07,
+     "m15": 0.07,
+     "h1": 0.53,
+     "h4": 0.86,
+     "h24": 2.65,
+     "volume_times_usual": 4.3
+    },
+    "ETH": {
+     "m5": -0.03,
+     "m15": -0.1,
+     "h1": 0.26,
+     "h4": -0.09,
+     "h24": 3.04,
+     "volume_times_usual": 3.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.191,
+     "INJ": 0.189,
+     "HBAR": 0.179,
+     "AAVE": 0.17,
+     "XLM": 0.166
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "HBAR": 0.04718,
+    "BTC": 48525.3,
+    "ETH": 1567.13
+   },
+   "after": {}
   }
  }
 ]
