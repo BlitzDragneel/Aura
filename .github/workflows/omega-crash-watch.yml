@@ -6,6 +6,7 @@ on:
   workflow_dispatch: {}          # started by the on-time job omega-assets.yml
 permissions:
   contents: write
+  actions: write      # only so a crash trade can start the paper bot, which sends the message
 concurrency:
   group: omega-crash-watch
   cancel-in-progress: false
@@ -30,9 +31,12 @@ jobs:
           python -W ignore -m edges.bots.crash_watch ../state 12 || echo "$(date -u '+%Y-%m-%d %H:%M') bots.crash_watch failed" | tee -a ../state/books/crash_failures.log
       - name: Save
         working-directory: state
+        env: { GH_TOKEN: "${{ github.token }}" }
         run: |
           git config user.name "omega-crash-watch"; git config user.email "omega-crash-watch@users.noreply.github.com"
           git add -A books
+          ids() { python3 -c "import json,sys; d=json.load(sys.stdin); print(*sorted(x['id'] for x in d['open']), '|', len(d['closed']))" 2>/dev/null || echo "|" 0; }
+          was=$( (git show HEAD:books/fifty_crash.json 2>/dev/null || true) | ids); is=$( (cat books/fifty_crash.json 2>/dev/null || true) | ids)
           git diff --cached --quiet || git commit -q -m "crash watch $(date -u '+%Y-%m-%d %H:%M')"
           saved=
           for i in 1 2 3 4 5; do
@@ -41,3 +45,4 @@ jobs:
             sleep $((RANDOM % 5 + 1))
           done
           [ -n "$saved" ] || { echo "::error::This run's records were NOT saved to bot-state"; exit 1; }
+          [ "$was" = "$is" ] || gh workflow run omega-paper-bot.yml --repo "$GITHUB_REPOSITORY" --ref main || true      # tell the owner now, not at the next quarter hour

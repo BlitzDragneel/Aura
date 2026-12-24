@@ -26,10 +26,23 @@ jobs:
           gh workflow run omega-paper-bot.yml --repo "$GITHUB_REPOSITORY" --ref main || true
           gh workflow run omega-alarm-look.yml --repo "$GITHUB_REPOSITORY" --ref main || true
           gh workflow run omega-crash-watch.yml --repo "$GITHUB_REPOSITORY" --ref main || true
+          if [ "$((10#$(date -u +%M)))" -lt 15 ]; then      # once an hour: the two coin scouts, which GitHub's schedule left out for 7 hours at a time
+            gh workflow run omega-scouts.yml --repo "$GITHUB_REPOSITORY" --ref main || true
+            gh workflow run omega-fast-scouts.yml --repo "$GITHUB_REPOSITORY" --ref main || true
+          fi
       - uses: actions/checkout@v4
         with: { ref: "${{ env.CODE_REF }}", path: code }
       - uses: actions/checkout@v4
         with: { ref: bot-state, path: state }
+      - name: Monthly retrains that GitHub's schedule missed (looked at once a day, on the 3rd to the 8th)
+        if: ${{ !inputs.retrain }}
+        env: { GH_TOKEN: "${{ github.token }}" }
+        run: |
+          [ "$(date -u +%H)" = "05" ] && [ "$((10#$(date -u +%M)))" -lt 15 ] && [ "$((10#$(date -u +%d)))" -ge 3 ] && [ "$((10#$(date -u +%d)))" -le 8 ] || exit 0
+          m=$(date -u +%Y-%m)
+          old() { python3 -c "import json,sys; d=json.load(open(sys.argv[1])); sys.exit(0 if str(d[sys.argv[2]])[:7] < sys.argv[3] else 1)" "$1" "$2" "$m"; }
+          if old state/scouts/models/meta.json trained_to; then gh workflow run omega-scouts-retrain.yml --repo "$GITHUB_REPOSITORY" --ref main || true; fi
+          if old state/assets/models/XAU/meta.json trained_at; then gh workflow run omega-assets.yml --repo "$GITHUB_REPOSITORY" --ref main -f retrain=true || true; fi
       - uses: actions/setup-python@v5
         with: { python-version: "3.12" }
       - run: pip install --quiet httpx pandas numpy pyarrow lightgbm scikit-learn
