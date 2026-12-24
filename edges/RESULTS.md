@@ -1107,3 +1107,15 @@ A close beyond the 20-day low (or high), then back inside within 3 days; trade t
 | short the failed high, 10 days | 522 | -0.32 (-2.1) | -0.26 | -0.33 | -0.35 | +0.20 (1.3) | -0.31 (-2.9) |
 Luck 1.3% (300 draws). US30 alone, buy for 5 days, shows t 2.45: one of 20 cells, so expected by chance, and NAS100 beside it shows nothing. Not pursued.
 Shorting a "bull trap" on the daily chart loses money. The 15-minute version had already failed.
+
+## E209 The dip idea on weekly closes, NAS100 and US30 (24 Dec 2026): FAIL, one mild near miss
+Lower weekly closes above the 40-week average, bought at the weekly close; two markets as one book; % a year at 1x net (Newey-West t):
+| rule | trades | bp a trade | since 2005 | to 2004 | 2005-15 | 2016-26 | above drift, t | 18 other indices |
+|---|---|---|---|---|---|---|---|---|
+| A 2 lower, 1 week | 397 | +29 | +2.3 (2.5) | +0.8 | +1.7 | +2.9 (1.9) | 2.2 | +0.3 (0.6) |
+| B 2 lower, to first higher close | 263 | +49 | +2.5 (2.5) | +0.4 | +1.8 | +3.3 (2.1) | 2.1 | +0.6 (1.1) |
+| C 3 lower, 1 week | 136 | +15 | +0.3 (0.6) | +0.5 | +0.7 | -0.1 | 0.4 | -0.1 |
+| D 3 lower, to first higher close | 88 | +32 | +0.5 (1.1) | +0.4 | +0.6 | +0.4 | 0.8 | +0.3 (1.1) |
+| E 3 lower, 4 weeks | 88 | +52 | +1.0 (1.3) | +0.5 | +0.4 | +1.5 | 0.8 | +0.9 (2.1) |
+Luck 2.2%. B needs t 3 (has 2.5) and does not carry over to the other indices; more red weeks make it worse, not better, which a real dip effect should not do.
+Nearly half the entries fall inside a D3 trade, so it is partly the live rule again. Worst single trade -25% (October 1987). No paper record; do not re-test.

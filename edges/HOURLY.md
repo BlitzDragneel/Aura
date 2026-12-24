@@ -37,4 +37,6 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] NAS100 options-expiry week and the week after: E206 FAIL, no better than normal weeks. No more NAS100 calendar rules
 - [x] Bitcoin after strong or weak NAS100 closes: E207 FAIL, no follow-through over 1-3 days
 - [x] Failed daily breaks on all five: E208 FAIL; do not pick out US30 (t 2.45, one of 20 cells)
-- [ ] The dip idea on weekly closes: NAS100 and US30 after two or three lower weekly closes above the 40-week average, held 1-4 weeks (overlaps D3: report both)
+- [x] The dip idea on weekly closes, NAS100 and US30: E209 FAIL (best t 2.5 of 3, nothing on 18 other indices)
+- [ ] The live dip rule D3, unchanged, on Bitcoin (from 2014), with other coins as the second set. Read E200 and assets/BTC/FINDINGS.md first
+- [ ] NAS100 against US30: when one has run far ahead of the other over 5 or 20 days, does the gap close or widen over the next 1-4 weeks
