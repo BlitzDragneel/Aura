@@ -1,7 +1,7 @@
 # Alarms and what the paper bot did
-Updated 25 Dec 12:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 25 Dec 12:45 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
-- **Server alarm feed:** NOT ANSWERING
+- **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
 Last 30 days: 25 alarms, 4 with a rule firing, 5 early paper trades.
