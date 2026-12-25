@@ -8,7 +8,7 @@ Judged ONCE, at 40 finished US500 trades: average above zero, t of at least 2 (b
 The close itself can only be bought a little before it, so each trade also keeps the price that could be had when this ran, minutes after the close
 (`reach_entry`, `reach_exit`, `reach_result`). A buy first seen more than 60 minutes after the close is written down as missed and not counted.
 That price must be traded once the close was final, so after the rule could be known. With none within the hour the next session's open is taken (`reach_entry_from` says
-which), so no trade drops out of that score. `worst_fall_open` also counts the open trade at every close; the stop at 20% stays on finished trades, as frozen.
+which), the report explicitly counts unresolved or older unpriced trades, rather than hiding them. `worst_fall_open` also counts the open trade at every close; the stop at 20% stays on finished trades, as frozen.
 
   python -m edges.bots.weak_close <state_dir>
 """
@@ -72,30 +72,55 @@ def next_open(d, day, now):
 
 
 def waiting(s):
-    """the open and the last finished trade, where a price that could be had is still to come (trades from before this was kept are left alone)"""
+    """Every tracked trade with a reachable leg still unresolved; legacy closed trades remain untouched."""
     out = [(s["open"], "entry", s["open"]["day"])] if s.get("open") and s["open"].get("reach_entry") is None and "reach_entry_from" in s["open"] else []
-    t = s["closed"][-1] if s["closed"] else None
-    if t and "reach_exit_from" in t:
-        out += [(t, k, t[f]) for k, f in (("entry", "day"), ("exit", "exit_day")) if t.get(f"reach_{k}") is None]
+    for t in s["closed"]:
+        if "reach_exit_from" in t:
+            out += [(t, k, t[f]) for k, f in (("entry", "day"), ("exit", "exit_day")) if t.get(f"reach_{k}") is None]
     return out
 
 
 def fill(s, d, end, reach, now):
-    """put in the prices that came after the decision: in the same hour, or else the next session's open. A price once written is never changed"""
+    """Fill all tracked pending legs; never replace an existing price or rewrite legacy/theoretical results."""
     for t, k, day in waiting(s):
         px, on = had(reach, closed_at(day, end), now), day
         src = "after the close"
-        if px is None and next_open(d, day, now):
-            (px, on), src = next_open(d, day, now), "next open"
+        # If the reference day is no longer in the returned history we cannot know
+        # whether the first available open was really the next session.
+        nxt = next_open(d, day, now) if day in d.index else None
+        if px is None and nxt:
+            (px, on), src = nxt, "next open"
         if px is not None:
             t.update({f"reach_{k}": px, f"reach_{k}_from": src, f"reach_{k}_day": on})
-    t = s["closed"][-1] if s["closed"] else None
-    if t and "reach_exit_from" in t and t.get("reach_result") is None and t.get("reach_entry") is not None and t.get("reach_exit") is not None:
-        t["reach_result"] = round(100 * net(t["reach_entry"], t["reach_exit"], t.get("reach_entry_day", t["day"]), t["reach_exit_day"]), 3)
+            t.pop(f"reach_{k}_missing", None)
+        elif len(d) and day < d.index[0]:
+            t[f"reach_{k}_missing"] = "reference day outside retrieved history"
+    for t in s["closed"]:
+        if "reach_exit_from" in t and t.get("reach_result") is None and t.get("reach_entry") is not None and t.get("reach_exit") is not None:
+            t["reach_result"] = round(100 * net(t["reach_entry"], t["reach_exit"], t.get("reach_entry_day", t["day"]), t["reach_exit_day"]), 3)
+
+
+def reach_coverage(closed):
+    priced = sum(t.get("reach_result") is not None for t in closed)
+    pending = sum(t.get("reach_result") is None and "reach_exit_from" in t for t in closed)
+    outside_history = sum(t.get("reach_result") is None and any(t.get(f"reach_{k}_missing") for k in ("entry", "exit")) for t in closed)
+    return dict(total=len(closed), priced=priced, pending=pending, legacy=len(closed) - priced - pending, outside_history=outside_history)
+
+
+def check_stop(s):
+    """Latch the frozen closed-trade drawdown limit, including an exact 20% fall."""
+    if s.get("stopped"):
+        return
+    r = np.array([x["result"] / 100 for x in s["closed"]])
+    if len(r):
+        w = np.cumprod(np.r_[1., 1 + r])
+        if np.any(w[1:] <= (1 + DROP) * np.maximum.accumulate(w)[1:]):
+            s["stopped"] = True
 
 
 def step(s, m, d, end, reach, now, level=None):
     """go through every finished day not seen yet, one decision a day"""
+    check_stop(s)
     first = s.get("last") or max((k for k in d.index if k < START), default=d.index[0])
     for day in [k for k in d.index if k > first]:
         i = d.index.get_loc(day)
@@ -110,6 +135,7 @@ def step(s, m, d, end, reach, now, level=None):
                 s["closed"].append(dict(p, exit=round(p["entry"] * c / p["fund_entry"], 4), exit_day=day, days=held, closed=close_at.isoformat(), why=why, result=round(100 * net(p["fund_entry"], c, p["day"], day), 3),
                                         reach_exit=None, reach_exit_from=None, reach_result=None, exit_late_min=round(late)))
                 s["open"] = p = None
+                check_stop(s)
         if p is None and h > l and (c - l) / (h - l) < IBS:
             if late > REACH:
                 s["missed"].append(dict(day=day, close=c, late_min=round(late)))
@@ -125,10 +151,6 @@ def step(s, m, d, end, reach, now, level=None):
         w = np.cumprod([1.] + [1 + x["result"] / 100 for x in s["closed"]] + ([1 + net(s["open"]["fund_entry"], c, s["open"]["day"], day)] if s.get("open") else []))
         s["best"] = max(s.get("best", 1.), float(w[:len(s["closed"]) + 1].max()), float(w[-1]))
         s["worst_fall_open"] = round(min(s.get("worst_fall_open", 0.), 100 * (float(w[-1]) / s["best"] - 1)), 2)
-    r = np.array([x["result"] / 100 for x in s["closed"]])
-    if len(r) and (np.cumprod(1 + r) / np.maximum.accumulate(np.r_[1, np.cumprod(1 + r)])[1:] - 1).min() <= DROP:
-        s["stopped"] = True
-
 
 def score(closed, key="result"):
     x = pd.DataFrame([t for t in closed if t.get(key) is not None])
@@ -149,9 +171,11 @@ def text(J, now):
          f"day before's high, or after {MAX_DAYS} trading days. Judged once, at {JUDGE_AT} finished US500 trades (about 30 a year).", ""]
     for m, s in J["markets"].items():
         q = s.get("status") or {}
+        cov = reach_coverage(s["closed"])
         L += [f"## {m}", "", f"- Last close seen: {q.get('day', 'none')}" + (f", closed {q['share_of_range']:.0%} of the way up its day's range (a buy needs under 20%)" if q.get("share_of_range") is not None else ""),
               f"- Open: {'bought ' + s['open']['day'] if s.get('open') else 'nothing'}", f"- Finished: {said(score(s['closed']))}",
               f"- The same at prices that could be had minutes later: {said(score(s['closed'], 'reach_result'))}",
+              f"- Reachable coverage: {cov['priced']}/{cov['total']} priced; {cov['pending']} unresolved (excluded; {cov['outside_history']} outside retrieved history), {cov['legacy']} legacy unpriced (excluded).",
               f"- Deepest fall so far, open trade included: {s.get('worst_fall_open', 0.):.1f}%", f"- Buys missed because the job ran late: {len(s['missed'])}"]
         L += ["- **Stopped: the record fell 20%.**"] * bool(s.get("stopped")) + [""]
     if len(J["markets"].get("US500", {}).get("closed", [])) >= JUDGE_AT:
