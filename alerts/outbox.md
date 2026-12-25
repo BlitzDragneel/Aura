@@ -4766,3 +4766,8 @@ Earning trust: ADAUSD S3 (PROMISING, 34 closed, +0.12R), ADAUSD S5 (PROMISING, 1
 ⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~42.62
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2026-12-25 01:01:15 UTC
+⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~42.65
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
