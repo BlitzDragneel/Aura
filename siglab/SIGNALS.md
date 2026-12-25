@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 09:16 UTC
+Updated 2026-12-25 09:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -74,7 +74,7 @@ Updated 2026-12-25 09:16 UTC
 | SOLUSD S5 | 26 | 0.052 | 0.35 | 0.731 | PROMISING |
 | SOLUSD S6 | 30 | -0.082 | -0.49 | 0.567 | PAPER |
 | SOLUSD S7 | 19 | 0.057 | 0.34 | 0.737 | PROMISING |
-| SUIUSD S1 | 39 | 0.132 | 1.03 | 0.744 | PROMISING |
+| SUIUSD S1 | 40 | 0.157 | 1.24 | 0.75 | PROMISING |
 | SUIUSD S2 | 39 | -0.015 | -0.11 | 0.641 | PAPER |
 | SUIUSD S3 | 38 | -0.021 | -0.17 | 0.684 | PAPER |
 | SUIUSD S4 | 40 | -0.031 | -0.25 | 0.675 | PAPER |
@@ -156,7 +156,7 @@ Updated 2026-12-25 09:16 UTC
 - 25 Dec 05:15 BNBUSD buy S2 @ 465.77 SL 462.13 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 308 closed, avg +0.09R, 74% won.
 - 25 Dec 05:00 LTCUSD sell S4 @ 42.34 SL 42.744 → open
 - 25 Dec 04:45 XRPUSD sell S4 @ 0.8111 SL 0.822093 → open
-- 25 Dec 03:45 SUIUSD buy S1 @ 0.583 SL 0.5759 → open
+- 25 Dec 03:45 SUIUSD buy S1 @ 0.583 SL 0.5759 → closed TP3 +1.14R. TP3 after 343 min (best 2.0R, worst -0.1R). Lesson so far: trend pullback with the trend: 540 closed, avg +0.04R, 67% won.
 - 25 Dec 03:45 DOGEUSD buy S1 @ 0.05008 SL 0.049509 → open
 - 25 Dec 03:45 XRPUSD buy S1 @ 0.8109 SL 0.7997 → open
 - 25 Dec 03:45 ETHUSD buy S1 @ 1565.21 SL 1546.68 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 536 closed, avg +0.03R, 67% won.
