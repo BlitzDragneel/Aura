@@ -1,8 +1,8 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-25 01:46 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-25 02:01 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 950.47 USD** · today +0.00 USD from 0 closed trades · 2 open
+**Balance 950.47 USD** · today +0.00 USD from 0 closed trades · 3 open
 All trades: 31, 48% won, average -0.12R, t -0.93
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
@@ -11,6 +11,7 @@ Practice for learning. These setups have no proven edge: do not copy them with r
 
 - US30 BUY 0.09 lot, big move, placed 24 Dec 15:46, entry 50486.8609375, SL 50354.95, targets [50533.66, 50566.05, 50629.83]
 - XAGUSD BUY 0.01 lot, fib pullback, placed 25 Dec 00:31, entry 42.62, SL 42.439, targets [42.74, 42.89, 43.07]
+- XAUUSD BUY 0.01 lot, trend pullback, placed 25 Dec 02:01, entry filling, SL 3636.11, targets [3647.6, 3652.3, 3659.58]
 
 ## What it has learned
 
