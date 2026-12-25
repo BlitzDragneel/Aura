@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 03:31 UTC
+Updated 2026-12-25 03:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,11 @@ Updated 2026-12-25 03:31 UTC
 
 ## Latest signals
 
+- 25 Dec 03:45 SUIUSD buy S1 @ 0.583 SL 0.5759 → open
+- 25 Dec 03:45 DOGEUSD buy S1 @ 0.05008 SL 0.049509 → open
+- 25 Dec 03:45 XRPUSD buy S1 @ 0.8109 SL 0.7997 → open
+- 25 Dec 03:45 ETHUSD buy S1 @ 1565.21 SL 1546.68 → open
+- 25 Dec 03:45 BTCUSD buy S1 @ 49413.0 SL 48845.07 → open
 - 25 Dec 03:15 LTCUSD buy S1 @ 42.36 SL 41.903 → open
 - 25 Dec 02:45 XAUUSD buy S4 @ 3642.2 SL 3634.92 → open
 - 25 Dec 02:00 AVAXUSD buy S1 @ 5.954 SL 5.8953 → open
@@ -167,8 +172,3 @@ Updated 2026-12-25 03:31 UTC
 - 24 Dec 07:00 DOGEUSD buy S6 @ 0.04993 SL 0.049531 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 277 closed, avg -0.04R, 67% won.
 - 24 Dec 07:00 XRPUSD buy S6 @ 0.7847 SL 0.778964 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 276 closed, avg -0.04R, 67% won.
 - 24 Dec 07:00 BNBUSD buy S6 @ 456.57 SL 453.93 → closed TP3 +1.18R. TP3 after 80 min (best 2.0R, worst -0.0R). Lesson so far: daily bias with the trend: 273 closed, avg -0.06R, 66% won.
-- 24 Dec 07:00 SOLUSD buy S6 @ 59.53 SL 59.014 → closed TP3 +0.90R. TP3 after 91 min (best 1.6R, worst -0.1R). Lesson so far: daily bias with the trend: 274 closed, avg -0.05R, 66% won.
-- 24 Dec 07:00 SOLUSD buy S4 @ 59.53 SL 59.014 → closed TP3 +0.90R. TP3 after 91 min (best 1.6R, worst -0.1R). Lesson so far: fib pullback with the trend: 291 closed, avg -0.05R, 63% won.
-- 24 Dec 07:00 ETHUSD buy S6 @ 1540.27 SL 1527.85 → closed TP3 +1.11R. TP3 after 66 min (best 2.2R, worst -0.0R). Lesson so far: daily bias with the trend: 272 closed, avg -0.06R, 66% won.
-- 24 Dec 07:00 BTCUSD buy S6 @ 47602.8 SL 47279.15 → closed TP3 +1.14R. TP3 after 91 min (best 1.8R, worst -0.0R). Lesson so far: daily bias with the trend: 274 closed, avg -0.05R, 66% won.
-- 24 Dec 07:00 BTCUSD buy S4 @ 47602.8 SL 47279.15 → closed TP3 +1.14R. TP3 after 91 min (best 1.8R, worst -0.0R). Lesson so far: fib pullback with the trend: 291 closed, avg -0.05R, 63% won.
