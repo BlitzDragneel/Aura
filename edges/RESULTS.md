@@ -1370,3 +1370,13 @@ One-minute CFD prices 2011 to 13 Nov 2026. Buy or sell in the direction of the f
 In the paper's own years (2016 to Feb 2023) NAS100's first version made +14.3 bp a day before costs (t 3.7) and +3.8 after (t 1.0); in all other years -4.4 after. At size 1 the gain is 2.5 to 3 bp a trade before costs, the size of the cost itself.
 With E221: big early moves do carry on a little within the day, by 3 to 6 bp a trade on NAS100. No version of that pays a CFD spread. More rules that follow the day's move on index minutes are not worth testing unless the expected move is several times larger.
 Rules from summaries and memory, the paper itself was not read.
+
+## E223 NAS100 in the hours after a Fed decision (25 Dec 2026; four versions locked first): all FAIL, a coin flip
+122 of 126 scheduled meetings 2011 to Nov 2026 (four in 2023 have no usable prices), one-minute CFD prices, sold or covered at 15:59. Net bp a trade at 5 bp cost (weekly t):
+| | NAS100 | before costs | 2011-15 / 2016-20 / 2021-26 | US500 |
+|---|---|---|---|---|
+| With the first 30 minutes | -10.5 (-1.0) | -5.5 | -16 / -5 / -11 | -7.2 (-0.8) |
+| Against the first 30 minutes | +0.5 (0.1) | +5.5 | +6 / -5 / +1 | -2.8 (-0.3) |
+| With the first 60 minutes | -5.3 (-0.8) | -0.3 | -10 / -3 / -3 | -1.0 (-0.2) |
+| Against the first 60 minutes | -4.7 (-0.7) | +0.3 | 0 / -7 / -7 | -9.0 (-1.5) |
+The usual first move is 0.2 to 0.35%, and it does not say which way the afternoon ends, also not after the larger half of reactions. With E102, E205 and E217, Fed days are closed.
