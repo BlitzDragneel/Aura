@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 00:17 UTC
+Updated 2026-12-25 00:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-25 00:17 UTC
 
 ## Latest signals
 
+- 25 Dec 00:30 XAGUSD buy S4 @ 42.62 SL 42.439 → open
 - 25 Dec 00:15 ETHUSD buy S4 @ 1555.82 SL 1537.2 → open
 - 24 Dec 15:30 US30 buy S7 @ 50455.86 SL 50354.95 → open
 - 24 Dec 15:15 NAS100 buy S7 @ 28087.29 SL 27992.69 → closed SL -1.02R. Stopped out after 127 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 182 closed, avg +0.14R, 73% won.
@@ -171,4 +172,3 @@ Updated 2026-12-25 00:17 UTC
 - 24 Dec 05:30 AVAXUSD buy S1 @ 5.849 SL 5.8016 → closed TP2+BE +0.36R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 525 closed, avg +0.02R, 66% won.
 - 24 Dec 05:30 ADAUSD buy S2 @ 0.1284 SL 0.127321 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 295 closed, avg +0.08R, 73% won.
 - 24 Dec 05:30 DOGEUSD buy S2 @ 0.05017 SL 0.049768 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 303 closed, avg +0.09R, 74% won.
-- 24 Dec 05:30 BNBUSD buy S2 @ 455.56 SL 453.02 → closed TP3 +1.18R. TP3 after 155 min (best 2.1R, worst -0.2R). Lesson so far: breakout with the trend: 300 closed, avg +0.08R, 73% won.
