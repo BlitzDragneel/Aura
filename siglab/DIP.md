@@ -1,6 +1,6 @@
 # Dip signal
 
-Updated 2026-12-25 19:29 UTC. Swing trades of a few days, about 9 a year on NAS100. US30 is paper only.
+Updated 2026-12-25 19:31 UTC. Swing trades of a few days, about 9 a year on NAS100. US30 is paper only.
 
 ## NAS100
 
