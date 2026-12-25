@@ -20,7 +20,8 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [ ] **Bitcoin after its own 5% day**: +4.47% a trade for UpScout after such days, but only 25 weeks and seen afterwards. Lock the plan now, judge on days after 24 Dec 2026 only.
 - [ ] **Oil and gas around weekly stock reports** (Wednesday and Thursday 15:30 UTC; dates are fixed): the day after a big surprise, follow or fade, one version each. A commodity rule with a cause.
 - [ ] **Fear gauge switch for the whole book**: hold the share rules only while ^VIX is under ^VIX3M. One version, judged on the book, not on single rules.
-- [ ] **Currency fix-to-fix**: hourly prices only (never Twelve Data daily). Tokyo 9:55 dollar/yen on days ending in 5 or 0 (published "gotobi").
+- [x] **Euro and pound around the ECB, London and Tokyo fixes** (25 Dec, RESULTS.md last section): real to 2019, gone since. FAIL, no other clock times. **The everyday book** of six rules: near miss, closed as it is. Wanted next: a rule on gold, EURUSD or GBPUSD with a cause, above zero since 2020.
+- [ ] **Dollar/yen gotobi**: hourly prices only (never Twelve Data daily). Tokyo 9:55 dollar/yen on days ending in 5 or 0 (published "gotobi").
 
 - [x] Done 24 Dec, don't repeat (RESULTS.md, last two sections): funding income on BTC and ETH, 60/40 rebalancing, oil and gas near against far, VIX near against far, crash bounce on the hardest hit coins,
       trend with adding, explosion day after a 15% jump.

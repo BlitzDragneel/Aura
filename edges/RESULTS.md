@@ -1311,3 +1311,15 @@ This table frees the next trade only at the rule's exit, not at a stop, so it le
 Early call, 2010-18 / 2019-26: 15:45 confirmed by the close 96% / 90%, signals caught 93% / 87%, net +13 / +53 bp; 15:30 is clearly worse (88% confirmed, 84% caught since 2019). It met the condition to replace the after-close message,
 but gains nothing over an evening entry and is wrong 1 time in 10, so the live rule stays. **Changed:** the bot may send an entry until 20:00 New York (was 50 minutes after the close) and the message allows the whole evening, until 3am.
 Same trades as E193, so this supports the prices and the timing, not the edge itself. The bid is used on both sides; the spread is in the 3 bp.
+
+## Something that trades every day: one book of six rules, and the currency fixes (25 Dec 2026; two plans locked first, 3 versions): both miss
+**The everyday book** (weak close US500 and US30, NAS100 dip, turn of the month, month-end bonds, crash buy on 43 coins at 1% costs, trend riding on the 76 coins with prices here; shares filled at the next open, calendar rules by closing order, sizes set beforehand). Per day, t by week:
+| | a year | t | after the markets' own moves | months up |
+|---|---|---|---|---|
+| 2008-19 | +7.3% | 3.2 | 2.5 | 65% |
+| 2020-26 | +16.7% | 2.99 (needed 3) | 2.2 | 56% (needed 75) |
+| 2025-26 | -3.8% | -0.4 | 0.0 | 38% |
+Something open every weekday since 2020, a buy or sell on 74%, up on 53%. Worst fall 17%. Trend riding on coins lost 10.7% a year in 2025-26, the share and bond rules made 7.4%. Most members were chosen with 2020-26 in view. No size or member is to be changed afterwards.
+**Euro and pound around the fixes** (Krohn, Mueller, Whelan, Journal of Finance 2024, exact windows): Europe (sell 8:00 Frankfurt to the ECB fix, buy the London fix to 17:00 New York) 2005-19 +2.1 bp a day after costs, t 3.3 (before costs +4.8, t 7.6); **2020-26 -1.3 bp** (before costs +1.4, t 1.7).
+Tokyo version 2005-19 +0.6, t 1.5; 2020-26 -2.9 bp, t -6.5. Real to 2019 in all eight legs, mostly gone since. Don't try other clock times on these prices.
+**Options activity on SPY, DIA and GLD:** new, but not scored: the free history (Alpha Vantage, back to 2008) gives 25 readings a day.
