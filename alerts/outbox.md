@@ -4834,3 +4834,17 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 ⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~42.68
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-25 21:01:03 UTC
+👀 Gold day: WATCH at 3,647.70. Big move likely, direction unknown. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-25 21:01:17 UTC
+📊 Signal Lab, end of day: 3206 paper signals closed so far, avg -0.01R, 14 open.
+trend pullback: 546 closed, avg +0.05R, 68% won
+breakout: 546 closed, avg -0.02R, 68% won
+stretch fade: 511 closed, avg -0.02R, 66% won
+fib pullback: 557 closed, avg -0.06R, 64% won
+session drive: 348 closed, avg +0.00R, 67% won
+daily bias: 413 closed, avg -0.06R, 63% won
+big move: 285 closed, avg +0.03R, 68% won
+Earning trust: ADAUSD S1 (PROMISING, 40 closed, +0.00R), ADAUSD S3 (PROMISING, 35 closed, +0.09R), ADAUSD S5 (PROMISING, 19 closed, +0.09R), ADAUSD S7 (PROMISING, 17 closed, +0.06R), AVAXUSD S1 (PROMISING, 40 closed, +0.07R), AVAXUSD S2 (PROMISING, 40 closed, +0.06R), AVAXUSD S3 (PROMISING, 40 closed, +0.09R), AVAXUSD S4 (PROMISING, 40 closed, +0.07R), BNBUSD S2 (PROMISING, 40 closed, +0.12R), BNBUSD S5 (PROMISING, 23 closed, +0.08R), BNBUSD S6 (PROMISING, 30 closed, +0.03R), BTCUSD S2 (PROMISING, 40 closed, +0.07R), BTCUSD S4 (PROMISING, 41 closed, +0.06R), BTCUSD S5 (PROMISING, 24 closed, +0.03R), BTCUSD S6 (PROMISING, 30 closed, +0.15R), DOGEUSD S1 (CONFIDENT, 40 closed, +0.28R), DOGEUSD S2 (PROMISING, 40 closed, +0.03R), DOGEUSD S3 (PROMISING, 39 closed, +0.06R), ETHUSD S2 (PROMISING, 40 closed, +0.05R), ETHUSD S3 (PROMISING, 39 closed, +0.04R), ETHUSD S5 (PROMISING, 25 closed, +0.09R), ETHUSD S6 (PROMISING, 30 closed, +0.03R), ETHUSD S7 (PROMISING, 22 closed, +0.40R), LINKUSD S2 (PROMISING, 40 closed, +0.17R), LINKUSD S5 (PROMISING, 27 closed, +0.13R), LINKUSD S7 (PROMISING, 23 closed, +0.02R), LTCUSD S1 (PROMISING, 41 closed, +0.05R), LTCUSD S4 (PROMISING, 41 closed, +0.04R), LTCUSD S7 (PROMISING, 16 closed, +0.43R), NAS100 S1 (PROMISING, 15 closed, +0.33R), SOLUSD S3 (PROMISING, 34 closed, +0.05R), SOLUSD S5 (PROMISING, 26 closed, +0.05R), SOLUSD S7 (PROMISING, 19 closed, +0.06R), SUIUSD S1 (PROMISING, 40 closed, +0.16R), SUIUSD S2 (PROMISING, 40 closed, +0.01R), SUIUSD S5 (PROMISING, 24 closed, +0.09R), SUIUSD S7 (PROMISING, 19 closed, +0.05R), US30 S4 (PROMISING, 17 closed, +0.17R), XAGUSD S3 (PROMISING, 39 closed, +0.03R), XAUUSD S1 (PROMISING, 39 closed, +0.12R), XAUUSD S4 (PROMISING, 39 closed, +0.04R), XAUUSD S7 (PROMISING, 23 closed, +0.05R), XRPUSD S1 (CONFIDENT, 40 closed, +0.28R), XRPUSD S2 (PROMISING, 40 closed, +0.11R)
