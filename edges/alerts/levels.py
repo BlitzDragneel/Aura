@@ -219,8 +219,8 @@ def measure(t, get):
             print(f"levels: {t['market']}: no prices to measure with: {type(e).__name__}")
     elif not (stop and kind != "emergency") and days:
         try:
-            b = get(t, "1d" if fund else "1h", 60 if fund else DAYS * 24 + 24)
-            opened = ts(t["opened"])
+            opened, now = ts(t["opened"]), getattr(get, "now", None) or pd.Timestamp.now(tz="UTC")
+            b = get(t, "1d" if fund else "1h", 60 if fund else min(DAYS * 24 + 24 + max(0, int((now - opened) / pd.Timedelta("1h"))), 1400))      # also for a trade that has been open for weeks
             move = normal(b, opened.floor("D") if fund else opened, days, pd.Timedelta("1D" if fund else "1h"))
         except Exception as e:
             print(f"levels: {t['market']}: no prices to measure with: {type(e).__name__}")

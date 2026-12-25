@@ -132,3 +132,15 @@ def test_a_broken_levels_file_cannot_stop_a_message(tmp_path):
     (tmp_path / "alerts" / "levels.json").write_text("{broken")
     f.write_text(json.dumps(dict(rule="x", title="X", open=[trade(rule="x")], closed=[])))
     assert "entry: 100.00" in T.run(tmp_path, (NOW + pd.Timedelta("15min")).to_pydatetime(), lambda *a: flat())["messages"][-1]["text"]
+
+
+def test_a_trade_open_for_weeks_is_measured_from_the_days_before_its_entry():
+    class Get:
+        now, asked = NOW, []
+
+        def __call__(self, t, tf, n):
+            self.asked.append(n)
+            return flat(n=n)
+    g = Get()
+    L = V.measure(trade(rule="btc_gold_invvol", opened="2026-12-02T00:00:00+00:00", due="2027-01-02T00:00:00+00:00"), g)
+    assert g.asked == [15 * 24 + 23 * 24 + 15] and L["risk"] == pytest.approx(.5 * .01 * (31 * 24) ** .5 * 100)
