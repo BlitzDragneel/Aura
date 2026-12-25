@@ -4796,3 +4796,8 @@ Market now: trend up, volatility normal, Asia session
 ⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3641.2
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.27R). Logged and scored anyway.
+
+## 2026-12-25 07:01:24 UTC
+⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~49710.0
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
