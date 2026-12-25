@@ -2605,7 +2605,7 @@
      "exit_due": "2026-12-26T11:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-25T11:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -2623,9 +2623,13 @@
      "exit_due": "2026-12-26T08:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-25T09:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "a2c88aa917c14089",
+     "regular_price": 42.51,
+     "regular_acted_at": "2026-12-25T08:02:56.987233+00:00",
+     "regular_price_then": 42.51
     }
    ],
    "candle_errors": 0,
@@ -2809,6 +2813,62 @@
     "SUI": 0.5914,
     "PEPE": 0.0039447,
     "BTC": 49811.7
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261225T0808Z-GBPUSD",
+  "utc": "2026-12-25T08:08:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 19.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-25T08:16:06.273120+00:00",
+   "minutes_after_alarm": 8.1,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "BTC": {
+     "m5": -0.37,
+     "m15": -0.2,
+     "h1": -0.07,
+     "h4": 0.88,
+     "h24": 3.74,
+     "volume_times_usual": 4.3
+    },
+    "ETH": {
+     "m5": -0.24,
+     "m15": -0.06,
+     "h1": 0.08,
+     "h4": 0.68,
+     "h24": 0.95,
+     "volume_times_usual": 2.1
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "LTC": 0.311,
+     "BCH": 0.267,
+     "AAVE": 0.254,
+     "PEPE": 0.254,
+     "SEI": 0.25
+    },
+    "firing": [
+     "LTC"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49713.4,
+    "ETH": 1575.7
    },
    "after": {}
   }
