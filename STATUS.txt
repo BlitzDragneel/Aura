@@ -1,4 +1,4 @@
-Updated 2026-12-25 18:01 UTC - paper only, no keys, no real orders
+Updated 2026-12-25 18:16 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -29,82 +29,7 @@ Updated 2026-12-25 18:01 UTC - paper only, no keys, no real orders
   "btc_gold_invvol": "paper"
  },
  "last_bar": "2026-12-25T17:00:00+00:00",
- "resting_orders": [
-  {
-   "id": "553813154d9e4174",
-   "strategy": "panic15m_watch",
-   "sym": "APTUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 14.463696,
-   "price": 0.34569312,
-   "placed_at": "2026-12-25T15:15:00+00:00",
-   "expires_at": "2026-12-25T18:15:00+00:00",
-   "hold_bars": 96,
-   "stop_price": 0.17284656,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-25T15:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r96 -4.79% <= own q10 -4.67%; sigma 0.361%",
-   "valid_for_bars": 12,
-   "ref_price": 0.3482,
-   "tf": "15m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-25T15:16:07.153483+00:00",
-    "enters": "if it falls to 0.3457 before Dec 25, 2:15 PM",
-    "why": "fell 4.8% in 24 hours, among its own worst tenth of days (4.7% or more). Such falls often overshoot",
-    "out": "at 0.1728 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "100 won, 172 lost, -1.68% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  },
-  {
-   "id": "8f2c263fca3649b9",
-   "strategy": "panic15m_watch",
-   "sym": "ARBUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 47.468541,
-   "price": 0.10533292,
-   "placed_at": "2026-12-25T15:15:00+00:00",
-   "expires_at": "2026-12-25T18:15:00+00:00",
-   "hold_bars": 96,
-   "stop_price": 0.05266646,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-25T15:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r96 -5.34% <= own q10 -5.30%; sigma 0.471%",
-   "valid_for_bars": 12,
-   "ref_price": 0.10633,
-   "tf": "15m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-25T15:16:07.162263+00:00",
-    "enters": "if it falls to 0.1053 before Dec 25, 2:15 PM",
-    "why": "fell 5.3% in 24 hours, among its own worst tenth of days (5.3% or more). Such falls often overshoot",
-    "out": "at 0.05267 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "100 won, 172 lost, -1.68% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  }
- ],
+ "resting_orders": [],
  "open_positions": [
   {
    "id": "51892f0bfac24d65",
@@ -452,22 +377,6 @@ Updated 2026-12-25 18:01 UTC - paper only, no keys, no real orders
  "today_pnl_paper": -0.250799,
  "recent_log": [
   {
-   "t": "2026-12-25T15:31:09Z",
-   "event": "expired",
-   "order": "c76f110ca8c348c2",
-   "sym": "APTUSDT",
-   "strategy": "panic5m_watch",
-   "price": 0.3453276
-  },
-  {
-   "t": "2026-12-25T15:31:09Z",
-   "event": "expired",
-   "order": "900c2a4f58fd46fa",
-   "sym": "ARBUSDT",
-   "strategy": "panic5m_watch",
-   "price": 0.10537885
-  },
-  {
    "t": "2026-12-25T16:02:43Z",
    "event": "filled",
    "mode": "paper",
@@ -544,6 +453,22 @@ Updated 2026-12-25 18:01 UTC - paper only, no keys, no real orders
    "reasons": [
     "3 positions/orders already open (max 3)"
    ]
+  },
+  {
+   "t": "2026-12-25T18:16:06Z",
+   "event": "expired",
+   "order": "553813154d9e4174",
+   "sym": "APTUSDT",
+   "strategy": "panic15m_watch",
+   "price": 0.34569312
+  },
+  {
+   "t": "2026-12-25T18:16:06Z",
+   "event": "expired",
+   "order": "8f2c263fca3649b9",
+   "sym": "ARBUSDT",
+   "strategy": "panic15m_watch",
+   "price": 0.10533292
   }
  ]
 }
