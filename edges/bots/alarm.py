@@ -486,9 +486,12 @@ def page(rows, health, now):
         lk = r.get("look") or {}
         a = lk.get("after") or {}
         mk = r["market"]
-        cell = lambda k: "" if k not in a or (a[k] or {}).get(mk, (a[k] or {}).get("BTC")) is None else f"{a[k].get(mk, a[k].get('BTC')):+.2f}%"
+        def cell(k, a=a, mk=mk):
+            x = a.get(k) or {}
+            return f"{x[mk]:+.2f}%" if x.get(mk) is not None else f"BTC {x['BTC']:+.2f}%" if x.get("BTC") is not None else ""       # no candles here for that market: say whose move it is
+        why = "several coins together, cause unknown" if r["cause"] == "one_market" and len(r["markets"]) > 1 else WHY.get(r["cause"], r["cause"])
         names = ", ".join(r["markets"][:4]) + (f" and {len(r['markets']) - 4} more" if len(r["markets"]) > 4 else "")
-        L.append(f"| {local(r['utc'])} | {names}: {WHY.get(r['cause'], r['cause'])} | {r['size'].replace('_', ' ')} | "
+        L.append(f"| {local(r['utc'])} | {names}: {why} | {r['size'].replace('_', ' ')} | "
                  + (f"{lk['minutes_after_alarm']:.0f} min later" if lk else "no") + f" | {lk.get('did') or r.get('note', '')} | {cell('1h')} | {cell('4h')} | {cell('24h')} |")
     return "\n".join(L) + "\n"
 

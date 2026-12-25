@@ -18,14 +18,17 @@ import os
 import sys
 from pathlib import Path
 
+from edges.alerts import plans
+
 MARK = "\U0001F4C4 Paper"
 UTC, LOCAL = dt.timezone.utc, dt.timezone(dt.timedelta(hours=-4))          # Trinidad has no summer time
 FIXED = dt.datetime(2026, 12, 24, 2, 45, tzinfo=UTC)                       # from here on the bot runs on time
-SPLIT, MAX_AGE_H, EVENING = 3500, 3, 20
+SPLIT, MAX_AGE_H, EVENING, FULL = 3500, 3, 20, 4               # FULL: with more new trades than this in one run, each plan is one line
 RULES = {"upscout_watch": "UpScout", "panic_h1": "Panic bounce, 1-hour", "panic_h3": "Market panic, 1-hour",
          "panic5m_watch": "Panic bounce, 5-minute", "panic15m_watch": "Panic bounce, 15-minute",
          "breadth15m_watch": "Market panic, 15-minute", "climax_a": "Climax reversal", "btc_gold_invvol": "Bitcoin and gold mix",
          "oi_move": "Gold and silver, open interest"}
+UNREAD = []                                                                # books that could not be read in this run
 WHY = {"time": "time was up", "stop": "hit the stop", "target": "hit the target", "kill": "switched off"}
 
 
@@ -72,7 +75,8 @@ def bot_book(root):
                     stop=p["stop_price"] / x1000 if p.get("stop_price") else None,
                     stop_far=bool(p.get("stop_price")) and abs(p["stop_price"] / p["entry"] - 1) > .3,
                     target=p.get("target_price"), due=p.get("exit_due"), opened=p.get("entry_acted_at") or p.get("entry_time"),
-                    closed=p.get("exit_acted_at") or p.get("exit_time"), result=res, why=p.get("exit_reason"))
+                    closed=p.get("exit_acted_at") or p.get("exit_time"), result=res, why=p.get("exit_reason"), plan=p.get("plan"),
+                    exit=p["exit"] / x1000 if p.get("exit") else None)
     return [row(p) for p in d["positions"].values()], [row(p) for p in d["closed"]]
 
 
@@ -88,7 +92,7 @@ def metals_book(root):
                 continue
             to.append(dict(id=f"oi-{a}-{o['bar']}", rule="oi_move", market=name, side="long" if o["dir"] == 1 else "short",
                            entry=o["entry"], stop=o.get("stop"), stop_far=False, target=o.get("target"),
-                           due=o["entry_t"] + 4 * 3600_000, opened=o["entry_t"], closed=o.get("exit_t"), result=o.get("net_pct"), why=o.get("why")))
+                           due=o["entry_t"] + 4 * 3600_000, opened=o["entry_t"], closed=o.get("exit_t"), result=o.get("net_pct"), why=o.get("why"), plan=o.get("plan"), exit=o.get("exit")))
     return out, shut
 
 
@@ -96,15 +100,22 @@ def extra_books(root):
     """Any other paper book saved as state/books/<name>.json: {"rule","title","open":[...],"closed":[...]} in the same rows."""
     out, shut = [], []
     for f in sorted((Path(root) / "books").glob("*.json")):
-        d = json.loads(f.read_text(encoding="utf-8"))
-        RULES.setdefault(d["rule"], d.get("title", d["rule"]))
-        out += [dict(x, rule=d["rule"]) for x in d.get("open") or []]
-        shut += [dict(x, rule=d["rule"]) for x in d.get("closed") or []]
+        try:
+            d = json.loads(f.read_text(encoding="utf-8"))
+            RULES.setdefault(d["rule"], d.get("title", d["rule"]))
+            a, b = [dict(x, rule=d["rule"]) for x in d.get("open") or []], [dict(x, rule=d["rule"]) for x in d.get("closed") or []]
+        except (KeyError, ValueError, TypeError, OSError) as e:             # one unreadable book must not silence the other books
+            print(f"paper messages: {f.name} could not be read: {type(e).__name__}: {e}")
+            UNREAD.append(f.name)
+            continue
+        out += a
+        shut += b
     return out, shut
 
 
 def books(root):
     out, shut = [], []
+    UNREAD.clear()
     for fn in (bot_book, metals_book, extra_books):
         try:
             a, b = fn(root)
@@ -112,7 +123,54 @@ def books(root):
             shut += b
         except (KeyError, ValueError, TypeError, OSError) as e:             # one unreadable book must not silence the others
             print(f"paper messages: {fn.__name__} could not be read: {type(e).__name__}: {e}")
+            UNREAD.append(fn.__name__)
     return out, shut
+
+
+def waiting_for(root, now):
+    """what each rule is close to buying, with the price or time that would set it off: one line a rule"""
+    root, L = Path(root), []
+
+    def load(p):
+        f = root / p
+        return json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    for f in sorted((root / "books").glob("fifty_*.json")):
+        d = json.loads(f.read_text(encoding="utf-8"))
+        w = d.get("waiting") or {}
+        if d.get("finished"):
+            L.append(f"{d['title']}: this pretend 50 has ended")
+        elif w.get("list") or w.get("none"):
+            L.append(f"{d['title']}: " + ("; or ".join(w["list"]) if w.get("list") else w["none"]) + (f"; and {w['more']} more further away" if w.get("more") else ""))
+    if (root / "books" / "fifty_trend.json").exists() and not (root / "books" / "fifty_crash.json").exists():       # its own job saves its first look a minute later
+        L.insert(0, "Crash buy, HIGH RISK pretend 50: at least 6 of 29 coins fall about 7% or more within an hour")
+    d = load("home/state.json")
+    by = {}
+    for o in (d.get("orders") or {}).values():
+        if o.get("price") and when(o.get("expires_at")) and when(o["expires_at"]) > now:
+            by.setdefault(o["strategy"], []).append(f"{coin(o['sym'])} falls to {price(o['price'] / (1000 if o['sym'].startswith('1000') else 1))} before {clock(when(o['expires_at']), now)}")
+    L += [f"{name(r)}: {'; or '.join(x[:3])}" for r, x in sorted(by.items())]
+    looks = sorted((root / "alarm" / "looks").glob("*.json"))
+    if looks:
+        x = json.loads(looks[-1].read_text(encoding="utf-8"))
+        x = [r for r in (x if isinstance(x, list) else next((v for v in x.values() if isinstance(v, list)), [])) if (r.get("look") or {}).get("upscout")]
+        if x and now - when(x[-1]["look"]["looked_at"]) < dt.timedelta(hours=24):
+            u = x[-1]["look"]["upscout"]
+            if u.get("best"):
+                c, s = max(u["best"].items(), key=lambda i: i[1])
+                L.append(f"UpScout: a coin's score reaches {u['needs']:.0%} (closest {clock(when(x[-1]['look']['looked_at']), now)}: {c}, {s:.0%})")
+    m = (load("books/weak_close.json") or {}).get("markets") or {}
+    if m:
+        L.append("Weak close: " + "; ".join(f"{k} is held until it closes above the day before's high" if s.get("open") else f"{k} closes in the lowest fifth of its day" for k, s in m.items()))
+    if (root / "books" / "month_end_bonds.json").exists():
+        from edges.bots.month_end_bonds import START, window
+        day = now.astimezone(LOCAL).date()
+        for _ in range(3):
+            a, b = window(str(day))
+            if a >= max(START, str(now.astimezone(LOCAL).date())):
+                L.append(f"Month-end bonds: buys at the close of {dt.date.fromisoformat(a):%b} {dt.date.fromisoformat(a).day}, sells {dt.date.fromisoformat(b):%b} {dt.date.fromisoformat(b).day}")
+                break
+            day = (day.replace(day=1) + dt.timedelta(days=32)).replace(day=1)
+    return L
 
 
 # ---------------------------------------------------------------- the words
@@ -131,17 +189,26 @@ def name(rule):
     return RULES.get(rule, rule.replace("_", " "))
 
 
-def opened_line(t, now):
+def opened_line(t, now, short=False):
+    p = t.get("plan")
+    if p:                                                                    # written before the entry, sent as it was written
+        head = f"• {t['market']} {t['side']} at {price(t['entry'])}"
+        if short:
+            return f"{head}\n  {name(t['rule'])}: {p['why']}. Out if wrong: {p['out']}."
+        return f"{head}\n  {name(t['rule'])}. Planned entry: {p['enters']}.\n{plans.lines(p)}"
     stop = "no stop" if t.get("stop") is None else f"stop {price(t['stop'])}" + (" (emergency only)" if t.get("stop_far") else "")
     goal = f"target {price(t['target'])}" if t.get("target") else "no target"
     due = when(t.get("due"))
     return f"• {t['market']} {t['side']} at {price(t['entry'])}\n  {name(t['rule'])}. {stop[0].upper() + stop[1:]}, {goal}" + (f", ends {clock(due, now)}." if due else ".")
 
 
-def closed_line(t, shut):
+def closed_line(t, shut, sofar=True):
     r = record(shut, t["rule"])
+    v = t.get("verdict") or plans.verdict(t)
+    held = f"  {v}\n" if v else ""
     res = "result unknown" if t.get("result") is None else f"{t['result']:+.2f}%"
-    return f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n  {name(t['rule'])} so far: {said(r) if r else 'no finished trades'}."
+    line = f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n{held}"
+    return line + f"  {name(t['rule'])} so far: {said(r) if r else 'no finished trades'}." if sofar else line.rstrip("\n")
 
 
 def pieces(head, blocks, tail):
@@ -159,11 +226,13 @@ def trades_text(new, done, shut, now):
     a = [f"{len(new)} opened"] * bool(new) + [f"{len(done)} closed"] * bool(done)
     one = len(new) + len(done) == 1
     head = f"{MARK} trade {'opened' if new else 'closed'}" if one else f"{MARK} trades: {', '.join(a)}"
-    blocks = ([] if one or not new else ["\nOpened"]) + [opened_line(t, now) for t in new] + ([] if one or not done else ["\nClosed"]) + [closed_line(t, shut) for t in done]
+    done = sorted(done, key=lambda t: t["rule"])                            # the rule's record once, under its last trade
+    ends = {t["rule"]: t["id"] for t in done}
+    blocks = ([] if one or not new else ["\nOpened"]) + [opened_line(t, now, len(new) > FULL) for t in new] + ([] if one or not done else ["\nClosed"]) + [closed_line(t, shut, ends[t["rule"]] == t["id"]) for t in done]
     return pieces(head, blocks, "No real money.")
 
 
-def evening_text(out, shut, now):
+def evening_text(out, shut, now, waiting=()):
     end = now.astimezone(LOCAL).replace(hour=EVENING, minute=0, second=0, microsecond=0)
     beg = end - dt.timedelta(days=1)
     inn = lambda x: x is not None and beg <= x.astimezone(LOCAL) < end
@@ -175,7 +244,11 @@ def evening_text(out, shut, now):
         best, worst = max(c, key=lambda t: t["result"]), min(c, key=lambda t: t["result"])
         B.append(f"Today's closed trades: {sum(t['result'] for t in c) / len(c):+.2f}% average, {sum(t['result'] > 0 for t in c)} of {len(c)} won."
                  + (f"\nBest {best['market']} {best['result']:+.1f}%, worst {worst['market']} {worst['result']:+.1f}%." if len(c) > 1 else ""))
-    B.append(f"Open now: {len(out)}" + (f" ({', '.join(sorted({t['market'] for t in out})[:12])})" if out else ""))
+    coins = sorted({t["market"] for t in out})
+    B.append(f"Open now: {len(out)}" + (f" ({', '.join(coins[:12])}{f' and {len(coins) - 12} more' if len(coins) > 12 else ''})" if out else ""))
+    if waiting:
+        B.append("\nWaiting for, before the next buy:")
+        B += [f"• {x}" for x in waiting]
     B.append("\nEach rule since the bot runs on time (Dec 23):")
     rules = sorted({t["rule"] for t in out + shut}, key=name)
     fresh = [(r, record(shut, r, FIXED)) for r in rules]
@@ -210,10 +283,16 @@ def run(root, now=None):
         if new or done:
             add("trades", trades_text(new, done, shut, now))
         if local.hour >= EVENING and m.get("evening") != str(local.date()):
-            add("evening", evening_text(out, shut, now))
+            try:
+                wait = waiting_for(root, now)
+            except Exception as e:                                          # the list is an extra: the summary goes out without it
+                print(f"paper messages: no waiting list: {type(e).__name__}: {e}")
+                wait = []
+            add("evening", evening_text(out, shut, now, wait))
             m["evening"] = str(local.date())
-    m["open"] = sorted(t["id"] for t in out) if out or not know_o else sorted(know_o)
-    m["closed"] = [t["id"] for t in shut] if len(shut) >= len(know_c) else m["closed"]           # a book that could not be read forgets nothing
+    have, gone = {t["id"] for t in out}, {t["id"] for t in shut}             # a book that could not be read forgets nothing, and nothing goes out twice
+    m["open"] = sorted(have | (know_o - gone if UNREAD or not out else set()))
+    m["closed"] = m["closed"] + [t["id"] for t in shut if t["id"] not in know_c]
     for x in m["messages"]:
         if x["state"] == "new" and x["id"].startswith("test-"):
             x.update(at=now.isoformat(), quiet=quiet)                       # the test waits until the messenger is ready for it

@@ -19,6 +19,7 @@ import httpx
 import numpy as np
 import pandas as pd
 
+from edges.alerts import plans
 from edges.alerts.notify import send
 
 ASSETS = {"XAU": ("Gold", "XAUUSDT", "XAU-USDT-SWAP", 0.0002), "XAG": ("Silver", "XAGUSDT", "XAG-USDT-SWAP", 0.0004)}
@@ -111,6 +112,10 @@ def step(asset, root: Path, c):
     st["last"] = dict(sg or {}, oi_source=src, checked=int(time.time() * 1000))
     if sg and sg["dir"] and st.get("open") is None and sg["bar"] > st.get("last_bar", 0):
         st["open"] = dict(bar=sg["bar"], dir=sg["dir"], atr=sg["atr"], z_oi=sg["z_oi"], r4_pct=sg["r4_pct"], oi_source=src, entry=None)
+        at, up = sg["close"], sg["dir"]
+        st["open"]["plan"] = plans.make(pd.Timestamp.now(tz="UTC").isoformat(), f"at the next 15-minute candle's first price, near {at:,.2f}",
+                                        f"open bets jumped to {sg['z_oi']} times their usual change while price moved {sg['r4_pct']:+.2f}% in 4 hours. New money may keep pushing the same way", f"at {at - up * 1.5 * sg['atr']:,.2f}",
+                                        f"at {at + up * 3 * sg['atr']:,.2f}, or after 4 hours", "half of what it hopes to gain, no size set", [x.get("net_pct") for x in st["closed"]], "price should go further the same way")
         side = "BUY" if sg["dir"] == 1 else "SELL"
         msgs.append(f"🧪 {name} WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z {sg['z_oi']}) while price moved "
                     f"{sg['r4_pct']:+.2f}% in 4h → {side} near {sg['close']:,.2f}, stop {sg['close'] - sg['dir'] * 1.5 * sg['atr']:,.2f}, "

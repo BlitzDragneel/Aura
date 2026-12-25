@@ -1035,3 +1035,251 @@ Gold closes at a 20-day high, silver does not; buy silver. 2000-2026, net bp (we
 One day late is worse (-26, -26, -29). Above silver's drift: +1, -4, -13. When both break out: -17, +2, +15.
 Mirror (gold at a 20-day low, silver not, short silver 3 days): -73 (-3.0), n 180: silver tended to RISE instead. By period, gross: -98, -55, -24 bp, so it has been
 fading, and against silver's drift t is only -1.95. Buying it would be a flip chosen after the fact on spent data, worth about 14 bp after costs lately: not pursued.
+
+## E205 NAS100 around Fed decisions and first Fridays (24 Dec 2026): FAIL; the Fed-day effect was real and has faded
+263 scheduled decision days 1994-2026 from federalreserve.gov (`edges/data/fomc_dates.csv`, with 2027 dates). Net bp a trade (weekly t):
+| trade (one day) | all | 1994-2004 | 2005-15 | 2016-26 |
+|---|---|---|---|---|
+| F1 close before to decision-day close | +32 (3.2) | +33 (1.6) | +48 (3.3) | **+16 (1.0)** |
+| F2 the day before that | +2 (0.2) | -4 | +2 | +8 (0.6) |
+| F3 the day after the decision | +2 (0.2) | +49 (1.8) | -27 (-1.6) | -16 (-1.0) |
+| J1 first Friday (stand-in for the jobs report) | +12 (1.3) | +42 (2.0) | -4 | -3 |
+F1 clears the all-years bar, luck (0.2%) and excess (3.0) but not the recent period; S&P, Russell and US30 together are -3 bp since 2016. It matches a known paper's
+effect fading after publication. CPI not tested: bls.gov refuses automated visits. A time-zone bug and six missed month-crossing meetings were fixed mid-run (noted in the plan).
+
+## Daily book, round 3 (24 Dec 2026; plan md5 1ad9404a plus two amendments): nothing new joins the book
+Net of costs. Needed: both periods above zero, judged t 2, overall t 3.
+- **Funding, coin held against a sold perpetual (BTC and ETH, half each):** 14.5% a year 2020-22, 5.7% 2023 to Apr 2026, **2.9% since 2025**, before a 4% cash rate. Meets its marks by the letter (t 4.8, 2.03, 4.7),
+  asleep since 2025. The perpetual rose up to 134% (BTC) and 203% (ETH) in 30 days, so margin needs topping up. Look again when it pays over 10% a year for a month.
+- **60/40 rebalancing pressure (Harvey, Mazzoleni, Melone 2025), SPY against IEF daily:** to 2019 t 4.0, judged t 1.8: **FAIL**. The book with it met all marks, then the pass was withdrawn by a check fixed beforehand:
+  at the next open the book is t 2.55, and the rule alone made nothing in 2023-26. Any rule bought at the close should be scored at the next open too.
+- **Near against far funds:** oil and gas (USO/USL, UNG/UNL) -6.6% a year, **FAIL**. VIXY/VIXM t 0.5, **FAIL**.
+- **Month-end bonds outside the US (BNDX, IAGG):** to 2019 t 2.7, judged 1.5: not confirmed. Index rolls closed on published evidence (gone since about 2012).
+- Twelve Data's DAILY closes for EUR/USD and GBP/USD are wrong (they faked t 5.3). Use hourly.
+
+## Three bold styles, one version each (24 Dec 2026; plan md5 ffc3db0c plus one amendment): one thin pass, two FAIL
+29 coins, hourly, 0.18% round trip plus 0.03% a day funding, entry at the next open.
+- **Crash bounce** (BTC -8% in 24h: buy the 5 hardest hit, hold 48h, one round at a time). Found in 2024-26, judged on 2018-23: +1.89%, 516 trades, weekly t 2.5, beats 100% of random days: **PASS, thin**.
+  Bought an hour later t 1.6; with a dead coin every 40 rounds, 3x costs and an hour late together +0.5%, t 0.6; BTC alone +0.05%, ETH alone +0.5%. Coins that died are not in the data.
+- **Trend with adding** (close over the 20-day high, up to 4 units an ATR14 apart, out under the 10-day low): 2018-22 +9.4%, judged 2023-26 +2.9%, 837 trades, t 1.8: **FAIL**. Lost in 2025 and 2026. Cousin of E200.
+- **Explosion day** (day +15%, top fifth of range, 3x volume; out under the previous day's low or after 10 days): judged +3.3%, 117 trades, t 1.0: **FAIL**.
+**Growing a small account 200 times:** resampled in 30 and 90 day blocks with forced close-outs and smallest orders. With each past gain halved, the best way on an exchange (trend with adding at 5x) gets there
+within three years 2.6% of the time and loses nearly everything 97% of the time; every other rule is under 1.5%. More size only reaches zero sooner. Named versions so far: about 16,025.
+
+## E206 NAS100 in options-expiry week and the week after (24 Dec 2026): FAIL
+494 expiry weeks 1985-2026, net bp a trade (weekly t):
+| trade | all | to 2004 | 2005-15 | 2016-26 | other weeks |
+|---|---|---|---|---|---|
+| O1 buy the whole expiry week | +7 (0.5) | +19 | +7 | -14 (-0.5) | +18 (2.3) |
+| O2 the same, out on Thursday | +28 (2.1) | +51 (2.3) | +7 | +8 (0.4) | +14 (2.0) |
+| O3 short the week after | -26 (-1.9) | +1 | -41 | -59 (-2.4) | -37 (-4.5) |
+Expiry week is no better than a normal week (O1 trails NAS100's own drift by 10 bp), and shorting the week after loses. Luck 1.3% for the family. S&P, Russell and US30
+since 2016: -25, -17, -43. Calendar rules on NAS100 (E196, E197, E205, E206) are now mostly used up; only the turn of the month is on paper (E198).
+
+## E207 Bitcoin after a strong or weak NAS100 close (24 Dec 2026): FAIL, no follow-through
+NAS100 moves of at least one 60-day standard deviation, Bitcoin entered at 00:00 UTC, Sep 2014 - Dec 2026. Net bp a trade (weekly t):
+| rule | n | all | 2014-18 | 2019-22 | 2023-26 | above Bitcoin's drift |
+|---|---|---|---|---|---|---|
+| buy after strong, 1 day | 508 | -15 (-1.1) | +1 | -31 | -18 | -15 (-1.0) |
+| buy after strong, 3 days | 424 | -29 (-1.0) | +10 | -58 | -42 | -56 (-2.0) |
+| short after weak, 1 day | 425 | -27 (-1.4) | -13 | -47 | -21 | +4 (0.2) |
+| short after weak, 3 days | 349 | -71 (-1.9) | -1 | -135 | -76 | -7 (-0.2) |
+By midnight UTC Bitcoin already holds whatever NAS100 told it. Its rise after weak NAS100 days is just its usual drift, not a dip to buy. ETH, LTC and XRP: also nothing.
+
+## Bold rules on fresh coins, planned entries, four pretend accounts (24 Dec 2026; PLAN_TIMING, seven amendments, 15 versions)
+Net of 0.18% a round trip and 0.03% a day unless said. 50 coins never used by these rules, first day to Dec 2026 (public minute copies of Binance spot).
+- **Trend riding with adding (20-day high in, 10-day low out, up to 4 units): PASS on the 50 fresh coins.** 4,457 units, +12.5%, t 2.8 by month of a daily curve, 2.5 after the coins' own average move, 2.7 a day late, 2.7 at 3x costs,
+  39 of 50 coins ahead. 2018-22 +21.3%, 2023-26 +7.2%, but 2025 -0.6% and 2026 -0.3%. The first 29 coins had missed (t 1.8). With BTC and ETH sold against it on those 29: t 1.96, FAIL.
+- **Only when over half the coins are above their 100-day average: dropped.** t falls (2.82 to 2.65 on the fresh coins) because it skips winners too.
+- **Planned entries (pullback to the break, buyers return, 14:00 UTC next day) on three rules: 0 of 9.** Trend, gain per signal 2018-22: at once 15.8%, 11.6%, 13.0%, 15.4%. In 3 of 10 signals the pullback never came, and those made 18% against 6%.
+- **Comeback** (down 70%, then a 60-day high): FAIL, no better than random days. **Broken parabola** (short after +60% in 7 days): FAIL, -10.3% and -5.2%. **First dip**, its mirror, on the fresh coins: +2.9%, 233 trades, t 1.8: near miss.
+  **Explosion day** on the fresh coins: +4.4%, 354 trades, t 1.9: near miss.
+- **On paper from 25 Dec 00:00 UTC, each a pretend 50 of its own:** `edges/bots/fifty.py` (trend riding, explosion day, first dip) and `edges/bots/crash_watch.py` (market crash, looks every minute while coins fall). Compared only from 30 finished trades
+  (12 crash days). Every paper trade of the bot now carries a plan written before its entry (`edges/alerts/plans.py`). Named versions so far: about 16,175.
+
+## E208 Failed breakdowns and breakouts on daily closes, all five markets (24 Dec 2026): FAIL
+A close beyond the 20-day low (or high), then back inside within 3 days; trade the return. Pooled, since 2005, in units of each market's daily deviation (weekly t):
+| rule | n | all | 2005-11 | 2012-18 | 2019-26 | above drift | 29 other markets |
+|---|---|---|---|---|---|---|---|
+| buy the failed low, 5 days | 498 | +0.07 (0.7) | -0.02 | -0.04 | +0.22 (1.3) | +0.01 (0.1) | +0.07 (0.7) |
+| buy the failed low, 10 days | 426 | +0.07 (0.4) | +0.10 | -0.23 | +0.29 (1.1) | -0.10 (-0.5) | +0.19 (1.4) |
+| short the failed high, 5 days | 596 | -0.14 (-1.4) | -0.09 | -0.14 | -0.16 | +0.14 (1.5) | -0.16 (-2.4) |
+| short the failed high, 10 days | 522 | -0.32 (-2.1) | -0.26 | -0.33 | -0.35 | +0.20 (1.3) | -0.31 (-2.9) |
+Luck 1.3% (300 draws). US30 alone, buy for 5 days, shows t 2.45: one of 20 cells, so expected by chance, and NAS100 beside it shows nothing. Not pursued.
+Shorting a "bull trap" on the daily chart loses money. The 15-minute version had already failed.
+
+## E209 The dip idea on weekly closes, NAS100 and US30 (24 Dec 2026): FAIL, one mild near miss
+Lower weekly closes above the 40-week average, bought at the weekly close; two markets as one book; % a year at 1x net (Newey-West t):
+| rule | trades | bp a trade | since 2005 | to 2004 | 2005-15 | 2016-26 | above drift, t | 18 other indices |
+|---|---|---|---|---|---|---|---|---|
+| A 2 lower, 1 week | 397 | +29 | +2.3 (2.5) | +0.8 | +1.7 | +2.9 (1.9) | 2.2 | +0.3 (0.6) |
+| B 2 lower, to first higher close | 263 | +49 | +2.5 (2.5) | +0.4 | +1.8 | +3.3 (2.1) | 2.1 | +0.6 (1.1) |
+| C 3 lower, 1 week | 136 | +15 | +0.3 (0.6) | +0.5 | +0.7 | -0.1 | 0.4 | -0.1 |
+| D 3 lower, to first higher close | 88 | +32 | +0.5 (1.1) | +0.4 | +0.6 | +0.4 | 0.8 | +0.3 (1.1) |
+| E 3 lower, 4 weeks | 88 | +52 | +1.0 (1.3) | +0.5 | +0.4 | +1.5 | 0.8 | +0.9 (2.1) |
+Luck 2.2%. B needs t 3 (has 2.5) and does not carry over to the other indices; more red weeks make it worse, not better, which a real dip effect should not do.
+Nearly half the entries fall inside a D3 trade, so it is partly the live rule again. Worst single trade -25% (October 1987). No paper record; do not re-test.
+
+## E210 The live NAS100 dip rule, unchanged, on Bitcoin (24 Dec 2026): FAIL, a near miss; paper record E211 running
+Third lower daily close in a row above the 200-day average, out above the 5-day average or after 10 days. Net a trade (weekly t), Bitcoin from 2014:
+| | n | won | net | 2015-18 | 2019-22 | 2023-26 | above drift |
+|---|---|---|---|---|---|---|---|
+| Bitcoin | 119 | 66% | +1.29% (3.2) | +1.54% (1.6) | +2.23% (2.4) | +0.61% (1.8, needs 2) | +0.63% (1.5, needs 2) |
+| 11 other coins | 549 | 62% | +1.24% (1.4, needs 2) | | | +0.28% (0.5) | +0.64% (0.7) |
+Luck 0.6%. Three of the bars missed: recent years, drift, other coins. About half the gain is simply being in Bitcoin during an uptrend. No stop; worst trade -13.7%, -58% on another coin.
+Not to be tuned or re-tested on past data. E211 keeps a paper record (siglab/BTCDIP.md), never sent; the rule is OFF now (47,013 against a 200-day average of 68,581).
+First live check of E195 and E198 after the 24 Dec half day: both ran 16 minutes after the close and logged correctly.
+
+## 150 to 500 pips a day: nine published gold rules, word for word (24 Dec 2026; plan locked first, 9 versions): FAIL
+Minute gold 2006 to Nov 2026 (2011 left out). Cost 0.025% there and back. "Today's pips": 1% = 364 pips at gold 3,635. Days without a trade count as zero. Unseen = years before the author's own data.
+| Rule | Trades unseen | Per day unseen | t by week | Years up | Per day 2025-26 | Worst day 2025-26 |
+|---|---|---|---|---|---|---|
+| First-hour breakout, half-range target | 4,855 | -5.0 | -1.3 | 5/14 | -11.9 | -806 |
+| The same, no target | 2,800 | +7.2 | 1.3 | 5/14 | +3.7 | -806 |
+| New York first hour, Jan 2026 settings | 1,369 | -4.5 | -3.9 | 2/13 | -0.1 | -193 |
+| The same, Apr 2026 settings | 1,236 | -5.5 | -4.7 | 0/13 | -0.7 | -452 |
+| 8:45 New York range with the overnight gap | 924 | -0.4 | -0.3 | 7/17 | +4.7 | -498 |
+| London range, broker clock (New York + 7) | 2,484 | +2.4 | 0.9 | 9/15 | +19.5 | -227 |
+| London range, London clock | 2,476 | -1.3 | -0.5 | 6/15 | +1.8 | -228 |
+| Night range with hourly EMA(100) | 2,731 | +1.3 | 0.7 | 10/17 | +10.2 | -818 |
+| London range with the daily trend, held for days | 1,150 | -8.8 | -0.9 | 4/13 | +35.7 | -1,441 |
+Pass needed t 2.5, 60% of years, above zero at double cost and better than the reversed trades. None. Free of all costs the best is +39 a day in 2025-26.
+A coin flip with a 500 pip stop and target has a +150 day 28% of the time and a -150 day 31%: such days say nothing about skill.
+Author's years flatter: the daily-trend rule made +47 a day in its shown years 2023-25 and -9 in 2006-20.
+
+## E212 NAS100 against US30: does a big gap close or widen? (24 Dec 2026): FAIL both ways
+Gap moves of at least 1.5 deviations over 5 or 20 days; both legs, equal money. Net bp a trade (weekly t); trading and financing cost about 19 bp for 5 days, 58 bp for 20:
+| bet | since 2005 | before costs | to 2004 | 2005-15 | 2016-26 | 6 other pairs |
+|---|---|---|---|---|---|---|
+| closes, 5 days | -4 (-0.4) | +15 | +19 | -12 | +4 (0.3) | -6 (-1.4), +13 before costs |
+| closes, 20 days | -47 (-1.5) | +11 | +82 | -89 | -10 | -37 (-3.2) |
+| widens, 5 days | -34 (-3.7) | -15 | -56 | -26 | -42 | -32 (-7.7) |
+| widens, 20 days | -69 (-2.2) | -11 | -197 | -27 | -105 | -80 (-7.0) |
+Large gaps do close a little within a week, on every pair, but by less than it costs to hold both sides at a retail broker. Do not chase the index that just ran ahead.
+
+## Chart Rules: eight chart setups and the "beginner" trades they warn against (24 Dec 2026; readings locked first, 245 versions): FAIL, two warnings hold
+Gold minutes 2006 to Nov 2026 (5m, 15m, 1h, 4h), EURUSD GBPUSD USDJPY AUDUSD 1h, BTC ETH SOL 15m and 1h, US500 15m. Each with its mirror. R = amount risked. Coin = same moment, stop and target, side by coin flip.
+| Setup | Gold 15m n, net R (t) | Gold 1h n, net R (t) | Against a coin, gold 1h t | Against a coin, 11 other series t |
+|---|---|---|---|---|
+| Double top, neckline retest | 799, -0.19 (-5.5) | 175, +0.06 (0.8) | +2.3 | -1.7 |
+| Trend change, retest | 826, -0.36 (-7.0) | 199, -0.25 (-2.5) | -0.5 | -2.8 |
+| Long wick, buy support | 685, -0.32 (-5.7) | 174, -0.21 (-2.0) | -2.0 | -0.5 |
+| Pullback in a downtrend | 3,514, -0.26 (-12.1) | 898, -0.09 (-2.1) | +1.1 | -1.7 |
+| Strong close, retest | 372, -0.18 (-3.6) | 62, +0.09 (0.7) | +1.1 | +0.6 |
+| Spike, base | 19, +0.16 (0.6) | 11, +0.33 (0.9) | +1.4 | -0.5 |
+| Climax, base | 1,775, -0.05 (-2.4) | 349, -0.06 (-1.2) | -0.2 | +0.7 |
+| Bull flag, retest | 600, -0.34 (-6.2) | 196, -0.08 (-0.8) | +0.3 | -2.7 |
+Warnings, against a coin (gold 15m / 1h / others): shorting a flag's dip t -3.2 / -2.6 / -4.7 (holds); shorting a vertical rise +0.4 / -2.4 / -5.3 (mostly holds); buying a weak poke -2.2 / +0.4 / -1.6.
+Wrong way round: buying the second high +1.7 / +3.1 / +6.1, riding a 3-ATR candle +0.1 / +3.6 / +7.4. Moves go on a little more often than they turn; costs eat it.
+Follow-ups locked first: both on 50 fresh coins, 1h -0.06 and -0.16 R, 4h 0.00 and -0.06 R; spike ride 4h on 26 large coins 0.00 R (t -0.1). FAIL. (BTC, ETH, SOL 4h +0.18 R t 2.6, gold 4h +0.13 R t 2.0, seen first.)
+
+## E213 Gold after a hard NAS100 fall (24 Dec 2026): FAIL, no rush into gold you can still catch
+452 NAS100 falls of 1.5 deviations or more, 2001-2026; gold entered at its reopening the same evening. Net bp a trade (weekly t):
+| rule | n | all | 2001-10 | 2011-18 | 2019-26 | silver |
+|---|---|---|---|---|---|---|
+| buy, next session's close | 452 | -14 (-2.8) | -18 | -15 | -10 (-1.0) | -35 (-3.7) |
+| buy, 3 sessions | 381 | -6 (-0.6) | -7 | -18 | +9 (0.5) | -26 (-1.3) |
+| buy, 5 sessions | 314 | +5 (0.4) | +10 | -25 | +29 (1.1) | -12 (-0.4) |
+| short, next session's close | 452 | +5 (0.9) | +8 | +5 | +0 | +13 (1.4) |
+| short, 5 sessions | 314 | -25 (-1.7) | -30 | +5 | -49 | -20 |
+On the day of the fall gold gained just 6 bp on average, and it slips about 9 bp before costs in the next session: too little to short, and wrong for buying.
+Note for later work: GC=F's daily close is set BEFORE the US stock close, so a rule that buys gold at the same day's close on a stock signal looks ahead.
+
+## E214 The four daily trades as one small account (24 Dec 2026): description, flattering by design
+NAS100 dip, turn of month, Bitcoin breakout, Bitcoin dip; May 2015 to Dec 2026, after costs. Chosen on these same years, and the two Bitcoin rules FAILED their bars.
+Each trade sized so that a loss of three normal days costs R% of the account. About 38 trades a year; weekly correlations between rules at most 0.12.
+| R | past return a year | worst drop | losing years | next year if the edge is HALF as good: middle | 1 year in 20 worse than | losing chance |
+|---|---|---|---|---|---|---|
+| 1% | +10.6% | -9% | 2 of 12 | +4.5% | -6.5% | 26% |
+| 2% | +21.7% | -16% | 2 of 12 | +8.7% | -13% | 27% |
+| 3% | +33.3% | -24% | 2 of 12 | +12% | -19% | 28% |
+| 5% | +57.4% | -37% | 2 of 12 | +18% | -31% | 31% |
+By rule at 1%: Bitcoin breakout +6.3% a year, turn of month +1.9%, Bitcoin dip +1.5%, NAS100 dip +0.6%. The two index rules alone: +2.5%, worst drop -7%.
+So more than half of it is the Bitcoin breakout. The whole account did best in 2016, 2017, 2020 and 2023 (+18 to +33% at 1%). What does hold up is the principle: several small, unrelated trades give a steadier account
+than one trade with bigger size. Nothing changes live. The paper records E195, E198, E201 and E211 decide.
+
+## Taught chart ideas as building blocks (24 Dec 2026; two plans locked first, 76 readings, 900 idea and condition pairs): two carry information, none pays
+Right = share of times price goes 1.5 ATR the idea's way before 1.5 ATR the other way, each idea with its mirror and against its exact opposite (coin = 50). Gold minutes 2006 to Nov 2026 without 2011, EURUSD GBPUSD USDJPY AUDUSD 1h,
+BTC ETH SOL 15m and 1h, US500 15m. Break-even after costs on gold: about 53 on 1h, 57 on 15m, 65 on 5m. One plain reading of each idea.
+| Idea | Gold 1h (t) | Gold 15m (t) | Others (t) |
+|---|---|---|---|
+| Fair value gap, first return | 53.2 (3.5) | 51.1 (2.3) | 51.3 (4.0) |
+| ... with the 100-candle trend, 2006-16 / 2017-26 | 53.8 (2.7) / 54.8 (3.0), net +0.01 R | | 51.5 (4.0) |
+| Displacement candle (1.5 ATR body), followed at once | 52.0 (3.1) | 49.9 (-0.3) | 52.7 (9.1) |
+| Range break, at once / after waiting for the gap | 52.5 (2.4) / 51.6 (1.2) | 50.2 / 50.4 | 53.2 (8.2) / 50.6 (1.2) |
+| Close beyond the previous day's high | 51.8 (2.5) | 50.1 (0.2) | 51.2 (3.1) |
+| Sweeps, equal lows, change of character, order blocks (with rejection, after a sweep, with a gap), hanging man, box, day-hour-5-minute, gap midpoints | 46 to 51 | 47 to 52 | 47 to 52 |
+Conditions (trend, four sessions, busy or quiet) that held in both halves: gap return with the trend on 1h; a break of the last swing high while under the 100-candle average turns back (15m 46.6, others 45.7, t -7.4); change of
+character in the New York afternoon turns back (gold 15m 45.6 only); selling an inverse gap's retest in a busy 1h market loses (43.9, others 49.1).
+Three kinds of gap by candle three's close (gold 15m, back at the gap within 20 candles): inside the wick 89%, beyond it ("breakaway") 78%, red inside the body 94%. At the same distance from the gap the difference is 1 point. No direction in any.
+10:00 New York open sequence on 1-minute gold: won 57.0%, needs 57.6%; every other hour 57.1% against 57.1%.
+As timing for trend riding, explosion day, first dip and crash buy: seven ways to wait, all earn less per signal than entering at once, in 2018-22 and in 2023-26.
+Follow-up locked first, both leading ideas with the trend on 76 coins: FAIL. Strong 4h candle with the trend: 26 large coins +0.05 R (t 2.6), 50 small +0.03 R (t 1.3); BTC, ETH, SOL +0.13 R (t 4.6) but +0.02 in 2025 and +0.07 in 2026. Closed for past prices.
+
+## E215 The turn-of-month rule, unchanged, on Bitcoin (25 Dec 2026): FAIL
+147 months, held 10 days on average, net a trade (weekly t):
+| | all | 2014-18 | 2019-22 | 2023-26 | above drift |
+|---|---|---|---|---|---|
+| Bitcoin | +2.2% (2.3) | +2.7% (1.4) | +3.8% (2.3) | **-0.1% (-0.1)** | +0.9% (0.9) |
+| 11 other coins, monthly average | +2.3% (1.7) | | | +0.8% (0.5) | +1.6% (1.1) |
+One in eight sets of randomly moved windows did better, so most of the gain is Bitcoin's own rise. Nothing since 2023. No paper record; E198 stays on NAS100 and US30.
+
+## The owner's six markets taken apart: gold, BTC, EURUSD, GBPUSD, US500, US30 (25 Dec 2026; plan and three amendments locked, 251 versions on the finding years, three rules judged once): no pass, one near miss
+**Corrected 25 Dec, see "Corrections after the audit" at the end: the 4h near miss failed on BTC 2012-17, and the weak close is lower at the next open.**
+From now on ideas are judged on these six. Altcoins are extra data only.
+Right / needed to break even, in 100, after costs. Chart ideas on the finding years, race of 1.5 ATR each way; day ideas on all years.
+| | Gold | BTC | EURUSD | GBPUSD | US500 | US30 (fund) |
+|---|---|---|---|---|---|---|
+| Follow strength 15m | 49/57 | 52/59 | 51/56 | 49/58 | 49/56 | 50/54 |
+| Follow strength 1h | 52/53 | 53/54 | 51/53 | 50/54 | 48/53 | 51/50 |
+| Follow strength 4h | 54/52 | 54/52 | 51/52 | 50/52 | 49/52 | 53/49 |
+| Gap return 1h | 53/54 | 52/54 | 51/53 | 49/54 | 52/53 | 52/48 |
+| Sweeps, order blocks, change of character 1h | 51/53 | 49/54 | 50/53 | 49/54 | 51/53 | 53/52 |
+| 20-day ride | 34/37 | 36/28 | 37/38 | 35/46 | 33/43 | 32/49 |
+| Weak close | 64/60 | 61/65 | 59/63 | 57/64 | **71/62, t 3.2** | **74/61, t 3.3** |
+Losers sorted (1h): never got going 41%, halfway and back 33%, in between 26%, stopped and then reached the target 56%. Coin-flip entries: 41, 33, 26, 55. So stops and targets don't repair them. On 15m cost is the whole loss.
+What winners show more: price already far from its 20-candle average on the trade's side. Finding years, 1h: 2 to 3 ATR away 0.00 R, over 3 +0.11, over 4 +0.23.
+| Rule (judged once) | n | net R (t) | before costs |
+|---|---|---|---|
+| Follow strength when over 3 ATR from the 20-candle mean, 1h, stop 1.5 ATR, out after 20 candles | 2,430 | +0.03 (0.8) FAIL | +0.12 (3.4) |
+| the same on 4h | 634 | **+0.15 (1.7) FAIL, near miss**, 5 of 6 markets up | +0.22 (2.5) |
+| Three-day dip on all six | 248 | -0.02 (-0.4) FAIL | |
+The 1h pattern before costs on 23 other markets: +0.09 (t 5.4), 20 of 23 up, but -0.07 after costs. On 43 altcoins: nothing. 4h on both groups: nothing after costs.
+BTC 4h: +0.68 R in 2018-22 (n 100, t 3.0), +0.76 R in 2023-26 (n 89, t 2.4), 8 of 9 years up. Best of 18 looks and alone it needed t 3.5, so no pass.
+Weak close on the US500 index 2005-12, another price source: +0.39%, t 3.2.
+Method note: random entries drawn within 30 days of a signal in the same direction already know the move. Use coin-flip entries from any date.
+
+## Three strategies of our own (24 and 25 Dec 2026; plans locked, about 330 versions in the first design): no pass, the crash half holds
+- **Slow Rider** (day and 4h 20-candle direction, 15m gap return, 5m entry, days-long ride): 11,768 set-aside trades, +0.10 R, t 1.3; oil, gas, grains, metals -0.16 R (t -2.5); shares, bonds, currencies -0.31 R (t -7.2). The 15m set-up and 5m timing add nothing.
+- **Weak close, three-day dip, turn of month, month-end bonds at each market's own close** on UK, French, Dutch, Japanese, Australian, small US shares and German, UK, US bonds, 2005-20: -0.4% a year, t -0.5. German and UK 10-year month-end +0.09% and +0.12%, t 1.7 and 1.9.
+- **20-day ride plus market crash buy, 43 coins neither had touched:** book t 1.4, FAIL. Crash buy alone: **+2.3% a crash day after 0.5% costs, 74 days, 52 up, t 4.1**, 2023-26 +1.6% (t 4.4). Same dates as before, only the coins are new. Ride alone t 1.9 by month, -3.2% a unit in 2025-26.
+
+
+## E216 The 20/10-day breakout, unchanged, long only, on NAS100 and US30 (25 Dec 2026): FAIL
+Half in each, net, return a year at 1x (Newey-West t): since 2005 +1.3% (0.8); to 2004 +0.3% (0.1); 2005-15 -1.3% (-0.5); 2016-26 +3.9% (1.6). Holding both: +5.5% (1.6).
+Alpha against holding t 0.0. NAS100 alone +2.8% (1.2), US30 -0.2% (-0.1). 18 other indices -0.1% (-0.1). It halves the worst drop (-27% against -57%) by being out half the time, no more.
+With E203 (metals) the breakout works on Bitcoin only, if at all. Daily trend rules are now closed on gold, silver, NAS100 and US30.
+
+## E217 Gold and Bitcoin around scheduled Fed decisions, bought (25 Dec 2026; five versions locked first): all FAIL
+Net per trade in bp, weekly t. Gold periods to 2010 / 2011-18 / 2019-26 (207 decisions); Bitcoin 2014-18 / 2019-22 / 2023-26 (97).
+| Trade | All (t) | Three periods | Second set (t) |
+|---|---|---|---|
+| Gold, the day up to the decision | +0.1 (0.0) | -10 / +7 / +6 | silver +8 (0.6) |
+| Gold, through the statement to the next close | -4.5 (-0.3) | +24 / -41 / -3 | silver -11 (-0.5) |
+| Bitcoin, the day before | -13 (-0.4) | -41 / +30 / -26 | 11 coins -5 (-0.1) |
+| Bitcoin, decision day | +24 (0.6) | -112 / +180 / +16 | 11 coins +83 (1.7) |
+| Bitcoin, the day after | -16 (-0.4) | +43 / -19 / -75 | 11 coins +26 (0.3) |
+Bitcoin's good decision days sit in 2019-22 (t 2.4) and shrink to +16 bp (t 0.3) after. Shorts were not tested. With E102 and E205, scheduled Fed days are closed on daily prices.
+
+## Corrections after the audit (25 Dec 2026; an outside audit of the paper rules, each point rebuilt with separate code): two rules fall, one stands
+| Rule | First written | Rebuilt | Now |
+|---|---|---|---|
+| Follow strength over 3 ATR from the mean, 4h, BTC | +0.68 R (2018-22), +0.76 R (2023-26) | **2012-17, never used: -0.06 R, 186 trades** (Bitstamp, 0.20% there and back) | not confirmed |
+| the same, 4h, all six markets, all years | +0.15 R, t 1.7 on the judged years | +0.09 R, t 1.8, 1,732 trades; without BTC +0.01 (t 0.3); since May 2020 without BTC -0.10 (t -1.1) | falls |
+| the same, 1h | +0.12 R before costs, t 3.4 | since May 2020 without BTC +0.02 before costs, -0.06 after, 1,344 trades | faded |
+| Weak close US500 | +0.48% 2020-26, t 3.8, at the signal's own close | next open, in and out: 2007-26 +0.30%, 547 trades, t 3.5; 2020-26 +0.28%, t 1.9; 2025-26 +0.16% | stands, weaker |
+| Weak close US30 | +0.32% 2020-26, t 2.6 | next open: 2007-26 +0.29%, 561 trades, t 3.4; 2020-26 +0.34%, t 2.4; 2025-26 +0.34% | stands |
+| Weak close, 12 other countries' funds | +0.24% to +0.27%, t 2.2 to 2.5 | next open +0.11%, t 0.9; to 2019 +0.04% (audit) | falls |
+| Month-end US bonds | t 4.6 | sold at the month's last close +0.27%, t 4.6; sold at the next open +0.04%, t 0.6 (audit) | stands, only with the last close |
+| US500 last half hour follows a day over 1% | not in this file | 2005 to May 2020 +9.2 bp, t 4.1; 2020-26 -3.8 bp, t -2.5 (audit) | fail |
+Two lessons. (1) Old years alone don't pass a rule: it needs to be above zero before and after 2020. (2) With a mark of t 3, 300 trades only show an edge of 0.27 R a trade, 1,000 show 0.15, 5,000 show 0.07. A fail on a few hundred trades means no big edge seen, not that nothing is there.

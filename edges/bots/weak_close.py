@@ -21,6 +21,8 @@ import httpx
 import numpy as np
 import pandas as pd
 
+from edges.alerts import plans
+
 MARKETS = {"US500": ("SPY", "^GSPC"), "US30": ("DIA", "^DJI")}
 IBS, MAX_DAYS, SPREAD, NIGHT = .2, 10, 1.4e-4, .065 / 365
 START, JUDGE_AT, DROP = "2026-12-24", 40, -.20
@@ -64,14 +66,18 @@ def step(s, m, d, end, reach, now, level=None):
             why = "closed above the day before's high" if c > float(d.h.iloc[i - 1]) else f"{MAX_DAYS} trading days were up" if held >= MAX_DAYS else None
             if why:
                 r = p.get("reach_entry") and px and net(p["reach_entry"], px, p["day"], day)
-                s["closed"].append(dict(p, exit=round(c, 4), exit_day=day, days=held, closed=close_at.isoformat(), why=why, result=round(100 * net(p["fund_entry"], c, p["day"], day), 3),
+                s["closed"].append(dict(p, exit=round(p["entry"] * c / p["fund_entry"], 4), exit_day=day, days=held, closed=close_at.isoformat(), why=why, result=round(100 * net(p["fund_entry"], c, p["day"], day), 3),
                                         reach_exit=px, reach_result=round(100 * r, 3) if r else None, exit_late_min=round(late)))
                 s["open"] = p = None
         if p is None and h > l and (c - l) / (h - l) < IBS:
             if late > REACH:
                 s["missed"].append(dict(day=day, close=c, late_min=round(late)))
             elif not s.get("stopped"):
-                s["open"] = dict(id=f"weak-{m}-{day}", market=m, side="long", day=day, opened=close_at.isoformat(), entry=level or c, fund_entry=round(c, 4), stop=None, target=None, due=None,
+                k = (level or c) / c
+                plan = plans.make(now.isoformat(), f"at the close, {plans.px(level or c)}", f"closed in the lowest {(c - l) / (h - l):.0%} of its day (needs under {IBS:.0%}). Shares sold down into the close often recover within days",
+                                  f"no stop: sells after {MAX_DAYS} trading days whatever the price", f"the first close above the day before's high, {plans.px(h * k)} to start with", "the whole move of one pretend position, no size set",
+                                  [x["result"] for x in s["closed"]], f"it should close above {plans.px(h * k)}", h * k)
+                s["open"] = dict(plan=plan, id=f"weak-{m}-{day}", market=m, side="long", day=day, opened=close_at.isoformat(), entry=level or c, fund_entry=round(c, 4), stop=None, target=None, due=None,
                                  low=l, high=h, share_of_range=round((c - l) / (h - l), 3), reach_entry=px, seen_min_after=round(late))
         s["status"] = dict(day=day, close=c, share_of_range=round((c - l) / (h - l), 3) if h > l else None)
     r = np.array([x["result"] / 100 for x in s["closed"]])
@@ -98,7 +104,7 @@ def text(J, now):
          f"day before's high, or after {MAX_DAYS} trading days. Judged once, at {JUDGE_AT} finished US500 trades (about 30 a year).", ""]
     for m, s in J["markets"].items():
         q = s.get("status") or {}
-        L += [f"## {m}", "", f"- Last close seen: {q.get('day', 'none')}" + (f", in the lowest {q['share_of_range']:.0%} of its range (needs under 20%)" if q.get("share_of_range") is not None else ""),
+        L += [f"## {m}", "", f"- Last close seen: {q.get('day', 'none')}" + (f", closed {q['share_of_range']:.0%} of the way up its day's range (a buy needs under 20%)" if q.get("share_of_range") is not None else ""),
               f"- Open: {'bought ' + s['open']['day'] if s.get('open') else 'nothing'}", f"- Finished: {said(score(s['closed']))}",
               f"- The same at prices that could be had minutes later: {said(score(s['closed'], 'reach_result'))}", f"- Buys missed because the job ran late: {len(s['missed'])}"]
         L += ["- **Stopped: the record fell 20%.**"] * bool(s.get("stopped")) + [""]

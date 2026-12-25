@@ -33,7 +33,16 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Gold dips with a weak dollar: E202 FAIL (t 0.3 to 0.6). No more gold dip variants
 - [x] The 20/10-day breakout on gold and silver: E203 FAIL on both, worse than holding. Daily trend rules on metals are closed
 - [x] Silver after gold: E204 FAIL, silver does not catch up; do not test the flip of the short side on past data
-- [ ] NAS100 around scheduled events: the day before and after Fed decisions, CPI and jobs reports
-- [ ] NAS100 options-expiry week and the week after
-- [ ] Bitcoin and NAS100: when NAS100 closes strong or weak, what Bitcoin does over the next 1-3 days
-- [ ] Failed breakdowns on the daily chart (new 20-day low, then a close back above it) on all five
+- [x] NAS100 around Fed days and first Fridays: E205 FAIL, the Fed-day rise faded after 2015. CPI needs a calendar we are allowed to read
+- [x] NAS100 options-expiry week and the week after: E206 FAIL, no better than normal weeks. No more NAS100 calendar rules
+- [x] Bitcoin after strong or weak NAS100 closes: E207 FAIL, no follow-through over 1-3 days
+- [x] Failed daily breaks on all five: E208 FAIL; do not pick out US30 (t 2.45, one of 20 cells)
+- [x] The dip idea on weekly closes, NAS100 and US30: E209 FAIL (best t 2.5 of 3, nothing on 18 other indices)
+- [x] The dip rule D3 on Bitcoin: E210 FAIL, a near miss (2023-26 t 1.8; other coins 1.4); paper record E211 running. Do not re-test on past data
+- [x] NAS100 against US30 after a big gap: E212 FAIL both ways; it closes by about 15 bp and costs 19
+- [x] Gold after a hard NAS100 fall: E213 FAIL, buying loses the next day, shorting earns less than its cost needs
+- [x] The paper trades as one small book: E214, described; steadier together, but more than half the gain is the Bitcoin breakout, which failed its bar
+- [x] The turn-of-month rule on Bitcoin: E215 FAIL, nothing since 2023
+- [x] The 20/10-day breakout on NAS100 and US30: E216 FAIL, no better than holding. Daily trend rules are closed on all but Bitcoin
+- [x] Gold and Bitcoin around Fed decisions: E217, all five FAIL. Fed days are closed on daily prices
+- [ ] Quiet daily ranges (the narrowest of 7 days), then a close outside that range: follow for 1-5 days, all five as one test. Read volbreak in edges/siglab first

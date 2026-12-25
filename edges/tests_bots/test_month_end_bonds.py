@@ -70,4 +70,4 @@ def test_message(tmp_path):
     M.main(tmp_path, now=now, get=feed(B, now))
     out, shut = P.extra_books(tmp_path)
     msg = P.trades_text(out, [], shut, now.to_pydatetime())[0]
-    assert "US government bonds long" in msg and "Month-end bonds" in msg and "No stop" in msg and "ends Jan 29" in msg
+    assert "US government bonds long" in msg and "Month-end bonds" in msg and "no stop" in msg and "big funds" in msg and "2027-01-29" in msg

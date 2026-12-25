@@ -551,5 +551,6 @@ if __name__ == "__main__":
     try:
         from edges.siglab import btctrend
         btctrend.main(sys.argv[1])
+        btctrend.main(sys.argv[1], name="btcdip")
     except Exception as e:
         print("btctrend error", type(e).__name__, str(e)[:200])
