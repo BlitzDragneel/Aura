@@ -4776,3 +4776,8 @@ Market now: trend up, volatility low, Asia session
 ⚡ Gold: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~3643.4
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+## 2026-12-25 02:46:18 UTC
+⚡ Gold: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~3642.2
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
