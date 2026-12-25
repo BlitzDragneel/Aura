@@ -1,4 +1,4 @@
-Updated 2026-12-25 11:47 UTC - paper only, no keys, no real orders
+Updated 2026-12-25 12:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-25 11:47 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-25T10:00:00+00:00",
+ "last_bar": "2026-12-25T11:00:00+00:00",
  "resting_orders": [
   {
    "id": "5961e62cc8014b2c",
@@ -434,31 +434,6 @@ Updated 2026-12-25 11:47 UTC - paper only, no keys, no real orders
  "today_pnl_paper": 0,
  "recent_log": [
   {
-   "t": "2026-12-25T10:01:29Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "SPKUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-25T10:01:31Z",
-   "event": "ignored_busy",
-   "rule": "upscout_watch",
-   "sym": "BCHUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-25T11:01:35Z",
-   "event": "expired",
-   "order": "2eae5379f38547ef",
-   "sym": "ZILUSDT",
-   "strategy": "panic_h1",
-   "price": 0.00097182
-  },
-  {
    "t": "2026-12-25T11:01:35Z",
    "event": "order",
    "mode": "paper",
@@ -544,6 +519,30 @@ Updated 2026-12-25 11:47 UTC - paper only, no keys, no real orders
    "price": 0.03141,
    "exit_due": "2026-12-26T11:00:00+00:00",
    "stop": 0.015705
+  },
+  {
+   "t": "2026-12-25T12:01:32Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "ZILUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-25T12:01:32Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "SPKUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-25T12:01:35Z",
+   "event": "ignored_busy",
+   "rule": "upscout_watch",
+   "sym": "BCHUSDT",
+   "note": "the rule already holds this coin (as in the research)"
   }
  ]
 }
