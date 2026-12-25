@@ -44,5 +44,5 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] The paper trades as one small book: E214, described; steadier together, but more than half the gain is the Bitcoin breakout, which failed its bar
 - [x] The turn-of-month rule on Bitcoin: E215 FAIL, nothing since 2023
 - [x] The 20/10-day breakout on NAS100 and US30: E216 FAIL, no better than holding. Daily trend rules are closed on all but Bitcoin
-- [ ] Gold and Bitcoin in the day before and the day of Fed decisions (official dates in edges/data/fomc_dates.csv; mind that gold's daily close comes BEFORE 14:00 New York)
+- [x] Gold and Bitcoin around Fed decisions: E217, all five FAIL. Fed days are closed on daily prices
 - [ ] Quiet daily ranges (the narrowest of 7 days), then a close outside that range: follow for 1-5 days, all five as one test. Read volbreak in edges/siglab first

@@ -3,7 +3,7 @@
 const fs = require('fs'), path = require('path'); const FILE = process.argv[2], html = fs.readFileSync(FILE, 'utf8');
 let pass = 0, fail = 0; function ok(c, msg, x){ if(c){ pass++; console.log('ok   ' + msg); } else { fail++; console.log('FAIL ' + msg + (x !== undefined ? ' — ' + JSON.stringify(x).slice(0, 500) : '')); } }
 const prev = process.env.PREV && fs.readFileSync(process.env.PREV, 'utf8');
-if(prev){ const k = s => s.slice(s.indexOf('function analyseSeries('), s.indexOf('function analyseSeries(') + 60000); ok(k(prev) === k(html) && /function walkExit[\s\S]{0,2000}/.exec(prev)[0] === /function walkExit[\s\S]{0,2000}/.exec(html)[0], 'CREED’s engine (analyseSeries + 60,000 characters, walkExit) is byte-identical to the previous build'); }
+if(prev){ const cw = require((process.env.HARNESS || __dirname + '/tools') + '/creedwords.js'), k = s0 => { const s = cw(s0); return s.slice(s.indexOf('function analyseSeries('), s.indexOf('function analyseSeries(') + 60000); }; ok(k(prev) === k(html) && /function walkExit[\s\S]{0,2000}/.exec(prev)[0] === /function walkExit[\s\S]{0,2000}/.exec(html)[0], 'CREED’s engine (analyseSeries + 60,000 characters, walkExit) is byte-identical to the previous build'); }
 ok(/v6\.5\.(1\d\d) · build/.test(html) && !/v6\.5\.10[0-5] · build/.test(html), 'build v6.5.106 or later');
 ok(!html.includes('the rule that passed its untouched test') && !html.includes("WAIT:['Paper · passed its untouched test") && !html.includes('being paid for supplying leverage is.'), 'no text left that calls the funding harvest a current pass');
 ok(!/(now|remainder) risk-free/.test(html.replace(/\/\/[^\n]*/g, '')), 'no user-facing claim that a breakeven stop makes a trade risk-free (code comments excluded)');

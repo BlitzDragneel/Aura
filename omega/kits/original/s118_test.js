@@ -47,7 +47,7 @@ function okxCandles(n, p){ const out = [], end = Math.floor(Date.now() / H) * H;
   // Forex board: metals tab note; gold opens the perpetual
   await pg.evaluate(() => navigate('forex')); await pg.waitForTimeout(1200); await pg.click('[data-fxg="metals"]'); await pg.waitForTimeout(1500);
   const fb = await pg.evaluate(() => ({ rows:document.querySelectorAll('#fxBoard .fx-row').length, note:(document.querySelector('#fxBoard .gs-note') || {}).innerText || '' }));
-  ok(fb.rows === 4 && /trade around the clock/.test(fb.note) && /CME break/.test(fb.note) && /Gold 24\/7 chart/.test(fb.note), 'Forex board, Metals: 4 rows and a note with the 24/7 perpetual charts', fb);
+  ok(fb.rows === 4 && /trade around the clock/.test(fb.note) && /daily break/.test(fb.note) && /Gold 24\/7 chart/.test(fb.note), 'Forex board, Metals: 4 rows and a note with the 24/7 perpetual charts', fb);
   await pg.click('[data-fx="XAGUSD"]'); await pg.waitForTimeout(2500);
   c = await pg.evaluate(() => ({ act:document.querySelector('.page.active').id, sym:document.getElementById('symbol').value, strip:document.getElementById('gsSpot').innerText }));
   ok(c.act === 'page-analysis' && c.sym === 'XAGUSDT' && /Silver · perpetual XAGUSDT/i.test(c.strip) && /Spot XAG\/USD/i.test(c.strip), 'tapping silver on the board opens the silver perpetual chart, spot beside it', c);
@@ -61,7 +61,7 @@ function okxCandles(n, p){ const out = [], end = Math.floor(Date.now() / H) * H;
   ok(r.n === 50 && r.src === 'okx' && r.asc && r.row.length === 12 && +r.row[4] > 2600 && r.t.lastPrice === '2655.1' && Math.abs(+r.t.priceChangePercent - 0.568) < 0.01 && r.st.okx >= 2, 'Binance blocked: gold candles and the 24h ticker come from OKX, in Binance’s shape, oldest first', { n:r.n, src:r.src, t:r.t });
   await pg.evaluate(() => { const ac = document.getElementById('assetClass'); navigate('analysis'); }); await pg.evaluate(() => window.OMEGA_GS.openPerp('XAUUSDT')); await pg.waitForTimeout(2500);
   c = await pg.evaluate(() => document.getElementById('gsSpot').innerText);
-  ok(/2655\.10/.test(c) && /OKX \(Binance did not answer\)/.test(c) && /needs the Live API token/.test(c), 'the strip says the price came from OKX and that spot needs the token', c);
+  ok(/2655\.10/.test(c) && /OKX \(Binance did not answer\)/.test(c) && /SECOND PRICE/i.test(c) && /2650\.4/.test(c) && !/token/i.test(c), 'the strip says the price came from OKX, with a second free price beside it', c);
   ok(!errs.length, 'no page errors (Binance blocked)', errs);
   await ctx.close();
   // 3. Binance and OKX both down, token set: the Live API answers
@@ -72,9 +72,9 @@ function okxCandles(n, p){ const out = [], end = Math.floor(Date.now() / H) * H;
   const lk = M.calls.filter(x => x.path === '/crypto/klines' && /symbol=XAUUSDT/.test(x.q));
   ok(r.n === 50 && r.src === 'omega-live-api' && Math.abs(+r.row[4] - 2655.1) < 0.01 && lk.length === 1 && lk[0].auth, 'Binance and OKX down: the Live API answers (/crypto/klines with the token), same shape', { n:r.n, src:r.src, calls:lk });
   // 4. everything down, no token: a clear error, not a crash
-  await pg.evaluate(() => localStorage.removeItem('omega_live_token'));
+  await pg.evaluate(() => localStorage.removeItem('omega_live_token')); M.M.OPEN_UP = false;
   r = await pg.evaluate(async u => { try{ await fetch(u); return 'no error'; }catch(e){ return String(e.message); } }, KL);
-  ok(/Binance, OKX and the Live API all failed/.test(r) && /no Live API token/.test(r), 'all sources down: one plain error naming what failed', r);
+  ok(/Binance, OKX and the Live API all failed/.test(r) && /did not answer/.test(r), 'all sources down: one plain error naming what failed', r);
   ok(!errs.length, 'no page errors (all down)', errs);
   // 5. a stored list she edited gets the perpetuals once; removing them later is respected
   await ctx.close();

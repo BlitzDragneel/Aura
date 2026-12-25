@@ -167,6 +167,7 @@ def create_app(http: Http | None = None, start_background: bool = True) -> FastA
         def _start():
             if rec.symbols:                # OMEGA_FX_RECORD="" switches it off: nothing in the app reads it
                 rec.start()
+            threading.Thread(target=app.state.open.warm, daemon=True, name="open-warm").start()
 
     @app.get("/", include_in_schema=False)
     def root():
@@ -255,15 +256,16 @@ h1{color:#fff;text-shadow:0 0 8px #22f3ff,0 0 20px #22f3ff}a{color:#22f3ff}code{
             return dict(group=group, quotes=rows, missing=errs)
         return cache.get(("board", group), 10, build)
 
-    @app.get("/bots/feed", dependencies=d)
+    # open on purpose: both only pass on what the bots already write to a public place, and place no orders
+    @app.get("/bots/feed")
     def bots_feed():
         return feed.get()
 
-    @app.get("/assets", dependencies=d)
+    @app.get("/assets")
     def assets_index():
         return desks.index()
 
-    @app.get("/assets/{asset}", dependencies=d)
+    @app.get("/assets/{asset}")
     def asset_desk(asset: str):
         check_symbol(asset)
         return guard(lambda: desks.get(asset))
@@ -325,5 +327,7 @@ h1{color:#fff;text-shadow:0 0 8px #22f3ff,0 0 20px #22f3ff}a{color:#22f3ff}code{
             keep_warm()
     from .markets import mount as mount_markets       # /market/...: forex, metals, US index and stock prices
     app.state.markets = mount_markets(app, auth, http.c, check=start_background)
+    from .open_prices import mount as mount_open      # /open/...: the prices OMEGA's pages show without a token
+    app.state.open = mount_open(app, http.c)
     app.state.recorder, app.state.http = rec, http
     return app

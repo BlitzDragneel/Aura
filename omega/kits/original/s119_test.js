@@ -30,8 +30,8 @@ const CALL = { id:'btc_rule-202611141500', rule:'btc_trend_day', horizon:'day', 
     first:Array.from(p.children).filter(e => e.offsetHeight > 0).slice(0, 3).map(e => e.id || e.className), jobs:window.OMEGA_OPERATOR.jobs().map(j => j.id),
     pal:(function(){ try{ return document.querySelectorAll('.sidebar-menu li[data-page="desks"]').length; }catch(e){ return 0; } })() }; });
   ok(JSON.stringify(home.nav) === JSON.stringify(['Home', 'Charts', 'Signals', 'CREED', 'Bots', 'Academy', 'More']) && home.pal === 1, 'bottom bar unchanged; Desks reachable from the menu (More)', home);
-  ok(home.tiles.length === 3 && /Bitcoin desk/.test(home.tiles[0]) && /Gold desk/.test(home.tiles[1]) && /Silver desk/.test(home.tiles[2]) && home.cards === 8 && home.first[1] === 'cmdFive' && home.jobs.includes('desks'),
-    'Home: a strip with the three desks (Home’s 8 cards and order unchanged); the Autopilot has the job "desks"', home);
+  ok(home.tiles.length === 3 && /Bitcoin desk/.test(home.tiles[0]) && /Gold desk/.test(home.tiles[1]) && /Silver desk/.test(home.tiles[2]) && home.cards === 9 && home.first[1] === 'homeNow' && home.jobs.includes('desks'),
+    'Home: a strip with the three desks (what is moving comes first); the Autopilot has the job "desks"', home);
   await pg.evaluate(async () => { await window.OMEGA_OPERATOR.jobs().find(j => j.id === 'desks').run(); }); await pg.waitForTimeout(500);
   const tiles = await pg.evaluate(() => Array.from(document.querySelectorAll('#homeDesks .dk-tile')).map(t => t.innerText.replace(/\n/g, ' ')));
   ok(/Gold desk 2,655\.10 WATCH · swing/.test(tiles[1]) && /Bitcoin desk 75,830\.0/.test(tiles[0]), 'Home tiles: live price and the notable state per desk', tiles);
@@ -82,7 +82,7 @@ const CALL = { id:'btc_rule-202611141500', rule:'btc_trend_day', horizon:'day', 
   await pg.evaluate(() => window.OMEGA_DESKS.open('XAU')); await pg.waitForTimeout(2000);
   const jr = await pg.evaluate(async () => window.OMEGA_OPERATOR.jobs().find(j => j.id === 'desks').run());
   t = await deskText(pg);
-  ok(/Connect the OMEGA Live API to see the gold bot’s desk/.test(t) && /2,655\.10/.test(t) && /needs the Live API token/.test(t) && jr && jr.skip && /prices only/.test(jr.text), 'no token: live price, how to connect, the job refreshes prices only', { t:t.slice(0, 300), jr });
+  ok(!/token/i.test(t) && /2,655\.10/.test(t) && /Second price/i.test(t) && /2,650\.4/.test(t) && jr && !jr.error, 'no token (v6.5.126): both prices and the bot’s desk fill by themselves', { t:t.slice(0, 300), jr });
   await shot(pg, 'phone_no_token');
   ok(!errs.length, 'no page errors without a token', errs);
   await ctx.close();

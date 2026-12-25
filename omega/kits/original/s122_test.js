@@ -88,7 +88,7 @@ const near = (a, b, e) => Math.abs(a - b) <= (e || 2e-6)*Math.max(1, Math.abs(b)
 
   // 6. the stream dies: noticed, reconnected; stop stops
   const o1 = W.opens; W.sock = null; for(let i=0; i<8; i++){ await W.go(10000); await W.pg.waitForTimeout(30); } ok(W.opens > o1, 'a silent stream is replaced within a minute or so');
-  await W.pg.evaluate(() => navigate('flow')); await W.go(300); await W.pg.click('#tapeOn'); const o2 = W.opens; await W.go(120000); ok(W.opens === o2 && await W.pg.evaluate(() => !OMEGA_TAPE.conn().ws && /^Off\./.test(document.getElementById('tapeStat').innerText)), 'Stop recording stops it');
+  await W.pg.evaluate(() => navigate('flow')); await W.go(300); await W.pg.click('#tapeOn'); const o2 = W.opens; await W.go(120000); ok(W.opens === o2 && await W.pg.evaluate(() => !OMEGA_TAPE.conn().ws && /^Showing buying and selling from Binance/.test(document.getElementById('tapeStat').innerText)), 'Stop recording stops it');
   ok(!W.errs.length, 'no page errors', W.errs);
 
   // 7. a liquidation for a market whose stored record is not loaded must not wipe it

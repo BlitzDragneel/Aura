@@ -1225,6 +1225,7 @@ Follow-up locked first, both leading ideas with the trend on 76 coins: FAIL. Str
 One in eight sets of randomly moved windows did better, so most of the gain is Bitcoin's own rise. Nothing since 2023. No paper record; E198 stays on NAS100 and US30.
 
 ## The owner's six markets taken apart: gold, BTC, EURUSD, GBPUSD, US500, US30 (25 Dec 2026; plan and three amendments locked, 251 versions on the finding years, three rules judged once): no pass, one near miss
+**Corrected 25 Dec, see "Corrections after the audit" at the end: the 4h near miss failed on BTC 2012-17, and the weak close is lower at the next open.**
 From now on ideas are judged on these six. Altcoins are extra data only.
 Right / needed to break even, in 100, after costs. Chart ideas on the finding years, race of 1.5 ATR each way; day ideas on all years.
 | | Gold | BTC | EURUSD | GBPUSD | US500 | US30 (fund) |
@@ -1258,3 +1259,27 @@ Method note: random entries drawn within 30 days of a signal in the same directi
 Half in each, net, return a year at 1x (Newey-West t): since 2005 +1.3% (0.8); to 2004 +0.3% (0.1); 2005-15 -1.3% (-0.5); 2016-26 +3.9% (1.6). Holding both: +5.5% (1.6).
 Alpha against holding t 0.0. NAS100 alone +2.8% (1.2), US30 -0.2% (-0.1). 18 other indices -0.1% (-0.1). It halves the worst drop (-27% against -57%) by being out half the time, no more.
 With E203 (metals) the breakout works on Bitcoin only, if at all. Daily trend rules are now closed on gold, silver, NAS100 and US30.
+
+## E217 Gold and Bitcoin around scheduled Fed decisions, bought (25 Dec 2026; five versions locked first): all FAIL
+Net per trade in bp, weekly t. Gold periods to 2010 / 2011-18 / 2019-26 (207 decisions); Bitcoin 2014-18 / 2019-22 / 2023-26 (97).
+| Trade | All (t) | Three periods | Second set (t) |
+|---|---|---|---|
+| Gold, the day up to the decision | +0.1 (0.0) | -10 / +7 / +6 | silver +8 (0.6) |
+| Gold, through the statement to the next close | -4.5 (-0.3) | +24 / -41 / -3 | silver -11 (-0.5) |
+| Bitcoin, the day before | -13 (-0.4) | -41 / +30 / -26 | 11 coins -5 (-0.1) |
+| Bitcoin, decision day | +24 (0.6) | -112 / +180 / +16 | 11 coins +83 (1.7) |
+| Bitcoin, the day after | -16 (-0.4) | +43 / -19 / -75 | 11 coins +26 (0.3) |
+Bitcoin's good decision days sit in 2019-22 (t 2.4) and shrink to +16 bp (t 0.3) after. Shorts were not tested. With E102 and E205, scheduled Fed days are closed on daily prices.
+
+## Corrections after the audit (25 Dec 2026; an outside audit of the paper rules, each point rebuilt with separate code): two rules fall, one stands
+| Rule | First written | Rebuilt | Now |
+|---|---|---|---|
+| Follow strength over 3 ATR from the mean, 4h, BTC | +0.68 R (2018-22), +0.76 R (2023-26) | **2012-17, never used: -0.06 R, 186 trades** (Bitstamp, 0.20% there and back) | not confirmed |
+| the same, 4h, all six markets, all years | +0.15 R, t 1.7 on the judged years | +0.09 R, t 1.8, 1,732 trades; without BTC +0.01 (t 0.3); since May 2020 without BTC -0.10 (t -1.1) | falls |
+| the same, 1h | +0.12 R before costs, t 3.4 | since May 2020 without BTC +0.02 before costs, -0.06 after, 1,344 trades | faded |
+| Weak close US500 | +0.48% 2020-26, t 3.8, at the signal's own close | next open, in and out: 2007-26 +0.30%, 547 trades, t 3.5; 2020-26 +0.28%, t 1.9; 2025-26 +0.16% | stands, weaker |
+| Weak close US30 | +0.32% 2020-26, t 2.6 | next open: 2007-26 +0.29%, 561 trades, t 3.4; 2020-26 +0.34%, t 2.4; 2025-26 +0.34% | stands |
+| Weak close, 12 other countries' funds | +0.24% to +0.27%, t 2.2 to 2.5 | next open +0.11%, t 0.9; to 2019 +0.04% (audit) | falls |
+| Month-end US bonds | t 4.6 | sold at the month's last close +0.27%, t 4.6; sold at the next open +0.04%, t 0.6 (audit) | stands, only with the last close |
+| US500 last half hour follows a day over 1% | not in this file | 2005 to May 2020 +9.2 bp, t 4.1; 2020-26 -3.8 bp, t -2.5 (audit) | fail |
+Two lessons. (1) Old years alone don't pass a rule: it needs to be above zero before and after 2020. (2) With a mark of t 3, 300 trades only show an edge of 0.27 R a trade, 1,000 show 0.15, 5,000 show 0.07. A fail on a few hundred trades means no big edge seen, not that nothing is there.

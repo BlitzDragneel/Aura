@@ -13,8 +13,8 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 ## Daily-goal queue (from 24 Dec 2026, take these first, one a day; goal and bar at the top of HUNTER.md)
 - [x] Weak close on 12 country funds (t 2.5, near miss), 5 commodity funds, 29 coins, 7 currency pairs; slow trend on 32 markets; strong-close shorts below the 200-day average; bonds and gold after
       a 2% share fall: all FAIL. Month-end bond buying: PASS, on paper (`edges/bots/month_end_bonds.py`). 24 Dec.
-- [ ] **Weak close on foreign indices at their OWN close** (Yahoo ^GDAXI ^FTSE ^FCHI ^N225 ^HSI ^AXJO ^KS11, from 1990 where served): the New York funds were a near miss, one frozen rule, fresh prices.
-- [ ] **Month-end bonds abroad** (two funds outside the US done 24 Dec, right direction, judged t 1.5: only prices of the German, UK or Japanese bonds themselves add anything): the same buying by funds in German, UK and Japanese government bond futures or funds. A second market for the only non-share rule that passed.
+- [x] **Weak close on foreign indices at their OWN close** (done 25 Dec on five indices 2005-20: FAIL; the funds fall at the next open too) (Yahoo ^GDAXI ^FTSE ^FCHI ^N225 ^HSI ^AXJO ^KS11, from 1990 where served): the New York funds were a near miss, one frozen rule, fresh prices.
+- [x] **Month-end bonds abroad** (German and UK 10-year done 25 Dec: right direction, t 1.7 and 1.9) (two funds outside the US done 24 Dec, right direction, judged t 1.5: only prices of the German, UK or Japanese bonds themselves add anything): the same buying by funds in German, UK and Japanese government bond futures or funds. A second market for the only non-share rule that passed.
 - [ ] **Treasury auction cycle**: US 10- and 30-year bonds sag into an auction and recover after it (published). Auction dates from treasurydirect.gov. Buy the auction-day close, hold 5 days.
 - [ ] **Gold around the US 10-year auction and Fed days**: only if the auction rule passes.
 - [ ] **Bitcoin after its own 5% day**: +4.47% a trade for UpScout after such days, but only 25 weeks and seen afterwards. Lock the plan now, judge on days after 24 Dec 2026 only.
@@ -34,7 +34,8 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [x] Done 25 Dec, don't repeat (RESULTS.md, last two sections): every kind of chart idea on the owner's six markets (gold, BTC, EURUSD, GBPUSD, US500, US30), losers and winners taken apart, and three strategies of our own.
       Judge new ideas on those six; altcoins are extra data. No more entry patterns on 5m and 15m. Weak close at the market's own close is done for UK, France, the Netherlands, Japan and Australia (all fail), and
       month-end buying of German and UK 10-year bonds is right in direction, t 1.7 and 1.9 (2005-20).
-- [ ] **Joining a running move on 4h** (follow strength when over 3 ATR from the 20-candle mean, stop 1.5 ATR, out after 20 candles): near miss, BTC strongest. Past prices are used up, so days after 25 Dec 2026 only.
+- [x] **Joining a running move on 4h**: not confirmed, 25 Dec (RESULTS.md, "Corrections after the audit"). BTC 2012-17, never used, made -0.06 R; without BTC nothing is left since 2020. Don't tune it.
+- For every new test: above zero before AND after 2020, buys at a price that could be had, and say the smallest edge the number of trades could show.
 - [ ] **Crash bounce with the dead coins in it**: the 24 Dec pass is thin and used only coins that still trade. Same frozen rule on a list as it stood at the time (LUNA, FTT and the rest). One run, no tuning.
 - Every rule that buys at a close: score it at the next open as well, before calling it a pass.
 
