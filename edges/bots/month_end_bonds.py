@@ -20,7 +20,7 @@ from pathlib import Path
 import pandas as pd
 
 from edges.alerts import plans
-from edges.bots.weak_close import REACH, SETTLE, get, had, next_open, said, score, unpriced
+from edges.bots.weak_close import REACH, SETTLE, get, had, next_open, said, score
 from edges.siglab.turn import sessions
 
 FUNDS, SPREAD, START, LOOK_AT = ("IEF", "TLT", "IEI", "TLH"), 3e-4, "2026-12-24", 24
@@ -57,13 +57,19 @@ def fill(J, now, get):
         end = {f: e if day == f"{e.tz_convert('America/New_York'):%Y-%m-%d}" else pd.Timestamp(f"{day} 16:00", tz="America/New_York").tz_convert("UTC") for f, (_, e, _) in got.items()}
         px, src = {f: had(q, end[f], now) for f, (_, _, q) in got.items()}, "after the close"
         if None in px.values():
-            nxt, src = {f: next_open(d, day, now) for f, (d, _, _) in got.items()}, "next open"
+            nxt, src = {f: next_open(d, day, now) if day in d.index else None for f, (d, _, _) in got.items()}, "next open"
             px = {f: v and v[0] for f, v in nxt.items()}
         if None not in px.values():
             t.update(reach_entries=px, reach_entries_from=src)
     for t in J["closed"]:
         if "reach_entries_from" in t and t.get("reach_entries") and t.get("reach_exits") and t.get("reach_result") is None:
             t["reach_result"] = net(t["reach_entries"], t["reach_exits"])
+
+
+def unpriced(closed):
+    """said beside the score, so a trade without a price is seen and not quietly left out"""
+    n = sum(t.get("reach_result") is None for t in closed)
+    return f" ({n} of {len(closed)} finished trades still without a price, not in this score)" if n else ""
 
 
 def net(a, b):

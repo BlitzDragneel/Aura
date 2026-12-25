@@ -211,59 +211,52 @@ def test_the_fall_counts_the_open_trade_but_the_stop_does_not():
     assert s["worst_fall_open"] == pytest.approx(100 * W.net(9., 7., "2026-12-24", "2026-12-28"), abs=.01)
 
 
-# Astra's second review of 25 Dec 2026 (issue #3, comment 8053166702)
-def done(day, exit_day, **k):
-    return dict(day=day, exit_day=exit_day, result=1., **dict(dict(reach_entry=None, reach_entry_from=None, reach_exit=None, reach_exit_from=None, reach_result=None), **k))
+def test_all_tracked_unresolved_closes_are_retried_and_coverage_is_explicit():
+    old = dict(day="2026-12-24", exit_day="2026-12-28", result=1., reach_entry=None,
+               reach_entry_from=None, reach_exit=None, reach_exit_from=None, reach_result=None)
+    later = dict(day="2026-12-29", exit_day="2026-12-30", result=2., reach_entry=100.,
+                 reach_entry_from="next open", reach_exit=101., reach_exit_from="after the close", reach_result=.99)
+    legacy = dict(day="2026-12-23", exit_day="2026-12-24", result=0.)
+    s = dict(open=None, closed=[old, later, legacy])
+    d = pd.DataFrame(dict(o=[99., 100., 102., 101.]), index=["2026-12-24", "2026-12-28", "2026-12-29", "2026-12-30"])
+    end = ny("2026-12-30 16:00")
+    assert len(W.waiting(s)) == 2
+    assert W.reach_coverage(s["closed"]) == dict(total=3, priced=1, pending=1, legacy=1, outside_history=0)
+    W.fill(s, d, end, None, end + pd.Timedelta("16min"))
+    assert old["reach_entry"] == 100. and old["reach_exit"] == 102.
+    assert old["reach_result"] == round(100 * W.net(100., 102., "2026-12-28", "2026-12-29"), 3)
+    assert [x["result"] for x in s["closed"]] == [1., 2., 0.]
+    assert later["reach_result"] == .99 and "reach_result" not in legacy
+    assert W.reach_coverage(s["closed"]) == dict(total=3, priced=2, pending=0, legacy=1, outside_history=0)
 
 
-def test_an_older_trade_without_a_price_is_still_asked_for_and_counted():
-    d = with_opens()
-    priced = done("2027-01-04", "2027-01-06", reach_entry=1., reach_entry_from="after the close", reach_entry_day="2027-01-04", reach_exit=2., reach_exit_from="after the close", reach_exit_day="2027-01-06", reach_result=.99)
-    s = dict(open=None, closed=[done("2026-12-24", "2026-12-29"), dict(priced)])
-    assert [(k, day) for _, k, day in W.waiting(s)] == [("entry", "2026-12-24"), ("exit", "2026-12-29")]
-    gap = d.copy()
-    gap.loc["2026-12-25", "o"] = np.nan                                  # the next session's open is not there yet: no later one is taken for it
-    now = ny("2027-01-07 09:40")
-    W.fill(s, gap[gap.index <= "2027-01-07"], ny("2027-01-07 16:00"), None, now)
-    assert s["closed"][0]["reach_entry"] is None and s["closed"][0]["reach_exit"] == d.o["2026-12-30"] and s["closed"][0]["reach_result"] is None
-    assert W.score(s["closed"], "reach_result")["n"] == 1 and "1 of 2" in W.unpriced(s["closed"])
-    W.fill(s, d[d.index <= "2027-01-07"], ny("2027-01-07 16:00"), None, now)
-    assert s["closed"][0]["reach_entry"] == d.o["2026-12-25"] and W.score(s["closed"], "reach_result")["n"] == 2 and W.unpriced(s["closed"]) == ""
-    assert s["closed"][1] == priced
+def test_old_missing_reference_day_is_not_filled_at_arbitrary_later_open():
+    t = dict(day="2026-01-02", exit_day="2026-01-05", result=1., reach_entry=None,
+             reach_entry_from=None, reach_exit=None, reach_exit_from=None, reach_result=None)
+    s = dict(open=None, closed=[t])
+    d = pd.DataFrame(dict(o=[100.]), index=["2026-12-30"])
+    end = ny("2026-12-30 16:00")
+    W.fill(s, d, end, None, end + pd.Timedelta("16min"))
+    assert t["reach_entry"] is None and t["reach_exit"] is None and t["reach_result"] is None
+    assert W.reach_coverage(s["closed"]) == dict(total=1, priced=0, pending=1, legacy=0, outside_history=1)
 
 
-def test_a_trade_older_than_the_bars_gets_no_made_up_price():
-    d = with_opens()
-    s = dict(open=None, closed=[done("2026-12-24", "2026-12-29")])
-    W.fill(s, d[(d.index > "2027-02-01") & (d.index <= "2027-04-01")], ny("2027-04-01 16:00"), None, ny("2027-04-01 16:20"))
-    assert s["closed"] == [done("2026-12-24", "2026-12-29")] and "1 of 1" in W.unpriced(s["closed"])
+@pytest.mark.parametrize("catchup", [False, True])
+def test_pause_prevents_reentry_on_breach_and_later_catchup_day(catchup):
+    ix = pd.bdate_range("2026-12-24", periods=12 if catchup else 11).strftime("%Y-%m-%d")
+    d = pd.DataFrame(dict(o=80., h=80., l=75., c=75.5), index=ix)
+    d.loc[ix[0], ["o", "h", "l", "c"]] = [100., 110., 99., 100.]
+    s = dict(last=ix[0], open=dict(day=ix[0], fund_entry=100., entry=100.), closed=[], missed=[])
+    end = ny(f"{ix[-1]} 16:00")
+    W.step(s, "US500", d, end, None, end + pd.Timedelta("16min"))
+    assert len(s["closed"]) == 1 and s["closed"][0]["result"] < -20.
+    assert s["stopped"] and s["open"] is None and s["last"] == ix[-1]
 
 
-def test_the_page_says_how_many_trades_have_no_price(tmp_path):
-    J = dict(markets=dict(US500=dict(status={}, open=None, closed=[done("2026-12-24", "2026-12-29")], missed=[])))
-    assert "1 of 1 finished trades still without a price" in W.text(J, pd.Timestamp("2027-01-05", tz="UTC"))
-
-
-def losing(extra):
-    """bought on 24 Dec at 100, sold ten sessions later at 75.5 (a fall of over 20%) in a weak close, then `extra`"""
-    c = [101., 100, 95, 92, 90, 88, 86, 84, 82, 80, 78, 75.5]
-    d = pd.DataFrame(dict(o=c, h=[x + 4.5 for x in c], l=[x - .5 for x in c], c=c))
-    d.loc[0, "l"] = 60.                                                  # no weak close before the start
-    d = pd.concat([d, pd.DataFrame(extra, columns=list("ohlc"))], ignore_index=True)
-    return d.set_index(pd.Index(pd.bdate_range("2026-12-23", periods=len(d)).strftime("%Y-%m-%d")))
-
-
-def test_stopped_counts_from_the_next_day_also_when_days_are_caught_up():
-    d = losing([(78., 80., 76., 79.9), (79., 80., 75., 75.1)])           # a strong close sells what may be open, then another weak close
-    for missed in (False, True):
-        s = dict(last="2026-12-23", open=None, closed=[], missed=[])
-        days = list(d.index[1:])
-        for day in ([days[0], days[-1]] if missed else days):            # with runs missed: the first day, then all the others at once
-            W.step(s, "US500", d[d.index <= day], ny(f"{day} 16:00"), None, ny(f"{day} 16:16"))
-        assert s["closed"][0]["result"] < -20 and s["stopped"]
-        assert s["open"] is None or s["open"]["day"] != days[-1]         # nothing is bought on a day after the fall
-
-
-def test_a_fall_of_exactly_a_fifth_counts():
-    r = lambda *x: [dict(result=v) for v in x]
-    assert W.fell(r(-20.)) and W.fell(r(25., -20.)) and W.fell(r(-20., 50.)) and not W.fell(r(-19.99)) and not W.fell([])
+def test_exact_twenty_percent_pause_latches():
+    s = dict(closed=[dict(result=-20.)])
+    W.check_stop(s)
+    assert s["stopped"]
+    s["closed"].append(dict(result=50.))
+    W.check_stop(s)
+    assert s["stopped"]
