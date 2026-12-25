@@ -1309,7 +1309,7 @@ Same 152 trades, stop checked every minute, nights included, net (weekly t): ind
 | 09:31 | +9 (0.4) | +25 (1.2) |
 This table frees the next trade only at the rule's exit, not at a stop, so it leaves out some re-entries after stops and reads lower than the line above.
 Early call, 2010-18 / 2019-26: 15:45 confirmed by the close 96% / 90%, signals caught 93% / 87%, net +13 / +53 bp; 15:30 is clearly worse (88% confirmed, 84% caught since 2019). It met the condition to replace the after-close message,
-but gains nothing over an evening entry and is wrong 1 time in 10, so the live rule stays. **Changed:** the bot may send an entry until 20:00 New York (was 50 minutes after the close) and the message allows the whole evening, until 3am.
+but gains nothing over an evening entry and is wrong 1 time in 10, so the live rule stays. I also let the bot send an entry until 20:00 New York. That was a mistake: E195's locked plan says 15-50 minutes after the close, never later, so the main channel is putting it back. What the evening prices show is unchanged.
 Same trades as E193, so this supports the prices and the timing, not the edge itself. The bid is used on both sides; the spread is in the 3 bp.
 
 ## Something that trades every day: one book of six rules, and the currency fixes (25 Dec 2026; two plans locked first, 3 versions): both miss
