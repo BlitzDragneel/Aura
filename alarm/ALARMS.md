@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 25 Dec 7:45 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 25 Dec 8:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -8,8 +8,8 @@ Last 30 days: 33 alarms, 5 with a rule firing, 7 early paper trades.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 25 Dec 6:38 AM | DOT, ETH: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
-| 25 Dec 6:36 AM | ETH, DOT: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
+| 25 Dec 6:38 AM | DOT, ETH: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.19% |  |  |
+| 25 Dec 6:36 AM | ETH, DOT: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | -0.56% |  |  |
 | 25 Dec 6:29 AM | PEPE: one market, cause unknown | alarm | 2 min later | looked, no rule fired | +0.13% |  |  |
 | 25 Dec 6:22 AM | GBPUSD: one market, cause unknown | alarm | 9 min later | looked, no rule fired | BTC -0.56% |  |  |
 | 25 Dec 4:08 AM | GBPUSD: one market, cause unknown | alarm | 8 min later | looked, no rule fired | BTC +0.53% |  |  |
@@ -40,4 +40,4 @@ Last 30 days: 33 alarms, 5 with a rule firing, 7 early paper trades.
 | 24 Dec 9:52 AM | TRX: one market, cause unknown | alarm | 10 min later | panic_h1 fired on DNA | +0.36% | +0.80% |  |
 | 24 Dec 9:06 AM | HBAR: one market, cause unknown | alarm | 10 min later | looked, no rule fired | +0.59% | +1.84% |  |
 | 24 Dec 7:54 AM | INJ, ARB: several coins together, cause unknown | alarm | 8 min later | panic_h1 fired on CAP | -0.86% | -0.97% |  |
-| 24 Dec 7:45 AM | EURUSD: one market, cause unknown | alarm | 2 min later | looked, no rule fired | BTC +0.37% | BTC +2.13% |  |
+| 24 Dec 7:45 AM | EURUSD: one market, cause unknown | alarm | 2 min later | looked, no rule fired | BTC +0.37% | BTC +2.13% | BTC +4.13% |
