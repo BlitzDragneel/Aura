@@ -1,12 +1,12 @@
 # Whale watch
 
-Updated 2026-12-25 16:31 UTC. A burst means a big player or news just hit the market. It does not say which way price goes next.
+Updated 2026-12-25 16:46 UTC. A burst means a big player or news just hit the market. It does not say which way price goes next.
 
 Tested on Bitcoin: after a burst the next 4 hours were big 36-40% of the time (21% normally), but price went further the same way only 46% of the time.
 
 | When (UTC) | Market | Move in 5 min | Volume vs normal | Next 4h |
 |---|---|---|---|---|
-| 12-25 12:30 | Silver | UP 0.33% | 20x ($0.5M) | waiting |
+| 12-25 12:30 | Silver | UP 0.33% | 20x ($0.5M) | normal (0.37%), did not go further |
 | 12-25 07:51 | Bitcoin | UP 0.91% | 15x ($312.9M) | normal (2.26%), went further |
 | 12-24 14:50 | Bitcoin | UP 0.57% | 10x ($149.1M) | normal (3.1%), did not go further |
 | 12-24 05:52 | Bitcoin | UP 0.57% | 9x ($102.3M) | normal (1.73%), went further |
@@ -20,4 +20,4 @@ Bitcoin live record: 4 scored, 0% big, 50% went further.
 
 Gold live record: 2 scored, 50% big, 50% went further.
 
-Silver live record: 2 scored, 50% big, 0% went further.
+Silver live record: 3 scored, 33% big, 0% went further.
