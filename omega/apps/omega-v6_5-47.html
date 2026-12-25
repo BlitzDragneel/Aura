@@ -1995,7 +1995,7 @@ window.__omegaCostShare = function(commPct, plan){ var c = +commPct; if(!(c >= 0
 <!-- Mobile header (logo + hamburger) -->
 <header class="mobile-header">
 <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">☰</button>
-<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.127 · build 2026-12-25 02:30 UTC</small></div>
+<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.127 · build 2026-12-25 03:00 UTC</small></div>
 </header>
 <!-- Sidebar -->
 <nav class="sidebar" id="sidebar">
@@ -11793,7 +11793,7 @@ setInterval(renderOverview, 30000);
   // surviving a reload, repeats folded into one line), with what to do, and shown with the
   // self-test and storage state under Settings → Diagnostics. Anything that looks like a key or
   // token is blanked before it is stored.
-  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.127 \u00b7 build 2026-12-25 02:30 UTC';   // rewritten by the build stamp on every release
+  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.127 \u00b7 build 2026-12-25 03:00 UTC';   // rewritten by the build stamp on every release
   function redact(s){ return String(s==null?'':s).replace(/((?:api_?key|apikey|key|token|secret|auth|password)=)[^&\s"']+/gi,'$1…').replace(/sk-ant-[A-Za-z0-9_\-]+/g,'sk-ant-…').replace(/Bearer\s+[A-Za-z0-9._\-]+/g,'Bearer …').slice(0,300); }
   function fixFor(msg){ var m = String(msg);
     if(/quota|QuotaExceeded/i.test(m)) return 'Storage full: old simulated journal rows move to the archive automatically; export a backup if this repeats.';
@@ -15872,6 +15872,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(!a || a.verdict !== 'ready' || !a.levels){
       host.innerHTML = '<p class="hint" style="margin:0;">No confirmed setup to put to the Brain yet.</p>'; return;
     }
+    var ovB = isOver(a); if(ovB){ host.innerHTML = '<p class="hint" style="margin:0;">Nothing to decide: ' + ovB + '.</p>'; return; }
     var v = brainVerdict(a);
     if(!v){
       host.innerHTML = '<p class="hint" style="margin:0;">The Brain module is not available here, so there is no second opinion to show. CREED\u2019s own gates are unaffected.</p>'; return;
@@ -23716,7 +23717,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function lsSet(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
   var LAST_KEY = 'omega_research_pkg_last_v1';
   function L(){ return window.OMEGA_LAB; }
-  var BUILD = 'v6.5.127 \u00b7 build 2026-12-25 02:30 UTC';   // rewritten by the build stamp on every release
+  var BUILD = 'v6.5.127 \u00b7 build 2026-12-25 03:00 UTC';   // rewritten by the build stamp on every release
   function buildStamp(){ return BUILD; }
   function status(row){
     if(!row) return 'NOT TESTED';
@@ -24427,7 +24428,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     return fetch('https://data-api.binance.vision/api/v3/ticker/price').then(function(r){ if(!r.ok) throw new Error('HTTP '+r.status); return r.json(); }).then(function(rows){
       if(!Array.isArray(rows) || rows.length < 100) throw new Error('unexpected reply');
       var live = {}; rows.forEach(function(x){ if(x && x.symbol) live[x.symbol] = 1; });
-      var out = { at:Date.now(), missing: all('crypto').filter(function(s){ return !live[s]; }) };
+      var out = { at:Date.now(), missing: all('crypto').filter(function(s){ return !live[s] && !/^XA[UG]USDT$/.test(s); }) };
       try{ localStorage.setItem(CHECK_KEY, JSON.stringify(out)); }catch(e){}
       checking = false; PICKERS.forEach(draw); return out;
     }).catch(function(){ checking = false; return checked(); });
@@ -27644,9 +27645,9 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   var cfg = Object.assign({ crypto:'binance-usdm', fx:'mt5-raw', useToken:false }, lsGet(KEY, {}));
   function venueC(){ return CRYPTO[cfg.crypto] || CRYPTO['binance-usdm']; } function venueF(){ return FX[cfg.fx] || FX['mt5-raw']; }
   function isCrypto(sym, src){ return !/\//.test(String(sym)) || /PAXG/.test(src || ''); }
-  // measured spread from OMEGA's own order-book readings (stored as % of price); median of recent readings
+  // measured spread from OMEGA's own order-book readings (kept in basis points, used here as % of price); median of recent readings
   var bookC = { t:0, v:{} };
-  function measured(sym){ if(Date.now() - bookC.t > 300e3){ bookC.t = Date.now(); bookC.v = {}; var b = lsGet('omega_book_v1', {}); Object.keys(b).forEach(function(k){ var a = (Array.isArray(b[k]) ? b[k] : []).map(function(x){ return x && +x.spr; }).filter(function(x){ return x > 0 && x < 5; }).sort(function(p, q){ return p - q; }); if(a.length) bookC.v[k] = a[Math.floor(a.length/2)]; }); }
+  function measured(sym){ if(Date.now() - bookC.t > 300e3){ bookC.t = Date.now(); bookC.v = {}; var b = lsGet('omega_book_v1', {}); Object.keys(b).forEach(function(k){ var a = (Array.isArray(b[k]) ? b[k] : []).map(function(x){ return x && +x.spr/100; }).filter(function(x){ return x > 0 && x < 5; }).sort(function(p, q){ return p - q; }); if(a.length) bookC.v[k] = a[Math.floor(a.length/2)]; }); }
     return bookC.v[sym] || null; }
   function slipPct(sym){ var floor = /^(BTC|ETH)USDT$/.test(sym) ? 0.005 : /^(SOL|BNB|XRP|DOGE|ADA|AVAX|LINK|TRX|LTC|BCH|DOT|XAU|XAG)USDT$/.test(sym) ? 0.01 : 0.02, m = measured(sym); return Math.max(floor, m != null ? m/2 : 0); }   // per side, % of price
   function feePct(kind){ var v = venueC(), f = kind === 'maker' ? v.maker : v.taker; return f*(cfg.useToken && v.token ? 1 - v.token : 1); }
@@ -27669,7 +27670,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(!n) return null; var per = /^X(AU|AG)\//.test(sym) ? entry*v.goldSwapPct/100 : v.swapPips*pip(sym); return { r: -n*per/riskDist, nights:n }; }
   function minOrder(sym, entry){ if(isCrypto(sym, '')) return 5; if(/^XAU\//.test(sym)) return entry*1; if(/^XAG\//.test(sym)) return entry*50; return 1000; }   // crypto: 5 USDT; gold 0.01 lot = 1 oz; silver 0.01 lot = 50 oz; forex: a micro lot
   function costR(sym, src, entry, stop, entryKind){ var rd = Math.abs(entry - stop); return rd > 0 ? cost(sym, src, entry, entryKind)/rd : null; }
-  function hash(){ return [cfg.crypto, cfg.fx, cfg.useToken ? 1 : 0, CHECKED].join('|'); }
+  function hash(){ return [cfg.crypto, cfg.fx, cfg.useToken ? 1 : 0, CHECKED, 'bps'].join('|'); }
   function describe(){ var c = venueC(), f = venueF();
     return { checked:CHECKED, crypto:{ venue:c.name, maker:feePct('maker'), taker:feePct('taker'), roundTrip:feePct('taker')*2, token: cfg.useToken && c.token ? c.tokenName + ' discount on' : 'no token discount', funding: c.perp ? 'counted from funding history' : 'none (spot)' },
       fx:{ venue:f.name, spreads:f.spread, commissionPerLotRT:f.lotRT, gold:f.gold, silver:f.silver, swapPipsPerNight:f.swapPips, goldSwapPctPerNight:f.goldSwapPct, note:f.est },
@@ -28451,7 +28452,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   async function getJSON(url){ return window.__omegaFJ(url); }
   async function fetchAll(sym){ var out = { sym:sym, at:Date.now() };
     out.kl = await getJSON(FAPI + '/fapi/v1/klines?symbol=' + sym + '&interval=1h&limit=500');
-    try{ out.depth = await getJSON(FAPI + '/fapi/v1/depth?symbol=' + sym + '&limit=500'); }catch(e){ out.depth = null; }
+    try{ out.depth = await getJSON(FAPI + '/fapi/v1/depth?symbol=' + sym + '&limit=1000'); }catch(e){ out.depth = null; }
     try{ out.prem = await getJSON(FAPI + '/fapi/v1/premiumIndex?symbol=' + sym); }catch(e){ out.prem = null; }
     try{ out.oi = await getJSON(FAPI + '/futures/data/openInterestHist?symbol=' + sym + '&period=1h&limit=25'); }catch(e){ out.oi = null; }
     try{ out.ls = await getJSON(FAPI + '/futures/data/globalLongShortAccountRatio?symbol=' + sym + '&period=1h&limit=25'); }catch(e){ out.ls = null; }
@@ -28488,8 +28489,9 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     A.below = A.pools.filter(function(p){ return p.side === 'below'; }).sort(function(a, b){ return b.price - a.price; });
     // the order book
     if(D.depth && D.depth.bids && D.depth.asks){ var bids = D.depth.bids.map(function(x){ return [+x[0], +x[0]*+x[1]]; }), asks = D.depth.asks.map(function(x){ return [+x[0], +x[0]*+x[1]]; }), B = {};
-      [0.005, 0.01, 0.02].forEach(function(w){ var b = 0, a = 0; bids.forEach(function(x){ if(x[0] >= price*(1 - w)) b += x[1]; }); asks.forEach(function(x){ if(x[0] <= price*(1 + w)) a += x[1]; }); B['b' + w] = b; B['a' + w] = a; });
-      B.imb1 = (B['b0.01'] + B['a0.01']) > 0 ? (B['b0.01'] - B['a0.01'])/(B['b0.01'] + B['a0.01']) : null;
+      B.reach = bids.length && asks.length ? Math.min(1 - bids[bids.length-1][0]/price, asks[asks.length-1][0]/price - 1) : 0; B.near = Math.min(0.01, B.reach);   // v6.5.127: a band wider than the reading is not a number
+      [0.005, 0.01, 0.02, B.near].forEach(function(w, i){ var b = 0, a = 0; bids.forEach(function(x){ if(x[0] >= price*(1 - w)) b += x[1]; }); asks.forEach(function(x){ if(x[0] <= price*(1 + w)) a += x[1]; }); if(i === 3){ B.bn = b; B.an = a; } else { B['b' + w] = w <= B.reach ? b : null; B['a' + w] = w <= B.reach ? a : null; } });
+      B.imb1 = B.bn + B.an > 0 ? (B.bn - B.an)/(B.bn + B.an) : null;
       function walls(list, dir){ var bw = Math.max(0.0005*price, 1e-12), buckets = {}; list.forEach(function(x){ if(Math.abs(x[0]/price - 1) > 0.02) return; var k = Math.floor(x[0]/bw); buckets[k] = (buckets[k] || 0) + x[1]; });
         var arr = Object.keys(buckets).map(function(k){ return { price:(+k + 0.5)*bw, usd:buckets[k] }; }), med = arr.map(function(x){ return x.usd; }).sort(function(a, b){ return a - b; })[Math.floor(arr.length/2)] || 0;
         return arr.filter(function(x){ return x.usd >= 3*med && x.usd > 0; }).sort(function(a, b){ return b.usd - a.usd; }).slice(0, 3).map(function(x){ x.dist = x.price/price - 1; x.x = med > 0 ? x.usd/med : null; return x; }); }
@@ -28500,15 +28502,15 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     if(Array.isArray(D.ls) && D.ls.length){ P.ls = +D.ls[D.ls.length-1].longShortRatio; P.ls0 = +D.ls[0].longShortRatio; }
     A.pos = P;
     var crowdL = (P.funding >= 0.0002) || (P.ls >= 2 && P.oiChg >= 0.03), crowdS = (P.funding != null && P.funding <= -0.0001) || (P.ls != null && P.ls <= 0.8);
-    A.crowd = crowdL ? 'longs' : crowdS ? 'shorts' : 'balanced';
+    A.crowd = crowdL ? 'longs' : crowdS ? 'shorts' : P.funding != null || P.ls != null ? 'balanced' : null;
     // the read
     var na = A.above[0], nb = A.below[0], L = [];
     L.push(A.name + ' is at ' + fmtP(price) + ', ' + (price > ema ? 'above' : 'below') + ' its 200-hour average (' + pct(price/ema - 1, 1) + '). Last 24 hours ' + pct(A.chg24) + '; its range ' + pct(A.range24, 1).replace('+', '') + ' against a typical day of ' + pct(A.typDay, 1).replace('+', '') + (A.range24 != null && A.typDay ? (A.range24 < 0.6*A.typDay ? ' — unusually quiet, the kind of day that often ends in a move.' : A.range24 > 1.6*A.typDay ? ' — an unusually wide day.' : '.') : '.'));
     if(na) L.push('Nearest liquidity above: ' + na.label + (na.touches ? ' (' + na.touches + ' touches)' : '') + ' at ' + fmtP(na.price) + ' (' + pct(na.dist) + ', ' + na.atrs.toFixed(1) + ' hourly ranges). Short sellers’ stops and breakout buy orders tend to rest just beyond it.');
     if(nb) L.push('Nearest liquidity below: ' + nb.label + (nb.touches ? ' (' + nb.touches + ' touches)' : '') + ' at ' + fmtP(nb.price) + ' (' + pct(nb.dist) + ', ' + nb.atrs.toFixed(1) + ' hourly ranges). Long holders’ stops tend to rest just below it.');
     if(na && nb) L.push('The ' + (na.atrs < nb.atrs ? 'upside' : 'downside') + ' pool is closer' + (Math.abs(na.atrs - nb.atrs) < 0.5 ? ' (only just)' : '') + '. The weightiest pools within reach: above ' + strongest(A.above) + '; below ' + strongest(A.below) + '.');
-    if(A.book){ var B2 = A.book; L.push('Order book within 1%: bids ' + money(B2['b0.01']) + ' against asks ' + money(B2['a0.01']) + (B2.imb1 != null ? ' (' + (B2.imb1 > 0.15 ? 'buyers resting heavier' : B2.imb1 < -0.15 ? 'sellers resting heavier' : 'balanced') + ')' : '') + '. ' + (B2.bidWalls[0] ? 'Biggest bid wall ' + money(B2.bidWalls[0].usd) + ' at ' + fmtP(B2.bidWalls[0].price) + ' (' + pct(B2.bidWalls[0].dist) + '). ' : '') + (B2.askWalls[0] ? 'Biggest ask wall ' + money(B2.askWalls[0].usd) + ' at ' + fmtP(B2.askWalls[0].price) + ' (' + pct(B2.askWalls[0].dist) + '). ' : '') + 'Walls can be pulled before price reaches them.'); }
-    if(P.funding != null || P.oiChg != null || P.ls != null) L.push('Positioning: funding ' + (P.funding != null ? (P.funding*100).toFixed(4) + '% per period' : '—') + (P.oiChg != null ? ', open interest ' + pct(P.oiChg, 1) + ' in 24 hours' : '') + (P.ls != null ? ', accounts long/short ' + P.ls.toFixed(2) : '') + '. ' + (A.crowd === 'longs' ? 'Longs look crowded: if price falls into the pool below, forced selling of leveraged longs could add to the move.' : A.crowd === 'shorts' ? 'Shorts look crowded: if price rises into the pool above, forced buying could add to the move.' : 'Neither side looks crowded.'));
+    if(A.book){ var B2 = A.book; L.push('Order book within ' + +(B2.near*100).toFixed(2) + '%: bids ' + money(B2.bn) + ' against asks ' + money(B2.an) + (B2.imb1 != null ? ' (' + (B2.imb1 > 0.15 ? 'buyers resting heavier' : B2.imb1 < -0.15 ? 'sellers resting heavier' : 'balanced') + ')' : '') + '. ' + (B2.bidWalls[0] ? 'Biggest bid wall ' + money(B2.bidWalls[0].usd) + ' at ' + fmtP(B2.bidWalls[0].price) + ' (' + pct(B2.bidWalls[0].dist) + '). ' : '') + (B2.askWalls[0] ? 'Biggest ask wall ' + money(B2.askWalls[0].usd) + ' at ' + fmtP(B2.askWalls[0].price) + ' (' + pct(B2.askWalls[0].dist) + '). ' : '') + 'Walls can be pulled before price reaches them.'); }
+    if(P.funding != null || P.oiChg != null || P.ls != null) L.push('Positioning: funding ' + (P.funding != null ? (P.funding*100).toFixed(4) + '% per period' : '—') + (P.oiChg != null ? ', open interest ' + pct(P.oiChg, 1) + ' in 24 hours' : '') + (P.ls != null ? ', accounts long/short ' + P.ls.toFixed(2) : '') + '. ' + (A.crowd === 'longs' ? 'Longs look crowded: if price falls into the pool below, forced selling of leveraged longs could add to the move.' : A.crowd === 'shorts' ? 'Shorts look crowded: if price rises into the pool above, forced buying could add to the move.' : A.crowd ? 'Neither side looks crowded.' : ''));
     L.push('What the research supports: stops just beyond obvious highs and lows are swept and then reversed only slightly more than elsewhere (about 1 stop-out in 100, plan E12); trading breakouts and fakeouts lost money after costs; the one rule that passed a fair test is buying a forced-selling flush that closes strong (the climax watch). This read describes where liquidity sits; it does not say which way price will go.');
     A.read = L; return A; }
   function strongest(list){ var x = list.filter(function(p){ return p.atrs <= 6; }).sort(function(a, b){ return b.w - a.w; })[0]; return x ? x.label + ' at ' + fmtP(x.price) + ' (' + pct(x.dist) + ')' : 'none within 6 ranges'; }
@@ -28551,7 +28553,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     st.textContent = '.mr-tabs{display:flex;gap:6px;flex-wrap:wrap;margin:0 0 12px;}.mr-tabs button{border:1px solid var(--border);background:var(--panel);color:var(--text);border-radius:999px;padding:6px 11px;font-size:13px;cursor:pointer;}.mr-tabs button.on{border-color:var(--gold);color:var(--gold);background:rgba(201,162,75,.12);}' +
       '.mr-card{background:var(--panel);border:1px solid var(--border);border-radius:12px;padding:12px;}.mr-read{margin:0;padding-left:18px;font-size:13px;line-height:1.55;}.mr-read li{margin:5px 0;}.mr-sec{border-top:1px solid var(--border);padding:10px 0 4px;margin-top:8px;}.mr-sec h4{margin:0 0 6px;font-size:14px;color:var(--gold);}' +
       '.mr-ladder{width:100%;height:auto;display:block;background:var(--bg);border:1px solid var(--border);border-radius:8px;}.mr-lv{font-size:8.5px;font-weight:600;paint-order:stroke;stroke:var(--bg);stroke-width:2.5px;}.mr-now{font-size:9px;font-weight:700;fill:var(--gold);}.mr-ax{font-size:8px;fill:var(--text-dim);}' +
-      '.mr-tab{width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed;margin:6px 0;}.mr-tab th{text-align:left;color:var(--text-dim);font-weight:600;border-bottom:1px solid var(--border);padding:4px;}.mr-tab td{padding:4px;border-bottom:1px solid var(--border);white-space:normal;overflow-wrap:anywhere;}' +
+      '.mr-tab{width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed;margin:6px 0;}.mr-tab th{text-align:left;color:var(--text-dim);font-weight:600;border-bottom:1px solid var(--border);padding:4px;}.mr-tab td{padding:4px;border-bottom:1px solid var(--border);white-space:normal;overflow-wrap:break-word;}' +
       '.mr-start{border:1px solid var(--gold);border-radius:12px;padding:12px 14px;margin:0 0 12px;background:linear-gradient(135deg,rgba(201,162,75,.10),rgba(155,140,255,.05));}.mr-start h3{margin:0 0 6px;color:var(--gold);font-size:15px;}.mr-start p{font-size:13px;line-height:1.5;margin:4px 0;}';
     document.head.appendChild(st); }
   function html(){ var c = cfg(), A = state.reads[c.sel], h = '';
@@ -28564,7 +28566,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       h += '<div class="mr-sec"><h4>Where liquidity lies</h4>' + ladder(A) + '<p class="hint">Red above: buy stops and breakout orders (fuel for squeezes). Green below: sell stops of longs (fuel for flushes). Thicker lines carry more weight (last week’s and yesterday’s extremes, repeated touches). Bars on the right: the biggest resting orders in the book.</p>';
       h += '<table class="mr-tab"><tr><th>Above</th><th>Price</th><th>Away</th></tr>' + A.above.slice(0, 5).map(function(p){ return '<tr><td>' + esc(p.label) + (p.touches ? ' ×' + p.touches : '') + (p.also ? ' <span class="hint">(+' + esc(p.also.join(', ')) + ')</span>' : '') + '</td><td>' + esc(fmtP(p.price)) + '</td><td>' + esc(pct(p.dist)) + ' · ' + p.atrs.toFixed(1) + ' r</td></tr>'; }).join('') + '</table>';
       h += '<table class="mr-tab"><tr><th>Below</th><th>Price</th><th>Away</th></tr>' + A.below.slice(0, 5).map(function(p){ return '<tr><td>' + esc(p.label) + (p.touches ? ' ×' + p.touches : '') + (p.also ? ' <span class="hint">(+' + esc(p.also.join(', ')) + ')</span>' : '') + '</td><td>' + esc(fmtP(p.price)) + '</td><td>' + esc(pct(p.dist)) + ' · ' + p.atrs.toFixed(1) + ' r</td></tr>'; }).join('') + '</table><p class="hint">r = hourly ranges (ATR) away.</p></div>';
-      if(A.book){ var B = A.book; h += '<div class="mr-sec"><h4>Resting orders (order book)</h4><table class="mr-tab"><tr><th>Within</th><th>Bids</th><th>Asks</th></tr>' + [0.005, 0.01, 0.02].map(function(w){ return '<tr><td>' + (w*100) + '%</td><td>' + money(B['b' + w]) + '</td><td>' + money(B['a' + w]) + '</td></tr>'; }).join('') + '</table></div>'; } }
+      if(A.book){ var B = A.book; h += '<div class="mr-sec"><h4>Resting orders (order book)</h4><table class="mr-tab"><tr><th>Within</th><th>Bids</th><th>Asks</th></tr>' + [0.005, 0.01, 0.02].map(function(w){ return '<tr><td>' + (w*100) + '%</td>' + (B['b' + w] == null ? '<td colspan="2">beyond this reading (it reaches ' + (B.reach*100).toFixed(2) + '%)</td>' : '<td>' + money(B['b' + w]) + '</td><td>' + money(B['a' + w]) + '</td>') + '</tr>'; }).join('') + '</table></div>'; } }
     h += '<div class="mr-sec"><h4>What the app has learned (level memory)</h4>' + memTable() + '</div>';
     var D = checkDays(); var good = (D.good || []).map(function(d){ return new Date(d*864e5).toISOString().slice(5, 10); });
     h += '</div>';   // v6.5.109: Market Watch recording section removed with the recorder
@@ -28641,7 +28643,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       state.S = marketState(daily);
       for(i = 0; i < COINS.length; i++){ s = COINS[i];
         var D = { kl:await getJSON(FAPI + '/fapi/v1/klines?symbol=' + s + '&interval=1h&limit=500') };
-        try{ D.depth = await getJSON(FAPI + '/fapi/v1/depth?symbol=' + s + '&limit=500'); }catch(e){} try{ D.prem = await getJSON(FAPI + '/fapi/v1/premiumIndex?symbol=' + s); }catch(e){}
+        try{ D.depth = await getJSON(FAPI + '/fapi/v1/depth?symbol=' + s + '&limit=1000'); }catch(e){} try{ D.prem = await getJSON(FAPI + '/fapi/v1/premiumIndex?symbol=' + s); }catch(e){}
         try{ D.oi = await getJSON(FAPI + '/futures/data/openInterestHist?symbol=' + s + '&period=1h&limit=25'); }catch(e){} try{ D.ls = await getJSON(FAPI + '/futures/data/globalLongShortAccountRatio?symbol=' + s + '&period=1h&limit=25'); }catch(e){}
         var A = MR._.analyze(s, D); state.reads[s] = A; if(MR._.remember) MR._.remember(A);
         rec = follow(rec, s, MR._.rowsOf(D.kl, nowH), nowH);
@@ -28660,7 +28662,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       h += '<div class="dp-state ' + T[1] + '"><b>' + T[0] + '</b> · ' + (S.uptrend ? 'uptrend' : 'downtrend') + (S.falling ? ' · <b>falling this week</b>' : '') + '</div><p class="dp-p">' + esc(T[2]) + '</p>' +
         '<table class="mr-tab"><tr><td>Top-5 index, 7 days / 30 days</td><td>' + pct(S.r7) + ' / ' + pct(S.r30) + '</td></tr><tr><td>Against its 200-day average</td><td>' + pct(S.vsMa200) + '</td></tr>' +
         '<tr><td>Session now</td><td>' + session(nowH) + ' (' + nowH + ':00 UTC, ' + ((nowH + 20) % 24) + ':00 Tobago)' + (nowH >= 13 && nowH < 21 ? ' — busiest, most volatile hours' : '') + '</td></tr>' +
-        (B && !B.err ? '<tr><td>BTC today</td><td>' + pct(B.chg24) + ', range ' + pct(B.range24).replace('+', '') + ' (typical ' + pct(B.typDay).replace('+', '') + ')</td></tr><tr><td>BTC positioning</td><td>' + (B.crowd === 'balanced' ? 'balanced' : B.crowd + ' crowded') + '</td></tr>' : '') + '</table>'; }
+        (B && !B.err ? '<tr><td>BTC today</td><td>' + pct(B.chg24) + ', range ' + pct(B.range24).replace('+', '') + ' (typical ' + pct(B.typDay).replace('+', '') + ')</td></tr><tr><td>BTC positioning</td><td>' + (!B.crowd ? 'not read, no answer' : B.crowd === 'balanced' ? 'balanced' : B.crowd + ' crowded') + '</td></tr>' : '') + '</table>'; }
     h += '</div><div class="dp-card"><h3 class="dp-h">Today’s plan <span class="dp-grade">Grade C · unproven · paper first</span></h3>';
     if(S){ h += '<table class="mr-tab"><tr><th>Coin</th><th>Side</th><th>Entry → stop → target</th><th>R:R</th></tr>' + COINS.map(function(s){ var P = rec.plans[s] || { side:'none', why:'not read yet' }, open = rec.open.filter(function(t){ return t.sym === s; })[0];
         return '<tr><td><b>' + s.replace('USDT', '') + '</b></td><td class="' + (P.side === 'long' ? 'up' : P.side === 'short' ? 'dn' : '') + '">' + (P.side === 'none' ? 'stand aside' : P.side.toUpperCase()) + (open ? ' · in a paper trade' : P.trig ? ' · triggered' : '') + '</td><td>' + (P.side === 'none' ? '<span class="hint">' + esc(P.why) + '</span>' : fmtP(P.entry) + ' → ' + fmtP(P.stop) + ' → ' + fmtP(P.target) + '<br><span class="hint">' + esc(P.why) + '. Entry at ' + esc(P.near) + ', target ' + esc(P.far) + '.</span>') + '</td><td>' + (P.rr ? P.rr.toFixed(1) + ':1' : '—') + '</td></tr>'; }).join('') + '</table>'; }
@@ -28671,7 +28673,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function css(){ if(el('dplanCss')) return; var st = document.createElement('style'); st.id = 'dplanCss';
     st.textContent = '.dp-card{background:var(--panel);border:1px solid var(--gold);border-radius:12px;padding:12px;margin:0 0 12px;}.dp-h{margin:0 0 8px;font-size:16px;color:var(--gold);}.dp-grade{font-size:11px;font-weight:600;color:var(--amber);margin-left:6px;}' +
       '.dp-state{display:inline-block;padding:4px 10px;border-radius:999px;font-size:13px;background:var(--panel2);}.dp-state.go{background:rgba(37,211,139,.16);color:var(--bull);}.dp-state.short{background:rgba(255,77,94,.16);color:var(--bear);}.dp-p{font-size:13px;margin:8px 0;line-height:1.5;}.dp-rec{font-size:13px;margin:8px 0 0;}' +
-      '.mr-tab{width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed;margin:6px 0;}.mr-tab th{text-align:left;color:var(--text-dim);font-weight:600;border-bottom:1px solid var(--border);padding:4px;}.mr-tab td{padding:4px;border-bottom:1px solid var(--border);white-space:normal;overflow-wrap:anywhere;}.up{color:var(--bull);}.dn{color:var(--bear);}';
+      '.mr-tab{width:100%;border-collapse:collapse;font-size:12px;table-layout:fixed;margin:6px 0;}.mr-tab th{text-align:left;color:var(--text-dim);font-weight:600;border-bottom:1px solid var(--border);padding:4px;}.mr-tab td{padding:4px;border-bottom:1px solid var(--border);white-space:normal;overflow-wrap:break-word;}.up{color:var(--bull);}.dn{color:var(--bear);}';
     document.head.appendChild(st); }
   function render(){ ['dplanBody', 'dplanAnaBody', 'dplanSigBody'].forEach(function(id){ var host = el(id); if(!host) return; css(); host.innerHTML = html();
     Array.prototype.forEach.call(host.querySelectorAll('[data-dp="run"]'), function(b){ b.onclick = function(){ run(); }; }); }); }
@@ -28870,7 +28872,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function strip(D, A){ var B = bars(D.kl), last24 = B.slice(D.tf === '15m' ? -96 : -24), qv = last24.reduce(function(a, b){ return a + b.qv; }, 0), qb = last24.reduce(function(a, b){ return a + b.qb; }, 0), P = A && A.pos ? A.pos : {};
     var cells = [['Price', fmtP(A ? A.price : B[B.length-1].c)], ['24 h', pct(A && A.chg24)], ['Range / typical', A && A.range24 != null ? pct(A.range24, 1).replace('+', '') + ' / ' + pct(A.typDay, 1).replace('+', '') : '—'], ['Hourly range', A ? pct(A.atrPct).replace('+', '') : '—'],
       ['Funding', P.funding != null ? (P.funding*100).toFixed(4) + '%' : '—'], ['Open interest 24 h', pct(P.oiChg, 1)], ['Long/short', P.ls != null ? P.ls.toFixed(2) : '—'], ['Crowded', A && A.crowd || '—'], ['Aggressive buying 24 h', qv > 0 && isFinite(qb) ? (100*qb/qv).toFixed(1) + '%' : '—'],
-      ['Book within 1%', A && A.book ? (A.book.imb1 > 0.15 ? 'bids heavier' : A.book.imb1 < -0.15 ? 'asks heavier' : 'balanced') : '—']];
+      ['Order book near price', A && A.book ? (A.book.imb1 > 0.15 ? 'bids heavier' : A.book.imb1 < -0.15 ? 'asks heavier' : 'balanced') : '—']];
     return '<div class="ck-strip">' + cells.map(function(c){ return '<div><span>' + esc(c[0]) + '</span><b>' + esc(c[1]) + '</b></div>'; }).join('') + '</div>'; }
   function setup(P, sym){ if(!P || P.side === 'none') return '<div class="ck-setup none"><b>No setup for ' + esc(sym.replace('USDT', '')) + '</b><p>' + esc((P && P.why) || 'The Daily Plan has not read this coin yet (it plans BTC, ETH, SOL, BNB and XRP).') + '</p></div>';
     return '<div class="ck-setup ' + P.side + '"><b>' + P.side.toUpperCase() + ' · ' + P.rr.toFixed(1) + ':1 · grade C (unproven, paper first)</b><table class="mr-tab"><tr><td>Entry</td><td>' + fmtP(P.entry) + ' <span class="hint">(' + esc(P.near) + ')</span></td></tr><tr><td>Stop</td><td>' + fmtP(P.stop) + '</td></tr><tr><td>Target</td><td>' + fmtP(P.target) + ' <span class="hint">(' + esc(P.far) + ')</span></td></tr></table><p>' + esc(P.why) + '. Size it on the Risk Guard page: 0.5% risk.</p></div>'; }
@@ -28878,7 +28880,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   async function load(){ var c = cfg(); if(state.busy) return; state.busy = true; state.msg = 'Reading ' + c.sym.replace('USDT', '') + '…'; render();
     try{ var D = { sym:c.sym, tf:c.tf }; var h1 = await getJSON(FAPI + '/fapi/v1/klines?symbol=' + c.sym + '&interval=1h&limit=500');
       D.kl = c.tf === '15m' ? await getJSON(FAPI + '/fapi/v1/klines?symbol=' + c.sym + '&interval=15m&limit=192') : h1;
-      try{ D.depth = await getJSON(FAPI + '/fapi/v1/depth?symbol=' + c.sym + '&limit=500'); }catch(e){} try{ D.prem = await getJSON(FAPI + '/fapi/v1/premiumIndex?symbol=' + c.sym); }catch(e){}
+      try{ D.depth = await getJSON(FAPI + '/fapi/v1/depth?symbol=' + c.sym + '&limit=1000'); }catch(e){} try{ D.prem = await getJSON(FAPI + '/fapi/v1/premiumIndex?symbol=' + c.sym); }catch(e){}
       try{ D.oi = await getJSON(FAPI + '/futures/data/openInterestHist?symbol=' + c.sym + '&period=1h&limit=25'); }catch(e){} try{ D.ls = await getJSON(FAPI + '/futures/data/globalLongShortAccountRatio?symbol=' + c.sym + '&period=1h&limit=25'); }catch(e){}
       var MR = window.OMEGA_MREAD; state.A = MR && MR._ ? MR._.analyze(c.sym, { kl:h1, depth:D.depth, prem:D.prem, oi:D.oi, ls:D.ls }) : null; state.D = D; state.at = Date.now();
       state.msg = 'Read at ' + new Date().toISOString().slice(11, 16) + ' UTC.' + window.__omegaSpotNote(c.sym); }
@@ -28968,7 +28970,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     if(never || off) h += '<p class="hint">' + (never ? never + ' job' + (never === 1 ? ' has' : 's have') + ' not run yet (normal right after opening). ' : '') + (off ? off + ' switched off on the Autopilot page.' : '') + '</p>';
     h += '<p class="hint">Checked ' + ago(Date.now() - L.at) + '. A candle older than 2 hours means a feed stopped; a futures price more than 0.5% from the spot index means something is off.</p></div>'; return h; }
   function baseHtml(){ var L = state.last; if(!L) return ''; var B = L.base, S = L.stress, pc = function(x){ return (x >= 0 ? '+' : '') + (x*100).toFixed(2) + '%'; }, h = '<div class="dp-card"><h3 class="dp-h">Is the bot worth it?</h3>';
-    h += B ? '<table class="mr-tab"><tr><td>Growth Bot since ' + new Date(B.since).toISOString().slice(0, 10) + '</td><td><b class="' + (B.bot >= 0 ? 'up' : 'dn') + '">' + pc(B.bot) + '</b></td></tr><tr><td>Holding BTC over the same time</td><td>' + pc(B.btc) + '</td></tr><tr><td>Cash</td><td>0.00%</td></tr></table><p class="dp-p">' + (B.beats ? 'So far the signals beat simply holding BTC.' : 'So far simply holding BTC did better: the signals have not yet added anything.') + ' Early weeks prove nothing either way.</p>' : '<p class="hint">The baseline starts the first time BTC has been read while the bot exists.</p>';
+    h += B ? '<table class="mr-tab"><tr><td>Growth Bot since ' + new Date(B.since).toISOString().slice(0, 10) + '</td><td><b class="' + (B.bot >= 0 ? 'up' : 'dn') + '">' + pc(B.bot) + '</b></td></tr><tr><td>Holding BTC over the same time</td><td>' + pc(B.btc) + '</td></tr><tr><td>Cash</td><td>0.00%</td></tr></table><p class="dp-p">' + (Math.abs(B.bot - B.btc) < 5e-5 ? 'Level so far: too early to compare.' : B.beats ? 'So far the signals beat simply holding BTC.' : 'So far simply holding BTC did better: the signals have not yet added anything.') + ' Early weeks prove nothing either way.</p>' : '<p class="hint">The baseline starts the first time BTC has been read while the bot exists.</p>';
     h += S && S.n ? '<table class="mr-tab"><tr><th>Fills</th><th>Bot ends at</th></tr><tr><td>As recorded</td><td>' + S.base.toFixed(2) + '</td></tr><tr><td>+0.05% a side worse</td><td>' + S.cons.toFixed(2) + '</td></tr><tr><td>+0.15% a side worse</td><td>' + S.hard.toFixed(2) + '</td></tr></table><p class="dp-p"><b>' + esc(S.word) + '.</b></p>' : '<p class="hint">Fill stress: no closed bot trades to test yet.</p>';
     return h + '</div>'; }
   function render(){ var a = el('truthBody'), b = el('truthRgBody'); if(a) a.innerHTML = checkHtml(); if(b) b.innerHTML = baseHtml(); }

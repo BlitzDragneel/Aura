@@ -18,5 +18,7 @@ const W = [["    if(!key) throw new Error('No prices for this market.');", "    
   ["            fb.innerHTML = ov ? '<span class=\"es-chip bad\">Over</span> <span class=\"hint\">Not a trade now: ' + ov + '.</span>' : reached ? '<span", "            fb.innerHTML = reached ? '<span"],
   ["    if(a && a.verdict==='ready' && !isOver(a)) setBadge('creedPaneBadge-trade'", "    if(a && a.verdict==='ready') setBadge('creedPaneBadge-trade'"],
   ["    if(btn) btn.disabled = false;\n    render();\n    if(!SUPPRESS_RENDER) renderWatch();   // whoever started the run, the market's own tab says so\n  }\n\n  function logTrade", "    if(btn) btn.disabled = false;\n    render();\n  }\n\n  function logTrade"],
-  ["    var v = st.err ? 'error' : (a.verdict || 'none');\n    if(v === 'ready' && window.OMEGA_OVER(a.direction, a.levels, st.m15, a.acceptance && a.acceptance.at)) v = 'over';\n    var ageS", "    var v = st.err ? 'error' : (a.verdict || 'none');\n    var ageS"]];
+  ["    var v = st.err ? 'error' : (a.verdict || 'none');\n    if(v === 'ready' && window.OMEGA_OVER(a.direction, a.levels, st.m15, a.acceptance && a.acceptance.at)) v = 'over';\n    var ageS", "    var v = st.err ? 'error' : (a.verdict || 'none');\n    var ageS"],
+  // 6.5.127: the Brain is not asked about a setup that price has finished
+  ["    var ovB = isOver(a); if(ovB){ host.innerHTML = '<p class=\"hint\" style=\"margin:0;\">Nothing to decide: ' + ovB + '.</p>'; return; }\n", ""]];
 module.exports = s => W.reduce((x, [n, o]) => { const c = x.split(n).length - 1; if(c > 1) throw new Error('more than once: ' + n); return x.replace(n, () => o); }, s);
