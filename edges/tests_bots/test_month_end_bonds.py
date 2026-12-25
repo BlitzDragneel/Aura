@@ -71,3 +71,26 @@ def test_message(tmp_path):
     out, shut = P.extra_books(tmp_path)
     msg = P.trades_text(out, [], shut, now.to_pydatetime())[0]
     assert "US government bonds long" in msg and "Month-end bonds" in msg and "no stop" in msg and "big funds" in msg and "2027-01-29" in msg
+
+
+def test_a_price_that_could_be_had_for_all_four_or_the_next_open(tmp_path):
+    B = {f: d.assign(o=d.c * .99) for f, d in book().items()}
+    def get_at(now, minute, gone=()):
+        day = f"{now.tz_convert('America/New_York'):%Y-%m-%d}"
+        def get(f):
+            x = B[f][(B[f].index < day) | ((B[f].index == day) & (now >= at(day + " 09:30")))]
+            return x, at(day + " 16:00"), None if f in gone else (1., at(f"{day} {minute}"))
+        return get
+    now = at("2027-01-22 16:20")
+    assert M.main(tmp_path / "early", now=now, get=get_at(now, "15:58"))["open"][0]["reach_entries"] is None      # traded before the close was final
+    J = M.main(tmp_path, now=now, get=get_at(now, "16:15", gone=("TLH",)))
+    assert J["open"][0]["reach_entries"] is None                                                                  # one fund missing: none is booked
+    now = at("2027-01-25 09:20")
+    assert M.main(tmp_path, now=now, get=get_at(now, "09:19"))["open"][0]["reach_entries"] is None
+    now = at("2027-01-25 09:40")
+    p = M.main(tmp_path, now=now, get=get_at(now, "09:39"))["open"][0]
+    assert p["reach_entries"] == {f: B[f].o["2027-01-25"] for f in M.FUNDS} and p["reach_entries_from"] == "next open"
+    for now in (at("2027-01-29 16:20"), at("2027-02-01 09:40")):
+        J = M.main(tmp_path, now=now, get=get_at(now, "09:39"))
+    t = J["closed"][0]
+    assert t["reach_result"] == M.net(p["reach_entries"], {f: B[f].o["2027-02-01"] for f in M.FUNDS})

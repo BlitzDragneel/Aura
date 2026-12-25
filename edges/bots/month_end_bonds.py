@@ -4,7 +4,8 @@ Rule, frozen 24 Dec 2026 (published idea, Hartley and Schwarz 2019: big funds mu
 days before the month's last trading day, sell at that last close. Four funds as one trade, a quarter each: IEF, TLT, IEI, TLH. Bought in cash, 0.03% costs.
 Tested: 2007 to 2019 +0.31% a month (t 4.3), 2020 to 2026 +0.24% (t 2.0), 57% to 68% won. Plan and checks: trading-research/daily_book/plans/PLAN_WHEN_SHARES_FALL.md.
 Looked at once, at 24 finished months. That is too few to prove it; it can show it broken. No stop, no size, no real money.
-Each trade also keeps the prices that could be had when this ran, minutes after the close. A buy seen more than 60 minutes late is missed, not counted.
+Each trade also keeps the prices that could be had: all four funds traded once the close was final, within the hour, or else all four at the next session's open
+(`reach_entries_from`, `reach_exits_from`). A buy seen more than 60 minutes late is missed, not counted.
 
   python -m edges.bots.month_end_bonds <state_dir>
 """
@@ -18,7 +19,7 @@ from pathlib import Path
 import pandas as pd
 
 from edges.alerts import plans
-from edges.bots.weak_close import REACH, SETTLE, get, said, score
+from edges.bots.weak_close import REACH, SETTLE, get, had, next_open, said, score
 from edges.siglab.turn import sessions
 
 FUNDS, SPREAD, START, LOOK_AT = ("IEF", "TLT", "IEI", "TLH"), 3e-4, "2026-12-24", 24
@@ -34,9 +35,9 @@ def window(day):
 
 def prices(day, now, get):
     """closes of `day` and the price that can be had now for all four funds, or None when one of them isn't final yet"""
-    c, r = {}, {}
+    c = {}
     for f in FUNDS:
-        d, end, reach = get(f)
+        d, end, _ = get(f)
         if day not in d.index:
             return None
         if day == f"{end.tz_convert('America/New_York'):%Y-%m-%d}":
@@ -45,9 +46,24 @@ def prices(day, now, get):
         else:
             end = pd.Timestamp(f"{day} 16:00", tz="America/New_York").tz_convert("UTC")
         c[f] = float(d.c[day])
-        if reach and now - end <= pd.Timedelta(minutes=REACH) and reach[1] >= end - pd.Timedelta("5min"):
-            r[f] = reach[0]
-    return c, r if len(r) == len(FUNDS) else None, end
+    return c, end
+
+
+def fill(J, now, get):
+    """put in the prices that came after a decision, all four funds from the same source. A price once written is never changed"""
+    last = J["closed"][-1] if J["closed"] else {}
+    for t, k, day in [(t, k, t[f]) for t in J["open"] + [last] for k, f in (("entries", "day"), ("exits", "exit_day")) if f"reach_{k}_from" in t and not t.get(f"reach_{k}")]:
+        got = {f: get(f) for f in FUNDS}
+        end = {f: e if day == f"{e.tz_convert('America/New_York'):%Y-%m-%d}" else pd.Timestamp(f"{day} 16:00", tz="America/New_York").tz_convert("UTC") for f, (_, e, _) in got.items()}
+        px = {f: had(q, end[f], now) for f, (_, _, q) in got.items()}
+        src = "after the close"
+        if None in px.values():
+            nxt, src = {f: next_open(d, day, now) for f, (d, _, _) in got.items()}, "next open"
+            px = {f: v and v[0] for f, v in nxt.items()}
+        if None not in px.values():
+            t.update({f"reach_{k}": px, f"reach_{k}_from": src})
+    if last.get("reach_entries") and last.get("reach_exits") and last.get("reach_result") is None:
+        last["reach_result"] = net(last["reach_entries"], last["reach_exits"])
 
 
 def net(a, b):
@@ -76,23 +92,24 @@ def main(state, now=None, get=get):
         if p and today >= p["sell_day"]:
             got = prices(p["sell_day"], now, get)
             if got:
-                c, r, end = got
-                J["closed"].append(dict(p, exits=c, exit=c["TLT"], exit_day=p["sell_day"], closed=end.isoformat(), why="month end", result=net(p["entries"], c), reach_exits=r,
-                                        reach_result=net(p["reach_entries"], r) if p.get("reach_entries") and r else None))
+                c, end = got
+                J["closed"].append(dict(p, exits=c, exit=c["TLT"], exit_day=p["sell_day"], closed=end.isoformat(), why="month end", result=net(p["entries"], c), reach_exits=None, reach_exits_from=None,
+                                        reach_result=None))
                 J["open"] = []
         seen = {x["day"] for x in J["open"] + J["closed"] + J["missed"]}
         if buy >= START and buy <= today < sell and buy not in seen:
             got = prices(buy, now, get)
             if got:
-                c, r, end = got
+                c, end = got
                 late = (now - end) / pd.Timedelta("1min")
                 if late > REACH:
                     J["missed"].append(dict(day=buy, late_min=round(late)))
                 else:
                     plan = plans.make(now.isoformat(), "at the close, 5 trading days before the month's last", "big funds have to buy US government bonds as each month closes", "no stop: sells at the month's last close whatever the price",
                                       f"at the close of {sell}", "the whole move of one pretend position, no size set", [x["result"] for x in J["closed"]], "price should be higher at the month's last close")
-                    J["open"] = [dict(plan=plan, id=f"monthend-{buy}", market=NAME, side="long", day=buy, sell_day=sell, opened=end.isoformat(), entry=c["TLT"], entries=c, reach_entries=r, stop=None, target=None,
+                    J["open"] = [dict(plan=plan, id=f"monthend-{buy}", market=NAME, side="long", day=buy, sell_day=sell, opened=end.isoformat(), entry=c["TLT"], entries=c, reach_entries=None, reach_entries_from=None, stop=None, target=None,
                                       due=pd.Timestamp(f"{sell} 16:00", tz="America/New_York").tz_convert("UTC").isoformat(), seen_min_after=round(late))]
+        fill(J, now, get)
     except Exception as e:                                              # no price: try again at the next run, never guess
         print("month-end bonds, no prices:", type(e).__name__)
     if json.dumps(J) != was or not f.exists():
