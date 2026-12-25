@@ -1,4 +1,4 @@
-Updated 2026-12-25 12:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-25 13:02 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-25 12:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-25T11:00:00+00:00",
+ "last_bar": "2026-12-25T12:00:00+00:00",
  "resting_orders": [
   {
    "id": "5961e62cc8014b2c",
@@ -435,22 +435,6 @@ Updated 2026-12-25 12:46 UTC - paper only, no keys, no real orders
  "recent_log": [
   {
    "t": "2026-12-25T11:01:35Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "ZILUSDT",
-   "kind": "limit",
-   "qty": 5086.26302,
-   "price": 0.00098304,
-   "ref": 0.0010278,
-   "stop": 0.00049152,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-25T14:00:00+00:00",
-   "why": "r24 -20.0% <= own q10 -6.8%; sigma 2.23%"
-  },
-  {
-   "t": "2026-12-25T11:01:35Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -542,6 +526,13 @@ Updated 2026-12-25 12:46 UTC - paper only, no keys, no real orders
    "event": "ignored_busy",
    "rule": "upscout_watch",
    "sym": "BCHUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-25T13:02:01Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "ZILUSDT",
    "note": "the rule already holds this coin (as in the research)"
   }
  ]
