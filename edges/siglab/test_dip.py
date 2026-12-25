@@ -9,9 +9,9 @@ def world(tail):
     return pd.DataFrame(dict(o=c, h=c + 60, l=c - 60, c=c), index=d)
 
 
-def go(tmp, x, k, box, hhmm="16:16", end="16:00"):
+def go(tmp, x, k, box, hhmm="16:16", end="16:00", bars=lambda: 1 / 0):
     y = x.iloc[:k]; at = lambda t: pd.Timestamp(f"{y.index[-1]} {t}", tz="America/New_York").tz_convert("UTC")
-    return dip.main(tmp, at(hhmm), lambda s: (y, at(end)), box.append)
+    return dip.main(tmp, at(hhmm), lambda s: (y, at(end)), box.append, bars)
 
 
 def test_buy_hold_sell_once_and_reaches_signal_channel(tmp_path):
@@ -135,3 +135,55 @@ def test_the_buy_message_shows_entry_stop_and_three_guides_and_changes_no_trade(
         for k in range(n - 4, n + 1):
             go(d, x, k, [])
     assert (a / "siglab/dip.json").read_text() == (b / "siglab/dip.json").read_text() and '"exit"' in (a / "siglab/dip.json").read_text()
+
+
+# 25 Dec 2026: the price at the minute each message goes out, beside the close
+def future(day, start="09:30", end="16:59", base=25000., step=1., drop=()):
+    """one-minute bars of a future that gains `step` a minute; it trades 300 points over the index"""
+    i = pd.date_range(f"{day} {start}", f"{day} {end}", freq="1min", tz="America/New_York").tz_convert("UTC"); o = base + 300 + step * np.arange(len(i))
+    b = pd.DataFrame(dict(o=o, c=o + step), index=i); return b.drop([pd.Timestamp(f"{day} {d}", tz="America/New_York").tz_convert("UTC") for d in drop])
+
+
+def trade_with(tmp, bars_buy, bars_sell, sell_at="16:20"):
+    x = world([24900, 24800, 24700, 24650, 25100]); n = len(x); box = []
+    go(tmp, x, n - 2, box, bars=lambda: 1 / 0); go(tmp, x, n - 2, box, "16:46", bars=bars_buy)
+    J = go(tmp, x, n, box, sell_at); J = go(tmp, x, n, box, "16:50", bars=bars_sell); return x, box, J["NAS100"]["closed"][0], J
+
+
+def test_message_minute_prices_are_kept_and_scored_beside_the_close(tmp_path):
+    x = world([24900, 24800, 24700, 24650, 25100]); n = len(x); d1, d2 = x.index[n - 3], x.index[n - 1]
+    f1, f2 = future(d1), future(d2)
+    x, box, t, J = trade_with(tmp_path, lambda: f1, lambda: f2)
+    at = lambda f, d, h: f.index.get_loc(pd.Timestamp(f"{d} {h}", tz="America/New_York").tz_convert("UTC"))
+    a = t["entry"] * f1.o.iloc[at(f1, d1, "16:16")] / f1.c.iloc[at(f1, d1, "15:59")]; b = t["exit"] * f2.o.iloc[at(f2, d2, "16:20")] / f2.c.iloc[at(f2, d2, "15:59")]
+    assert t["entry"] == 24700. and abs(t["msg_price"] - a) < .06 and a > t["entry"] and abs(t["exit_msg_price"] - b) < .06 and t["exit"] == 25100.
+    k = (pd.Timestamp(d2) - pd.Timestamp(d1)).days
+    assert abs(t["net_msg_pct"] - (b / a - 1 - dip.COST - dip.FIN * k) * 100) < .011 and len(box) == 2
+    assert "minute their message went out: 1," in (tmp_path / "siglab/DIP.md").read_text() and "msg_at" not in J["US30"]["closed"][0]          # US30 sends no message
+
+
+def test_no_price_is_ever_put_in_and_the_messages_and_the_record_stay_the_same(tmp_path):
+    x = world([24900, 24800, 24700, 24650, 25100]); n = len(x); d1, d2 = x.index[n - 3], x.index[n - 1]; R = {}
+    odd = lambda: pd.concat([future(d1, end="16:15"), pd.DataFrame(dict(o=[1.], c=[1.]), index=[pd.Timestamp(f"{d1} 16:16:23", tz="America/New_York").tz_convert("UTC")])])
+    ways = dict(good=(lambda: future(d1), lambda: future(d2)), dead=(lambda: 1 / 0, lambda: 1 / 0), empty=(lambda: pd.DataFrame(dict(o=[], c=[])),) * 2, hole=(lambda: future(d1, drop=["16:16"]), lambda: future(d2)),
+                no_close=(lambda: future(d1, drop=["15:59"]), lambda: future(d2)), late=(odd, lambda: 1 / 0))
+    for w, (a, b) in ways.items():
+        (tmp_path / w).mkdir(); _, box, t, J = trade_with(tmp_path / w, a, b); R[w] = box, {k: v for k, v in t.items() if "msg" not in k}, t
+    assert all(R[w][:2] == R["good"][:2] for w in ways)                          # same messages, same closes, same score
+    assert all("msg_price" not in R[w][2] and "net_msg_pct" not in R[w][2] for w in ways if w != "good")
+    assert "could not be read" in R["hole"][2]["msg_note"] and "could not be read" in R["no_close"][2]["msg_note"] and "exit_msg_price" in R["hole"][2]
+    assert "msg_note" not in R["dead"][2] and "msg_note" not in R["late"][2]     # still asked for on later runs
+    assert "1 could not be read" in (tmp_path / "hole/siglab/DIP.md").read_text() and "1 not read yet" in (tmp_path / "dead/siglab/DIP.md").read_text()
+    J = dip.main(tmp_path / "dead", pd.Timestamp(f"{d2} 12:00", tz="UTC") + pd.Timedelta("9D"), bars=lambda: 1 / 0); assert "could not be read" in J["NAS100"]["closed"][0]["msg_note"] and "exit_msg_note" in J["NAS100"]["closed"][0]
+
+
+def test_a_minute_missed_that_evening_is_read_on_a_later_run_and_a_stop_fills_at_the_stop(tmp_path):
+    x = world([24900, 24800, 24700, 20000]); n = len(x); d = x.index[n - 2]; box = []
+    go(tmp_path, x, n - 1, box, "16:50"); J = dip.main(tmp_path, pd.Timestamp(f"{d} 23:00", tz="America/New_York").tz_convert("UTC"), bars=lambda: future(d)); assert J["NAS100"]["open"]["msg_price"] > J["NAS100"]["open"]["entry"]
+    t = go(tmp_path, x, n, box)["NAS100"]["closed"][0]; assert "safety stop" in t["why"] and t["exit_msg_price"] == t["exit"] and t["net_msg_pct"] < t["net_pct"]
+    before = (tmp_path / "siglab/dip.json").read_text(); dip.main(tmp_path, pd.Timestamp(f"{x.index[n - 1]} 23:00", tz="America/New_York").tz_convert("UTC"), bars=lambda: 1 / 0); assert (tmp_path / "siglab/dip.json").read_text() == before
+
+
+def test_old_trades_without_a_message_minute_are_left_alone(tmp_path):
+    (tmp_path / "siglab").mkdir(); old = dict(NAS100=dict(open=None, closed=[dict(day="2026-01-05", entry=1., stop_pts=1, sent=True, exit=2., exit_day="2026-01-07", net_pct=1., why="x")], last="2026-01-07"))
+    import json; f = tmp_path / "siglab/dip.json"; f.write_text(json.dumps(old)); dip.main(tmp_path, pd.Timestamp("2026-01-10 12:00", tz="UTC"), bars=lambda: 1 / 0); assert json.loads(f.read_text()) == old
