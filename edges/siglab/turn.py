@@ -1,5 +1,6 @@
 """Turn-of-the-month paper record (plan edges/plans/E198_turn_paper.md). Paper only: it never sends a message. The rule is a calendar rule, so each run rebuilds
-the trades from daily closes and keeps the time each was first logged. Writes siglab/turn.json and siglab/TURN.md. Usage: python -m edges.siglab.turn <state_dir>"""
+the trades from daily closes and keeps the time each was first logged. Booked at the closes, as tested; the opens that followed are kept beside them
+(`next_open`, `exit_next_open`, `net_open_pct`), to show what a late order would have made. The days are known ahead, so an order placed ahead for the close gets the close. Writes siglab/turn.json and siglab/TURN.md. Usage: python -m edges.siglab.turn <state_dir>"""
 import json
 import sys
 from pathlib import Path
@@ -9,7 +10,7 @@ from pandas.tseries.holiday import (AbstractHolidayCalendar, GoodFriday, Holiday
                                     nearest_workday, sunday_to_monday)
 
 from edges.lead.e193_index_dip_daily import COST, FIN
-from edges.siglab.dip import MK, fetch
+from edges.siglab.dip import MK, after, fetch
 
 START = "2026-12-24"
 
@@ -50,11 +51,17 @@ def main(state, now=None, get=fetch):
             continue
         old = {t["day"]: t for t in s["trades"]}; T = []
         for a, b in windows(START, today):
-            if a not in x.index:
+            if a not in x.index and a not in old:                         # a trade once logged stays, also when its first bar is missing or has aged out
                 continue
             t = old.get(a) or dict(day=a, exit_day=b, entry=round(float(x.c[a]), 1), logged=str(now)[:16])
             if "net_pct" not in t and b in x.index:
                 g = float(x.c[b]) / t["entry"] - 1; n = (pd.Timestamp(b) - pd.Timestamp(a)).days; t.update(exit=round(float(x.c[b]), 1), net_pct=round((g - COST - FIN * n) * 100, 2))
+            for day, k in ((a, "next_open"), (b, "exit_next_open")):
+                if k not in t and after(x, day):
+                    t[k + "_day"], t[k] = after(x, day)
+            if "net_open_pct" not in t and "next_open" in t and "exit_next_open" in t:
+                n = (pd.Timestamp(t["exit_next_open_day"]) - pd.Timestamp(t["next_open_day"])).days
+                t["net_open_pct"] = round((t["exit_next_open"] / t["next_open"] - 1 - COST - FIN * n) * 100, 2)
             T.append(t)
         s.update(last=today, trades=T)
     tmp = f.with_suffix(".tmp"); tmp.write_text(json.dumps(J, indent=1)); tmp.replace(f)
