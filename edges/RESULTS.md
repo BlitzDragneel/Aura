@@ -1323,3 +1323,12 @@ Something open every weekday since 2020, a buy or sell on 74%, up on 53%. Worst 
 **Euro and pound around the fixes** (Krohn, Mueller, Whelan, Journal of Finance 2024, exact windows): Europe (sell 8:00 Frankfurt to the ECB fix, buy the London fix to 17:00 New York) 2005-19 +2.1 bp a day after costs, t 3.3 (before costs +4.8, t 7.6); **2020-26 -1.3 bp** (before costs +1.4, t 1.7).
 Tokyo version 2005-19 +0.6, t 1.5; 2020-26 -2.9 bp, t -6.5. Real to 2019 in all eight legs, mostly gone since. Don't try other clock times on these prices.
 **Options activity on SPY, DIA and GLD:** new, but not scored: the free history (Alpha Vantage, back to 2008) gives 25 readings a day.
+
+## E220 Trading days next to a US market holiday, NAS100 and US30 (25 Dec 2026; three versions locked first): all FAIL
+Net bp per holiday, mean of the two (weekly t); about 9 a year.
+| Version | since 2005 | 1993-2004 / 2005-15 / 2016-26 | 16 foreign indices, own holidays |
+|---|---|---|---|
+| The last day before | +9 (1.5) | -7 / +9 / +9 | -4 (-1.2) |
+| The first day after | -5 (-0.6) | +4 / +4 / -14 | -7 (-1.2) |
+| Held through both | +7 (0.7) | 0 / +18 / -3 | -5 (-0.6) |
+Holidays were read from gaps in the prices (8 to 10 a year, 1993 cut short); foreign gaps can include missing Yahoo days.
