@@ -18,7 +18,7 @@ import os
 import sys
 from pathlib import Path
 
-from edges.alerts import plans
+from edges.alerts import levels, plans
 
 MARK = "\U0001F4C4 Paper"
 UTC, LOCAL = dt.timezone.utc, dt.timezone(dt.timedelta(hours=-4))          # Trinidad has no summer time
@@ -71,7 +71,7 @@ def bot_book(root):
         size = (p.get("qty") or 0) * (p.get("entry") or 0)
         x1000 = 1000 if p["sym"].startswith("1000") else 1
         res = None if p.get("pnl_usdt") is None or not size else 100 * p["pnl_usdt"] / size
-        return dict(id=p["id"], rule=p["strategy"], market=coin(p["sym"]), side=p["side"], entry=p["entry"] / x1000,
+        return dict(id=p["id"], rule=p["strategy"], market=coin(p["sym"]), sym=p["sym"], side=p["side"], entry=p["entry"] / x1000,
                     stop=p["stop_price"] / x1000 if p.get("stop_price") else None,
                     stop_far=bool(p.get("stop_price")) and abs(p["stop_price"] / p["entry"] - 1) > .3,
                     target=p.get("target_price"), due=p.get("exit_due"), opened=p.get("entry_acted_at") or p.get("entry_time"),
@@ -189,25 +189,24 @@ def name(rule):
     return RULES.get(rule, rule.replace("_", " "))
 
 
-def opened_line(t, now, short=False):
-    p = t.get("plan")
-    if p:                                                                    # written before the entry, sent as it was written
-        head = f"• {t['market']} {t['side']} at {price(t['entry'])}"
-        if short:
-            return f"{head}\n  {name(t['rule'])}: {p['why']}. Out if wrong: {p['out']}."
-        return f"{head}\n  {name(t['rule'])}. Planned entry: {p['enters']}.\n{plans.lines(p)}"
-    stop = "no stop" if t.get("stop") is None else f"stop {price(t['stop'])}" + (" (emergency only)" if t.get("stop_far") else "")
-    goal = f"target {price(t['target'])}" if t.get("target") else "no target"
-    due = when(t.get("due"))
-    return f"• {t['market']} {t['side']} at {price(t['entry'])}\n  {name(t['rule'])}. {stop[0].upper() + stop[1:]}, {goal}" + (f", ends {clock(due, now)}." if due else ".")
+def opened_line(t, now, short=False, lv=None):
+    """entry, stop loss, TP1 to TP3 and time out (levels.py: the rule's own where it has them, a guide where not), then the plan as it was written before the entry"""
+    p, at = t.get("plan"), lambda x: clock(when(x), now)
+    if short:
+        return f"• {t['market']} {levels.short(t, lv, at)}\n  {name(t['rule'])}" + (f": {p['why']}." if p else ".")
+    block = f"• {t['market']} {t['side']}\n{levels.lines(t, lv, at)}\n  Rule: {name(t['rule'])}."
+    if p:
+        block += f" Planned entry: {p['enters']}.\n  Why: {p['why']}.\n  At risk: {p['risk']}.\n  Rule so far: {p['record']}."
+    return block
 
 
-def closed_line(t, shut, sofar=True):
+def closed_line(t, shut, sofar=True, lv=None):
     r = record(shut, t["rule"])
     v = t.get("verdict") or plans.verdict(t)
-    held = f"  {v}\n" if v else ""
+    held = "".join(f"  {x}\n" for x in (v, levels.reached(lv)) if x)
     res = "result unknown" if t.get("result") is None else f"{t['result']:+.2f}%"
-    line = f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n{held}"
+    way = f"  Entry {price(t['entry'])}, closed at {price(t['exit'])}.\n" if t.get("exit") and t.get("entry") else ""
+    line = f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n{way}{held}"
     return line + f"  {name(t['rule'])} so far: {said(r) if r else 'no finished trades'}." if sofar else line.rstrip("\n")
 
 
@@ -222,14 +221,16 @@ def pieces(head, blocks, tail):
     return out + [cur + "\n\n" + tail]
 
 
-def trades_text(new, done, shut, now):
+def trades_text(new, done, shut, now, lv=None):
     a = [f"{len(new)} opened"] * bool(new) + [f"{len(done)} closed"] * bool(done)
     one = len(new) + len(done) == 1
     head = f"{MARK} trade {'opened' if new else 'closed'}" if one else f"{MARK} trades: {', '.join(a)}"
     done = sorted(done, key=lambda t: t["rule"])                            # the rule's record once, under its last trade
-    ends = {t["rule"]: t["id"] for t in done}
-    blocks = ([] if one or not new else ["\nOpened"]) + [opened_line(t, now, len(new) > FULL) for t in new] + ([] if one or not done else ["\nClosed"]) + [closed_line(t, shut, ends[t["rule"]] == t["id"]) for t in done]
-    return pieces(head, blocks, "No real money.")
+    ends, lv = {t["rule"]: t["id"] for t in done}, lv or {}
+    lev = lambda t: (lv.get(t["id"]) or {}).get("levels")
+    blocks = ([] if one or not new else ["\nOpened"]) + [opened_line(t, now, len(new) > FULL, lev(t)) for t in new] + ([] if one or not done else ["\nClosed"]) + [closed_line(t, shut, ends[t["rule"]] == t["id"], lv.get(t["id"])) for t in done]
+    tail = "Levels marked guide are only a yardstick: the rule was not tested with them and does not trade by them.\n" if new else ""
+    return pieces(head, blocks, tail + "No real money.")
 
 
 def evening_text(out, shut, now, waiting=()):
@@ -260,7 +261,7 @@ def evening_text(out, shut, now, waiting=()):
 
 
 # ---------------------------------------------------------------- one run
-def run(root, now=None):
+def run(root, now=None, get=None):
     now = now or dt.datetime.now(UTC)
     f = Path(root) / "alerts" / "paper.json"
     out, shut = books(root)
@@ -280,8 +281,13 @@ def run(root, now=None):
     else:
         done = [t for t in shut if t["id"] not in know_c]
         new = [t for t in out if t["id"] not in know_o] + [t for t in done if t["id"] not in know_o]   # opened and closed between two runs
+        try:                                                                # what price touched, and the levels of the new trades: an extra that can't stop a message
+            lv = levels.update(root, out, shut, now, get, new={t["id"] for t in new})
+        except Exception as e:
+            print(f"paper messages: no levels: {type(e).__name__}: {e}")
+            lv = {}
         if new or done:
-            add("trades", trades_text(new, done, shut, now))
+            add("trades", trades_text(new, done, shut, now, lv))
         if local.hour >= EVENING and m.get("evening") != str(local.date()):
             try:
                 wait = waiting_for(root, now)

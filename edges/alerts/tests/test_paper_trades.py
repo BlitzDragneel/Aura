@@ -1,7 +1,21 @@
 import datetime as dt
 import json
 
+import pandas as pd
+import pytest
+
+from edges.alerts import levels
 from edges.alerts import paper_trades as P
+
+
+@pytest.fixture(autouse=True)
+def no_network(monkeypatch):
+    """every market moves 1% an hour (or a day, for funds) around 100, forever"""
+    def bars(self, t, tf, n):
+        step = pd.Timedelta({"5m": "5min", "1h": "1h", "1d": "1D"}[tf])
+        i = pd.date_range(end=self.now.floor(step) - step, periods=n, freq=step)
+        return pd.DataFrame(dict(h=100.5, l=99.5, c=100.), index=i)
+    monkeypatch.setattr(levels.Prices, "_get", bars)
 
 U = dt.timezone.utc
 T0 = dt.datetime(2026, 12, 24, 15, 1, tzinfo=U)                 # 11:01 AM in Trinidad
@@ -38,7 +52,7 @@ def test_each_trade_is_told_once_and_one_run_is_one_message(tmp_path):
     m = P.run(tmp_path, T0 + dt.timedelta(minutes=15))
     assert len(m["messages"]) == 2
     t = m["messages"][-1]["text"]
-    assert t.startswith(P.MARK) and "2 opened, 1 closed" in t and "SOL long at 100.00" in t and "PEPE long at 0.000003900" in t
+    assert t.startswith(P.MARK) and "2 opened, 1 closed" in t and "• SOL long\n  BUY, entry: 100.00" in t and "• PEPE long\n  BUY, entry: 0.000003900" in t
     assert "SOL long -4.00% (time was up)" in t and "2 trades, -1.00% average, 50% won" in t and "No real money" in t
     assert len(P.run(tmp_path, T0 + dt.timedelta(minutes=30))["messages"]) == 2
 
@@ -91,7 +105,7 @@ def test_a_long_list_is_split_and_nothing_is_dropped(tmp_path):
     book(tmp_path, [], []); P.run(tmp_path, T0)
     book(tmp_path, [pos(f"p{i}", f"C{i:03d}USDT") for i in range(90)], [])
     x = [t for t in new(P.run(tmp_path, T0 + dt.timedelta(minutes=15))) if "TEST" not in t]
-    assert len(x) > 1 and all(len(t) < 4000 and t.startswith(P.MARK) for t in x) and all(f"C{i:03d} long" in "".join(x) for i in range(90))
+    assert len(x) > 1 and all(len(t) < 4000 and t.startswith(P.MARK) for t in x) and all(f"• C{i:03d} BUY" in "".join(x) for i in range(90))
 
 
 def test_metal_trades_are_told_too(tmp_path):
@@ -100,7 +114,7 @@ def test_metal_trades_are_told_too(tmp_path):
     o = dict(bar=1, dir=-1, entry=3640.0, entry_t=1798131600000, stop=3650.0, target=3620.0)
     (tmp_path / "watch" / "oi_move_okx_XAU.json").write_text(json.dumps(dict(open=o, closed=[])))
     t = P.run(tmp_path, T0 + dt.timedelta(minutes=15))["messages"][-1]["text"]
-    assert "Gold short at 3,640" in t and "Stop 3,650, target 3,620" in t
+    assert "• Gold short\n  SELL, entry: 3,640\n  Stop loss: 3,650 (the rule's own)" in t and "TP3: 3,620 (the rule's own target)" in t and "TP1: 3,633 (guide)" in t
 
 
 def test_the_test_message_waits_and_old_trades_do_not(tmp_path):
