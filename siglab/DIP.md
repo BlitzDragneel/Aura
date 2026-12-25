@@ -1,6 +1,6 @@
 # Dip signal
 
-Updated 2026-12-24 21:46 UTC. Swing trades of a few days, about 9 a year on NAS100. US30 is paper only.
+Updated 2026-12-25 18:01 UTC. Swing trades of a few days, about 9 a year on NAS100. US30 is paper only.
 
 ## NAS100
 
@@ -8,6 +8,8 @@ Updated 2026-12-24 21:46 UTC. Swing trades of a few days, about 9 a year on NAS1
 - Lower closes in a row: 0 (needs 3)
 - Open: none
 - Closed: 0
+- Same trades bought and sold at the next open: 0
+- Deepest fall of the sent trades: 0.0%
 
 ## US30
 
@@ -15,4 +17,6 @@ Updated 2026-12-24 21:46 UTC. Swing trades of a few days, about 9 a year on NAS1
 - Lower closes in a row: 0 (needs 3)
 - Open: none
 - Closed: 0
+- Same trades bought and sold at the next open: 0
+- Deepest fall of the sent trades: 0.0%
 
