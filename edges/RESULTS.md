@@ -1253,3 +1253,8 @@ Method note: random entries drawn within 30 days of a signal in the same directi
 - **Weak close, three-day dip, turn of month, month-end bonds at each market's own close** on UK, French, Dutch, Japanese, Australian, small US shares and German, UK, US bonds, 2005-20: -0.4% a year, t -0.5. German and UK 10-year month-end +0.09% and +0.12%, t 1.7 and 1.9.
 - **20-day ride plus market crash buy, 43 coins neither had touched:** book t 1.4, FAIL. Crash buy alone: **+2.3% a crash day after 0.5% costs, 74 days, 52 up, t 4.1**, 2023-26 +1.6% (t 4.4). Same dates as before, only the coins are new. Ride alone t 1.9 by month, -3.2% a unit in 2025-26.
 
+
+## E216 The 20/10-day breakout, unchanged, long only, on NAS100 and US30 (25 Dec 2026): FAIL
+Half in each, net, return a year at 1x (Newey-West t): since 2005 +1.3% (0.8); to 2004 +0.3% (0.1); 2005-15 -1.3% (-0.5); 2016-26 +3.9% (1.6). Holding both: +5.5% (1.6).
+Alpha against holding t 0.0. NAS100 alone +2.8% (1.2), US30 -0.2% (-0.1). 18 other indices -0.1% (-0.1). It halves the worst drop (-27% against -57%) by being out half the time, no more.
+With E203 (metals) the breakout works on Bitcoin only, if at all. Daily trend rules are now closed on gold, silver, NAS100 and US30.
