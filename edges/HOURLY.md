@@ -49,4 +49,4 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Days next to US market holidays: E220, all three FAIL
 - [x] The dip signal at real CFD prices: E219. Evening entries are fine until 3am New York; one-minute NAS100 CFD data 2010-26 is free from HistData (clock = New York time)
 - [ ] Day trade, NAS100, one-minute CFD 2010-26 (HistData NSXUSD, New York clock): the published "noise band" rule (Zarattini, Aziz, Barbon 2024), word for word: follow a move beyond the usual size for that time of day, out by the close. Second set: SPXUSD
-- [ ] Day trade, NAS100, same data: the published 5-minute opening range break (Zarattini, Aziz 2023, QQQ), word for word, real costs, their shown years kept apart. E122's opening range was gold, on other data
+- [ ] Day trade, NAS100, same data: the published 5-minute opening range break (Zarattini, Aziz 2023, QQQ), word for word, real costs, their shown years kept apart. E122's opening range was silver, on other data
