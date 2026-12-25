@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-25T12:15:54.620452+00:00",
+ "asof": "2026-12-25T12:31:10.179069+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3646.4,
-  "bar": "2026-12-25T12:00:00+00:00",
+  "price": 3646.1,
+  "bar": "2026-12-25T12:15:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 3646.4,
-    "ma20": 3643.2950000000005,
-    "ma50": 3642.6839999999997,
-    "slope_atr": 1.61,
-    "bar": "2026-12-25T12:00:00+00:00"
+    "close": 3646.1,
+    "ma20": 3643.5350000000008,
+    "ma50": 3642.76,
+    "slope_atr": 1.75,
+    "bar": "2026-12-25T12:15:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -97,7 +97,7 @@
    "bid": 3636.076,
    "ask": 3636.714,
    "spread": 0.638,
-   "age_s": 51354,
+   "age_s": 52270,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -255,7 +255,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3646.4; volatility regime quiet (hourly ATR 0.036% of price, 9.3th percentile).",
+    "Price 3646.1; volatility regime quiet (hourly ATR 0.036% of price, 9.3th percentile).",
     "Spot XAUUSD 3636.39 (stale: market closed)."
    ]
   },
@@ -266,6 +266,6 @@
    ]
   }
  ],
- "runs": 3908,
+ "runs": 3909,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

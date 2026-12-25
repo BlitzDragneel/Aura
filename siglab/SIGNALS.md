@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 12:15 UTC
+Updated 2026-12-25 12:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -89,10 +89,10 @@ Updated 2026-12-25 12:15 UTC
 | US30 S6 | 13 | 0.229 | 0.66 | 0.692 | PAPER |
 | US30 S7 | 13 | 0.295 | 0.59 | 0.462 | PAPER |
 | XAGUSD S1 | 39 | -0.051 | -0.41 | 0.59 | PAPER |
-| XAGUSD S2 | 39 | -0.238 | -2.1 | 0.538 | PAPER |
-| XAGUSD S3 | 38 | 0.056 | 0.54 | 0.684 | PROMISING |
+| XAGUSD S2 | 40 | -0.262 | -2.32 | 0.525 | PAPER |
+| XAGUSD S3 | 39 | 0.025 | 0.23 | 0.667 | PROMISING |
 | XAGUSD S4 | 40 | -0.285 | -2.94 | 0.475 | PAPER |
-| XAGUSD S5 | 24 | -0.027 | -0.2 | 0.667 | PAPER |
+| XAGUSD S5 | 25 | -0.072 | -0.53 | 0.64 | PAPER |
 | XAGUSD S6 | 29 | -0.366 | -3.15 | 0.586 | PAPER |
 | XAGUSD S7 | 22 | -0.366 | -2.26 | 0.455 | PAPER |
 | XAUUSD S1 | 39 | 0.125 | 1.12 | 0.744 | PROMISING |
@@ -112,7 +112,7 @@ Updated 2026-12-25 12:15 UTC
 
 ## Latest signals
 
-- 25 Dec 12:00 XAGUSD sell S3 @ 42.68 SL 42.86 → open
+- 25 Dec 12:00 XAGUSD sell S3 @ 42.68 SL 42.86 → closed SL -1.17R. Stopped out after 30 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade against the trend: 298 closed, avg -0.04R, 67% won.
 - 25 Dec 10:45 XAUUSD sell S3 @ 3643.9 SL 3651.19 → open
 - 25 Dec 10:30 LTCUSD buy S2 @ 42.73 SL 42.366 → closed SL -1.07R. Stopped out after 32 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Lesson so far: breakout with the trend: 311 closed, avg +0.10R, 74% won.
 - 25 Dec 10:30 ETHUSD sell S3 @ 1608.69 SL 1622.44 → closed SL -1.07R. Stopped out after 5 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 297 closed, avg -0.04R, 67% won.
@@ -136,8 +136,8 @@ Updated 2026-12-25 12:15 UTC
 - 25 Dec 07:30 ETHUSD sell S5 @ 1567.45 SL 1582.32 → closed SL -1.07R. Stopped out after 21 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 150 closed, avg -0.02R, 69% won.
 - 25 Dec 07:30 BTCUSD sell S5 @ 49450.2 SL 49899.43 → closed SL -1.02R. Stopped out after 20 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 150 closed, avg -0.02R, 69% won.
 - 25 Dec 07:30 BTCUSD buy S4 @ 49450.2 SL 49000.97 → closed TP3 +1.26R. TP3 after 131 min (best 2.2R, worst -0.1R). Lesson so far: fib pullback with the trend: 299 closed, avg -0.03R, 64% won.
-- 25 Dec 07:30 XAGUSD sell S5 @ 42.55 SL 42.73 → open
-- 25 Dec 07:30 XAGUSD sell S2 @ 42.55 SL 42.73 → open
+- 25 Dec 07:30 XAGUSD sell S5 @ 42.55 SL 42.73 → closed SL -1.17R. Stopped out after 297 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 160 closed, avg -0.08R, 65% won.
+- 25 Dec 07:30 XAGUSD sell S2 @ 42.55 SL 42.73 → closed SL -1.17R. Stopped out after 297 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 227 closed, avg -0.17R, 60% won.
 - 25 Dec 07:30 XAUUSD sell S5 @ 3641.3 SL 3648.58 → open
 - 25 Dec 07:00 SUIUSD buy S6 @ 0.5881 SL 0.582136 → closed TP3 +1.22R. TP3 after 207 min (best 2.1R, worst -0.6R). Lesson so far: daily bias with the trend: 284 closed, avg -0.04R, 67% won.
 - 25 Dec 07:00 LTCUSD buy S6 @ 42.44 SL 42.061 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 283 closed, avg -0.04R, 67% won.
