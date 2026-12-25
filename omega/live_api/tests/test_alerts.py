@@ -149,3 +149,35 @@ def test_paper_uses_a_private_main_chat_and_retries_a_refusal(monkeypatch):
 def test_the_old_address_ignores_paper_messages(monkeypatch):
     monkeypatch.setenv("TELEGRAM_BOT_TOKEN", "x"); monkeypatch.setenv("TELEGRAM_CHAT_ID", "-1001")
     assert _app(Tg([_msg()], OWNER)).get("/alerts/pump", params=dict(sha="a" * 40)).status_code == 404
+
+def test_paper_ambiguous_send_is_never_retried_while_awake(monkeypatch):
+    import httpx
+    for code in (408, 502, 503, 504):
+        tg = Tg([_msg("a")])
+        tg.refuse = [code]
+        ask = _paper(monkeypatch, tg, chat="55")
+        assert ask()["unknown"] == ["a"]
+        assert ask()["unknown"] == ["a"] and tg.sent == []
+
+    tg = Tg([_msg("a")])
+    good = tg.post
+
+    def post(url, json=None, **kw):
+        result = good(url, json=json, **kw)
+        if url.endswith("sendMessage"):
+            # Telegram accepted it but the client never received the response.
+            raise httpx.ReadTimeout("lost response")
+        return result
+
+    tg.post = post
+    ask = _paper(monkeypatch, tg, chat="55")
+    assert ask()["unknown"] == ["a"] and len(tg.sent) == 1
+    assert ask()["unknown"] == ["a"] and len(tg.sent) == 1
+
+
+def test_paper_explicit_refusal_keeps_unsent_tail_retryable(monkeypatch):
+    tg = Tg([_msg("a"), _msg("b")])
+    tg.refuse = [403]
+    ask = _paper(monkeypatch, tg, chat="55")
+    assert ask()["refused"] == ["a", "b"] and tg.sent == []
+    assert ask()["sent"] == ["a", "b"] and len(tg.sent) == 2

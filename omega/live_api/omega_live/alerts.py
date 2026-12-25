@@ -101,6 +101,7 @@ def router(client: httpx.Client | None = None) -> APIRouter:
     sent: dict = {}           # what was forwarded, and when
     lock, state = threading.Lock(), dict(warm=False)
     paper_sent: dict = {}
+    paper_unknown: dict = {}   # ambiguous delivery: never retry this id while awake
     who: dict = {}
     alarm_sent: dict = {}
 
@@ -170,17 +171,31 @@ def router(client: httpx.Client | None = None) -> APIRouter:
             raise HTTPException(404, "no paper messages at that commit")
         try:
             msgs = json.loads(g.text)["messages"]
+            if not isinstance(msgs, list) or any(not isinstance(m, dict) for m in msgs):
+                raise ValueError("invalid paper message list")
         except (ValueError, KeyError, TypeError):
             raise HTTPException(422, "that file is not readable")
         now = dt.datetime.now(dt.timezone.utc)
-        res = dict(sent=[], refused=[], chat=None)
+        res = dict(sent=[], refused=[], unknown=[], chat=None)
         with lock:
             owner(tok)
             res["chat"] = who["how"]
             if not who["id"]:
-                res["refused"] = [str(m.get("id")) for m in msgs if m.get("state") == "new"]
+                for m in msgs:
+                    if m.get("state") != "new":
+                        continue
+                    mid = str(m.get("id"))
+                    bucket = "sent" if mid in paper_sent else "unknown" if mid in paper_unknown else "refused"
+                    res[bucket].append(mid)
                 return res
-            for m in msgs[-60:]:
+            # Keep the existing per-call bound; older queued items weren't attempted.
+            for m in msgs[:-60]:
+                if m.get("state") == "new":
+                    mid = str(m.get("id"))
+                    bucket = "sent" if mid in paper_sent else "unknown" if mid in paper_unknown else "refused"
+                    res[bucket].append(mid)
+            todo = msgs[-60:]
+            for index, m in enumerate(todo):
                 mid, text = str(m.get("id", "")), str(m.get("text", ""))
                 try:
                     age = (now - dt.datetime.fromisoformat(str(m.get("at")))).total_seconds()
@@ -191,18 +206,34 @@ def router(client: httpx.Client | None = None) -> APIRouter:
                 if mid in paper_sent:
                     res["sent"].append(mid)
                     continue
+                if mid in paper_unknown:
+                    res["unknown"].append(mid)
+                    continue
                 code = _status(lambda: c.post(f"https://api.telegram.org/bot{tok}/sendMessage", json=dict(
                     chat_id=who["id"], text=text[:4000], disable_notification=bool(m.get("quiet")))))
                 if code == 200:
                     paper_sent[mid] = now
                     res["sent"].append(mid)
-                else:
+                elif 400 <= code < 500 and code != 408:
                     res["refused"].append(mid)
                     if code in (400, 403):                           # blocked, or the chat is gone: look again next time
                         who.clear()
+                        # No send was attempted for the remaining messages. Leave them retryable.
+                        for x in todo[index + 1:]:
+                            if x.get("state") != "new":
+                                continue
+                            pending = str(x.get("id"))
+                            bucket = "sent" if pending in paper_sent else "unknown" if pending in paper_unknown else "refused"
+                            res[bucket].append(pending)
                         break
-            for k in [k for k, t in paper_sent.items() if (now - t).total_seconds() > 24 * 3600]:
-                del paper_sent[k]
+                else:
+                    # The request may have reached Telegram before the connection timed out,
+                    # or a downstream proxy may have lost its response. Do not retry.
+                    paper_unknown[mid] = now
+                    res["unknown"].append(mid)
+            for seen in (paper_sent, paper_unknown):
+                for k in [k for k, t in seen.items() if (now - t).total_seconds() > 24 * 3600]:
+                    del seen[k]
         return res
 
     @r.get("/alarm")
