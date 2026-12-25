@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 25 Dec 5:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 25 Dec 5:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -9,8 +9,8 @@ Last 30 days: 29 alarms, 5 with a rule firing, 7 early paper trades.
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
 | 25 Dec 4:08 AM | GBPUSD: one market, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
-| 25 Dec 3:56 AM | SEI, ETH, SOL, BNB and 9 more: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired |  |  |  |
-| 25 Dec 3:54 AM | ETH, SOL, BNB, DOGE and 9 more: several coins together, cause unknown | alarm | 9 min later | panic_h1 fired on ZIL; upscout_watch fired on LTC |  |  |  |
+| 25 Dec 3:56 AM | SEI, ETH, SOL, BNB and 9 more: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired | +0.61% |  |  |
+| 25 Dec 3:54 AM | ETH, SOL, BNB, DOGE and 9 more: several coins together, cause unknown | alarm | 9 min later | panic_h1 fired on ZIL; upscout_watch fired on LTC | +0.98% |  |  |
 | 25 Dec 3:30 AM | BTC, XRP: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +0.73% |  |  |
 | 24 Dec 8:59 PM | GBPUSD: one market, cause unknown | alarm | 3 min later | looked, no rule fired | BTC +0.42% | BTC +0.01% |  |
 | 24 Dec 8:52 PM | EURUSD: one market, cause unknown | alarm | 10 min later | looked, no rule fired | BTC +0.42% | BTC +0.01% |  |
