@@ -113,6 +113,8 @@ def step(s, m, d, end, reach, now, level=None):
                 s["closed"].append(dict(p, exit=round(p["entry"] * c / p["fund_entry"], 4), exit_day=day, days=held, closed=close_at.isoformat(), why=why, result=round(100 * net(p["fund_entry"], c, p["day"], day), 3),
                                         reach_exit=None, reach_exit_from=None, reach_result=None, exit_late_min=round(late)))
                 s["open"] = p = None
+                if fell(s["closed"]):                                    # the 20% stop counts from the very close that crosses it
+                    s["stopped"] = True
         if p is None and h > l and (c - l) / (h - l) < IBS:
             if late > REACH:
                 s["missed"].append(dict(day=day, close=c, late_min=round(late)))

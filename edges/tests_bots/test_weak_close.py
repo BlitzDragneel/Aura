@@ -262,3 +262,13 @@ def test_stopped_counts_from_the_next_day_also_when_days_are_caught_up():
             W.step(s, "US500", d[d.index <= day], ny(f"{day} 16:00"), None, ny(f"{day} 16:16"))
         assert s["closed"][0]["result"] < -20 and s["stopped"]
         assert s["open"] is None or s["open"]["day"] != days[-1]         # nothing is bought on a day after the fall
+
+
+def test_nothing_is_bought_at_the_close_that_crosses_the_stop():
+    d = losing([])
+    for missed in (False, True):
+        s = dict(last="2026-12-23", open=None, closed=[], missed=[])
+        days = list(d.index[1:])
+        for day in ([days[0], days[-1]] if missed else days):
+            W.step(s, "US500", d[d.index <= day], ny(f"{day} 16:00"), None, ny(f"{day} 16:16"))
+        assert s["closed"][0]["result"] < -20 and s["stopped"] and s["open"] is None
