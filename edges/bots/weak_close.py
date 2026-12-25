@@ -8,7 +8,7 @@ Judged ONCE, at 40 finished US500 trades: average above zero, t of at least 2 (b
 The close itself can only be bought a little before it, so each trade also keeps the price that could be had when this ran, minutes after the close
 (`reach_entry`, `reach_exit`, `reach_result`). A buy first seen more than 60 minutes after the close is written down as missed and not counted.
 That price must be traded once the close was final, so after the rule could be known. With none within the hour the next session's open is taken (`reach_entry_from` says
-which), so no trade drops out of that score. `worst_fall_open` also counts the open trade at every close; the stop at 20% stays on finished trades, as frozen.
+which), so a trade only stays out of that score while no price exists; every such trade is asked for again at each run and counted on the page. `worst_fall_open` also counts the open trade at every close; the stop at 20% stays on finished trades, as frozen.
 
   python -m edges.bots.weak_close <state_dir>
 """
@@ -64,20 +64,17 @@ def had(reach, close_at, now):
 
 
 def next_open(d, day, now):
-    """(price, day) of the first session after `day`, once it has begun"""
-    x = d[d.index > day] if "o" in d else d[:0]
+    """(price, day) of the first session after `day`, once it has begun. None when the bars don't reach back to `day`: a later open is not the next one"""
+    x = d[d.index > day] if "o" in d and len(d) and d.index[0] <= day else d[:0]
     if not len(x) or not np.isfinite(x.o.iloc[0]) or now < pd.Timestamp(f"{x.index[0]} 09:31", tz="America/New_York"):
         return None
     return float(x.o.iloc[0]), x.index[0]
 
 
 def waiting(s):
-    """the open and the last finished trade, where a price that could be had is still to come (trades from before this was kept are left alone)"""
+    """every trade, open or finished, where a price that could be had is still to come (trades from before this was kept are left alone)"""
     out = [(s["open"], "entry", s["open"]["day"])] if s.get("open") and s["open"].get("reach_entry") is None and "reach_entry_from" in s["open"] else []
-    t = s["closed"][-1] if s["closed"] else None
-    if t and "reach_exit_from" in t:
-        out += [(t, k, t[f]) for k, f in (("entry", "day"), ("exit", "exit_day")) if t.get(f"reach_{k}") is None]
-    return out
+    return out + [(t, k, t[f]) for t in s["closed"] if "reach_exit_from" in t for k, f in (("entry", "day"), ("exit", "exit_day")) if t.get(f"reach_{k}") is None]
 
 
 def fill(s, d, end, reach, now):
@@ -89,9 +86,15 @@ def fill(s, d, end, reach, now):
             (px, on), src = next_open(d, day, now), "next open"
         if px is not None:
             t.update({f"reach_{k}": px, f"reach_{k}_from": src, f"reach_{k}_day": on})
-    t = s["closed"][-1] if s["closed"] else None
-    if t and "reach_exit_from" in t and t.get("reach_result") is None and t.get("reach_entry") is not None and t.get("reach_exit") is not None:
-        t["reach_result"] = round(100 * net(t["reach_entry"], t["reach_exit"], t.get("reach_entry_day", t["day"]), t["reach_exit_day"]), 3)
+    for t in s["closed"]:
+        if "reach_exit_from" in t and t.get("reach_result") is None and t.get("reach_entry") is not None and t.get("reach_exit") is not None:
+            t["reach_result"] = round(100 * net(t["reach_entry"], t["reach_exit"], t.get("reach_entry_day", t["day"]), t["reach_exit_day"]), 3)
+
+
+def fell(closed):
+    """has the record of finished trades fallen 20% from its best?"""
+    w = np.cumprod([1.] + [1 + x["result"] / 100 for x in closed])
+    return bool((w / np.maximum.accumulate(w) - 1).min() <= DROP)
 
 
 def step(s, m, d, end, reach, now, level=None):
@@ -125,9 +128,8 @@ def step(s, m, d, end, reach, now, level=None):
         w = np.cumprod([1.] + [1 + x["result"] / 100 for x in s["closed"]] + ([1 + net(s["open"]["fund_entry"], c, s["open"]["day"], day)] if s.get("open") else []))
         s["best"] = max(s.get("best", 1.), float(w[:len(s["closed"]) + 1].max()), float(w[-1]))
         s["worst_fall_open"] = round(min(s.get("worst_fall_open", 0.), 100 * (float(w[-1]) / s["best"] - 1)), 2)
-    r = np.array([x["result"] / 100 for x in s["closed"]])
-    if len(r) and (np.cumprod(1 + r) / np.maximum.accumulate(np.r_[1, np.cumprod(1 + r)])[1:] - 1).min() <= DROP:
-        s["stopped"] = True
+        if fell(s["closed"]):                                            # before the next day is looked at, also when several days are caught up in one run
+            s["stopped"] = True
 
 
 def score(closed, key="result"):
@@ -138,6 +140,12 @@ def score(closed, key="result"):
     e = (r - r.mean()).groupby(g).sum()
     se = (e ** 2).sum() ** .5 / len(r) * (len(e) / max(len(e) - 1, 1)) ** .5
     return dict(n=len(r), avg=100 * r.mean(), won=100 * (r > 0).mean(), t=float(r.mean() / se) if se > 0 and len(e) > 4 else None)
+
+
+def unpriced(closed, key="reach_result"):
+    """said beside the score, so a trade without a price is seen and not quietly left out"""
+    n = sum(t.get(key) is None for t in closed)
+    return f" ({n} of {len(closed)} finished trades still without a price, not in this score)" if n else ""
 
 
 def said(q):
@@ -151,7 +159,7 @@ def text(J, now):
         q = s.get("status") or {}
         L += [f"## {m}", "", f"- Last close seen: {q.get('day', 'none')}" + (f", closed {q['share_of_range']:.0%} of the way up its day's range (a buy needs under 20%)" if q.get("share_of_range") is not None else ""),
               f"- Open: {'bought ' + s['open']['day'] if s.get('open') else 'nothing'}", f"- Finished: {said(score(s['closed']))}",
-              f"- The same at prices that could be had minutes later: {said(score(s['closed'], 'reach_result'))}",
+              f"- The same at prices that could be had minutes later: {said(score(s['closed'], 'reach_result'))}{unpriced(s['closed'])}",
               f"- Deepest fall so far, open trade included: {s.get('worst_fall_open', 0.):.1f}%", f"- Buys missed because the job ran late: {len(s['missed'])}"]
         L += ["- **Stopped: the record fell 20%.**"] * bool(s.get("stopped")) + [""]
     if len(J["markets"].get("US500", {}).get("closed", [])) >= JUDGE_AT:

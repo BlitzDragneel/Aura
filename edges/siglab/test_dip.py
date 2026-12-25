@@ -102,3 +102,20 @@ def test_the_next_opens_are_kept_beside_the_closes(tmp_path):
 def test_fall_is_measured_from_the_best_point():
     C = [dict(net_pct=v, sent=True) for v in (10., -9., -9., 2.)] + [dict(net_pct=-50., sent=False)]
     assert dip.worst_fall(C) == -18. and dip.worst_fall([]) == 0.          # the running total is -6%, so the pause as planned stays off
+
+
+# Astra's second review of 25 Dec 2026
+def test_an_older_trade_still_gets_its_open_and_a_wrong_open_is_never_taken():
+    x = world([24900, 24800, 24700, 25100, 25200, 25000]); x["o"] = x.c + 7.; D = list(x.index)
+    T = lambda a, b: dict(day=D[a], entry=24700., stop_pts=900, sent=True, exit=25100., exit_day=D[b], net_pct=1.5, why="10 days are up", next_open=None, exit_next_open=None)
+    s = dict(open=None, closed=[T(-6, -5), T(-4, -3)]); y = x.copy(); y.loc[D[-5], "o"] = np.nan
+    dip.opens(s, y); assert s["closed"][0]["next_open"] is None and "net_open_pct" not in s["closed"][0] and s["closed"][1]["net_open_pct"]      # its open is missing: not the day after instead
+    dip.opens(s, x); assert s["closed"][0]["next_open"] == x.o[D[-5]] and s["closed"][0]["net_open_pct"]
+    s = dict(open=None, closed=[T(-6, -5)]); dip.opens(s, x.iloc[-3:]); assert s["closed"][0]["next_open"] is None                               # bars that start later can't tell
+
+
+def test_an_open_below_the_stop_is_not_bought(tmp_path):
+    x = world([24900, 24800, 24700, 23000, 23100]); x["o"] = x.c; n = len(x); box = []
+    go(tmp_path, x, n - 2, box); J = go(tmp_path, x, n - 1, box); go(tmp_path, x, n, box); t = J["NAS100"]["closed"][0]
+    assert t["entry"] - t["stop_pts"] > 23000 and "not bought" in t["open_note"] and "net_open_pct" not in t and t["net_pct"] < -1      # the judged result still takes the loss
+    assert "1 not bought, opened below the stop" in (tmp_path / "siglab/DIP.md").read_text() and "still without" not in (tmp_path / "siglab/DIP.md").read_text()

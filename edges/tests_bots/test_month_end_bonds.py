@@ -107,3 +107,12 @@ def test_the_sale_is_at_the_months_last_close_never_a_night_later(tmp_path, seen
     assert len(J["closed"]) == 1 and t["exit_day"] == "2027-01-29" and t["exits"] == last == t["reach_exits"]
     assert t["result"] == M.net({f: B[f].c["2027-01-22"] for f in M.FUNDS}, last)
     assert t["reach_result"] == M.net({f: B[f].o["2027-01-25"] for f in M.FUNDS}, last)
+
+
+def test_an_older_month_without_a_price_is_still_asked_for():
+    B = {f: d.assign(o=d.c * .99) for f, d in book().items()}
+    old = lambda a, b: dict(day=a, exit_day=b, result=1., entries={}, exits={}, reach_entries=None, reach_entries_from=None, reach_exits={f: B[f].c[b] for f in M.FUNDS}, reach_result=None)
+    J = dict(open=[], closed=[old("2027-01-22", "2027-01-29"), old("2027-02-19", "2027-02-26")])
+    now = at("2027-03-01 09:40")
+    M.fill(J, now, lambda f: (B[f][B[f].index <= "2027-03-01"], at("2027-03-01 16:00"), None))
+    assert [t["reach_result"] for t in J["closed"]] == [M.net({f: B[f].o[n] for f in M.FUNDS}, t["reach_exits"]) for n, t in zip(("2027-01-25", "2027-02-22"), J["closed"])]

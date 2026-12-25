@@ -51,7 +51,7 @@ def main(state, now=None, get=fetch):
             continue
         old = {t["day"]: t for t in s["trades"]}; T = []
         for a, b in windows(START, today):
-            if a not in x.index:
+            if a not in x.index and a not in old:                         # a trade once logged stays, also when its first bar is missing or has aged out
                 continue
             t = old.get(a) or dict(day=a, exit_day=b, entry=round(float(x.c[a]), 1), logged=str(now)[:16])
             if "net_pct" not in t and b in x.index:

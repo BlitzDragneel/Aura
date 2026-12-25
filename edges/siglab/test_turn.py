@@ -26,3 +26,12 @@ def test_the_opens_that_followed_are_kept_beside_the_closes(tmp_path):
     assert go("2026-12-28")["next_open"] == x.o["2026-12-28"]
     t = go("2027-01-06"); assert "net_pct" in t and "net_open_pct" not in t
     t = go("2027-01-07"); assert t["net_open_pct"] == round((x.o["2027-01-07"] / x.o["2026-12-28"] - 1 - turn.COST - turn.FIN * 10) * 100, 2) and t["entry"] == x.c["2026-12-24"]
+
+
+def test_a_logged_trade_stays_when_its_first_bar_is_missing(tmp_path):
+    days = turn.sessions("2026-12-01", "2027-01-08").strftime("%Y-%m-%d"); x = pd.DataFrame(dict(o=1., c=[100. + i for i in range(len(days))]), index=days)
+    def go(day, y):
+        at = lambda h: pd.Timestamp(f"{day} {h}", tz="America/New_York").tz_convert("UTC"); return turn.main(tmp_path, at("16:20"), lambda s: (y[:day], at("16:00")))["NAS100"]["trades"]
+    first = go("2026-12-24", x)[0]; gone = x.drop("2026-12-24")
+    assert go("2026-12-29", gone)[0]["logged"] == first["logged"]
+    t = go("2027-01-06", gone)[0]; assert t["entry"] == first["entry"] and t["exit"] == x.c["2027-01-06"]

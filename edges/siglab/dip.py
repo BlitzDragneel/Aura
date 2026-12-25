@@ -26,7 +26,7 @@ def fetch(sym):
     """daily bars (New York dates) and the end of today's cash session"""
     r = httpx.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{sym}", params=dict(range="2y", interval="1d"), headers={"User-Agent": "Mozilla/5.0"}, timeout=20)
     j = r.json()["chart"]["result"][0]; q = j["indicators"]["quote"][0]
-    x = pd.DataFrame(dict(o=q["open"], h=q["high"], l=q["low"], c=q["close"]), index=pd.to_datetime(j["timestamp"], unit="s", utc=True).tz_convert("America/New_York").strftime("%Y-%m-%d")).dropna()
+    x = pd.DataFrame(dict(o=q["open"], h=q["high"], l=q["low"], c=q["close"]), index=pd.to_datetime(j["timestamp"], unit="s", utc=True).tz_convert("America/New_York").strftime("%Y-%m-%d")).dropna(subset=["h", "l", "c"])
     return x[~x.index.duplicated(keep="last")], pd.Timestamp(j["meta"]["currentTradingPeriod"]["regular"]["end"], unit="s", tz="UTC")
 
 
@@ -44,23 +44,25 @@ def leave(p, x):
 
 def after(x, day):
     """(day, open) of the first session after `day`, or None"""
-    y = x[x.index > day].dropna(subset=["o"]) if "o" in x else x[:0]
-    return (y.index[0], round(float(y.o.iloc[0]), 1)) if len(y) else None
+    y = x[x.index > day] if "o" in x and len(x) and x.index[0] <= day else x[:0]      # bars that don't reach back to `day` can't tell which open was next
+    return (y.index[0], round(float(y.o.iloc[0]), 1)) if len(y) and y.o.iloc[0] == y.o.iloc[0] else None
 
 
 def opens(s, x):
     """keep the open that followed each buy and sell. Once written it is never changed; trades from before this was kept are left alone"""
-    for t in [s["open"]] * bool(s.get("open")) + s["closed"][-1:]:
+    for t in [s["open"]] * bool(s.get("open")) + s["closed"]:
         if "next_open" in t and t["next_open"] is None and after(x, t["day"]):
             t["next_open_day"], t["next_open"] = after(x, t["day"])
+        if t.get("next_open") is not None and t["next_open"] <= t["entry"] - t["stop_pts"]:
+            t["open_note"] = "opened below the stop: not bought at the open"; t.pop("exit_next_open", None); continue
         if t.get("exit_next_open", 0) is None:
             if "stop" in t["why"]:                                       # a stop is filled on the day it is hit
                 t["exit_next_open_day"], t["exit_next_open"] = t["exit_day"], t["exit"]
             elif after(x, t["exit_day"]):
                 t["exit_next_open_day"], t["exit_next_open"] = after(x, t["exit_day"])
-            if t["exit_next_open"] is not None and t.get("next_open") is not None:
-                n = (pd.Timestamp(t["exit_next_open_day"]) - pd.Timestamp(t["next_open_day"])).days
-                t["net_open_pct"] = round((t["exit_next_open"] / t["next_open"] - 1 - COST - FIN * n) * 100, 2)
+        if t.get("exit_next_open") is not None and t.get("next_open") is not None and "net_open_pct" not in t:      # either price can be the last to come
+            n = (pd.Timestamp(t["exit_next_open_day"]) - pd.Timestamp(t["next_open_day"])).days
+            t["net_open_pct"] = round((t["exit_next_open"] / t["next_open"] - 1 - COST - FIN * n) * 100, 2)
 
 
 def worst_fall(closed):
@@ -114,10 +116,10 @@ def main(state, now=None, get=fetch, send=notify):
     for m, s in J.items():
         q = s.get("status")
         if q:
-            on = q["close"] > q["avg200"]; C = [t["net_pct"] for t in s["closed"]]; O = [t["net_open_pct"] for t in s["closed"] if t.get("net_open_pct") is not None]
+            on = q["close"] > q["avg200"]; C = [t["net_pct"] for t in s["closed"]]; O = [t["net_open_pct"] for t in s["closed"] if t.get("net_open_pct") is not None]; V = sum("open_note" in t for t in s["closed"])
             L += [f"## {m}", "", f"- {q['day']}: close {q['close']:,}, 200-day average {q['avg200']:,}: the rule is **{'ON' if on else 'OFF'}**" + ("" if on else f" until it closes {(q['avg200'] / q['close'] - 1) * 100:.1f}% higher"),
                   f"- Lower closes in a row: {q['lower_closes']} (needs 3)", f"- Open: {'none' if not s['open'] else str(s['open']['entry']) + ' since ' + s['open']['day']}", f"- Closed: {len(C)}" + (f", {sum(C):+.1f}% in total" if C else ""),
-                  f"- Same trades bought and sold at the next open: {len(O)}" + (f", {sum(O):+.1f}% in total" if O else ""), f"- Deepest fall of the sent trades: {s.get('worst_fall', 0.):.1f}%", ""]
+                  f"- Same trades bought and sold at the next open: {len(O)}" + (f", {sum(O):+.1f}% in total" if O else "") + (f"; {V} not bought, opened below the stop" if V else "") + (f"; {len(C) - len(O) - V} still without a price" if len(C) > len(O) + V else ""), f"- Deepest fall of the sent trades: {s.get('worst_fall', 0.):.1f}%", ""]
     tmp = f.with_suffix(".tmp"); tmp.write_text(json.dumps(J, indent=1)); tmp.replace(f)
     if any(s.get("status") for s in J.values()):
         (root / "DIP.md").write_text("\n".join(L) + "\n")

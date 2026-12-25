@@ -20,7 +20,7 @@ from pathlib import Path
 import pandas as pd
 
 from edges.alerts import plans
-from edges.bots.weak_close import REACH, SETTLE, get, had, next_open, said, score
+from edges.bots.weak_close import REACH, SETTLE, get, had, next_open, said, score, unpriced
 from edges.siglab.turn import sessions
 
 FUNDS, SPREAD, START, LOOK_AT = ("IEF", "TLT", "IEI", "TLH"), 3e-4, "2026-12-24", 24
@@ -52,8 +52,7 @@ def prices(day, now, get):
 
 def fill(J, now, get):
     """put in the price of a buy made late, all four funds from the same source. Once written it is never changed. The sale needs none: it is at the last close"""
-    last = J["closed"][-1] if J["closed"] else {}
-    for t in [t for t in J["open"] + [last] if "reach_entries_from" in t and not t.get("reach_entries")]:
+    for t in [t for t in J["open"] + J["closed"] if "reach_entries_from" in t and not t.get("reach_entries")]:
         day, got = t["day"], {f: get(f) for f in FUNDS}
         end = {f: e if day == f"{e.tz_convert('America/New_York'):%Y-%m-%d}" else pd.Timestamp(f"{day} 16:00", tz="America/New_York").tz_convert("UTC") for f, (_, e, _) in got.items()}
         px, src = {f: had(q, end[f], now) for f, (_, _, q) in got.items()}, "after the close"
@@ -62,8 +61,9 @@ def fill(J, now, get):
             px = {f: v and v[0] for f, v in nxt.items()}
         if None not in px.values():
             t.update(reach_entries=px, reach_entries_from=src)
-    if last.get("reach_entries") and last.get("reach_exits") and last.get("reach_result") is None:
-        last["reach_result"] = net(last["reach_entries"], last["reach_exits"])
+    for t in J["closed"]:
+        if "reach_entries_from" in t and t.get("reach_entries") and t.get("reach_exits") and t.get("reach_result") is None:
+            t["reach_result"] = net(t["reach_entries"], t["reach_exits"])
 
 
 def net(a, b):
@@ -75,7 +75,7 @@ def text(J, now):
     buy, sell = window(now.tz_convert("America/New_York").strftime("%Y-%m-%d"))
     return "\n".join(["# Month-end bonds, on paper", "", f"Updated {now:%Y-%m-%d %H:%M} UTC. No real money. Buy US government bonds (IEF, TLT, IEI, TLH) 5 trading days before the month's last trading day, sell at the last close.", "",
                       f"- This month: buy at the close of {buy}, sell at the close of {sell}", f"- Open: {'bought ' + p['day'] if p else 'nothing'}", f"- Finished: {said(score(J['closed']))}",
-                      f"- The same when the buy is late (after the close or at the next open), sold at the last close: {said(score(J['closed'], 'reach_result'))}", f"- Buys missed because the job ran late: {len(J['missed'])}", f"- Looked at once, at {LOOK_AT} finished months.", ""])
+                      f"- The same when the buy is late (after the close or at the next open), sold at the last close: {said(score(J['closed'], 'reach_result'))}{unpriced(J['closed'])}", f"- Buys missed because the job ran late: {len(J['missed'])}", f"- Looked at once, at {LOOK_AT} finished months.", ""])
 
 
 def main(state, now=None, get=get):
