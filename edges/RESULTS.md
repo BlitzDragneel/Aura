@@ -1283,3 +1283,15 @@ Bitcoin's good decision days sit in 2019-22 (t 2.4) and shrink to +16 bp (t 0.3)
 | Month-end US bonds | t 4.6 | sold at the month's last close +0.27%, t 4.6; sold at the next open +0.04%, t 0.6 (audit) | stands, only with the last close |
 | US500 last half hour follows a day over 1% | not in this file | 2005 to May 2020 +9.2 bp, t 4.1; 2020-26 -3.8 bp, t -2.5 (audit) | fail |
 Two lessons. (1) Old years alone don't pass a rule: it needs to be above zero before and after 2020. (2) With a mark of t 3, 300 trades only show an edge of 0.27 R a trade, 1,000 show 0.15, 5,000 show 0.07. A fail on a few hundred trades means no big edge seen, not that nothing is there.
+
+## E218 A close out of an unusually quiet day (narrowest range of 7), followed, all five markets (25 Dec 2026; four versions locked first): all FAIL
+Net in the market's own daily sigma (weekly t), pooled; 18 other indices as the second set.
+| Version | All | 2005-11 / 2012-18 / 2019-26 | Against the market's own drift | Second set |
+|---|---|---|---|---|
+| Up, 1 day (n 1,818) | -0.01 (-0.3) | 0.00 / +0.04 / -0.05 | 0.00 (0.1) | -0.09 (-5.3) |
+| Up, 5 days (1,423) | +0.06 (0.9) | -0.12 / +0.22 / +0.02 | -0.06 (-0.8) | -0.12 (-2.2) |
+| Down, 1 day (1,454) | -0.11 (-3.7) | -0.20 / -0.03 / -0.13 | -0.02 (-0.7) | -0.03 (-1.4) |
+| Down, 5 days (1,285) | -0.40 (-5.4) | -0.56 / -0.20 / -0.48 | -0.11 (-1.5) | -0.21 (-2.8) |
+Quiet days say nothing about direction. Don't pick out Bitcoin up (t 2.4): best of 20 looks, at a time Bitcoin itself rose.
+**D3 repeated by Astra** (issue #3, 25 Dec 01:42 and 02:04 UTC) from FRED's NASDAQ-100 closes with its own code, no stop: 2005-15 +49 bp, 102 trades, t 3.1; 2016-26 +52 bp, 91 trades, t 3.2.
+At the next session's close instead +7 bp, t 0.5 since 2016. So the numbers are right and the late-entry weakness (E199) is confirmed; same index and years, so it is no new evidence for the edge. US30 and the stop were not repeated.
