@@ -15,28 +15,28 @@ Built automatically from the research findings, the approved rules and my own fo
 - BLS calendars returned 403, so CPI/NFP were skipped. FOMC dates are from federalreserve.gov.
 - | Plan | md5 | Var. | Discovery best | Luck (95th pct) | Validation | Final | Verdict |
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 947 readings scored; big moves followed 14% of them, 9% after a WATCH (225 WATCH readings).
+- My own record: 948 readings scored; big moves followed 14% of them, 9% after a WATCH (225 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 927 readings scored; big moves followed 29% of them, 20% after a WATCH (91 WATCH readings).
+- My own record: 928 readings scored; big moves followed 29% of them, 20% after a WATCH (91 WATCH readings).
 
 ## Holding (weeks-months)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 775 readings scored; big moves followed 26% of them - too few to judge yet.
+- My own record: 776 readings scored; big moves followed 26% of them - too few to judge yet.
 
 ## Habits I measure myself
 
-- Over the last 20 days the busiest session was New York (average hourly move 0.35%) and the quietest late US (0.22%).
+- Over the last 20 days the busiest session was New York (average hourly move 0.36%) and the quietest late US (0.22%).
 - At weekends, while spot is closed, the perpetual moves 25% as much per hour as on weekdays: weekend prices are thin and less reliable.
 - A typical day ranges 3.9% from low to high (last 60 days); 53% of those days closed higher.
 - Over the last 30 days the price moved +4.0% (a fact, not a forecast).
 
 ## Right now
 
-- Price 42.62; volatility regime quiet (hourly ATR 0.154% of price, 14.8th percentile).
+- Price 42.61; volatility regime quiet (hourly ATR 0.127% of price, 13.8th percentile).
 - Spot XAGUSD 42.57 (stale: market closed).
 
 ## My calls so far
