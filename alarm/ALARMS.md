@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 25 Dec 2:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 25 Dec 2:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -29,7 +29,7 @@ Last 30 days: 37 alarms, 5 with a rule firing, 7 early paper trades.
 | 24 Dec 3:12 PM | OP: one market, cause unknown | alarm | 4 min later | looked, no rule fired | -0.59% | +1.16% |  |
 | 24 Dec 2:41 PM | ETH: one market, cause unknown | alarm | 5 min later | looked, no rule fired | -0.66% | +0.54% |  |
 | 24 Dec 2:38 PM | HBAR, DOT: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.80% | +0.34% |  |
-| 24 Dec 2:27 PM | OIL: one market, cause unknown | alarm | 4 min later | looked, no rule fired | BTC -0.96% | BTC +1.00% |  |
+| 24 Dec 2:27 PM | OIL: one market, cause unknown | alarm | 4 min later | looked, no rule fired | BTC -0.96% | BTC +1.00% | BTC +1.15% |
 | 24 Dec 11:22 AM | BNB, BTC, ETH, DOGE and 5 more: several coins together, cause unknown | alarm | 9 min later | looked, no rule fired | -0.27% | -2.25% | -0.97% |
 | 24 Dec 11:21 AM | SUI, BTC, ETH, DOGE and 5 more: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | -0.12% | -3.43% | -1.55% |
 | 24 Dec 11:20 AM | ETH, BTC, DOGE, LINK and 5 more: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired | -0.98% | -3.53% | -1.59% |
