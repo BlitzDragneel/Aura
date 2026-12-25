@@ -1,4 +1,4 @@
-Updated 2026-12-25 17:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-25 18:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-25 17:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-25T16:00:00+00:00",
+ "last_bar": "2026-12-25T17:00:00+00:00",
  "resting_orders": [
   {
    "id": "553813154d9e4174",
@@ -452,38 +452,6 @@ Updated 2026-12-25 17:46 UTC - paper only, no keys, no real orders
  "today_pnl_paper": -0.250799,
  "recent_log": [
   {
-   "t": "2026-12-25T15:16:07Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic5m_watch",
-   "sym": "APTUSDT",
-   "kind": "limit",
-   "qty": 14.479005,
-   "price": 0.3453276,
-   "ref": 0.3482,
-   "stop": 0.1726638,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-25T15:30:00+00:00",
-   "why": "r288 -4.79% <= own q10 -4.68%; sigma 0.207%"
-  },
-  {
-   "t": "2026-12-25T15:16:07Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic5m_watch",
-   "sym": "ARBUSDT",
-   "kind": "limit",
-   "qty": 47.447852,
-   "price": 0.10537885,
-   "ref": 0.10633,
-   "stop": 0.05268943,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-25T15:30:00+00:00",
-   "why": "r288 -5.34% <= own q10 -5.33%; sigma 0.225%"
-  },
-  {
    "t": "2026-12-25T15:31:09Z",
    "event": "expired",
    "order": "c76f110ca8c348c2",
@@ -549,6 +517,26 @@ Updated 2026-12-25 17:46 UTC - paper only, no keys, no real orders
   },
   {
    "t": "2026-12-25T17:02:36Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "NMRUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-25T18:01:27Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "UPUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-25T18:01:27Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
