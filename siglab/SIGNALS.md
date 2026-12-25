@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 14:16 UTC
+Updated 2026-12-25 14:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Updated 2026-12-25 14:16 UTC
 | NAS100 S7 | 10 | -0.166 | -0.47 | 0.4 | PAPER |
 | SOLUSD S1 | 40 | -0.012 | -0.09 | 0.65 | PAPER |
 | SOLUSD S2 | 40 | -0.073 | -0.59 | 0.65 | PAPER |
-| SOLUSD S3 | 33 | 0.044 | 0.3 | 0.697 | PROMISING |
+| SOLUSD S3 | 34 | 0.049 | 0.35 | 0.706 | PROMISING |
 | SOLUSD S4 | 40 | -0.021 | -0.18 | 0.7 | PAPER |
 | SOLUSD S5 | 26 | 0.052 | 0.35 | 0.731 | PROMISING |
 | SOLUSD S6 | 30 | -0.082 | -0.49 | 0.567 | PAPER |
@@ -117,7 +117,7 @@ Updated 2026-12-25 14:16 UTC
 - 25 Dec 13:30 DOGEUSD sell S7 @ 0.05021 SL 0.050611 → closed SL -1.07R. Stopped out after 39 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 99 closed, avg -0.16R, 61% won.
 - 25 Dec 13:30 DOGEUSD buy S3 @ 0.05021 SL 0.049809 → open
 - 25 Dec 13:30 XRPUSD sell S7 @ 0.8156 SL 0.822114 → closed SL -1.08R. Stopped out after 42 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 99 closed, avg -0.16R, 61% won.
-- 25 Dec 13:30 SOLUSD buy S3 @ 61.38 SL 60.91 → open
+- 25 Dec 13:30 SOLUSD buy S3 @ 61.38 SL 60.91 → closed TP1+BE +0.23R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 205 closed, avg +0.04R, 66% won.
 - 25 Dec 13:30 BTCUSD buy S3 @ 49553.0 SL 49139.88 → open
 - 25 Dec 13:15 LINKUSD sell S7 @ 7.883 SL 7.9413 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 98 closed, avg -0.16R, 60% won.
 - 25 Dec 13:15 LINKUSD buy S3 @ 7.883 SL 7.8247 → open
