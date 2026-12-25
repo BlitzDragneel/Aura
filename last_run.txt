@@ -1,57 +1,11 @@
-{"t": "2026-12-25T14:01:32Z", "event": "expired", "order": "5961e62cc8014b2c", "sym": "ZILUSDT", "strategy": "panic_h1", "price": 0.00098304}
-{"t": "2026-12-25T14:01:32Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "ZILUSDT", "kind": "limit", "qty": 4794.599363, "price": 0.00104284, "ref": 0.0010894, "stop": 0.00052142, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-25T17:00:00+00:00", "why": "r24 -11.1% <= own q10 -6.8%; sigma 2.18%"}
-{"t": "2026-12-25T14:01:32Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "NMRUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
  "bar": "2026-12-25T13:00:00+00:00",
  "evaluated": {
-  "climax_a": 1,
-  "panic_h1": 1,
-  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1,
-  "upscout_watch": 1,
-  "btc_gold_invvol": 1
+  "breadth15m_watch": 1
  },
- "placed": [
-  {
-   "id": "fa7fc28532894e5a",
-   "strategy": "panic_h1",
-   "sym": "ZILUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 4794.599363,
-   "price": 0.00104284,
-   "placed_at": "2026-12-25T14:00:00+00:00",
-   "expires_at": "2026-12-25T17:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 0.00052142,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-25T13:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r24 -11.1% <= own q10 -6.8%; sigma 2.18%",
-   "valid_for_bars": 3,
-   "ref_price": 0.0010894,
-   "tf": "1h",
-   "src_tf": "1h",
-   "plan": {
-    "written": "2026-12-25T14:01:32.641464+00:00",
-    "enters": "if it falls to 0.001043 before Dec 25, 1:00 PM",
-    "why": "fell 11.1% in 24 hours, among its own worst tenth of days (6.8% or more). Such falls often overshoot",
-    "out": "at 0.0005214 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "34 won, 58 lost, -3.98% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  }
- ],
+ "placed": [],
  "open": 10,
  "resting": 1
 }
