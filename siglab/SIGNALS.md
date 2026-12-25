@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 23:30 UTC
+Updated 2026-12-25 23:33 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -59,7 +59,7 @@ Updated 2026-12-25 23:30 UTC
 | LTCUSD S4 | 41 | 0.045 | 0.35 | 0.683 | PROMISING |
 | LTCUSD S5 | 27 | -0.305 | -2.21 | 0.556 | PAPER |
 | LTCUSD S6 | 30 | -0.082 | -0.54 | 0.633 | PAPER |
-| LTCUSD S7 | 16 | 0.426 | 2.36 | 0.875 | PROMISING |
+| LTCUSD S7 | 17 | 0.407 | 2.39 | 0.882 | PROMISING |
 | NAS100 S1 | 15 | 0.334 | 1.28 | 0.8 | PROMISING |
 | NAS100 S2 | 12 | 0.0 | 0.0 | 0.583 | PAPER |
 | NAS100 S3 | 14 | 0.44 | 1.18 | 0.714 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-25 23:30 UTC
 
 ## Latest signals
 
-- 25 Dec 22:15 LTCUSD buy S7 @ 42.23 SL 41.858 → open
+- 25 Dec 22:15 LTCUSD buy S7 @ 42.23 SL 41.858 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 102 closed, avg -0.16R, 60% won.
 - 25 Dec 20:15 LTCUSD buy S3 @ 41.67 SL 41.317 → closed TP3 +1.00R. TP3 after 108 min (best 1.8R, worst -1.0R). Lesson so far: stretch fade against the trend: 299 closed, avg -0.05R, 67% won.
 - 25 Dec 15:15 XRPUSD buy S3 @ 0.8092 SL 0.801729 → open
 - 25 Dec 15:15 BNBUSD buy S3 @ 464.06 SL 460.64 → open
