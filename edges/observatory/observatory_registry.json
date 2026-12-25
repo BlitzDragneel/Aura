@@ -666,15 +666,15 @@
       "id": "D06",
       "domain": "BEA actual posting times",
       "url": "https://www.bea.gov/web-analytics",
-      "access": "documented_public",
-      "availability_and_rights": "Calendar may differ from actual posting; high-priority availability audit"
+      "access": "verified_limited_historical_post_times",
+      "availability_and_rights": "Actual posting page only 2021 series: 4/62 nonblank, 58 unknown; 2026 schedule has 67 rows, no actual web-post data there. Four 8:30 scheduled examples delayed 1,63,15,2s on public web. Not source wire or trader receipt."
     },
     {
       "id": "D07",
       "domain": "BEA calendar",
       "url": "https://www.bea.gov/news/schedule/full",
-      "access": "documented_public",
-      "availability_and_rights": "Version schedule and first release"
+      "access": "verified_public_schedule",
+      "availability_and_rights": "2026 page 67 schedule rows, no actual posting time; store original prospective schedule and actual receipt separately."
     },
     {
       "id": "D08",
@@ -899,6 +899,13 @@
       "url": "https://www.bis.org/publications/qr-202512/fx-trade-execution-landscape-through-prism-2025-bis-triennial-survey",
       "access": "documented_research",
       "availability_and_rights": "Aggregate survey not executable order book"
+    },
+    {
+      "id": "D40",
+      "domain": "Binance symbol ADL risk",
+      "url": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
+      "access": "verified_public_snapshot",
+      "availability_and_rights": "Public read-only GET returned 834 symbols; documented low/medium/high, actual LOW 566, MIDDLE 201, HIGH 66, EXTREMELY_HIGH 1. Preserve raw enums unknown mapping, updateTime, receipt; 833 fresh and 1 stale under declared 35min QC; hourly snapshots not full 30min series. Local only, no direction or forecast proof."
     }
   ],
   "research_queue": [
@@ -920,8 +927,8 @@
       "id": "Q03",
       "priority": "P0",
       "hypothesis_or_task": "Test source completeness for real upcoming macro releases",
-      "observable_and_gate": "BEA actual posting times vs scheduled; BLS/FOMC original release timestamp and observed delay; default unknown not zero",
-      "state": "candidate_data_qc"
+      "observable_and_gate": "BEA 2021 posting table 4/62; 2026 schedule 67 rows, no actual web publication stamps, recorded 63s delay one case. Do not assume scheduled time equals actual source receipt; prospective event capture only.",
+      "state": "source_qc_completed_actual_intraday_coverage_blocked"
     },
     {
       "id": "Q04",
@@ -941,8 +948,8 @@
       "id": "Q06",
       "priority": "P1",
       "hypothesis_or_task": "ADL rating and tail risk",
-      "observable_and_gate": "Capture timestamp/rating/mark/depth for fixed list BTC ETH gold if supported; compare future adverse slippage to matched vol-only controls; no direction",
-      "state": "candidate_verify_public_endpoint"
+      "observable_and_gate": "ADL source verified 834 symbols and current raw categories; local hourly sample captures source timestamp/receipt, enum and staleness. Later tail cost/realized spread test fixed exact source, no direction; unknown categories excluded until documented.",
+      "state": "prospective_public_observation_initialized_no_score"
     },
     {
       "id": "Q07",
@@ -1014,5 +1021,6 @@
       "observable_and_gate": "Exact archives rank frozen before 5m score; no survivor bias; all costs/no-trade days",
       "state": "ongoing_existing_archive"
     }
-  ]
+  ],
+  "latest_revision_utc": "2026-12-25T21:20:46Z"
 }
