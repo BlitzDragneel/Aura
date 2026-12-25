@@ -813,8 +813,8 @@
       "id": "D27",
       "domain": "IMF PortWatch",
       "url": "https://portwatch.imf.org/",
-      "access": "documented_public",
-      "availability_and_rights": "Daily vessel estimates since 2019, trade nowcast lag seven working days/revise; verify data terms and vintages"
+      "access": "verified_public_snapshot",
+      "availability_and_rights": "Daily_Chokepoints_Data public REST table, 868 first-seen rows across 28 passages and 31 complete dates; observed Dec25, latest source day Dec20 five-calendar-day lag, revision-aware. Separate country trade nowcasts monthly with seven working days lag. No real-time trade signal, raw local."
     },
     {
       "id": "D28",
@@ -827,8 +827,8 @@
       "id": "D29",
       "domain": "CFTC COT",
       "url": "https://www.cftc.gov/MarketReports/CommitmentsofTraders/ReleaseSchedule/index.htm",
-      "access": "documented_public",
-      "availability_and_rights": "Actual semiweekly release clock change, revision log; report as-of vs release"
+      "access": "verified_public_snapshot",
+      "availability_and_rights": "Public Socrata futures-only D72hh-3qpy and TFF gpe5-46if; first seen 54 rows / 9 codes / 6 report dates on Dec25, last report as-of Dec21, regular scheduled publication Dec23. Actual publication clock unknown; preserve revisions, do not double-count consolidated products. Historical COT BTC screen weak, zero qualifying 2026."
     },
     {
       "id": "D30",
@@ -906,6 +906,13 @@
       "url": "https://developers.binance.com/en/docs/catalog/core-trading-derivatives-trading-usd-s-m-futures/api/rest-api/market-data",
       "access": "verified_public_snapshot",
       "availability_and_rights": "Public read-only GET returned 834 symbols; documented low/medium/high, actual LOW 566, MIDDLE 201, HIGH 66, EXTREMELY_HIGH 1. Preserve raw enums unknown mapping, updateTime, receipt; 833 fresh and 1 stale under declared 35min QC; hourly snapshots not full 30min series. Local only, no direction or forecast proof."
+    },
+    {
+      "id": "D41",
+      "domain": "Kraken spot multi-pair ticker",
+      "url": "https://docs.kraken.com/exchange/guides/general/historical-data",
+      "access": "verified_public_snapshot",
+      "availability_and_rights": "One public request XBTUSD,XBTUSDT,USDTUSD,USDCUSD returned all four pairs; actual event timestamps unknown, request-receipt 3.71s. BTC quote currency correction +7.106bp naive vs -0.649bp normalized, both two-leg interval directions negative before costs. Context only, no synchronous/executable arbitrage claim; raw local. Coinbase product book HTTP403, do not bypass."
     }
   ],
   "research_queue": [
@@ -935,14 +942,14 @@
       "priority": "P1",
       "hypothesis_or_task": "Causal physical supply-risk regime",
       "observable_and_gate": "PortWatch vessel transit vs seasonally matched prior dates, publication/vintage controls; test subsequent commodity vol/spread not assume sign",
-      "state": "candidate_verify_endpoint_and_vintages"
+      "state": "prospective_vintages_collecting"
     },
     {
       "id": "Q05",
       "priority": "P1",
       "hypothesis_or_task": "COT publication timing structural break",
       "observable_and_gate": "Compare same known report inputs at actual Wed/Fri release clocks; too few days after Dec16 for postchange conclusion",
-      "state": "candidate_prospective_only"
+      "state": "prospective_collecting_historical_btc_screen_not_validated"
     },
     {
       "id": "Q06",
@@ -956,7 +963,7 @@
       "priority": "P1",
       "hypothesis_or_task": "Stablecoin-adjusted independent venue price reliability",
       "observable_and_gate": "Match BTC/USD, BTC/USDT and USDT/USD executable quotes; flag unit effect vs true move; measure slippage/net cost",
-      "state": "candidate_verify_quote_sources"
+      "state": "context_snapshot_verified_source_clock_unknown"
     },
     {
       "id": "Q08",
@@ -1022,5 +1029,5 @@
       "state": "ongoing_existing_archive"
     }
   ],
-  "latest_revision_utc": "2026-12-25T21:20:46Z"
+  "latest_revision_utc": "2026-12-25T22:21:12.609576+00:00"
 }
