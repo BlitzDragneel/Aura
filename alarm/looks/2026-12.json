@@ -3071,6 +3071,10 @@
     "1h": {
      "BTC": -0.56,
      "ETH": -0.22
+    },
+    "4h": {
+     "BTC": -1.7,
+     "ETH": -1.39
     }
    }
   }
@@ -3146,6 +3150,11 @@
      "PEPE": 0.13,
      "BTC": -0.56,
      "ETH": -0.22
+    },
+    "4h": {
+     "PEPE": -1.76,
+     "BTC": -1.7,
+     "ETH": -1.39
     }
    }
   }
@@ -3561,6 +3570,68 @@
      "SUI": 0.34
     }
    }
+  }
+ },
+ {
+  "id": "20261225T1440Z-AAVE",
+  "utc": "2026-12-25T14:40:00+00:00",
+  "market": "AAVE",
+  "markets": [
+   "AAVE"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-25T14:46:11.141608+00:00",
+   "minutes_after_alarm": 6.2,
+   "saw": {
+    "AAVE": {
+     "m5": 0.16,
+     "m15": -1.52,
+     "h1": -1.89,
+     "h4": -3.56,
+     "h24": 0.65,
+     "volume_times_usual": 9.5
+    },
+    "BTC": {
+     "m5": 0.06,
+     "m15": -0.21,
+     "h1": -0.17,
+     "h4": -1.99,
+     "h24": 2.17,
+     "volume_times_usual": 3.6
+    },
+    "ETH": {
+     "m5": 0.07,
+     "m15": -0.4,
+     "h1": -0.22,
+     "h4": -2.22,
+     "h24": 1.08,
+     "volume_times_usual": 3.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "BCH": 0.24,
+     "SEI": 0.235,
+     "XLM": 0.226,
+     "ADA": 0.225,
+     "PEPE": 0.223
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "AAVE": 94.97,
+    "BTC": 49511.7,
+    "ETH": 1580.06
+   },
+   "after": {}
   }
  }
 ]
