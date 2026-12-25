@@ -2374,5 +2374,68 @@
     }
    }
   }
+ },
+ {
+  "id": "20261225T0730Z-BTC",
+  "utc": "2026-12-25T07:30:00+00:00",
+  "market": "BTC",
+  "markets": [
+   "BTC",
+   "XRP"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.7,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-25T07:31:16.266126+00:00",
+   "minutes_after_alarm": 1.3,
+   "saw": {
+    "BTC": {
+     "m5": -0.47,
+     "m15": -0.6,
+     "h1": -0.51,
+     "h4": 0.49,
+     "h24": 3.4,
+     "volume_times_usual": 2.8
+    },
+    "XRP": {
+     "m5": -0.48,
+     "m15": -0.42,
+     "h1": -0.57,
+     "h4": 0.61,
+     "h24": 3.32,
+     "volume_times_usual": 3.0
+    },
+    "ETH": {
+     "m5": -0.36,
+     "m15": -0.45,
+     "h1": -0.36,
+     "h4": 0.41,
+     "h24": 1.08,
+     "volume_times_usual": 2.2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "BCH": 0.254,
+     "LTC": 0.247,
+     "DOT": 0.226,
+     "XRP": 0.224,
+     "ADA": 0.222
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49450.2,
+    "XRP": 0.8133,
+    "ETH": 1567.45
+   },
+   "after": {}
+  }
  }
 ]
