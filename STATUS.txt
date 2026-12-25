@@ -1,4 +1,4 @@
-Updated 2026-12-25 08:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-25 09:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-25 08:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-25T07:00:00+00:00",
+ "last_bar": "2026-12-25T08:00:00+00:00",
  "resting_orders": [
   {
    "id": "2eae5379f38547ef",
@@ -305,61 +305,52 @@ Updated 2026-12-25 08:46 UTC - paper only, no keys, no real orders
    "entry_acted_at": "2026-12-25T08:02:56.987233+00:00",
    "entry_late_min": 2.9,
    "entry_reach_price": 42.51
+  },
+  {
+   "id": "6fe8443f5c8648c3",
+   "strategy": "upscout_watch",
+   "sym": "BCHUSDT",
+   "side": "long",
+   "qty": 0.026595,
+   "entry": 188.01,
+   "entry_time": "2026-12-25T09:00:00+00:00",
+   "exit_due": "2026-12-26T09:00:00+00:00",
+   "stop_price": 94.005,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "market",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "open",
+   "exit": null,
+   "exit_time": null,
+   "exit_reason": "",
+   "pnl_usdt": null,
+   "note": "p_up_move 0.315 >= top-2% threshold 0.284",
+   "entry_bar": "2026-12-25T08:00:00+00:00",
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-25T09:01:45.803976+00:00",
+    "enters": "at once, near 188.01",
+    "why": "UpScout gives it a 32% chance of a big rise in 24 hours, and it acts from 28%",
+    "out": "at 94.00 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "65 won, 52 lost, +0.88% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   },
+   "entry_acted_at": "2026-12-25T09:01:45.804638+00:00",
+   "entry_late_min": 1.8,
+   "entry_reach_price": 188.01
   }
  ],
  "closed_trades": 902,
  "today_pnl_paper": 0,
  "recent_log": [
-  {
-   "t": "2026-12-25T07:01:42Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "AIOTUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-25T07:01:42Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "SKYAIUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-25T07:01:42Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "ICNTUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-25T07:01:42Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "TOSHIUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-25T07:01:42Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "MEGAUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
   {
    "t": "2026-12-25T07:01:42Z",
    "event": "refused",
@@ -420,6 +411,57 @@ Updated 2026-12-25 08:46 UTC - paper only, no keys, no real orders
    "price": 42.51,
    "exit_due": "2026-12-26T08:00:00+00:00",
    "stop": 21.255
+  },
+  {
+   "t": "2026-12-25T09:01:43Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "ZILUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-25T09:01:43Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "MEGAUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-25T09:01:45Z",
+   "event": "ignored_busy",
+   "rule": "upscout_watch",
+   "sym": "LTCUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-25T09:01:45Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "upscout_watch",
+   "sym": "BCHUSDT",
+   "kind": "market",
+   "qty": 0.026595,
+   "price": null,
+   "ref": 188.01,
+   "stop": 94.005,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-25T10:00:00+00:00",
+   "why": "p_up_move 0.315 >= top-2% threshold 0.284"
+  },
+  {
+   "t": "2026-12-25T09:01:45Z",
+   "event": "filled",
+   "mode": "paper",
+   "strategy": "upscout_watch",
+   "sym": "BCHUSDT",
+   "qty": 0.026595,
+   "price": 188.01,
+   "exit_due": "2026-12-26T09:00:00+00:00",
+   "stop": 94.005
   }
  ]
 }

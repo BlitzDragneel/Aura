@@ -275,6 +275,47 @@
    "entry_acted_at": "2026-12-25T08:02:56.987233+00:00",
    "entry_late_min": 2.9,
    "entry_reach_price": 42.51
+  },
+  "6fe8443f5c8648c3": {
+   "id": "6fe8443f5c8648c3",
+   "strategy": "upscout_watch",
+   "sym": "BCHUSDT",
+   "side": "long",
+   "qty": 0.026595,
+   "entry": 188.01,
+   "entry_time": "2026-12-25T09:00:00+00:00",
+   "exit_due": "2026-12-26T09:00:00+00:00",
+   "stop_price": 94.005,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "market",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "open",
+   "exit": null,
+   "exit_time": null,
+   "exit_reason": "",
+   "pnl_usdt": null,
+   "note": "p_up_move 0.315 >= top-2% threshold 0.284",
+   "entry_bar": "2026-12-25T08:00:00+00:00",
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-25T09:01:45.803976+00:00",
+    "enters": "at once, near 188.01",
+    "why": "UpScout gives it a 32% chance of a big rise in 24 hours, and it acts from 28%",
+    "out": "at 94.00 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "65 won, 52 lost, +0.88% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   },
+   "entry_acted_at": "2026-12-25T09:01:45.804638+00:00",
+   "entry_late_min": 1.8,
+   "entry_reach_price": 188.01
   }
  },
  "closed": [
@@ -24641,12 +24682,8 @@
    "exit_reach_price": 0.28574
   }
  ],
- "last_bar": "2026-12-25T07:00:00+00:00",
+ "last_bar": "2026-12-25T08:00:00+00:00",
  "seen": [
-  "panic_h1|0GUSDT|2026-12-20T23:00:00+00:00",
-  "panic_h1|BIOUSDT|2026-12-20T23:00:00+00:00",
-  "panic_h1|SOONUSDT|2026-12-20T23:00:00+00:00",
-  "panic_h1|WUSDT|2026-12-20T23:00:00+00:00",
   "panic_h1|SENTUSDT|2026-12-20T23:00:00+00:00",
   "panic_h1|IMXUSDT|2026-12-20T23:00:00+00:00",
   "panic_h1|YGGUSDT|2026-12-20T23:00:00+00:00",
@@ -29642,17 +29679,21 @@
   "panic_h1|MEGAUSDT|2026-12-25T06:00:00+00:00",
   "panic_h1|\u9f99\u867eUSDT|2026-12-25T06:00:00+00:00",
   "panic_h1|ZILUSDT|2026-12-25T07:00:00+00:00",
-  "upscout_watch|LTCUSDT|2026-12-25T07:00:00+00:00"
+  "upscout_watch|LTCUSDT|2026-12-25T07:00:00+00:00",
+  "panic_h1|ZILUSDT|2026-12-25T08:00:00+00:00",
+  "panic_h1|MEGAUSDT|2026-12-25T08:00:00+00:00",
+  "upscout_watch|LTCUSDT|2026-12-25T08:00:00+00:00",
+  "upscout_watch|BCHUSDT|2026-12-25T08:00:00+00:00"
  ],
  "mode": "paper",
  "last_bars": {
-  "climax_a": "2026-12-25T07:00:00+00:00",
-  "panic_h1": "2026-12-25T07:00:00+00:00",
-  "panic_h3": "2026-12-25T07:00:00+00:00",
-  "upscout_watch": "2026-12-25T07:00:00+00:00",
-  "breadth15m_watch": "2026-12-25T08:30:00+00:00",
-  "panic15m_watch": "2026-12-25T08:30:00+00:00",
-  "panic5m_watch": "2026-12-25T08:40:00+00:00",
-  "btc_gold_invvol": "2026-12-25T07:00:00+00:00"
+  "climax_a": "2026-12-25T08:00:00+00:00",
+  "panic_h1": "2026-12-25T08:00:00+00:00",
+  "panic_h3": "2026-12-25T08:00:00+00:00",
+  "upscout_watch": "2026-12-25T08:00:00+00:00",
+  "breadth15m_watch": "2026-12-25T08:45:00+00:00",
+  "panic15m_watch": "2026-12-25T08:45:00+00:00",
+  "panic5m_watch": "2026-12-25T08:55:00+00:00",
+  "btc_gold_invvol": "2026-12-25T08:00:00+00:00"
  }
 }
