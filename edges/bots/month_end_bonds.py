@@ -4,8 +4,9 @@ Rule, frozen 24 Dec 2026 (published idea, Hartley and Schwarz 2019: big funds mu
 days before the month's last trading day, sell at that last close. Four funds as one trade, a quarter each: IEF, TLT, IEI, TLH. Bought in cash, 0.03% costs.
 Tested: 2007 to 2019 +0.31% a month (t 4.3), 2020 to 2026 +0.24% (t 2.0), 57% to 68% won. Plan and checks: trading-research/daily_book/plans/PLAN_WHEN_SHARES_FALL.md.
 Looked at once, at 24 finished months. That is too few to prove it; it can show it broken. No stop, no size, no real money.
-Each trade also keeps the prices that could be had: all four funds traded once the close was final, within the hour, or else all four at the next session's open
-(`reach_entries_from`, `reach_exits_from`). A buy seen more than 60 minutes late is missed, not counted.
+Both days are known long before, so an order placed ahead for the close gets the close: that is the judged result. Each trade also keeps the price of a buy made
+late, for all four funds: traded once the close was final, within the hour, or else the next session's open (`reach_entries_from`). The sale is always at the month's
+last close, in both scores: held one night longer, to the next open, the gain is gone (trading-research/causes/RESULTS_CAUSES.md). A buy seen more than 60 minutes late is missed, not counted.
 
   python -m edges.bots.month_end_bonds <state_dir>
 """
@@ -50,18 +51,17 @@ def prices(day, now, get):
 
 
 def fill(J, now, get):
-    """put in the prices that came after a decision, all four funds from the same source. A price once written is never changed"""
+    """put in the price of a buy made late, all four funds from the same source. Once written it is never changed. The sale needs none: it is at the last close"""
     last = J["closed"][-1] if J["closed"] else {}
-    for t, k, day in [(t, k, t[f]) for t in J["open"] + [last] for k, f in (("entries", "day"), ("exits", "exit_day")) if f"reach_{k}_from" in t and not t.get(f"reach_{k}")]:
-        got = {f: get(f) for f in FUNDS}
+    for t in [t for t in J["open"] + [last] if "reach_entries_from" in t and not t.get("reach_entries")]:
+        day, got = t["day"], {f: get(f) for f in FUNDS}
         end = {f: e if day == f"{e.tz_convert('America/New_York'):%Y-%m-%d}" else pd.Timestamp(f"{day} 16:00", tz="America/New_York").tz_convert("UTC") for f, (_, e, _) in got.items()}
-        px = {f: had(q, end[f], now) for f, (_, _, q) in got.items()}
-        src = "after the close"
+        px, src = {f: had(q, end[f], now) for f, (_, _, q) in got.items()}, "after the close"
         if None in px.values():
             nxt, src = {f: next_open(d, day, now) for f, (d, _, _) in got.items()}, "next open"
             px = {f: v and v[0] for f, v in nxt.items()}
         if None not in px.values():
-            t.update({f"reach_{k}": px, f"reach_{k}_from": src})
+            t.update(reach_entries=px, reach_entries_from=src)
     if last.get("reach_entries") and last.get("reach_exits") and last.get("reach_result") is None:
         last["reach_result"] = net(last["reach_entries"], last["reach_exits"])
 
@@ -75,7 +75,7 @@ def text(J, now):
     buy, sell = window(now.tz_convert("America/New_York").strftime("%Y-%m-%d"))
     return "\n".join(["# Month-end bonds, on paper", "", f"Updated {now:%Y-%m-%d %H:%M} UTC. No real money. Buy US government bonds (IEF, TLT, IEI, TLH) 5 trading days before the month's last trading day, sell at the last close.", "",
                       f"- This month: buy at the close of {buy}, sell at the close of {sell}", f"- Open: {'bought ' + p['day'] if p else 'nothing'}", f"- Finished: {said(score(J['closed']))}",
-                      f"- The same at prices that could be had minutes later: {said(score(J['closed'], 'reach_result'))}", f"- Buys missed because the job ran late: {len(J['missed'])}", f"- Looked at once, at {LOOK_AT} finished months.", ""])
+                      f"- The same when the buy is late (after the close or at the next open), sold at the last close: {said(score(J['closed'], 'reach_result'))}", f"- Buys missed because the job ran late: {len(J['missed'])}", f"- Looked at once, at {LOOK_AT} finished months.", ""])
 
 
 def main(state, now=None, get=get):
@@ -93,7 +93,7 @@ def main(state, now=None, get=get):
             got = prices(p["sell_day"], now, get)
             if got:
                 c, end = got
-                J["closed"].append(dict(p, exits=c, exit=c["TLT"], exit_day=p["sell_day"], closed=end.isoformat(), why="month end", result=net(p["entries"], c), reach_exits=None, reach_exits_from=None,
+                J["closed"].append(dict(p, exits=c, exit=c["TLT"], exit_day=p["sell_day"], closed=end.isoformat(), why="month end", result=net(p["entries"], c), reach_exits=c, reach_exits_from="the last close, ordered ahead",
                                         reach_result=None))
                 J["open"] = []
         seen = {x["day"] for x in J["open"] + J["closed"] + J["missed"]}

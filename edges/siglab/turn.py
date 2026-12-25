@@ -1,6 +1,6 @@
 """Turn-of-the-month paper record (plan edges/plans/E198_turn_paper.md). Paper only: it never sends a message. The rule is a calendar rule, so each run rebuilds
 the trades from daily closes and keeps the time each was first logged. Booked at the closes, as tested; the opens that followed are kept beside them
-(`next_open`, `exit_next_open`, `net_open_pct`), because a close is only known once it has traded. Writes siglab/turn.json and siglab/TURN.md. Usage: python -m edges.siglab.turn <state_dir>"""
+(`next_open`, `exit_next_open`, `net_open_pct`), to show what a late order would have made. The days are known ahead, so an order placed ahead for the close gets the close. Writes siglab/turn.json and siglab/TURN.md. Usage: python -m edges.siglab.turn <state_dir>"""
 import json
 import sys
 from pathlib import Path

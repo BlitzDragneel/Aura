@@ -90,7 +90,20 @@ def test_a_price_that_could_be_had_for_all_four_or_the_next_open(tmp_path):
     now = at("2027-01-25 09:40")
     p = M.main(tmp_path, now=now, get=get_at(now, "09:39"))["open"][0]
     assert p["reach_entries"] == {f: B[f].o["2027-01-25"] for f in M.FUNDS} and p["reach_entries_from"] == "next open"
-    for now in (at("2027-01-29 16:20"), at("2027-02-01 09:40")):
-        J = M.main(tmp_path, now=now, get=get_at(now, "09:39"))
+
+
+@pytest.mark.parametrize("seen", ["2027-01-29 16:20", "2027-02-01 09:40", "2027-02-01 16:20"])
+def test_the_sale_is_at_the_months_last_close_never_a_night_later(tmp_path, seen):
+    B = {f: d.assign(o=d.c * .99) for f, d in book().items()}
+    for f in M.FUNDS:
+        B[f].loc["2027-02-01", ["o", "c"]] = 1.                                                                   # a crash the night after must not touch either score
+    def get_for(now):
+        day = f"{now.tz_convert('America/New_York'):%Y-%m-%d}"
+        return lambda f: (B[f][(B[f].index < day) | ((B[f].index == day) & (now >= at(day + " 09:30")))], at(day + " 16:00"), None)      # no quote after the close
+    for now in (at("2027-01-22 16:20"), at("2027-01-25 09:40"), at(seen), at("2027-02-01 16:35")):
+        J = M.main(tmp_path, now=now, get=get_for(now))
     t = J["closed"][0]
-    assert t["reach_result"] == M.net(p["reach_entries"], {f: B[f].o["2027-02-01"] for f in M.FUNDS})
+    last = {f: B[f].c["2027-01-29"] for f in M.FUNDS}
+    assert len(J["closed"]) == 1 and t["exit_day"] == "2027-01-29" and t["exits"] == last == t["reach_exits"]
+    assert t["result"] == M.net({f: B[f].c["2027-01-22"] for f in M.FUNDS}, last)
+    assert t["reach_result"] == M.net({f: B[f].o["2027-01-25"] for f in M.FUNDS}, last)
