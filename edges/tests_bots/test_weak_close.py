@@ -272,3 +272,8 @@ def test_nothing_is_bought_at_the_close_that_crosses_the_stop():
         for day in ([days[0], days[-1]] if missed else days):
             W.step(s, "US500", d[d.index <= day], ny(f"{day} 16:00"), None, ny(f"{day} 16:16"))
         assert s["closed"][0]["result"] < -20 and s["stopped"] and s["open"] is None
+
+
+def test_a_fall_of_exactly_a_fifth_counts():
+    r = lambda *x: [dict(result=v) for v in x]
+    assert W.fell(r(-20.)) and W.fell(r(25., -20.)) and W.fell(r(-20., 50.)) and not W.fell(r(-19.99)) and not W.fell([])
