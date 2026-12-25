@@ -1295,3 +1295,19 @@ Net in the market's own daily sigma (weekly t), pooled; 18 other indices as the 
 Quiet days say nothing about direction. Don't pick out Bitcoin up (t 2.4): best of 20 looks, at a time Bitcoin itself rose.
 **D3 repeated by Astra** (issue #3, 25 Dec 01:42 and 02:04 UTC) from FRED's NASDAQ-100 closes with its own code, no stop: 2005-15 +49 bp, 102 trades, t 3.1; 2016-26 +52 bp, 91 trades, t 3.2.
 At the next session's close instead +7 bp, t 0.5 since 2016. So the numbers are right and the late-entry weakness (E199) is confirmed; same index and years, so it is no new evidence for the edge. US30 and the stop were not repeated.
+
+## E219 The NAS100 dip signal at real CFD prices (25 Dec 2026; timing study, plan locked first): holds, an evening entry is as good as the close
+New free data: HistData NSXUSD, one-minute NAS100 CFD, Nov 2010 to 13 Nov 2026 (bid). Clock checked: New York time all year, not the fixed EST its site states. 15:59 moves with the index close to 2-5 bp a day.
+Same 152 trades, stop checked every minute, nights included, net (weekly t): index +36 bp (2.1), CFD bought 15:59 +37 (2.4), bought 18:05 +42 (2.6). By halves, CFD: 2010-18 +23 (1.1), 2019-26 +56 (2.5). Without a stop +56 (4.3).
+| Entry (138 trades that have every time) | 2010-18, bp (t) | 2019-26, bp (t) |
+|---|---|---|
+| 15:59 | +9 (0.4) | +54 (2.2) |
+| 16:10 | +17 (0.8) | +51 (2.1) |
+| 18:05 (Sunday after a Friday) | +18 (0.8) | +46 (1.9) |
+| 20:00 | +23 (1.1) | +43 (1.8) |
+| 03:00 | +20 (1.0) | +46 (2.1) |
+| 09:31 | +9 (0.4) | +25 (1.2) |
+This table frees the next trade only at the rule's exit, not at a stop, so it leaves out some re-entries after stops and reads lower than the line above.
+Early call, 2010-18 / 2019-26: 15:45 confirmed by the close 96% / 90%, signals caught 93% / 87%, net +13 / +53 bp; 15:30 is clearly worse (88% confirmed, 84% caught since 2019). It met the condition to replace the after-close message,
+but gains nothing over an evening entry and is wrong 1 time in 10, so the live rule stays. **Changed:** the bot may send an entry until 20:00 New York (was 50 minutes after the close) and the message allows the whole evening, until 3am.
+Same trades as E193, so this supports the prices and the timing, not the edge itself. The bid is used on both sides; the spread is in the 3 bp.

@@ -17,18 +17,23 @@ def go(tmp, x, k, box, hhmm="16:16", end="16:00"):
 def test_buy_hold_sell_once_and_reaches_signal_channel(tmp_path):
     x = world([24900, 24800, 24700, 24650, 25100]); n = len(x); box = []
     J = go(tmp_path, x, n - 3, box); assert not box and J["NAS100"]["open"] is None      # only two lower closes
-    J = go(tmp_path, x, n - 2, box); go(tmp_path, x, n - 2, box, "16:31"); assert len(box) == 1 and "NAS100 BUY" in box[0] and "check this first" in box[0] and "gap past the stop" in box[0] and "skip this one" in box[0] and J["US30"]["open"]["sent"] is False
+    J = go(tmp_path, x, n - 2, box); go(tmp_path, x, n - 2, box, "16:31"); assert len(box) == 1 and "NAS100 BUY" in box[0] and "check this first" in box[0] and "gap past the stop" in box[0] and "skip this one" in box[0] and "After 3am New York" in box[0] and J["US30"]["open"]["sent"] is False
     go(tmp_path, x, n - 1, box); assert len(box) == 1
     J = go(tmp_path, x, n, box); assert len(box) == 2 and "closed: SELL NOW" in box[1] and J["NAS100"]["closed"][0]["net_pct"] > 0
     p = Path(__file__).resolve().parents[2] / "omega/live_api/omega_live/alerts.py"; src = p.read_text(); a = src.index("def kind"); ns = {}
     exec(src[a:src.index("\ndef ", a + 5)], ns); assert [ns["kind"](b) for b in box] == ["signal", "signal"]
 
 
+def want_friday(tmp, x, n):
+    box = []; d = tmp / "fri"; d.mkdir(); go(d, x, n, box); return box[0]                     # world() ends on a Friday
+
+
 def test_timing_half_day_and_trend_filter(tmp_path):
     x = world([24900, 24800, 24700]); n = len(x)
-    for k, (t, e, want) in enumerate([("16:01", "16:00", 0), ("16:55", "16:00", 0), ("13:16", "13:00", 1), ("13:16", "16:00", 0)]):
+    for k, (t, e, want) in enumerate([("16:01", "16:00", 0), ("16:55", "16:00", 1), ("19:45", "16:00", 1), ("20:05", "16:00", 0), ("17:20", "13:00", 0), ("13:16", "13:00", 1), ("13:16", "16:00", 0)]):
         box = []; d = tmp_path / str(k); d.mkdir(); go(d, x, n, box, t, e); assert len(box) == want, (t, e)
     y = world([]); y["c"] = y.c.values[::-1]; y["l"] = y.c - 60; y["h"] = y.c + 60; box = []; go(tmp_path, y, len(y), box); assert not box       # downtrend: no buy
+    f = world([24900, 24800, 24700]); f.index = pd.bdate_range(end="2026-06-24", periods=n).strftime("%Y-%m-%d"); b2 = []; d = tmp_path / "wed"; d.mkdir(); go(d, f, n, b2); assert "later this evening" in b2[0] and "Sunday" in want_friday(tmp_path, x, n)
     assert "OFF" in (tmp_path / "siglab/DIP.md").read_text()
 
 

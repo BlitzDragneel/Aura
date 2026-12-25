@@ -47,3 +47,4 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Gold and Bitcoin around Fed decisions: E217, all five FAIL. Fed days are closed on daily prices
 - [x] Closes out of quiet days (NR7): E218, all four FAIL on all five markets
 - [ ] The trading day before a US market holiday (and the day after) on NAS100 and US30: exchange holidays read from gaps in the daily prices, checked against the official calendar; other indices that share no US holiday as a control, not a second set
+- [x] The dip signal at real CFD prices: E219. Evening entries are fine until 3am New York; one-minute NAS100 CFD data 2010-26 is free from HistData (clock = New York time)
