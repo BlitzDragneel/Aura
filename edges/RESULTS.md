@@ -1223,3 +1223,33 @@ Follow-up locked first, both leading ideas with the trend on 76 coins: FAIL. Str
 | Bitcoin | +2.2% (2.3) | +2.7% (1.4) | +3.8% (2.3) | **-0.1% (-0.1)** | +0.9% (0.9) |
 | 11 other coins, monthly average | +2.3% (1.7) | | | +0.8% (0.5) | +1.6% (1.1) |
 One in eight sets of randomly moved windows did better, so most of the gain is Bitcoin's own rise. Nothing since 2023. No paper record; E198 stays on NAS100 and US30.
+
+## The owner's six markets taken apart: gold, BTC, EURUSD, GBPUSD, US500, US30 (25 Dec 2026; plan and three amendments locked, 251 versions on the finding years, three rules judged once): no pass, one near miss
+From now on ideas are judged on these six. Altcoins are extra data only.
+Right / needed to break even, in 100, after costs. Chart ideas on the finding years, race of 1.5 ATR each way; day ideas on all years.
+| | Gold | BTC | EURUSD | GBPUSD | US500 | US30 (fund) |
+|---|---|---|---|---|---|---|
+| Follow strength 15m | 49/57 | 52/59 | 51/56 | 49/58 | 49/56 | 50/54 |
+| Follow strength 1h | 52/53 | 53/54 | 51/53 | 50/54 | 48/53 | 51/50 |
+| Follow strength 4h | 54/52 | 54/52 | 51/52 | 50/52 | 49/52 | 53/49 |
+| Gap return 1h | 53/54 | 52/54 | 51/53 | 49/54 | 52/53 | 52/48 |
+| Sweeps, order blocks, change of character 1h | 51/53 | 49/54 | 50/53 | 49/54 | 51/53 | 53/52 |
+| 20-day ride | 34/37 | 36/28 | 37/38 | 35/46 | 33/43 | 32/49 |
+| Weak close | 64/60 | 61/65 | 59/63 | 57/64 | **71/62, t 3.2** | **74/61, t 3.3** |
+Losers sorted (1h): never got going 41%, halfway and back 33%, in between 26%, stopped and then reached the target 56%. Coin-flip entries: 41, 33, 26, 55. So stops and targets don't repair them. On 15m cost is the whole loss.
+What winners show more: price already far from its 20-candle average on the trade's side. Finding years, 1h: 2 to 3 ATR away 0.00 R, over 3 +0.11, over 4 +0.23.
+| Rule (judged once) | n | net R (t) | before costs |
+|---|---|---|---|
+| Follow strength when over 3 ATR from the 20-candle mean, 1h, stop 1.5 ATR, out after 20 candles | 2,430 | +0.03 (0.8) FAIL | +0.12 (3.4) |
+| the same on 4h | 634 | **+0.15 (1.7) FAIL, near miss**, 5 of 6 markets up | +0.22 (2.5) |
+| Three-day dip on all six | 248 | -0.02 (-0.4) FAIL | |
+The 1h pattern before costs on 23 other markets: +0.09 (t 5.4), 20 of 23 up, but -0.07 after costs. On 43 altcoins: nothing. 4h on both groups: nothing after costs.
+BTC 4h: +0.68 R in 2018-22 (n 100, t 3.0), +0.76 R in 2023-26 (n 89, t 2.4), 8 of 9 years up. Best of 18 looks and alone it needed t 3.5, so no pass.
+Weak close on the US500 index 2005-12, another price source: +0.39%, t 3.2.
+Method note: random entries drawn within 30 days of a signal in the same direction already know the move. Use coin-flip entries from any date.
+
+## Three strategies of our own (24 and 25 Dec 2026; plans locked, about 330 versions in the first design): no pass, the crash half holds
+- **Slow Rider** (day and 4h 20-candle direction, 15m gap return, 5m entry, days-long ride): 11,768 set-aside trades, +0.10 R, t 1.3; oil, gas, grains, metals -0.16 R (t -2.5); shares, bonds, currencies -0.31 R (t -7.2). The 15m set-up and 5m timing add nothing.
+- **Weak close, three-day dip, turn of month, month-end bonds at each market's own close** on UK, French, Dutch, Japanese, Australian, small US shares and German, UK, US bonds, 2005-20: -0.4% a year, t -0.5. German and UK 10-year month-end +0.09% and +0.12%, t 1.7 and 1.9.
+- **20-day ride plus market crash buy, 43 coins neither had touched:** book t 1.4, FAIL. Crash buy alone: **+2.3% a crash day after 0.5% costs, 74 days, 52 up, t 4.1**, 2023-26 +1.6% (t 4.4). Same dates as before, only the coins are new. Ride alone t 1.9 by month, -3.2% a unit in 2025-26.
+

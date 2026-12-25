@@ -31,6 +31,10 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
       bull flag retest, and the "beginner" side of each, on gold (4 time frames) and 8 other markets. All setups FAIL. Riding a 3-ATR candle on 4 hours is closed for past prices; forward days only.
 - [x] Done 24 Dec, don't repeat (RESULTS.md, "Taught chart ideas"): swing points, equal highs and lows, sweeps, change of character, order blocks, fair value gaps (first return, midpoint, rejection, inverse,
       breakaway), day-hour-5-minute, yesterday's box, hanging man, the 10:00 and 10:15 opens, each with and without its conditions. Nothing usable alone. Confirmation entries don't improve our own rules.
+- [x] Done 25 Dec, don't repeat (RESULTS.md, last two sections): every kind of chart idea on the owner's six markets (gold, BTC, EURUSD, GBPUSD, US500, US30), losers and winners taken apart, and three strategies of our own.
+      Judge new ideas on those six; altcoins are extra data. No more entry patterns on 5m and 15m. Weak close at the market's own close is done for UK, France, the Netherlands, Japan and Australia (all fail), and
+      month-end buying of German and UK 10-year bonds is right in direction, t 1.7 and 1.9 (2005-20).
+- [ ] **Joining a running move on 4h** (follow strength when over 3 ATR from the 20-candle mean, stop 1.5 ATR, out after 20 candles): near miss, BTC strongest. Past prices are used up, so days after 25 Dec 2026 only.
 - [ ] **Crash bounce with the dead coins in it**: the 24 Dec pass is thin and used only coins that still trade. Same frozen rule on a list as it stood at the time (LUNA, FTT and the rest). One run, no tuning.
 - Every rule that buys at a close: score it at the next open as well, before calling it a pass.
 
