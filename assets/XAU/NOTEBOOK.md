@@ -36,8 +36,8 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 3642.2; volatility regime quiet (hourly ATR 0.167% of price, 24.7th percentile).
-- Spot XAUUSD 3636.40 (stale: market closed).
+- Price 3642.0; volatility regime quiet (hourly ATR 0.167% of price, 24.7th percentile).
+- Spot XAUUSD 3636.39 (stale: market closed).
 
 ## My calls so far
 
