@@ -1,4 +1,4 @@
-Updated 2026-12-25 18:45 UTC - paper only, no keys, no real orders
+Updated 2026-12-25 19:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-25 18:45 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-25T17:00:00+00:00",
+ "last_bar": "2026-12-25T18:00:00+00:00",
  "resting_orders": [],
  "open_positions": [
   {
@@ -378,17 +378,6 @@ Updated 2026-12-25 18:45 UTC - paper only, no keys, no real orders
  "recent_log": [
   {
    "t": "2026-12-25T16:02:43Z",
-   "event": "filled",
-   "mode": "paper",
-   "strategy": "panic_h1",
-   "sym": "ZILUSDT",
-   "qty": 4794.599363,
-   "price": 0.00104284,
-   "exit_due": "2026-12-26T16:00:00+00:00",
-   "stop": 0.00052142
-  },
-  {
-   "t": "2026-12-25T16:02:43Z",
    "event": "closed",
    "mode": "paper",
    "strategy": "upscout_watch",
@@ -469,6 +458,16 @@ Updated 2026-12-25 18:45 UTC - paper only, no keys, no real orders
    "sym": "ARBUSDT",
    "strategy": "panic15m_watch",
    "price": 0.10533292
+  },
+  {
+   "t": "2026-12-25T19:01:39Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "UPUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
   }
  ]
 }
