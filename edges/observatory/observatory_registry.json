@@ -913,6 +913,20 @@
       "url": "https://docs.kraken.com/exchange/guides/general/historical-data",
       "access": "verified_public_snapshot",
       "availability_and_rights": "One public request XBTUSD,XBTUSDT,USDTUSD,USDCUSD returned all four pairs; actual event timestamps unknown, request-receipt 3.71s. BTC quote currency correction +7.106bp naive vs -0.649bp normalized, both two-leg interval directions negative before costs. Context only, no synchronous/executable arbitrage claim; raw local. Coinbase product book HTTP403, do not bypass."
+    },
+    {
+      "id": "D42",
+      "domain": "Binance UM percentage-band bookDepth archive",
+      "url": "https://github.com/binance/binance-public-data/issues/496",
+      "access": "verified_public_archive_content_defect",
+      "availability_and_rights": "Six exact BTCUSDT/ETHUSDT archives Sep2, Sep6, Dec23 2026. Each complete 2880 timestamps; Sep6 inner ask bands frozen for hours, ETH +1% entire day. Pre/recent samples distinct, no full-period repair proof. Percentage bands are not price-level L2, no source receipt clock. Quarantine suspect data, evaluate repetition/coverage; raw local."
+    },
+    {
+      "id": "D43",
+      "domain": "Kraken spot WebSocket v2 L2 book",
+      "url": "https://docs.kraken.com/exchange/api-reference/spot-websocket-v2/book",
+      "access": "verified_public_native_l2_bounded_capture",
+      "availability_and_rights": "BTC/USD, ETH/USD actual 15-second test: 805 checksum-verified updates; two snapshots, zero errors. Event and local receipt stamps, top10 level CRC, bounded separate sessions; not continuous historical dataset or actual fills. Aggregate QC only; no private credentials or orders."
     }
   ],
   "research_queue": [
@@ -1029,5 +1043,5 @@
       "state": "ongoing_existing_archive"
     }
   ],
-  "latest_revision_utc": "2026-12-25T22:21:12.609576+00:00"
+  "latest_revision_utc": "2026-12-25T23:21:30.328242+00:00"
 }
