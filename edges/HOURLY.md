@@ -49,5 +49,6 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Closes out of quiet days (NR7): E218, all four FAIL on all five markets
 - [x] Days next to US market holidays: E220, all three FAIL
 - [x] The dip signal at real CFD prices: E219. Evening entries are fine until 3am New York; one-minute NAS100 CFD data 2010-26 is free from HistData (clock = New York time)
-- [ ] Day trade, NAS100, one-minute CFD 2010-26 (HistData NSXUSD, New York clock): the published "noise band" rule (Zarattini, Aziz, Barbon 2024), word for word: follow a move beyond the usual size for that time of day, out by the close. Second set: SPXUSD
+  **Clock, corrected 25 Dec:** New York time only to 2018. From 2019 the stamps are London time minus 5 hours, so in the weeks when the US is on summer time and Europe is not (mid March, end of October) they run one hour behind New York and 9:30 is stamped 8:30. Move those weeks before any minute test. 2023 also has long gaps (Astra, #3, 8055260406)
+- [ ] Day trade, NAS100, one-minute CFD 2010-26 (HistData NSXUSD, clock as corrected under E219): the published "noise band" rule (Zarattini, Aziz, Barbon 2024), word for word: follow a move beyond the usual size for that time of day, out by the close. Second set: SPXUSD
 - [ ] Day trade, NAS100, same data: the published 5-minute opening range break (Zarattini, Aziz 2023, QQQ), word for word, real costs, their shown years kept apart. E122's opening range was silver, on other data
