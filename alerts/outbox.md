@@ -4829,3 +4829,8 @@ Bitcoin 50,395.40 | 1h trend up | vol normal | typical day range 4.44% | big 4h 
 Gold 3,643.80 | 1h trend flat | vol quiet | typical day range 2.07% | big 4h move chance 18% | day WAIT · swing WAIT · hold WAIT
 Silver 42.65 | 1h trend flat | vol quiet | typical day range 3.89% | big 4h move chance 38% | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-25 12:01:06 UTC
+⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~42.68
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
