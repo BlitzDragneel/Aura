@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 22:01 UTC
+Updated 2026-12-25 22:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Updated 2026-12-25 22:01 UTC
 | LINKUSD S7 | 23 | 0.016 | 0.1 | 0.739 | PROMISING |
 | LTCUSD S1 | 41 | 0.05 | 0.38 | 0.683 | PROMISING |
 | LTCUSD S2 | 40 | -0.269 | -2.24 | 0.55 | PAPER |
-| LTCUSD S3 | 36 | -0.003 | -0.02 | 0.667 | PAPER |
+| LTCUSD S3 | 37 | 0.024 | 0.17 | 0.676 | PROMISING |
 | LTCUSD S4 | 41 | 0.045 | 0.35 | 0.683 | PROMISING |
 | LTCUSD S5 | 27 | -0.305 | -2.21 | 0.556 | PAPER |
 | LTCUSD S6 | 30 | -0.082 | -0.54 | 0.633 | PAPER |
@@ -112,7 +112,8 @@ Updated 2026-12-25 22:01 UTC
 
 ## Latest signals
 
-- 25 Dec 20:15 LTCUSD buy S3 @ 41.67 SL 41.317 → open
+- 25 Dec 22:15 LTCUSD buy S7 @ 42.23 SL 41.858 → open
+- 25 Dec 20:15 LTCUSD buy S3 @ 41.67 SL 41.317 → closed TP3 +1.00R. TP3 after 108 min (best 1.8R, worst -1.0R). Lesson so far: stretch fade against the trend: 299 closed, avg -0.05R, 67% won.
 - 25 Dec 15:15 XRPUSD buy S3 @ 0.8092 SL 0.801729 → open
 - 25 Dec 15:15 BNBUSD buy S3 @ 464.06 SL 460.64 → open
 - 25 Dec 13:30 SUIUSD sell S7 @ 0.5888 SL 0.593871 → closed TP3 +0.98R. TP3 after 134 min (best 1.8R, worst -0.9R). Lesson so far: big move against the trend: 101 closed, avg -0.17R, 59% won.
@@ -171,4 +172,3 @@ Updated 2026-12-25 22:01 UTC
 - 25 Dec 06:15 XAUUSD sell S2 @ 3641.2 SL 3648.48 → open
 - 25 Dec 05:45 DOGEUSD buy S2 @ 0.05045 SL 0.049917 → closed TP2+BE +0.54R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 313 closed, avg +0.09R, 74% won.
 - 25 Dec 05:30 SUIUSD buy S2 @ 0.5893 SL 0.582807 → closed TP3 +1.20R. TP3 after 303 min (best 2.1R, worst -0.7R). Lesson so far: breakout with the trend: 309 closed, avg +0.09R, 74% won.
-- 25 Dec 05:30 BTCUSD buy S2 @ 49688.0 SL 49180.59 → closed TP2+BE +0.53R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 307 closed, avg +0.09R, 74% won.
