@@ -1258,3 +1258,14 @@ Method note: random entries drawn within 30 days of a signal in the same directi
 Half in each, net, return a year at 1x (Newey-West t): since 2005 +1.3% (0.8); to 2004 +0.3% (0.1); 2005-15 -1.3% (-0.5); 2016-26 +3.9% (1.6). Holding both: +5.5% (1.6).
 Alpha against holding t 0.0. NAS100 alone +2.8% (1.2), US30 -0.2% (-0.1). 18 other indices -0.1% (-0.1). It halves the worst drop (-27% against -57%) by being out half the time, no more.
 With E203 (metals) the breakout works on Bitcoin only, if at all. Daily trend rules are now closed on gold, silver, NAS100 and US30.
+
+## E217 Gold and Bitcoin around scheduled Fed decisions, bought (25 Dec 2026; five versions locked first): all FAIL
+Net per trade in bp, weekly t. Gold periods to 2010 / 2011-18 / 2019-26 (207 decisions); Bitcoin 2014-18 / 2019-22 / 2023-26 (97).
+| Trade | All (t) | Three periods | Second set (t) |
+|---|---|---|---|
+| Gold, the day up to the decision | +0.1 (0.0) | -10 / +7 / +6 | silver +8 (0.6) |
+| Gold, through the statement to the next close | -4.5 (-0.3) | +24 / -41 / -3 | silver -11 (-0.5) |
+| Bitcoin, the day before | -13 (-0.4) | -41 / +30 / -26 | 11 coins -5 (-0.1) |
+| Bitcoin, decision day | +24 (0.6) | -112 / +180 / +16 | 11 coins +83 (1.7) |
+| Bitcoin, the day after | -16 (-0.4) | +43 / -19 / -75 | 11 coins +26 (0.3) |
+Bitcoin's good decision days sit in 2019-22 (t 2.4) and shrink to +16 bp (t 0.3) after. Shorts were not tested. With E102 and E205, scheduled Fed days are closed on daily prices.
