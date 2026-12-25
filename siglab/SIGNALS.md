@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 15:31 UTC
+Updated 2026-12-25 15:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -80,7 +80,7 @@ Updated 2026-12-25 15:31 UTC
 | SUIUSD S4 | 40 | -0.031 | -0.25 | 0.675 | PAPER |
 | SUIUSD S5 | 24 | 0.09 | 0.55 | 0.708 | PROMISING |
 | SUIUSD S6 | 30 | -0.185 | -1.15 | 0.533 | PAPER |
-| SUIUSD S7 | 18 | -0.004 | -0.02 | 0.667 | PAPER |
+| SUIUSD S7 | 19 | 0.048 | 0.25 | 0.684 | PROMISING |
 | US30 S1 | 13 | -0.259 | -0.99 | 0.462 | PAPER |
 | US30 S2 | 15 | -0.185 | -0.7 | 0.467 | PAPER |
 | US30 S3 | 15 | -0.109 | -0.86 | 0.733 | PAPER |
@@ -114,7 +114,7 @@ Updated 2026-12-25 15:31 UTC
 
 - 25 Dec 15:15 XRPUSD buy S3 @ 0.8092 SL 0.801729 → open
 - 25 Dec 15:15 BNBUSD buy S3 @ 464.06 SL 460.64 → open
-- 25 Dec 13:30 SUIUSD sell S7 @ 0.5888 SL 0.593871 → open
+- 25 Dec 13:30 SUIUSD sell S7 @ 0.5888 SL 0.593871 → closed TP3 +0.98R. TP3 after 134 min (best 1.8R, worst -0.9R). Lesson so far: big move against the trend: 101 closed, avg -0.17R, 59% won.
 - 25 Dec 13:30 SUIUSD buy S3 @ 0.5888 SL 0.583729 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 206 closed, avg +0.04R, 66% won.
 - 25 Dec 13:30 DOGEUSD sell S7 @ 0.05021 SL 0.050611 → closed SL -1.07R. Stopped out after 39 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 99 closed, avg -0.16R, 61% won.
 - 25 Dec 13:30 DOGEUSD buy S3 @ 0.05021 SL 0.049809 → closed SL -1.07R. Stopped out after 104 min. Price never reached TP1 (best was 1.1R in favour, TP1 needed 1.1R). Lesson so far: stretch fade with the trend: 210 closed, avg +0.03R, 66% won.
