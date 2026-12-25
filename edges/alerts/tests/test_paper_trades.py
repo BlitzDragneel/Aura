@@ -83,7 +83,7 @@ def test_evening_summary_once_after_8pm_and_night_is_silent(tmp_path):
     (e,) = n(dt.datetime(2026, 12, 25, 0, 1, tzinfo=U))
     assert "Thu Dec 24: 1 opened, 1 closed" in e["text"] and "+3.00% average, 1 of 1 won" in e["text"] and not e["quiet"]
     assert len(n(dt.datetime(2026, 12, 25, 0, 16, tzinfo=U))) == 1 and len(n(dt.datetime(2026, 12, 25, 3, 1, tzinfo=U))) == 1
-    book(tmp_path, [pos("z")], [shut("a", 3.0, "2026-12-24T20:00:00+00:00")])
+    book(tmp_path, [pos("z", entry_time="2026-12-25T05:00:00+00:00")], [shut("a", 3.0, "2026-12-24T20:00:00+00:00")])
     assert P.run(tmp_path, dt.datetime(2026, 12, 25, 5, 1, tzinfo=U))["messages"][-1]["quiet"]
 
 
@@ -91,13 +91,13 @@ def test_a_long_list_is_split_and_nothing_is_dropped(tmp_path):
     book(tmp_path, [], []); P.run(tmp_path, T0)
     book(tmp_path, [pos(f"p{i}", f"C{i:03d}USDT") for i in range(90)], [])
     x = [t for t in new(P.run(tmp_path, T0 + dt.timedelta(minutes=15))) if "TEST" not in t]
-    assert len(x) > 1 and all(len(t) < 4000 and t.startswith(P.MARK) for t in x) and all(f"C{i:03d} long" in "".join(x) for i in range(90))
+    assert len(x) > 1 and all(len(t) < 4000 and t.startswith(P.MARK) and t.endswith("No real money.") for t in x) and all(f"C{i:03d} long" in "".join(x) for i in range(90))
 
 
 def test_metal_trades_are_told_too(tmp_path):
     book(tmp_path, [], []); P.run(tmp_path, T0)
     (tmp_path / "watch").mkdir()
-    o = dict(bar=1, dir=-1, entry=3640.0, entry_t=1798131600000, stop=3650.0, target=3620.0)
+    o = dict(bar=1, dir=-1, entry=3640.0, entry_t=int(T0.timestamp() * 1000), stop=3650.0, target=3620.0)
     (tmp_path / "watch" / "oi_move_okx_XAU.json").write_text(json.dumps(dict(open=o, closed=[])))
     t = P.run(tmp_path, T0 + dt.timedelta(minutes=15))["messages"][-1]["text"]
     assert "Gold short at 3,640" in t and "Stop 3,650, target 3,620" in t
@@ -147,3 +147,60 @@ def test_the_first_evening_lists_the_crash_account_before_its_own_job_has_saved(
     assert any(x.startswith("Crash buy, HIGH RISK") for x in P.waiting_for(tmp_path, T0))
     extra(tmp_path, "fifty_crash")
     assert not any("7% or more" in x for x in P.waiting_for(tmp_path, T0))
+
+
+def test_recovered_old_events_are_not_advertised_as_new(tmp_path):
+    book(tmp_path, [], [])
+    P.run(tmp_path, T0)
+    old = "2026-12-24T08:00:00+00:00"
+    book(tmp_path, [pos("stale", "BTCUSDT", entry_time=old),
+                    pos("fresh", "ETHUSDT")],
+         [shut("oldclosed", 1., t=old, sym="DOGEUSDT", entry_time=old),
+          shut("onlyclose", 2., sym="XRPUSDT", entry_time=old)])
+    m = P.run(tmp_path, T0 + dt.timedelta(minutes=15))
+    t = m["messages"][-1]["text"]
+    assert "1 opened, 1 closed" in t and "ETH long" in t and "XRP long" in t
+    assert "BTC long" not in t and "DOGE long" not in t
+    assert "stale" in m["open"] and "oldclosed" in m["closed"]
+    assert len(P.run(tmp_path, T0 + dt.timedelta(minutes=30))["messages"]) == len(m["messages"])
+
+
+def test_evening_reports_missing_book_instead_of_false_coverage(tmp_path):
+    book(tmp_path, [], [])
+    P.run(tmp_path, T0)
+    (tmp_path / "home" / "state.json").write_text("{broken")
+    m = P.run(tmp_path, dt.datetime(2026, 12, 25, 0, 1, tzinfo=U))
+    assert "Incomplete coverage" in m["messages"][-1]["text"]
+    assert "bot_book" in m["messages"][-1]["text"]
+
+
+def test_ambiguous_and_partial_delivery_are_not_retried(tmp_path):
+    book(tmp_path, [], [])
+    m = P.run(tmp_path, T0)
+    book(tmp_path, [pos("a")], [])
+    m = P.run(tmp_path, T0 + dt.timedelta(minutes=15))
+    first, second = [x["id"] for x in m["messages"]]
+    reply = tmp_path / "answer.json"
+    reply.write_text(json.dumps(dict(unknown=[first], refused=[second])))
+    m = P.answer(tmp_path, reply)
+    assert [x["state"] for x in m["messages"]] == ["unknown", "new"]
+    reply.write_text(json.dumps(dict(detail="upstream proxy timeout")))
+    m = P.answer(tmp_path, reply)
+    assert [x["state"] for x in m["messages"]] == ["unknown", "unknown"]
+
+def test_recovered_fill_with_an_old_recorded_price_is_not_new(tmp_path):
+    book(tmp_path, [], [])
+    P.run(tmp_path, T0)
+    book(tmp_path, [pos("late", entry_acted_at=T0.isoformat(), entry_late_min=245)], [])
+    m = P.run(tmp_path, T0 + dt.timedelta(minutes=15))
+    assert len(m["messages"]) == 1 and "late" in m["open"]
+
+
+def test_disappearing_book_keeps_open_id_for_dedup(tmp_path):
+    book(tmp_path, [pos("a")], [])
+    extra(tmp_path, "other", [row("b")])
+    P.run(tmp_path, T0)
+    (tmp_path / "home" / "state.json").unlink()
+    P.run(tmp_path, T0 + dt.timedelta(minutes=15))
+    book(tmp_path, [pos("a")], [])
+    assert len(P.run(tmp_path, T0 + dt.timedelta(minutes=30))["messages"]) == 1

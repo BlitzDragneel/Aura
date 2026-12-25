@@ -4,9 +4,9 @@
   python -m edges.alerts.paper_trades <state_dir> --answer FILE        mark what the Live API says it delivered
 
 It only reads the paper books and writes <state_dir>/alerts/paper.json. The paper bot's job commits that file, calls the
-Live API's /alerts/paper with the commit, and commits the answer. Each message has an id and a state, so none goes out
-twice: "new" (to send) -> "sent"; "unknown" when no answer came back (it may have gone out, so it is not sent again; the
-evening summary covers it); "too old" after 3 hours. All trades of one run go in one message. Evening summary: first run
+Live API's /alerts/paper with the commit, and commits the answer. Each message has an id and a state: "new" (to send) -> "sent"; "unknown" when delivery is uncertain (it may have gone
+out, so it is not sent again; the evening summary covers it); "too old" after 3 hours. Recovered historical trades are
+recorded but not broadcast as new entries. The delivery API deduplicates while awake; no exactly-once guarantee across restarts. All trades of one run go in one message. Evening summary: first run
 after 8 PM in Trinidad.
 """
 from __future__ import annotations
@@ -39,6 +39,18 @@ def when(x):
         return dt.datetime.fromtimestamp(x / 1000, UTC)
     t = dt.datetime.fromisoformat(str(x).replace("Z", "+00:00"))
     return t if t.tzinfo else t.replace(tzinfo=UTC)
+
+
+def recent_event(row, field, now):
+    """A recovered historical fill is not a fresh paper event, even if first discovered now."""
+    try:
+        event = when(row.get(field))
+    except (OverflowError, OSError, ValueError, TypeError):
+        return False
+    late = row.get("entry_late_min" if field == "opened" else "exit_late_min")
+    if isinstance(late, (int, float)) and late > MAX_AGE_H * 60:
+        return False
+    return event is not None and dt.timedelta(0) <= now - event <= dt.timedelta(hours=MAX_AGE_H)
 
 
 def price(p):
@@ -76,7 +88,9 @@ def bot_book(root):
                     stop_far=bool(p.get("stop_price")) and abs(p["stop_price"] / p["entry"] - 1) > .3,
                     target=p.get("target_price"), due=p.get("exit_due"), opened=p.get("entry_acted_at") or p.get("entry_time"),
                     closed=p.get("exit_acted_at") or p.get("exit_time"), result=res, why=p.get("exit_reason"), plan=p.get("plan"),
-                    exit=p["exit"] / x1000 if p.get("exit") else None)
+                    exit=p["exit"] / x1000 if p.get("exit") else None,
+                    entry_late_min=p.get("entry_late_min"), exit_late_min=p.get("exit_late_min"),
+                    entry_reach=p["entry_reach_price"] / x1000 if p.get("entry_reach_price") else None)
     return [row(p) for p in d["positions"].values()], [row(p) for p in d["closed"]]
 
 
@@ -191,15 +205,20 @@ def name(rule):
 
 def opened_line(t, now, short=False):
     p = t.get("plan")
+    head = f"• {t['market']} {t['side']} at {price(t['entry'])} (paper, {clock(when(t['opened']), now)} Trinidad)"
+    late = t.get("entry_late_min")
+    if isinstance(late, (int, float)) and late > 15:
+        head += f"; recorded price was {late:.0f} min old"
+        if t.get("entry_reach") is not None:
+            head += f", observed then {price(t['entry_reach'])}"
     if p:                                                                    # written before the entry, sent as it was written
-        head = f"• {t['market']} {t['side']} at {price(t['entry'])}"
         if short:
             return f"{head}\n  {name(t['rule'])}: {p['why']}. Out if wrong: {p['out']}."
         return f"{head}\n  {name(t['rule'])}. Planned entry: {p['enters']}.\n{plans.lines(p)}"
     stop = "no stop" if t.get("stop") is None else f"stop {price(t['stop'])}" + (" (emergency only)" if t.get("stop_far") else "")
     goal = f"target {price(t['target'])}" if t.get("target") else "no target"
     due = when(t.get("due"))
-    return f"• {t['market']} {t['side']} at {price(t['entry'])}\n  {name(t['rule'])}. {stop[0].upper() + stop[1:]}, {goal}" + (f", ends {clock(due, now)}." if due else ".")
+    return f"{head}\n  {name(t['rule'])}. {stop[0].upper() + stop[1:]}, {goal}" + (f", ends {clock(due, now)}." if due else ".")
 
 
 def closed_line(t, shut, sofar=True):
@@ -214,12 +233,13 @@ def closed_line(t, shut, sofar=True):
 def pieces(head, blocks, tail):
     """One message, or several only when Telegram's length limit forces it."""
     out, cur = [], head
+    footer = "\n\n" + tail
     for b in blocks:
-        if len(cur) + len(b) > SPLIT:
-            out.append(cur)
+        if len(cur) + len(b) + len(footer) + 1 > SPLIT:
+            out.append(cur + footer)
             cur = head + " (more)"
         cur += "\n" + b
-    return out + [cur + "\n\n" + tail]
+    return out + [cur + footer]
 
 
 def trades_text(new, done, shut, now):
@@ -232,7 +252,7 @@ def trades_text(new, done, shut, now):
     return pieces(head, blocks, "No real money.")
 
 
-def evening_text(out, shut, now, waiting=()):
+def evening_text(out, shut, now, waiting=(), unread=()):
     end = now.astimezone(LOCAL).replace(hour=EVENING, minute=0, second=0, microsecond=0)
     beg = end - dt.timedelta(days=1)
     inn = lambda x: x is not None and beg <= x.astimezone(LOCAL) < end
@@ -240,6 +260,8 @@ def evening_text(out, shut, now, waiting=()):
     c = [t for t in shut if inn(when(t["closed"])) and t.get("result") is not None]
     head = f"{MARK} day, {end:%a %b} {end.day}: {len(o)} opened, {len(c)} closed"
     B = []
+    if unread:
+        B.append("Incomplete coverage: paper book(s) could not be read: " + ", ".join(sorted(unread)) + ". Counts may be incomplete.")
     if c:
         best, worst = max(c, key=lambda t: t["result"]), min(c, key=lambda t: t["result"])
         B.append(f"Today's closed trades: {sum(t['result'] for t in c) / len(c):+.2f}% average, {sum(t['result'] > 0 for t in c)} of {len(c)} won."
@@ -278,8 +300,13 @@ def run(root, now=None):
                      f"opens or closes trades, and a summary at 8 PM. Right now {len(out)} paper trades are open.\n\nNo real money."])
         m["evening"] = str(local.date() if local.hour >= EVENING else local.date() - dt.timedelta(days=1))
     else:
-        done = [t for t in shut if t["id"] not in know_c]
-        new = [t for t in out if t["id"] not in know_o] + [t for t in done if t["id"] not in know_o]   # opened and closed between two runs
+        found_closed = [t for t in shut if t["id"] not in know_c]
+        # A book restored after downtime may contain old fills. The paper record/recap
+        # still includes them, but the notification must never imply a fresh entry.
+        done = [t for t in found_closed if recent_event(t, "closed", now)]
+        new = [t for t in out + found_closed
+               if t["id"] not in know_o and t["id"] not in know_c
+               and recent_event(t, "opened", now)]
         if new or done:
             add("trades", trades_text(new, done, shut, now))
         if local.hour >= EVENING and m.get("evening") != str(local.date()):
@@ -288,10 +315,12 @@ def run(root, now=None):
             except Exception as e:                                          # the list is an extra: the summary goes out without it
                 print(f"paper messages: no waiting list: {type(e).__name__}: {e}")
                 wait = []
-            add("evening", evening_text(out, shut, now, wait))
+            add("evening", evening_text(out, shut, now, wait, UNREAD))
             m["evening"] = str(local.date())
     have, gone = {t["id"] for t in out}, {t["id"] for t in shut}             # a book that could not be read forgets nothing, and nothing goes out twice
-    m["open"] = sorted(have | (know_o - gone if UNREAD or not out else set()))
+    # Preserve observed open ids until their close is explicitly recorded, even
+    # if a source temporarily disappears rather than raising a read error.
+    m["open"] = sorted((have | know_o) - gone)
     m["closed"] = m["closed"] + [t["id"] for t in shut if t["id"] not in know_c]
     for x in m["messages"]:
         if x["state"] == "new" and x["id"].startswith("test-"):
@@ -313,13 +342,22 @@ def answer(root, reply_file):
     except (OSError, ValueError):
         raw, a = "", None
     waiting = [x for x in m["messages"] if x["state"] == "new"]
+    # Only a definite refusal or a known error raised before any sends is safe to retry.
+    # A missing/partial/malformed answer (including proxy errors) may follow a delivered message.
+    pre_send_errors = {"no channel configured on this service", "no paper messages at that commit", "that file is not readable"}
+    def reported(key):
+        items = a.get(key) if isinstance(a, dict) else None
+        return set(v for v in items if isinstance(v, str)) if isinstance(items, list) else set()
+    sent, refused, unknown = (reported(key) for key in ("sent", "refused", "unknown"))
+    pre_send = isinstance(a, dict) and isinstance(a.get("detail"), str) and a["detail"] in pre_send_errors
     for x in waiting:
         x["tries"] = x.get("tries", 0) + 1
-        if isinstance(a, dict) and x["id"] in (a.get("sent") or []):
+        mid = x["id"]
+        if mid in sent:
             x["state"] = "sent"
-        elif a is None:
+        elif mid in unknown or (mid not in refused and not pre_send):
             x["state"] = "unknown"
-        # an answer that says "refused", or an error page of the service itself, means it did not go out: tried again
+        # Definitive refusal: leave as new until the next attempt or expiry.
     m["last_answer"] = dict(at=dt.datetime.now(UTC).isoformat(), said=(a.get("chat") or a.get("detail")) if isinstance(a, dict) else "no answer")
     save(f, m)
     return m
