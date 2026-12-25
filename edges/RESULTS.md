@@ -1332,3 +1332,13 @@ Net bp per holiday, mean of the two (weekly t); about 9 a year.
 | The first day after | -5 (-0.6) | +4 / +4 / -14 | -7 (-1.2) |
 | Held through both | +7 (0.7) | 0 / +18 / -3 | -5 (-0.6) |
 Holidays were read from gaps in the prices (8 to 10 a year, 1993 cut short); foreign gaps can include missing Yahoo days.
+
+## Price gaps that need no direction (25 Dec 2026; one plan locked first, 4 versions): both fail
+**The same coin's funding on Binance and Bybit** (3-day average gap of 1 bp per 8 hours or more, short the dearer side and buy the cheaper, 0.30% a round trip, money on both sides, top-ups and forced closes). Last 300 days: SOL, XRP, DOGE and LINK took 1 to 3 trades each, earned 0.05 to 0.17% and paid 0.30 to 0.75%.
+At half the gap -4.3 to -5.4%, at double no trades. Four of ten below zero ends it (7 of 10 above zero were needed), so the other six coins and the old years were not scored. BTC's largest 3-day gap in 90 days was 0.41 bp. Limits: one funding print a day, the price difference between the two futures left out. In the FTX week the gaps were 1 to 4% per 8 hours with the two futures 4 to 6% apart.
+**Buy bitcoin, sell the dated future** (CME front month through BITO, spot at the same moment, monthly; 0.7% a year costs, 4/3 of the size tied up, 2% a year for an exchange failing, less the 3-month bill):
+| | before costs, a year | t | after everything | t |
+|---|---|---|---|---|
+| Dec 2021 to 2023 | 5.8% | 2.9 | -1.8% | -1.2 |
+| 2024 to Nov 2026 | 9.1% | 11.3 | -0.2% | -0.3 |
+The gap is real but about the size of the cash rate; without the failing-exchange charge it is 1.2% a year over cash (3% needed). Funding, last 30 days: BTC 4.5 to 5.3% a year, ETH 3.7 to 4.7%, under the 10% line.

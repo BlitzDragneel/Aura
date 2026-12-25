@@ -80,7 +80,7 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [ ] **Asian-session range → London breakout** on ETH/SOL 15m (both directions, ATR stop), costs at maker entry.
 - [ ] **Panic bounce + scout filter**: take H1 fills only when UpScout's probability is in its top 20%.
 - [ ] **Volatility breakout both ways** when the scouts' big-move probability is high (straddle-like with perps).
-- [ ] **Cross-exchange funding divergence** Binance vs OKX on the same coin.
+- [x] **Cross-exchange funding divergence** on the same coin: failed 25 Dec 2026 (Binance vs Bybit, RESULTS.md last section). Dated bitcoin futures against the coin failed too. Look again only when funding or the 3-month basis pays over 10% a year for a month.
 - [ ] **Gold and forex day ranges** with Twelve Data history (needs the owner's key as a secret; skip if absent).
 - [ ] **Forward verdicts**: paper bot after 50 closed tickets per rule (incl. the watch-list rules added 8 Nov); scouts after
       500 scored calls (bot-state branch). These outrank new ideas once due.
