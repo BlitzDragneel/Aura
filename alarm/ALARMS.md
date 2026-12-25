@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 25 Dec 12:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 25 Dec 12:15 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -8,7 +8,7 @@ Last 30 days: 37 alarms, 5 with a rule firing, 7 early paper trades.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 25 Dec 10:47 AM | GBPUSD: one market, cause unknown | alarm | 15 min later | looked, no rule fired |  |  |  |
+| 25 Dec 10:47 AM | GBPUSD: one market, cause unknown | alarm | 15 min later | looked, no rule fired | BTC -0.03% |  |  |
 | 25 Dec 10:40 AM | AAVE: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.77% |  |  |
 | 25 Dec 9:04 AM | BTC, ETH, SOL, BNB and 11 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | +0.32% |  |  |
 | 25 Dec 8:15 AM | AAVE: one market, cause unknown | alarm | 1 min later | looked, no rule fired | -1.81% |  |  |
