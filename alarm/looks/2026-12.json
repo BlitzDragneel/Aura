@@ -2610,7 +2610,7 @@
      "exit_due": "2026-12-26T11:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-25T11:00:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -3142,7 +3142,13 @@
     "DOT": 0.5778,
     "BTC": 50515.0
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "ETH": -0.32,
+     "DOT": -0.42,
+     "BTC": -0.24
+    }
+   }
   }
  },
  {
@@ -3207,7 +3213,13 @@
     "ETH": 1615.93,
     "BTC": 50515.0
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "DOT": -0.42,
+     "ETH": -0.32,
+     "BTC": -0.24
+    }
+   }
   }
  }
 ]
