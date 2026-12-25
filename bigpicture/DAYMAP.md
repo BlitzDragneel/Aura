@@ -1,19 +1,19 @@
 # Day map
 
-Updated 2026-12-25 09:31 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-25 09:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,642.30** · now 3,643.00 (above by 0.70) · a normal day moves 84.39 high to low, today 2.90 so far
+**Open 3,642.30** · now 3,643.60 (above by 1.30) · a normal day moves 84.39 high to low, today 2.90 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 19%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 21%, normal is 24%)
 - **Closes above the open:** 55% of similar days did
 - **What changes it:** a 1-hour close back below 3,642.30. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 3,754.93 or a low near 3,529.97
 
 ## Silver
 
-**Open 42.65** · now 42.60 (below by 0.05) · a normal day moves 1.95 high to low, today 0.16 so far
+**Open 42.65** · now 42.59 (below by 0.06) · a normal day moves 1.95 high to low, today 0.16 so far
 
 - **Day type:** RANGE / no trend yet (trend-day odds 22%, normal is 24%)
 - **Closes below the open:** 55% of similar days did
@@ -22,12 +22,12 @@ Updated 2026-12-25 09:31 UTC. Odds from 4,500 past days, not signals. Prices for
 
 ## Bitcoin
 
-**Open 49,185** · now 50,071 (above by 885) · a normal day moves 2,396 high to low, today 1,229 so far
+**Open 49,185** · now 50,243 (above by 1,057) · a normal day moves 2,396 high to low, today 1,363 so far
 
-- **Day type:** leaning UP, trend possible (trend-day odds 34%, normal is 24%)
+- **Day type:** leaning UP, trend possible (trend-day odds 38%, normal is 24%)
 - **Closes above the open:** 79% of similar days did
 - **What changes it:** a 1-hour close back below 49,185. From this far away, 63% of days that did it closed on the new side.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 52,294 or a low near 47,054
+- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 52,294 or a low near 47,188
 
 ## NAS100
 

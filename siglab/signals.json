@@ -124556,14 +124556,22 @@
     0.799437
    ],
    "R": 0.0109929,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-25",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 0.8112,
+   "outcome": "SL",
+   "R_ladder": -1.045,
+   "R_tp1": -1.045,
+   "pips": -140.3,
+   "closed_ms": 1798191660000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 296 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 251 closed, avg -0.11R, 65% won."
   },
   {
    "id": "LTCUSD-S4-1798174800000",
@@ -125477,7 +125485,7 @@
     50358.99
    ],
    "R": 449.229,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -125486,7 +125494,15 @@
    "day": "2026-12-25",
    "grade_at_issue": "PROMISING",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 49450.2,
+   "outcome": "TP3",
+   "R_ladder": 1.26,
+   "R_tp1": 0.687,
+   "pips": 566.1,
+   "closed_ms": 1798191660000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 131 min (best 2.2R, worst -0.1R). Lesson so far: fib pullback with the trend: 299 closed, avg -0.03R, 64% won."
   },
   {
    "id": "BTCUSD-S5-1798183800000",
@@ -126073,6 +126089,68 @@
    ],
    "day": "2026-12-25",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "SOLUSD-S2-1798191900000",
+   "symbol": "SOLUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1798191900000,
+   "ref_price": 62.24,
+   "stop": 61.7,
+   "targets": [
+    62.684,
+    62.95,
+    63.446
+   ],
+   "R": 0.54,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-25",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "XRPUSD-S2-1798191900000",
+   "symbol": "XRPUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": true
+   },
+   "logged_ms": 1798191900000,
+   "ref_price": 0.8227,
+   "stop": 0.815357,
+   "targets": [
+    0.828604,
+    0.8324,
+    0.838083
+   ],
+   "R": 0.0073429,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-25",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -126272,11 +126350,11 @@
     "grade": "PAPER"
    },
    "BTCUSD S4": {
-    "n": 40,
-    "avg_R": 0.033,
-    "t": 0.27,
-    "win": 0.7,
-    "total_R": 1.32,
+    "n": 41,
+    "avg_R": 0.063,
+    "t": 0.52,
+    "win": 0.707,
+    "total_R": 2.58,
     "grade": "PROMISING"
    },
    "BTCUSD S5": {
@@ -126888,11 +126966,11 @@
     "grade": "PAPER"
    },
    "XRPUSD S4": {
-    "n": 39,
-    "avg_R": -0.059,
-    "t": -0.45,
-    "win": 0.641,
-    "total_R": -2.3,
+    "n": 40,
+    "avg_R": -0.084,
+    "t": -0.64,
+    "win": 0.625,
+    "total_R": -3.34,
     "grade": "PAPER"
    },
    "XRPUSD S5": {
@@ -126943,11 +127021,11 @@
     "total_R": -3.1
    },
    "S4": {
-    "n": 551,
-    "avg_R": -0.066,
-    "t": -2.02,
+    "n": 553,
+    "avg_R": -0.065,
+    "t": -2.0,
     "win": 0.644,
-    "total_R": -36.34
+    "total_R": -36.13
    },
    "S5": {
     "n": 347,
@@ -126972,11 +127050,11 @@
    }
   },
   "all": {
-   "n": 3166,
+   "n": 3168,
    "avg_R": -0.016,
-   "t": -1.14,
+   "t": -1.13,
    "win": 0.664,
-   "total_R": -51.75
+   "total_R": -51.53
   },
   "open": 32
  },
@@ -127227,18 +127305,18 @@
    "total_R": 8.28
   },
   "S4 | Asia": {
-   "n": 425,
-   "avg_R": -0.105,
-   "t": -2.83,
-   "win": 0.626,
-   "total_R": -44.74
+   "n": 426,
+   "avg_R": -0.107,
+   "t": -2.89,
+   "win": 0.624,
+   "total_R": -45.79
   },
   "S4 | London": {
-   "n": 41,
-   "avg_R": 0.066,
-   "t": 0.59,
-   "win": 0.732,
-   "total_R": 2.7
+   "n": 42,
+   "avg_R": 0.094,
+   "t": 0.83,
+   "win": 0.738,
+   "total_R": 3.96
   },
   "S4 | New York": {
    "n": 13,
@@ -127248,18 +127326,18 @@
    "total_R": 3.49
   },
   "S4 | against trend": {
-   "n": 251,
-   "avg_R": -0.109,
-   "t": -2.41,
-   "win": 0.649,
-   "total_R": -27.48
+   "n": 252,
+   "avg_R": -0.113,
+   "t": -2.49,
+   "win": 0.647,
+   "total_R": -28.52
   },
   "S4 | compressed": {
-   "n": 213,
-   "avg_R": -0.072,
-   "t": -1.42,
-   "win": 0.643,
-   "total_R": -15.39
+   "n": 215,
+   "avg_R": -0.071,
+   "t": -1.38,
+   "win": 0.642,
+   "total_R": -15.17
   },
   "S4 | expanding": {
    "n": 39,
@@ -127297,18 +127375,18 @@
    "total_R": -14.18
   },
   "S4 | vol normal": {
-   "n": 331,
-   "avg_R": -0.123,
-   "t": -2.83,
+   "n": 333,
+   "avg_R": -0.122,
+   "t": -2.8,
    "win": 0.607,
-   "total_R": -40.78
+   "total_R": -40.57
   },
   "S4 | with trend": {
-   "n": 299,
-   "avg_R": -0.026,
-   "t": -0.57,
-   "win": 0.642,
-   "total_R": -7.86
+   "n": 300,
+   "avg_R": -0.022,
+   "t": -0.47,
+   "win": 0.643,
+   "total_R": -6.6
   },
   "S5 | London": {
    "n": 250,
