@@ -9,6 +9,7 @@
 import { Database } from 'bun:sqlite';
 import { mkdirSync, existsSync, writeFileSync, renameSync, statSync, readFileSync } from 'node:fs';
 import { createHmac, createHash, timingSafeEqual, randomBytes } from 'node:crypto';
+import { TRADE_REVIEW_PAGE, TRADE_REVIEW_LINK, TRADE_REVIEW_CSP } from './trade_review_page.ts';
 import { makeAlarm } from './alarm_site.ts'; import { APP_LINE } from './alarm_page.ts'; import { makeSched } from './next_core.ts'; import { makeNext } from './next_site.ts'; import { MODELS } from './range_models.ts'; import { CALENDAR } from './calendar.ts'; import { makeCrash } from './crash_site.ts';
 
 const env = (k: string, d: string) => Bun.env[k] || d;
@@ -305,7 +306,8 @@ async function answer(req: Request): Promise<Response> {
   if (p === '/' || p === '/index.html') return new Response(null, { status:302, headers:{ ...SAFE, location:APP, 'cache-control':'no-store' } });
   if (FILES[p]) { const f = diskName(p); if (!existsSync(f)) return send(req, 'OMEGA is starting. Please try again in a minute.', 'text/plain; charset=utf-8', { s:503, h:{ 'retry-after':'30' } }); const tag = '"' + FILES[p][0].slice(0, 16) + 's1"', h = { etag:tag, 'cache-control':'no-cache' };
     if (req.headers.get('if-none-match') === tag) return new Response(null, { status:304, headers:{ ...SAFE, ...h } }); return send(req, Bun.file(f), FILES[p][1], { gz:f, n:statSync(f).size, h }); }
-  if (p === '/site.js') return send(req, SITE_JS + '\n' + APP_LINE, 'text/javascript; charset=utf-8', { h:{ 'cache-control':'no-cache' } }); if (p === '/data.js') return send(req, DATA_JS, 'text/javascript; charset=utf-8', { h:{ 'cache-control':'no-cache' } });
+  if (p === '/trade-review') return send(req, TRADE_REVIEW_PAGE, 'text/html; charset=utf-8', { h:{ 'content-security-policy':TRADE_REVIEW_CSP } });
+  if (p === '/site.js') return send(req, SITE_JS + '\n' + APP_LINE + '\n' + TRADE_REVIEW_LINK, 'text/javascript; charset=utf-8', { h:{ 'cache-control':'no-cache' } }); if (p === '/data.js') return send(req, DATA_JS, 'text/javascript; charset=utf-8', { h:{ 'cache-control':'no-cache' } });
   if (p === '/logout') return new Response(null, { status:302, headers:{ ...SAFE, location:APP, 'cache-control':'no-store', 'set-cookie':COOKIE + '=; Path=/; Max-Age=0; HttpOnly; SameSite=Lax' + SECURE } });
   if (p === '/data.css') return send(req, CSS, 'text/css; charset=utf-8', { h:{ 'cache-control':'no-cache' } });
   if (/^\/(data|api|download)(\/|$)/.test(p) && !known(req)) return p === '/data' || p === '/data/' ? loginPage(req) : J(req, { error:'sign in at /data first' }, 401);
