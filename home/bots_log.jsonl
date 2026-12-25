@@ -102966,3 +102966,11 @@
 {"t": "2026-12-25T10:01:29Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "MEGAUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {"t": "2026-12-25T10:01:29Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "SPKUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {"t": "2026-12-25T10:01:31Z", "event": "ignored_busy", "rule": "upscout_watch", "sym": "BCHUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-25T11:01:35Z", "event": "expired", "order": "2eae5379f38547ef", "sym": "ZILUSDT", "strategy": "panic_h1", "price": 0.00097182}
+{"t": "2026-12-25T11:01:35Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "ZILUSDT", "kind": "limit", "qty": 5086.26302, "price": 0.00098304, "ref": 0.0010278, "stop": 0.00049152, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-25T14:00:00+00:00", "why": "r24 -20.0% <= own q10 -6.8%; sigma 2.23%"}
+{"t": "2026-12-25T11:01:35Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "MEGAUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-25T11:01:37Z", "event": "ignored_busy", "rule": "upscout_watch", "sym": "BCHUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-25T11:01:37Z", "event": "order", "mode": "paper", "rule": "upscout_watch", "sym": "AAVEUSDT", "kind": "market", "qty": 0.050741, "price": null, "ref": 98.54, "stop": 49.27, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-25T12:00:00+00:00", "why": "p_up_move 0.302 >= top-2% threshold 0.284"}
+{"t": "2026-12-25T11:01:37Z", "event": "filled", "mode": "paper", "strategy": "upscout_watch", "sym": "AAVEUSDT", "qty": 0.050741, "price": 98.54, "exit_due": "2026-12-26T11:00:00+00:00", "stop": 49.27}
+{"t": "2026-12-25T11:01:37Z", "event": "order", "mode": "paper", "rule": "upscout_watch", "sym": "SEIUSDT", "kind": "market", "qty": 159.184973, "price": null, "ref": 0.03141, "stop": 0.015705, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-25T12:00:00+00:00", "why": "p_up_move 0.304 >= top-2% threshold 0.284"}
+{"t": "2026-12-25T11:01:37Z", "event": "filled", "mode": "paper", "strategy": "upscout_watch", "sym": "SEIUSDT", "qty": 159.184973, "price": 0.03141, "exit_due": "2026-12-26T11:00:00+00:00", "stop": 0.015705}
