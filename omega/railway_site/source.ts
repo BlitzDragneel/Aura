@@ -15,7 +15,7 @@ const env = (k: string, d: string) => Bun.env[k] || d;
 const DIR = env('DATA_DIR', '/data'), PORT = +env('PORT', '3000');
 const FAPI = env('BINANCE_REST', 'https://fapi.binance.com'), BWS = env('BINANCE_WS', 'wss://fstream.binance.com');
 const OKX = env('OKX_REST', 'https://www.okx.com'), OWS = env('OKX_WS', 'wss://ws.okx.com:8443');
-const COMMIT = '08233e54d4142bec13cd0be1362724a8ad70be48', RAW = env('APP_FILES', 'https://raw.githubusercontent.com/BlitzDragneel/Aura/' + COMMIT + '/omega/apps');
+const COMMIT = '66f703495d6c1a5a25c4b8da5a2cee4cad17f4d6', RAW = env('APP_FILES', 'https://raw.githubusercontent.com/BlitzDragneel/Aura/' + COMMIT + '/omega/apps');
 const M = 60e3, H = 3600e3, DAY = 864e5, FULL = 58, SPEED = +env('TEST_SPEED', '1');   // SPEED: tests only, shortens the waits
 const KEEP_DAYS = +env('KEEP_DAYS', '365'), MAX_DB = +env('MAX_DB_MB', '900') * 1048576, BACK = +env('BACK_DAYS', '7') * 1440;
 const NAMES: any = Object.assign(Object.create(null), { BTCUSDT:'Bitcoin', ETHUSDT:'Ethereum', SOLUSDT:'Solana', XRPUSDT:'XRP', BNBUSDT:'BNB', DOGEUSDT:'Dogecoin', XAUUSDT:'Gold', XAGUSDT:'Silver' });
@@ -174,7 +174,7 @@ function prune() { let cut = Math.floor(Date.now() / DAY) - KEEP_DAYS; for (let 
 
 /* ── the OMEGA app's own files, from her public code at one fixed version, checked before use ── */
 const FILES: any = {
-  '/omega-v6_5-47.html':['b247402f92a8ab36847ae456eedb469a2f1633c6b6e6dc2db56aff7e82db4e9a', 'text/html; charset=utf-8'],
+  '/omega-v6_5-47.html':['2b35cdd507945a616ec8a004598ffc4fa9d64d901c4b63f662e58d67d95c96e1', 'text/html; charset=utf-8'],
   '/lightweight-charts-5.0.2.js':['34411bbce246b0066f83301eccd08d31d5a84c2ddffd9b7a5d5d71362a8b8975', 'text/javascript; charset=utf-8'],
   '/manifest.json':['505bde228a1956d4a452c2eb01d20d05d45a7dda314cb99676172c1a00a3485f', 'application/manifest+json'],
   '/service-worker.js':['f60de9da199eb05988df613e3333b88f6bda548d66421626b2f887ef1af1c750', 'text/javascript; charset=utf-8'],
