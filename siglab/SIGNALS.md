@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 14:01 UTC
+Updated 2026-12-25 14:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Updated 2026-12-25 14:01 UTC
 | DOGEUSD S4 | 40 | -0.148 | -1.17 | 0.6 | PAPER |
 | DOGEUSD S5 | 23 | -0.09 | -0.51 | 0.609 | PAPER |
 | DOGEUSD S6 | 30 | -0.016 | -0.11 | 0.7 | PAPER |
-| DOGEUSD S7 | 21 | -0.06 | -0.39 | 0.714 | PAPER |
+| DOGEUSD S7 | 22 | -0.106 | -0.7 | 0.682 | PAPER |
 | ETHUSD S1 | 40 | -0.069 | -0.52 | 0.625 | PAPER |
 | ETHUSD S2 | 40 | 0.048 | 0.42 | 0.75 | PROMISING |
 | ETHUSD S3 | 39 | 0.038 | 0.26 | 0.641 | PROMISING |
@@ -108,15 +108,15 @@ Updated 2026-12-25 14:01 UTC
 | XRPUSD S4 | 40 | -0.084 | -0.64 | 0.625 | PAPER |
 | XRPUSD S5 | 25 | -0.001 | -0.01 | 0.68 | PAPER |
 | XRPUSD S6 | 30 | -0.081 | -0.51 | 0.6 | PAPER |
-| XRPUSD S7 | 17 | 0.05 | 0.29 | 0.765 | PROMISING |
+| XRPUSD S7 | 18 | -0.013 | -0.07 | 0.722 | PAPER |
 
 ## Latest signals
 
 - 25 Dec 13:30 SUIUSD sell S7 @ 0.5888 SL 0.593871 → open
 - 25 Dec 13:30 SUIUSD buy S3 @ 0.5888 SL 0.583729 → open
-- 25 Dec 13:30 DOGEUSD sell S7 @ 0.05021 SL 0.050611 → open
+- 25 Dec 13:30 DOGEUSD sell S7 @ 0.05021 SL 0.050611 → closed SL -1.07R. Stopped out after 39 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 99 closed, avg -0.16R, 61% won.
 - 25 Dec 13:30 DOGEUSD buy S3 @ 0.05021 SL 0.049809 → open
-- 25 Dec 13:30 XRPUSD sell S7 @ 0.8156 SL 0.822114 → open
+- 25 Dec 13:30 XRPUSD sell S7 @ 0.8156 SL 0.822114 → closed SL -1.08R. Stopped out after 42 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 99 closed, avg -0.16R, 61% won.
 - 25 Dec 13:30 SOLUSD buy S3 @ 61.38 SL 60.91 → open
 - 25 Dec 13:30 BTCUSD buy S3 @ 49553.0 SL 49139.88 → open
 - 25 Dec 13:15 LINKUSD sell S7 @ 7.883 SL 7.9413 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 98 closed, avg -0.16R, 60% won.
