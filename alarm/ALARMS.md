@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 25 Dec 8:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 25 Dec 8:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -13,7 +13,7 @@ Last 30 days: 34 alarms, 5 with a rule firing, 7 early paper trades.
 | 25 Dec 6:36 AM | ETH, DOT: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | -0.56% |  |  |
 | 25 Dec 6:29 AM | PEPE: one market, cause unknown | alarm | 2 min later | looked, no rule fired | +0.13% |  |  |
 | 25 Dec 6:22 AM | GBPUSD: one market, cause unknown | alarm | 9 min later | looked, no rule fired | BTC -0.56% |  |  |
-| 25 Dec 4:08 AM | GBPUSD: one market, cause unknown | alarm | 8 min later | looked, no rule fired | BTC +0.53% |  |  |
+| 25 Dec 4:08 AM | GBPUSD: one market, cause unknown | alarm | 8 min later | looked, no rule fired | BTC +0.53% | BTC +1.13% |  |
 | 25 Dec 3:56 AM | SEI, ETH, SOL, BNB and 9 more: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired | +0.61% | +0.35% |  |
 | 25 Dec 3:54 AM | ETH, SOL, BNB, DOGE and 9 more: several coins together, cause unknown | alarm | 9 min later | panic_h1 fired on ZIL; upscout_watch fired on LTC | +0.98% | +2.08% |  |
 | 25 Dec 3:30 AM | BTC, XRP: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +0.73% | +1.51% |  |
