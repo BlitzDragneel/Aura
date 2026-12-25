@@ -1,10 +1,10 @@
 # Day map
 
-Updated 2026-12-25 14:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-25 15:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,642.30** · now 3,644.40 (above by 2.10) · a normal day moves 84.39 high to low, today 6.00 so far
+**Open 3,642.30** · now 3,644.90 (above by 2.60) · a normal day moves 84.39 high to low, today 6.00 so far
 
 - **Day type:** RANGE / no trend yet (trend-day odds 19%, normal is 24%)
 - **Closes above the open:** 56% of similar days did
@@ -13,18 +13,18 @@ Updated 2026-12-25 14:46 UTC. Odds from 4,500 past days, not signals. Prices for
 
 ## Silver
 
-**Open 42.65** · now 42.72 (above by 0.07) · a normal day moves 1.95 high to low, today 0.33 so far
+**Open 42.65** · now 42.73 (above by 0.08) · a normal day moves 1.95 high to low, today 0.33 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 19%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 20%, normal is 24%)
 - **Closes above the open:** 56% of similar days did
 - **What changes it:** a 1-hour close back below 42.65. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 45.16 or a low near 40.23
 
 ## Bitcoin
 
-**Open 49,185** · now 49,512 (above by 326) · a normal day moves 2,396 high to low, today 1,627 so far
+**Open 49,185** · now 49,456 (above by 271) · a normal day moves 2,396 high to low, today 1,627 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 12%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 10%, normal is 24%)
 - **Closes above the open:** 70% of similar days did
 - **What changes it:** a 1-hour close back below 49,185. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 52,294 or a low near 47,452
