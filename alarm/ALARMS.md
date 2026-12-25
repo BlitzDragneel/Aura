@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 25 Dec 1:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 25 Dec 1:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
