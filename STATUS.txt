@@ -1,4 +1,4 @@
-Updated 2026-12-25 03:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-25 04:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-25 03:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-25T02:00:00+00:00",
+ "last_bar": "2026-12-25T03:00:00+00:00",
  "resting_orders": [
   {
    "id": "39b2b48735684bd7",
@@ -266,29 +266,6 @@ Updated 2026-12-25 03:46 UTC - paper only, no keys, no real orders
  "today_pnl_paper": 0,
  "recent_log": [
   {
-   "t": "2026-12-25T02:01:34Z",
-   "event": "expired",
-   "order": "2fdc74d2e7a64be5",
-   "sym": "DGAIUSDT",
-   "strategy": "panic_h1",
-   "price": 0.6450806
-  },
-  {
-   "t": "2026-12-25T02:01:34Z",
-   "event": "expired",
-   "order": "5ace780d674142ac",
-   "sym": "YBUSDT",
-   "strategy": "panic_h1",
-   "price": 0.05128091
-  },
-  {
-   "t": "2026-12-25T02:01:35Z",
-   "event": "ignored_busy",
-   "rule": "panic_h1",
-   "sym": "BTWUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
    "t": "2026-12-25T02:01:35Z",
    "event": "order",
    "mode": "paper",
@@ -361,6 +338,27 @@ Updated 2026-12-25 03:46 UTC - paper only, no keys, no real orders
    "reasons": [
     "3 positions/orders already open (max 3)"
    ]
+  },
+  {
+   "t": "2026-12-25T04:01:35Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "BTWUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-25T04:01:35Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "DGAIUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-25T04:01:35Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "DNAUSDT",
+   "note": "the rule already holds this coin (as in the research)"
   }
  ]
 }
