@@ -1358,3 +1358,15 @@ One-minute CFD prices 2011 to 13 Nov 2026. Follow a move beyond the usual size f
 | US500, held to the opposite band | +0.1 (0.1) | +1.7 / -2.1 / +0.8 | +3.3 (2.3) | +1.7 (1.2) | -0.9 (-0.3) |
 Large moves for the time of day do carry on a little on both indices, but break-even is about 4 to 6 bp a round trip on NAS100 and 3 on US500. That is too thin at CFD costs. It fails the bar at 1.5 bp too (US500 t 1.6 and 1.2), and little is left on US500 since publication.
 Changes from the paper: rules from public summaries, no volume so VWAP is a plain average, no volatility sizing. Do not re-tune on these prices; only new prices could change the answer.
+
+## E222 The published 5-minute opening range day trade on NAS100 (25 Dec 2026; plan locked first, two versions): FAIL, costs take all of it
+One-minute CFD prices 2011 to 13 Nov 2026. Buy or sell in the direction of the first five minutes, out by the close. 1% of the account at risk, at most 4 times the account (it was at 4 times on at least half the days). Net bp of the account per day (weekly t), 3 bp a round trip.
+| | all | 2011-15 / 2016-20 / 2021-26 | before costs | at 1.5 bp | days won |
+|---|---|---|---|---|---|
+| NAS100, stop at the range's other end, target 10 times the risk | -0.6 (-0.2) | -6.0 / +2.9 / +0.9 | +10.2 (3.9) | +4.8 (1.8) | 23% |
+| NAS100, stop 5% of the average day's range | -1.6 (-0.7) | -3.5 / +1.5 / -2.8 | +10.4 (4.5) | +4.4 (1.9) | 10% |
+| US500, first version | -4.7 (-2.0) | -1.5 / -7.5 / -4.6 | +6.9 (3.0) | +1.1 (0.5) | 20% |
+| US500, second version | -10.3 (-6.1) | -6.4 / -12.4 / -11.4 | +1.7 (1.0) | -4.3 (-2.5) | 9% |
+In the paper's own years (2016 to Feb 2023) NAS100's first version made +14.3 bp a day before costs (t 3.7) and +3.8 after (t 1.0); in all other years -4.4 after. At size 1 the gain is 2.5 to 3 bp a trade before costs, the size of the cost itself.
+With E221: big early moves do carry on a little within the day, by 3 to 6 bp a trade on NAS100. No version of that pays a CFD spread. More rules that follow the day's move on index minutes are not worth testing unless the expected move is several times larger.
+Rules from summaries and memory, the paper itself was not read.
