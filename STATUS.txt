@@ -1,4 +1,4 @@
-Updated 2026-12-25 16:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-25 17:02 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-25 16:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-25T15:00:00+00:00",
+ "last_bar": "2026-12-25T16:00:00+00:00",
  "resting_orders": [
   {
    "id": "553813154d9e4174",
@@ -455,22 +455,6 @@ Updated 2026-12-25 16:46 UTC - paper only, no keys, no real orders
    "t": "2026-12-25T15:16:07Z",
    "event": "order",
    "mode": "paper",
-   "rule": "panic15m_watch",
-   "sym": "ARBUSDT",
-   "kind": "limit",
-   "qty": 47.468541,
-   "price": 0.10533292,
-   "ref": 0.10633,
-   "stop": 0.05266646,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-25T18:15:00+00:00",
-   "why": "r96 -5.34% <= own q10 -5.30%; sigma 0.471%"
-  },
-  {
-   "t": "2026-12-25T15:16:07Z",
-   "event": "order",
-   "mode": "paper",
    "rule": "panic5m_watch",
    "sym": "APTUSDT",
    "kind": "limit",
@@ -555,6 +539,16 @@ Updated 2026-12-25 16:46 UTC - paper only, no keys, no real orders
   },
   {
    "t": "2026-12-25T16:02:43Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "NMRUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-25T17:02:36Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
