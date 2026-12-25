@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 12:46 UTC
+Updated 2026-12-25 13:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -47,7 +47,7 @@ Updated 2026-12-25 12:46 UTC
 | ETHUSD S6 | 30 | 0.03 | 0.18 | 0.667 | PROMISING |
 | ETHUSD S7 | 22 | 0.397 | 2.63 | 0.864 | PROMISING |
 | LINKUSD S1 | 39 | -0.209 | -1.52 | 0.538 | PAPER |
-| LINKUSD S2 | 39 | 0.156 | 1.32 | 0.795 | PROMISING |
+| LINKUSD S2 | 40 | 0.168 | 1.45 | 0.8 | PROMISING |
 | LINKUSD S3 | 33 | -0.235 | -1.56 | 0.515 | PAPER |
 | LINKUSD S4 | 40 | -0.032 | -0.26 | 0.675 | PAPER |
 | LINKUSD S5 | 27 | 0.131 | 0.78 | 0.704 | PROMISING |
@@ -119,7 +119,7 @@ Updated 2026-12-25 12:46 UTC
 - 25 Dec 10:30 ETHUSD buy S2 @ 1608.69 SL 1594.94 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 310 closed, avg +0.10R, 74% won.
 - 25 Dec 09:45 XRPUSD buy S2 @ 0.8227 SL 0.815357 → open
 - 25 Dec 09:45 SOLUSD buy S2 @ 62.24 SL 61.7 → open
-- 25 Dec 09:00 LINKUSD buy S2 @ 7.984 SL 7.9197 → open
+- 25 Dec 09:00 LINKUSD buy S2 @ 7.984 SL 7.9197 → closed TP2+BE +0.63R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 312 closed, avg +0.09R, 74% won.
 - 25 Dec 08:15 SOLUSD buy S4 @ 61.67 SL 61.076 → open
 - 25 Dec 08:00 BNBUSD buy S1 @ 467.7 SL 464.39 → closed TP3 +1.33R. TP3 after 158 min (best 2.4R, worst -0.2R). Lesson so far: trend pullback with the trend: 543 closed, avg +0.04R, 67% won.
 - 25 Dec 08:00 SOLUSD buy S1 @ 61.84 SL 61.246 → open
