@@ -1,11 +1,21 @@
+{"t": "2026-12-25T16:02:43Z", "event": "filled", "mode": "paper", "strategy": "panic_h1", "sym": "ZILUSDT", "qty": 4794.599363, "price": 0.00104284, "exit_due": "2026-12-26T16:00:00+00:00", "stop": 0.00052142}
+{"t": "2026-12-25T16:02:43Z", "event": "closed", "mode": "paper", "strategy": "upscout_watch", "sym": "XLMUSDT", "price": 0.11792, "reason": "time", "pnl_usdt": -0.10921}
+{"t": "2026-12-25T16:02:43Z", "event": "closed", "mode": "paper", "strategy": "upscout_watch", "sym": "HBARUSDT", "price": 0.047, "reason": "time", "pnl_usdt": -0.141589}
+{"t": "2026-12-25T16:02:43Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "ZILUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-25T16:02:43Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "NMRUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
- "bar": "2026-12-25T14:00:00+00:00",
+ "bar": "2026-12-25T15:00:00+00:00",
  "evaluated": {
-  "panic5m_watch": 2,
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
+  "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
  },
  "placed": [],
- "open": 10,
- "resting": 3
+ "open": 9,
+ "resting": 2
 }

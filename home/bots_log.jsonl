@@ -102998,3 +102998,8 @@
 {"t": "2026-12-25T15:16:07Z", "event": "order", "mode": "paper", "rule": "panic5m_watch", "sym": "ARBUSDT", "kind": "limit", "qty": 47.447852, "price": 0.10537885, "ref": 0.10633, "stop": 0.05268943, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-25T15:30:00+00:00", "why": "r288 -5.34% <= own q10 -5.33%; sigma 0.225%"}
 {"t": "2026-12-25T15:31:09Z", "event": "expired", "order": "c76f110ca8c348c2", "sym": "APTUSDT", "strategy": "panic5m_watch", "price": 0.3453276}
 {"t": "2026-12-25T15:31:09Z", "event": "expired", "order": "900c2a4f58fd46fa", "sym": "ARBUSDT", "strategy": "panic5m_watch", "price": 0.10537885}
+{"t": "2026-12-25T16:02:43Z", "event": "filled", "mode": "paper", "strategy": "panic_h1", "sym": "ZILUSDT", "qty": 4794.599363, "price": 0.00104284, "exit_due": "2026-12-26T16:00:00+00:00", "stop": 0.00052142}
+{"t": "2026-12-25T16:02:43Z", "event": "closed", "mode": "paper", "strategy": "upscout_watch", "sym": "XLMUSDT", "price": 0.11792, "reason": "time", "pnl_usdt": -0.10921}
+{"t": "2026-12-25T16:02:43Z", "event": "closed", "mode": "paper", "strategy": "upscout_watch", "sym": "HBARUSDT", "price": 0.047, "reason": "time", "pnl_usdt": -0.141589}
+{"t": "2026-12-25T16:02:43Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "ZILUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-25T16:02:43Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "NMRUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
