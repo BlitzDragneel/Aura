@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 15:01 UTC
+Updated 2026-12-25 15:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -27,14 +27,14 @@ Updated 2026-12-25 15:01 UTC
 | BNBUSD S7 | 21 | -0.138 | -0.75 | 0.619 | PAPER |
 | BTCUSD S1 | 40 | -0.021 | -0.16 | 0.625 | PAPER |
 | BTCUSD S2 | 40 | 0.074 | 0.7 | 0.775 | PROMISING |
-| BTCUSD S3 | 35 | -0.165 | -1.19 | 0.571 | PAPER |
+| BTCUSD S3 | 36 | -0.189 | -1.38 | 0.556 | PAPER |
 | BTCUSD S4 | 41 | 0.063 | 0.52 | 0.707 | PROMISING |
 | BTCUSD S5 | 24 | 0.03 | 0.17 | 0.667 | PROMISING |
 | BTCUSD S6 | 30 | 0.154 | 1.04 | 0.733 | PROMISING |
 | BTCUSD S7 | 20 | -0.035 | -0.19 | 0.65 | PAPER |
 | DOGEUSD S1 | 40 | 0.278 | 2.42 | 0.825 | CONFIDENT |
 | DOGEUSD S2 | 40 | 0.031 | 0.25 | 0.7 | PROMISING |
-| DOGEUSD S3 | 38 | 0.089 | 0.66 | 0.711 | PROMISING |
+| DOGEUSD S3 | 39 | 0.059 | 0.44 | 0.692 | PROMISING |
 | DOGEUSD S4 | 40 | -0.148 | -1.17 | 0.6 | PAPER |
 | DOGEUSD S5 | 23 | -0.09 | -0.51 | 0.609 | PAPER |
 | DOGEUSD S6 | 30 | -0.016 | -0.11 | 0.7 | PAPER |
@@ -112,13 +112,15 @@ Updated 2026-12-25 15:01 UTC
 
 ## Latest signals
 
+- 25 Dec 15:15 XRPUSD buy S3 @ 0.8092 SL 0.801729 → open
+- 25 Dec 15:15 BNBUSD buy S3 @ 464.06 SL 460.64 → open
 - 25 Dec 13:30 SUIUSD sell S7 @ 0.5888 SL 0.593871 → open
 - 25 Dec 13:30 SUIUSD buy S3 @ 0.5888 SL 0.583729 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 206 closed, avg +0.04R, 66% won.
 - 25 Dec 13:30 DOGEUSD sell S7 @ 0.05021 SL 0.050611 → closed SL -1.07R. Stopped out after 39 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 99 closed, avg -0.16R, 61% won.
-- 25 Dec 13:30 DOGEUSD buy S3 @ 0.05021 SL 0.049809 → open
+- 25 Dec 13:30 DOGEUSD buy S3 @ 0.05021 SL 0.049809 → closed SL -1.07R. Stopped out after 104 min. Price never reached TP1 (best was 1.1R in favour, TP1 needed 1.1R). Lesson so far: stretch fade with the trend: 210 closed, avg +0.03R, 66% won.
 - 25 Dec 13:30 XRPUSD sell S7 @ 0.8156 SL 0.822114 → closed SL -1.08R. Stopped out after 42 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 99 closed, avg -0.16R, 61% won.
 - 25 Dec 13:30 SOLUSD buy S3 @ 61.38 SL 60.91 → closed TP1+BE +0.23R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 205 closed, avg +0.04R, 66% won.
-- 25 Dec 13:30 BTCUSD buy S3 @ 49553.0 SL 49139.88 → open
+- 25 Dec 13:30 BTCUSD buy S3 @ 49553.0 SL 49139.88 → closed SL -1.02R. Stopped out after 104 min. Price never reached TP1 (best was 0.8R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 210 closed, avg +0.03R, 66% won.
 - 25 Dec 13:15 LINKUSD sell S7 @ 7.883 SL 7.9413 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 98 closed, avg -0.16R, 60% won.
 - 25 Dec 13:15 LINKUSD buy S3 @ 7.883 SL 7.8247 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 206 closed, avg +0.04R, 66% won.
 - 25 Dec 13:15 AVAXUSD buy S3 @ 5.954 SL 5.9136 → closed SL -1.09R. Stopped out after 105 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.9R). Lesson so far: stretch fade with the trend: 208 closed, avg +0.04R, 67% won.
@@ -170,5 +172,3 @@ Updated 2026-12-25 15:01 UTC
 - 25 Dec 05:30 SUIUSD buy S2 @ 0.5893 SL 0.582807 → closed TP3 +1.20R. TP3 after 303 min (best 2.1R, worst -0.7R). Lesson so far: breakout with the trend: 309 closed, avg +0.09R, 74% won.
 - 25 Dec 05:30 BTCUSD buy S2 @ 49688.0 SL 49180.59 → closed TP2+BE +0.53R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 307 closed, avg +0.09R, 74% won.
 - 25 Dec 05:15 LINKUSD sell S4 @ 7.927 SL 8.0072 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 250 closed, avg -0.11R, 65% won.
-- 25 Dec 05:15 LINKUSD buy S1 @ 7.927 SL 7.8468 → closed TP3 +1.14R. TP3 after 320 min (best 1.9R, worst -0.7R). Lesson so far: trend pullback with the trend: 544 closed, avg +0.04R, 68% won.
-- 25 Dec 05:15 AVAXUSD buy S2 @ 5.971 SL 5.9159 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 313 closed, avg +0.09R, 74% won.
