@@ -1314,6 +1314,8 @@ Same trades as E193, so this supports the prices and the timing, not the edge it
 **Correction, 25 Dec 2026 (main channel, after Astra's check in #3, 8055260406).** (1) The clock is New York time only to 2018. From 2019 it is London time minus 5 hours, one hour behind New York in the weeks when the US is on summer time and Europe is not. Two public copies of these files (gym-market-data, nasdaq-qqq-options-data) found the same.
 By index closes, 2 of about 65 trades since 2019 touch such a week (bought 2021-03-25 and 2024-03-15). Even a 1% wrong price on both would move the 2019-26 average by about 3 bp of 54, so the result stands. It was not run again.
 (2) The headline 152 trades and +37 bp are not what the committed script gives: its results file has 147 trades and +28 bp at 15:59 (84 at +11.5 to 2018, 63 at +50.3 after). The table is right. (3) If the 16:10 price is missing, the script sells at 15:59, before the close is known. How often that happened wasn't counted.
+**Rerun with all three fixed (25 Dec 2026, `edges/lib/histdata.py` clock, exit always after the close):** 149 trades bought at 15:59, +29 bp: 84 to 2018 at +11.5 (t 0.6), 65 since 2019 at +51.9 (t 2.4). 18:05 gives +18 (0.8) and +48 (2.1).
+No entry time moved by more than about 2 bp. The conclusion holds; the figures in the headline above (152 trades, +37, +42, +56) do not and should not be quoted.
 
 ## Something that trades every day: one book of six rules, and the currency fixes (25 Dec 2026; two plans locked first, 3 versions): both miss
 **The everyday book** (weak close US500 and US30, NAS100 dip, turn of the month, month-end bonds, crash buy on 43 coins at 1% costs, trend riding on the 76 coins with prices here; shares filled at the next open, calendar rules by closing order, sizes set beforehand). Per day, t by week:
@@ -1345,3 +1347,14 @@ At half the gap -4.3 to -5.4%, at double no trades. Four of ten below zero ends 
 | Dec 2021 to 2023 | 5.8% | 2.9 | -1.8% | -1.2 |
 | 2024 to Nov 2026 | 9.1% | 11.3 | -0.2% | -0.3 |
 The gap is real but about the size of the cash rate; without the failing-exchange charge it is 1.2% a year over cash (3% needed). Funding, last 30 days: BTC 4.5 to 5.3% a year, ETH 3.7 to 4.7%, under the 10% line.
+
+## E221 The published "noise band" day trade on NAS100 (25 Dec 2026; plan locked first, two versions): FAIL after costs, a clear effect before them
+One-minute CFD prices 2011 to 13 Nov 2026. Follow a move beyond the usual size for that time of day, checked every half hour, flat by the close. Net bp per day traded (weekly t), 3 bp a round trip.
+| | all | 2011-15 / 2016-20 / 2021-26 | before costs | at 1.5 bp | since May 2024 (published) |
+|---|---|---|---|---|---|
+| NAS100, paper's final form | +2.0 (1.7) | +0.8 / +1.9 / +3.3 | +6.4 (5.2) | +4.2 (3.4) | +1.7 (0.4) |
+| NAS100, held to the opposite band | +2.9 (1.8) | +0.9 / +0.4 / +7.0 | +6.0 (3.8) | +4.5 (2.8) | +5.0 (1.3) |
+| US500, paper's final form | -0.6 (-0.6) | +1.1 / -2.6 / -0.2 | +3.9 (3.9) | +1.7 (1.6) | -4.0 (-1.6) |
+| US500, held to the opposite band | +0.1 (0.1) | +1.7 / -2.1 / +0.8 | +3.3 (2.3) | +1.7 (1.2) | -0.9 (-0.3) |
+Large moves for the time of day do carry on a little on both indices, but break-even is about 4 to 6 bp a round trip on NAS100 and 3 on US500. That is too thin at CFD costs. It fails the bar at 1.5 bp too (US500 t 1.6 and 1.2), and little is left on US500 since publication.
+Changes from the paper: rules from public summaries, no volume so VWAP is a plain average, no volatility sizing. Do not re-tune on these prices; only new prices could change the answer.

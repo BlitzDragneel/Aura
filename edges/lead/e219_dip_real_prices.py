@@ -36,7 +36,7 @@ class Book:
         px, stop = s.O[e], s.O[e] - 3 * atr
         for k in range(i + 1, min(i + 11, len(c))):
             if c[k] > m[k]: break
-        q = s.bar(s.entry(k, "1610"), 5) or s.bar(s.entry(k, "1559"), 5)
+        q = s.bar(s.entry(k, "1610"), 5 * 1440)   # corrected 25 Dec 2026: the first price after the close, never 15:59, which is before the close is known
         if q is None or s.T[q] <= s.T[e]: return None
         hit = np.flatnonzero(s.L[e:q] <= stop); out, end = (min(s.O[e + hit[0]], stop), s.T[e + hit[0]]) if len(hit) else (s.O[q], s.T[q])
         days = (end.astype("datetime64[D]") - s.T[e].astype("datetime64[D]")).astype(int); g = out / px - 1; return dict(time=pd.Timestamp(s.D[i], tz="UTC"), gross=g, days=days, net=g - d.COST - d.FIN * days, k=k, stopped=bool(len(hit)))
