@@ -20,6 +20,8 @@ from edges.lead.e193_index_dip_daily import COST, FIN, prep
 
 MK = {"NAS100": ("^NDX", True), "US30": ("^DJI", False)}
 PAUSE = -.12
+STEP = .75      # guide levels in the message only: TP1 to TP3 are one, two and three times this many daily ATR above the entry. Picked so that they can be reached
+#                 (165 past trades on the Nasdaq fund QQQ, 2007 to 2026: touched in 63%, 22% and 4% before the exit), never by what they would have earned
 
 
 def fetch(sym):
@@ -65,6 +67,14 @@ def opens(s, x):
             t["net_open_pct"] = round((t["exit_next_open"] / t["next_open"] - 1 - COST - FIN * n) * 100, 2)
 
 
+def guides(c, a, s5):
+    """TP1 to TP3, the time out and what really closes the trade, for the message. Display only: the rule never sells by them and nothing is kept in the book"""
+    return "\n".join([f"TP{k}: about {c + STEP * a * k:,.0f} (guide)" for k in (1, 2, 3)] + [
+        "Time out: the 10th trading day's close",
+        f"What really closes it: the first day that closes above its 5-day average (about {s5:,.0f} today, it moves each day), the SL or the time out. I will message you when to close.",
+        "The guides are only a yardstick: the rule was not tested with them and does not sell by them. Past trades touched TP1 in 63%, TP2 in 22% and TP3 in 4%."])
+
+
 def worst_fall(closed):
     w = np.cumsum([0.] + [t["net_pct"] for t in closed if t["sent"]]); return round(float((w - np.maximum.accumulate(w)).min()), 2)
 
@@ -87,7 +97,7 @@ def step(m, s, x, day, now, live):
         pts = round(3 * a); total = sum(t["net_pct"] for t in s["closed"] if t["sent"]) / 100; go = live and total > PAUSE
         s["open"] = dict(day=day, entry=round(c, 1), stop_pts=pts, sent=go, at=str(now)[:16], next_open=None)
         if go:
-            out.append(f"🟢 {m} BUY (swing trade, about 5 days)\nIndex at {c:,.0f}. Enter now, or {'when the market reopens on Sunday evening' if pd.Timestamp(day).weekday() == 4 else 'later this evening'}: both did as well in tests on real NAS100 CFD prices. After 3am New York, skip this one: by the US open about half the profit was gone.\nSL {pts:,} points below your entry (about {c - pts:,.0f})\nTP: none. I will message you when to close.\n"
+            out.append(f"🟢 {m} BUY (swing trade, about 5 days)\nIndex at {c:,.0f}. Enter now, or {'when the market reopens on Sunday evening' if pd.Timestamp(day).weekday() == 4 else 'later this evening'}: both did as well in tests on real NAS100 CFD prices. After 3am New York, skip this one: by the US open about half the profit was gone.\nSL {pts:,} points below your entry (about {c - pts:,.0f}), the rule's own\n{guides(c, a, float(x.s5.iloc[-1]))}\n"
                        f"Why: 3 lower closes in a row inside a long-term uptrend.\nTested 2005-2026: 198 trades, 72% won, average +0.4%. NEW live, so keep it small.\n"
                        f"Size: 0.01 lot risks about ${pts * .01:,.0f} at the stop if 1 lot = $1 a point at your broker (check this first). Risk 1% of your account, 2% at most.\n"
                        f"The market can gap past the stop overnight: the worst case since 2005 lost 2.8 times the planned risk.")

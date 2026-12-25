@@ -124,3 +124,19 @@ def test_an_open_below_the_stop_is_not_bought(tmp_path):
     go(tmp_path, x, n - 2, box); J = go(tmp_path, x, n - 1, box); go(tmp_path, x, n, box); t = J["NAS100"]["closed"][0]
     assert t["entry"] - t["stop_pts"] > 23000 and "not bought" in t["open_note"] and "net_open_pct" not in t and t["net_pct"] < -1      # the judged result still takes the loss
     assert "1 not bought, opened below the stop" in (tmp_path / "siglab/DIP.md").read_text() and "still without" not in (tmp_path / "siglab/DIP.md").read_text()
+
+
+def test_the_buy_message_shows_entry_stop_and_three_guides_and_changes_no_trade(tmp_path, monkeypatch):
+    x = world([24900, 24800, 24700, 24650, 25100]); n = len(x); box = []
+    J = go(tmp_path, x, n - 2, box); p = J["NAS100"]["open"]; m = box[0]
+    tp = [float(l.split("about ")[1].split(" ")[0].replace(",", "")) for l in m.split("\n") if l.startswith("TP")]
+    a = float(dip.prep(x.iloc[:n - 2].copy()).atr.iloc[-1])
+    assert len(tp) == 3 and all(abs(v - (p["entry"] + .75 * a * k)) <= .51 for k, v in zip((1, 2, 3), tp)) and m.count("(guide)") == 3
+    assert f"\nSL {p['stop_pts']:,} points" in m and "the rule's own" in m and "Time out: the 10th" in m and "What really closes it: the first day that closes above its 5-day average" in m and "TP: none" not in m
+    assert not any("tp" in k.lower() for k in p)                                  # nothing of it is kept in the book
+    a, b = tmp_path / "a", tmp_path / "b"; a.mkdir(); b.mkdir()                   # another step gives other words and the same trades
+    for d, s in ((a, .75), (b, 5.)):
+        monkeypatch.setattr(dip, "STEP", s)
+        for k in range(n - 4, n + 1):
+            go(d, x, k, [])
+    assert (a / "siglab/dip.json").read_text() == (b / "siglab/dip.json").read_text() and '"exit"' in (a / "siglab/dip.json").read_text()
