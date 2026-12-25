@@ -94,7 +94,7 @@ def fill(s, d, end, reach, now):
 def fell(closed):
     """has the record of finished trades fallen 20% from its best?"""
     w = np.cumprod([1.] + [1 + x["result"] / 100 for x in closed])
-    return bool((w / np.maximum.accumulate(w) - 1).min() <= DROP)
+    return bool((w <= (1 + DROP) * np.maximum.accumulate(w) + 1e-12).any())      # exactly 20% counts too
 
 
 def step(s, m, d, end, reach, now, level=None):
