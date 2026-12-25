@@ -110,80 +110,6 @@
     "holds": "price should be higher when the time is up",
     "level": null
    }
-  },
-  "c76f110ca8c348c2": {
-   "id": "c76f110ca8c348c2",
-   "strategy": "panic5m_watch",
-   "sym": "APTUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 14.479005,
-   "price": 0.3453276,
-   "placed_at": "2026-12-25T15:15:00+00:00",
-   "expires_at": "2026-12-25T15:30:00+00:00",
-   "hold_bars": 288,
-   "stop_price": 0.1726638,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-25T15:10:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r288 -4.79% <= own q10 -4.68%; sigma 0.207%",
-   "valid_for_bars": 3,
-   "ref_price": 0.3482,
-   "tf": "5m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-25T15:16:07.223535+00:00",
-    "enters": "if it falls to 0.3453 before Dec 25, 11:30 AM",
-    "why": "fell 4.8% in 24 hours, among its own worst tenth of days (4.7% or more). Such falls often overshoot",
-    "out": "at 0.1727 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "70 won, 151 lost, -2.17% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  },
-  "900c2a4f58fd46fa": {
-   "id": "900c2a4f58fd46fa",
-   "strategy": "panic5m_watch",
-   "sym": "ARBUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 47.447852,
-   "price": 0.10537885,
-   "placed_at": "2026-12-25T15:15:00+00:00",
-   "expires_at": "2026-12-25T15:30:00+00:00",
-   "hold_bars": 288,
-   "stop_price": 0.05268943,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-25T15:10:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r288 -5.34% <= own q10 -5.33%; sigma 0.225%",
-   "valid_for_bars": 3,
-   "ref_price": 0.10633,
-   "tf": "5m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-25T15:16:07.224233+00:00",
-    "enters": "if it falls to 0.1054 before Dec 25, 11:30 AM",
-    "why": "fell 5.3% in 24 hours, among its own worst tenth of days (5.3% or more). Such falls often overshoot",
-    "out": "at 0.05269 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "70 won, 151 lost, -2.17% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
   }
  },
  "positions": {
@@ -29921,9 +29847,9 @@
   "panic_h1": "2026-12-25T14:00:00+00:00",
   "panic_h3": "2026-12-25T14:00:00+00:00",
   "upscout_watch": "2026-12-25T14:00:00+00:00",
-  "breadth15m_watch": "2026-12-25T15:00:00+00:00",
-  "panic15m_watch": "2026-12-25T15:00:00+00:00",
-  "panic5m_watch": "2026-12-25T15:10:00+00:00",
+  "breadth15m_watch": "2026-12-25T15:15:00+00:00",
+  "panic15m_watch": "2026-12-25T15:15:00+00:00",
+  "panic5m_watch": "2026-12-25T15:25:00+00:00",
   "btc_gold_invvol": "2026-12-25T14:00:00+00:00"
  }
 }

@@ -1,4 +1,4 @@
-Updated 2026-12-25 15:16 UTC - paper only, no keys, no real orders
+Updated 2026-12-25 15:31 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -137,80 +137,6 @@ Updated 2026-12-25 15:16 UTC - paper only, no keys, no real orders
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "100 won, 172 lost, -1.68% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  },
-  {
-   "id": "c76f110ca8c348c2",
-   "strategy": "panic5m_watch",
-   "sym": "APTUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 14.479005,
-   "price": 0.3453276,
-   "placed_at": "2026-12-25T15:15:00+00:00",
-   "expires_at": "2026-12-25T15:30:00+00:00",
-   "hold_bars": 288,
-   "stop_price": 0.1726638,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-25T15:10:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r288 -4.79% <= own q10 -4.68%; sigma 0.207%",
-   "valid_for_bars": 3,
-   "ref_price": 0.3482,
-   "tf": "5m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-25T15:16:07.223535+00:00",
-    "enters": "if it falls to 0.3453 before Dec 25, 11:30 AM",
-    "why": "fell 4.8% in 24 hours, among its own worst tenth of days (4.7% or more). Such falls often overshoot",
-    "out": "at 0.1727 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "70 won, 151 lost, -2.17% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  },
-  {
-   "id": "900c2a4f58fd46fa",
-   "strategy": "panic5m_watch",
-   "sym": "ARBUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 47.447852,
-   "price": 0.10537885,
-   "placed_at": "2026-12-25T15:15:00+00:00",
-   "expires_at": "2026-12-25T15:30:00+00:00",
-   "hold_bars": 288,
-   "stop_price": 0.05268943,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-25T15:10:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r288 -5.34% <= own q10 -5.33%; sigma 0.225%",
-   "valid_for_bars": 3,
-   "ref_price": 0.10633,
-   "tf": "5m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-25T15:16:07.224233+00:00",
-    "enters": "if it falls to 0.1054 before Dec 25, 11:30 AM",
-    "why": "fell 5.3% in 24 hours, among its own worst tenth of days (5.3% or more). Such falls often overshoot",
-    "out": "at 0.05269 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "70 won, 151 lost, -2.17% average",
     "holds": "price should be higher when the time is up",
     "level": null
    }
@@ -586,26 +512,6 @@ Updated 2026-12-25 15:16 UTC - paper only, no keys, no real orders
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
-   "sym": "PHAUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-25T15:01:54Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "FORMUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-25T15:01:54Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
    "sym": "B2USDT",
    "reasons": [
     "3 positions/orders already open (max 3)"
@@ -704,6 +610,22 @@ Updated 2026-12-25 15:16 UTC - paper only, no keys, no real orders
    "margin_usdt": 5.0,
    "expires": "2026-12-25T15:30:00+00:00",
    "why": "r288 -5.34% <= own q10 -5.33%; sigma 0.225%"
+  },
+  {
+   "t": "2026-12-25T15:31:09Z",
+   "event": "expired",
+   "order": "c76f110ca8c348c2",
+   "sym": "APTUSDT",
+   "strategy": "panic5m_watch",
+   "price": 0.3453276
+  },
+  {
+   "t": "2026-12-25T15:31:09Z",
+   "event": "expired",
+   "order": "900c2a4f58fd46fa",
+   "sym": "ARBUSDT",
+   "strategy": "panic5m_watch",
+   "price": 0.10537885
   }
  ]
 }
