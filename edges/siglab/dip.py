@@ -97,7 +97,7 @@ def step(m, s, x, day, now, live):
         pts = round(3 * a); total = sum(t["net_pct"] for t in s["closed"] if t["sent"]) / 100; go = live and total > PAUSE
         s["open"] = dict(day=day, entry=round(c, 1), stop_pts=pts, sent=go, at=str(now)[:16], next_open=None)
         if go:
-            out.append(f"🟢 {m} BUY (swing trade, about 5 days)\nIndex at {c:,.0f}. Enter now, or {'when the market reopens on Sunday evening' if pd.Timestamp(day).weekday() == 4 else 'later this evening'}: both did as well in tests on real NAS100 CFD prices. After 3am New York, skip this one: by the US open about half the profit was gone.\nSL {pts:,} points below your entry (about {c - pts:,.0f}), the rule's own\n{guides(c, a, float(x.s5.iloc[-1]))}\n"
+            out.append(f"🟢 {m} BUY (swing trade, about 5 days)\nIndex at {c:,.0f}. Enter now, before 5pm New York. If you miss it, skip this one: by the next morning's open most of the profit has been gone.\nSL {pts:,} points below your entry (about {c - pts:,.0f}), the rule's own\n{guides(c, a, float(x.s5.iloc[-1]))}\n"
                        f"Why: 3 lower closes in a row inside a long-term uptrend.\nTested 2005-2026: 198 trades, 72% won, average +0.4%. NEW live, so keep it small.\n"
                        f"Size: 0.01 lot risks about ${pts * .01:,.0f} at the stop if 1 lot = $1 a point at your broker (check this first). Risk 1% of your account, 2% at most.\n"
                        f"The market can gap past the stop overnight: the worst case since 2005 lost 2.8 times the planned risk.")
@@ -107,7 +107,7 @@ def step(m, s, x, day, now, live):
 def main(state, now=None, get=fetch, send=notify):
     now = now or pd.Timestamp.now(tz="UTC"); ny = now.tz_convert("America/New_York"); root = Path(state) / "siglab"; root.mkdir(parents=True, exist_ok=True)
     f = root / "dip.json"; J = json.loads(f.read_text()) if f.exists() else {}
-    if ny.weekday() > 4 or not 13 <= ny.hour <= 19:                       # closes are at 16:00, or 13:00 on half days; an evening entry is as good as the close (E219)
+    if ny.weekday() > 4 or not 13 <= ny.hour <= 16:                       # closes are at 16:00, or 13:00 on half days
         return J
     day = f"{ny:%Y-%m-%d}"; msgs = []; L = ["# Dip signal", "", f"Updated {now:%Y-%m-%d %H:%M} UTC. Swing trades of a few days, about 9 a year on NAS100. US30 is paper only.", ""]
     for m, (sym, live) in MK.items():
@@ -119,7 +119,7 @@ def main(state, now=None, get=fetch, send=notify):
         except Exception as ex:
             print("dip", m, type(ex).__name__); continue
         late = (now - end) / pd.Timedelta("1min")
-        if not len(x) or x.index[-1] != day or late < 15 or (late > 240 and not s["open"]):   # late runs may still send an entry the same evening
+        if not len(x) or x.index[-1] != day or late < 15 or (late > 50 and not s["open"]):   # an exit may be late, an entry never (locked plan E195: 15 to 50 minutes after the close)
             continue
         new = step(m, s, x, day, now, live); opens(s, x); s["worst_fall"] = worst_fall(s["closed"]); y = prep(x.copy()); s["last"] = day; msgs += new
         s["status"] = dict(day=day, close=round(float(y.c.iloc[-1]), 1), avg200=round(float(y.s200.iloc[-1]), 1), lower_closes=int(np.argmax(~(y.c.diff() < 0).values[::-1])))
