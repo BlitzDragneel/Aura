@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 07:31 UTC
+Updated 2026-12-25 07:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -15,7 +15,7 @@ Updated 2026-12-25 07:31 UTC
 | AVAXUSD S2 | 39 | 0.05 | 0.38 | 0.718 | PROMISING |
 | AVAXUSD S3 | 39 | 0.12 | 0.94 | 0.744 | PROMISING |
 | AVAXUSD S4 | 40 | 0.068 | 0.54 | 0.7 | PROMISING |
-| AVAXUSD S5 | 25 | -0.171 | -1.19 | 0.64 | PAPER |
+| AVAXUSD S5 | 26 | -0.206 | -1.44 | 0.615 | PAPER |
 | AVAXUSD S6 | 30 | -0.067 | -0.4 | 0.6 | PAPER |
 | AVAXUSD S7 | 20 | -0.053 | -0.28 | 0.65 | PAPER |
 | BNBUSD S1 | 39 | -0.056 | -0.39 | 0.615 | PAPER |
@@ -23,7 +23,7 @@ Updated 2026-12-25 07:31 UTC
 | BNBUSD S3 | 37 | -0.185 | -1.34 | 0.541 | PAPER |
 | BNBUSD S4 | 40 | -0.302 | -2.55 | 0.55 | PAPER |
 | BNBUSD S5 | 22 | 0.128 | 0.78 | 0.773 | PROMISING |
-| BNBUSD S6 | 29 | 0.07 | 0.46 | 0.724 | PROMISING |
+| BNBUSD S6 | 30 | 0.031 | 0.21 | 0.7 | PROMISING |
 | BNBUSD S7 | 21 | -0.138 | -0.75 | 0.619 | PAPER |
 | BTCUSD S1 | 40 | -0.021 | -0.16 | 0.625 | PAPER |
 | BTCUSD S2 | 39 | 0.063 | 0.58 | 0.769 | PROMISING |
@@ -115,7 +115,7 @@ Updated 2026-12-25 07:31 UTC
 - 25 Dec 07:30 SUIUSD sell S5 @ 0.5853 SL 0.591264 → open
 - 25 Dec 07:30 LTCUSD sell S5 @ 42.24 SL 42.619 → open
 - 25 Dec 07:30 LINKUSD sell S5 @ 7.896 SL 7.9671 → open
-- 25 Dec 07:30 AVAXUSD sell S5 @ 5.938 SL 5.9849 → open
+- 25 Dec 07:30 AVAXUSD sell S5 @ 5.938 SL 5.9849 → closed SL -1.08R. Stopped out after 15 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 149 closed, avg -0.01R, 70% won.
 - 25 Dec 07:30 ADAUSD sell S5 @ 0.1313 SL 0.132679 → open
 - 25 Dec 07:30 DOGEUSD sell S5 @ 0.05016 SL 0.050646 → open
 - 25 Dec 07:30 XRPUSD sell S5 @ 0.8133 SL 0.821957 → open
@@ -135,7 +135,7 @@ Updated 2026-12-25 07:31 UTC
 - 25 Dec 07:00 ADAUSD buy S6 @ 0.1317 SL 0.130321 → open
 - 25 Dec 07:00 DOGEUSD buy S6 @ 0.05039 SL 0.049904 → open
 - 25 Dec 07:00 XRPUSD buy S6 @ 0.8174 SL 0.808743 → open
-- 25 Dec 07:00 BNBUSD buy S6 @ 467.65 SL 464.41 → open
+- 25 Dec 07:00 BNBUSD buy S6 @ 467.65 SL 464.41 → closed SL -1.09R. Stopped out after 42 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). Lesson so far: daily bias with the trend: 279 closed, avg -0.04R, 67% won.
 - 25 Dec 07:00 SOLUSD buy S6 @ 61.67 SL 61.084 → open
 - 25 Dec 07:00 ETHUSD buy S6 @ 1572.69 SL 1557.83 → open
 - 25 Dec 07:00 BTCUSD buy S6 @ 49710.0 SL 49260.77 → open
