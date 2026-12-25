@@ -1,10 +1,10 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 02:46 UTC
+Updated 2026-12-25 03:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
-| ADAUSD S1 | 39 | -0.002 | -0.01 | 0.667 | PAPER |
+| ADAUSD S1 | 40 | 0.002 | 0.02 | 0.675 | PROMISING |
 | ADAUSD S2 | 39 | -0.054 | -0.43 | 0.667 | PAPER |
 | ADAUSD S3 | 34 | 0.121 | 0.88 | 0.735 | PROMISING |
 | ADAUSD S4 | 40 | -0.233 | -1.92 | 0.575 | PAPER |
@@ -35,7 +35,7 @@ Updated 2026-12-25 02:46 UTC
 | DOGEUSD S1 | 39 | 0.256 | 2.21 | 0.821 | CONFIDENT |
 | DOGEUSD S2 | 39 | 0.018 | 0.14 | 0.692 | PROMISING |
 | DOGEUSD S3 | 38 | 0.089 | 0.66 | 0.711 | PROMISING |
-| DOGEUSD S4 | 39 | -0.156 | -1.21 | 0.59 | PAPER |
+| DOGEUSD S4 | 40 | -0.148 | -1.17 | 0.6 | PAPER |
 | DOGEUSD S5 | 22 | -0.046 | -0.26 | 0.636 | PAPER |
 | DOGEUSD S6 | 29 | -0.056 | -0.41 | 0.69 | PAPER |
 | DOGEUSD S7 | 21 | -0.06 | -0.39 | 0.714 | PAPER |
@@ -115,11 +115,11 @@ Updated 2026-12-25 02:46 UTC
 - 25 Dec 02:45 XAUUSD buy S4 @ 3642.2 SL 3634.92 → open
 - 25 Dec 02:00 AVAXUSD buy S1 @ 5.954 SL 5.8953 → open
 - 25 Dec 02:00 XAUUSD buy S1 @ 3643.4 SL 3636.11 → open
-- 25 Dec 01:45 ADAUSD buy S1 @ 0.1307 SL 0.1291 → open
+- 25 Dec 01:45 ADAUSD buy S1 @ 0.1307 SL 0.1291 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 535 closed, avg +0.03R, 67% won.
 - 25 Dec 01:00 XAGUSD buy S1 @ 42.65 SL 42.47 → open
 - 25 Dec 00:45 SUIUSD buy S4 @ 0.5808 SL 0.573836 → open
 - 25 Dec 00:45 AVAXUSD buy S4 @ 5.945 SL 5.8852 → open
-- 25 Dec 00:45 DOGEUSD buy S4 @ 0.04997 SL 0.049394 → open
+- 25 Dec 00:45 DOGEUSD buy S4 @ 0.04997 SL 0.049394 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 295 closed, avg -0.04R, 64% won.
 - 25 Dec 00:30 XAGUSD buy S4 @ 42.62 SL 42.439 → open
 - 25 Dec 00:15 ETHUSD buy S4 @ 1555.82 SL 1537.2 → open
 - 24 Dec 15:30 US30 buy S7 @ 50455.86 SL 50354.95 → open
