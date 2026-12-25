@@ -1380,3 +1380,14 @@ Rules from summaries and memory, the paper itself was not read.
 | With the first 60 minutes | -5.3 (-0.8) | -0.3 | -10 / -3 / -3 | -1.0 (-0.2) |
 | Against the first 60 minutes | -4.7 (-0.7) | +0.3 | 0 / -7 / -7 | -9.0 (-1.5) |
 The usual first move is 0.2 to 0.35%, and it does not say which way the afternoon ends, also not after the larger half of reactions. With E102, E205 and E217, Fed days are closed.
+
+## E224 NAS100 at night after a weak day (25 Dec 2026; four versions locked first): all FAIL; one is close, too thin after costs
+One-minute CFD prices 2011 to 13 Nov 2026, sold at 03:30 New York. Weak = the day fell; big = it fell by more than the average daily move. Net bp a night at 3 bp cost (weekly t):
+| Bought | NAS100 | 2011-15 / 2016-20 / 2021-26 | before costs | over other nights | US500 |
+|---|---|---|---|---|---|
+| 18:05 after a weak day | +2.7 (2.3) | +2.1 / +4.4 / +1.9 | +5.7 (4.9) | -0.1 (-0.1) | +3.0 (2.6) |
+| 18:05 after a big fall, about 43 a year | +6.0 (2.8) | +4.8 / +9.6 / +4.1 (1.3) | +9.0 (4.2) | +3.0 (1.4) | +6.2 (2.9), since 2021 +1.8 (0.6) |
+| 01:30 after a weak day | -0.2 (-0.2) | +0.4 / +0.2 / -1.0 | +2.8 (3.6) | -1.4 (-1.8) | -0.1 (-0.1) |
+| 01:30 after a big fall | +1.4 (1.1) | +3.3 / +1.9 / -0.6 | +4.4 (3.4) | 0.0 (0.0) | +2.1 (1.2) |
+Luck: 0.2% of random draws met the first marks. The night rise is real before costs (every night 18:05 to 03:30: NAS100 +4.1 bp, t 5.7; US500 +3.1, t 4.3), the size of a CFD spread, and has shrunk since 2021. The weak-day condition adds little on NAS100. Near miss = FAIL; not to be re-cut on these prices.
+Useful for the dip signal: after a fall, a buy at 18:05 or later that evening is on the right side of the night. Paper read from memory.

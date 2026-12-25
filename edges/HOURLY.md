@@ -53,4 +53,6 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Day trade, published noise band on NAS100: E221 FAIL after costs (gross +6 bp a day, t 5; net +2, t 1.7). Clean minutes: `edges/lib/histdata.py` (clock already corrected)
 - [x] Day trade, published 5-minute opening range on NAS100: E222 FAIL, both versions; +3 bp a trade before costs, nothing after. No more follow-the-day rules on index minutes
 - [x] The hours after a Fed decision on NAS100 minutes: E223, all four FAIL, a coin flip even before costs. Fed days are closed
-- [ ] NAS100 at night after a weak day: the published overnight drift (Boyarchenko, Larsen, Whelan: gains around the European open after sell-offs), bought in the evening or at 01:30 New York, sold 03:30. E83 tested whole nights without the weak-day condition
+- [x] NAS100 at night after a weak day: E224, all four FAIL. After a big fall +6 bp a night, t 2.8, fading since 2021. Short holds on index minutes are now closed: the effects are real and the size of the spread
+- [ ] Credit against stocks, NAS100 and US30, held 5 to 10 days (moves far larger than the cost): junk bonds (HYG or JNK against IEI, daily from 2007) weak while the index is near its high, and the reverse. Never tested here. Second set: foreign indices with the same US signal
+- [ ] Chip shares leading NAS100 (^SOX against ^NDX, daily from 1994): a strong or weak month of chips against the index, NAS100 held the next 5 to 20 days. Never tested here. Second set: ^GSPC, ^IXIC and foreign technology-heavy indices
