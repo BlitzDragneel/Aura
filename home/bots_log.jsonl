@@ -102953,3 +102953,7 @@
 {"t": "2026-12-25T07:01:42Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "TOSHIUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {"t": "2026-12-25T07:01:42Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "MEGAUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {"t": "2026-12-25T07:01:42Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "\u9f99\u867eUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-25T08:02:53Z", "event": "expired", "order": "3e28db860aec468c", "sym": "DGAIUSDT", "strategy": "panic_h1", "price": 0.64871673}
+{"t": "2026-12-25T08:02:54Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "ZILUSDT", "kind": "limit", "qty": 5144.985696, "price": 0.00097182, "ref": 0.001018, "stop": 0.00048591, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-25T11:00:00+00:00", "why": "r24 -7.5% <= own q10 -6.8%; sigma 2.32%"}
+{"t": "2026-12-25T08:02:56Z", "event": "order", "mode": "paper", "rule": "upscout_watch", "sym": "LTCUSDT", "kind": "market", "qty": 0.11762, "price": null, "ref": 42.51, "stop": 21.255, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-25T09:00:00+00:00", "why": "p_up_move 0.311 >= top-2% threshold 0.284"}
+{"t": "2026-12-25T08:02:56Z", "event": "filled", "mode": "paper", "strategy": "upscout_watch", "sym": "LTCUSDT", "qty": 0.11762, "price": 42.51, "exit_due": "2026-12-26T08:00:00+00:00", "stop": 21.255}
