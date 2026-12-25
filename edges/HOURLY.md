@@ -54,5 +54,5 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Day trade, published 5-minute opening range on NAS100: E222 FAIL, both versions; +3 bp a trade before costs, nothing after. No more follow-the-day rules on index minutes
 - [x] The hours after a Fed decision on NAS100 minutes: E223, all four FAIL, a coin flip even before costs. Fed days are closed
 - [x] NAS100 at night after a weak day: E224, all four FAIL. After a big fall +6 bp a night, t 2.8, fading since 2021. Short holds on index minutes are now closed: the effects are real and the size of the spread
-- [ ] Credit against stocks, NAS100 and US30, held 5 to 10 days (moves far larger than the cost): junk bonds (HYG or JNK against IEI, daily from 2007) weak while the index is near its high, and the reverse. Never tested here. Second set: foreign indices with the same US signal
+- [x] Junk bonds against NAS100 and US30, 5 to 10 days: E225, all four FAIL. Near miss: buy after credit outruns the index (t 2.7, nothing in 2014-19); do not re-cut
 - [ ] Chip shares leading NAS100 (^SOX against ^NDX, daily from 1994): a strong or weak month of chips against the index, NAS100 held the next 5 to 20 days. Never tested here. Second set: ^GSPC, ^IXIC and foreign technology-heavy indices

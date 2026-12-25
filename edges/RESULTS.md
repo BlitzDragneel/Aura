@@ -1391,3 +1391,14 @@ One-minute CFD prices 2011 to 13 Nov 2026, sold at 03:30 New York. Weak = the da
 | 01:30 after a big fall | +1.4 (1.1) | +3.3 / +1.9 / -0.6 | +4.4 (3.4) | 0.0 (0.0) | +2.1 (1.2) |
 Luck: 0.2% of random draws met the first marks. The night rise is real before costs (every night 18:05 to 03:30: NAS100 +4.1 bp, t 5.7; US500 +3.1, t 4.3), the size of a CFD spread, and has shrunk since 2021. The weak-day condition adds little on NAS100. Near miss = FAIL; not to be re-cut on these prices.
 Useful for the dip signal: after a fall, a buy at 18:05 or later that evening is on the right side of the night. Paper read from memory.
+
+## E225 Junk bonds against NAS100 and US30, held 5 to 10 days (25 Dec 2026; four versions locked first): all FAIL, one near miss
+Credit = HYG over IEI with dividends, daily, trades 2008 to 24 Dec 2026, both markets pooled. Net bp a trade (weekly t):
+| Version | all | 2008-13 / 2014-19 / 2020-26 | over the market's average day | 16 foreign indices |
+|---|---|---|---|---|
+| Index near its high, credit weaker over 20 days: short 10 sessions | -3 (-0.1) | +18 / +6 / -29 | +48 (1.9) | +12 (0.5) |
+| Index down over 20 days, credit stronger: buy 10 sessions | +50 (1.9) | +89 / +51 / +23 | -1 (-0.1) | +41 (1.7) |
+| Credit far stronger over 5 days than the index explains: buy 5 sessions | +48 (2.7) | +109 (3.9) / +1 (0.0) / +60 (1.7) | +22 (1.3) | +35 (2.3) |
+| Credit far weaker than the index explains: short 5 sessions | -40 (-1.7) | -67 / -59 / -10 | -14 (-0.6) | -25 (-1.3) |
+Luck for the family 0.3%. The third is a near miss: nothing in 2014-19, and more than half of it is the market's usual rise. NAS100 alone reads t 3.1 and US30 1.3; do not pick NAS100 out. JNK in place of HYG gives the same picture.
+Weak credit near a high meant smaller rises, not falls: no use for shorts.
