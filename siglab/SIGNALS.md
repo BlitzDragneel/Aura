@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 08:01 UTC
+Updated 2026-12-25 08:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -72,7 +72,7 @@ Updated 2026-12-25 08:01 UTC
 | SOLUSD S3 | 33 | 0.044 | 0.3 | 0.697 | PROMISING |
 | SOLUSD S4 | 39 | -0.037 | -0.31 | 0.692 | PAPER |
 | SOLUSD S5 | 26 | 0.052 | 0.35 | 0.731 | PROMISING |
-| SOLUSD S6 | 29 | -0.091 | -0.53 | 0.552 | PAPER |
+| SOLUSD S6 | 30 | -0.082 | -0.49 | 0.567 | PAPER |
 | SOLUSD S7 | 19 | 0.057 | 0.34 | 0.737 | PROMISING |
 | SUIUSD S1 | 39 | 0.132 | 1.03 | 0.744 | PROMISING |
 | SUIUSD S2 | 39 | -0.015 | -0.11 | 0.641 | PAPER |
@@ -112,6 +112,7 @@ Updated 2026-12-25 08:01 UTC
 
 ## Latest signals
 
+- 25 Dec 08:15 SOLUSD buy S4 @ 61.67 SL 61.076 → open
 - 25 Dec 08:00 BNBUSD buy S1 @ 467.7 SL 464.39 → open
 - 25 Dec 08:00 SOLUSD buy S1 @ 61.84 SL 61.246 → open
 - 25 Dec 07:30 SUIUSD sell S5 @ 0.5853 SL 0.591264 → closed SL -1.06R. Stopped out after 21 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 150 closed, avg -0.02R, 69% won.
@@ -138,7 +139,7 @@ Updated 2026-12-25 08:01 UTC
 - 25 Dec 07:00 DOGEUSD buy S6 @ 0.05039 SL 0.049904 → open
 - 25 Dec 07:00 XRPUSD buy S6 @ 0.8174 SL 0.808743 → open
 - 25 Dec 07:00 BNBUSD buy S6 @ 467.65 SL 464.41 → closed SL -1.09R. Stopped out after 42 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). Lesson so far: daily bias with the trend: 279 closed, avg -0.04R, 67% won.
-- 25 Dec 07:00 SOLUSD buy S6 @ 61.67 SL 61.084 → open
+- 25 Dec 07:00 SOLUSD buy S6 @ 61.67 SL 61.084 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 282 closed, avg -0.05R, 67% won.
 - 25 Dec 07:00 ETHUSD buy S6 @ 1572.69 SL 1557.83 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 280 closed, avg -0.05R, 66% won.
 - 25 Dec 07:00 BTCUSD buy S6 @ 49710.0 SL 49260.77 → closed TP2+BE +0.58R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 280 closed, avg -0.05R, 66% won.
 - 25 Dec 07:00 XAGUSD buy S6 @ 42.61 SL 42.43 → open
@@ -171,4 +172,3 @@ Updated 2026-12-25 08:01 UTC
 - 25 Dec 00:30 XAGUSD buy S4 @ 42.62 SL 42.439 → open
 - 25 Dec 00:15 ETHUSD buy S4 @ 1555.82 SL 1537.2 → open
 - 24 Dec 15:30 US30 buy S7 @ 50455.86 SL 50354.95 → open
-- 24 Dec 15:15 NAS100 buy S7 @ 28087.29 SL 27992.69 → closed SL -1.02R. Stopped out after 127 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 182 closed, avg +0.14R, 73% won.
