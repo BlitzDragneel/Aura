@@ -1995,7 +1995,7 @@ window.__omegaCostShare = function(commPct, plan){ var c = +commPct; if(!(c >= 0
 <!-- Mobile header (logo + hamburger) -->
 <header class="mobile-header">
 <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">☰</button>
-<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.126 · build 2026-12-24 21:00 UTC</small></div>
+<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.127 · build 2026-12-25 02:30 UTC</small></div>
 </header>
 <!-- Sidebar -->
 <nav class="sidebar" id="sidebar">
@@ -11793,7 +11793,7 @@ setInterval(renderOverview, 30000);
   // surviving a reload, repeats folded into one line), with what to do, and shown with the
   // self-test and storage state under Settings → Diagnostics. Anything that looks like a key or
   // token is blanked before it is stored.
-  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.126 \u00b7 build 2026-12-24 21:00 UTC';   // rewritten by the build stamp on every release
+  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.127 \u00b7 build 2026-12-25 02:30 UTC';   // rewritten by the build stamp on every release
   function redact(s){ return String(s==null?'':s).replace(/((?:api_?key|apikey|key|token|secret|auth|password)=)[^&\s"']+/gi,'$1…').replace(/sk-ant-[A-Za-z0-9_\-]+/g,'sk-ant-…').replace(/Bearer\s+[A-Za-z0-9._\-]+/g,'Bearer …').slice(0,300); }
   function fixFor(msg){ var m = String(msg);
     if(/quota|QuotaExceeded/i.test(m)) return 'Storage full: old simulated journal rows move to the archive automatically; export a backup if this repeats.';
@@ -23716,7 +23716,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function lsSet(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
   var LAST_KEY = 'omega_research_pkg_last_v1';
   function L(){ return window.OMEGA_LAB; }
-  var BUILD = 'v6.5.126 \u00b7 build 2026-12-24 21:00 UTC';   // rewritten by the build stamp on every release
+  var BUILD = 'v6.5.127 \u00b7 build 2026-12-25 02:30 UTC';   // rewritten by the build stamp on every release
   function buildStamp(){ return BUILD; }
   function status(row){
     if(!row) return 'NOT TESTED';
@@ -30124,7 +30124,7 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
 })();
 </script>
 <style id="homeNowCss">
-.hn-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 12px}@media(max-width:900px){.hn-grid{grid-template-columns:1fr}}
+.hn-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:0 0 12px}@media(max-width:900px){.hn-grid{grid-template-columns:1fr}}
 .hn-say{margin:0 0 8px;font-size:15px;line-height:1.45;color:var(--text)}.hn-row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--border);font-size:13px;color:var(--text)}.hn-row span{color:var(--text-dim);text-align:right}
 </style>
 <script>/* ═══ HOME, WHAT MATTERS FIRST; PAGES THAT START THEMSELVES (v6.5.126) ═══
@@ -30155,7 +30155,11 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
   function due(){ if(!R) return wait(); var K = {}, L = []; R.markets.forEach(function(m){ [m.next, m.big].forEach(function(e){ if(!e) return; var k = e.what + (e.utc || e.day), x = K[k]; if(!x){ x = K[k] = Object.assign({ m:[] }, e); L.push(x); } if(e.size && !x.size) x.size = e.size; x.big = x.big || e.big; x.m.push(m.market); }); });
     L.sort(function(a, b){ return Date.parse(a.utc || a.day) - Date.parse(b.utc || b.day); }); if(!L.length) return '<p class="hn-say">Nothing on the official calendar.</p>';
     return L.slice(0, 4).map(function(e){ return '<div class="hn-row"' + (e === L[0] ? ' style="border-top:0"' : '') + '><div><b>' + esc(e.what) + '</b><br><small class="om-meta">' + (e.m.length > 5 ? 'Every market' : esc(e.m.join(', '))) + (e.big ? ' \u00b7 can move them a lot' : '') + '</small></div><span>' + esc(when(e)) + (e.expected ? '<br>expected' : '') + '</span></div>'; }).join(''); }
-  function draw(){ var h = el('homeNow'); if(!h) return; var x = card('Moving now', 'all day and night', moving()) + card('The next hour', 'a range', hour()) + card('What\u2019s next', 'official dates', due()); if(h.__h !== x){ h.__h = x; h.innerHTML = x; } }
+  /* v6.5.127, a test: what was on record at the last unusual 5-minute move, from the server. never which way next */
+  function whyIt(){ var y = N && N.why, m = 'margin:0 0 8px'; if(!y.looked_utc) return '<p class="hn-say">Still starting. It looks every 5 minutes.</p>';
+    return (y.cards.length ? y.cards.map(function(c){ return '<p class="hn-say" style="margin-bottom:2px"><b>' + esc(c.market) + '</b> ' + pc(c.move_pct) + ' in 5 minutes. ' + esc(c.none ? 'No reason on record.' : c.why.join('. ') + '.') + '</p><p class="om-meta" style="' + m + '">' + esc(when(c)) + ' \u00b7 ' + c.times_usual + '\u00d7 usual.' + esc((c.also.length ? ' At the same time: ' + c.also.join('. ') + '.' : '') + (c.not_checked.length ? ' Not available then: ' + c.not_checked.join(', ') + '.' : '')) + '</p>'; }).join('') + '<p class="hn-say">' + esc(y.after) + '</p>' : '<p class="hn-say">No unusual 5-minute move in the last 4 hours.</p>') +
+      '<p class="om-meta" style="margin:0">A test: ' + y.saved + ' of ' + y.needs + ' big moves saved. A reason here was on record then, not proof.' + (y.missing.length ? '<br>Not available now: ' + esc(y.missing.map(function(q){ return q.what; }).join(', ')) + '.' : '') + '</p>'; }
+  function draw(){ var h = el('homeNow'); if(!h) return; var x = card('Moving now', 'all day and night', moving()) + (N && N.why ? card('Why it moved', 'a test', whyIt()) : '') + card('The next hour', 'a range', hour()) + card('What\u2019s next', 'official dates', due()); if(h.__h !== x){ h.__h = x; h.innerHTML = x; } }
   async function j(u){ var r = await fetch(u, { cache:'no-store' }); if(!r.ok) throw 0; return r.json(); }
   async function pull(){ if(busy || document.hidden || !window.OMEGA_LAPI) return; busy = true; var b = window.OMEGA_LAPI.root(), ok = 0;
     await Promise.all([j(b + '/watch/now.json').then(function(x){ if(!x || !x.health) return; N = x; ok++; }, function(){}), j(b + '/watch/next.json').then(function(x){ if(!Array.isArray(x.markets)) return; R = x; ok++; }, function(){})].concat(['BTCUSDT', 'ETHUSDT'].map(function(s){ return j('https://data-api.binance.vision/api/v3/ticker/price?symbol=' + s).then(function(x){ if(+x.price > 0) PX[s] = +x.price; }, function(){}); })));

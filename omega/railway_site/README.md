@@ -10,6 +10,7 @@ No secrets here: the owner's password and tokens are variables in Railway.
 | `alarm_site.ts`, `alarm_page.ts` | asks for prices every minute, logs, wakes the paper bot, chooses at most three phone alerts a day, page `/alarm` |
 | `range_core.ts`, `range_models.ts`, `range/` | the next hour's likely range (how far, never which way) and how it was learned |
 | `next_core.ts`, `next_site.ts`, `next_page.ts`, `calendar.ts` | what is due next in each market, page `/next` |
+| `why_it_moved.mjs`, `why_site.ts` | "Why it moved": what was on record at an unusual 5-minute move. The first is the research's own file, unchanged; the second gathers its inputs. A test |
 | `crash_core.ts`, `crash_site.ts` | when many coins fall sharply at once, saves each coin's real buying and selling prices (`/download/crash.csv`) |
 
 Change notes, 6.5.126 (24 December 2026)
@@ -34,3 +35,20 @@ Change notes, 24 December 2026
 - The alarm line only joins alarms of the same kind: a coin's five-minute jolt is no longer told as part of the day's move.
 - The next-hour range is worked out as soon as a late partner market's candle arrives, instead of being missing for that hour.
 - Known and left: the US labor office refuses an address after 25 questions a day. OMEGA asks about six times, but Railway's address is shared, so it can be refused. It asks again four hours later.
+
+## 25 December 2026, "Why it moved" (private build with OMEGA 6.5.127, not live)
+Every 5 minutes, 2 minutes after the window ends, for bitcoin, gold, euro, pound and US500: a move at least 6 times the middle of the last 20 at the same clock time makes a card. It is a test and never says which way next.
+
+| Input | Read from | When it is "not available" |
+|---|---|---|
+| 5-minute moves | the alarm's minute prices, one source per move; usual from 28 days of 5-minute closes | no price, or fewer than 10 earlier days. Shut markets are left out, not missing |
+| US30 | nothing: no free source gives the Dow index | always. US500's "US shares as a whole" can then never be named |
+| Scheduled news | the official dates and the weekly calendar, high impact only | weekly calendar not read for 2 days |
+| Bitcoin buys minus sells, dollars | Binance futures 5-minute candles: 2 x taker buy quote volume - quote volume, every trade counted. 28 days are read at each start | Binance doesn't answer |
+| Forced closes by side, dollars | `min.liqL/liqS` (Binance) + `vlq` (Bybit, OKX). liqL and side -1 = people who bet on a rise. Line: top 2 in 100 of both sides' 5-minute windows of the past week | under 3 days of record, or one exchange not heard for all 5 minutes |
+| Orders waiting within 0.25% | OKX full book every 5 minutes, as in the research. Usual: same hour, quarter-hour readings, at least 20 (about 5 days). Kept in `ser` as `book25_btc` | still learning, OKX silent, or the list ends before 0.25% |
+
+- Saved in two small tables on the volume OMEGA already has: `why` (each card, with the price 4 hours later and the 4-hour high to low against its usual) and `whyo` (ordinary moments, one short row per market each 5 minutes, about 13 MB a year, kept 400 days). No new service.
+- The score is at `/watch/page.json`, `why.score`: each name at big moves against ordinary moments of the same clock time, counting only moments when that input was available. Judged after 60 big moves, or 1 March 2027 if later.
+- When a card exists for the alarm's own jolt, the alarm's line says what was on record instead of its guess that a headline is likely.
+- NOT used: the cloud recorder's `taker_buy` and `taker_sell`. They hold one finished 5-minute bucket of OKX per 15-minute run, in contracts. Nothing in the app, the site, the Live API or the bots reads them; only `edges/lead/e170_book.py` did (its buy share).
