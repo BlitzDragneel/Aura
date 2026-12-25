@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 25 Dec 4:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 25 Dec 4:15 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 37 alarms, 5 with a rule firing, 7 early paper trades.
+Last 30 days: 38 alarms, 5 with a rule firing, 7 early paper trades.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 25 Dec 4:07 PM | OIL: one market, cause unknown | alarm | 9 min later | looked, no rule fired |  |  |  |
 | 25 Dec 10:47 AM | GBPUSD: one market, cause unknown | alarm | 15 min later | looked, no rule fired | BTC -0.03% | BTC +0.02% |  |
 | 25 Dec 10:40 AM | AAVE: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.77% | -0.25% |  |
 | 25 Dec 9:04 AM | BTC, ETH, SOL, BNB and 11 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | +0.32% | -0.38% |  |
@@ -25,7 +26,7 @@ Last 30 days: 37 alarms, 5 with a rule firing, 7 early paper trades.
 | 24 Dec 6:44 PM | DOGE: one market, cause unknown | alarm | 2 min later | looked, no rule fired | +0.96% | +0.72% |  |
 | 24 Dec 6:19 PM | SOL, XRP: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | -0.38% | +0.26% |  |
 | 24 Dec 4:15 PM | LTC: one market, cause unknown | alarm | 1 min later | looked, no rule fired | +1.32% | +1.68% |  |
-| 24 Dec 3:53 PM | AAVE: one market, cause unknown | alarm | 9 min later | panic_h1 fired on DGAI, CT | +0.65% | +1.79% |  |
+| 24 Dec 3:53 PM | AAVE: one market, cause unknown | alarm | 9 min later | panic_h1 fired on DGAI, CT | +0.65% | +1.79% | +1.82% |
 | 24 Dec 3:12 PM | OP: one market, cause unknown | alarm | 4 min later | looked, no rule fired | -0.59% | +1.16% | -0.20% |
 | 24 Dec 2:41 PM | ETH: one market, cause unknown | alarm | 5 min later | looked, no rule fired | -0.66% | +0.54% | +1.99% |
 | 24 Dec 2:38 PM | HBAR, DOT: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.80% | +0.34% | -0.36% |

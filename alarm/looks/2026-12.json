@@ -2132,6 +2132,11 @@
      "AAVE": 1.79,
      "BTC": 1.77,
      "ETH": 1.78
+    },
+    "24h": {
+     "AAVE": 1.82,
+     "BTC": 2.28,
+     "ETH": 2.81
     }
    }
   }
@@ -3864,6 +3869,60 @@
      "ETH": 0.02
     }
    }
+  }
+ },
+ {
+  "id": "20261225T2007Z-OIL",
+  "utc": "2026-12-25T20:07:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.2,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-25T20:16:06.182685+00:00",
+   "minutes_after_alarm": 9.1,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": -0.21,
+     "m15": -0.2,
+     "h1": -0.09,
+     "h4": -0.09,
+     "h24": 2.29,
+     "volume_times_usual": 0.3
+    },
+    "ETH": {
+     "m5": -0.17,
+     "m15": -0.14,
+     "h1": 0.06,
+     "h4": 0.04,
+     "h24": 2.85,
+     "volume_times_usual": 0.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ADA": 0.164,
+     "AAVE": 0.161,
+     "BCH": 0.159,
+     "AVAX": 0.149,
+     "OP": 0.147
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49336.7,
+    "ETH": 1573.73
+   },
+   "after": {}
   }
  }
 ]
