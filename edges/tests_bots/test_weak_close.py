@@ -209,3 +209,54 @@ def test_the_fall_counts_the_open_trade_but_the_stop_does_not():
         W.step(s, "US500", d[d.index <= day], ny(f"{day} 16:00"), None, ny(f"{day} 16:16"))
     assert s["open"] and not s["closed"] and not s.get("stopped")
     assert s["worst_fall_open"] == pytest.approx(100 * W.net(9., 7., "2026-12-24", "2026-12-28"), abs=.01)
+
+
+def test_all_tracked_unresolved_closes_are_retried_and_coverage_is_explicit():
+    old = dict(day="2026-12-24", exit_day="2026-12-28", result=1., reach_entry=None,
+               reach_entry_from=None, reach_exit=None, reach_exit_from=None, reach_result=None)
+    later = dict(day="2026-12-29", exit_day="2026-12-30", result=2., reach_entry=100.,
+                 reach_entry_from="next open", reach_exit=101., reach_exit_from="after the close", reach_result=.99)
+    legacy = dict(day="2026-12-23", exit_day="2026-12-24", result=0.)
+    s = dict(open=None, closed=[old, later, legacy])
+    d = pd.DataFrame(dict(o=[99., 100., 102., 101.]), index=["2026-12-24", "2026-12-28", "2026-12-29", "2026-12-30"])
+    end = ny("2026-12-30 16:00")
+    assert len(W.waiting(s)) == 2
+    assert W.reach_coverage(s["closed"]) == dict(total=3, priced=1, pending=1, legacy=1, outside_history=0)
+    W.fill(s, d, end, None, end + pd.Timedelta("16min"))
+    assert old["reach_entry"] == 100. and old["reach_exit"] == 102.
+    assert old["reach_result"] == round(100 * W.net(100., 102., "2026-12-28", "2026-12-29"), 3)
+    assert [x["result"] for x in s["closed"]] == [1., 2., 0.]
+    assert later["reach_result"] == .99 and "reach_result" not in legacy
+    assert W.reach_coverage(s["closed"]) == dict(total=3, priced=2, pending=0, legacy=1, outside_history=0)
+
+
+def test_old_missing_reference_day_is_not_filled_at_arbitrary_later_open():
+    t = dict(day="2026-01-02", exit_day="2026-01-05", result=1., reach_entry=None,
+             reach_entry_from=None, reach_exit=None, reach_exit_from=None, reach_result=None)
+    s = dict(open=None, closed=[t])
+    d = pd.DataFrame(dict(o=[100.]), index=["2026-12-30"])
+    end = ny("2026-12-30 16:00")
+    W.fill(s, d, end, None, end + pd.Timedelta("16min"))
+    assert t["reach_entry"] is None and t["reach_exit"] is None and t["reach_result"] is None
+    assert W.reach_coverage(s["closed"]) == dict(total=1, priced=0, pending=1, legacy=0, outside_history=1)
+
+
+@pytest.mark.parametrize("catchup", [False, True])
+def test_pause_prevents_reentry_on_breach_and_later_catchup_day(catchup):
+    ix = pd.bdate_range("2026-12-24", periods=12 if catchup else 11).strftime("%Y-%m-%d")
+    d = pd.DataFrame(dict(o=80., h=80., l=75., c=75.5), index=ix)
+    d.loc[ix[0], ["o", "h", "l", "c"]] = [100., 110., 99., 100.]
+    s = dict(last=ix[0], open=dict(day=ix[0], fund_entry=100., entry=100.), closed=[], missed=[])
+    end = ny(f"{ix[-1]} 16:00")
+    W.step(s, "US500", d, end, None, end + pd.Timedelta("16min"))
+    assert len(s["closed"]) == 1 and s["closed"][0]["result"] < -20.
+    assert s["stopped"] and s["open"] is None and s["last"] == ix[-1]
+
+
+def test_exact_twenty_percent_pause_latches():
+    s = dict(closed=[dict(result=-20.)])
+    W.check_stop(s)
+    assert s["stopped"]
+    s["closed"].append(dict(result=50.))
+    W.check_stop(s)
+    assert s["stopped"]
