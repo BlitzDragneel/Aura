@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 08:15 UTC
+Updated 2026-12-25 08:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@ Updated 2026-12-25 08:15 UTC
 | SUIUSD S1 | 39 | 0.132 | 1.03 | 0.744 | PROMISING |
 | SUIUSD S2 | 39 | -0.015 | -0.11 | 0.641 | PAPER |
 | SUIUSD S3 | 38 | -0.021 | -0.17 | 0.684 | PAPER |
-| SUIUSD S4 | 39 | -0.059 | -0.48 | 0.667 | PAPER |
+| SUIUSD S4 | 40 | -0.031 | -0.25 | 0.675 | PAPER |
 | SUIUSD S5 | 24 | 0.09 | 0.55 | 0.708 | PROMISING |
 | SUIUSD S6 | 29 | -0.233 | -1.47 | 0.517 | PAPER |
 | SUIUSD S7 | 18 | -0.004 | -0.02 | 0.667 | PAPER |
@@ -166,7 +166,7 @@ Updated 2026-12-25 08:15 UTC
 - 25 Dec 02:00 XAUUSD buy S1 @ 3643.4 SL 3636.11 → open
 - 25 Dec 01:45 ADAUSD buy S1 @ 0.1307 SL 0.1291 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 535 closed, avg +0.03R, 67% won.
 - 25 Dec 01:00 XAGUSD buy S1 @ 42.65 SL 42.47 → open
-- 25 Dec 00:45 SUIUSD buy S4 @ 0.5808 SL 0.573836 → open
+- 25 Dec 00:45 SUIUSD buy S4 @ 0.5808 SL 0.573836 → closed TP3 +1.08R. TP3 after 462 min (best 2.0R, worst -0.0R). Lesson so far: fib pullback with the trend: 297 closed, avg -0.03R, 64% won.
 - 25 Dec 00:45 AVAXUSD buy S4 @ 5.945 SL 5.8852 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 296 closed, avg -0.03R, 64% won.
 - 25 Dec 00:45 DOGEUSD buy S4 @ 0.04997 SL 0.049394 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 295 closed, avg -0.04R, 64% won.
 - 25 Dec 00:30 XAGUSD buy S4 @ 42.62 SL 42.439 → open

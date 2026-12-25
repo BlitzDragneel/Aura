@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-25T08:15:47.208652+00:00",
+ "asof": "2026-12-25T08:31:04.854528+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 49713.4,
-  "bar": "2026-12-25T08:00:00+00:00",
+  "price": 49810.9,
+  "bar": "2026-12-25T08:15:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 49713.4,
-    "ma20": 49534.6,
-    "ma50": 49220.907999999996,
-    "slope_atr": 0.25,
-    "bar": "2026-12-25T08:00:00+00:00"
+    "close": 49810.9,
+    "ma20": 49564.795,
+    "ma50": 49250.494000000006,
+    "slope_atr": 0.3,
+    "bar": "2026-12-25T08:15:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 4.55,
   "funding": {
-   "rate": -1.52782363338e-05,
+   "rate": -7.7542892569e-06,
    "next_time": 1798214400000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.28,
+    "p_big_move": 0.259,
     "flag": false,
     "detail": {
      "p_up_move": 0.138,
-     "p_down_move": 0.141
+     "p_down_move": 0.121
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -353,7 +353,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 49713.4; volatility regime normal (hourly ATR 0.967% of price, 32.5th percentile).",
+    "Price 49810.9; volatility regime normal (hourly ATR 0.967% of price, 32.5th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -364,6 +364,6 @@
    ]
   }
  ],
- "runs": 3892,
+ "runs": 3893,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
