@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 06:30 UTC
+Updated 2026-12-25 06:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-25 06:30 UTC
 
 ## Latest signals
 
+- 25 Dec 06:45 ADAUSD buy S4 @ 0.1321 SL 0.130693 → open
 - 25 Dec 06:15 XAUUSD sell S2 @ 3641.2 SL 3648.48 → open
 - 25 Dec 05:45 DOGEUSD buy S2 @ 0.05045 SL 0.049917 → open
 - 25 Dec 05:30 SUIUSD buy S2 @ 0.5893 SL 0.582807 → open
@@ -171,4 +172,3 @@ Updated 2026-12-25 06:30 UTC
 - 24 Dec 07:30 DOGEUSD buy S5 @ 0.0501 SL 0.049701 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 185 closed, avg +0.07R, 69% won.
 - 24 Dec 07:30 XRPUSD buy S5 @ 0.7872 SL 0.781464 → closed TP2+BE +0.46R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 184 closed, avg +0.07R, 68% won.
 - 24 Dec 07:30 BNBUSD buy S5 @ 458.71 SL 456.07 → closed TP3 +1.19R. TP3 after 61 min (best 2.1R, worst -0.1R). Lesson so far: session drive with the trend: 178 closed, avg +0.04R, 67% won.
-- 24 Dec 07:30 SOLUSD buy S5 @ 59.77 SL 59.254 → closed TP3 +0.91R. TP3 after 121 min (best 1.6R, worst -0.3R). Lesson so far: session drive with the trend: 182 closed, avg +0.06R, 68% won.
