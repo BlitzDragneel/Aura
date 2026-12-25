@@ -3068,5 +3068,135 @@
    },
    "after": {}
   }
+ },
+ {
+  "id": "20261225T1036Z-ETH",
+  "utc": "2026-12-25T10:36:00+00:00",
+  "market": "ETH",
+  "markets": [
+   "ETH",
+   "DOT"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.1,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-25T10:46:24.187960+00:00",
+   "minutes_after_alarm": 10.4,
+   "saw": {
+    "ETH": {
+     "m5": -0.37,
+     "m15": 0.45,
+     "h1": 1.11,
+     "h4": 2.81,
+     "h24": 2.93,
+     "volume_times_usual": 8.0
+    },
+    "DOT": {
+     "m5": -0.4,
+     "m15": 0.54,
+     "h1": 0.78,
+     "h4": 2.83,
+     "h24": 1.71,
+     "volume_times_usual": 7.7
+    },
+    "BTC": {
+     "m5": -0.15,
+     "m15": 0.08,
+     "h1": 0.54,
+     "h4": 1.72,
+     "h24": 4.56,
+     "volume_times_usual": 3.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "BCH": 0.299,
+     "SEI": 0.277,
+     "BNB": 0.275,
+     "ADA": 0.263,
+     "APT": 0.263
+    },
+    "firing": [
+     "BCH"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ETH": 1615.93,
+    "DOT": 0.5778,
+    "BTC": 50515.0
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261225T1038Z-DOT",
+  "utc": "2026-12-25T10:38:00+00:00",
+  "market": "DOT",
+  "markets": [
+   "DOT",
+   "ETH"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.7,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-25T10:46:24.189445+00:00",
+   "minutes_after_alarm": 8.4,
+   "saw": {
+    "DOT": {
+     "m5": -0.4,
+     "m15": 0.54,
+     "h1": 0.78,
+     "h4": 2.83,
+     "h24": 1.71,
+     "volume_times_usual": 7.7
+    },
+    "ETH": {
+     "m5": -0.37,
+     "m15": 0.45,
+     "h1": 1.11,
+     "h4": 2.81,
+     "h24": 2.93,
+     "volume_times_usual": 8.0
+    },
+    "BTC": {
+     "m5": -0.15,
+     "m15": 0.08,
+     "h1": 0.54,
+     "h4": 1.72,
+     "h24": 4.56,
+     "volume_times_usual": 3.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "BCH": 0.299,
+     "SEI": 0.277,
+     "BNB": 0.275,
+     "ADA": 0.263,
+     "APT": 0.263
+    },
+    "firing": [
+     "BCH"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "DOT": 0.5778,
+    "ETH": 1615.93,
+    "BTC": 50515.0
+   },
+   "after": {}
+  }
  }
 ]
