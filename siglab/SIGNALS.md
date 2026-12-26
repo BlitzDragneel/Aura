@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-26 06:45 UTC
+Updated 2026-12-26 07:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -93,14 +93,14 @@ Updated 2026-12-26 06:45 UTC
 | XAGUSD S3 | 39 | 0.025 | 0.23 | 0.667 | PROMISING |
 | XAGUSD S4 | 41 | -0.263 | -2.71 | 0.488 | PAPER |
 | XAGUSD S5 | 25 | -0.072 | -0.53 | 0.64 | PAPER |
-| XAGUSD S6 | 29 | -0.366 | -3.15 | 0.586 | PAPER |
+| XAGUSD S6 | 30 | -0.332 | -2.83 | 0.6 | PAPER |
 | XAGUSD S7 | 22 | -0.366 | -2.26 | 0.455 | PAPER |
 | XAUUSD S1 | 40 | 0.132 | 1.21 | 0.75 | PROMISING |
 | XAUUSD S2 | 40 | -0.187 | -1.75 | 0.6 | PAPER |
 | XAUUSD S3 | 38 | -0.013 | -0.14 | 0.763 | PAPER |
 | XAUUSD S4 | 40 | 0.051 | 0.47 | 0.7 | PROMISING |
 | XAUUSD S5 | 26 | -0.018 | -0.13 | 0.731 | PAPER |
-| XAUUSD S6 | 29 | -0.053 | -0.36 | 0.655 | PAPER |
+| XAUUSD S6 | 30 | -0.039 | -0.27 | 0.667 | PAPER |
 | XAUUSD S7 | 23 | 0.05 | 0.38 | 0.783 | PROMISING |
 | XRPUSD S1 | 41 | 0.251 | 2.01 | 0.78 | CONFIDENT |
 | XRPUSD S2 | 41 | 0.111 | 0.92 | 0.756 | PROMISING |
