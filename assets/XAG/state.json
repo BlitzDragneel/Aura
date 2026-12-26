@@ -5,7 +5,7 @@
 "since": "2026-12-26T11:01:09.831528+00:00",
 "previous": "WATCH",
 "reasons": [
-"scout: 52% chance of a big move in 4 h (top of its range; direction unknown)",
+"scout: 55% chance of a big move in 4 h (top of its range; direction unknown)",
 "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
 ],
 "plain": "Big-move risk, direction unknown. Watch only: no tested rule is calling a trade.",
@@ -35,14 +35,6 @@
 "open_calls": [],
 "closed_calls": [],
 "pending": [
-{
-"t": "2026-12-19T12:00:00+00:00",
-"price": 43.0,
-"horizon": "hold",
-"thr": 0.03,
-"watch": false,
-"p": null
-},
 {
 "t": "2026-12-19T13:00:00+00:00",
 "price": 43.0,
@@ -1190,14 +1182,6 @@
 {
 "t": "2026-12-25T12:00:00+00:00",
 "price": 42.75,
-"horizon": "swing",
-"thr": 0.01,
-"watch": false,
-"p": 0.23
-},
-{
-"t": "2026-12-25T12:00:00+00:00",
-"price": 42.75,
 "horizon": "hold",
 "thr": 0.03,
 "watch": false,
@@ -1510,14 +1494,6 @@
 {
 "t": "2026-12-26T08:00:00+00:00",
 "price": 42.75,
-"horizon": "day",
-"thr": 0.004,
-"watch": false,
-"p": 0.248
-},
-{
-"t": "2026-12-26T08:00:00+00:00",
-"price": 42.75,
 "horizon": "swing",
 "thr": 0.01,
 "watch": false,
@@ -1602,29 +1578,53 @@
 "thr": 0.03,
 "watch": false,
 "p": null
+},
+{
+"t": "2026-12-26T12:00:00+00:00",
+"price": 42.8,
+"horizon": "day",
+"thr": 0.004,
+"watch": true,
+"p": 0.547
+},
+{
+"t": "2026-12-26T12:00:00+00:00",
+"price": 42.8,
+"horizon": "swing",
+"thr": 0.01,
+"watch": false,
+"p": 0.206
+},
+{
+"t": "2026-12-26T12:00:00+00:00",
+"price": 42.8,
+"horizon": "hold",
+"thr": 0.03,
+"watch": false,
+"p": null
 }
 ],
 "forward": {
 "day": {
-"n": 975,
+"n": 976,
 "big": 132,
 "watch_n": 225,
 "watch_big": 21,
-"brier": 133.1517699999998,
+"brier": 133.2132739999998,
 "brier_base": 0.0,
-"scout_n": 975
+"scout_n": 976
 },
 "swing": {
-"n": 955,
+"n": 956,
 "big": 266,
 "watch_n": 91,
 "watch_big": 18,
-"brier": 217.0011879999997,
+"brier": 217.0540879999997,
 "brier_base": 0.0,
-"scout_n": 955
+"scout_n": 956
 },
 "hold": {
-"n": 803,
+"n": 804,
 "big": 199,
 "watch_n": 0,
 "watch_big": 0,
@@ -1634,7 +1634,7 @@
 }
 },
 "calls_record": {},
-"runs": 4011,
+"runs": 4012,
 "created": "2026-11-15T06:42:40",
-"last_run": "2026-12-26T12:45:57.396423+00:00"
+"last_run": "2026-12-26T13:01:12.473156+00:00"
 }
