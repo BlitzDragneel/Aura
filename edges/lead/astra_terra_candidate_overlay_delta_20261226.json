@@ -1,0 +1,106 @@
+{
+  "state": "draft overlay of unchanged graph; old LUNA exact source cessation candidate added; no membership approval or return score",
+  "changed_segment": {
+    "segment_id": "LUNAUSDT@preexisting_unknown_start",
+    "symbol": "LUNAUSDT",
+    "from_utc": null,
+    "until_utc": "2022-05-13T00:40:00Z",
+    "review_state": "draft",
+    "known_at": null,
+    "reason": "first listing / class source must be reviewed",
+    "last_positive_bar_start_candidate": "2022-05-13T00:35:00Z",
+    "end_unknown": false,
+    "end_candidate_source": "https://www.binance.com/en/support/announcement/detail/514e0ba636e843bda47d5d740b7dadf4",
+    "end_candidate_archive_sha256": "1c66798a574c1fb524ed198b84ff62fd77c3d741548a9d46edeafc44f9f0c22e",
+    "end_publication_utc_candidate": "2022-05-13T00:28:45.571000Z",
+    "end_review_state": "draft_current_source_and_archive_match"
+  },
+  "changed_event": {
+    "identity_row": 9,
+    "kind_candidate": "fork_or_multi_in_reset",
+    "symbols": [
+      "LUNAUSDT",
+      "LUNCUSDT",
+      "USTUSDT",
+      "USTCUSDT"
+    ],
+    "from_segments": [
+      "LUNAUSDT@preexisting_unknown_start"
+    ],
+    "to_segments": [
+      "LUNAUSDT@2022-05-31T06:00:00Z",
+      "LUNCUSDT@2022-09-09T08:00:00Z"
+    ],
+    "ratio_candidate": null,
+    "ratio_literal_candidates": [],
+    "boundary_source_time_candidates": [
+      {
+        "symbol": "LUNAUSDT",
+        "kind": "resume",
+        "notice_utc": "2022-05-31T06:00:00Z",
+        "source_candidates": [
+          {
+            "article_code": "d044a6742e484b77a170111460b0eed3",
+            "publication_utc": "2022-05-28T15:17:09.671000Z",
+            "match": "literal time token; spot-role semantic review needed",
+            "amendments": [
+              {
+                "amendment_date_as_displayed": "2022-05-31",
+                "field": "identity_history",
+                "fact_paraphrase": "new LUNA chart can contain old Terra Classic trading history; do not stitch",
+                "upper_bound_utc_candidate": "2022-06-01T00:00:00Z",
+                "exact_amendment_timestamp": null,
+                "affects_identity_timing_or_history_review": true
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "symbol": "LUNAUSDT",
+        "kind": "cease",
+        "notice_utc": "2022-05-13T00:40:00Z",
+        "source_candidates": [
+          {
+            "article_code": "514e0ba636e843bda47d5d740b7dadf4",
+            "publication_utc": "2022-05-13T00:28:45.571000Z",
+            "match": "current official notice explicitly names old LUNA/USDT spot cessation, archive verified no later positive bars",
+            "amendments": []
+          }
+        ]
+      }
+    ],
+    "revision_schedule_evidence": null,
+    "coverage_flags": [
+      "old_luna_and_lunc_separate_exact_boundary_in_identity_note; UST/USTC_class_pending",
+      "old_luna_cessation_current_source_match_draft"
+    ],
+    "known_at": null,
+    "review_state": "draft",
+    "note": "literal matches not semantic proof; source-known fields intentionally unknown until exact join claim reviewed",
+    "supplemental_pending_class_ust_cessation": {
+      "symbol": "USTUSDT",
+      "kind": "cease",
+      "notice_utc": "2022-05-13T00:50:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/514e0ba636e843bda47d5d740b7dadf4"
+      ],
+      "identity_row": 9,
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/USTUSDT/5m/USTUSDT-5m-2022-05-13.zip",
+      "status": "verified",
+      "sha256": "98b9db2154df9fa7638c329eeb19c86a81abafca45683defbef5f233cdcd8584",
+      "positive_bars": 10,
+      "positive_trade_count": 69904,
+      "first_positive_start": "2022-05-13T00:00:00+00:00",
+      "last_positive_start": "2022-05-13T00:45:00+00:00",
+      "contradicting_notice_bars": 0,
+      "publication_utc": "2022-05-13T00:28:45.571000Z",
+      "notice_lead_seconds": 1274.429,
+      "semantic_review": "explicit separately labeled spot pairs, not margin, convert, or BUSD",
+      "known_at": null,
+      "mapping_approved": false
+    }
+  },
+  "unchanged_segment_count": 120,
+  "unchanged_edges": 63
+}
