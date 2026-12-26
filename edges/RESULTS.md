@@ -1478,3 +1478,11 @@ Net bp a trade (t by week or month):
 | Bitcoin funds at 4 PM New York | | 2024-26: -6 | FAIL |
 | New coins sold against bitcoin | | 100 coins: -830 (-0.7), 66% won | No lead. A few runaways wipe it out |
 The known clocks paid until about 2016-19 and stopped. Month-end bond buying is the one still there.
+
+## E230 Hold the strongest of the five for a month (26 Dec 2026; two versions locked first): both FAIL
+NAS100, US30, gold, silver, and Bitcoin once it has 6 months of prices. Each month end, buy the best of the last 6 months if it rose. Mar 2001 to 23 Dec 2026, after costs and financing. % a month (t):
+| Ranked on | 2001-08 / 2009-17 / 2018-26 | 2005-26 | over holding all five, 2005-26 / 2018-26 | best 4 of 19 foreign markets, over all 19 | worst drop |
+|---|---|---|---|---|---|
+| Plain 6-month return | -0.15 / +4.76 / +0.94 | +2.33 (2.7) | +1.42 (2.1) / +0.04 (0.0) | +0.15 (0.8) | -71% |
+| Return per unit of risk | -0.13 / +3.71 / +1.05 | +1.98 (2.6) | +1.06 (1.7) / +0.15 (0.1) | +0.13 (0.8) | -62% |
+Luck for the family 1.7%. Without its Bitcoin months the rule makes +0.2 to +0.3% a month (t 0.5 to 0.7). It is a bet on Bitcoin's early years. Holding all five equally made +0.8% a month (t 2.6), worst drop -36%.
