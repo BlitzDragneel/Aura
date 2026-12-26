@@ -1,4 +1,4 @@
-Updated 2026-12-26 15:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-26 16:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-26 15:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-26T14:00:00+00:00",
+ "last_bar": "2026-12-26T15:00:00+00:00",
  "resting_orders": [
   {
    "id": "5d5a810d3f604d00",
@@ -63,6 +63,43 @@ Updated 2026-12-26 15:46 UTC - paper only, no keys, no real orders
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "36 won, 58 lost, -3.73% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "1fda05415cf04b52",
+   "strategy": "panic_h1",
+   "sym": "INITUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 28.081994,
+   "price": 0.17805004,
+   "placed_at": "2026-12-26T16:00:00+00:00",
+   "expires_at": "2026-12-26T19:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.08902502,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-26T15:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -21.3% <= own q10 -15.2%; sigma 7.83%",
+   "valid_for_bars": 3,
+   "ref_price": 0.20822,
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-26T16:01:48.434716+00:00",
+    "enters": "if it falls to 0.1781 before Dec 26, 3:00 PM",
+    "why": "fell 21.3% in 24 hours, among its own worst tenth of days (15.2% or more). Such falls often overshoot",
+    "out": "at 0.08903 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "36 won, 59 lost, -3.70% average",
     "holds": "price should be higher when the time is up",
     "level": null
    }
@@ -122,47 +159,6 @@ Updated 2026-12-26 15:46 UTC - paper only, no keys, no real orders
    "entry_bar": "2026-12-01T23:00:00+00:00",
    "tf": "1h",
    "src_tf": "1h"
-  },
-  {
-   "id": "fa7fc28532894e5a",
-   "strategy": "panic_h1",
-   "sym": "ZILUSDT",
-   "side": "long",
-   "qty": 4794.599363,
-   "entry": 0.00104284,
-   "entry_time": "2026-12-25T16:00:00+00:00",
-   "exit_due": "2026-12-26T16:00:00+00:00",
-   "stop_price": 0.00052142,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r24 -11.1% <= own q10 -6.8%; sigma 2.18%",
-   "entry_bar": "2026-12-25T15:00:00+00:00",
-   "tf": "1h",
-   "src_tf": "1h",
-   "plan": {
-    "written": "2026-12-25T14:01:32.641464+00:00",
-    "enters": "if it falls to 0.001043 before Dec 25, 1:00 PM",
-    "why": "fell 11.1% in 24 hours, among its own worst tenth of days (6.8% or more). Such falls often overshoot",
-    "out": "at 0.0005214 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "34 won, 58 lost, -3.98% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-25T16:02:43.546530+00:00",
-   "entry_late_min": 2.7,
-   "entry_reach_price": 0.0010482
   },
   {
    "id": "386e35382cda43d1",
@@ -370,46 +366,9 @@ Updated 2026-12-26 15:46 UTC - paper only, no keys, no real orders
    "entry_reach_price": 5.702
   }
  ],
- "closed_trades": 910,
- "today_pnl_paper": 0.26982000000000006,
+ "closed_trades": 911,
+ "today_pnl_paper": 0.20236000000000004,
  "recent_log": [
-  {
-   "t": "2026-12-26T14:46:05Z",
-   "event": "expired",
-   "order": "ac1dc419d2a24480",
-   "sym": "AVAXUSDT",
-   "strategy": "panic5m_watch",
-   "price": 5.67952748
-  },
-  {
-   "t": "2026-12-26T14:46:05Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "DOTUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-26T14:46:05Z",
-   "event": "ignored_busy",
-   "rule": "panic15m_watch",
-   "sym": "DOTUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-26T14:46:05Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "DOTUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-26T15:01:28Z",
-   "event": "expired",
-   "order": "e71fa92ed28947d5",
-   "sym": "DOTUSDT",
-   "strategy": "panic5m_watch",
-   "price": 0.53577479
-  },
   {
    "t": "2026-12-26T15:01:28Z",
    "event": "order",
@@ -465,6 +424,59 @@ Updated 2026-12-26 15:46 UTC - paper only, no keys, no real orders
    "sym": "ADAUSDT",
    "strategy": "panic15m_watch",
    "price": 0.12602852
+  },
+  {
+   "t": "2026-12-26T16:01:48Z",
+   "event": "closed",
+   "mode": "paper",
+   "strategy": "panic_h1",
+   "sym": "ZILUSDT",
+   "price": 0.0010295,
+   "reason": "time",
+   "pnl_usdt": -0.06746
+  },
+  {
+   "t": "2026-12-26T16:01:48Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "HOMEUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-26T16:01:48Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "INITUSDT",
+   "kind": "limit",
+   "qty": 28.081994,
+   "price": 0.17805004,
+   "ref": 0.20822,
+   "stop": 0.08902502,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-26T19:00:00+00:00",
+   "why": "r24 -21.3% <= own q10 -15.2%; sigma 7.83%"
+  },
+  {
+   "t": "2026-12-26T16:01:48Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "TRUTHUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-26T16:01:48Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "XDPUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
   }
  ]
 }
