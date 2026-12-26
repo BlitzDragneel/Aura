@@ -85,7 +85,53 @@ main .hint{font-size:13px;} .bar button{font-size:12px;min-height:56px;} .tag{fo
   <nav class="tabs" id="tabs"></nav>
   <div class="clock" id="clock">—</div>
 </div></header>
-<main>
+<main><style>
+#studio,#launch{--pop:#ffc674;--deep:#14243a;font:15px/1.45 system-ui;color:#f6fffa}
+#studio{margin:0 auto 18px;border-radius:21px;background:radial-gradient(ellipse at 93% -20%,#ffffff1a,transparent 65%),var(--deep);padding:clamp(16px,3vw,30px);box-shadow:0 9px 24px #08172919}
+#studio *{box-sizing:border-box}
+#studio .line{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+#studio b,#studio label{display:block;color:#c7d6db;font:600 12px/1.5 system-ui}
+#studio .cap{font:700 11px monospace;color:var(--pop);letter-spacing:2px}
+#studio h2{color:white;font:650 clamp(24px,4vw,35px)/1.15 system-ui;letter-spacing:-1px;margin:10px 0}
+#studio button,#studio select,#studio input,#launch button{margin:0;min-height:42px;padding:9px 13px;border-radius:11px;border:1px solid #ffffff42;background:#ffffff0d;color:white;font:600 14px system-ui;cursor:pointer;max-width:100%}
+#studio option{background:#112432;color:white}
+#studio button:hover,#studio button[aria-expanded=true],#studio button.primary{background:var(--pop);color:#101c25}
+#studio .gridx{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(138px,100%),1fr));gap:12px;margin:14px 0}
+#studio input,#studio select{display:block;width:100%;margin-top:5px;min-width:0}
+#studio [hidden]{display:none!important}
+#studio .fold{border-top:1px solid #ffffff36;margin-top:16px;padding-top:14px}
+#studio output{display:block;font:600 16px/1.6 system-ui;color:var(--pop);overflow-wrap:anywhere}
+#studio .note{font:13px/1.5 system-ui;color:#c9d6db;margin-top:8px}
+#studio .spark{width:116px;color:var(--pop)}
+#studio .meter{height:7px;background:#ffffff29;border-radius:7px;margin:10px 0}
+#studio .meter div{height:100%;background:var(--pop);border-radius:7px}
+#launch{position:fixed;inset:0;z-index:2147483000;background:radial-gradient(ellipse at center,var(--deep),#040c15);display:grid;place-content:center;text-align:center;animation:leaveX .32s 1.55s forwards}
+#launch svg{width:170px;margin:auto;color:var(--pop);stroke-dasharray:280;animation:drawX 1.3s ease-out}
+#launch div{font:800 clamp(32px,8vw,62px) system-ui;letter-spacing:.12em;animation:riseX .75s ease-out}
+#launch button{margin:24px auto}
+@keyframes drawX{from{stroke-dashoffset:280}}@keyframes riseX{from{transform:translateY(12px);opacity:0}}@keyframes leaveX{to{opacity:0;visibility:hidden}}
+@media(prefers-reduced-motion:reduce){#launch{display:none}}
+html[data-skin=night]{background:#10141b;filter:invert(1) hue-rotate(180deg)}
+html[data-skin=night] :is(#studio,#launch,img,canvas,video){filter:hue-rotate(180deg) invert(1)}
+html[data-skin=contrast] body{filter:contrast(1.22)}
+html[data-space=tight] main :is(section,article,.card){padding:10px!important;margin-bottom:7px!important}
+@media(max-width:540px){#studio .spark{display:none}#studio .gridx{grid-template-columns:repeat(2,minmax(0,1fr))}#studio button{padding:9px 10px}#studio .cap{letter-spacing:1px}}
+</style>
+<div id="studio">
+<div class="line"><span class="cap">OMEGA &nbsp; / &nbsp; PAPER</span><button data-fold="pref">⚙ Display</button></div>
+<div class="line"><h2>Futures workspace</h2><svg class="spark" aria-hidden="true" viewBox="0 0 160 48"><path d="M2 27H29L41 12L56 38L79 4L97 43L112 18L125 27H158" stroke="currentColor" stroke-width="4" fill="none"/></svg></div>
+<div class="line"><button class="primary" data-fold="work">Stress test</button><button id="jump">Evidence</button><button id="exportx">Export CSV</button></div>
+<div class="fold" id="pref" hidden><div class="gridx">
+<label>Appearance<select id="skin"><option value="classic">Original</option><option value="night">Night filter</option><option value="contrast">High contrast</option></select></label>
+<label>Scale<select id="size"><option>100%</option><option>110%</option><option>120%</option></select></label>
+<label>Layout<select id="space"><option value="airy">Comfortable</option><option value="tight">Compact</option></select></label>
+<label>Opening animation<select id="motion"><option>On</option><option>Off</option></select></label>
+<label>Start view<select id="start"><option>Default</option><option>Today</option><option>Chart</option><option>Signals</option><option>Desks</option><option>Risk</option><option>Evidence</option></select></label></div>
+<button id="restore">Reset display</button> <button id="replay">Replay intro</button><div class="note" id="saveHint">Preferences stay on this device. Start view applies on reopening.</div></div>
+<div class="fold" id="work" hidden><div class="gridx"><label>Margin · USDT<input type="number" id="marginx" min="0" step="any" value="2"></label><label>Isolated leverage<select id="levx"><option>10</option><option>15</option><option>20</option><option>25</option></select></label><label>Adverse move %<input type="number" min="0" step="any" id="movex" value="1"></label><label>Total costs %<input type="number" min="0" step="any" id="costx" value="0.20"></label></div><output id="summaryx" aria-live="polite"></output><div class="meter"><div id="barx"></div></div><div id="detailx" class="note"></div></div>
+<div id="stampx" class="note">Paper scenario • Check source timestamps before interpreting market data.</div>
+</div>
+
   <section class="page" id="page-today"><div id="todayBody"></div><div id="ordersNote"></div><div id="ticketsBody"></div><div id="todayMore"></div><div id="evBody"></div></section>
   <section class="page" id="page-chart"><h2 class="pg">Chart</h2><p class="pg-sub">One coin at a time: candles, who is buying, where the liquidity sits, the book, and today’s plan drawn as zones.</p><div id="cockpitBody"></div><div id="mreadBody"></div></section>
   <section class="page" id="page-signals"><h2 class="pg">Signals</h2><p class="pg-sub">Grade A: passed a fair test (climax). Grade B: passed a fair test, not yet confirmed (panic bounce). Grade C: the Daily Plan, unproven and followed on paper.</p><div id="rulebookBody"></div><div id="climaxBody"></div><div id="panicBody"></div><div id="dplanBody"></div></section>
@@ -1264,5 +1310,37 @@ window.PRIME_EDGES = [{"id": "climax_a", "grade": "A", "plan": "round 16 (final 
 })();
 </script>
 
-</body>
+<script>
+(()=>{
+const box=document.getElementById('studio'),q=id=>box.querySelector('#'+id),key='studio.OMEGA.v1',prefs=['skin','size','space','motion','start'];
+let settings={},csv=[];
+try{settings=JSON.parse(localStorage.getItem(key)||'{}')||{}}catch{}
+function apply(){
+ const h=document.documentElement;
+ h.dataset.skin=q('skin').value;h.dataset.space=q('space').value;h.style.zoom=q('size').value;
+}
+function save(){apply();try{localStorage.setItem(key,JSON.stringify(Object.fromEntries(prefs.map(k=>[k,q(k).value]))))}catch{q('saveHint').textContent='Storage unavailable. Changes last for this session.'}}
+prefs.forEach(k=>{if([...q(k).options].some(o=>o.value===settings[k]))q(k).value=settings[k];q(k).onchange=save});apply()
+q('restore').onclick=()=>{prefs.forEach(k=>q(k).selectedIndex=0);save()}
+function intro(){
+ if(matchMedia('(prefers-reduced-motion: reduce)').matches)return
+ const el=document.createElement('div');el.id='launch';el.innerHTML=box.querySelector('svg').outerHTML+'<div>OMEGA</div><button>Skip</button>';document.body.append(el);el.onclick=()=>el.remove();setTimeout(()=>el.remove(),1900)
+}
+if(q('motion').value==='On')intro();q('replay').onclick=intro
+box.querySelectorAll('[data-fold]').forEach(b=>{const panel=q(b.dataset.fold);b.setAttribute('aria-expanded','false');b.onclick=()=>{panel.hidden=!panel.hidden;b.setAttribute('aria-expanded',String(!panel.hidden))}})
+q('exportx').onclick=()=>{if(!csv.length){q('work').hidden=false;box.querySelector('[data-fold=work]').setAttribute('aria-expanded','true');return}
+const a=document.createElement('a');a.download='OMEGA-paper.csv';a.href=URL.createObjectURL(new Blob([csv.map(row=>row.map(v=>'"'+String(v??'').replace(/^([=+@-])/, "'$1").replaceAll('"','""')+'"').join(',')).join('\r\n')],{type:'text/csv'}));a.click();setTimeout(()=>URL.revokeObjectURL(a.href),1500)}
+const result=(s,p,d)=>{q('summaryx').textContent=s;q('barx').style.width=Math.min(100,Math.max(0,p))+'%';q('detailx').textContent=d}
+function calc(){
+ const inputs=['marginx','levx','movex','costx'],[m,l,v,c]=inputs.map(k=>Number(q(k).value)),n=m*l,loss=n*(v+c)/100
+ if(inputs.some(k=>!q(k).value||+q(k).value<0)||!m||!Number.isFinite(loss)||!Number.isFinite(n)){csv=[];return result('Check scenario values',0,'Use positive margin and nonnegative percentages.')}
+ result(n.toFixed(2)+' USDT exposure · '+loss.toFixed(3)+' USDT stress loss',loss/m*100,'Estimated loss consumes '+(100*loss/m).toFixed(1)+'% of isolated margin. Costs apply to notional. Simplified linear estimate before liquidation. Include funding and slippage in total costs. Exchange limits and maintenance margin are not modeled.')
+ csv=[['margin_usdt','leverage','move_pct','cost_pct','notional','stress_loss'],[m,l,v,c,n,loss.toFixed(6)]]
+ }
+ q('jump').onclick=()=>window.PRIME_UI.show('evidence')
+ window.addEventListener('load',()=>{if(q('start').selectedIndex&&(!location.hash||location.hash==='#today'))window.PRIME_UI.show(q('start').value.toLowerCase())})
+ 
+q('work').oninput=calc;calc()
+})();
+</script></body>
 </html>
