@@ -1,0 +1,70 @@
+{
+  "status": "draft_same_day_nonoverlap_candidate",
+  "graph_sha256": "132552a7c1f059f65c49d4b5674e7b9efe326adcdc0b516767123193bdadfa90",
+  "edge": {
+    "identity_row": 2,
+    "from_segment": "BCHABCUSDT@2018-11-16T08:00:00Z",
+    "to_segment": "BCHUSDT@2019-11-28T10:00:00Z",
+    "kind_candidate": "fixed_conversion",
+    "activation_utc_candidate": "2019-11-28T10:00:00Z",
+    "ratio_candidate": [
+      "1",
+      "1"
+    ],
+    "known_at": null,
+    "review_state": "draft",
+    "source_semantics_verified": false
+  },
+  "source": "https://www.binance.com/en/support/announcement/360037219511",
+  "source_publication_utc": "2019-11-27T06:08:12Z",
+  "same_day_fixed_alias_pairs": 1,
+  "rows": [
+    {
+      "symbol": "BCHABCUSDT",
+      "segment_id": "BCHABCUSDT@2018-11-16T08:00:00Z",
+      "day": "2019-11-28",
+      "archive_5m_url": "https://data.binance.vision/data/spot/daily/klines/BCHABCUSDT/5m/BCHABCUSDT-5m-2019-11-28.zip",
+      "archive_5m_sha256": "f18751eb7436b1be30a435df362302236eb9fd15a2737b2f7c3b6a4d61011b95",
+      "daily_archive_sha256": "7e4ba2b63779cd4a749c4fa8c1c02ecda961f036a9335563c0070e2e639f49c0",
+      "notice_interval_start": "2019-11-28T00:00:00Z",
+      "notice_interval_end_exclusive": "2019-11-28T02:00:00Z",
+      "candles": 24,
+      "positive_bars": 24,
+      "quote_turnover": "1003415.07771910",
+      "trade_count": 1932,
+      "first_positive_utc": "2019-11-28T00:00:00+00:00",
+      "last_positive_end_utc": "2019-11-28T02:00:00+00:00",
+      "positive_bars_outside_notice_interval": 0,
+      "daily_quote_turnover": "1003415.07771910",
+      "daily_trade_count": 1932,
+      "turnover_difference_5m_less_daily": "0E-8",
+      "count_difference_5m_less_daily": 0
+    },
+    {
+      "symbol": "BCHUSDT",
+      "segment_id": "BCHUSDT@2019-11-28T10:00:00Z",
+      "day": "2019-11-28",
+      "archive_5m_url": "https://data.binance.vision/data/spot/daily/klines/BCHUSDT/5m/BCHUSDT-5m-2019-11-28.zip",
+      "archive_5m_sha256": "1605419e6d4c36e992c0c6b1336fda3cd6fb20852664fb54d7852171bd041264",
+      "daily_archive_sha256": "084b00f7e8bb1692b15782c37355623c3a3cef0beff28646684e85a7768fe101",
+      "notice_interval_start": "2019-11-28T10:00:00Z",
+      "notice_interval_end_exclusive": "2019-11-29T00:00:00Z",
+      "candles": 168,
+      "positive_bars": 167,
+      "quote_turnover": "2530899.68916000",
+      "trade_count": 6274,
+      "first_positive_utc": "2019-11-28T10:00:00+00:00",
+      "last_positive_end_utc": "2019-11-29T00:00:00+00:00",
+      "positive_bars_outside_notice_interval": 0,
+      "daily_quote_turnover": "2530899.68916000",
+      "daily_trade_count": 6274,
+      "turnover_difference_5m_less_daily": "0E-8",
+      "count_difference_5m_less_daily": 0
+    }
+  ],
+  "positive_intervals_disjoint": true,
+  "same_day_unique_positive_days_if_mapping_approved": 1,
+  "combined_quote_turnover_if_mapping_approved": "3534314.76687910",
+  "receipt_utc": "2026-12-26T18:21:14.514109+00:00",
+  "note": "Metadata only; no final identity, source vintage, actual holder credit or membership/score. Daily count/turnover parity required exactly, not tolerance."
+}
