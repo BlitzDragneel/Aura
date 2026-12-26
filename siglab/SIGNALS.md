@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-26 03:31 UTC
+Updated 2026-12-26 03:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -26,7 +26,7 @@ Updated 2026-12-26 03:31 UTC
 | BNBUSD S6 | 30 | 0.031 | 0.21 | 0.7 | PROMISING |
 | BNBUSD S7 | 21 | -0.138 | -0.75 | 0.619 | PAPER |
 | BTCUSD S1 | 41 | -0.015 | -0.12 | 0.634 | PAPER |
-| BTCUSD S2 | 40 | 0.074 | 0.7 | 0.775 | PROMISING |
+| BTCUSD S2 | 41 | 0.075 | 0.72 | 0.78 | PROMISING |
 | BTCUSD S3 | 36 | -0.189 | -1.38 | 0.556 | PAPER |
 | BTCUSD S4 | 42 | 0.067 | 0.56 | 0.714 | PROMISING |
 | BTCUSD S5 | 24 | 0.03 | 0.17 | 0.667 | PROMISING |
@@ -122,7 +122,7 @@ Updated 2026-12-26 03:31 UTC
 - 26 Dec 03:00 XRPUSD sell S2 @ 0.8102 SL 0.8176 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 229 closed, avg -0.18R, 60% won.
 - 26 Dec 03:00 SOLUSD buy S3 @ 60.51 SL 59.981 → open
 - 26 Dec 03:00 ETHUSD sell S2 @ 1571.07 SL 1586.02 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 229 closed, avg -0.18R, 60% won.
-- 26 Dec 03:00 BTCUSD sell S2 @ 49506.1 SL 49937.0 → open
+- 26 Dec 03:00 BTCUSD sell S2 @ 49506.1 SL 49937.0 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 232 closed, avg -0.17R, 61% won.
 - 26 Dec 03:00 XAGUSD sell S2 @ 42.73 SL 42.91 → open
 - 26 Dec 02:45 BNBUSD sell S2 @ 465.18 SL 468.1 → open
 - 26 Dec 02:45 SOLUSD sell S2 @ 60.93 SL 61.421 → open
