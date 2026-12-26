@@ -149,6 +149,11 @@ def main(state_dir):
         print("options recorder:", record(c, state_dir, now))
     except Exception as e:
         print("options recorder failed:", type(e).__name__)
+    try:
+        from edges.observer.options_rec2 import record as record2
+        print("options recorder 2:", record2(c, state_dir))
+    except Exception as e:
+        print("options recorder 2 failed:", type(e).__name__)
     print("recorder:", [(r["market"], r.get("price"), r.get("imb_05"), r.get("liq_long_usd"), r.get("liq_short_usd")) for r in rows])
 
 
