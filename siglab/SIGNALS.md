@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-26 12:15 UTC
+Updated 2026-12-26 12:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -76,7 +76,7 @@ Updated 2026-12-26 12:15 UTC
 | SOLUSD S7 | 19 | 0.057 | 0.34 | 0.737 | PROMISING |
 | SUIUSD S1 | 41 | 0.127 | 1.0 | 0.732 | PROMISING |
 | SUIUSD S2 | 41 | 0.034 | 0.26 | 0.659 | PROMISING |
-| SUIUSD S3 | 39 | -0.017 | -0.14 | 0.692 | PAPER |
+| SUIUSD S3 | 40 | -0.043 | -0.35 | 0.675 | PAPER |
 | SUIUSD S4 | 41 | -0.056 | -0.46 | 0.659 | PAPER |
 | SUIUSD S5 | 24 | 0.09 | 0.55 | 0.708 | PROMISING |
 | SUIUSD S6 | 30 | -0.185 | -1.15 | 0.533 | PAPER |
@@ -118,7 +118,7 @@ Updated 2026-12-26 12:15 UTC
 - 26 Dec 08:45 LINKUSD buy S4 @ 7.804 SL 7.7441 → closed SL -1.08R. Stopped out after 77 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 253 closed, avg -0.12R, 64% won.
 - 26 Dec 06:30 LTCUSD sell S4 @ 41.68 SL 42.023 → closed SL -1.07R. Stopped out after 259 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 312 closed, avg -0.02R, 65% won.
 - 26 Dec 06:00 ADAUSD sell S4 @ 0.1278 SL 0.12905 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 311 closed, avg -0.02R, 65% won.
-- 26 Dec 04:15 SUIUSD buy S3 @ 0.5759 SL 0.570093 → open
+- 26 Dec 04:15 SUIUSD buy S3 @ 0.5759 SL 0.570093 → closed SL -1.06R. Stopped out after 495 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). Lesson so far: stretch fade with the trend: 218 closed, avg +0.01R, 65% won.
 - 26 Dec 04:15 LINKUSD buy S3 @ 7.802 SL 7.7359 → closed SL -1.07R. Stopped out after 351 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.9R). Lesson so far: stretch fade with the trend: 217 closed, avg +0.01R, 65% won.
 - 26 Dec 04:15 ADAUSD buy S3 @ 0.1276 SL 0.126393 → closed SL -1.06R. Stopped out after 6 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.9R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 301 closed, avg -0.05R, 66% won.
 - 26 Dec 04:00 LTCUSD sell S2 @ 41.65 SL 42.039 → closed SL -1.06R. Stopped out after 409 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Lesson so far: breakout with the trend: 319 closed, avg +0.10R, 74% won.
