@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 959.9,
+ "balance": 966.12,
  "open": [
   {
    "signal": {
@@ -31,36 +31,6 @@
    "lots": 0.09,
    "cell": "S7 with",
    "fill": 50486.8609375
-  },
-  {
-   "signal": {
-    "id": "BTCUSD-S3-1798257600000",
-    "symbol": "BTCUSD",
-    "setup": "S3",
-    "side": "buy",
-    "why": "stretched far below its 4-hour average",
-    "state": {
-     "trend": "up",
-     "vol": "normal",
-     "shape": "expanding",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798257600000,
-    "ref_price": 49000.0,
-    "stop": 48574.9,
-    "targets": [
-     49317.12,
-     49514.37,
-     49858.7
-    ],
-    "R": 425.1,
-    "basis": null
-   },
-   "placed_ms": 1798257682704,
-   "lots": 0.02,
-   "cell": "S3 with",
-   "fill": 48934.4
   },
   {
    "signal": {
@@ -714,6 +684,25 @@
    "R": 0.539,
    "why_in": "uptrend, price closed back above its short average after a dip",
    "why_out": "Closed at the 24-hour limit (TP1+timeout); the move stalled (best 0.8R, worst -0.2R). Lesson so far: trend pullback with the trend: 548 closed, avg +0.05R, 68% won."
+  },
+  {
+   "id": "BTCUSD-S3-1798257600000",
+   "symbol": "BTCUSD",
+   "side": "buy",
+   "setup": "S3",
+   "cell": "S3 with",
+   "lots": 0.02,
+   "placed_ms": 1798257682704,
+   "fill": 48934.4,
+   "stop": 48574.9,
+   "outcome": "TP2+BE",
+   "closed_ms": 1798323960000,
+   "pips": 310.9,
+   "usd": 6.22,
+   "balance": 966.12,
+   "R": 0.731,
+   "why_in": "stretched far below its 4-hour average",
+   "why_out": "Reached TP2 then came back to the entry (best 1.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 220 closed, avg +0.00R, 64% won."
   }
  ],
  "skipped": [
