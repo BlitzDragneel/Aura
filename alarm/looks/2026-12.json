@@ -4553,5 +4553,78 @@
     }
    }
   }
+ },
+ {
+  "id": "20261226T0555Z-GBPUSD",
+  "utc": "2026-12-26T05:55:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 22.1,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-26T06:02:01.242142+00:00",
+   "minutes_after_alarm": 7.0,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "BTC": {
+     "m5": 0.04,
+     "m15": -0.03,
+     "h1": -0.19,
+     "h4": -2.04,
+     "h24": -1.39,
+     "volume_times_usual": 0.8
+    },
+    "ETH": {
+     "m5": 0.03,
+     "m15": 0.04,
+     "h1": -0.03,
+     "h4": -1.87,
+     "h24": -0.83,
+     "volume_times_usual": 0.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "BNB": 0.174,
+     "HBAR": 0.155,
+     "XRP": 0.137,
+     "TIA": 0.137,
+     "BTC": 0.135
+    },
+    "firing": []
+   },
+   "did": "panic_h1 fired on UP",
+   "trades": [
+    {
+     "key": "panic_h1|UPUSDT|2026-12-26T05:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "UPUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.03385954,
+     "signal_bar": "2026-12-26T05:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-26T06:02:01.242142+00:00",
+     "price_then": 0.03678,
+     "exit_due": "2026-12-27T09:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-26T09:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48974.0,
+    "ETH": 1560.13
+   },
+   "after": {}
+  }
  }
 ]
