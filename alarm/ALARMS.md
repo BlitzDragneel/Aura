@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 26 Dec 11:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 26 Dec 11:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -10,7 +10,7 @@ Last 30 days: 49 alarms, 10 with a rule firing, 21 early paper trades, average -
 |---|---|---|---|---|---|---|---|
 | 26 Dec 9:27 AM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.04% |  |  |
 | 26 Dec 9:16 AM | HBAR: one market, cause unknown | alarm | 1 min later | panic5m_watch fired on DOT | +0.30% |  |  |
-| 26 Dec 7:19 AM | USDJPY: one market, cause unknown | alarm | 15 min later | looked, no rule fired | BTC -0.04% |  |  |
+| 26 Dec 7:19 AM | USDJPY: one market, cause unknown | alarm | 15 min later | looked, no rule fired | BTC -0.04% | BTC +0.30% |  |
 | 26 Dec 6:57 AM | BTC: one market, cause unknown | alarm | 5 min later | panic5m_watch fired on SUI, WIF, AAVE, AVAX, DOT | -0.19% | -0.10% |  |
 | 26 Dec 5:39 AM | BCH: one market, cause unknown | alarm | 8 min later | panic5m_watch fired on AVAX, DOT, ADA, APT, XLM; panic15m_watch fired on APT | -0.80% | +0.32% |  |
 | 26 Dec 1:55 AM | GBPUSD: one market, cause unknown | alarm | 7 min later | panic_h1 fired on UP | BTC -0.05% | BTC -0.32% |  |
