@@ -927,6 +927,20 @@
       "url": "https://docs.kraken.com/exchange/api-reference/spot-websocket-v2/book",
       "access": "verified_public_native_l2_bounded_capture",
       "availability_and_rights": "BTC/USD, ETH/USD actual 15-second test: 805 checksum-verified updates; two snapshots, zero errors. Event and local receipt stamps, top10 level CRC, bounded separate sessions; not continuous historical dataset or actual fills. Aggregate QC only; no private credentials or orders."
+    },
+    {
+      "id": "D44",
+      "domain": "BLS payroll first/second/third estimates",
+      "url": "https://www.bls.gov/web/empsit/cesnaicsrev.htm",
+      "access": "verified_public_vintage_comparison",
+      "availability_and_rights": "HTTP200 official displayed estimates Jan1979–Sep2026 572/573 first-third complete. 31 strict sign flips, 89 abs>=100k revisions; pandemic mean absolute 155.46k. Oct2025 first column absent per appropriations lapse. No exact source publication or receipt timestamps from this table, no historical intraday eligibility or consensus. No price outcomes; retain original release and later revision separately."
+    },
+    {
+      "id": "D45",
+      "domain": "Philadelphia Fed historical real-time payroll vintages and release dates",
+      "url": "https://www.philadelphiafed.org/surveys-and-data/real-time-data-research/employ",
+      "access": "official_documented_not_yet_downloaded",
+      "availability_and_rights": "Documentation and download links for monthly vintages, first second and third observations and release dates. Need parse original release values vs revision levels and precise source time before estimating news effects; exact historical receipt clocks not established."
     }
   ],
   "research_queue": [
@@ -1043,5 +1057,5 @@
       "state": "ongoing_existing_archive"
     }
   ],
-  "latest_revision_utc": "2026-12-25T23:21:30.328242+00:00"
+  "latest_revision_utc": "2026-12-26T00:23:04.860Z"
 }
