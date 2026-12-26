@@ -5501,5 +5501,59 @@
     }
    }
   }
+ },
+ {
+  "id": "20261226T2240Z-GBPUSD",
+  "utc": "2026-12-26T22:40:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 20.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-26T22:46:12.479863+00:00",
+   "minutes_after_alarm": 6.2,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "BTC": {
+     "m5": 0.06,
+     "m15": 0.07,
+     "h1": -0.03,
+     "h4": -0.99,
+     "h24": -1.47,
+     "volume_times_usual": 0.6
+    },
+    "ETH": {
+     "m5": 0.05,
+     "m15": 0.06,
+     "h1": 0.06,
+     "h4": -0.69,
+     "h24": -1.21,
+     "volume_times_usual": 0.7
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.11,
+     "XRP": 0.108,
+     "UNI": 0.108,
+     "HBAR": 0.106,
+     "BTC": 0.098
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49155.0,
+    "ETH": 1572.06
+   },
+   "after": {}
+  }
  }
 ]
