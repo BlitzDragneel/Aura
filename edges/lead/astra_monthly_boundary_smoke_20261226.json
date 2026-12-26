@@ -1,0 +1,82 @@
+{
+  "state": "parser acceptance smoke only; no actual rankings, not strategy score",
+  "manifest": {
+    "state": "reviewed_metadata_request_only",
+    "purpose": "parser smoke; not membership, preselected known historical activity examples",
+    "requests": [
+      {
+        "symbol": "BTCUSDT",
+        "month": "2018-01"
+      },
+      {
+        "symbol": "ERDUSDT",
+        "month": "2020-09"
+      },
+      {
+        "symbol": "BTCUSDT",
+        "month": "2025-01"
+      },
+      {
+        "symbol": "币安人生USDT",
+        "month": "2026-11"
+      }
+    ]
+  },
+  "manifest_sha256": "0ab48e44ab5070fcfc421ff7f0180d881bcfae122a6b402790cf987f819688d0",
+  "records": [
+    {
+      "archive_sha256": "2d6e1d3687798793d7c3c409b1a0899d780a94c9aade64b1ab54c475648f8d24",
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/5m/BTCUSDT-5m-2018-01-01.zip",
+      "day_candles": 288,
+      "first_permitted_look_utc": "2018-01-01T00:15:00Z",
+      "first_trade_count": 435,
+      "known_after_utc": "2018-01-01T00:05:00Z",
+      "month": "2018-01",
+      "receipt_utc": "2026-12-26T10:20:32.046867+00:00",
+      "request_manifest_sha256": "0ab48e44ab5070fcfc421ff7f0180d881bcfae122a6b402790cf987f819688d0",
+      "state": "active",
+      "symbol": "BTCUSDT",
+      "timestamp_units": "ms"
+    },
+    {
+      "archive_sha256": "2d542377b8c245057ad15746bde99fc07091377219b4737808339f6c34026215",
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/BTCUSDT/5m/BTCUSDT-5m-2025-01-01.zip",
+      "day_candles": 288,
+      "first_permitted_look_utc": "2025-01-01T00:15:00Z",
+      "first_trade_count": 7448,
+      "known_after_utc": "2025-01-01T00:05:00Z",
+      "month": "2025-01",
+      "receipt_utc": "2026-12-26T10:20:32.049749+00:00",
+      "request_manifest_sha256": "0ab48e44ab5070fcfc421ff7f0180d881bcfae122a6b402790cf987f819688d0",
+      "state": "active",
+      "symbol": "BTCUSDT",
+      "timestamp_units": "us"
+    },
+    {
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/ERDUSDT/5m/ERDUSDT-5m-2020-09-01.zip",
+      "http_status": 404,
+      "month": "2020-09",
+      "receipt_utc": "2026-12-26T10:20:30.277044+00:00",
+      "request_manifest_sha256": "0ab48e44ab5070fcfc421ff7f0180d881bcfae122a6b402790cf987f819688d0",
+      "state": "unknown_http",
+      "symbol": "ERDUSDT"
+    },
+    {
+      "archive_sha256": "dbd31a0a9fc3753caedbde475258d0a517e6b756165f7e739e7f24539e6b1265",
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/%E5%B8%81%E5%AE%89%E4%BA%BA%E7%94%9FUSDT/5m/%E5%B8%81%E5%AE%89%E4%BA%BA%E7%94%9FUSDT-5m-2026-11-01.zip",
+      "day_candles": 288,
+      "first_permitted_look_utc": "2026-11-01T00:15:00Z",
+      "first_trade_count": 156,
+      "known_after_utc": "2026-11-01T00:05:00Z",
+      "month": "2026-11",
+      "receipt_utc": "2026-12-26T10:20:32.047470+00:00",
+      "request_manifest_sha256": "0ab48e44ab5070fcfc421ff7f0180d881bcfae122a6b402790cf987f819688d0",
+      "state": "active",
+      "symbol": "币安人生USDT",
+      "timestamp_units": "us"
+    }
+  ],
+  "synthetic_assertions": 18,
+  "provenance_guard_assertions": 20,
+  "note": "BTC 2018 first candle count 435 independently agrees with existing boundary audit; 2025 sample us timestamps and Unicode symbol pass exact checksum; 404 remains unknown absent separate causal source. No price field read or stored."
+}
