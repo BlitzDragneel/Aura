@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OMEGA · Trade Review</title>
+<style>
+:root{color-scheme:dark;--bg:#070e1c;--panel:#111e31;--line:#2b3e55;--text:#eaf2ff;--dim:#a7bad0;--gold:#ffc76b;--mint:#61e9bc;--red:#ff8996}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#132a43,var(--bg) 65%);color:var(--text);font:16px/1.5 system-ui,sans-serif;min-height:100vh}main{max-width:960px;margin:auto;padding:22px 16px 50px}a{color:#96caff}h1{font-size:clamp(29px,6vw,46px);letter-spacing:-.04em;margin:10px 0 6px}h2{font-size:18px;margin:0 0 14px}p{margin:8px 0}.dim{color:var(--dim);font-size:14px}.eyebrow{font-size:12px;letter-spacing:.13em;color:var(--gold);font-weight:700}.badge{display:inline-block;border:1px solid var(--line);padding:4px 9px;border-radius:6px;color:var(--gold);font-size:12px}.card{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:15px;margin:14px 0}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px}label{display:block;font-size:12px;color:var(--dim);font-weight:700}input,select{display:block;width:100%;border:1px solid var(--line);border-radius:8px;background:#091524;color:var(--text);font:16px system-ui;padding:10px;margin-top:5px;min-height:44px}button{border:1px solid var(--line);border-radius:9px;padding:11px 18px;background:#1d3955;color:var(--text);font:600 15px system-ui;cursor:pointer;min-height:44px}button.primary{background:var(--mint);border-color:var(--mint);color:#10271f}button:disabled{opacity:.45;cursor:not-allowed}.actions{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.metrics{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,155px),1fr));gap:10px}.metric{border:1px solid var(--line);background:#0a1524;border-radius:10px;padding:12px}.metric b{display:block;font:700 22px system-ui;font-variant-numeric:tabular-nums;overflow-wrap:anywhere}.metric span{color:var(--dim);font-size:12px}.warning{border-left:3px solid var(--gold);padding-left:10px;color:var(--gold);font-size:14px}.bad{color:var(--red)}.ok{color:var(--mint)}ul{padding-left:22px}.saved{border-top:1px solid var(--line);padding:9px 0;overflow-wrap:anywhere}.small{font-size:13px}.sr{position:absolute;clip:rect(0,0,0,0)}@media(max-width:420px){main{padding:15px 10px 40px}.card{padding:14px}.grid{grid-template-columns:1fr 1fr;gap:9px}.full{grid-column:1/-1}.metric b{font-size:20px}}
+</style></head><body><main>
+<a href="/omega-v6_5-47.html">← OMEGA</a><header><p class="eyebrow">SIGNAL TO TRADE · RISK DESK</p><h1>Trade Review</h1><span class="badge">PAPER / MANUAL REVIEW ONLY</span><p class="dim">Check a signal against your account, not the profit percentage on an exchange screen. No orders, API keys, live prices or automatic execution. Linear USDT spot/perpetual estimates only; not for FX, inverse or option contracts.</p></header>
+<form id="review" novalidate>
+<section class="card"><h2>01 · Signal provenance</h2><div class="grid">
+<label>Market / symbol<input id="symbol" maxlength="30" placeholder="e.g. AAVEUSDT"></label>
+<label>Venue<input id="venue" maxlength="30" placeholder="e.g. OKX (manual)"></label>
+<label>Origin<select id="origin"><option value="external">External / unverified</option><option value="omega">OMEGA paper (manually entered)</option><option value="manual">Manual idea</option></select></label>
+<label>Signal reference / ID<input id="signalId" maxlength="100" placeholder="Original message ID"></label>
+<label class="full">Signal time (local device time)<input id="signalTime" type="datetime-local"></label>
+<label>Direction<select id="side"><option value="long">Long</option><option value="short">Short</option></select></label>
+<label>Instrument<select id="instrument"><option value="perp">Linear USDT perpetual</option><option value="spot">USDT spot (long only)</option></select></label>
+</div><p class="dim">A manual reference is not proof that OMEGA generated a signal. If the signal is old or lacks a stop, do not present it as a fresh opportunity.</p></section>
+<section class="card"><h2>02 · Levels &amp; position</h2><div class="grid">
+<label>Entry (USDT)<input id="entry" type="number" min="0" step="any" inputmode="decimal"></label>
+<label>Stop loss (USDT)<input id="stop" type="number" min="0" step="any" inputmode="decimal"></label>
+<label>TP1 (optional)<input id="tp1" type="number" min="0" step="any" inputmode="decimal"></label>
+<label>TP2 (optional)<input id="tp2" type="number" min="0" step="any" inputmode="decimal"></label>
+<label>TP3 (optional)<input id="tp3" type="number" min="0" step="any" inputmode="decimal"></label>
+<label>Current mark (optional)<input id="mark" type="number" min="0" step="any" inputmode="decimal"></label>
+<label class="full">Planned position notional (USDT, optional)<input id="notional" type="number" min="0" step="any" inputmode="decimal" placeholder="Leave empty for hypothetical cap"></label>
+</div></section>
+<section class="card"><h2>03 · Account &amp; cost assumptions</h2><div class="grid">
+<label>Account equity (USDT)<input id="equity" type="number" min="0" step="any" inputmode="decimal"></label>
+<label>Available margin/cash (USDT)<input id="free" type="number" min="0" step="any" inputmode="decimal"></label>
+<label>Risk budget (%)<input id="risk" type="number" min=".01" max="1" step=".01" value=".5" inputmode="decimal"></label>
+<label>Leverage setting (×)<input id="lev" type="number" step="any" min="1" value="1" inputmode="decimal"></label>
+<label>Taker fee per side (%)<input id="fee" type="number" min="0" step=".001" value=".05" inputmode="decimal"></label>
+<label>Slippage per side (bp)<input id="slip" type="number" min="0" step="any" value="5" inputmode="decimal"></label>
+<label>Contract size in coins (futures)<input id="mult" type="number" min="0" step="any" inputmode="decimal" placeholder="e.g. 0.01"></label>
+<label>Smallest order<input id="minimum" type="number" min="0" step="any" inputmode="decimal"></label>
+<label>Smallest order is in<select id="minUnit"><option value="usdt">USDT</option><option value="coins">Coins</option><option value="contracts">Contracts</option></select></label>
+<label>Order step<input id="step" type="number" min="0" step="any" inputmode="decimal"></label>
+<label>Order step is in<select id="stepUnit"><option value="coins">Coins</option><option value="contracts">Contracts</option></select></label>
+</div><p class="dim">Cost inputs are estimates, not exchange fee quotes. Futures venues often count in contracts, not coins: copy the contract size, smallest order and step from the venue. The paper sizing cap is 1× account equity notional, regardless of the leverage setting.</p><div class="actions"><button class="primary" type="submit">Calculate review</button><button type="button" id="demo">Try fictional example</button></div></section>
+</form>
+<section class="card" id="output" aria-live="polite"><h2>04 · Risk preview</h2><div id="status" class="warning">Enter account, entry and stop first.</div><div id="metrics" class="metrics"></div><ul id="notes"></ul><p class="dim">A stop can slip or fail, and leverage doesn't improve the probability of winning. Funding and liquidation are not estimated here; check the exchange's own calculator. This is not execution authorization.</p><div class="actions"><button id="save" disabled>Save hypothetical review</button><button id="export" type="button">Export local reviews</button></div></section>
+<section class="card"><h2>05 · Local review journal</h2><p class="dim">Saved plans are not fills, wins or losses. Stored only in this browser, not sent to OMEGA or Telegram. Export before clearing browser data.</p><div id="journal"></div></section>
+</main>
+<script>
+(function(){'use strict';
+const id=x=>document.getElementById(x), finite=Number.isFinite;
+function calc(x,now=Date.now()){
+ const errors=[],notes=[]; const positive=v=>finite(v)&&v>0; const nonneg=v=>finite(v)&&v>=0;
+ if(!['long','short'].includes(x.side)||!['spot','perp'].includes(x.instrument))errors.push('Choose a direction and supported instrument.');
+ const d=x.side==='short'?-1:1;
+ if(x.instrument==='spot'&&d<0)errors.push('Spot shorting is not supported.');
+ if(!positive(x.entry)||!positive(x.stop)||d*(x.entry-x.stop)<=0)errors.push('Stop must be below a long entry or above a short entry.');
+ const tps=[x.tp1,x.tp2,x.tp3,x.target].filter(v=>v!==null&&v!==undefined);
+ if(tps.some(v=>!positive(v)||d*(v-x.entry)<=0))errors.push('Every TP must be on the profitable side of the entry.');
+ else if(tps.some((v,i)=>i&&d*(v-tps[i-1])<=0))errors.push('TP1, TP2 and TP3 must each be further from the entry than the one before.');
+ if(x.mark!==null&&!positive(x.mark))errors.push('Mark must be positive if provided.');
+ if(!positive(x.equity)||!nonneg(x.free)||x.free>x.equity)errors.push('Enter positive equity and available cash/margin no greater than equity.');
+ if(!positive(x.risk)||x.risk>1)errors.push('Paper risk budget must be above 0% and at most 1%.');
+ if(!positive(x.lev)||x.lev<1||x.lev>100||(x.instrument==='spot'&&x.lev!==1))errors.push('Spot requires 1×; perpetual leverage must be between 1× and 100×.');
+ if(!nonneg(x.fee)||x.fee>5||!nonneg(x.slip)||x.slip>1000)errors.push('Check fee and slippage assumptions.');
+ for(const k of ['notional','minimum','step','mult'])if(x[k]!==null&&x[k]!==undefined&&!positive(x[k]))errors.push(k+' must be positive if provided.');
+ const mult=x.mult===undefined?null:x.mult, minUnit=x.minUnit||'usdt', stepUnit=x.stepUnit||'coins';
+ if(!['usdt','coins','contracts'].includes(minUnit)||!['coins','contracts'].includes(stepUnit))errors.push('Choose what the smallest order and the step are counted in.');
+ if(mult===null&&((x.minimum!==null&&minUnit==='contracts')||(x.step!==null&&stepUnit==='contracts')))errors.push('Enter the contract size: the smallest order or the step is counted in contracts.');
+ if(errors.length)return{errors,notes};
+ const stepCoins=x.step===null?null:x.step*(stepUnit==='contracts'?mult:1);
+ const fee=x.fee/100, slip=x.slip/1e4, fill=x.entry*(1+d*slip), stopFill=x.stop*(1-d*slip);
+ if(!positive(fill)||!positive(stopFill))return{errors:['Cost assumptions result in an invalid price.'],notes};
+ const riskUnit=d*(fill-stopFill)+fee*(fill+stopFill), budget=x.equity*x.risk/100;
+ if(!positive(riskUnit))return{errors:['Risk cannot be estimated.'],notes};
+ const capUnits=Math.min(budget/riskUnit,x.free/(fill/x.lev+fill*fee),x.equity/fill);
+ const rounded=stepCoins===null?capUnits:Math.floor(capUnits/stepCoins+1e-9)*stepCoins;
+ const units=x.notional===null?rounded:x.notional/x.entry, value=units*fill, margin=value/x.lev, loss=units*riskUnit;
+ const availableCost=margin+units*fill*fee;const issues=[];
+ if(units<=0)issues.push('No position fits the current risk and available margin.');
+ if(loss>budget+1e-8)issues.push('Planned risk including assumed costs exceeds the risk budget.');
+ if(availableCost>x.free+1e-8)issues.push('Planned margin plus entry fee exceeds available funds.');
+ if(value>x.equity+1e-8)issues.push('Planned position exceeds the 1× paper-account exposure cap.');
+ const inMin=minUnit==='usdt'?value:minUnit==='contracts'?units/mult:units;
+ if(x.minimum!==null&&inMin<x.minimum-1e-8)issues.push('Position is below the entered venue minimum.');
+ if(stepCoins!==null&&Math.abs(units/stepCoins-Math.round(units/stepCoins))>1e-7)issues.push('Planned quantity does not match the entered lot step.');
+ const gaps=[];
+ if(x.minimum===null||x.step===null){notes.push('Execution constraints are incomplete: verify minimum and quantity step.');gaps.push('the smallest order or the step')}
+ if(x.instrument==='perp'&&mult===null)notes.push('No contract size entered, so sizes are in coins. Check whether the venue counts in contracts.');
+ if(x.lev>1)notes.push('Leverage changes margin, not the P&L of an unchanged notional. Liquidation is not evaluated.');
+ if(!x.symbol||!x.venue||!x.signalId||!finite(x.signalTime)){notes.push('Incomplete provenance: record source, symbol, venue, ID and signal time.');gaps.push('where or when the signal came from')}
+ else if(x.signalTime>now+60000){notes.push('Signal time is in the future; check the clock.');gaps.push('a signal time that can be right')}
+ else if(now-x.signalTime>3*3600e3){notes.push('Signal is more than 3 hours old: review only, not a fresh opportunity.');gaps.push('a fresh signal')}
+ if(x.origin==='omega')notes.push('OMEGA origin is manually claimed, not authenticated by this page.');
+ const net=v=>{const f=v*(1-d*slip);return units*(d*(f-fill)-fee*(f+fill))};
+ const targets=tps.map(v=>({price:v,pnl:net(v),r:loss>0?net(v)/loss:null}));
+ targets.forEach((t,i)=>{if(units>0&&t.pnl<=0)issues.push((tps.length>1?'TP'+(i+1):'The target')+' earns nothing after the assumed costs.')});
+ const targetPnl=targets.length?targets[targets.length-1].pnl:null;
+ let moved=null;
+ if(x.mark===null)notes.push('No current price entered, so this page cannot tell whether the levels were already passed.');
+ else if(d*(x.mark-x.stop)<=0)moved='The price is already at or past the stop loss.';
+ else{const k=tps.filter(v=>d*(x.mark-v)>=0).length;if(k)moved=tps.length>1?'The price is already at or past TP'+k+'.':'The price is already at or past the target.'}
+ const state=moved?'moved':issues.length?'outside':gaps.length||x.mark===null?'unverified':'inside';
+ const markPnl=x.mark===null?null:units*d*(x.mark-x.entry);
+ return{errors,notes,issues,state,moved,gaps,targets,contracts:mult===null?null:units/mult,units,value,margin,loss,budget,cap:rounded*fill,targetPnl,targetR:targetPnl===null||loss<=0?null:targetPnl/loss,markPnl,riskPct:loss/x.equity*100,accountMarkPct:markPnl===null?null:markPnl/x.equity*100};
+}
+window.OMEGA_TRADE_REVIEW={calc};
+const numbers=['entry','stop','tp1','tp2','tp3','mark','notional','equity','free','risk','lev','fee','slip','minimum','step','mult'];
+const read=()=>{const x={symbol:id('symbol').value.trim(),venue:id('venue').value.trim(),origin:id('origin').value,signalId:id('signalId').value.trim(),signalTime:id('signalTime').value?new Date(id('signalTime').value).getTime():null,side:id('side').value,instrument:id('instrument').value,minUnit:id('minUnit').value,stepUnit:id('stepUnit').value,readAt:Date.now()}; for(const k of numbers)x[k]=id(k).value.trim()===''?null:Number(id(k).value);return x};
+let latest=null;const usd=v=>v===null?'—':(v<0?'-$':'$')+Math.abs(v).toFixed(4),pct=v=>v===null?'—':v.toFixed(2)+'%', append=(parent,tag,text,cls)=>{const e=document.createElement(tag);if(cls)e.className=cls;e.textContent=text;parent.appendChild(e);return e};
+function render(){const x=read(),r=calc(x);latest=r.errors.length?null:{x,r};id('metrics').replaceChildren();id('notes').replaceChildren();id('save').disabled=!latest;const status=id('status');if(r.errors.length){status.textContent='Cannot calculate: '+r.errors.join(' ');status.className='warning bad';return}
+ status.textContent=r.state==='moved'?'Not a fresh trade. '+r.moved:r.state==='outside'?'Outside the paper limits. Review only.':r.state==='unverified'?'Sums only, not checked: '+(r.gaps.length?'missing '+r.gaps.join(', ')+'.':'no current price entered.'):'Inside the paper limits you chose. This is not a trade approval.';status.className=r.state==='inside'||r.state==='unverified'?'warning':'warning bad';
+ for(const [key,val] of [['Position notional',usd(r.value)],['Margin estimate',usd(r.margin)],['Risk to stop incl. costs',usd(r.loss)],['Risk of account',pct(r.riskPct)],['Paper cap (notional)',usd(r.cap)],['Risk budget',usd(r.budget)],['Size in coins',r.units.toPrecision(6)],['Size in contracts',r.contracts===null?'—':String(+r.contracts.toFixed(6))],...r.targets.map((t,i)=>['TP'+(i+1)+' after costs',usd(t.pnl)+(t.r===null?'':' · '+t.r.toFixed(2)+'R')]),['Mark P&L before fees',usd(r.markPnl)],['Mark return on account',pct(r.accountMarkPct)]]){const c=append(id('metrics'),'div','', 'metric');append(c,'span',key);append(c,'b',val)}
+ for(const v of r.issues)append(id('notes'),'li',v,'bad');for(const v of r.notes)append(id('notes'),'li',v);
+}
+id('review').addEventListener('submit',e=>{e.preventDefault();render();id('output').scrollIntoView({block:'nearest'})});id('review').addEventListener('input',()=>{latest=null;id('save').disabled=true;id('status').textContent='Inputs changed — calculate again.';id('metrics').replaceChildren();id('notes').replaceChildren()});
+id('demo').addEventListener('click',()=>{const demo={symbol:'DEMOXUSDT',venue:'Fictional venue',origin:'manual',signalId:'DEMO-ONLY',side:'long',instrument:'perp',entry:'100',stop:'98',tp1:'102',tp2:'104',tp3:'106',mark:'101',equity:'100',free:'100',risk:'.5',lev:'1',fee:'.05',slip:'5',mult:'.01',minimum:'1',minUnit:'usdt',step:'1',stepUnit:'contracts',notional:''};for(const k of Object.keys(demo))id(k).value=demo[k];id('signalTime').value='';render()});
+const KEY='omega_trade_review_v1';function journal(){try{const x=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(x)?x:[]}catch{return[]}}
+function writeJournal(rows){try{localStorage.setItem(KEY,JSON.stringify(rows));return true}catch{return false}}
+function showJournal(){id('journal').replaceChildren();const rows=journal();if(!rows.length){append(id('journal'),'p','No saved hypothetical reviews.','dim');return}for(const z of rows.slice(-12).reverse()){const e=append(id('journal'),'div','', 'saved');append(e,'b',String(z.symbol||'Unspecified')+' · '+String(z.side)+' · '+(z.instrument==='spot'?'spot':z.instrument==='perp'?'futures':'type not saved')+' · '+String(z.state));append(e,'div',new Date(z.savedAt).toLocaleString()+' · notional '+usd(Number(z.notional))+' · projected stop risk '+usd(Number(z.loss)),'small dim')}}
+id('save').addEventListener('click',()=>{if(!latest)return;const {x,r}=latest,rows=journal();rows.push({id:crypto.randomUUID?crypto.randomUUID():String(Date.now()),savedAt:Date.now(),state:'HYPOTHETICAL_NOT_FILLED',symbol:x.symbol,venue:x.venue,side:x.side,origin:x.origin,signalId:x.signalId,signalTime:x.signalTime,instrument:x.instrument,review:r.state,moved:r.moved,entry:x.entry,stop:x.stop,tp1:x.tp1,tp2:x.tp2,tp3:x.tp3,mark:x.mark,markReadAt:x.mark===null?null:x.readAt,coins:r.units,contracts:r.contracts,notional:r.value,loss:r.loss,issues:r.issues,notes:r.notes,assumptions:{equity:x.equity,free:x.free,risk:x.risk,lev:x.lev,fee:x.fee,slip:x.slip,minimum:x.minimum,minUnit:x.minUnit,step:x.step,stepUnit:x.stepUnit,contractSize:x.mult}});if(!writeJournal(rows.slice(-200))){id('status').textContent='Browser storage unavailable; review was not saved.';return}id('save').disabled=true;latest=null;showJournal()});
+id('export').addEventListener('click',()=>{const b=new Blob([JSON.stringify({type:'OMEGA_HYPOTHETICAL_REVIEWS',exportedAt:new Date().toISOString(),rows:journal()},null,2)],{type:'application/json'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download='omega-paper-reviews.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)});showJournal();
+})();
+</script></body></html>
