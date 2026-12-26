@@ -1,0 +1,1846 @@
+{
+  "state": "Pre-score metadata diagnostic only. Catalog gaps are not inferred economic identity breakpoints; dates in source notices are not future information available to a historical decision.",
+  "catalog_sha256": "28731c99abcad0141426df1919f7e1622a2b6e57c16f89f89b8703ba8ba43508",
+  "relisting_events": [
+    {
+      "symbols": [
+        "FTTUSDT"
+      ],
+      "event": "Same-token spot USDT pair removed then reopened; other quote market remained, not USDT continuity.",
+      "halt_utc": "2022-11-15T04:30:00Z",
+      "resume_utc": "2023-09-22T08:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/47642955ae7f4a3688133df8067ac3c2",
+        "https://www.binance.com/en/support/announcement/detail/fe93095a80944d31b42fa7eb2afdb12c"
+      ],
+      "handling": "No BUSD bridge; preserve historical FTT, no old USDT turnover within 90d before reopening; fresh minimum history. No synthetic fill across gap."
+    },
+    {
+      "symbols": [
+        "CVCUSDT"
+      ],
+      "event": "Same-token USDT pair removed then restored; CVC/BUSD remained until later separate cessation.",
+      "halt_utc": "2022-12-09T03:00:00Z",
+      "resume_utc": "2023-05-12T08:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/13647176b1594beebe1a8aa3f9f843c8",
+        "https://www.binance.com/en/support/announcement/detail/c968644475a74284a292ecd3af39e6ff",
+        "https://www.binance.com/en/support/announcement/detail/65d22ef74f2f4fb8a71921fe5353781b"
+      ],
+      "handling": "No other-quote bridge; no prior 90d USDT turnover at restart; no synthetic fill across gap."
+    }
+  ],
+  "added_delist_rows": [
+    {
+      "symbol": "BEAMUSDT",
+      "sourced_spot_cease_utc": "2023-01-26T09:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a80d47617f1046b883b5ba237d2c75a7",
+      "archive_last_month": "2023-01",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": "2023-01-26",
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "KP3RUSDT",
+      "sourced_spot_cease_utc": "2024-11-06T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/043c8407bb904652a428573a50d07e07",
+      "archive_last_month": "2024-11",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "OOKIUSDT",
+      "sourced_spot_cease_utc": "2024-11-06T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/043c8407bb904652a428573a50d07e07",
+      "archive_last_month": "2024-11",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "UNFIUSDT",
+      "sourced_spot_cease_utc": "2024-11-06T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/043c8407bb904652a428573a50d07e07",
+      "archive_last_month": "2024-11",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "ALPHAUSDT",
+      "sourced_spot_cease_utc": "2025-07-04T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a",
+      "archive_last_month": "2025-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "BSWUSDT",
+      "sourced_spot_cease_utc": "2025-07-04T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a",
+      "archive_last_month": "2025-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "KMDUSDT",
+      "sourced_spot_cease_utc": "2025-07-04T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a",
+      "archive_last_month": "2025-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "LEVERUSDT",
+      "sourced_spot_cease_utc": "2025-07-04T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a",
+      "archive_last_month": "2025-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "LTOUSDT",
+      "sourced_spot_cease_utc": "2025-07-04T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a",
+      "archive_last_month": "2025-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "ACXUSDT",
+      "sourced_spot_cease_utc": "2026-08-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d",
+      "archive_last_month": "2026-08",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "HFTUSDT",
+      "sourced_spot_cease_utc": "2026-08-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d",
+      "archive_last_month": "2026-08",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "PIVXUSDT",
+      "sourced_spot_cease_utc": "2026-08-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d",
+      "archive_last_month": "2026-08",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "PYRUSDT",
+      "sourced_spot_cease_utc": "2026-08-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d",
+      "archive_last_month": "2026-08",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "VANRYUSDT",
+      "sourced_spot_cease_utc": "2026-08-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d",
+      "archive_last_month": "2026-08",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "VICUSDT",
+      "sourced_spot_cease_utc": "2026-08-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d",
+      "archive_last_month": "2026-08",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "AERGOUSDT",
+      "sourced_spot_cease_utc": "2025-03-28T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d",
+      "archive_last_month": "2025-03",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "ASTUSDT",
+      "sourced_spot_cease_utc": "2025-03-28T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d",
+      "archive_last_month": "2025-03",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "BURGERUSDT",
+      "sourced_spot_cease_utc": "2025-03-28T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d",
+      "archive_last_month": "2025-03",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "COMBOUSDT",
+      "sourced_spot_cease_utc": "2025-03-28T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d",
+      "archive_last_month": "2025-03",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "LINAUSDT",
+      "sourced_spot_cease_utc": "2025-03-28T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d",
+      "archive_last_month": "2025-03",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "BONDUSDT",
+      "sourced_spot_cease_utc": "2024-07-22T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/4ffb7170f2f84ce3a06cc0cf1a788c23",
+      "archive_last_month": "2024-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "DOCKUSDT",
+      "sourced_spot_cease_utc": "2024-07-22T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/4ffb7170f2f84ce3a06cc0cf1a788c23",
+      "archive_last_month": "2024-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "MDXUSDT",
+      "sourced_spot_cease_utc": "2024-07-22T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/4ffb7170f2f84ce3a06cc0cf1a788c23",
+      "archive_last_month": "2024-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "POLSUSDT",
+      "sourced_spot_cease_utc": "2024-07-22T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/4ffb7170f2f84ce3a06cc0cf1a788c23",
+      "archive_last_month": "2024-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "COSUSDT",
+      "sourced_spot_cease_utc": "2026-06-19T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/24aced8c698649d9a552a47eeead5e34",
+      "archive_last_month": "2026-06",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "DUSDT",
+      "sourced_spot_cease_utc": "2026-06-19T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/24aced8c698649d9a552a47eeead5e34",
+      "archive_last_month": "2026-06",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "HIGHUSDT",
+      "sourced_spot_cease_utc": "2026-06-19T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/24aced8c698649d9a552a47eeead5e34",
+      "archive_last_month": "2026-06",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "MBOXUSDT",
+      "sourced_spot_cease_utc": "2026-06-19T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/24aced8c698649d9a552a47eeead5e34",
+      "archive_last_month": "2026-06",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "ATAUSDT",
+      "sourced_spot_cease_utc": "2026-05-27T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76",
+      "archive_last_month": "2026-05",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "FARMUSDT",
+      "sourced_spot_cease_utc": "2026-05-27T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76",
+      "archive_last_month": "2026-05",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "MLNUSDT",
+      "sourced_spot_cease_utc": "2026-05-27T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76",
+      "archive_last_month": "2026-05",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "PHBUSDT",
+      "sourced_spot_cease_utc": "2026-05-27T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76",
+      "archive_last_month": "2026-05",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "SYSUSDT",
+      "sourced_spot_cease_utc": "2026-05-27T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76",
+      "archive_last_month": "2026-05",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "BAKEUSDT",
+      "sourced_spot_cease_utc": "2025-09-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/b601f1d986ad403b8c667dd0ca17e2e7",
+      "archive_last_month": "2025-09",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "HIFIUSDT",
+      "sourced_spot_cease_utc": "2025-09-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/b601f1d986ad403b8c667dd0ca17e2e7",
+      "archive_last_month": "2025-09",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "SLFUSDT",
+      "sourced_spot_cease_utc": "2025-09-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/b601f1d986ad403b8c667dd0ca17e2e7",
+      "archive_last_month": "2025-09",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "BIFIUSDT",
+      "sourced_spot_cease_utc": "2026-04-23T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2",
+      "archive_last_month": "2026-04",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "FIOUSDT",
+      "sourced_spot_cease_utc": "2026-04-23T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2",
+      "archive_last_month": "2026-04",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "FUNUSDT",
+      "sourced_spot_cease_utc": "2026-04-23T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2",
+      "archive_last_month": "2026-04",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "MDTUSDT",
+      "sourced_spot_cease_utc": "2026-04-23T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2",
+      "archive_last_month": "2026-04",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "OXTUSDT",
+      "sourced_spot_cease_utc": "2026-04-23T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2",
+      "archive_last_month": "2026-04",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "WANUSDT",
+      "sourced_spot_cease_utc": "2026-04-23T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2",
+      "archive_last_month": "2026-04",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "ALPACAUSDT",
+      "sourced_spot_cease_utc": "2025-05-02T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99",
+      "archive_last_month": "2025-05",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "PDAUSDT",
+      "sourced_spot_cease_utc": "2025-05-02T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99",
+      "archive_last_month": "2025-05",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "VIBUSDT",
+      "sourced_spot_cease_utc": "2025-05-02T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99",
+      "archive_last_month": "2025-05",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "WINGUSDT",
+      "sourced_spot_cease_utc": "2025-05-02T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99",
+      "archive_last_month": "2025-05",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "FLMUSDT",
+      "sourced_spot_cease_utc": "2025-11-12T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a6c810fc36424548917e146dbe21469a",
+      "archive_last_month": "2025-11",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "KDAUSDT",
+      "sourced_spot_cease_utc": "2025-11-12T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a6c810fc36424548917e146dbe21469a",
+      "archive_last_month": "2025-11",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "PERPUSDT",
+      "sourced_spot_cease_utc": "2025-11-12T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a6c810fc36424548917e146dbe21469a",
+      "archive_last_month": "2025-11",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "FISUSDT",
+      "sourced_spot_cease_utc": "2025-12-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/f958d031b39f46b1ab3947b1d53fa736",
+      "archive_last_month": "2025-12",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "REIUSDT",
+      "sourced_spot_cease_utc": "2025-12-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/f958d031b39f46b1ab3947b1d53fa736",
+      "archive_last_month": "2025-12",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "VOXELUSDT",
+      "sourced_spot_cease_utc": "2025-12-17T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/f958d031b39f46b1ab3947b1d53fa736",
+      "archive_last_month": "2025-12",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "ALCXUSDT",
+      "sourced_spot_cease_utc": "2026-07-10T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a9c1a7bb97064c69a660316bff39f2bd",
+      "archive_last_month": "2026-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "ARDRUSDT",
+      "sourced_spot_cease_utc": "2026-07-10T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a9c1a7bb97064c69a660316bff39f2bd",
+      "archive_last_month": "2026-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "NFPUSDT",
+      "sourced_spot_cease_utc": "2026-07-10T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a9c1a7bb97064c69a660316bff39f2bd",
+      "archive_last_month": "2026-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "PONDUSDT",
+      "sourced_spot_cease_utc": "2026-07-10T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/a9c1a7bb97064c69a660316bff39f2bd",
+      "archive_last_month": "2026-07",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "AMBUSDT",
+      "sourced_spot_cease_utc": "2025-02-24T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/f3cc64a8758d4bb394e0830e5b31da97",
+      "archive_last_month": "2025-02",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "CLVUSDT",
+      "sourced_spot_cease_utc": "2025-02-24T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/f3cc64a8758d4bb394e0830e5b31da97",
+      "archive_last_month": "2025-02",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "STMXUSDT",
+      "sourced_spot_cease_utc": "2025-02-24T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/f3cc64a8758d4bb394e0830e5b31da97",
+      "archive_last_month": "2025-02",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "VITEUSDT",
+      "sourced_spot_cease_utc": "2025-02-24T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/f3cc64a8758d4bb394e0830e5b31da97",
+      "archive_last_month": "2025-02",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "DREPUSDT",
+      "sourced_spot_cease_utc": "2024-04-03T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/1e531578a30c46eebf52c8dae3c56092",
+      "archive_last_month": "2024-04",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "MOBUSDT",
+      "sourced_spot_cease_utc": "2024-04-03T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/1e531578a30c46eebf52c8dae3c56092",
+      "archive_last_month": "2024-04",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "PNTUSDT",
+      "sourced_spot_cease_utc": "2024-04-03T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/1e531578a30c46eebf52c8dae3c56092",
+      "archive_last_month": "2024-04",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "EPICUSDT",
+      "sourced_spot_cease_utc": "2026-10-28T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/290a660c0b2e4e888c582cd29ecf9ecc",
+      "archive_last_month": "2026-10",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    },
+    {
+      "symbol": "QUICKUSDT",
+      "sourced_spot_cease_utc": "2026-10-28T03:00:00Z",
+      "source": "https://www.binance.com/en/support/announcement/detail/290a660c0b2e4e888c582cd29ecf9ecc",
+      "archive_last_month": "2026-10",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "Source spot cessation only; preserve earlier eligible history. No assumption of actual liquidation or credited proceeds."
+    }
+  ],
+  "all_catalog_internal_month_gaps": [
+    {
+      "symbol": "BCHDOWNUSDT",
+      "last_month": "2020-11",
+      "resume_month": "2021-04",
+      "missing_months": 4,
+      "class": "exclude",
+      "identity_recorded": false,
+      "raw_priority_top50_count": 0
+    },
+    {
+      "symbol": "BCHUPUSDT",
+      "last_month": "2020-11",
+      "resume_month": "2021-04",
+      "missing_months": 4,
+      "class": "exclude",
+      "identity_recorded": false,
+      "raw_priority_top50_count": 0
+    },
+    {
+      "symbol": "CVCUSDT",
+      "last_month": "2022-12",
+      "resume_month": "2023-05",
+      "missing_months": 4,
+      "class": "retain",
+      "identity_recorded": true,
+      "raw_priority_top50_count": 2
+    },
+    {
+      "symbol": "FTTUSDT",
+      "last_month": "2022-11",
+      "resume_month": "2023-09",
+      "missing_months": 9,
+      "class": "retain",
+      "identity_recorded": true,
+      "raw_priority_top50_count": 11
+    },
+    {
+      "symbol": "TUSDUSDT",
+      "last_month": "2022-09",
+      "resume_month": "2023-03",
+      "missing_months": 5,
+      "class": "exclude",
+      "identity_recorded": false,
+      "raw_priority_top50_count": 0
+    },
+    {
+      "symbol": "USDCUSDT",
+      "last_month": "2022-09",
+      "resume_month": "2023-03",
+      "missing_months": 5,
+      "class": "exclude",
+      "identity_recorded": false,
+      "raw_priority_top50_count": 0
+    },
+    {
+      "symbol": "USDPUSDT",
+      "last_month": "2022-09",
+      "resume_month": "2023-03",
+      "missing_months": 5,
+      "class": "exclude",
+      "identity_recorded": false,
+      "raw_priority_top50_count": 0
+    },
+    {
+      "symbol": "USDSUSDT",
+      "last_month": "2020-06",
+      "resume_month": "2026-04",
+      "missing_months": 69,
+      "class": "exclude",
+      "identity_recorded": false,
+      "raw_priority_top50_count": 0
+    },
+    {
+      "symbol": "VENUSDT",
+      "last_month": "2018-07",
+      "resume_month": "2018-10",
+      "missing_months": 2,
+      "class": "retain",
+      "identity_recorded": true,
+      "raw_priority_top50_count": 2
+    }
+  ],
+  "terminal_month_coverage_note": "Only NBT has neither a sourced terminal delist nor an existing identity note; an identity note is not automatically an independently verified final termination.",
+  "unmatched_terminal_months": [
+    {
+      "symbol": "NBTUSDT",
+      "last_month": "2023-02",
+      "raw_priority_top50_count": 0,
+      "class": "pending"
+    }
+  ],
+  "venue_pending": {
+    "symbol": "NBTUSDT",
+    "archive_first_positive_day": "2022-03-11",
+    "archive_final_positive_day": "2023-02-28",
+    "archive_positive_days": 336,
+    "archive_internal_gap": [
+      "2022-09-11",
+      "2022-10-01"
+    ],
+    "tokocrypto_first_trading_utc": "2022-03-11T06:00:00Z",
+    "tokocrypto_later_pair_removal_utc": "2023-09-08T09:00:00Z",
+    "tokocrypto_later_pair_reopen_utc": "2023-09-19T08:00:00Z",
+    "sources": [
+      "https://support.tokocrypto.com/hc/en-us/articles/4693749255309-NBT-is-going-to-be-Listed-on-Tokocrypto",
+      "https://support.tokocrypto.com/hc/id/articles/19237798840333-Pemberitahuan-Penghapusan-Pasangan-Perdagangan-08-09-2023",
+      "https://support.tokocrypto.com/hc/id/articles/19589609038477-Pairing-baru-NBT-USDT",
+      "https://www.nanobyte.finance/wp-content/uploads/2023/03/NanoByte-Whitepaper-2.0.pdf#page=13"
+    ],
+    "handling": "Tokocrypto dates align at first listing, but later activity is outside archive; issuer lists Tokocrypto not Binance Global. Do not infer global venue from market-data hosting. Pending peer venue determination; no synthetic bridge."
+  },
+  "total_delist_rows": 144,
+  "total_identity_notes": 60,
+  "exact_5m_checks": [
+    {
+      "symbol": "FTTUSDT",
+      "kind": "cease",
+      "notice_utc": "2022-11-15T04:30:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/47642955ae7f4a3688133df8067ac3c2",
+        "https://www.binance.com/en/support/announcement/detail/fe93095a80944d31b42fa7eb2afdb12c"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/FTTUSDT/5m/FTTUSDT-5m-2022-11-15.zip",
+      "status": "verified",
+      "sha256": "ce7993f0c52fa97ac562678d7fec391c87985812919f773a8ebe60bfe779460a",
+      "positive_bars": 54,
+      "positive_trade_count": 24312,
+      "first_positive_start": "2022-11-15T00:00:00+00:00",
+      "last_positive_start": "2022-11-15T04:25:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "FTTUSDT",
+      "kind": "resume",
+      "notice_utc": "2023-09-22T08:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/47642955ae7f4a3688133df8067ac3c2",
+        "https://www.binance.com/en/support/announcement/detail/fe93095a80944d31b42fa7eb2afdb12c"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/FTTUSDT/5m/FTTUSDT-5m-2023-09-22.zip",
+      "status": "verified",
+      "sha256": "24b61988834407ada36a839a7a88072c71a64c56db3fcf61babc72ab2f0e9512",
+      "positive_bars": 192,
+      "positive_trade_count": 60317,
+      "first_positive_start": "2023-09-22T08:00:00+00:00",
+      "last_positive_start": "2023-09-22T23:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "CVCUSDT",
+      "kind": "cease",
+      "notice_utc": "2022-12-09T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/13647176b1594beebe1a8aa3f9f843c8",
+        "https://www.binance.com/en/support/announcement/detail/c968644475a74284a292ecd3af39e6ff",
+        "https://www.binance.com/en/support/announcement/detail/65d22ef74f2f4fb8a71921fe5353781b"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/CVCUSDT/5m/CVCUSDT-5m-2022-12-09.zip",
+      "status": "verified",
+      "sha256": "033abfd9bf2a5696e9b904495e7061d5f7e641ec7afa5f741bd009a767e40f7a",
+      "positive_bars": 21,
+      "positive_trade_count": 80,
+      "first_positive_start": "2022-12-09T00:00:00+00:00",
+      "last_positive_start": "2022-12-09T02:30:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "CVCUSDT",
+      "kind": "resume",
+      "notice_utc": "2023-05-12T08:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/13647176b1594beebe1a8aa3f9f843c8",
+        "https://www.binance.com/en/support/announcement/detail/c968644475a74284a292ecd3af39e6ff",
+        "https://www.binance.com/en/support/announcement/detail/65d22ef74f2f4fb8a71921fe5353781b"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/CVCUSDT/5m/CVCUSDT-5m-2023-05-12.zip",
+      "status": "verified",
+      "sha256": "ee0377144d4a97adcbfed6aa828cfcac0ad8a8f9106fe5be61645d3c0c00b6e0",
+      "positive_bars": 169,
+      "positive_trade_count": 5269,
+      "first_positive_start": "2023-05-12T08:00:00+00:00",
+      "last_positive_start": "2023-05-12T23:50:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "BEAMUSDT",
+      "kind": "cease",
+      "notice_utc": "2023-01-26T09:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a80d47617f1046b883b5ba237d2c75a7"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/BEAMUSDT/5m/BEAMUSDT-5m-2023-01-26.zip",
+      "status": "verified",
+      "sha256": "acf983efffee109789f56f21c66075c3d3b60cbe6d950fd6728ddaa519503bb3",
+      "positive_bars": 108,
+      "positive_trade_count": 9063,
+      "first_positive_start": "2023-01-26T00:00:00+00:00",
+      "last_positive_start": "2023-01-26T08:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "KP3RUSDT",
+      "kind": "cease",
+      "notice_utc": "2024-11-06T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/043c8407bb904652a428573a50d07e07"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/KP3RUSDT/5m/KP3RUSDT-5m-2024-11-06.zip",
+      "status": "verified",
+      "sha256": "4dcf619a7272b1475df8b47068ac4b262f9cfcff7c9626f5077c2e3ed303b3f5",
+      "positive_bars": 36,
+      "positive_trade_count": 1319,
+      "first_positive_start": "2024-11-06T00:00:00+00:00",
+      "last_positive_start": "2024-11-06T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "OOKIUSDT",
+      "kind": "cease",
+      "notice_utc": "2024-11-06T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/043c8407bb904652a428573a50d07e07"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/OOKIUSDT/5m/OOKIUSDT-5m-2024-11-06.zip",
+      "status": "verified",
+      "sha256": "9f2823c55f113081e6a340a9198d1685d4489fea63e013508773952d0331c28a",
+      "positive_bars": 36,
+      "positive_trade_count": 6171,
+      "first_positive_start": "2024-11-06T00:00:00+00:00",
+      "last_positive_start": "2024-11-06T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "UNFIUSDT",
+      "kind": "cease",
+      "notice_utc": "2024-11-06T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/043c8407bb904652a428573a50d07e07"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/UNFIUSDT/5m/UNFIUSDT-5m-2024-11-06.zip",
+      "status": "verified",
+      "sha256": "eabb874753d73ea2ced0c10db002f9ecf7ee3cdcfb77bffd1695b003fd324785",
+      "positive_bars": 36,
+      "positive_trade_count": 8181,
+      "first_positive_start": "2024-11-06T00:00:00+00:00",
+      "last_positive_start": "2024-11-06T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "ALPHAUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-07-04T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/ALPHAUSDT/5m/ALPHAUSDT-5m-2025-07-04.zip",
+      "status": "verified",
+      "sha256": "9028e7c5bf956ffebb8a44317d60ce8ddde66c675123f8c02ea07fcf8b65affa",
+      "positive_bars": 36,
+      "positive_trade_count": 5005,
+      "first_positive_start": "2025-07-04T00:00:00+00:00",
+      "last_positive_start": "2025-07-04T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "BSWUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-07-04T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/BSWUSDT/5m/BSWUSDT-5m-2025-07-04.zip",
+      "status": "verified",
+      "sha256": "8835b0c3eef24dbbe1cde5dd657cfe39a3d21effae9b97823ec9c823fbb6d586",
+      "positive_bars": 36,
+      "positive_trade_count": 5143,
+      "first_positive_start": "2025-07-04T00:00:00+00:00",
+      "last_positive_start": "2025-07-04T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "KMDUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-07-04T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/KMDUSDT/5m/KMDUSDT-5m-2025-07-04.zip",
+      "status": "verified",
+      "sha256": "259dcc99cb8a31e7faf3e799464b535ba492b5fdf9b4e70b921dc928755ab460",
+      "positive_bars": 36,
+      "positive_trade_count": 2452,
+      "first_positive_start": "2025-07-04T00:00:00+00:00",
+      "last_positive_start": "2025-07-04T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "LEVERUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-07-04T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/LEVERUSDT/5m/LEVERUSDT-5m-2025-07-04.zip",
+      "status": "verified",
+      "sha256": "0bdb104a98badc5d744413df81060adbc78f84f7144f3452681477694fb740cf",
+      "positive_bars": 36,
+      "positive_trade_count": 3886,
+      "first_positive_start": "2025-07-04T00:00:00+00:00",
+      "last_positive_start": "2025-07-04T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "LTOUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-07-04T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/173b2a63c03141009029407ecfebd14a"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/LTOUSDT/5m/LTOUSDT-5m-2025-07-04.zip",
+      "status": "verified",
+      "sha256": "b6281df3a7c3614e645e73206d3f817f27d5c6522cb16613e8fe2cdf464bb975",
+      "positive_bars": 36,
+      "positive_trade_count": 2201,
+      "first_positive_start": "2025-07-04T00:00:00+00:00",
+      "last_positive_start": "2025-07-04T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "ACXUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-08-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/ACXUSDT/5m/ACXUSDT-5m-2026-08-17.zip",
+      "status": "verified",
+      "sha256": "f6b276999dfcf056537270ad89378169a3a82bbd48ebadcbdb00ce19229c5c79",
+      "positive_bars": 35,
+      "positive_trade_count": 278,
+      "first_positive_start": "2026-08-17T00:00:00+00:00",
+      "last_positive_start": "2026-08-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "HFTUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-08-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/HFTUSDT/5m/HFTUSDT-5m-2026-08-17.zip",
+      "status": "verified",
+      "sha256": "a429503f58d04de5e8bb86f3adb223c87222675af5079a02902d8b4945ea5636",
+      "positive_bars": 36,
+      "positive_trade_count": 5332,
+      "first_positive_start": "2026-08-17T00:00:00+00:00",
+      "last_positive_start": "2026-08-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "PIVXUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-08-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/PIVXUSDT/5m/PIVXUSDT-5m-2026-08-17.zip",
+      "status": "verified",
+      "sha256": "c1cd5bdb327b813d6fa527ba9fca0243109ec0342c9cdcd04e4a910a178c621a",
+      "positive_bars": 34,
+      "positive_trade_count": 1038,
+      "first_positive_start": "2026-08-17T00:00:00+00:00",
+      "last_positive_start": "2026-08-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "PYRUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-08-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/PYRUSDT/5m/PYRUSDT-5m-2026-08-17.zip",
+      "status": "verified",
+      "sha256": "516c73a7c4d7b6e685e5cd48d63e4e323a86f44b167ba968a32ea34b4eff0b8b",
+      "positive_bars": 35,
+      "positive_trade_count": 635,
+      "first_positive_start": "2026-08-17T00:00:00+00:00",
+      "last_positive_start": "2026-08-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "VANRYUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-08-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/VANRYUSDT/5m/VANRYUSDT-5m-2026-08-17.zip",
+      "status": "verified",
+      "sha256": "cd0d9b13fdf4adc78b5cccb2256dd5f798be296b09f30d0612abf37ee3ec2451",
+      "positive_bars": 36,
+      "positive_trade_count": 4923,
+      "first_positive_start": "2026-08-17T00:00:00+00:00",
+      "last_positive_start": "2026-08-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "VICUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-08-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/64cf7544b98e4f2ca7f54ba11fd72d9d"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/VICUSDT/5m/VICUSDT-5m-2026-08-17.zip",
+      "status": "verified",
+      "sha256": "219994cad029975a15f489dfcd0348fef2745b310a966a2cf792cf54e905aac8",
+      "positive_bars": 36,
+      "positive_trade_count": 2235,
+      "first_positive_start": "2026-08-17T00:00:00+00:00",
+      "last_positive_start": "2026-08-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "AERGOUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-03-28T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/AERGOUSDT/5m/AERGOUSDT-5m-2025-03-28.zip",
+      "status": "verified",
+      "sha256": "d18e5a3676ce72692733d3464d16e725742a059a12fda0bc951d9f0059ad6d3b",
+      "positive_bars": 36,
+      "positive_trade_count": 3738,
+      "first_positive_start": "2025-03-28T00:00:00+00:00",
+      "last_positive_start": "2025-03-28T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "ASTUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-03-28T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/ASTUSDT/5m/ASTUSDT-5m-2025-03-28.zip",
+      "status": "verified",
+      "sha256": "06c50b55465aa96dc2176b1e1bf08303acdfdf0a6fdaee4a12b3c11f0d260e59",
+      "positive_bars": 36,
+      "positive_trade_count": 4681,
+      "first_positive_start": "2025-03-28T00:00:00+00:00",
+      "last_positive_start": "2025-03-28T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "BURGERUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-03-28T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/BURGERUSDT/5m/BURGERUSDT-5m-2025-03-28.zip",
+      "status": "verified",
+      "sha256": "f2f6ae471e218d43e0adefc237390ba209ff944e56d0d7792fddb62d6be2bb12",
+      "positive_bars": 36,
+      "positive_trade_count": 6030,
+      "first_positive_start": "2025-03-28T00:00:00+00:00",
+      "last_positive_start": "2025-03-28T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "COMBOUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-03-28T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/COMBOUSDT/5m/COMBOUSDT-5m-2025-03-28.zip",
+      "status": "verified",
+      "sha256": "2cc6c273b5d08b296fafc8f95f397eda07170faed16c7c34ae084ac7419e5d6f",
+      "positive_bars": 36,
+      "positive_trade_count": 6348,
+      "first_positive_start": "2025-03-28T00:00:00+00:00",
+      "last_positive_start": "2025-03-28T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "LINAUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-03-28T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/db7ad1c7aa6248cda735102cdcdc4b8d"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/LINAUSDT/5m/LINAUSDT-5m-2025-03-28.zip",
+      "status": "verified",
+      "sha256": "82ba2326237762bfc2f1853512f8d3b97147e155f570e46f6907b900bbb49d10",
+      "positive_bars": 36,
+      "positive_trade_count": 3730,
+      "first_positive_start": "2025-03-28T00:00:00+00:00",
+      "last_positive_start": "2025-03-28T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "BONDUSDT",
+      "kind": "cease",
+      "notice_utc": "2024-07-22T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/4ffb7170f2f84ce3a06cc0cf1a788c23"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/BONDUSDT/5m/BONDUSDT-5m-2024-07-22.zip",
+      "status": "verified",
+      "sha256": "2011bfb588ae49ec78d233bfa042e65f156ac5b3b7a0bfed42c36827543cd381",
+      "positive_bars": 36,
+      "positive_trade_count": 14343,
+      "first_positive_start": "2024-07-22T00:00:00+00:00",
+      "last_positive_start": "2024-07-22T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "DOCKUSDT",
+      "kind": "cease",
+      "notice_utc": "2024-07-22T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/4ffb7170f2f84ce3a06cc0cf1a788c23"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/DOCKUSDT/5m/DOCKUSDT-5m-2024-07-22.zip",
+      "status": "verified",
+      "sha256": "5c4abf41462c4e8e759a65761dce4606f4126e6de7feda36bb98d0f88911a0af",
+      "positive_bars": 36,
+      "positive_trade_count": 8369,
+      "first_positive_start": "2024-07-22T00:00:00+00:00",
+      "last_positive_start": "2024-07-22T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "MDXUSDT",
+      "kind": "cease",
+      "notice_utc": "2024-07-22T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/4ffb7170f2f84ce3a06cc0cf1a788c23"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/MDXUSDT/5m/MDXUSDT-5m-2024-07-22.zip",
+      "status": "verified",
+      "sha256": "813e34c4a3aaa61a9da5d64c476219f2abe244d0475d12ffd5dc1490f11cfc43",
+      "positive_bars": 36,
+      "positive_trade_count": 14702,
+      "first_positive_start": "2024-07-22T00:00:00+00:00",
+      "last_positive_start": "2024-07-22T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "POLSUSDT",
+      "kind": "cease",
+      "notice_utc": "2024-07-22T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/4ffb7170f2f84ce3a06cc0cf1a788c23"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/POLSUSDT/5m/POLSUSDT-5m-2024-07-22.zip",
+      "status": "verified",
+      "sha256": "f2643680e1d26669ea2946d3c17f9899b30d9299020e61c3c2c10fbcf02be54c",
+      "positive_bars": 36,
+      "positive_trade_count": 1324,
+      "first_positive_start": "2024-07-22T00:00:00+00:00",
+      "last_positive_start": "2024-07-22T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "COSUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-06-19T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/24aced8c698649d9a552a47eeead5e34"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/COSUSDT/5m/COSUSDT-5m-2026-06-19.zip",
+      "status": "verified",
+      "sha256": "4809f7bdcdcd1f5b771051cd6e9c16dc708bc92ce0d37a42c4b9e33645811aed",
+      "positive_bars": 36,
+      "positive_trade_count": 4358,
+      "first_positive_start": "2026-06-19T00:00:00+00:00",
+      "last_positive_start": "2026-06-19T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "DUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-06-19T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/24aced8c698649d9a552a47eeead5e34"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/DUSDT/5m/DUSDT-5m-2026-06-19.zip",
+      "status": "verified",
+      "sha256": "29954c6e34f06e5f48dbd3fc194d961579dfed05a0f75a2b5489fc92e4dc4b43",
+      "positive_bars": 36,
+      "positive_trade_count": 2556,
+      "first_positive_start": "2026-06-19T00:00:00+00:00",
+      "last_positive_start": "2026-06-19T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "HIGHUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-06-19T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/24aced8c698649d9a552a47eeead5e34"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/HIGHUSDT/5m/HIGHUSDT-5m-2026-06-19.zip",
+      "status": "verified",
+      "sha256": "073f4d3290a334ce33e0dc14d19ee3353f4347686a8e040f9f98a7d08bb438b6",
+      "positive_bars": 34,
+      "positive_trade_count": 1493,
+      "first_positive_start": "2026-06-19T00:00:00+00:00",
+      "last_positive_start": "2026-06-19T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "MBOXUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-06-19T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/24aced8c698649d9a552a47eeead5e34"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/MBOXUSDT/5m/MBOXUSDT-5m-2026-06-19.zip",
+      "status": "verified",
+      "sha256": "3b983bdd7f841781a60b5ae56829f6e468922030a479a3b94636021e21469ff3",
+      "positive_bars": 36,
+      "positive_trade_count": 1511,
+      "first_positive_start": "2026-06-19T00:00:00+00:00",
+      "last_positive_start": "2026-06-19T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "ATAUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-05-27T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/ATAUSDT/5m/ATAUSDT-5m-2026-05-27.zip",
+      "status": "verified",
+      "sha256": "33b9aae164ddd34e1e7d9d5a20ae307e406bdb5d9acc9c5eddd714d33b900639",
+      "positive_bars": 35,
+      "positive_trade_count": 1066,
+      "first_positive_start": "2026-05-27T00:00:00+00:00",
+      "last_positive_start": "2026-05-27T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "FARMUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-05-27T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/FARMUSDT/5m/FARMUSDT-5m-2026-05-27.zip",
+      "status": "verified",
+      "sha256": "12f8848991a2c5ac28f99a58f4a7218404643710b316ddd21cadfe902fdf76dd",
+      "positive_bars": 36,
+      "positive_trade_count": 777,
+      "first_positive_start": "2026-05-27T00:00:00+00:00",
+      "last_positive_start": "2026-05-27T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "MLNUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-05-27T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/MLNUSDT/5m/MLNUSDT-5m-2026-05-27.zip",
+      "status": "verified",
+      "sha256": "9c55c9a5857300d3803e3bd9934d4744289e1bcf4231fb5c987c90fd18fb6e11",
+      "positive_bars": 35,
+      "positive_trade_count": 3434,
+      "first_positive_start": "2026-05-27T00:00:00+00:00",
+      "last_positive_start": "2026-05-27T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "PHBUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-05-27T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/PHBUSDT/5m/PHBUSDT-5m-2026-05-27.zip",
+      "status": "verified",
+      "sha256": "5335c73a015974bfdcf1edac94d95a4f97a09fc95b2eb32ef386876de6c63ae8",
+      "positive_bars": 36,
+      "positive_trade_count": 3818,
+      "first_positive_start": "2026-05-27T00:00:00+00:00",
+      "last_positive_start": "2026-05-27T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "SYSUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-05-27T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a42f51022cb649aea0b4cb808205fd76"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/SYSUSDT/5m/SYSUSDT-5m-2026-05-27.zip",
+      "status": "verified",
+      "sha256": "f0380efe4d95bf932c7147b5a8b9ac31f63b98a0d75078f075c9a07d1b7ed7e9",
+      "positive_bars": 36,
+      "positive_trade_count": 6205,
+      "first_positive_start": "2026-05-27T00:00:00+00:00",
+      "last_positive_start": "2026-05-27T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "BAKEUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-09-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/b601f1d986ad403b8c667dd0ca17e2e7"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/BAKEUSDT/5m/BAKEUSDT-5m-2025-09-17.zip",
+      "status": "verified",
+      "sha256": "be2e743aefb38fa8bb077ccaa9ef8779f9d83b5dddbeb8f2a391beb1aad093f0",
+      "positive_bars": 36,
+      "positive_trade_count": 11765,
+      "first_positive_start": "2025-09-17T00:00:00+00:00",
+      "last_positive_start": "2025-09-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "HIFIUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-09-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/b601f1d986ad403b8c667dd0ca17e2e7"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/HIFIUSDT/5m/HIFIUSDT-5m-2025-09-17.zip",
+      "status": "verified",
+      "sha256": "e39c866fdc353c6e7e56087e3a648aa9c2b3a1440304e2158288d19eb6844482",
+      "positive_bars": 36,
+      "positive_trade_count": 9386,
+      "first_positive_start": "2025-09-17T00:00:00+00:00",
+      "last_positive_start": "2025-09-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "SLFUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-09-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/b601f1d986ad403b8c667dd0ca17e2e7"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/SLFUSDT/5m/SLFUSDT-5m-2025-09-17.zip",
+      "status": "verified",
+      "sha256": "21e5a101ecb623180d0ea353d9bb8aeeaca6b637238ab77e1283bf7b2fae9f11",
+      "positive_bars": 36,
+      "positive_trade_count": 21618,
+      "first_positive_start": "2025-09-17T00:00:00+00:00",
+      "last_positive_start": "2025-09-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "BIFIUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-04-23T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/BIFIUSDT/5m/BIFIUSDT-5m-2026-04-23.zip",
+      "status": "verified",
+      "sha256": "182b3db6b674725096bd1607aa65f26bdb4df2938d8c53b4e5a14863f8cf8e0c",
+      "positive_bars": 36,
+      "positive_trade_count": 2126,
+      "first_positive_start": "2026-04-23T00:00:00+00:00",
+      "last_positive_start": "2026-04-23T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "FIOUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-04-23T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/FIOUSDT/5m/FIOUSDT-5m-2026-04-23.zip",
+      "status": "verified",
+      "sha256": "4ba7f102fcfe89d32f3d8257fc7836c3e2b5656cd8f26090a8196e93d83983e5",
+      "positive_bars": 36,
+      "positive_trade_count": 2202,
+      "first_positive_start": "2026-04-23T00:00:00+00:00",
+      "last_positive_start": "2026-04-23T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "FUNUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-04-23T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/FUNUSDT/5m/FUNUSDT-5m-2026-04-23.zip",
+      "status": "verified",
+      "sha256": "2e83ec3fbc732b4fb5d460dc5d6f7dc9767f5c85e07c5a894bc6c151b10ef79f",
+      "positive_bars": 36,
+      "positive_trade_count": 1586,
+      "first_positive_start": "2026-04-23T00:00:00+00:00",
+      "last_positive_start": "2026-04-23T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "MDTUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-04-23T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/MDTUSDT/5m/MDTUSDT-5m-2026-04-23.zip",
+      "status": "verified",
+      "sha256": "9e816cbfd74b1a9473858cd97bd43c2d35d33fc0d25c174ca0a3e01b4ec4153c",
+      "positive_bars": 36,
+      "positive_trade_count": 1859,
+      "first_positive_start": "2026-04-23T00:00:00+00:00",
+      "last_positive_start": "2026-04-23T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "OXTUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-04-23T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/OXTUSDT/5m/OXTUSDT-5m-2026-04-23.zip",
+      "status": "verified",
+      "sha256": "4e7e25494f6089db07ddd0302993bddc4f99d014224abc1b26263a1ca35eb554",
+      "positive_bars": 36,
+      "positive_trade_count": 1365,
+      "first_positive_start": "2026-04-23T00:00:00+00:00",
+      "last_positive_start": "2026-04-23T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "WANUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-04-23T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/d26a627649ee44fca27e07672add9ac2"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/WANUSDT/5m/WANUSDT-5m-2026-04-23.zip",
+      "status": "verified",
+      "sha256": "3a2933e02fd3c7ece619a8fd6d4555b8842111bb0628670e9a3eadb40f4eb13b",
+      "positive_bars": 36,
+      "positive_trade_count": 1058,
+      "first_positive_start": "2026-04-23T00:00:00+00:00",
+      "last_positive_start": "2026-04-23T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "ALPACAUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-05-02T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/ALPACAUSDT/5m/ALPACAUSDT-5m-2025-05-02.zip",
+      "status": "verified",
+      "sha256": "b165618326d73d9539d86c3ac85ab9d8ea9bb053aae6e35e2d6b8e8ea2e53757",
+      "positive_bars": 36,
+      "positive_trade_count": 66240,
+      "first_positive_start": "2025-05-02T00:00:00+00:00",
+      "last_positive_start": "2025-05-02T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "PDAUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-05-02T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/PDAUSDT/5m/PDAUSDT-5m-2025-05-02.zip",
+      "status": "verified",
+      "sha256": "907488bb95300faae0ff3cfcb167ac876b4c4a82da78b53cde7bf1fcbb03aca9",
+      "positive_bars": 36,
+      "positive_trade_count": 2892,
+      "first_positive_start": "2025-05-02T00:00:00+00:00",
+      "last_positive_start": "2025-05-02T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "VIBUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-05-02T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/VIBUSDT/5m/VIBUSDT-5m-2025-05-02.zip",
+      "status": "verified",
+      "sha256": "3d7365a83f976a97cfc1f8bf50cd94452e1b6d8bd351261abfb0317f101b17c1",
+      "positive_bars": 36,
+      "positive_trade_count": 12454,
+      "first_positive_start": "2025-05-02T00:00:00+00:00",
+      "last_positive_start": "2025-05-02T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "WINGUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-05-02T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/0274f9d47da1437990bc13eb17b0ec99"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/WINGUSDT/5m/WINGUSDT-5m-2025-05-02.zip",
+      "status": "verified",
+      "sha256": "b233b0b49b307c0e3039aef4459e81c164063bb1f89399fc3959ef4b9eca9ac5",
+      "positive_bars": 36,
+      "positive_trade_count": 7367,
+      "first_positive_start": "2025-05-02T00:00:00+00:00",
+      "last_positive_start": "2025-05-02T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "FLMUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-11-12T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a6c810fc36424548917e146dbe21469a"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/FLMUSDT/5m/FLMUSDT-5m-2025-11-12.zip",
+      "status": "verified",
+      "sha256": "3eed4d1d9e4a6d9b318595fd3610194ddbc51af70ec3c755c6242ce83247fbd2",
+      "positive_bars": 36,
+      "positive_trade_count": 4360,
+      "first_positive_start": "2025-11-12T00:00:00+00:00",
+      "last_positive_start": "2025-11-12T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "KDAUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-11-12T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a6c810fc36424548917e146dbe21469a"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/KDAUSDT/5m/KDAUSDT-5m-2025-11-12.zip",
+      "status": "verified",
+      "sha256": "8149e814a8265f01a9052596af815e9ec0e876e5301fb8e036cef4594f19cc2d",
+      "positive_bars": 36,
+      "positive_trade_count": 5207,
+      "first_positive_start": "2025-11-12T00:00:00+00:00",
+      "last_positive_start": "2025-11-12T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "PERPUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-11-12T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a6c810fc36424548917e146dbe21469a"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/PERPUSDT/5m/PERPUSDT-5m-2025-11-12.zip",
+      "status": "verified",
+      "sha256": "5dfb12a83eb56bc916229f0dda13f2fa50ea584ed0c2156ff5f943ea24aa3a93",
+      "positive_bars": 36,
+      "positive_trade_count": 4988,
+      "first_positive_start": "2025-11-12T00:00:00+00:00",
+      "last_positive_start": "2025-11-12T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "FISUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-12-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f958d031b39f46b1ab3947b1d53fa736"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/FISUSDT/5m/FISUSDT-5m-2025-12-17.zip",
+      "status": "verified",
+      "sha256": "26925c2e64f99b153a1dacfe5789fac2805da0534ef254e1533c72c1b79942b2",
+      "positive_bars": 36,
+      "positive_trade_count": 1935,
+      "first_positive_start": "2025-12-17T00:00:00+00:00",
+      "last_positive_start": "2025-12-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "REIUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-12-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f958d031b39f46b1ab3947b1d53fa736"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/REIUSDT/5m/REIUSDT-5m-2025-12-17.zip",
+      "status": "verified",
+      "sha256": "0ae89fdecb2a0a08eb2756471f41a400c88ec4e5156c9a46959f917a7e6e454a",
+      "positive_bars": 36,
+      "positive_trade_count": 4366,
+      "first_positive_start": "2025-12-17T00:00:00+00:00",
+      "last_positive_start": "2025-12-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "VOXELUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-12-17T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f958d031b39f46b1ab3947b1d53fa736"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/VOXELUSDT/5m/VOXELUSDT-5m-2025-12-17.zip",
+      "status": "verified",
+      "sha256": "082e6d619a40a1007885d2bb3c9bb461dd6b83f319a8b7bd3d0123ea0f0f7872",
+      "positive_bars": 36,
+      "positive_trade_count": 2018,
+      "first_positive_start": "2025-12-17T00:00:00+00:00",
+      "last_positive_start": "2025-12-17T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "ALCXUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-07-10T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a9c1a7bb97064c69a660316bff39f2bd"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/ALCXUSDT/5m/ALCXUSDT-5m-2026-07-10.zip",
+      "status": "verified",
+      "sha256": "a4bce7b5f3857fbf15bed18e100a1e529b1c88f0a457c8e578df28e125604b42",
+      "positive_bars": 34,
+      "positive_trade_count": 873,
+      "first_positive_start": "2026-07-10T00:00:00+00:00",
+      "last_positive_start": "2026-07-10T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "ARDRUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-07-10T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a9c1a7bb97064c69a660316bff39f2bd"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/ARDRUSDT/5m/ARDRUSDT-5m-2026-07-10.zip",
+      "status": "verified",
+      "sha256": "139c092b680c3944fc62b60f975396bf860de373dc67568d4c39ea1f06a59ecd",
+      "positive_bars": 28,
+      "positive_trade_count": 2029,
+      "first_positive_start": "2026-07-10T00:00:00+00:00",
+      "last_positive_start": "2026-07-10T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "NFPUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-07-10T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a9c1a7bb97064c69a660316bff39f2bd"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/NFPUSDT/5m/NFPUSDT-5m-2026-07-10.zip",
+      "status": "verified",
+      "sha256": "7b6c8fbff63ce4b76891e9ff46d657b925e92aa6574b60cddb46f81f2c1748d9",
+      "positive_bars": 36,
+      "positive_trade_count": 15940,
+      "first_positive_start": "2026-07-10T00:00:00+00:00",
+      "last_positive_start": "2026-07-10T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "PONDUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-07-10T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a9c1a7bb97064c69a660316bff39f2bd"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/PONDUSDT/5m/PONDUSDT-5m-2026-07-10.zip",
+      "status": "verified",
+      "sha256": "ae404e9715c317285e086bd40a886b42ce3ddad9b8a096939e4943077c00e25a",
+      "positive_bars": 36,
+      "positive_trade_count": 1091,
+      "first_positive_start": "2026-07-10T00:00:00+00:00",
+      "last_positive_start": "2026-07-10T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "AMBUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-02-24T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f3cc64a8758d4bb394e0830e5b31da97"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/AMBUSDT/5m/AMBUSDT-5m-2025-02-24.zip",
+      "status": "verified",
+      "sha256": "f0c39614e327a6e35e8f9e7980f5850fce8b319a7663651514eaaa0f7e49ddeb",
+      "positive_bars": 36,
+      "positive_trade_count": 4591,
+      "first_positive_start": "2025-02-24T00:00:00+00:00",
+      "last_positive_start": "2025-02-24T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "CLVUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-02-24T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f3cc64a8758d4bb394e0830e5b31da97"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/CLVUSDT/5m/CLVUSDT-5m-2025-02-24.zip",
+      "status": "verified",
+      "sha256": "fc23ebf02b891afbda9a265efff2d3b4119dbeb773205c60340d51ab17fe02b2",
+      "positive_bars": 36,
+      "positive_trade_count": 7141,
+      "first_positive_start": "2025-02-24T00:00:00+00:00",
+      "last_positive_start": "2025-02-24T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "STMXUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-02-24T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f3cc64a8758d4bb394e0830e5b31da97"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/STMXUSDT/5m/STMXUSDT-5m-2025-02-24.zip",
+      "status": "verified",
+      "sha256": "abf7852a51bc4c354fa1296123fbaadab5ab03610fd8a326351b422746835a26",
+      "positive_bars": 36,
+      "positive_trade_count": 17374,
+      "first_positive_start": "2025-02-24T00:00:00+00:00",
+      "last_positive_start": "2025-02-24T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "VITEUSDT",
+      "kind": "cease",
+      "notice_utc": "2025-02-24T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f3cc64a8758d4bb394e0830e5b31da97"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/VITEUSDT/5m/VITEUSDT-5m-2025-02-24.zip",
+      "status": "verified",
+      "sha256": "203cd7b38c10c905f2ac5c0ba47c64b8fe893249d92af334523ade5aee7e92eb",
+      "positive_bars": 36,
+      "positive_trade_count": 2920,
+      "first_positive_start": "2025-02-24T00:00:00+00:00",
+      "last_positive_start": "2025-02-24T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "DREPUSDT",
+      "kind": "cease",
+      "notice_utc": "2024-04-03T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/1e531578a30c46eebf52c8dae3c56092"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/DREPUSDT/5m/DREPUSDT-5m-2024-04-03.zip",
+      "status": "verified",
+      "sha256": "ecc2581a218878eacb5f56b16ee6686fe0569d28e01768b6e84d1f20cfcbfbb0",
+      "positive_bars": 36,
+      "positive_trade_count": 5739,
+      "first_positive_start": "2024-04-03T00:00:00+00:00",
+      "last_positive_start": "2024-04-03T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "MOBUSDT",
+      "kind": "cease",
+      "notice_utc": "2024-04-03T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/1e531578a30c46eebf52c8dae3c56092"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/MOBUSDT/5m/MOBUSDT-5m-2024-04-03.zip",
+      "status": "verified",
+      "sha256": "8c64054062b2b4938951d74b6ba771197ee5a0d100b855c13e22fdf8a107d198",
+      "positive_bars": 36,
+      "positive_trade_count": 11232,
+      "first_positive_start": "2024-04-03T00:00:00+00:00",
+      "last_positive_start": "2024-04-03T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "PNTUSDT",
+      "kind": "cease",
+      "notice_utc": "2024-04-03T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/1e531578a30c46eebf52c8dae3c56092"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/PNTUSDT/5m/PNTUSDT-5m-2024-04-03.zip",
+      "status": "verified",
+      "sha256": "147d1a0b610d97bc1a13e1a517e6217268b56d0a60217cb7b5625b3db67d690e",
+      "positive_bars": 36,
+      "positive_trade_count": 7106,
+      "first_positive_start": "2024-04-03T00:00:00+00:00",
+      "last_positive_start": "2024-04-03T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "EPICUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-10-28T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/290a660c0b2e4e888c582cd29ecf9ecc"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/EPICUSDT/5m/EPICUSDT-5m-2026-10-28.zip",
+      "status": "verified",
+      "sha256": "d4fccc8ab97e8dfe84bf2751b83cb283957497a4161c700687e39550d222234a",
+      "positive_bars": 36,
+      "positive_trade_count": 3526,
+      "first_positive_start": "2026-10-28T00:00:00+00:00",
+      "last_positive_start": "2026-10-28T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "QUICKUSDT",
+      "kind": "cease",
+      "notice_utc": "2026-10-28T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/290a660c0b2e4e888c582cd29ecf9ecc"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/QUICKUSDT/5m/QUICKUSDT-5m-2026-10-28.zip",
+      "status": "verified",
+      "sha256": "9f6ae9ace77719f018979913d1487ef0e64121dada8b48622a49d0e3dcd6c579",
+      "positive_bars": 36,
+      "positive_trade_count": 2346,
+      "first_positive_start": "2026-10-28T00:00:00+00:00",
+      "last_positive_start": "2026-10-28T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    }
+  ]
+}
