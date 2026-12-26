@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-26 02:16 UTC
+Updated 2026-12-26 02:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-26 02:16 UTC
 
 ## Latest signals
 
+- 26 Dec 02:30 SUIUSD buy S1 @ 0.5871 SL 0.581336 → open
+- 26 Dec 02:30 LINKUSD buy S1 @ 7.947 SL 7.8807 → open
 - 26 Dec 02:15 LTCUSD sell S1 @ 41.97 SL 42.341 → open
 - 26 Dec 02:00 XAUUSD buy S1 @ 3645.9 SL 3638.61 → open
 - 26 Dec 01:45 XAUUSD sell S4 @ 3645.6 SL 3652.89 → open
@@ -170,5 +172,3 @@ Updated 2026-12-26 02:16 UTC
 - 25 Dec 07:30 BNBUSD buy S4 @ 465.57 SL 462.33 → closed TP3 +1.38R. TP3 after 175 min (best 2.5R, worst -0.4R). Lesson so far: fib pullback with the trend: 300 closed, avg -0.02R, 64% won.
 - 25 Dec 07:30 SOLUSD sell S5 @ 61.38 SL 61.966 → closed SL -1.06R. Stopped out after 21 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 150 closed, avg -0.02R, 69% won.
 - 25 Dec 07:30 ETHUSD sell S5 @ 1567.45 SL 1582.32 → closed SL -1.07R. Stopped out after 21 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 150 closed, avg -0.02R, 69% won.
-- 25 Dec 07:30 BTCUSD sell S5 @ 49450.2 SL 49899.43 → closed SL -1.02R. Stopped out after 20 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 150 closed, avg -0.02R, 69% won.
-- 25 Dec 07:30 BTCUSD buy S4 @ 49450.2 SL 49000.97 → closed TP3 +1.26R. TP3 after 131 min (best 2.2R, worst -0.1R). Lesson so far: fib pullback with the trend: 299 closed, avg -0.03R, 64% won.
