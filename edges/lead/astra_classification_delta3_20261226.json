@@ -1,0 +1,284 @@
+{
+  "state": "pre-score class review; no membership, no performance",
+  "counts": {
+    "retain": 54,
+    "exclude": 199,
+    "pending": 4
+  },
+  "unclassified": 532,
+  "new_retains": {
+    "MATIC": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Polygon former native token, 1:1 successor POL",
+          "sources": [
+            "https://docs.polygon.technology/pos/concepts/tokens/matic"
+          ]
+        }
+      ]
+    },
+    "POL": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Polygon native gas/staking successor, 1:1 swap",
+          "sources": [
+            "https://polygon.technology/blog/matic-to-pol-migration-is-now-live-everything-you-need-to-know"
+          ]
+        }
+      ]
+    },
+    "WAVES": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Waves native blockchain token, distinct from issued pegged assets",
+          "sources": [
+            "https://docs.waves.tech/en/blockchain/token/waves"
+          ]
+        }
+      ]
+    },
+    "FTM": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Fantom native token, 1:1 Sonic S swap",
+          "sources": [
+            "https://docs.soniclabs.com/migration/overview",
+            "https://www.soniclabs.com/blog/the-ultimate-sonic-upgrade-handbook-ftm-to-s"
+          ]
+        }
+      ]
+    },
+    "S": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Sonic successor native token, not stablecoin",
+          "sources": [
+            "https://www.soniclabs.com/token"
+          ]
+        }
+      ]
+    },
+    "THETA": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Theta governance token; 2019 airdrop and migration treatment pending, distinct from TFUEL",
+          "sources": [
+            "https://docs.thetatoken.org/docs/what-is-theta-network"
+          ]
+        }
+      ]
+    },
+    "TFUEL": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Theta separate operational token, distinct from THETA",
+          "sources": [
+            "https://docs.thetatoken.org/docs/what-is-theta-network"
+          ]
+        }
+      ]
+    },
+    "ZIL": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Zilliqa intrinsic utility token, same-ticker network migrations separately recorded",
+          "sources": [
+            "https://docs.zilliqa.com/whitepaper.pdf",
+            "https://www.binance.com/en/support/announcement/detail/343ad3d991c64b27842482f1fb1fe11c"
+          ]
+        }
+      ]
+    },
+    "ZEC": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Zcash native coin",
+          "sources": [
+            "https://z.cash/learn/what-is-the-difference-between-zcash-and-zec/"
+          ]
+        }
+      ]
+    },
+    "CHZ": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Chiliz native token; separate from sports fan tokens",
+          "sources": [
+            "https://docs.chiliz.com/learn/about-chiliz-chain"
+          ]
+        }
+      ]
+    },
+    "XMR": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Monero native cryptocurrency; delisting separate",
+          "sources": [
+            "https://web.getmonero.org/get-started/what-is-monero/"
+          ]
+        }
+      ]
+    },
+    "FIL": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Filecoin native protocol currency",
+          "sources": [
+            "https://spec.filecoin.io/glossary/"
+          ]
+        }
+      ]
+    },
+    "IOTA": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "IOTA native token; protocol upgrades separately recorded",
+          "sources": [
+            "https://docs.iota.org/iota-glossary"
+          ]
+        }
+      ]
+    },
+    "ICX": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "ICON native currency; 2026 delisting and distinct SODA merger separately tracked",
+          "sources": [
+            "https://icon.community/learn/icx/"
+          ]
+        }
+      ]
+    },
+    "SOL": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Solana native currency",
+          "sources": [
+            "https://solana.com/learn/introduction-to-solana-tokens"
+          ]
+        }
+      ]
+    },
+    "AVAX": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Avalanche native utility token",
+          "sources": [
+            "https://docs.avax.network/docs/primary-network/avax-token"
+          ]
+        }
+      ]
+    },
+    "BTT": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "BitTorrent utility token, older denomination",
+          "sources": [
+            "https://bt.io/btt"
+          ]
+        }
+      ]
+    },
+    "BTTC": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Binance ticker for redenominated BitTorrent; 1:1000 swap already recorded",
+          "sources": [
+            "https://bt.io/btt"
+          ]
+        }
+      ]
+    }
+  },
+  "new_lifecycle_notes": [
+    {
+      "symbol": "THETAUSDT",
+      "event": "2019 mainnet 1:1 THETA swap; deposits/withdrawals halt Mar12 00:00 UTC; TFUEL airdrop 5 per THETA on snapshot block 7356258, minimum10 THETA, TFUEL listed May24 10:00 UTC. No spot halt specified. New TFUEL starts own history; THETA migration + airdrop identity treatment needs explicit prior peer ruling (not same as chain fork automatically).",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/360024584132",
+        "https://www.binance.com/en/support/announcement/detail/360025204532",
+        "https://www.binance.com/en/support/announcement/detail/360028459892",
+        "https://www.binance.com/en/trade/TFUEL_USDT?contentId=365359777069054"
+      ],
+      "THETA_March2019_daily": null,
+      "TFUEL_May2019_daily": {
+        "first": "2019-05-24",
+        "last": "2019-05-31",
+        "positive_days": 8
+      },
+      "rank_status": "THETAUSDT first scoped month April2019 and TFUEL May2019, after migration/airdrop. No pre-swap USDT history or position to convert. Peer can decide general airdrop convention separately, this event cannot change scoped history.",
+      "THETA_first_positive_day": "2019-04-10"
+    },
+    {
+      "symbol": "ZILUSDT",
+      "event": "2026 Aug5 01 UTC Binance mainnet deposits/withdrawals suspended following security incident; migration to ZILEVM, spot unaffected. Dec17 07 UTC Binance ZILEVM deposits/withdrawals cease and 1:1 migration to Ethereum, spot unaffected; Dec15 10 UTC OKX deposit/withdraw suspension for 1:1 ERC20 migration, trading unaffected. Dec event outside frozen score period but relevant for future venue/network distinction. No evidence of exchange price halt or actual funds transfer status.",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/343ad3d991c64b27842482f1fb1fe11c",
+        "https://www.binance.com/en/support/announcement/detail/8314c69ebd904607b170b5493d8757c1",
+        "https://www.okx.com/en-us/help/okx-to-support-zil-crypto-migration"
+      ]
+    },
+    {
+      "symbol": "ICXUSDT",
+      "event": "Official project merge ICX and BALN into SODA; exchange spot delist Sep3 2026 03:00 UTC. SODAUSDT absent from pinned scope; no bridge/airdrop rescue, 24h stress convention if needed. Do not discard historic ICX.",
+      "sources": [
+        "https://forum.icon.community/t/soda-xchange-sodax-icon-s-next-chapter/3992",
+        "https://www.binance.com/en-AU/support/announcement/detail/d72915ed7a60473b92f0818d959a227a"
+      ],
+      "SODA_in_catalog": false
+    }
+  ],
+  "new_spot_delist_rows": [
+    {
+      "symbol": "ICXUSDT",
+      "sourced_spot_cease_utc": "2026-09-03T03:00:00Z",
+      "source": "https://www.binance.com/en-AU/support/announcement/detail/d72915ed7a60473b92f0818d959a227a",
+      "notice_date_only": "2026-08-20",
+      "notice_exact_time_not_established": true,
+      "archive_last_month": "2026-09",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "ICX project SODA merger not an available Binance spot exit; no guaranteed future stablecoin conversion."
+    },
+    {
+      "symbol": "SCRTUSDT",
+      "sourced_spot_cease_utc": "2026-09-03T03:00:00Z",
+      "source": "https://www.binance.com/en-AU/support/announcement/detail/d72915ed7a60473b92f0818d959a227a",
+      "notice_date_only": "2026-08-20",
+      "notice_exact_time_not_established": true,
+      "archive_last_month": "2026-09",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "ICX project SODA merger not an available Binance spot exit; no guaranteed future stablecoin conversion."
+    },
+    {
+      "symbol": "STORJUSDT",
+      "sourced_spot_cease_utc": "2026-09-03T03:00:00Z",
+      "source": "https://www.binance.com/en-AU/support/announcement/detail/d72915ed7a60473b92f0818d959a227a",
+      "notice_date_only": "2026-08-20",
+      "notice_exact_time_not_established": true,
+      "archive_last_month": "2026-09",
+      "month_agrees": true,
+      "last_positive_trade_day_in_cached_month": null,
+      "note": "ICX project SODA merger not an available Binance spot exit; no guaranteed future stablecoin conversion."
+    }
+  ]
+}
