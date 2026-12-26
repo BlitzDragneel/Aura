@@ -1,0 +1,159 @@
+{
+  "state": "pre-score class review; no membership, no performance",
+  "counts": {
+    "retain": 36,
+    "exclude": 199,
+    "pending": 4
+  },
+  "unclassified": 550,
+  "new_retains": {
+    "LINK": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Chainlink oracle utility token",
+          "sources": [
+            "https://chain.link/article/what-is-link-token"
+          ]
+        }
+      ]
+    },
+    "NEO": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "NEO network governance token; GAS is distinct utility token",
+          "sources": [
+            "https://neo.org/neogas"
+          ]
+        }
+      ]
+    },
+    "GAS": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "NEO network fee token, distinct from governance token",
+          "sources": [
+            "https://developers.neo.org/docs/n3/foundation/Native%20tokens"
+          ]
+        }
+      ]
+    },
+    "ATOM": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Cosmos Hub native staking token",
+          "sources": [
+            "https://legacy.cosmos.network/learn/faq/07-what-is-the-cosmos-hub/"
+          ]
+        }
+      ]
+    },
+    "XLM": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Stellar native lumen, distinct from issued stablecoins",
+          "sources": [
+            "https://developers.stellar.org/docs/learn/fundamentals/lumens"
+          ]
+        }
+      ]
+    },
+    "QTUM": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Qtum native proof of stake blockchain cryptocurrency",
+          "sources": [
+            "https://qtum.org/about",
+            "https://qtum.org/tech"
+          ]
+        }
+      ]
+    },
+    "ALGO": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Algorand native asset",
+          "sources": [
+            "https://algorand.co/blockchain"
+          ]
+        }
+      ]
+    },
+    "ONT": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Ontology native governance/staking token",
+          "sources": [
+            "https://www.ont.io/tokens/"
+          ]
+        }
+      ]
+    },
+    "ONG": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Ontology distinct gas token",
+          "sources": [
+            "https://www.ont.io/tokens/"
+          ]
+        }
+      ]
+    },
+    "DOGE": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Dogecoin native peer-to-peer cryptocurrency",
+          "sources": [
+            "https://dogecoin.com/dogepedia/articles/what-is-dogecoin/"
+          ]
+        }
+      ]
+    },
+    "DOT": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Polkadot native token, Binance listing exclusively post-redenomination",
+          "sources": [
+            "https://www.binance.com/en/research/projects/polkadot",
+            "https://www.binance.com/en/support/announcement/detail/0c0e20f3e1584d579448a000fe5a0350"
+          ]
+        }
+      ]
+    }
+  },
+  "new_lifecycle_notes": [
+    {
+      "symbol": "DOTUSDT",
+      "event": "2020-08-18T23:00:00Z exchange listing exclusively POST split units; 1:100 chain redenomination on Aug21 does not imply any price adjustment on Binance because initial traded balances already in new units. First cached positive day Aug18; exact first candle check pending.",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/0c0e20f3e1584d579448a000fe5a0350"
+      ]
+    },
+    {
+      "symbol": "NEOUSDT",
+      "event": "N3 integration allowed both old and new deposits; subsequent hard forks explicitly unaffected spot. No arbitrary spot halt or denomination adjustment.",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/5764e08b99324ef8aab0c620e53bd1e1",
+        "https://www.binance.com/en/support/announcement/detail/c84fc9d23f9f48769433d6f2d913e654"
+      ]
+    },
+    {
+      "symbol": "ONTUSDT",
+      "event": "2018 mainnet network withdrawal reopened July27; 2020 upgrade confirms trading unaffected and no new token; no invented spot halt.",
+      "sources": [
+        "https://www.binance.com/en-BH/support/announcement/detail/360009835231",
+        "https://www.binance.com/en/support/announcement/detail/1431876bc54940caab526e1a5f0fe8fd"
+      ]
+    }
+  ]
+}
