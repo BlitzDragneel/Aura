@@ -19,7 +19,7 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [ ] **Gold around the US 10-year auction and Fed days**: only if the auction rule passes.
 - [ ] **Bitcoin after its own 5% day**: +4.47% a trade for UpScout after such days, but only 25 weeks and seen afterwards. Lock the plan now, judge on days after 24 Dec 2026 only.
 - [ ] **Oil and gas around weekly stock reports** (Wednesday and Thursday 15:30 UTC; dates are fixed): the day after a big surprise, follow or fade, one version each. A commodity rule with a cause.
-- [ ] **Fear gauge switch for the whole book**: hold the share rules only while ^VIX is under ^VIX3M. One version, judged on the book, not on single rules.
+- [x] (E229, 26 Dec: FAIL on the share trades, less money and no smaller drop) **Fear gauge switch for the whole book**: hold the share rules only while ^VIX is under ^VIX3M. One version, judged on the book, not on single rules.
 - [x] **Euro and pound around the ECB, London and Tokyo fixes** (25 Dec, RESULTS.md last section): real to 2019, gone since. FAIL, no other clock times. **The everyday book** of six rules: near miss, closed as it is. Wanted next: a rule on gold, EURUSD or GBPUSD with a cause, above zero since 2020.
 - [ ] **Dollar/yen gotobi**: hourly prices only (never Twelve Data daily). Tokyo 9:55 dollar/yen on days ending in 5 or 0 (published "gotobi").
 

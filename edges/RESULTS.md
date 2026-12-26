@@ -1450,3 +1450,13 @@ Index 10% or more under its 250-day high, then up 4% or more in 3 sessions. NAS1
 | Buy the bounce | +62 / +35 / +87 | +64 (0.6) | -41 (-0.4) | +40 (1.2), 6 of 16 up |
 | Sell it short | -120 / -92 / -144 | -121 (-1.2) | -17 (-0.2) | -105 (-3.1) |
 Luck for the family 1.4%. Positive in every period but no better than holding for any 20 days, with single trades down to -32%. "Bear-market rallies fail" is not true often enough to short.
+
+## E229 Fear gauge switch on the paper book's share trades (26 Dec 2026; one version locked first): FAIL
+NAS100 dip and turn of the month at 1% risk, held only on evenings when VIX closes under VIX3M (off 11% of days). Jul 2006 to 23 Dec 2026, after costs.
+| | without | with the switch |
+|---|---|---|
+| A year | +2.8% | +2.1% |
+| Return per unit of risk, 2006-12 / 2013-18 / 2019-26 | 0.78 / 0.59 / 0.74 | 0.61 / 0.56 / 0.67 |
+| Worst drop | -6.8% | -6.8% |
+| 16 foreign indices, return per unit of risk | 0.52 | 0.47 |
+Better than only 25% of random switches (foreign 45%). It removes a tenth of the days in the market and a quarter of the money: these rules earn when others are afraid. Do not add fear filters to them.
