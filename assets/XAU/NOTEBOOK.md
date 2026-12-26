@@ -36,9 +36,9 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 3645.1; volatility regime quiet (hourly ATR 0.028% of price, 2.3th percentile).
+- Price 3645.2; volatility regime quiet (hourly ATR 0.028% of price, 2.3th percentile).
 - spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.
-- Spot XAUUSD 3636.40 (stale: market closed).
+- Spot XAUUSD 3636.39 (stale: market closed).
 
 ## My calls so far
 
