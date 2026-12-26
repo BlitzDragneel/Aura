@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>OMEGA · Where is this move?</title>
+<style>
+:root{color-scheme:dark;--bg:#070e1c;--panel:#111e31;--line:#2b3e55;--text:#eaf2ff;--dim:#a7bad0;--gold:#ffc76b;--blue:#96caff;--red:#ff8996}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#132a43,var(--bg) 65%);color:var(--text);font:16px/1.5 system-ui,sans-serif;min-height:100vh}main{max-width:720px;margin:auto;padding:22px 16px 50px}a{color:var(--blue)}h1{font-size:clamp(27px,6vw,42px);letter-spacing:-.03em;margin:12px 0 6px;line-height:1.15}h2{font-size:18px;margin:0 0 10px}p{margin:8px 0}.dim{color:var(--dim);font-size:14px}.note{border-left:3px solid var(--gold);padding-left:10px;color:var(--gold);font-size:14px}.card{background:var(--panel);border:1px solid var(--line);padding:18px;border-radius:15px;margin:14px 0}.pick{display:grid;grid-template-columns:1fr 1fr;gap:12px}label{display:block;font-size:12px;color:var(--dim);font-weight:700}select{display:block;width:100%;border:1px solid var(--line);border-radius:8px;background:#091524;color:var(--text);font:16px system-ui;padding:10px;margin-top:5px;min-height:44px}
+#say{font-size:22px;line-height:1.3;font-weight:700;margin:0 0 4px}.meter{margin:18px 0 6px;position:relative;padding-top:12px}.track{display:flex;gap:2px;height:12px}.track i{flex:1;background:#24405e}.track i:first-child{border-radius:6px 0 0 6px}.track i:last-child{border-radius:0 6px 6px 0;background:#54422a}.track i.on{background:var(--blue)}.track i:last-child.on{background:var(--gold)}.pin{position:absolute;top:0;width:3px;height:30px;margin-left:-1.5px;background:var(--text);border-radius:2px;box-shadow:0 0 0 2px var(--panel)}.names{display:flex;gap:2px;font-size:12px;color:var(--dim);margin-top:10px}.names span{flex:1;text-align:center}.names .on{color:var(--text);font-weight:700}
+.row{display:flex;justify-content:space-between;gap:14px;padding:10px 0;border-top:1px solid var(--line);font-size:15px}.row span{color:var(--dim)}.row b{text-align:right;font-weight:600;font-variant-numeric:tabular-nums}.row.warn b{color:var(--gold)}[hidden]{display:none!important}@media(max-width:420px){main{padding:15px 10px 40px}.card{padding:14px}}
+</style></head><body><main>
+<a href="/omega-v6_5-47.html">← OMEGA</a>
+<h1>Where is this move?</h1><p class="note">This describes the move. It is not a buy or sell signal: on paper, trading by it made no money.</p>
+<section class="card"><div class="pick"><label>Market<select id="market"></select></label><label>Chart<select id="tf"><option value="15m">15 minutes</option><option value="1h">1 hour</option><option value="4h">4 hours</option><option value="1d">1 day</option></select></label></div></section>
+<section class="card" aria-live="polite"><p id="say">Reading prices…</p><p id="sub" class="dim"></p>
+<div id="meter" class="meter" hidden><div class="track"><i></i><i></i><i></i><i></i></div><div id="pin" class="pin"></div><div class="names"><span>Early</span><span>Middle</span><span>Late</span><span>Past usual</span></div></div>
+<div id="rows"></div><p id="foot" class="dim"></p></section>
+<p><a href="/trade-review#move">Check a trade you took: how late you got in, and how much you gave back →</a></p>
+<section class="card"><h2>How it is worked out</h2><p class="dim">A move runs from one turning point to the next. A turn counts once price has come back 3 average candles from the furthest point. The usual size is the middle one of the last 50 finished moves on the same chart.</p><p class="dim">A third of the usual size or less is early, up to two thirds is middle, up to the full size is late, and more is past usual. Stalled means 5 finished candles without a better closing price. Only finished candles count.</p><p class="dim">Some moves run far past the usual size, so “late” or “past usual” does not mean price must turn.</p></section>
+</main>
+<script>/*__MOVE_CORE__*/</script>
+<script>
+(function(){'use strict';
+const id=x=>document.getElementById(x),name={early:'early',middle:'middle',late:'late',past:'past usual'},n1=v=>v.toFixed(1),pct=v=>(v>=0?'+':'−')+Math.abs(v).toFixed(Math.abs(v)<1?2:1)+'%';
+const when=t=>new Date(t).toLocaleString(undefined,{month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+for(const m of MOVE.MARKETS){const o=document.createElement('option');o.value=m[0];o.textContent=m[1];id('market').appendChild(o)}
+function fromLink(){const h=/^#([A-Z0-9]{2,8})-(15m|1h|4h|1d)$/.exec(location.hash);id('market').value=h&&MOVE.market(h[1])?h[1]:'XAUUSD';id('tf').value=h?h[2]:'1h'}fromLink();addEventListener('hashchange',()=>{fromLink();go()});
+let turn=0,shown='',busy=false;
+function row(a,b,warn){const e=document.createElement('div'),s=document.createElement('span'),v=document.createElement('b');e.className='row'+(warn?' warn':'');s.textContent=a;v.textContent=b;e.append(s,v);id('rows').appendChild(e)}
+function none(why){id('say').textContent='Not read';id('sub').textContent=why;id('meter').hidden=true;id('rows').replaceChildren();id('foot').textContent=''}
+function draw(r,from){
+ const up=r.d>0,l=r.label;id('rows').replaceChildren();
+ id('say').textContent=(up?'Up move':'Down move')+', '+(l?name[l]:'usual size not read')+(r.stalled?', and it has stalled':'');
+ id('sub').textContent=pct(r.pct)+' since '+when(r.started)+'.';
+ id('meter').hidden=!l;if(l){const k=['early','middle','late','past'].indexOf(l),on=[...id('meter').querySelectorAll('.track i')],nm=[...id('meter').querySelectorAll('.names span')];on.forEach((e,i)=>e.classList.toggle('on',i<=k));nm.forEach((e,i)=>e.classList.toggle('on',i===k));id('pin').style.left=(k<3?Math.max(0,r.share)*75:Math.min(100,75+(r.share-1)*25))+'%'}
+ row('Run so far',n1(r.run)+' average candles');
+ row('Usual size of a finished move',r.usual?n1(r.usual)+' average candles':'not read, only '+r.moves+' finished moves and it needs '+MOVE.NEED);
+ if(r.share!=null)row('Share of a usual move',Math.round(r.share*100)+'%');
+ if(r.smaller!=null)row('Moves that ended before getting this far',r.smaller+' of the last '+MOVE.NEED);
+ row('Last better closing price',r.still===0?'the newest candle':r.still+(r.still===1?' candle ago':' candles ago')+(r.stalled?', stalled':''),r.stalled);
+ row('Come back from its furthest point',n1(r.back)+' of the '+r.turnAt+' that end it',r.back>=2);
+ id('foot').textContent=(r.seen!=null?'A move shows here only after 3 average candles, about '+Math.round(r.seen*100)+'% of a usual one. ':'')+'Read at the candle that closed '+when(r.asOf)+'. Prices: '+from+'.';
+}
+async function go(){const t=++turn,m=id('market').value,f=id('tf').value,key=m+'-'+f;try{history.replaceState(null,'','#'+key)}catch(e){}
+ if(shown!==key){shown=key;id('say').textContent='Reading prices…';id('sub').textContent='';id('meter').hidden=true;id('rows').replaceChildren();id('foot').textContent=''}
+ busy=true;try{const x=await MOVE.load(m,f);if(t!==turn)return;const r=MOVE.read(x.rows,f,Date.now());if(r.ok)draw(r,x.from);else none(r.why.charAt(0).toUpperCase()+r.why.slice(1)+'.')}catch(e){if(t===turn)none(m==='US30'?'No free source gives US30 prices, so nothing is shown rather than a guess.':'The prices did not arrive. This page tries again in a minute.')}finally{if(t===turn)busy=false}}
+id('market').addEventListener('change',go);id('tf').addEventListener('change',go);setInterval(()=>{if(!document.hidden&&!busy)go()},60e3);document.addEventListener('visibilitychange',()=>{if(!document.hidden&&!busy)go()});go();
+})();
+</script></body></html>

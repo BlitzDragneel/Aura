@@ -59,3 +59,11 @@ Every 5 minutes, 2 minutes after the window ends, for bitcoin, gold, euro, pound
 - The board no longer scrolls sideways on a phone. App: see `kits/original/s131_test.js`; saved data across the update: `kits/original/upgrade_test.js`.
 - `index.tsx` was changed in place for this release (strings, fingerprints and the review page), not repacked.
 - Way back: the site deployment of 6.5.127, or loader COMMIT f6d5d457 with HASH 6d74e654.
+
+## 26 December 2026, evening: "Where is this move?" (site only, the app stays 6.5.128)
+- New page `/move` (`move.html`): market and chart, direction of the present run, its share of a usual finished move, early / middle / late / past usual, and whether it has stalled. Links on Home and Signals.
+- Trade Review has a new part 05: how much of a usual move had run at the entry, best profit, what was given back, and what staying after the turn did.
+- Both use `move_core.js`, the same sums as `trading-research/late_exit/scripts/late.py` (compared on 181,835 real candles, no difference). It describes a move and is NOT a buy or sell signal: the test found no profit in it.
+- Prices are read by the visitor's own browser: gold, silver, euro, pound and yen from `/live/open/candles`, coins from Binance with Hyperliquid as second source, US500 from Hyperliquid. US30 has no free source and says "not read". So does a chart with fewer than 50 finished moves.
+- After changing `move_core.js`, `move.html` or `trade_review.html`, run `build_trade_review.py`, then `tests/test_move.cjs`, `test_trade_review.cjs` and `test_trade_review_math.cjs`.
+- Way back: the site deployment of 6.5.128, or loader COMMIT b4e12843 with HASH 868d24b0.

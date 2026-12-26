@@ -1,8 +1,8 @@
 const assert=require('node:assert/strict'), fs=require('node:fs'), path=require('node:path'), http=require('node:http');
-const root=path.join(__dirname,'..'), html=fs.readFileSync(path.join(root,'trade_review.html'),'utf8'), generated=fs.readFileSync(path.join(root,'trade_review_page.ts'),'utf8'), packed=fs.readFileSync(path.join(root,'index.tsx'),'utf8'), source=fs.readFileSync(path.join(root,'source.ts'),'utf8');
+const root=path.join(__dirname,'..'), html=fs.readFileSync(path.join(root,'trade_review.html'),'utf8').replace('/*__MOVE_CORE__*/',()=>fs.readFileSync(path.join(root,'move_core.js'),'utf8').trimEnd()), generated=fs.readFileSync(path.join(root,'trade_review_page.ts'),'utf8'), packed=fs.readFileSync(path.join(root,'index.tsx'),'utf8'), source=fs.readFileSync(path.join(root,'source.ts'),'utf8');
 function val(key){return JSON.parse(generated.match(new RegExp('export const '+key+' = ("(?:[^"\\\\]|\\\\.)*");'))[1]);}
 assert.equal(val('TRADE_REVIEW_PAGE'),html);
-for(const k of ['TRADE_REVIEW_PAGE','TRADE_REVIEW_LINK','TRADE_REVIEW_CSP'])assert(packed.includes('var '+k+'='+JSON.stringify(val(k))+';'));
+for(const k of ['TRADE_REVIEW_PAGE','TRADE_REVIEW_LINK','TRADE_REVIEW_CSP','MOVE_PAGE'])assert(packed.includes('var '+k+'='+JSON.stringify(val(k))+';'));
 assert(source.includes("p === '/trade-review'")); assert(packed.includes('if(p==="/trade-review")'));assert(source.includes("APP_LINE + '\\n' + TRADE_REVIEW_LINK"));assert(packed.includes('+TRADE_REVIEW_LINK,'));
 const link=val('TRADE_REVIEW_LINK'), csp=val('TRADE_REVIEW_CSP');
 const server=http.createServer((req,res)=>{if(req.url==='/trade-review'){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Content-Security-Policy':csp});res.end(html)}else{res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});res.end('<div id="rguardBody"></div><div id="climaxSigBody"></div><div id="perpAccount"></div><script>'+link+'<\/script>')}});
