@@ -1,10 +1,10 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-26 13:15 UTC
+Updated 2026-12-26 13:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
-| ADAUSD S1 | 40 | 0.002 | 0.02 | 0.675 | PROMISING |
+| ADAUSD S1 | 41 | 0.004 | 0.03 | 0.683 | PROMISING |
 | ADAUSD S2 | 41 | -0.033 | -0.28 | 0.683 | PAPER |
 | ADAUSD S3 | 36 | 0.055 | 0.4 | 0.694 | PROMISING |
 | ADAUSD S4 | 42 | -0.205 | -1.75 | 0.595 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-26 13:15 UTC
 
 ## Latest signals
 
-- 26 Dec 11:15 ADAUSD sell S1 @ 0.1272 SL 0.128514 → open
+- 26 Dec 11:15 ADAUSD sell S1 @ 0.1272 SL 0.128514 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 558 closed, avg +0.03R, 67% won.
 - 26 Dec 11:00 AVAXUSD sell S4 @ 5.733 SL 5.7813 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 313 closed, avg -0.02R, 64% won.
 - 26 Dec 10:00 SUIUSD buy S4 @ 0.5755 SL 0.570279 → closed SL -1.07R. Stopped out after 42 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 254 closed, avg -0.12R, 64% won.
 - 26 Dec 08:45 LINKUSD buy S4 @ 7.804 SL 7.7441 → closed SL -1.08R. Stopped out after 77 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 253 closed, avg -0.12R, 64% won.
