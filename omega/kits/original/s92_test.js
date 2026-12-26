@@ -27,8 +27,8 @@ const snapC2 = JSON.stringify(climax), snapD2 = store.omega_dplan_v1; A = X.step
 ok(Math.abs(A.eq - 101.1) < 1e-9 && S.n === 2 && JSON.stringify(climax) === snapC2 && store.omega_dplan_v1 === snapD2 && snapC.length > 0 && snapD.length > 0, 'Growth Bot: books +0.10 (climax +2% on 5 USDT) and +1.00 (Daily Plan +2R on 0.50 risk) → 101.10; the signal records are left exactly as they were', { eq:A.eq, n:S.n });
 // 3. my trades
 const M = X.newAcct(100), big = X.preCheck(M, 100, 98, 100, NOW), fine = X.preCheck(M, 100, 98, 20, NOW), tiny = X.preCheck(M, 100, 98, 4, NOW);
-let M2 = X.logTrade(X.newAcct(100), { sym:'BTC', side:'long', entry:100, stop:98, size:25 }); const id = M2.open[0].id; M2 = X.closeTrade(M2, id, 102);
-ok(!big.ok && /Too big/.test(big.msgs.join(' ')) && Math.abs(big.maxSize - 24.03) < 1e-9 && fine.ok && /5 USDT minimum/.test(tiny.msgs.join(' ')) && Math.abs(M2.eq - 100.48) < 1e-9 && M2.breaks === 0 && M2.nClean === 1, 'pre-trade check: 2% risk refused with the right size (24.03 USDT, fee counted since v6.5.128); within the rule accepted; under 5 USDT warned; the journal books +0.48 after fees', { big:big.msgs, eq:M2.eq });
+let M2 = X.logTrade(X.newAcct(100), { sym:'BTC', side:'long', entry:100, stop:98, size:24 }); const id = M2.open[0].id; M2 = X.closeTrade(M2, id, 102);
+ok(!big.ok && /Too big/.test(big.msgs.join(' ')) && Math.abs(big.maxSize - 24.03) < 1e-9 && fine.ok && /5 USDT minimum/.test(tiny.msgs.join(' ')) && Math.abs(M2.eq - 100.4608) < 1e-9 && M2.breaks === 0 && M2.nClean === 1, 'pre-trade check: 2% risk refused with the right size (24.03 USDT, fee counted since v6.5.128); within the rule accepted; under 5 USDT warned; the journal books +0.46 after fees', { big:big.msgs, eq:M2.eq });
 (async () => {
   // 4. automatic exports, each once
   let mw = 0, fx = 0; window.OMEGA_MREAD = { _:{ checkDays:() => ({ good:[20380, 20381, 20382] }) } }; window.OMEGA_WATCH = { exportData:async () => { mw++; } };

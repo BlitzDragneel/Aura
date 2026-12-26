@@ -52,3 +52,10 @@ Every 5 minutes, 2 minutes after the window ends, for bitcoin, gold, euro, pound
 - The score is at `/watch/page.json`, `why.score`: each name at big moves against ordinary moments of the same clock time, counting only moments when that input was available. Judged after 60 big moves, or 1 March 2027 if later.
 - When a card exists for the alarm's own jolt, the alarm's line says what was on record instead of its guess that a headline is likely.
 - NOT used: the cloud recorder's `taker_buy` and `taker_sell`. They hold one finished 5-minute bucket of OKX per 15-minute run, in contracts. Nothing in the app, the site, the Live API or the bots reads them; only `edges/lead/e170_book.py` did (its buy share).
+
+## 26 December 2026, OMEGA 6.5.128
+- New page `/trade-review` (Astra's idea, `trade_review.html`): entry, stop and TP1 to TP3 of a paper trade, what it risks and what it would cost. Paper only, saves in the browser, sends nothing.
+- Christmas Day and New Year's Day now say which markets are closed, because crypto trades on. A market that can't be compared in a quiet hour is named as such.
+- The board no longer scrolls sideways on a phone. App: see `kits/original/s131_test.js`; saved data across the update: `kits/original/upgrade_test.js`.
+- `index.tsx` was changed in place for this release (strings, fingerprints and the review page), not repacked.
+- Way back: the site deployment of 6.5.127, or loader COMMIT f6d5d457 with HASH 6d74e654.

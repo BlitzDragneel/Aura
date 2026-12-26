@@ -16,7 +16,7 @@ const env = (k: string, d: string) => Bun.env[k] || d;
 const DIR = env('DATA_DIR', '/data'), PORT = +env('PORT', '3000');
 const FAPI = env('BINANCE_REST', 'https://fapi.binance.com'), BWS = env('BINANCE_WS', 'wss://fstream.binance.com');
 const OKX = env('OKX_REST', 'https://www.okx.com'), OWS = env('OKX_WS', 'wss://ws.okx.com:8443');
-const COMMIT = '66f703495d6c1a5a25c4b8da5a2cee4cad17f4d6', RAW = env('APP_FILES', 'https://raw.githubusercontent.com/BlitzDragneel/Aura/' + COMMIT + '/omega/apps');
+const COMMIT = '9091346e4336a1e85b986edb338ccd6489bee232', RAW = env('APP_FILES', 'https://raw.githubusercontent.com/BlitzDragneel/Aura/' + COMMIT + '/omega/apps');
 const M = 60e3, H = 3600e3, DAY = 864e5, FULL = 58, SPEED = +env('TEST_SPEED', '1');   // SPEED: tests only, shortens the waits
 const KEEP_DAYS = +env('KEEP_DAYS', '365'), MAX_DB = +env('MAX_DB_MB', '900') * 1048576, BACK = +env('BACK_DAYS', '7') * 1440;
 const NAMES: any = Object.assign(Object.create(null), { BTCUSDT:'Bitcoin', ETHUSDT:'Ethereum', SOLUSDT:'Solana', XRPUSDT:'XRP', BNBUSDT:'BNB', DOGEUSDT:'Dogecoin', XAUUSDT:'Gold', XAGUSDT:'Silver' });
@@ -175,11 +175,11 @@ function prune() { let cut = Math.floor(Date.now() / DAY) - KEEP_DAYS; for (let 
 
 /* ── the OMEGA app's own files, from her public code at one fixed version, checked before use ── */
 const FILES: any = {
-  '/omega-v6_5-47.html':['2b35cdd507945a616ec8a004598ffc4fa9d64d901c4b63f662e58d67d95c96e1', 'text/html; charset=utf-8'],
+  '/omega-v6_5-47.html':['8d07ede7e51d38654e3efc21ec49ece361d97e4ec7b844878d974da0dc1c13d0', 'text/html; charset=utf-8'],
   '/lightweight-charts-5.0.2.js':['34411bbce246b0066f83301eccd08d31d5a84c2ddffd9b7a5d5d71362a8b8975', 'text/javascript; charset=utf-8'],
   '/manifest.json':['505bde228a1956d4a452c2eb01d20d05d45a7dda314cb99676172c1a00a3485f', 'application/manifest+json'],
   '/service-worker.js':['f60de9da199eb05988df613e3333b88f6bda548d66421626b2f887ef1af1c750', 'text/javascript; charset=utf-8'],
-  '/board.html':['ac34c1436ed379c8e864c922ba6ffcc06613dcf0482c96a57bf8be2a3491561e', 'text/html; charset=utf-8'], '/omega-prime.html':['a595f0df3b6d24f3cddfa855b53d53b21dbb3e46bffa75399fe29e8a7441c479', 'text/html; charset=utf-8'],
+  '/board.html':['5fee2dfe6c80c4605e3a2eec66a8a7f5ce8d01c3c595710d57dfd45393f8a875', 'text/html; charset=utf-8'], '/omega-prime.html':['543a9664f05399c6ea1fc34b812c1f7af92788c7ed04e92aaf15a8588cce115d', 'text/html; charset=utf-8'],
   '/icons/omega-192.png':['4614a44fdeb7652484cb8e6aa697878c8eb1e89a904bb80d9c11a398c3823df6', 'image/png'], '/icons/omega-512.png':['211638268c96d956df9ac7804d8f04452e029d50cfcafe4d8b74837d7d68c10d', 'image/png'], '/icons/omega-192-maskable.png':['0fac83bcb7166f44495fae1a76dfffa87926764107bd58cec3949ea8404f1408', 'image/png'], '/icons/omega-512-maskable.png':['9700261e23ca28561302535b8706090ecc18b62f1b5e7940857b77293e75b1cf', 'image/png'], '/icons/apple-touch-icon.png':['75cbcf92ba90b648b01976fce8ffcbecb3748eb8d38aace9bbc8e1687eb0c6b6', 'image/png'] };
 const APP = '/omega-v6_5-47.html', diskName = (p: string) => DIR + '/site/' + FILES[p][0].slice(0, 16) + (p === APP ? '-s1' : '') + '.gz';
 async function getFiles() { for (const p in FILES) { if (existsSync(diskName(p))) continue;
