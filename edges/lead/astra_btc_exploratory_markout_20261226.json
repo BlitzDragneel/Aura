@@ -1,0 +1,23 @@
+{
+  "state": "separate timestamped exploratory direction call; not a strategy backtest, no proven trade or fill, paper only",
+  "forecast_recorded_utc": "2026-12-26T00:31:28.311327Z",
+  "forecast_direction": "bearish",
+  "forecast_reference": 49907.11,
+  "venue_proxy": "Binance BTCUSDT spot, no short execution assumed",
+  "window_start_utc": "2026-12-26T01:00:00Z",
+  "window_end_utc": "2026-12-26T05:00:00Z",
+  "checked_utc": "2026-12-26T16:09:00Z",
+  "sources": [
+    "https://developers.binance.com/docs/binance-spot-api-docs/rest-api/market-data-endpoints#klinecandlestick-data"
+  ],
+  "window_open": 49914.88,
+  "window_close": 49087.78,
+  "window_end_next_open": 49087.78,
+  "spot_pct_change": -1.6570209124012636,
+  "reference_to_end_pct": -1.641709968780003,
+  "direction_hit": true,
+  "return_after_costs": null,
+  "realized_pnl": null,
+  "note": "Reference 49,907.11 equals prior 00:00 candle open rather than 01:00 observation start; do not claim entry at reference. Evaluation strictly uses 01:00 opening spot print to 04:59:59.999 close, and 05:00 opening print agrees. One exploratory observation, no validated strategy, fees, borrow/funding, actual instrument or executable bid/ask verified. Keep separate from crash universe, OMEGA paper bot and ladder.",
+  "forecast_provenance": "Owner's separate ChatGPT OMEGA coordination paper forecast, timestamped before the observation window; verified original message in owner's private chat. No private chat content or link copied."
+}
