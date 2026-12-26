@@ -1412,3 +1412,19 @@ Weak credit near a high meant smaller rises, not falls: no use for shorts.
 | Weak chips: short 5 sessions | -129 / -43 / -43 | -43 (-2.0) | -12 (-0.6) | -34 (-2.2) |
 | Weak chips: short 20 sessions | -76 / -208 / -77 | -133 (-1.9) | -8 (-0.1) | -57 (-1.1) |
 Luck for the family 2.1%. The buys earn less than an ordinary NAS100 day; the shorts lose because the index rises anyway. US30, US500 and the Composite say the same. The short losses are not a buy signal: over the average day they are nothing.
+
+## Too late in, too long in: the owner's two ideas (26 Dec 2026; one plan locked first, 27 looks): true as a description, no fix passes
+47,000 past trades of the live and chart rules, 744 ended paper trades, random entries beside them. A move = a swing with turns of 3 average candles, known only afterwards.
+**What happens:** following strength on gold, BTC, EURUSD, GBPUSD, US500 and US30 (1h and 4h) has 62% of the move behind it at entry (random 49%, random after the same run 60%), is ahead by 1.43 of the risk at best, keeps 0.05, and 67% of trades end after the move has turned (random 69%). A move is only visible after about 60% of a usual one.
+The live bounce trades are the other way round: 87% bought while price was still falling.
+**Entry in the middle** (a third to two thirds of the usual move already run, known at that moment), judged years: -0.05 of the risk after costs, against -0.03 for the rest, t of the difference -0.5. Trend riding on coins: +0.20 in the middle, +0.77 past the usual size.
+**Earlier ways out**, change per trade in risks, judged part (t):
+| | now | thirds at TP1 and TP2, rest as now | thirds at TP1 to TP3 | out on a stall | out after giving back half |
+|---|---|---|---|---|---|
+| following strength | -0.04 | -0.03 (-3.8) | -0.04 (-3.5) | -0.02 (-2.1) | -0.01 (-1.7) |
+| trend riding, coins | +0.77 | -0.41 (-2.4) | -0.57 (-2.4) | -0.35 (-1.7) | -0.24 (-2.3) |
+| trend riding on days, six markets | -0.14 | 0.00 (0.1) | 0.00 (0.1) | +0.02 (0.4) | 0.00 (0.0) |
+| weak close, NAS100 dip | +0.15 | 0.00 (0.3) | 0.00 (0.4) | -0.12 (-2.8) | -0.01 (-0.9) |
+| crash buys | +0.06 | +0.03 (0.9) | +0.05 (1.1) | -0.17 (-3.0) | -0.03 (-1.7) |
+Parts take trend riding on coins from +11.6% to +5.3% a buy. Ended paper trades (34 days, described only): -1.4% a trade, -1.0 to -1.3% with an earlier way out; they still lose.
+Correction after scoring: on hour candles a stop and a target can share a candle, and counting the stop first makes parts look about 0.02 worse. On 5-minute prices: -0.026 (t -3.3) judged, random entries -0.014. Read the chart rows as "no gain". The verdict is unchanged. Nothing changes in the live rules.

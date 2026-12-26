@@ -23,6 +23,8 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [x] **Euro and pound around the ECB, London and Tokyo fixes** (25 Dec, RESULTS.md last section): real to 2019, gone since. FAIL, no other clock times. **The everyday book** of six rules: near miss, closed as it is. Wanted next: a rule on gold, EURUSD or GBPUSD with a cause, above zero since 2020.
 - [ ] **Dollar/yen gotobi**: hourly prices only (never Twelve Data daily). Tokyo 9:55 dollar/yen on days ending in 5 or 0 (published "gotobi").
 
+- [x] Done 26 Dec, don't repeat (RESULTS.md, "Too late in, too long in"): entries only in the middle of a move, profit in parts at TP1 to TP3, out on a stall, out after giving back half. All FAIL on chart rules, trend riding, weak close and crash buys.
+      One to record on new days only: crash buys sold in thirds at TP1 to TP3 (+0.2% a buy, t 1.1).
 - [x] Done 24 Dec, don't repeat (RESULTS.md, last two sections): funding income on BTC and ETH, 60/40 rebalancing, oil and gas near against far, VIX near against far, crash bounce on the hardest hit coins,
       trend with adding, explosion day after a 15% jump.
 - [x] Done 24 Dec, don't repeat (RESULTS.md, last section): planned entries on bold rules, comeback coins, shorting broken runs, first dip, trend riding with a market switch or hedged with BTC and ETH.
