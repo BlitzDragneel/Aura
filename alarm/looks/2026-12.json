@@ -4965,7 +4965,7 @@
      "exit_due": "2026-12-27T11:05:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-26T11:05:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -4983,7 +4983,7 @@
      "exit_due": "2026-12-27T11:05:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-26T11:05:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -5001,7 +5001,7 @@
      "exit_due": "2026-12-27T11:10:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-26T11:10:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -5019,7 +5019,7 @@
      "exit_due": "2026-12-27T11:10:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-26T11:10:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -5037,7 +5037,7 @@
      "exit_due": "2026-12-27T11:10:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-26T11:10:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     }
@@ -5046,6 +5046,65 @@
    "start": {
     "BTC": 49356.5,
     "ETH": 1573.96
+   },
+   "after": {
+    "15m": {
+     "BTC": -0.02,
+     "ETH": 0.04
+    }
+   }
+  }
+ },
+ {
+  "id": "20261226T1119Z-USDJPY",
+  "utc": "2026-12-26T11:19:00+00:00",
+  "market": "USDJPY",
+  "markets": [
+   "USDJPY"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 14.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-26T11:34:23.139927+00:00",
+   "minutes_after_alarm": 15.4,
+   "saw": {
+    "USDJPY": "no candles here for this market",
+    "BTC": {
+     "m5": -0.07,
+     "m15": -0.18,
+     "h1": 0.68,
+     "h4": 0.55,
+     "h24": -1.87,
+     "volume_times_usual": 1.2
+    },
+    "ETH": {
+     "m5": -0.06,
+     "m15": -0.16,
+     "h1": 0.54,
+     "h4": 0.84,
+     "h24": -2.06,
+     "volume_times_usual": 1.2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "BTC": 0.174,
+     "BNB": 0.166,
+     "LINK": 0.15,
+     "DOT": 0.149,
+     "ETH": 0.146
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49257.1,
+    "ETH": 1572.06
    },
    "after": {}
   }
