@@ -116,3 +116,20 @@ def test_an_older_month_without_a_price_is_still_asked_for():
     now = at("2027-03-01 09:40")
     M.fill(J, now, lambda f: (B[f][B[f].index <= "2027-03-01"], at("2027-03-01 16:00"), None))
     assert [t["reach_result"] for t in J["closed"]] == [M.net({f: B[f].o[n] for f in M.FUNDS}, t["reach_exits"]) for n, t in zip(("2027-01-25", "2027-02-22"), J["closed"])]
+
+
+def test_the_other_funds_have_a_book_of_their_own_and_the_first_is_untouched(tmp_path):
+    from edges.alerts import paper_trades as P
+    B = dict(book(), **{f: d * k for f, d, k in zip(M.OTHER["funds"], book(2).values(), (1, 2, 3, 4))})
+    for now in (at("2027-01-22 16:20"), at("2027-01-29 16:20")):
+        J = M.main(tmp_path / "a", now=now, get=feed(B, now))
+        M.main(tmp_path / "b", now=now, get=feed(B, now))
+        K = M.main(tmp_path / "b", now=now, get=feed(B, now), k=M.OTHER)
+        if K["open"]:
+            out, shut = P.extra_books(tmp_path / "b")
+            msg = "\n".join(P.trades_text(out, [], shut, now.to_pydatetime()))
+            assert "Other US bond funds long" in msg and "Month-end bonds, other kinds" in msg and "home loan" in msg and len({t["id"] for t in out}) == 2
+    assert (tmp_path / "a/books/month_end_bonds.json").read_text() == (tmp_path / "b/books/month_end_bonds.json").read_text()
+    want = np.mean([B[f].c["2027-01-29"] / B[f].c["2027-01-22"] for f in M.OTHER["funds"]]) - 1 - 3e-4
+    assert K["closed"][0]["result"] == pytest.approx(100 * want, abs=.001) and set(K["closed"][0]["entries"]) == set(M.OTHER["funds"])
+    assert J["closed"][0]["entry"] == B["TLT"].c["2027-01-22"] and K["closed"][0]["entry"] == B["LQD"].c["2027-01-22"]

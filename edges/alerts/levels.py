@@ -24,7 +24,7 @@ from edges.alerts.plans import px
 
 STEP, DAYS, FIVE, WAIT = .5, 14, pd.Timedelta("5min"), pd.Timedelta("2D")
 LASTS = {"fifty_boom": 240, "fifty_dip": 168}                                       # hours a trade may last, where the book itself gives no time
-FUND = {"US500": "SPY", "US30": "DIA", "US government bonds": "TLT"}
+FUND = {"US500": "SPY", "US30": "DIA", "US government bonds": "TLT", "Other US bond funds": "LQD"}
 OUT = {"fifty_boom": "after 10 days at most", "fifty_dip": "after 7 days at most", "weak_close": "after 10 trading days at most"}
 OWN_LINE = {"fifty_trend": "a day closing below the stop loss, which moves up with the price", "fifty_boom": "a day closing below the stop loss, which moves to each new day's low"}
 

@@ -187,7 +187,7 @@ def waiting_for(root, now):
         for _ in range(3):
             a, b = window(str(day))
             if a >= max(START, str(now.astimezone(LOCAL).date())):
-                L.append(f"Month-end bonds: buys at the close of {dt.date.fromisoformat(a):%b} {dt.date.fromisoformat(a).day}, sells {dt.date.fromisoformat(b):%b} {dt.date.fromisoformat(b).day}")
+                L.append(f"Month-end bonds, both sets: buys at the close of {dt.date.fromisoformat(a):%b} {dt.date.fromisoformat(a).day}, sells {dt.date.fromisoformat(b):%b} {dt.date.fromisoformat(b).day}")
                 break
             day = (day.replace(day=1) + dt.timedelta(days=32)).replace(day=1)
     return L

@@ -13,7 +13,7 @@ import numpy as np
 import pandas as pd
 
 TURN, WINDOW, LAST, FEWEST = 3., 20, 50, 20
-DAILY = {"fifty_trend", "fifty_boom", "fifty_dip", "weak_close", "month_end_bonds"}
+DAILY = {"fifty_trend", "fifty_boom", "fifty_dip", "weak_close", "month_end_bonds", "month_end_other_bonds"}
 NONE = {"btc_gold_invvol"}                                                          # a monthly mix has no move of its own
 BARS = {"1h": 1400, "1d": 900}
 

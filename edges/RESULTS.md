@@ -1460,3 +1460,21 @@ NAS100 dip and turn of the month at 1% risk, held only on evenings when VIX clos
 | Worst drop | -6.8% | -6.8% |
 | 16 foreign indices, return per unit of risk | 0.52 | 0.47 |
 Better than only 25% of random switches (foreign 45%). It removes a tenth of the days in the market and a quarter of the money: these rules earn when others are afraid. Do not add fear filters to them.
+
+## Forced traders and known clocks (26 Dec 2026; 14 versions, plan locked before scoring, each scored once)
+Net bp a trade (t by week or month):
+| Rule | older years | recent years | Verdict |
+|---|---|---|---|
+| **Month-end bonds, unchanged rule on LQD MBB TIP MUB** (never used before) | to 2019: +19 (4.7) | 2020-26: +20 (2.6); 2023-26: +21 (2.3) | **PASS, paper** (`edges/bots/month_end_bonds.py`, second book). All: t 5.1, 215 months, 68% up, 4 of 4 funds. Over other 5-day stretches of the same months +22 (3.7). Moves with the first four funds (0.79): it backs that rule up, it is not a second edge |
+| Five standing rules as one book, equal monthly swing | 2010-19: t 3.4 | 2020-26: +2.4% a year (3.1), worst fall 3.0%; 2025-26 +0.9% (0.5) | Better than any one alone (2.1). NOT PROOF: rules were chosen with those years in view |
+| Bitcoin with funds heavily short (Astra's rule, repeated) | 2020-22: +330 a week | 2023-26: +130 (1.2) | Sums confirmed: all +220 (2.2). No picks in 2026 |
+| Same rule on EUR GBP JPY AUD, gold, silver, US500, US30 | | 2020-26: -2 (-0.1), 660 weeks | FAIL |
+| Same rule on ether | 2022-23: -87 | 2024-26: +247 (1.2) | No big edge seen, 48 weeks |
+| Dollar/yen gotobi, long into the Tokyo fix / short after | to 2018: +5.8 (5.1) / +4.6 (5.3) | 2019-26: +0.5 (0.4) / +0.9 (0.8) | FAIL now |
+| Month-end hedging into the London fix, EUR and GBP / after it | to 2019: +16 (4.4) / 0 | 2020-26: -5 (-1.1) / 0 | FAIL now |
+| Even weeks after the Fed, US500 and US30 | 1998-2016: (3.4) | 2017-26: (-1.7) | FAIL |
+| Mid-month pay days, US500 and US30 | 1998-2019: +22 (2.3) | 2020-26: -6 | FAIL |
+| Bonds after a 10- or 30-year auction, IEF and TLT, 5 days | 2008-16: +25 (1.9) | 2017-26: -14 (-1.1) | FAIL |
+| Bitcoin funds at 4 PM New York | | 2024-26: -6 | FAIL |
+| New coins sold against bitcoin | | 100 coins: -830 (-0.7), 66% won | No lead. A few runaways wipe it out |
+The known clocks paid until about 2016-19 and stopped. Month-end bond buying is the one still there.

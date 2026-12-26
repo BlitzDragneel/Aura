@@ -15,14 +15,17 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
       a 2% share fall: all FAIL. Month-end bond buying: PASS, on paper (`edges/bots/month_end_bonds.py`). 24 Dec.
 - [x] **Weak close on foreign indices at their OWN close** (done 25 Dec on five indices 2005-20: FAIL; the funds fall at the next open too) (Yahoo ^GDAXI ^FTSE ^FCHI ^N225 ^HSI ^AXJO ^KS11, from 1990 where served): the New York funds were a near miss, one frozen rule, fresh prices.
 - [x] **Month-end bonds abroad** (German and UK 10-year done 25 Dec: right direction, t 1.7 and 1.9) (two funds outside the US done 24 Dec, right direction, judged t 1.5: only prices of the German, UK or Japanese bonds themselves add anything): the same buying by funds in German, UK and Japanese government bond futures or funds. A second market for the only non-share rule that passed.
-- [ ] **Treasury auction cycle**: US 10- and 30-year bonds sag into an auction and recover after it (published). Auction dates from treasurydirect.gov. Buy the auction-day close, hold 5 days.
-- [ ] **Gold around the US 10-year auction and Fed days**: only if the auction rule passes.
+- [x] (26 Dec: FAIL, +25 bp to 2016, -14 since 2017) **Treasury auction cycle**: US 10- and 30-year bonds sag into an auction and recover after it (published). Auction dates from treasurydirect.gov. Buy the auction-day close, hold 5 days.
+- [x] (not run: the auction rule failed) **Gold around the US 10-year auction and Fed days**: only if the auction rule passes.
 - [ ] **Bitcoin after its own 5% day**: +4.47% a trade for UpScout after such days, but only 25 weeks and seen afterwards. Lock the plan now, judge on days after 24 Dec 2026 only.
 - [ ] **Oil and gas around weekly stock reports** (Wednesday and Thursday 15:30 UTC; dates are fixed): the day after a big surprise, follow or fade, one version each. A commodity rule with a cause.
 - [x] (E229, 26 Dec: FAIL on the share trades, less money and no smaller drop) **Fear gauge switch for the whole book**: hold the share rules only while ^VIX is under ^VIX3M. One version, judged on the book, not on single rules.
 - [x] **Euro and pound around the ECB, London and Tokyo fixes** (25 Dec, RESULTS.md last section): real to 2019, gone since. FAIL, no other clock times. **The everyday book** of six rules: near miss, closed as it is. Wanted next: a rule on gold, EURUSD or GBPUSD with a cause, above zero since 2020.
-- [ ] **Dollar/yen gotobi**: hourly prices only (never Twelve Data daily). Tokyo 9:55 dollar/yen on days ending in 5 or 0 (published "gotobi").
+- [x] (26 Dec: FAIL, t 5 to 2018, nothing since 2019) **Dollar/yen gotobi**: hourly prices only (never Twelve Data daily). Tokyo 9:55 dollar/yen on days ending in 5 or 0 (published "gotobi").
 
+- [x] Done 26 Dec, don't repeat (RESULTS.md, "Forced traders and known clocks"): gotobi before and after the fix, month-end currency hedging, even weeks after the Fed, mid-month pay days, bond auctions, bitcoin funds at 4 PM,
+      new coins sold against bitcoin, bitcoin's crowded-short rule on eight other futures markets and on ether. All FAIL. Month-end bonds on LQD, MBB, TIP, MUB: PASS, on paper as a second book.
+      What it says about where to look: every known clock that is cheap to trade died between 2016 and 2019. Look for flows that are slow, costly or awkward to trade against.
 - [x] Done 26 Dec, don't repeat (RESULTS.md, "Too late in, too long in"): entries only in the middle of a move, profit in parts at TP1 to TP3, out on a stall, out after giving back half. All FAIL on chart rules, trend riding, weak close and crash buys.
       One to record on new days only: crash buys sold in thirds at TP1 to TP3 (+0.2% a buy, t 1.1).
 - [x] Done 24 Dec, don't repeat (RESULTS.md, last two sections): funding income on BTC and ETH, 60/40 rebalancing, oil and gas near against far, VIX near against far, crash bounce on the hardest hit coins,
