@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-26 00:01 UTC
+Updated 2026-12-26 00:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,11 @@ Updated 2026-12-26 00:01 UTC
 
 ## Latest signals
 
+- 26 Dec 00:15 DOGEUSD buy S4 @ 0.05002 SL 0.049552 → open
+- 26 Dec 00:15 XRPUSD buy S4 @ 0.8151 SL 0.807686 → open
+- 26 Dec 00:15 BNBUSD buy S4 @ 466.46 SL 463.32 → open
+- 26 Dec 00:15 SOLUSD buy S4 @ 61.13 SL 60.629 → open
+- 26 Dec 00:15 BTCUSD buy S4 @ 49708.8 SL 49300.02 → open
 - 26 Dec 00:00 ETHUSD buy S4 @ 1588.3 SL 1573.77 → open
 - 26 Dec 00:00 XAUUSD buy S3 @ 3644.8 SL 3637.51 → open
 - 26 Dec 00:00 XAUUSD sell S2 @ 3644.8 SL 3652.09 → open
@@ -167,8 +172,3 @@ Updated 2026-12-26 00:01 UTC
 - 25 Dec 07:00 XRPUSD buy S6 @ 0.8174 SL 0.808743 → closed TP2+BE +0.53R. Reached TP2 then came back to the entry (best 1.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 287 closed, avg -0.03R, 67% won.
 - 25 Dec 07:00 BNBUSD buy S6 @ 467.65 SL 464.41 → closed SL -1.09R. Stopped out after 42 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). Lesson so far: daily bias with the trend: 279 closed, avg -0.04R, 67% won.
 - 25 Dec 07:00 SOLUSD buy S6 @ 61.67 SL 61.084 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 282 closed, avg -0.05R, 67% won.
-- 25 Dec 07:00 ETHUSD buy S6 @ 1572.69 SL 1557.83 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 280 closed, avg -0.05R, 66% won.
-- 25 Dec 07:00 BTCUSD buy S6 @ 49710.0 SL 49260.77 → closed TP2+BE +0.58R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 280 closed, avg -0.05R, 66% won.
-- 25 Dec 07:00 XAGUSD buy S6 @ 42.61 SL 42.43 → open
-- 25 Dec 07:00 XAUUSD buy S6 @ 3642.5 SL 3635.22 → open
-- 25 Dec 06:45 ADAUSD buy S4 @ 0.1321 SL 0.130693 → closed TP2+BE +0.61R. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 301 closed, avg -0.02R, 64% won.

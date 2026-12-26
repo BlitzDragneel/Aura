@@ -4853,3 +4853,8 @@ Earning trust: ADAUSD S1 (PROMISING, 40 closed, +0.00R), ADAUSD S3 (PROMISING, 3
 ⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3644.8
 Market now: trend up, volatility low, late session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.27R). Logged and scored anyway.
+
+## 2026-12-26 00:16:23 UTC
+⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~49708.8
+Market now: trend up, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
