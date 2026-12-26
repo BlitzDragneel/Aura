@@ -1442,3 +1442,11 @@ Luck for the family 1.1%. Buying a day later changes nothing. By the time fear h
 - **How much of a usual move had run** is on each new trade, from candles that had ended before the entry. `edges/alerts/moves.py` gives the study's own figures (696 of 696 checks). UpScout buys while price is still falling in 85% of 106 past trades.
 - **A stalled trade** is told once: at least one step ahead before, then no new best close for a quarter of its time. On past UpScout trades that is 61 of 106; they stood at +3.1% then and ended at +2.6% after costs, so leaving there is no gain once costs are out. Information only.
 - **Crash buys sold in thirds at TP1 to TP3** are kept beside the real exit (`thirds` in alerts/levels.json). To be looked at after 12 crash days, as agreed for those accounts.
+
+## E228 A strong bounce after a deep fall, held 20 sessions (26 Dec 2026; two versions locked first): both FAIL
+Index 10% or more under its 250-day high, then up 4% or more in 3 sessions. NAS100 from 1986 and US30 from 1992 pooled, to 23 Dec 2026, 152 trades. Net bp a trade (weekly t):
+| Version | to 2004 / 2005-14 / 2015-26 | 2005-26 | over the market's average days, 2005-26 | 16 foreign indices, own signals |
+|---|---|---|---|---|
+| Buy the bounce | +62 / +35 / +87 | +64 (0.6) | -41 (-0.4) | +40 (1.2), 6 of 16 up |
+| Sell it short | -120 / -92 / -144 | -121 (-1.2) | -17 (-0.2) | -105 (-3.1) |
+Luck for the family 1.4%. Positive in every period but no better than holding for any 20 days, with single trades down to -32%. "Bear-market rallies fail" is not true often enough to short.
