@@ -28208,7 +28208,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       var lastClosed = nowH - 1 - D.h0, fromT = meta.lastH != null ? Math.max(meta.lastH - D.h0 + 1, 1) : lastClosed; if(fromT < RULE.sigN + 2) fromT = RULE.sigN + 2;
       var fired = {}; for(var t = fromT; t <= lastClosed; t++){ var f = firesAt(D, t); if(f.length) fired[t] = f; }
       var prevT = (meta.trades || []).map(function(x){ return Object.assign({}, x); }), openPrev = prevT.filter(function(x){ return x.t < fromT + D.h0; }).map(function(x){ return { sym:x.sym, x:x.x - D.h0 }; });
-      var newT = book(D, fired, openPrev).map(function(tr){ tr.t += D.h0; tr.e += D.h0; tr.x += D.h0; return tr; });
+      var newT = book(D, fired, openPrev).map(function(tr){ tr.t += D.h0; tr.e += D.h0; tr.x += D.h0; if(tr.xs != null) tr.xs += D.h0; return tr; });
       var all = prevT.concat(newT);
       for(var q=0; q<all.length; q++){ var tr = all[q]; if(tr.status === 'closed') continue; var jj = D.syms.indexOf(tr.sym); if(jj < 0) continue;
         if(tr.x - D.h0 < D.c[jj].length && D.c[jj][tr.x - D.h0] != null && !tr.fundDone){ var fr = await fundingBetween(tr.sym, tr.e + 1, tr.x); var rr2 = byS[tr.sym]; rr2.fund = Object.assign(rr2.fund || {}, fr); await putCoin(rr2); Object.keys(fr).forEach(function(k){ var ii = +k - D.h0; if(ii >= 0 && ii < D.F[jj].length) D.F[jj][ii] = fr[k]; }); tr.fundDone = true; }
@@ -28216,7 +28216,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       var newFired = []; Object.keys(fired).forEach(function(k){ fired[k].forEach(function(f){ newFired.push({ sym:f.sym, t:+k + D.h0, z:f.z, vr:f.vr, loc:f.loc, taken:newT.some(function(tr){ return tr.sym === f.sym && tr.t === +k + D.h0; }) }); }); });
       meta.trades = all.slice(-2000); meta.fired = (meta.fired || []).concat(newFired).slice(-500); meta.lastH = lastClosed + D.h0; meta.at = Date.now(); await putMeta('book', meta);
       newT.filter(function(tr){ return tr.t >= nowH - 2; }).forEach(function(tr){ notify('OMEGA climax reversal: ' + tr.sym, 'Fell ' + (-tr.z).toFixed(1) + ' standard deviations on ' + tr.vr.toFixed(1) + '× volume and closed near the top of the hour. Paper rule: buy at the next open, 5% of the account, close at ' + new Date((tr.x + 1)*H).toISOString().slice(11, 16) + ' UTC.'); });
-      var tl = all.map(function(tr){ return Object.assign({}, tr, { t:tr.t - D.h0, e:tr.e - D.h0, x:tr.x - D.h0, xs: tr.xs != null ? tr.xs - D.h0 : null }); });
+      var tl = all.map(function(tr){ return Object.assign({}, tr, { t:tr.t - D.h0, e:tr.e - D.h0, x:tr.x - D.h0, xs: tr.xs != null && tr.xs >= tr.e ? tr.xs - D.h0 : null }); });
       state.fwd = forward(D, tl, nowH); state.trades = all; state.fired = meta.fired; state.coins = list.length; state.last = Date.now(); state.lastH = meta.lastH;
       state.msg = 'Checked ' + list.length + ' perpetuals up to the hour ending ' + new Date((meta.lastH + 1)*H).toISOString().slice(11, 16) + ' UTC' + (newFired.length ? ': ' + newFired.length + ' fired.' : ': nothing fired.');
       return state.msg; }
@@ -28717,29 +28717,30 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       if(L.blocked){ A.skips.push({ key:s.key, sym:s.sym, why:L.blocked, at:nowMs }); A.skips = A.skips.slice(-200); return; }
       var risk$ = A.eq*L.risk, notional = s.src === 'climax' ? risk$/RULES.climaxMove : (s.stopPct > 0 ? risk$/s.stopPct : risk$/0.01);
       if(notional < RULES.minNotional){ A.skips.push({ key:s.key, sym:s.sym, why:'below Binance’s 5 USDT minimum order', at:nowMs }); return; }
-      A.open.push({ key:s.key, src:s.src, sym:s.sym, side:s.side, risk:risk$, notional:notional, at:nowMs }); });
-    A.open = A.open.filter(function(o){ var s = by[o.key], pnl = null;
-      if(s && s.closed){ pnl = o.src === 'climax' ? o.notional*(+s.net || 0) : o.risk*(+s.R || 0); }
-      else if(!s && nowMs - o.at > 7*24*H){ pnl = 0; }
-      if(pnl == null) return true; A.eq += pnl; A.peak = Math.max(A.peak, A.eq); A.nClean++;
-      A.closed.push({ key:o.key, src:o.src, sym:o.sym, side:o.side, pnl:Math.round(pnl*1e4)/1e4, R:Math.round(pnl/o.risk*1000)/1000, nt:Math.round(o.notional*100)/100, at:nowMs });   // v6.5.96: size kept for the fill stress test A.closed = A.closed.slice(-2000);
+      A.open.push({ key:s.key, src:s.src, sym:s.sym, side:s.side, risk:risk$, notional:notional, at:nowMs, late:!!s.closed }); });
+    A.open = A.open.filter(function(o){ var s = by[o.key], pnl = null, unknown = false;
+      if(s && s.closed){ var v0 = o.src === 'climax' ? s.net : s.R; unknown = v0 == null || v0 === '' || !isFinite(+v0); pnl = unknown ? 0 : (o.src === 'climax' ? o.notional : o.risk)*(+v0); }
+      else if(!s && nowMs - o.at > 7*24*H){ pnl = 0; unknown = true; }
+      if(pnl == null) return true; A.eq += pnl; A.peak = Math.max(A.peak, A.eq); if(!unknown) A.nClean++;
+      A.closed.push({ key:o.key, src:o.src, sym:o.sym, side:o.side, pnl:Math.round(pnl*1e4)/1e4, R:Math.round(pnl/o.risk*1000)/1000, nt:Math.round(o.notional*100)/100, at:nowMs, late:!!o.late, unknown:unknown }); A.closed = A.closed.slice(-2000);   // v6.5.96: size kept for the fill stress test
       A.curve.push([nowMs, Math.round(A.eq*1e4)/1e4]); A.curve = A.curve.slice(-2000); return false; });
     if(1 - A.eq/A.peak >= RULES.reviewDD - 1e-9) A.paused = true; return A; }
-  function stats(A){ var c = A.closed, n = c.length, w = c.filter(function(x){ return x.pnl > 0; }).length, wk = {};
+  function stats(A){ var c = A.closed.filter(function(x){ return !x.unknown; }), n = c.length, w = c.filter(function(x){ return x.pnl > 0; }).length, wk = {};
     c.forEach(function(x){ var k = week(x.at); wk[k] = (wk[k] || 0) + x.pnl; }); var xs = Object.keys(wk).map(function(k){ return wk[k]; }), m = xs.length ? xs.reduce(function(a, b){ return a + b; }, 0)/xs.length : 0, sd = xs.length > 1 ? Math.sqrt(xs.reduce(function(a, b){ return a + (b - m)*(b - m); }, 0)/(xs.length - 1)) : 0;
-    return { n:n, wins:w, ret:A.eq/A.start0 - 1, t:sd > 0 ? m/(sd/Math.sqrt(xs.length)) : null, dd:1 - A.eq/A.peak, weeks:xs.length,
+    return { n:n, wins:w, unknown:A.closed.length - n, late:c.filter(function(x){ return x.late; }).length, ret:A.eq/A.start0 - 1, t:sd > 0 ? m/(sd/Math.sqrt(xs.length)) : null, dd:1 - A.eq/A.peak, weeks:xs.length,
       byA:c.filter(function(x){ return x.src === 'climax'; }).reduce(function(a, x){ return a + x.pnl; }, 0), byC:c.filter(function(x){ return x.src === 'plan'; }).reduce(function(a, x){ return a + x.pnl; }, 0) }; }
   function runBot(){ var A = load(KB, null) || newAcct(100); A = step(A, sources()); save(KB, A); return A; }
   // ── my trades: the pre-trade check and the journal ──
-  function preCheck(M, entry, stop, size, nowMs){ var L = limits(M, nowMs || Date.now()), dist = Math.abs(entry - stop)/entry, risk$ = size*dist, allowed$ = M.eq*L.risk, maxSize = dist > 0 ? allowed$/dist : 0, msgs = [], ok = true;
+  function preCheck(M, entry, stop, size, nowMs, side){ var L = limits(M, nowMs || Date.now()), dist = Math.abs(entry - stop)/entry, risk$ = size*(dist + RULES.fee), allowed$ = M.eq*L.risk, maxSize = dist > 0 ? Math.floor(allowed$/(dist + RULES.fee)*100)/100 : 0, msgs = [], ok = true;
     if(!(entry > 0 && stop > 0 && size > 0) || dist <= 0) return { ok:false, msgs:['Enter an entry, a stop and a size.'] };
+    if((side === 'long' && stop >= entry) || (side === 'short' && stop <= entry)) return { ok:false, msgs:['The stop is on the wrong side: a long needs it below the entry, a short above.'] };
     if(L.blocked){ ok = false; msgs.push('Blocked: ' + L.blocked + '.'); }
-    if(risk$ > allowed$*1.05){ ok = false; msgs.push('Too big: this risks ' + usd(risk$) + ' (' + (risk$/M.eq*100).toFixed(2) + '% of the account); the rule allows ' + usd(allowed$) + '. Use a size of ' + usd(maxSize) + ' or less.'); }
+    if(risk$ > allowed$ + 0.005){ ok = false; msgs.push('Too big: with the fee this risks ' + usd(risk$) + ' (' + (risk$/M.eq*100).toFixed(2) + '% of the account); the rule allows ' + usd(allowed$) + '. Use a size of ' + usd(maxSize) + ' or less.'); }
     if(size < RULES.minNotional) msgs.push('Under Binance’s 5 USDT minimum order: the exchange will refuse it.');
     var ER = window.OMEGA_REVIEW && window.OMEGA_REVIEW.eventRisk ? window.OMEGA_REVIEW.eventRisk(nowMs || Date.now()) : null; if(ER && ER.active) msgs.push(window.OMEGA_REVIEW.riskText(ER));   // v6.5.94: advice for real trades; the bot's rules are unchanged
     if(ok) msgs.push('Inside the rules: risk ' + usd(risk$) + ' (' + (risk$/M.eq*100).toFixed(2) + '%), stop ' + (dist*100).toFixed(2) + '% away. Largest allowed size ' + usd(maxSize) + '.');
     return { ok:ok, msgs:msgs, risk:risk$, maxSize:maxSize, dist:dist }; }
-  function logTrade(M, t){ var c = preCheck(M, t.entry, t.stop, t.size); if(!c.ok) M.breaks = (M.breaks || 0) + 1;
+  function logTrade(M, t){ var c = preCheck(M, t.entry, t.stop, t.size, null, t.side); if(!c.ok) M.breaks = (M.breaks || 0) + 1;
     M.open.push({ id:Date.now() + '' + Math.floor(Math.random()*1e3), sym:t.sym, side:t.side, entry:t.entry, stop:t.stop, size:t.size, risk:c.risk || 0, breach:!c.ok, at:Date.now() }); return M; }
   function closeTrade(M, id, exit){ M.open = M.open.filter(function(o){ if(o.id !== id) return true; var d = o.side === 'short' ? -1 : 1, pnl = d*(exit - o.entry)/o.entry*o.size - RULES.fee*o.size;
       M.eq += pnl; M.peak = Math.max(M.peak, M.eq); if(!o.breach) M.nClean++; M.closed.push({ key:o.id, sym:o.sym, side:o.side, pnl:Math.round(pnl*1e4)/1e4, R:o.risk > 0 ? Math.round(pnl/o.risk*1000)/1000 : null, breach:o.breach, at:Date.now() }); M.curve.push([Date.now(), M.eq]); return false; }); return M; }
@@ -28762,7 +28763,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function html(){ var A = load(KB, null) || newAcct(100), M = load(KM, null) || newAcct(100), S = stats(A), LA = limits(A, Date.now()), LM = limits(M, Date.now()), X = load(KX, { mw:{ done:[] }, fx:{ saved:false } }), h = '';
     h += '<div class="mr-start"><h3>Start here</h3><p>Risk is what makes money; managing it decides whether it does. These rules are the same for the bot and for you: <b>0.5% risk per trade</b> (1% after 30 clean trades), <b>at most 2 open</b>, <b>stop for the day at −2%</b>, <b>for the week at −5%</b>, and a <b>pause for review at 20% below the peak</b>.</p><p>The Growth Bot follows the app’s signals on paper from 100 USDT, to show whether they can grow an account. Your own trades go through the pre-trade check below.</p></div>';
     h += '<div class="dp-card"><h3 class="dp-h">Growth Bot · paper · from 100 USDT</h3><div class="rg-big ' + (A.eq >= A.start0 ? 'up' : 'dn') + '">' + A.eq.toFixed(2) + ' USDT <span>(' + (S.ret >= 0 ? '+' : '') + (S.ret*100).toFixed(2) + '%)</span></div>' + curveSvg(A) +
-      '<p class="dp-p">' + (S.n ? S.n + ' trades, ' + Math.round(100*S.wins/S.n) + '% winners · climax (grade A) ' + usd(S.byA) + ' · Daily Plan (grade C) ' + usd(S.byC) + (S.t != null ? ' · weekly t ' + S.t.toFixed(2) : '') : 'No trades yet: it takes signals that appear from now on.') + '</p>' + limitRow(LA) +
+      '<p class="dp-p">' + (S.n ? S.n + ' trades, ' + Math.round(100*S.wins/S.n) + '% winners · climax (grade A) ' + usd(S.byA) + ' · Daily Plan (grade C) ' + usd(S.byC) + (S.t != null ? ' · weekly t ' + S.t.toFixed(2) : '') : 'No trades yet: it takes signals that appear from now on.') + '</p>' + (S.unknown ? '<p class="hint">' + S.unknown + ' with no readable result: not counted as won, lost or clean.</p>' : '') + (S.late ? '<p class="hint">' + S.late + ' were first seen after they had closed.</p>' : '') + limitRow(LA) +
       (A.open.length ? '<p class="hint">Open: ' + A.open.map(function(o){ return esc(o.sym.replace('USDT', '')) + ' ' + o.side + ' (' + (o.src === 'climax' ? 'A' : 'C') + ', risk ' + usd(o.risk) + ')'; }).join(', ') + '</p>' : '') +
       (A.skips.length ? '<p class="hint">Skipped by the rules: ' + A.skips.length + ' (latest: ' + esc(A.skips[A.skips.length-1].why) + ').</p>' : '') + (A.paused ? '<p><button class="btn-outline" type="button" data-rg="resume">Reviewed: resume the bot</button></p>' : '') +
       '<p class="hint">Judged once (plan E17) after 26 weeks or 50 trades: it grows if it ends above 100 with weekly t ≥ 1.65.</p></div>';
@@ -28779,8 +28780,8 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     document.head.appendChild(st); }
   function render(){ var host = el('rguardBody'); if(!host) return; css(); host.innerHTML = html();
     Array.prototype.forEach.call(host.querySelectorAll('[data-rg]'), function(b){ var k = b.getAttribute('data-rg'); b.onclick = async function(){ var M = load(KM, null) || newAcct(100); if(el('rgEntry')) ui.form = { sym:el('rgSym').value, side:el('rgSide').value, entry:el('rgEntry').value, stop:el('rgStop').value, size:el('rgSize').value };
-      if(k === 'check'){ ui.check = preCheck(M, num('rgEntry'), num('rgStop'), num('rgSize')); render(); }
-      else if(k === 'log'){ var t = { sym:(el('rgSym').value || '').toUpperCase().trim() || '?', side:el('rgSide').value, entry:num('rgEntry'), stop:num('rgStop'), size:num('rgSize') }; ui.check = preCheck(M, t.entry, t.stop, t.size); if(t.entry > 0 && t.stop > 0 && t.size > 0){ save(KM, logTrade(M, t)); } render(); }
+      if(k === 'check'){ ui.check = preCheck(M, num('rgEntry'), num('rgStop'), num('rgSize'), null, (el('rgSide') || {}).value); render(); }
+      else if(k === 'log'){ var t = { sym:(el('rgSym').value || '').toUpperCase().trim() || '?', side:el('rgSide').value, entry:num('rgEntry'), stop:num('rgStop'), size:num('rgSize') }; ui.check = preCheck(M, t.entry, t.stop, t.size, null, t.side); if(t.entry > 0 && t.stop > 0 && t.size > 0){ save(KM, logTrade(M, t)); } render(); }
       else if(k === 'bal'){ var v = parseFloat(prompt('Account balance in USDT', M.eq.toFixed(2)) || ''); if(v > 0){ M.eq = v; M.peak = Math.max(v, M.peak); M.start0 = M.start0 || v; save(KM, M); render(); } }
       else if(k === 'resume'){ var A = load(KB, null); if(A){ A.paused = false; A.peak = A.eq; save(KB, A); } render(); }
       else if(k === 'mw'){ try{ await window.OMEGA_WATCH.exportData(7); ui.msg = 'Market Watch file saved.'; }catch(e){ ui.msg = 'Not saved: ' + (e.message || e); } render(); }
