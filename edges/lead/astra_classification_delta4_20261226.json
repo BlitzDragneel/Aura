@@ -1,0 +1,114 @@
+{
+  "state": "pre-score class review; no membership, no performance",
+  "counts": {
+    "retain": 61,
+    "exclude": 199,
+    "pending": 4
+  },
+  "unclassified": 525,
+  "new_retains": {
+    "BCC": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Historical Binance Bitcoin Cash ticker, not BitConnect; fork history separately tracked",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/115002707391",
+            "https://www.binance.com/en/support/announcement/detail/360019875411"
+          ]
+        }
+      ]
+    },
+    "BCHABC": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "2018 BCHABC fork identity, later BCH rename",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/360019875411",
+            "https://www.binance.com/en/support/announcement/detail/360037219511"
+          ]
+        }
+      ]
+    },
+    "BCHSV": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Separate Bitcoin Cash SV fork, spot delisted 2019",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/360019875411",
+            "https://www.binance.com/en/support/announcement/detail/360026666152"
+          ]
+        }
+      ]
+    },
+    "BCH": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Post-2019 BCH rename; 2020 fork identity treatment pending",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/360037219511",
+            "https://www.binance.com/en/support/announcement/detail/6d0b3851f6934ec58d4f87ac37fd19a5"
+          ]
+        }
+      ]
+    },
+    "XEC": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "eCash BCHA redenomination (BCHA/BUSD only), no USDT carry from BCHA",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/94ce0aa94d984c38b1c2eee4f253a024",
+            "https://www.binance.com/en/support/announcement/detail/55803feab78342f596c1eca9f26f3d71"
+          ]
+        }
+      ]
+    },
+    "ENJ": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Enjin native token; 2023 ERC20 1:1 migration and separate EFI merge",
+          "sources": [
+            "https://docs.enjin.io/enjin-products/enjin-coin",
+            "https://enjin.io/blog/enjin-token-migration-faqs/"
+          ]
+        }
+      ]
+    },
+    "IOST": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "IOST network governance/staking utility asset",
+          "sources": [
+            "https://iost.io/en/ecosystem"
+          ]
+        }
+      ]
+    }
+  },
+  "new_lifecycle_notes": [
+    {
+      "symbol": "BCHUSDT",
+      "event": "2020-11-15 hard fork, BCHA distribution 1:1 as of 12:00 UTC; Binance explicitly retained BCHN as BCH and existing historical BCH k-lines/pairs. Peer rule for BCHABC 2018/LUNA reset on fork does not resolve continuing same-ticker branch with airdrop. Decide before score whether to carry or reset prior turnover; no future price used. BCHA had BUSD pair only, no scoped USDT history. XEC 1:1,000,000 BCHA rebrand Aug2021, first scoped XEC month Sep2021; no BUSD bridge.",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/6d0b3851f6934ec58d4f87ac37fd19a5",
+        "https://www.binance.com/en/support/announcement/detail/94ce0aa94d984c38b1c2eee4f253a024",
+        "https://www.binance.com/en/support/announcement/detail/55803feab78342f596c1eca9f26f3d71"
+      ],
+      "rank_status": "peer pending"
+    },
+    {
+      "symbol": "ENJUSDT",
+      "event": "Project migrated ERC20 ENJ 1:1; EFI 4:1 merge into continuing ENJ, with increased supply. EFIUSDT absent from scoped list. Preserve ENJ-only historical turnover; no EFI addition. Previous spot notice no halt; do not add fictitious price discontinuity.",
+      "sources": [
+        "https://enjin.io/blog/enjin-token-migration-faqs/",
+        "https://enjin.io/blog/token-supply-update"
+      ]
+    }
+  ]
+}
