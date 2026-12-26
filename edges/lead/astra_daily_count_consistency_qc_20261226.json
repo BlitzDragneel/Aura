@@ -1,0 +1,72 @@
+{
+  "status": "pre-score acquisition QC, not ranking or strategy evidence",
+  "complete_through": "2023-05",
+  "rows_checked": 354229,
+  "zero_trade_rows": 3,
+  "turnover_trade_count_conflicts": [],
+  "internal_calendar_gaps": [
+    {
+      "symbol": "BCCUSDT",
+      "month": "2018-11",
+      "from": "2018-11-15",
+      "to": "2018-11-20",
+      "archive_sha256": "c0eff103788fe5714bc7ab91d050928c98d26f2f8eeb69bbc4089763ac327db5"
+    },
+    {
+      "symbol": "BNXUSDT",
+      "month": "2023-02",
+      "from": "2023-02-16",
+      "to": "2023-02-22",
+      "archive_sha256": "7652c54cfe72610697b4b8e0ff39da33352bc668fdffd753d3ce893f4ddddee4"
+    },
+    {
+      "symbol": "BTCSTUSDT",
+      "month": "2021-03",
+      "from": "2021-03-15",
+      "to": "2021-03-19",
+      "archive_sha256": "28be7947f3c429e4d748b8f92529eda4526354b8457f3edb189d4c35f5d65e1f"
+    },
+    {
+      "symbol": "COCOSUSDT",
+      "month": "2021-01",
+      "from": "2021-01-19",
+      "to": "2021-01-23",
+      "archive_sha256": "13a74446b73746e39d0fcdacfb72d9e3414fc98234884709f04418fe9ff4e9a5"
+    },
+    {
+      "symbol": "LUNAUSDT",
+      "month": "2022-05",
+      "from": "2022-05-13",
+      "to": "2022-05-31",
+      "archive_sha256": "bb63b3c8f27a7c71b10a715f31b13aac8e8d6ed73c1f198d851305671d154bb9"
+    },
+    {
+      "symbol": "SUNUSDT",
+      "month": "2021-06",
+      "from": "2021-06-14",
+      "to": "2021-06-18",
+      "archive_sha256": "93f12bd39d3742737d6eee346c789ac0dd901e6487df6658a5f66de1b16978fc"
+    }
+  ],
+  "zero_trade_details": [
+    {
+      "archive": "BCHUPUSDT-2021-04",
+      "date": "2021-04-14",
+      "sha256": "789bf7d7bd7e67d789c11e93ba854a24d942778947eb9d4fa1ad79700bb7ff80"
+    },
+    {
+      "archive": "BCHDOWNUSDT-2021-04",
+      "date": "2021-04-14",
+      "sha256": "6e86ff75d968ba32331ba44dec5ee5deee9979fe345cded11ea2c4c5ad5cf94b"
+    },
+    {
+      "archive": "BCCUSDT-2018-11",
+      "date": "2018-11-20",
+      "sha256": "c0eff103788fe5714bc7ab91d050928c98d26f2f8eeb69bbc4089763ac327db5"
+    }
+  ],
+  "notes": [
+    "All six internal calendar gaps correspond to known lifecycle events; BCC Nov20 row is zero trade, not confirmed resumed spot trading. BCC last positive date Nov15. Preserve zero row raw, never count as activity.",
+    "VEN late positive-trade row remains separately pending; no score."
+  ]
+}
