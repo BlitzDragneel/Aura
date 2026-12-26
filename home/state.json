@@ -36,43 +36,6 @@
     "holds": "price should be higher when the time is up",
     "level": null
    }
-  },
-  "1fda05415cf04b52": {
-   "id": "1fda05415cf04b52",
-   "strategy": "panic_h1",
-   "sym": "INITUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 28.081994,
-   "price": 0.17805004,
-   "placed_at": "2026-12-26T16:00:00+00:00",
-   "expires_at": "2026-12-26T19:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 0.08902502,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-26T15:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r24 -21.3% <= own q10 -15.2%; sigma 7.83%",
-   "valid_for_bars": 3,
-   "ref_price": 0.20822,
-   "tf": "1h",
-   "src_tf": "1h",
-   "plan": {
-    "written": "2026-12-26T16:01:48.434716+00:00",
-    "enters": "if it falls to 0.1781 before Dec 26, 3:00 PM",
-    "why": "fell 21.3% in 24 hours, among its own worst tenth of days (15.2% or more). Such falls often overshoot",
-    "out": "at 0.08903 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "36 won, 59 lost, -3.70% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
   }
  },
  "positions": {
@@ -334,6 +297,47 @@
    "entry_acted_at": "2026-12-26T10:31:08.160314+00:00",
    "entry_late_min": 1.1,
    "entry_reach_price": 5.702
+  },
+  "1fda05415cf04b52": {
+   "id": "1fda05415cf04b52",
+   "strategy": "panic_h1",
+   "sym": "INITUSDT",
+   "side": "long",
+   "qty": 28.081994,
+   "entry": 0.17805004,
+   "entry_time": "2026-12-26T17:00:00+00:00",
+   "exit_due": "2026-12-27T17:00:00+00:00",
+   "stop_price": 0.08902502,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "limit",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "open",
+   "exit": null,
+   "exit_time": null,
+   "exit_reason": "",
+   "pnl_usdt": null,
+   "note": "r24 -21.3% <= own q10 -15.2%; sigma 7.83%",
+   "entry_bar": "2026-12-26T16:00:00+00:00",
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-26T16:01:48.434716+00:00",
+    "enters": "if it falls to 0.1781 before Dec 26, 3:00 PM",
+    "why": "fell 21.3% in 24 hours, among its own worst tenth of days (15.2% or more). Such falls often overshoot",
+    "out": "at 0.08903 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "36 won, 59 lost, -3.70% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   },
+   "entry_acted_at": "2026-12-26T17:01:37.793761+00:00",
+   "entry_late_min": 1.6,
+   "entry_reach_price": 0.2242
   }
  },
  "closed": [
@@ -25083,11 +25087,8 @@
    "pnl_reach_usdt": -0.094201
   }
  ],
- "last_bar": "2026-12-26T15:00:00+00:00",
+ "last_bar": "2026-12-26T16:00:00+00:00",
  "seen": [
-  "panic_h1|KMNOUSDT|2026-12-21T11:00:00+00:00",
-  "panic_h1|AIXBTUSDT|2026-12-21T11:00:00+00:00",
-  "panic_h1|YGGUSDT|2026-12-21T11:00:00+00:00",
   "panic_h1|NMRUSDT|2026-12-21T11:00:00+00:00",
   "panic15m_watch|ARBUSDT|2026-12-21T11:45:00+00:00",
   "panic15m_watch|ATOMUSDT|2026-12-21T11:45:00+00:00",
@@ -30084,17 +30085,20 @@
   "panic_h1|HOMEUSDT|2026-12-26T15:00:00+00:00",
   "panic_h1|INITUSDT|2026-12-26T15:00:00+00:00",
   "panic_h1|TRUTHUSDT|2026-12-26T15:00:00+00:00",
-  "panic_h1|XDPUSDT|2026-12-26T15:00:00+00:00"
+  "panic_h1|XDPUSDT|2026-12-26T15:00:00+00:00",
+  "panic_h1|HOMEUSDT|2026-12-26T16:00:00+00:00",
+  "panic_h1|TRUTHUSDT|2026-12-26T16:00:00+00:00",
+  "panic_h1|XDPUSDT|2026-12-26T16:00:00+00:00"
  ],
  "mode": "paper",
  "last_bars": {
-  "climax_a": "2026-12-26T15:00:00+00:00",
-  "panic_h1": "2026-12-26T15:00:00+00:00",
-  "panic_h3": "2026-12-26T15:00:00+00:00",
-  "upscout_watch": "2026-12-26T15:00:00+00:00",
-  "breadth15m_watch": "2026-12-26T16:30:00+00:00",
-  "panic15m_watch": "2026-12-26T16:30:00+00:00",
-  "panic5m_watch": "2026-12-26T16:40:00+00:00",
-  "btc_gold_invvol": "2026-12-26T15:00:00+00:00"
+  "climax_a": "2026-12-26T16:00:00+00:00",
+  "panic_h1": "2026-12-26T16:00:00+00:00",
+  "panic_h3": "2026-12-26T16:00:00+00:00",
+  "upscout_watch": "2026-12-26T16:00:00+00:00",
+  "breadth15m_watch": "2026-12-26T16:45:00+00:00",
+  "panic15m_watch": "2026-12-26T16:45:00+00:00",
+  "panic5m_watch": "2026-12-26T16:55:00+00:00",
+  "btc_gold_invvol": "2026-12-26T16:00:00+00:00"
  }
 }

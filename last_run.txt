@@ -1,11 +1,20 @@
+{"t": "2026-12-26T17:01:37Z", "event": "filled", "mode": "paper", "strategy": "panic_h1", "sym": "INITUSDT", "qty": 28.081994, "price": 0.17805004, "exit_due": "2026-12-27T17:00:00+00:00", "stop": 0.08902502}
+{"t": "2026-12-26T17:01:38Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "HOMEUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-26T17:01:38Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "TRUTHUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-26T17:01:38Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "XDPUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
- "bar": "2026-12-26T15:00:00+00:00",
+ "bar": "2026-12-26T16:00:00+00:00",
  "evaluated": {
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
  },
  "placed": [],
- "open": 7,
- "resting": 2
+ "open": 8,
+ "resting": 1
 }
