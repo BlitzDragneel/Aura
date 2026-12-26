@@ -28930,7 +28930,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
 (function(){
   'use strict';
   var H = 3600e3, KT = 'omega_truth_v1', state = { last:null }, since = Date.now(), hid = 0;   // v6.5.128: time OMEGA was closed or hidden is not the feeds being late
-  document.addEventListener('visibilitychange', function(){ if(document.hidden) hid = Date.now(); else if(hid && Date.now() - hid > 10*60e3) since = Date.now(); });
+  if(document.addEventListener) document.addEventListener('visibilitychange', function(){ if(document.hidden) hid = Date.now(); else if(hid && Date.now() - hid > 10*60e3) since = Date.now(); });
   function el(id){ return document.getElementById(id); }
   function esc(t){ return String(t).replace(/[&<>"]/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; }); }
   function load(k){ try{ return JSON.parse(localStorage.getItem(k) || 'null'); }catch(e){ return null; } }
