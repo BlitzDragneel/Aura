@@ -1,0 +1,60 @@
+{
+  "state": "rank-input draft guard, not eligibility or score",
+  "daily_archive_key": "data/spot/monthly/klines/KLAYUSDT/1d/KLAYUSDT-1d-2024-10.zip",
+  "daily_archive_sha256": "68dce6c6be6ac4e22428771a1402d957becb8e6a1ec9bb7b83507b2029712a59",
+  "zero_rows": [
+    {
+      "day": "2024-10-29",
+      "quote_turnover": "0E-8",
+      "trade_count": 0
+    },
+    {
+      "day": "2024-10-30",
+      "quote_turnover": "0E-8",
+      "trade_count": 0
+    }
+  ],
+  "source_event": [
+    {
+      "symbol": "COCOSUSDT",
+      "kind": "cease",
+      "notice_utc": "2023-05-29T08:00:00Z",
+      "source_candidates": [
+        {
+          "article_code": "45852dc155b641bc9e1c23bc41d8ded6",
+          "publication_utc": "2023-05-18T04:55:04.452000Z",
+          "match": "literal time token; spot-role semantic review needed",
+          "amendments": []
+        }
+      ]
+    },
+    {
+      "symbol": "COMBOUSDT",
+      "kind": "resume",
+      "notice_utc": "2023-06-02T08:00:00Z",
+      "source_candidates": [
+        {
+          "article_code": "45852dc155b641bc9e1c23bc41d8ded6",
+          "publication_utc": "2023-05-18T04:55:04.452000Z",
+          "match": "literal time token; spot-role semantic review needed",
+          "amendments": []
+        }
+      ]
+    }
+  ],
+  "candidate_edge": {
+    "identity_row": 32,
+    "from_segment": "KLAYUSDT@preexisting_unknown_start",
+    "to_segment": "KAIAUSDT@2024-10-31T08:00:00Z",
+    "kind_candidate": "fixed_conversion",
+    "activation_utc_candidate": "2024-10-31T08:00:00Z",
+    "ratio_candidate": [
+      "1",
+      "1"
+    ],
+    "known_at": null,
+    "review_state": "draft",
+    "source_semantics_verified": false
+  },
+  "note": "KLAYUSDT Oct29/30 exact explicit zero/zero after draft Oct28 spot cessation and before KAIA Oct31 reopening. Validate checksum/key/duplicate/count and ignore zero/zero for turnover/positive day only; do not map dead days to identity or infer monthly inactivity, positive post-halt anomaly still unresolved. Rank input normalize v2 30 synthetic checks only."
+}
