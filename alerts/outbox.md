@@ -4896,3 +4896,12 @@ Market now: trend up, volatility normal, Asia session
 
 ## 2026-12-26 10:09:04 UTC
 🔁 Learning: fib pullback against the trend is now MUTED (no trade plans) after 254 live signals (105 separate moments) averaging -0.10R.
+
+## 2026-12-26 11:01:10 UTC
+🌅 OMEGA morning read
+Bitcoin 49,360.30 | 1h trend flat | vol normal | typical day range 4.44% | big 4h move chance 22% | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,646.30 | 1h trend up | vol quiet | typical day range 2.07% | big 4h move chance 2% | day WATCH · swing WAIT · hold WAIT
+Silver 42.77 | 1h trend up | vol quiet | typical day range 3.89% | big 4h move chance 58% | day WATCH · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+👀 Silver day: WATCH at 42.77. Big move likely, direction unknown. scout: 58% chance of a big move in 4 h (top of its range; direction unknown)
