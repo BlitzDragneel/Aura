@@ -1428,3 +1428,11 @@ The live bounce trades are the other way round: 87% bought while price was still
 | crash buys | +0.06 | +0.03 (0.9) | +0.05 (1.1) | -0.17 (-3.0) | -0.03 (-1.7) |
 Parts take trend riding on coins from +11.6% to +5.3% a buy. Ended paper trades (34 days, described only): -1.4% a trade, -1.0 to -1.3% with an earlier way out; they still lose.
 Correction after scoring: on hour candles a stop and a target can share a candle, and counting the stop first makes parts look about 0.02 worse. On 5-minute prices: -0.026 (t -3.3) judged, random entries -0.014. Read the chart rows as "no gain". The verdict is unchanged. Nothing changes in the live rules.
+
+## E227 Fear coming down: buy after VIX drops a quarter from a peak (26 Dec 2026; two versions locked first): both FAIL
+VIX's 10-day highest close in the top tenth of 250 days, today at least 25% below it. NAS100 and US30 pooled, 1991 to 23 Dec 2026, 111 separate spells. Net bp a trade (weekly t):
+| Held | 1991-2004 / 2005-14 / 2015-26 | 2005-26 | over the market's average day, 2005-26 | 16 foreign indices |
+|---|---|---|---|---|
+| 10 sessions | +82 / -46 / +27 | +1 (0.0) | -49 (-0.9) | +22 (0.7) |
+| 20 sessions | +259 / -39 / +54 | +19 (0.2) | -79 (-0.8) | +48 (0.8) |
+Luck for the family 1.1%. Buying a day later changes nothing. By the time fear has dropped the bounce has already happened; worst single trade -29%.
