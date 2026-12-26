@@ -3827,9 +3827,24 @@
      "FIL": -0.44,
      "APT": -0.68,
      "SUI": -1.42
+    },
+    "24h": {
+     "BTC": -0.55,
+     "ETH": -0.64,
+     "SOL": -2.32,
+     "BNB": -0.03,
+     "XRP": -1.49,
+     "DOGE": -2.03,
+     "AVAX": -3.68,
+     "DOT": -5.12,
+     "BCH": -0.02,
+     "FIL": -1.73,
+     "APT": -1.88,
+     "SUI": -3.08
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261225T1440Z-AAVE",
@@ -5195,7 +5210,7 @@
      "exit_due": "2026-12-27T13:25:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-26T13:25:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -5205,6 +5220,60 @@
     "HBAR": 0.0467,
     "BTC": 49379.4,
     "ETH": 1578.46
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261226T1327Z-USDJPY",
+  "utc": "2026-12-26T13:27:00+00:00",
+  "market": "USDJPY",
+  "markets": [
+   "USDJPY"
+  ],
+  "cause": "one_market",
+  "size": "very_strong",
+  "times_usual": 34.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-26T13:27:21.327607+00:00",
+   "minutes_after_alarm": 0.4,
+   "saw": {
+    "USDJPY": "no candles here for this market",
+    "BTC": {
+     "m5": -0.06,
+     "m15": 0.03,
+     "h1": 0.24,
+     "h4": 0.49,
+     "h24": -0.33,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": -0.07,
+     "m15": -0.09,
+     "h1": 0.3,
+     "h4": 0.54,
+     "h24": -0.54,
+     "volume_times_usual": 1
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.127,
+     "BTC": 0.123,
+     "BNB": 0.12,
+     "XRP": 0.116,
+     "AAVE": 0.113
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49350.1,
+    "ETH": 1577.12
    },
    "after": {}
   }
