@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-26 11:01 UTC
+Updated 2026-12-26 11:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-26 11:01 UTC
 
 ## Latest signals
 
+- 26 Dec 11:15 ADAUSD sell S1 @ 0.1272 SL 0.128514 → open
 - 26 Dec 11:00 AVAXUSD sell S4 @ 5.733 SL 5.7813 → open
 - 26 Dec 10:00 SUIUSD buy S4 @ 0.5755 SL 0.570279 → closed SL -1.07R. Stopped out after 42 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 254 closed, avg -0.12R, 64% won.
 - 26 Dec 08:45 LINKUSD buy S4 @ 7.804 SL 7.7441 → closed SL -1.08R. Stopped out after 77 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 253 closed, avg -0.12R, 64% won.
@@ -171,4 +172,3 @@ Updated 2026-12-26 11:01 UTC
 - 25 Dec 13:30 DOGEUSD buy S3 @ 0.05021 SL 0.049809 → closed SL -1.07R. Stopped out after 104 min. Price never reached TP1 (best was 1.1R in favour, TP1 needed 1.1R). Lesson so far: stretch fade with the trend: 210 closed, avg +0.03R, 66% won.
 - 25 Dec 13:30 XRPUSD sell S7 @ 0.8156 SL 0.822114 → closed SL -1.08R. Stopped out after 42 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move against the trend: 99 closed, avg -0.16R, 61% won.
 - 25 Dec 13:30 SOLUSD buy S3 @ 61.38 SL 60.91 → closed TP1+BE +0.23R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 205 closed, avg +0.04R, 66% won.
-- 25 Dec 13:30 BTCUSD buy S3 @ 49553.0 SL 49139.88 → closed SL -1.02R. Stopped out after 104 min. Price never reached TP1 (best was 0.8R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 210 closed, avg +0.03R, 66% won.
