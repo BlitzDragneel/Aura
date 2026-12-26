@@ -1,13 +1,13 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-26 07:46 UTC
+Updated 2026-12-26 08:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 40 | 0.002 | 0.02 | 0.675 | PROMISING |
 | ADAUSD S2 | 41 | -0.033 | -0.28 | 0.683 | PAPER |
 | ADAUSD S3 | 36 | 0.055 | 0.4 | 0.694 | PROMISING |
-| ADAUSD S4 | 41 | -0.212 | -1.77 | 0.585 | PAPER |
+| ADAUSD S4 | 42 | -0.205 | -1.75 | 0.595 | PAPER |
 | ADAUSD S5 | 19 | 0.091 | 0.47 | 0.684 | PROMISING |
 | ADAUSD S6 | 30 | -0.265 | -1.94 | 0.567 | PAPER |
 | ADAUSD S7 | 17 | 0.064 | 0.32 | 0.706 | PROMISING |
@@ -113,7 +113,7 @@ Updated 2026-12-26 07:46 UTC
 ## Latest signals
 
 - 26 Dec 06:30 LTCUSD sell S4 @ 41.68 SL 42.023 → open
-- 26 Dec 06:00 ADAUSD sell S4 @ 0.1278 SL 0.12905 → open
+- 26 Dec 06:00 ADAUSD sell S4 @ 0.1278 SL 0.12905 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 311 closed, avg -0.02R, 65% won.
 - 26 Dec 04:15 SUIUSD buy S3 @ 0.5759 SL 0.570093 → open
 - 26 Dec 04:15 LINKUSD buy S3 @ 7.802 SL 7.7359 → open
 - 26 Dec 04:15 ADAUSD buy S3 @ 0.1276 SL 0.126393 → closed SL -1.06R. Stopped out after 6 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.9R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 301 closed, avg -0.05R, 66% won.
