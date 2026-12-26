@@ -1,0 +1,80 @@
+{
+  "state": "draft verified venue-clock/aggregate parity only",
+  "symbol": "REDUSDT",
+  "source_revision_artifact_sha256": "96ad219e1341c4ac03b58a3a71774796488cab7645366229339892a30606c40c",
+  "rows": [
+    {
+      "day": "2025-02-28",
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/REDUSDT/5m/REDUSDT-5m-2025-02-28.zip",
+      "sha256": "ecf39546728f750a2f5feb530a1e0d47fb48cd21d138536676dd6ec7d3d591fa",
+      "exact_daily_1d_monthly_sha256": "e922d4b33d9c2128ec7f75e9eb4b3f43507f4c54cb62aa5b50998ebe19552d16",
+      "total_grid_rows": 168,
+      "pre_first_positive": "2025-02-28T10:00:00+00:00",
+      "pre_last_positive": "2025-02-28T23:55:00+00:00",
+      "regular_first_positive": null,
+      "regular_last_positive": null,
+      "daily_trade_count_and_turnover_exact": true,
+      "phases": {
+        "pre_market": {
+          "trades": 4629,
+          "turnover": "332911.42000000",
+          "positive_bars": 167,
+          "positive_day": 1
+        },
+        "regular_spot": {
+          "trades": 0,
+          "turnover": "0",
+          "positive_bars": 0,
+          "positive_day": 0
+        },
+        "unassigned": {
+          "trades": 0,
+          "turnover": "0",
+          "positive_bars": 0,
+          "positive_day": 0
+        }
+      },
+      "any_venue_positive_day": 1,
+      "regular_spot_positive_day": 0,
+      "missing_grid_slots": 120,
+      "rank_allowed": false
+    },
+    {
+      "day": "2025-03-06",
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/REDUSDT/5m/REDUSDT-5m-2025-03-06.zip",
+      "sha256": "355a8fd26c09f203b2274ffa11182b75a595fe6aa221785e23e7e66604087894",
+      "exact_daily_1d_monthly_sha256": "ca5e36fabecee46491865b061897475fa5d4007059fc70ff5d16e17b4f8bd5a8",
+      "total_grid_rows": 204,
+      "pre_first_positive": "2025-03-06T00:00:00+00:00",
+      "pre_last_positive": "2025-03-06T08:55:00+00:00",
+      "regular_first_positive": "2025-03-06T16:00:00+00:00",
+      "regular_last_positive": "2025-03-06T23:55:00+00:00",
+      "daily_trade_count_and_turnover_exact": true,
+      "phases": {
+        "pre_market": {
+          "trades": 58342,
+          "turnover": "6409499.56591000",
+          "positive_bars": 108,
+          "positive_day": 1
+        },
+        "regular_spot": {
+          "trades": 348683,
+          "turnover": "63896309.38585000",
+          "positive_bars": 96,
+          "positive_day": 1
+        },
+        "unassigned": {
+          "trades": 0,
+          "turnover": "0",
+          "positive_bars": 0,
+          "positive_day": 0
+        }
+      },
+      "any_venue_positive_day": 1,
+      "regular_spot_positive_day": 1,
+      "missing_grid_slots": 84,
+      "rank_allowed": false
+    }
+  ],
+  "notes": "Regular spot first observed 16:00 after suspension and 7-hour interruption after restricted pre-market. March 6 is a single day; daily total combines premarket and ordinary venue. Use only reviewed venue policy before selecting ordinary spot turnover; do not bridge interruption or treat missing rows as explicit zero. No actual fill or historical source receipt."
+}
