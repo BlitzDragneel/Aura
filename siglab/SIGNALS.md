@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-25 23:46 UTC
+Updated 2026-12-26 00:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-25 23:46 UTC
 
 ## Latest signals
 
+- 26 Dec 00:00 ETHUSD buy S4 @ 1588.3 SL 1573.77 → open
+- 26 Dec 00:00 XAUUSD buy S3 @ 3644.8 SL 3637.51 → open
+- 26 Dec 00:00 XAUUSD sell S2 @ 3644.8 SL 3652.09 → open
 - 25 Dec 22:15 LTCUSD buy S7 @ 42.23 SL 41.858 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 102 closed, avg -0.16R, 60% won.
 - 25 Dec 20:15 LTCUSD buy S3 @ 41.67 SL 41.317 → closed TP3 +1.00R. TP3 after 108 min (best 1.8R, worst -1.0R). Lesson so far: stretch fade against the trend: 299 closed, avg -0.05R, 67% won.
 - 25 Dec 15:15 XRPUSD buy S3 @ 0.8092 SL 0.801729 → open
@@ -169,6 +172,3 @@ Updated 2026-12-25 23:46 UTC
 - 25 Dec 07:00 XAGUSD buy S6 @ 42.61 SL 42.43 → open
 - 25 Dec 07:00 XAUUSD buy S6 @ 3642.5 SL 3635.22 → open
 - 25 Dec 06:45 ADAUSD buy S4 @ 0.1321 SL 0.130693 → closed TP2+BE +0.61R. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 301 closed, avg -0.02R, 64% won.
-- 25 Dec 06:15 XAUUSD sell S2 @ 3641.2 SL 3648.48 → open
-- 25 Dec 05:45 DOGEUSD buy S2 @ 0.05045 SL 0.049917 → closed TP2+BE +0.54R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 313 closed, avg +0.09R, 74% won.
-- 25 Dec 05:30 SUIUSD buy S2 @ 0.5893 SL 0.582807 → closed TP3 +1.20R. TP3 after 303 min (best 2.1R, worst -0.7R). Lesson so far: breakout with the trend: 309 closed, avg +0.09R, 74% won.

@@ -1,6 +1,6 @@
 # Day map
 
-Updated 2026-12-25 23:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-26 00:02 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
@@ -12,12 +12,7 @@ No session yet today.
 
 ## Bitcoin
 
-**Open 49,185** · now 49,941 (above by 756) · a normal day moves 2,396 high to low, today 1,627 so far
-
-- **Day type:** weak UP lean, more likely a range (trend-day odds 18%, normal is 24%)
-- **Closes above the open:** 90% of similar days did
-- **What changes it:** a 1-hour close back below 49,185. From this far away, 63% of days that did it closed on the new side.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 52,294 or a low near 47,452
+No session yet today.
 
 ## NAS100
 
@@ -29,7 +24,7 @@ No session yet today.
 
 ## Live score
 
-- 40 calls scored: side said 68%, happened 72%; trend day said 22%, happened 10%
+- 44 calls scored: side said 68%, happened 75%; trend day said 22%, happened 9%
 - Paper rule F0 (follow the early side of the open): 2 closed, average -0.29R. It failed its confirmation test: do not trade it.
 
 Being above the open makes closing above it likely mostly because price is already there. That alone does not make a trade profitable.
