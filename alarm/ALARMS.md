@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 25 Dec 10:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 25 Dec 11:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 41 alarms, 5 with a rule firing, 7 early paper trades.
+Last 30 days: 42 alarms, 6 with a rule firing, 8 early paper trades.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 25 Dec 10:56 PM | ETH, XRP: several coins together, cause unknown | alarm | 6 min later | panic_h1 fired on UP |  |  |  |
 | 25 Dec 6:49 PM | USDJPY: one market, cause unknown | alarm | 13 min later | looked, no rule fired | BTC -0.06% |  |  |
 | 25 Dec 6:06 PM | BTC, ETH, SOL, XRP and 10 more: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | -0.19% | -0.34% |  |
 | 25 Dec 5:17 PM | GBPUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired | BTC +0.19% | BTC +0.57% |  |
@@ -47,4 +48,3 @@ Last 30 days: 41 alarms, 5 with a rule firing, 7 early paper trades.
 | 24 Dec 10:53 AM | XRP, BCH: several coins together, cause unknown | alarm | 9 min later | panic_h1 fired on CAP | +1.06% | -1.00% | +0.38% |
 | 24 Dec 9:52 AM | TRX: one market, cause unknown | alarm | 10 min later | panic_h1 fired on DNA | +0.36% | +0.80% | +0.38% |
 | 24 Dec 9:06 AM | HBAR: one market, cause unknown | alarm | 10 min later | looked, no rule fired | +0.59% | +1.84% | +0.78% |
-| 24 Dec 7:54 AM | INJ, ARB: several coins together, cause unknown | alarm | 8 min later | panic_h1 fired on CAP | -0.86% | -0.97% | -1.59% |
