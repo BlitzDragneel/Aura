@@ -4905,3 +4905,6 @@ Silver 42.77 | 1h trend up | vol quiet | typical day range 3.89% | big 4h move c
 Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 👀 Silver day: WATCH at 42.77. Big move likely, direction unknown. scout: 58% chance of a big move in 4 h (top of its range; direction unknown)
+
+## 2026-12-26 18:01:12 UTC
+👀 Bitcoin day: WATCH at 49,366.30. Big move likely, direction unknown. hourly volatility is unusually compressed (4th percentile): squeezes often end in a burst (untested here)

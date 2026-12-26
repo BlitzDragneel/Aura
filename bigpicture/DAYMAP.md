@@ -1,6 +1,6 @@
 # Day map
 
-Updated 2026-12-26 17:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-26 18:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
@@ -12,7 +12,7 @@ No session yet today.
 
 ## Bitcoin
 
-**Open 49,883** · now 49,380 (below by 503) · a normal day moves 2,379 high to low, today 1,526 so far
+**Open 49,883** · now 49,366 (below by 517) · a normal day moves 2,379 high to low, today 1,526 so far
 
 - **Day type:** RANGE / no trend yet (trend-day odds 11%, normal is 24%)
 - **Closes below the open:** 78% of similar days did
