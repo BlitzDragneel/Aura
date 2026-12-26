@@ -1,0 +1,226 @@
+{
+  "state": "pre-score class review; no final membership or returns",
+  "counts": {
+    "retain": 180,
+    "exclude": 199,
+    "pending": 4
+  },
+  "unclassified": 406,
+  "new_retains": {
+    "WIN": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "WINk gaming ecosystem token",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/360031456871",
+            "https://www.binance.com/en/blog/all/359983424108134400"
+          ]
+        }
+      ]
+    },
+    "RUNE": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Native THORChain network asset; BEP2 to native 1:1",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/ad8d5f890de44ccaaf5b9a67b9e6e71e",
+            "https://www.binance.com/en/academy/articles/what-is-thorchain-rune"
+          ]
+        }
+      ]
+    },
+    "RVN": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Ravencoin native coin, separate Bitcoin code fork",
+          "sources": [
+            "https://ravencoin.org/about/"
+          ]
+        }
+      ]
+    },
+    "DYDX": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "dYdX mainnet token; integration not an established spot halt",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/5e2f6ff0dc0548669e51abcef524f5ad"
+          ]
+        }
+      ]
+    },
+    "JASMY": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Data marketplace utility token",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/f86958f1977248a691d752da735be408"
+          ]
+        }
+      ]
+    },
+    "APE": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "ApeCoin governance token",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/089704e00ad1473dac72bf7bb9a5ce89"
+          ]
+        }
+      ]
+    },
+    "GMT": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "STEPN ecosystem token",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/36b195f2288e467c9902f2fcb0f38544"
+          ]
+        }
+      ]
+    },
+    "FTT": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "FTX exchange token distinct from FTX leveraged tokens and equity; later exchange failure does not erase earlier eligible periods",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/360038147271",
+            "https://www.binance.com/en/blog/all/414610870200725504"
+          ]
+        }
+      ]
+    },
+    "ROSE": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Native Oasis protocol token",
+          "sources": [
+            "https://docs.oasis.io/general/oasis-network/token-metrics-and-distribution/"
+          ]
+        }
+      ]
+    },
+    "CHR": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Chromia blockchain token, contract migration recorded separately",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/12d381bbf06942ec9b130cb484cfa064",
+            "https://www.binance.com/en/support/announcement/detail/5f429e75c2ce42f68a8ff0fbd132c721"
+          ]
+        }
+      ]
+    },
+    "ALICE": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Game utility/governance token",
+          "sources": [
+            "https://www.binance.com/en-TR/research/projects/my-neighbor-alice"
+          ]
+        }
+      ]
+    },
+    "SLP": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Axie game reward/breeding utility token",
+          "sources": [
+            "https://www.binance.com/en-IA/research/projects/small-love-potion",
+            "https://www.binance.com/en/support/announcement/detail/cee319a9edd14417b53ae387f187d676"
+          ]
+        }
+      ]
+    }
+  },
+  "lifecycle_notes": [
+    {
+      "symbol": "RUNEUSDT",
+      "note": "BEP2 withdrawals/deposits suspended June6 2022 04 UTC, 1:1 native swap; futures explicitly unaffected, spot cessation not in notice, do not infer halt",
+      "source": "https://www.binance.com/en/support/announcement/detail/ad8d5f890de44ccaaf5b9a67b9e6e71e"
+    },
+    {
+      "symbol": "OCEANUSDT/CHRUSDT",
+      "note": "Oct14 2020 07:22 contract swaps completed and deposits/withdrawals reopen; ratio/spot halt not established from completion notice. Do not infer halt or stitch different assets",
+      "source": "https://www.binance.com/en/support/announcement/detail/5f429e75c2ce42f68a8ff0fbd132c721"
+    },
+    {
+      "symbol": "AXSUSDT/SLPUSDT",
+      "note": "2021 contract swap completion documents conversion of old token units; exact ratio and spot pause not established in currently accessible notice. Ronin integration subsequently added while ERC20/BEP20 remain supported; no invented spot gap",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/cee319a9edd14417b53ae387f187d676",
+        "https://www.binance.com/en/support/announcement/detail/9f2e474636a348d19e28bbd4c32f8384"
+      ]
+    }
+  ],
+  "boundary_daily_counts": {
+    "RUNEUSDT": {
+      "month": "2022-06",
+      "daily_row_count": 30,
+      "positive_trade_days": 30,
+      "first_positive_date": "2022-06-01",
+      "last_positive_date": "2022-06-30",
+      "archive_sha256": "2257abeafeffe7bbee7c0612d45ee48ad741bd53832c54e723c2a061774f59d0"
+    },
+    "OCEANUSDT": {
+      "month": "2020-10",
+      "daily_row_count": 31,
+      "positive_trade_days": 31,
+      "first_positive_date": "2020-10-01",
+      "last_positive_date": "2020-10-31",
+      "archive_sha256": "5a6c3a363d0612bb9115358d5064d115e4942da2369503b5f269de4645e759cd"
+    },
+    "CHRUSDT": {
+      "month": "2020-10",
+      "daily_row_count": 31,
+      "positive_trade_days": 31,
+      "first_positive_date": "2020-10-01",
+      "last_positive_date": "2020-10-31",
+      "archive_sha256": "618c1f9998506168bf2492905d438ea24d48e3f60cc10a4147eb7584e9e0e588"
+    },
+    "ONEUSDT": {
+      "month": "2020-02",
+      "daily_row_count": 29,
+      "positive_trade_days": 29,
+      "first_positive_date": "2020-02-01",
+      "last_positive_date": "2020-02-29",
+      "archive_sha256": "dbced2c796695fd50369f508ca82727c7a0ff88622923c148cfe52983cac00d3"
+    },
+    "AXSUSDT": {
+      "month": "2021-05",
+      "daily_row_count": 31,
+      "positive_trade_days": 31,
+      "first_positive_date": "2021-05-01",
+      "last_positive_date": "2021-05-31",
+      "archive_sha256": "6f650db2bce11141792ab58bededcd8109ad599d55842b193e7d39520f010d89"
+    },
+    "SLPUSDT": {
+      "month": "2021-05",
+      "daily_row_count": 31,
+      "positive_trade_days": 31,
+      "first_positive_date": "2021-05-01",
+      "last_positive_date": "2021-05-31",
+      "archive_sha256": "db6003c0cc8f1dae5f424ff1da9b6d1e6d2323dc24f076afecbb1ae1fab01092"
+    },
+    "SHIBUSDT": {
+      "month": "2021-05",
+      "daily_row_count": 22,
+      "positive_trade_days": 22,
+      "first_positive_date": "2021-05-10",
+      "last_positive_date": "2021-05-31",
+      "archive_sha256": "ae018d64ecb6fd03013ae39e1acc910c87834ebf5115bb9d1368cc80386706d7"
+    }
+  }
+}
