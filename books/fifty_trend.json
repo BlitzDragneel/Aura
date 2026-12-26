@@ -2,11 +2,11 @@
  "rule": "fifty_trend",
  "title": "Trend riding, HIGH RISK pretend 50",
  "start": "2026-12-25T00:01:44.784714+00:00",
- "cash": 49.970315836249995,
+ "cash": 49.95872765223784,
  "peak": 50.39399500288304,
  "bottom": 49.83255574624482,
- "hour": "2026-12-25T23:00:00+00:00",
- "day": "2026-12-25",
+ "hour": "2026-12-26T00:00:00+00:00",
+ "day": "2026-12-26",
  "tried": 0,
  "late": 0,
  "absent": [],
@@ -19,11 +19,11 @@
    "day": "2026-12-25T00:00:00+00:00",
    "opened": "2026-12-25T00:01:44.784714+00:00",
    "entry": 463.32,
-   "mark": 467.59,
+   "mark": 467.44,
    "best": 475.74,
    "worst": 461.89,
    "usd": 12.5,
-   "funding": 0.003593750000000001,
+   "funding": 0.003750000000000001,
    "stop": null,
    "target": null,
    "due": null,
@@ -47,11 +47,11 @@
    "day": "2026-12-25T00:00:00+00:00",
    "opened": "2026-12-25T00:01:44.784714+00:00",
    "entry": 7.917,
-   "mark": 7.92,
+   "mark": 7.938,
    "best": 8.077,
    "worst": 7.781,
    "usd": 12.4972,
-   "funding": 0.003592944999999999,
+   "funding": 0.0037491599999999988,
    "stop": null,
    "target": null,
    "due": null,
@@ -66,22 +66,61 @@
     "holds": "it should get another day's range higher, to 8.328",
     "level": 8.327714285714286
    }
+  },
+  {
+   "id": "fifty_trend-XRP-202612260001-1",
+   "market": "XRP",
+   "side": "long",
+   "unit": 1,
+   "day": "2026-12-26T00:00:00+00:00",
+   "opened": "2026-12-26T00:01:45.572421+00:00",
+   "entry": 0.8179,
+   "mark": 0.8179,
+   "best": 0.8179,
+   "worst": 0.8179,
+   "usd": 12.5286,
+   "funding": 0.0,
+   "stop": null,
+   "target": null,
+   "due": null,
+   "plan": {
+    "written": "2026-12-26T00:01:45.572421+00:00",
+    "enters": "at the first price after the day closed at 8 PM, near 0.8185",
+    "why": "closed at 0.8185, above its 20-day high of 0.8148. A few coins make huge runs and this gets on early",
+    "out": "a day closes under its 10-day low, now 0.7331 (-10%)",
+    "gain": "no fixed price, it rides until then",
+    "risk": "12.53 dollars of coins, 25% of the 50.11 it has",
+    "record": "no finished trades yet",
+    "holds": "it should get another day's range higher, to 0.8560",
+    "level": 0.8560142857142857
+   }
   }
  ],
  "closed": [],
- "left_out": [],
+ "left_out": [
+  {
+   "day": "2026-12-26",
+   "market": "ETH",
+   "usd": 12.53,
+   "why": "under the exchange's smallest order"
+  }
+ ],
  "worth": [
   [
    "2026-12-25",
    49.98
+  ],
+  [
+   "2026-12-26",
+   50.1
   ]
  ],
- "asked": "2026-12-25",
+ "asked": "2026-12-26",
  "waiting": {
-  "day": "2026-12-25",
+  "day": "2026-12-26",
   "list": [
-   "OP closes a day above 0.06569 (now 0.06543, 0.4% away)",
-   "XRP closes a day above 0.8148 (now 0.8107, 0.5% away)"
+   "BCH closes a day above 188.63 (now 187.60, 0.5% away)",
+   "ETC closes a day above 5.026 (now 4.998, 0.6% away)"
   ],
   "more": 25,
   "none": "no coin is free to buy"
