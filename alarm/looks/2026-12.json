@@ -5570,5 +5570,59 @@
     }
    }
   }
+ },
+ {
+  "id": "20261226T2342Z-USDJPY",
+  "utc": "2026-12-26T23:42:00+00:00",
+  "market": "USDJPY",
+  "markets": [
+   "USDJPY"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 16.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-26T23:43:00.296272+00:00",
+   "minutes_after_alarm": 1.0,
+   "saw": {
+    "USDJPY": "no candles here for this market",
+    "BTC": {
+     "m5": -0.02,
+     "m15": 0.02,
+     "h1": 0.33,
+     "h4": -0.28,
+     "h24": -1.17,
+     "volume_times_usual": 0.3
+    },
+    "ETH": {
+     "m5": -0.05,
+     "m15": 0.08,
+     "h1": 0.37,
+     "h4": -0.1,
+     "h24": -0.65,
+     "volume_times_usual": 0.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "UNI": 0.127,
+     "XRP": 0.12,
+     "BTC": 0.113,
+     "TRX": 0.103,
+     "ETH": 0.102
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49287.7,
+    "ETH": 1577.16
+   },
+   "after": {}
+  }
  }
 ]
