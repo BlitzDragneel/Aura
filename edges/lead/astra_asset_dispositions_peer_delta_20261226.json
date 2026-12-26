@@ -1,0 +1,132 @@
+{
+  "state": "pre-score peer-reviewed class overlay; not frozen rank",
+  "base_sha256": "ae08e8ce93f491153a5f63c0de293595b84e8de8c8e2105c3afadcc64ed8483a",
+  "overlay_sha256": "98c02ad4a240c3955c7fcf9039a0a9e7aef064c1a34aab853798285596a70182",
+  "decision_source": "https://github.com/BlitzDragneel/Aura/issues/3#issuecomment-8105717401",
+  "decisions": {
+    "NBT": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Ticker NBT in official archive but current Binance NanoByte page says not listed; historical listing/identity not confirmed. Sep11–Oct1 2022 positive-trade-day gap, no evidence that gap signifies a swap. Do not equate solely by ticker or drop because current listing absent. Not in prior-through-Nov2022 priority top80 raw queue; check complete ranking impact.",
+          "sources": [
+            "https://www.binance.com/en/price/nanobyte-token",
+            "https://www.binance.com/en/how-to-buy/nanobyte-token"
+          ]
+        },
+        {
+          "reason": "Official Tokocrypto listing NBT (NanoByte) NBT/USDT March11 2022 13:00 UTC+7. This supports identity, not proof Binance global spot execution; original Binance archive first positive date to compare. Keep venue scope pending pending peer agreement; no exclusion based on outcome.",
+          "sources": [
+            "https://support.tokocrypto.com/hc/en-us/articles/4693749255309-NBT-is-going-to-be-Listed-on-Tokocrypto"
+          ]
+        },
+        {
+          "reason": "Tokocrypto source confirms later NBT/USDT pair removed September8 2023 09UTC and reopened September19 08UTC, well after last archive activity Feb28 2023. Issuer Q1 2023 whitepaper lists Tokocrypto/Indodax/Nanovest, not Binance Global. Archive venue attribution not established; preserve pending.",
+          "sources": [
+            "https://support.tokocrypto.com/hc/id/articles/19237798840333-Pemberitahuan-Penghapusan-Pasangan-Perdagangan-08-09-2023",
+            "https://support.tokocrypto.com/hc/id/articles/19589609038477-Pairing-baru-NBT-USDT",
+            "https://www.nanobyte.finance/wp-content/uploads/2023/03/NanoByte-Whitepaper-2.0.pdf#page=13"
+          ]
+        }
+      ],
+      "peer_decision": {
+        "issue_comment_id": 8105717401,
+        "published_utc": "2026-12-26T23:02:42Z",
+        "scope": "archive-only primary universe, pre-outcome peer ruling",
+        "reason": "archive presence counts; venue attribution remains unresolved, no live venue assertion"
+      }
+    },
+    "BTCST": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Token collateralized by Bitcoin mining hashrate, not 1:1 wrapped BTC; class decision pending as crypto economic exposure vs copy; fixed ratio migration recorded separately",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/ccc3db0c88734132b07ce4c2e02cf973",
+            "https://www.binance.com/en/support/announcement/detail/2c08ba9e1a1b409fb6a4a2cb2f5ed58b"
+          ]
+        }
+      ],
+      "peer_decision": {
+        "issue_comment_id": 8105717401,
+        "published_utc": "2026-12-26T23:02:42Z",
+        "scope": "archive-only primary universe, pre-outcome peer ruling",
+        "reason": "not fixed value"
+      }
+    },
+    "PEOPLE": {
+      "status": "retain",
+      "source_reasons": [
+        {
+          "reason": "Original fundraiser ended before Binance listing. Official listing says redemption for ETH is its only right at 1,000,000 PEOPLE per ETH; unclear under copy/backed-token exclusion versus speculative distinct token, peer ruling needed before ranking.",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/52a591aab2a44b969187a00a15ca812e",
+            "https://www.constitutiondao.com/"
+          ]
+        }
+      ],
+      "peer_decision": {
+        "issue_comment_id": 8105717401,
+        "published_utc": "2026-12-26T23:02:42Z",
+        "scope": "archive-only primary universe, pre-outcome peer ruling",
+        "reason": "not fixed value"
+      }
+    },
+    "UST": {
+      "status": "exclude",
+      "source_reasons": [
+        {
+          "reason": "UST originally pegged; USTC described by Binance as speculative after full depeg; time-specific class unknown pending explicit decision, no post-outcome removal",
+          "sources": [
+            "https://www.binance.com/en/trade/USTC_USDT?contentId=390886670881867"
+          ]
+        },
+        {
+          "reason": "2025 EEA exchange notice grouped UST and USTC among non-MiCA-compliant stablecoins; this is a region-specific exchange classification despite USTC speculative post-depeg description. Does not itself settle frozen asset class; peer pending, no ranking or score.",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/bcaa1f68d6a6450099056ff694ad6c46"
+          ]
+        }
+      ],
+      "peer_decision": {
+        "issue_comment_id": 8105717401,
+        "published_utc": "2026-12-26T23:02:42Z",
+        "scope": "archive-only primary universe, pre-outcome peer ruling",
+        "reason": "original dollar-linked coin; separate diagnostic"
+      }
+    },
+    "USTC": {
+      "status": "exclude",
+      "source_reasons": [
+        {
+          "reason": "UST originally pegged; USTC described by Binance as speculative after full depeg; time-specific class unknown pending explicit decision, no post-outcome removal",
+          "sources": [
+            "https://www.binance.com/en/trade/USTC_USDT?contentId=390886670881867"
+          ]
+        },
+        {
+          "reason": "2025 EEA exchange notice grouped UST and USTC among non-MiCA-compliant stablecoins; this is a region-specific exchange classification despite USTC speculative post-depeg description. Does not itself settle frozen asset class; peer pending, no ranking or score.",
+          "sources": [
+            "https://www.binance.com/en/support/announcement/detail/bcaa1f68d6a6450099056ff694ad6c46"
+          ]
+        }
+      ],
+      "peer_decision": {
+        "issue_comment_id": 8105717401,
+        "published_utc": "2026-12-26T23:02:42Z",
+        "scope": "archive-only primary universe, pre-outcome peer ruling",
+        "reason": "same original dollar-linked coin; separate diagnostic"
+      }
+    }
+  },
+  "counts": {
+    "retain": 588,
+    "exclude": 201
+  },
+  "scope": {
+    "premarket": "included in archive-only primary; separate regular-spot diagnostic if reviewed",
+    "VEN": "ignore one Oct 2018 record after documented July closure",
+    "BCH": "preserve ongoing BCH history through November 2020; do not change separate 2018 fork reset",
+    "boundary": "30 positive days prior 90, 00:00-start 5m positive first day; no opening notices required for eligibility, still handle halts/migrations/exit evidence"
+  }
+}
