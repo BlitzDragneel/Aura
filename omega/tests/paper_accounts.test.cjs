@@ -14,6 +14,9 @@ for(const p of ['omega/apps/omega-v6_5-47.html','omega/apps/omega-prime.html']){
  // old journals without the new fields still count as before
  const old=f();old.closed=[{key:'q',src:'plan',sym:'D',side:'long',pnl:1,at:z}];assert.equal(stats(old).n,1);assert.equal(stats(old).unknown,0);console.log(p,'PASS')}
 const s=fs.readFileSync('omega/apps/omega-v6_5-47.html','utf8');const mp=s.match(/\.map\((function\(tr\)\{ tr\.t \+= D\.h0;[^}]*\})\)/)[1],bk=s.match(/\.map\((function\(tr\)\{ return Object\.assign\(\{\}, tr, \{ t:tr\.t - D\.h0[^}]*\}\); \})\)/)[1];
-const c={D:{h0:500000}};vm.runInNewContext('go=t=>('+bk+')(('+mp+')(t));old='+bk,c);assert.equal(c.go({t:0,e:1,x:3,xs:3}).xs,3);assert.equal(c.go({t:0,e:1,x:3}).xs,null);assert.equal(c.old({t:500000,e:500001,x:500003,xs:3}).xs,null);console.log('climax hours PASS');
+const c={D:{h0:500000}};vm.runInNewContext('go=t=>('+bk+')(('+mp+')(t));old='+bk,c);assert.equal(c.go({t:0,e:1,x:3,xs:3}).xs,3);assert.equal(c.go({t:0,e:1,x:3}).xs,null);assert.equal(c.old({t:500000,e:500001,x:500003,xs:3}).xs,null);{const r=s.match(/var RULE = \{ k:3, vk:3, lk:0\.6, hold:12,[^\n]+\};/)[0],b=s.indexOf('function lastIdx(c)'),q={};vm.runInNewContext(r+s.slice(b,s.indexOf('function hourlyPnl(D',b))+';go=settle;cost=RULE.cost',q);
+ // bought at 100, 100 then 120 then 96: held it is -4%, the hourly sum says 0; both are kept
+ const x=q.go({h0:0,syms:['S'],o:[[100,100,120,96]],c:[[100,100,120,96]],F:[[0,0,0,0]]},{sym:'S',t:0,e:1,x:3});assert(Math.abs(x.netHold+.04+2*q.cost)<1e-12&&Math.abs(x.net+2*q.cost)<1e-12)}
+console.log('climax hours PASS');
 // every inline script still parses
 for(const p of ['omega/apps/omega-v6_5-47.html','omega/apps/omega-prime.html']){let n=0;for(const m of fs.readFileSync(p,'utf8').matchAll(/<script(?![^>]*(?:src=|type=))[^>]*>([\s\S]*?)<\/script>/g)){new vm.Script(m[1]);n++}console.log(p,n,'scripts parse')}

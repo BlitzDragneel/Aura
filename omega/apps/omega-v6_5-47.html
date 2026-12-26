@@ -28143,7 +28143,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     else if(tr.x >= c.length){ tr.status = 'open'; tr.entry = o[tr.e]; var cl = null; for(var q = Math.min(L, c.length - 1); q >= tr.e; q--) if(c[q] > 0){ cl = c[q]; break; } tr.now = cl; tr.markRet = cl ? cl/o[tr.e] - 1 : null; return tr; }
     var r = c[tr.e]/o[tr.e] - 1, fu = 0, prev = c[tr.e];
     for(var h = tr.e + 1; h <= x; h++){ if(c[h] > 0){ r += c[h]/prev - 1; prev = c[h]; } fu += F[h] || 0; }
-    tr.entry = o[tr.e]; tr.exit = prev; tr.fund = fu; tr.ret = r - fu; tr.net = tr.ret - 2*RULE.cost; tr.status = 'closed'; tr.xs = x; return tr; }
+    tr.entry = o[tr.e]; tr.exit = prev; tr.fund = fu; tr.ret = r - fu; tr.net = tr.ret - 2*RULE.cost; tr.netHold = prev/o[tr.e] - 1 - fu - 2*RULE.cost; tr.status = 'closed'; tr.xs = x; return tr; }
   function hourlyPnl(D, trades, from, to){ var out = {}; trades.forEach(function(tr){ if(tr.status !== 'closed' && tr.status !== 'open') return; var j = D.syms.indexOf(tr.sym); if(j < 0) return; var c = D.c[j], o = D.o[j], F = D.F[j] || [], w = RULE.w;
       if(!(o[tr.e] > 0 && c[tr.e] > 0)) return; var add = function(h, v){ if(h < from || h >= to) return; out[h] = (out[h] || 0) + v; };
       add(tr.e, w*(c[tr.e]/o[tr.e] - 1) - w*RULE.cost); var prev = c[tr.e], end = Math.min(tr.xs != null ? tr.xs : tr.x, c.length - 1);
@@ -28212,7 +28212,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       var all = prevT.concat(newT);
       for(var q=0; q<all.length; q++){ var tr = all[q]; if(tr.status === 'closed') continue; var jj = D.syms.indexOf(tr.sym); if(jj < 0) continue;
         if(tr.x - D.h0 < D.c[jj].length && D.c[jj][tr.x - D.h0] != null && !tr.fundDone){ var fr = await fundingBetween(tr.sym, tr.e + 1, tr.x); var rr2 = byS[tr.sym]; rr2.fund = Object.assign(rr2.fund || {}, fr); await putCoin(rr2); Object.keys(fr).forEach(function(k){ var ii = +k - D.h0; if(ii >= 0 && ii < D.F[jj].length) D.F[jj][ii] = fr[k]; }); tr.fundDone = true; }
-        var loc = { sym:tr.sym, t:tr.t - D.h0, e:tr.e - D.h0, x:tr.x - D.h0 }; settle(D, loc); ['status', 'entry', 'exit', 'fund', 'ret', 'net', 'now', 'markRet'].forEach(function(k){ if(loc[k] !== undefined) tr[k] = loc[k]; }); if(loc.xs != null) tr.xs = loc.xs + D.h0; }
+        var loc = { sym:tr.sym, t:tr.t - D.h0, e:tr.e - D.h0, x:tr.x - D.h0 }; settle(D, loc); ['status', 'entry', 'exit', 'fund', 'ret', 'net', 'netHold', 'now', 'markRet'].forEach(function(k){ if(loc[k] !== undefined) tr[k] = loc[k]; }); if(loc.xs != null) tr.xs = loc.xs + D.h0; }
       var newFired = []; Object.keys(fired).forEach(function(k){ fired[k].forEach(function(f){ newFired.push({ sym:f.sym, t:+k + D.h0, z:f.z, vr:f.vr, loc:f.loc, taken:newT.some(function(tr){ return tr.sym === f.sym && tr.t === +k + D.h0; }) }); }); });
       meta.trades = all.slice(-2000); meta.fired = (meta.fired || []).concat(newFired).slice(-500); meta.lastH = lastClosed + D.h0; meta.at = Date.now(); await putMeta('book', meta);
       newT.filter(function(tr){ return tr.t >= nowH - 2; }).forEach(function(tr){ notify('OMEGA climax reversal: ' + tr.sym, 'Fell ' + (-tr.z).toFixed(1) + ' standard deviations on ' + tr.vr.toFixed(1) + '× volume and closed near the top of the hour. Paper rule: buy at the next open, 5% of the account, close at ' + new Date((tr.x + 1)*H).toISOString().slice(11, 16) + ' UTC.'); });
