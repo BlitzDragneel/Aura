@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 26 Dec 5:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 26 Dec 5:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 50 alarms, 10 with a rule firing, 21 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 51 alarms, 10 with a rule firing, 21 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 26 Dec 5:33 PM | ADA: one market, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
 | 26 Dec 12:14 PM | HBAR: one market, cause unknown | alarm | 2 min later | looked, no rule fired | -0.41% | +0.11% |  |
 | 26 Dec 9:27 AM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.04% | BTC +0.06% |  |
 | 26 Dec 9:16 AM | HBAR: one market, cause unknown | alarm | 1 min later | panic5m_watch fired on DOT | +0.30% | -0.49% |  |
@@ -19,7 +20,7 @@ Last 30 days: 50 alarms, 10 with a rule firing, 21 early paper trades, average -
 | 25 Dec 10:56 PM | ETH, XRP: several coins together, cause unknown | alarm | 6 min later | panic_h1 fired on UP | -0.57% | -0.81% |  |
 | 25 Dec 6:49 PM | USDJPY: one market, cause unknown | alarm | 13 min later | looked, no rule fired | BTC -0.06% | BTC -0.82% |  |
 | 25 Dec 6:06 PM | BTC, ETH, SOL, XRP and 10 more: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | -0.19% | -0.34% |  |
-| 25 Dec 5:17 PM | GBPUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired | BTC +0.19% | BTC +0.57% |  |
+| 25 Dec 5:17 PM | GBPUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired | BTC +0.19% | BTC +0.57% | BTC -1.03% |
 | 25 Dec 4:07 PM | OIL: one market, cause unknown | alarm | 9 min later | looked, no rule fired | BTC +0.21% | BTC +0.75% | BTC +0.06% |
 | 25 Dec 10:47 AM | GBPUSD: one market, cause unknown | alarm | 15 min later | looked, no rule fired | BTC -0.03% | BTC +0.02% | BTC -0.30% |
 | 25 Dec 10:40 AM | AAVE: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.77% | -0.25% | -0.91% |
@@ -47,4 +48,3 @@ Last 30 days: 50 alarms, 10 with a rule firing, 21 early paper trades, average -
 | 24 Dec 11:21 AM | SUI, BTC, ETH, DOGE and 5 more: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | -0.12% | -3.43% | -1.55% |
 | 24 Dec 11:20 AM | ETH, BTC, DOGE, LINK and 5 more: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired | -0.98% | -3.53% | -1.59% |
 | 24 Dec 11:18 AM | GBPUSD: a slow big move | strong | 0 min later | looked, no rule fired | BTC -0.30% | BTC -2.96% | BTC -1.38% |
-| 24 Dec 11:15 AM | DOT, ADA, WIF: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | -0.38% | -4.02% | -2.29% |

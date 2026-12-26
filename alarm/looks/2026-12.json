@@ -4137,9 +4137,14 @@
     "4h": {
      "BTC": 0.57,
      "ETH": 0.39
+    },
+    "24h": {
+     "BTC": -1.03,
+     "ETH": -0.93
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261225T2206Z-BTC",
@@ -5412,6 +5417,68 @@
      "ETH": 0.14
     }
    }
+  }
+ },
+ {
+  "id": "20261226T2133Z-ADA",
+  "utc": "2026-12-26T21:33:00+00:00",
+  "market": "ADA",
+  "markets": [
+   "ADA"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-26T21:46:34.447165+00:00",
+   "minutes_after_alarm": 13.6,
+   "saw": {
+    "ADA": {
+     "m5": -0.08,
+     "m15": 0.24,
+     "h1": -0.78,
+     "h4": -0.32,
+     "h24": -2.69,
+     "volume_times_usual": 2.7
+    },
+    "BTC": {
+     "m5": 0.0,
+     "m15": -0.07,
+     "h1": -0.53,
+     "h4": -0.43,
+     "h24": -1.22,
+     "volume_times_usual": 0.9
+    },
+    "ETH": {
+     "m5": 0.03,
+     "m15": 0.1,
+     "h1": -0.55,
+     "h4": -0.42,
+     "h24": -1.03,
+     "volume_times_usual": 0.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.102,
+     "XRP": 0.098,
+     "UNI": 0.093,
+     "AAVE": 0.088,
+     "BTC": 0.087
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ADA": 0.1265,
+    "BTC": 49167.6,
+    "ETH": 1571.12
+   },
+   "after": {}
   }
  }
 ]
