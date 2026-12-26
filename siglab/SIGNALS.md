@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-26 13:01 UTC
+Updated 2026-12-26 13:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Updated 2026-12-26 13:01 UTC
 | AVAXUSD S1 | 41 | 0.045 | 0.32 | 0.659 | PROMISING |
 | AVAXUSD S2 | 41 | 0.079 | 0.63 | 0.732 | PROMISING |
 | AVAXUSD S3 | 41 | 0.062 | 0.48 | 0.707 | PROMISING |
-| AVAXUSD S4 | 40 | 0.068 | 0.54 | 0.7 | PROMISING |
+| AVAXUSD S4 | 41 | 0.068 | 0.55 | 0.707 | PROMISING |
 | AVAXUSD S5 | 26 | -0.206 | -1.44 | 0.615 | PAPER |
 | AVAXUSD S6 | 30 | -0.067 | -0.4 | 0.6 | PAPER |
 | AVAXUSD S7 | 20 | -0.053 | -0.28 | 0.65 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-26 13:01 UTC
 ## Latest signals
 
 - 26 Dec 11:15 ADAUSD sell S1 @ 0.1272 SL 0.128514 → open
-- 26 Dec 11:00 AVAXUSD sell S4 @ 5.733 SL 5.7813 → open
+- 26 Dec 11:00 AVAXUSD sell S4 @ 5.733 SL 5.7813 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 313 closed, avg -0.02R, 64% won.
 - 26 Dec 10:00 SUIUSD buy S4 @ 0.5755 SL 0.570279 → closed SL -1.07R. Stopped out after 42 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 254 closed, avg -0.12R, 64% won.
 - 26 Dec 08:45 LINKUSD buy S4 @ 7.804 SL 7.7441 → closed SL -1.08R. Stopped out after 77 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 253 closed, avg -0.12R, 64% won.
 - 26 Dec 06:30 LTCUSD sell S4 @ 41.68 SL 42.023 → closed SL -1.07R. Stopped out after 259 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 312 closed, avg -0.02R, 65% won.
