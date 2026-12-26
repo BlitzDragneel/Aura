@@ -1,0 +1,2860 @@
+{
+  "state": "event-level historical activity audit, not membership or executable fills; only existing 62 identity records, not claim all corporate actions covered",
+  "identity_notes_sha256": "a4496c1f921035ee03682f9bb93ff0d4f358b5273f664e9b09e70704bf4a251e",
+  "event_count": 62,
+  "events_with_boundary_checks": 62,
+  "events_with_all_expected_checks_verified": 62,
+  "events": [
+    {
+      "identity_row": 0,
+      "symbols": [
+        "VENUSDT",
+        "VETUSDT"
+      ],
+      "event": "VeChain mainnet swap, ticker and unit change; VEN pairs delisted; VET trading opens 2018-07-25T04:00:00Z",
+      "sources": [
+        "https://www.binance.com/en-NG/support/announcement/detail/360007439672",
+        "https://www.binance.com/en-IN/support/announcement/detail/360008162992"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "VENUSDT",
+          "kind": "cease",
+          "notice_utc": "2018-07-23T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "389b654675eb4880ec8fd893f2877c979ca93a19575c0d9c15b17d7b28f5cad2"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2018-07-23T00:00:00+00:00",
+          "last_positive": "2018-07-23T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "VETUSDT",
+          "kind": "resume",
+          "notice_utc": "2018-07-25T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "8ee119a51dccd5ca6f9295d8531b427a72466cb09bb3a273255c5c2613b62e92"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2018-07-25T04:00:00+00:00",
+          "last_positive": "2018-07-25T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [
+        "source_archive_timing_discrepancy"
+      ],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 1,
+      "symbols": [
+        "BCCUSDT",
+        "BCHABCUSDT",
+        "BCHSVUSDT"
+      ],
+      "event": "Bitcoin Cash hard fork, old BCC trading halted 2018-11-15T16:40:00Z; both successor markets opened 2018-11-16T08:00:00Z, old pairs delisted",
+      "sources": [
+        "https://www.binance.com/ar/support/announcement/detail/360019790191",
+        "https://www.binance.com/en/support/announcement/detail/360019875411"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "BCCUSDT",
+          "kind": "cease",
+          "notice_utc": "2018-11-15T16:40:00Z",
+          "state": "verified",
+          "checksums": [
+            "8fe903d2a0b39d93240e1f2eed6cff96101729ac88eaa0476cc0a75d037d5f0d"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2018-11-15T00:00:00+00:00",
+          "last_positive": "2018-11-15T16:35:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "BCHABCUSDT",
+          "kind": "resume",
+          "notice_utc": "2018-11-16T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "df040d491722ca2b85733ca55fc4e7e95d4998e5d1d771f9cf0057c1a90f3dec"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2018-11-16T08:00:00+00:00",
+          "last_positive": "2018-11-16T23:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "BCHSVUSDT",
+          "kind": "resume",
+          "notice_utc": "2018-11-16T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "acb898d97d5f57f8c5cdb876bfc4379ef40ff38143263bcf1f2b3cb20293e3f2"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2018-11-16T08:00:00+00:00",
+          "last_positive": "2018-11-16T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [
+        "fork_reset_and_old_hold_exit_policy_not_a_fill"
+      ],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 2,
+      "symbols": [
+        "BCHABCUSDT",
+        "BCHUSDT"
+      ],
+      "event": "Ticker-only update 1:1, old trading suspended 2019-11-28T02:00:00Z, BCH/USDT opened 2019-11-28T10:00:00Z",
+      "sources": [
+        "https://www.binance.com/en-IN/support/announcement/detail/360037219511"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "BCHABCUSDT",
+          "kind": "cease",
+          "notice_utc": "2019-11-28T02:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "f18751eb7436b1be30a435df362302236eb9fd15a2737b2f7c3b6a4d61011b95"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2019-11-28T00:00:00+00:00",
+          "last_positive": "2019-11-28T01:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "BCHUSDT",
+          "kind": "resume",
+          "notice_utc": "2019-11-28T10:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "1605419e6d4c36e992c0c6b1336fda3cd6fb20852664fb54d7852171bd041264"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2019-11-28T10:00:00+00:00",
+          "last_positive": "2019-11-28T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 3,
+      "symbols": [
+        "ERDUSDT",
+        "EGLDUSDT"
+      ],
+      "event": "Mainnet swap announced 2020-08-28 08:46; ERD trading halted Aug31 03:00 UTC; EGLD debut Sep3 03:00 UTC; ratio 1000:1",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/aa864b2d4db24379b606249d0cba87fb"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "ERDUSDT",
+          "kind": "cease",
+          "notice_utc": "2020-08-31T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "6bf376eded9dc6d8639a522f2022ee9e7bc293a61e514193e65e82d9ef6b7a3f"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2020-08-31T00:00:00+00:00",
+          "last_positive": "2020-08-31T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "EGLDUSDT",
+          "kind": "resume",
+          "notice_utc": "2020-09-03T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "4eead5906a3905f240613b7648aa29b5c76a34d3806145063f926cec40b8cc0d"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2020-09-03T03:00:00+00:00",
+          "last_positive": "2020-09-03T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 4,
+      "symbols": [
+        "STORMUSDT",
+        "STMXUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/360043990532"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "STORMUSDT",
+          "kind": "cease",
+          "notice_utc": "2020-06-08T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "4058064b91d9b4a2a20b011e60cb03a24846d5ba01d7ae2ffd711d58185c6e18"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2020-06-08T00:00:00+00:00",
+          "last_positive": "2020-06-08T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "STMXUSDT",
+          "kind": "resume",
+          "notice_utc": "2020-06-11T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "128ffa7af8f8e85510a8517cf74cfc6e96a076890ba03073d667551b0213a70b"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2020-06-11T03:00:00+00:00",
+          "last_positive": "2020-06-11T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 5,
+      "symbols": [
+        "LENDUSDT",
+        "AAVEUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/17595222999545348c8acdd5dc41c00a"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "LENDUSDT",
+          "kind": "cease",
+          "notice_utc": "2020-10-12T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "573e4e7f11d61b78194026d892ddb03b69d97a746a7c6d52c6766b50fda1ee0c"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2020-10-12T00:00:00+00:00",
+          "last_positive": "2020-10-12T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "AAVEUSDT",
+          "kind": "resume",
+          "notice_utc": "2020-10-15T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "e10344664c9833913e03f0f97d432a31521ebeaf233a94a27dfa7e2c6f623d62"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2020-10-15T03:00:00+00:00",
+          "last_positive": "2020-10-15T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 6,
+      "symbols": [
+        "NPXSUSDT",
+        "PUNDIXUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/8bdcb060635b491d912247fb00603d4d"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "NPXSUSDT",
+          "kind": "cease",
+          "notice_utc": "2021-04-05T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "87d909f345f6bfaeca75470f310bda7d39d3244b841c117b658e977d762d11b5"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2021-04-05T00:00:00+00:00",
+          "last_positive": "2021-04-05T04:20:00+00:00",
+          "contradicting_bars": 5
+        },
+        {
+          "symbol": "PUNDIXUSDT",
+          "kind": "resume",
+          "notice_utc": "2021-04-09T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "c0492a0ca64815d987ff4d01624162a9b37dc22dc64b8c24fcd4641322d5374b"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2021-04-09T04:00:00+00:00",
+          "last_positive": "2021-04-09T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [
+        "source_archive_timing_discrepancy",
+        "contradicting_positive_bar"
+      ],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 7,
+      "symbols": [
+        "SUNUSDT",
+        "SUNUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f923f2e4056843a9a9b87beb2aaa2f31"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "SUNUSDT",
+          "kind": "cease",
+          "notice_utc": "2021-06-14T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "704bcf8fe0a9180b1246bfcb3c240fa35ab28f1829d10cdb882c81fdcac486b5"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2021-06-14T00:00:00+00:00",
+          "last_positive": "2021-06-14T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "SUNUSDT",
+          "kind": "resume",
+          "notice_utc": "2021-06-18T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "e5774ae114a763cfcb0a1a3dcddff5d56e624b81d1cbbb6ea767051b6929962f"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2021-06-18T04:00:00+00:00",
+          "last_positive": "2021-06-18T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 8,
+      "symbols": [
+        "BTTUSDT",
+        "BTTCUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/2722e6da4f5141dd9b2fb07b5b1f3f75"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "BTTUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-01-17T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "c976e8703bccdfcdffaedd0593fcd10a31ee5f028ae85be83c5f20219ae5eb2e"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2022-01-17T00:00:00+00:00",
+          "last_positive": "2022-01-17T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "BTTCUSDT",
+          "kind": "resume",
+          "notice_utc": "2022-01-25T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "f1de6e0286c4b13a56ed6827d2ae2f42e3992ad81b24ee51fa2f2ad1e5f34da1"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2022-01-25T04:00:00+00:00",
+          "last_positive": "2022-01-25T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 9,
+      "symbols": [
+        "LUNAUSDT",
+        "LUNCUSDT",
+        "USTUSDT",
+        "USTCUSDT"
+      ],
+      "event": "Terra Classic old LUNA renamed LUNC; UST renamed USTC; new independent Terra 2.0 LUNA first trades 2022-05-31T06:00:00Z; exchange explicitly says new LUNA kline chart includes old LUNA history due reused symbol",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/c52fa3c686be4b2b9d5df50de15847ec",
+        "https://www.binance.com/en-BH/support/announcement/detail/d044a6742e484b77a170111460b0eed3"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "LUNAUSDT",
+          "kind": "resume",
+          "notice_utc": "2022-05-31T06:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "68805f72d9f391800e9506712888f8eaeee3d1fad6a395a18b2760712c117258"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2022-05-31T06:00:00+00:00",
+          "last_positive": "2022-05-31T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [
+        "old_luna_and_lunc_separate_exact_boundary_in_identity_note; UST/USTC_class_pending"
+      ],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 10,
+      "symbols": [
+        "NUUSDT",
+        "KEEPUSDT",
+        "TUSDT"
+      ],
+      "event": "two predecessors merge into T; 1 NU becomes 3.26 T and 1 KEEP becomes 4.78 T; old halt 2022-02-16T04:00:00Z; new open 2022-02-25T04:00:00Z",
+      "sources": [
+        "https://www.binance.com/en-PH/support/announcement/detail/96698a6a80f64cb1ae27f813032bfaa9"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "NUUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-02-16T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "7a1c5bbd07c28a3284ad16356bae1f5bd79f91563929d535a2e4cdfe7cb2ecc0"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2022-02-16T00:00:00+00:00",
+          "last_positive": "2022-02-16T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "KEEPUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-02-16T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "5068ca3c63609c66d8333d550086afadc4b4073eb03d37e60718a345196e4cea"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2022-02-16T00:00:00+00:00",
+          "last_positive": "2022-02-16T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "TUSDT",
+          "kind": "resume",
+          "notice_utc": "2022-02-25T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "acf153256a8c144f19fa5e16ff961ca8a8b8c2e674d0c9fae365146da516e806"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2022-02-25T04:00:00+00:00",
+          "last_positive": "2022-02-25T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 11,
+      "symbols": [
+        "NANOUSDT",
+        "XNOUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/3dc8f6de281f4781a246a1658a21cb80"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "NANOUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-01-24T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "bf12cab9ed0e7728517051b2f7c130467af9b9972441d9643957ae5b3fecfd10"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2022-01-24T00:00:00+00:00",
+          "last_positive": "2022-01-24T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "XNOUSDT",
+          "kind": "resume",
+          "notice_utc": "2022-01-28T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "d3c400971069cb556aae40727542bba5c87c4be3d3eb7b9a8dd94a03a067dde9"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2022-01-28T08:00:00+00:00",
+          "last_positive": "2022-01-28T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [
+        "source_archive_timing_discrepancy"
+      ],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 12,
+      "symbols": [
+        "GXSUSDT",
+        "REIUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/bdfb52830f2f4bfcba496f3f92876b5c"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "GXSUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-04-25T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "4a421af307e8a1b397c3ef414b8ce437ba4188764a7ae3da0fbaa180edd49f3d"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2022-04-25T00:00:00+00:00",
+          "last_positive": "2022-04-25T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "REIUSDT",
+          "kind": "resume",
+          "notice_utc": "2022-05-04T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "b0b5f3deaeaf0a08455028663317b8a8194c02a5a3e1d57270760c475b930463"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2022-05-04T04:00:00+00:00",
+          "last_positive": "2022-05-04T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 13,
+      "symbols": [
+        "POLYUSDT",
+        "POLYXUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/25556b2e078740f1b1e7357a7aa6a94d"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "POLYUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-10-10T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "8ec0d3f2ff8abe522155370202d4cc8ff369c805d4e59cb0b30300c03336f9c8"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2022-10-10T00:00:00+00:00",
+          "last_positive": "2022-10-10T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "POLYXUSDT",
+          "kind": "resume",
+          "notice_utc": "2022-10-17T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "fd325937e182f3331781ba04c5085c9255fed43f577d094b537a38ef9f0a51bc"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2022-10-17T08:00:00+00:00",
+          "last_positive": "2022-10-17T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 14,
+      "symbols": [
+        "TOMOUSDT",
+        "VICUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/034eee2293964e26b915b1ec5c42972a"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "TOMOUSDT",
+          "kind": "cease",
+          "notice_utc": "2023-11-20T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "fa734d2df0f4286d5ba7cd015977327d8bbb58b9963a2ddb595fc6da5d28b670"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2023-11-20T00:00:00+00:00",
+          "last_positive": "2023-11-20T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "VICUSDT",
+          "kind": "resume",
+          "notice_utc": "2023-11-24T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "de3ff05c8f22cd108931028f40b3cd8ff285068dcbf57593a8bea63f5a8e4f63"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2023-11-24T08:00:00+00:00",
+          "last_positive": "2023-11-24T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 15,
+      "symbols": [
+        "RNDRUSDT",
+        "RENDERUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/d1f2ae8d99b24439a7a900caa9bb6b3b"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "RNDRUSDT",
+          "kind": "cease",
+          "notice_utc": "2024-07-22T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "e2da006ea431071e7eb1796dddaa72da8646f57ba1ecf75e0127c6e769491587"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2024-07-22T00:00:00+00:00",
+          "last_positive": "2024-07-22T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "RENDERUSDT",
+          "kind": "resume",
+          "notice_utc": "2024-07-26T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "17b2f083da2d6cc8c0022bb3816a25639edcb8c7b609500212fb527003b1aab8"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2024-07-26T08:00:00+00:00",
+          "last_positive": "2024-07-26T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 16,
+      "symbols": [
+        "MATICUSDT",
+        "POLUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/6a6de383727f4659a3050f7982e1620f"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "MATICUSDT",
+          "kind": "cease",
+          "notice_utc": "2024-09-10T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "13b02154d78c22ac04fa17584c5a5027ce7cbb2478f25a3e6c701d7babe8b044"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2024-09-10T00:00:00+00:00",
+          "last_positive": "2024-09-10T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "POLUSDT",
+          "kind": "resume",
+          "notice_utc": "2024-09-13T10:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "5178812c68304e658753a3393a51abd35b938e884fca3a5dc715a85695fee0db"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2024-09-13T10:00:00+00:00",
+          "last_positive": "2024-09-13T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 17,
+      "symbols": [
+        "BZRXUSDT",
+        "OOKIUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/dff27dc6bcbb432c902bcbea5e24ddfa"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "BZRXUSDT",
+          "kind": "cease",
+          "notice_utc": "2021-12-20T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "a6d1bcacb00313c9bfcbd178ec1b7de7a0a2cc2cd7bcee2c76b31f74aa61b230"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2021-12-20T00:00:00+00:00",
+          "last_positive": "2021-12-20T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "OOKIUSDT",
+          "kind": "resume",
+          "notice_utc": "2021-12-24T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "77c4c5c55fcb012aa9f48a4667af03ad4d879024df6c050fdfd7c5e40399e8c8"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part1.json"
+          ],
+          "first_positive": "2021-12-24T04:00:00+00:00",
+          "last_positive": "2021-12-24T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 18,
+      "symbols": [
+        "OCEANUSDT",
+        "AGIXUSDT",
+        "FETUSDT"
+      ],
+      "event": "absorption into already-traded FET; OCEAN/AGIX halted 2024-07-01T03:00:00Z; ratios OCEAN 1:0.433226 FET and AGIX 1:0.433350 FET; FET market continued",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/e485541c370240adba3929fded74f269"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "OCEANUSDT",
+          "kind": "cease",
+          "notice_utc": "2024-07-01T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "bce42e5900ac64e256ef80ec4b24cdb4888cd43a319b1b9446bccf7f1dbd3603"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2024-07-01T00:00:00+00:00",
+          "last_positive": "2024-07-01T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "AGIXUSDT",
+          "kind": "cease",
+          "notice_utc": "2024-07-01T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "134165549e001aac79f07f7feed2cbed086185b6fe90abd819f8d2b71d54b7fd"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2024-07-01T00:00:00+00:00",
+          "last_positive": "2024-07-01T02:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [
+        "successor_continues_own_history_credit_time_not_proved"
+      ],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 19,
+      "symbols": [
+        "MCOUSDT",
+        "CROUSDT"
+      ],
+      "event": "MCO/USDT trading ceased 2020-10-23T12:00:00Z; Binance said project did not allow direct MCO\u2192CRO swap on exchange",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/1841b3af92f34349a918f80cb8fcc9de",
+        "https://www.binance.com/en/support/announcement/detail/d037df42aac64b388750c006aeedb8be"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "MCOUSDT",
+          "kind": "cease",
+          "notice_utc": "2020-10-23T12:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "00dc371d787e489f5e752719e5f80ada16e956990b08dacafdfcf9e53f587f32"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2020-10-23T00:00:00+00:00",
+          "last_positive": "2020-10-23T11:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 20,
+      "symbols": [
+        "GALUSDT",
+        "GUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en-AU/support/announcement/detail/27449abd481b473493b9c058350b4e2e"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "GALUSDT",
+          "kind": "cease",
+          "notice_utc": "2024-07-15T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "24edb6f0824f9fa3a1ae330966c949004ddf3457b4c2b0306a34fe35983728f8"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2024-07-15T00:00:00+00:00",
+          "last_positive": "2024-07-15T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "GUSDT",
+          "kind": "resume",
+          "notice_utc": "2024-07-19T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "c67a899c5d6d73acd4b06bdd812ca36a51e7e19cd658b274b945dc4c19b80f0a"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2024-07-19T08:00:00+00:00",
+          "last_positive": "2024-07-19T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 21,
+      "symbols": [
+        "FTMUSDT",
+        "SUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/aec6fcbc84b749eeab6690e6bcac2f3d"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "FTMUSDT",
+          "kind": "cease",
+          "notice_utc": "2025-01-13T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "bdc2dcf10f4e5c03afe9dac80224a56b3772e95b6fcb1ad5546e2210b34b19fb"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2025-01-13T00:00:00+00:00",
+          "last_positive": "2025-01-13T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "SUSDT",
+          "kind": "resume",
+          "notice_utc": "2025-01-16T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "14b3883a24ae6dcee781f6e847d62e1af5a3ee75473f6153ddf48b9b6e512c93"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2025-01-16T08:00:00+00:00",
+          "last_positive": "2025-01-16T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 22,
+      "symbols": [
+        "EOSUSDT",
+        "AUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/1e89a9ca957c4b0ca7502e60b993e201"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "EOSUSDT",
+          "kind": "cease",
+          "notice_utc": "2025-05-26T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "f262e9ceb7f4449d774465c305218e199e1444acb2d990ec329e166d1702ecb6"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2025-05-26T00:00:00+00:00",
+          "last_positive": "2025-05-26T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "AUSDT",
+          "kind": "resume",
+          "notice_utc": "2025-05-28T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "8c5155325c8c623e3685b3507804bbc113d9fc5e9f783386db6e59943e787480"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2025-05-28T08:00:00+00:00",
+          "last_positive": "2025-05-28T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 23,
+      "symbols": [
+        "MKRUSDT",
+        "SKYUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en-GB/support/announcement/binance-will-support-the-maker-mkr-token-swap-redenomination-and-rebranding-to-sky-sky-bf29506a33a94c17a5d5a01e74e646d2"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "MKRUSDT",
+          "kind": "cease",
+          "notice_utc": "2025-09-15T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "b77b8b10d1ed46281d5e362fd75f9ac866cc4227629d40efab0f834c3a63eabb"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2025-09-15T00:00:00+00:00",
+          "last_positive": "2025-09-15T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "SKYUSDT",
+          "kind": "resume",
+          "notice_utc": "2025-09-17T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "e0ce72563debdee18c347a9b29e710915c9f6de923064c16833a1eef90f54856"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2025-09-17T08:00:00+00:00",
+          "last_positive": "2025-09-17T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 24,
+      "symbols": [
+        "FXSUSDT",
+        "FRAXUSDT"
+      ],
+      "event": "documented fixed-unit migration; same economic coin",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a17352ba70414c96882cd881591dd36d"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "FXSUSDT",
+          "kind": "cease",
+          "notice_utc": "2026-01-13T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "de13269452a80589feb0dc2ac77a0608754fb1f6a48f1686ad2c387c883003d4"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2026-01-13T00:00:00+00:00",
+          "last_positive": "2026-01-13T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "FRAXUSDT",
+          "kind": "resume",
+          "notice_utc": "2026-01-15T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "0e433ce851bfdc663fa993ab72d41697e66d68109462e6e4aa18f816c2c81bb1"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2026-01-15T08:00:00+00:00",
+          "last_positive": "2026-01-15T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 25,
+      "symbols": [
+        "STRATUSDT",
+        "STRAXUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/1937b7781c5043efa66c07141be3bdc2"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "STRATUSDT",
+          "kind": "cease",
+          "notice_utc": "2020-11-12T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "f9924389cba86974b9bcb20b2eb3c798456cd2d0d9f6c97fcfb6c495b51d3ce9"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2020-11-12T00:00:00+00:00",
+          "last_positive": "2020-11-12T07:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "STRAXUSDT",
+          "kind": "resume",
+          "notice_utc": "2020-11-18T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "4c33d0c43e5762771e08f2240193ea6363b7a08f9ce5bd3dadcb248106bc4428"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2020-11-18T03:00:00+00:00",
+          "last_positive": "2020-11-18T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 26,
+      "symbols": [
+        "XZCUSDT",
+        "FIROUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/4a06d6ab6abb4f08b12bb93d6fec30ec"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "XZCUSDT",
+          "kind": "cease",
+          "notice_utc": "2021-01-25T02:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "21935725008c87d3df3d8a925fc3d66920495b8882963cdd1a9ec95e1589f69e"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2021-01-25T00:00:00+00:00",
+          "last_positive": "2021-01-25T01:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "FIROUSDT",
+          "kind": "resume",
+          "notice_utc": "2021-01-29T02:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "9db0e04847301562a1549ce7aa69d6cca0e07921f9d87a5163341ecb234e98bf"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2021-01-29T02:00:00+00:00",
+          "last_positive": "2021-01-29T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 27,
+      "symbols": [
+        "DREPUSDT",
+        "DREPUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/a2c87d5944cd4856af5aabd2cb8f68b4"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "DREPUSDT",
+          "kind": "cease",
+          "notice_utc": "2021-03-29T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "5a5148c83f220757c22693d4eb25872f41652845f085c3f63c8f2d704ae94630"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2021-03-29T00:00:00+00:00",
+          "last_positive": "2021-03-29T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "DREPUSDT",
+          "kind": "resume",
+          "notice_utc": "2021-04-02T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "f76a4164385ecd71ce3f16bcb26eff43a10e4115bf670c5195cc835cfdff8863"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2021-04-02T04:00:00+00:00",
+          "last_positive": "2021-04-02T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 28,
+      "symbols": [
+        "EPSUSDT",
+        "EPXUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/cf9526489aa041508f4cd57612f34119"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "EPSUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-05-09T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "faec36e4036ef4b6cae9e9c66e8f82b165a266393248a2d99931daa87e554093"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2022-05-09T00:00:00+00:00",
+          "last_positive": "2022-05-09T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "EPXUSDT",
+          "kind": "resume",
+          "notice_utc": "2022-05-23T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "323a965331716c81fcf3a2a6a77495a67868df6c9e0c38b59c9d359ddeed710a"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2022-05-23T04:00:00+00:00",
+          "last_positive": "2022-05-23T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 29,
+      "symbols": [
+        "RAMPUSDT",
+        "LEVERUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/0a445bbdac634512886df1bdce74f3da"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "RAMPUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-07-04T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "007b8de7d37163970873452ce76051b05ad265f9097ef66d52d08cbc1e0dd30b"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2022-07-04T00:00:00+00:00",
+          "last_positive": "2022-07-04T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "LEVERUSDT",
+          "kind": "resume",
+          "notice_utc": "2022-07-13T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "13a8da51da72f7de00aa92f3d19b8ba81ff0bca80ea09bb74f631b7de05c9a18"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2022-07-13T04:00:00+00:00",
+          "last_positive": "2022-07-13T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 30,
+      "symbols": [
+        "MFTUSDT",
+        "HIFIUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/8d28d328f7b94cf89850fe7e796881d7"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "MFTUSDT",
+          "kind": "cease",
+          "notice_utc": "2023-01-03T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "3305894552d9ff3c483534b4b570d951a718c8b0cca01faea249afe01f23fae3"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2023-01-03T00:00:00+00:00",
+          "last_positive": "2023-01-03T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "HIFIUSDT",
+          "kind": "resume",
+          "notice_utc": "2023-01-12T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "ffca7d1bcc9b086c5689e7332a1a73e0a4fb93bb688eaeaa148a126de7c0de3e"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2023-01-12T08:00:00+00:00",
+          "last_positive": "2023-01-12T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 31,
+      "symbols": [
+        "STRAXUSDT",
+        "STRAXUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/2e6eb8e644664a6ca7b6659a226c41b0"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "STRAXUSDT",
+          "kind": "cease",
+          "notice_utc": "2024-03-20T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "d391b6f16e159e43d259fbec1bc724895586bc9297c78ebebc5376c325d36674"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2024-03-20T00:00:00+00:00",
+          "last_positive": "2024-03-20T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "STRAXUSDT",
+          "kind": "resume",
+          "notice_utc": "2024-03-28T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "4198dd496b191987b8a77b5dcaebbd944557060c673029ea8c00d91fad05b96a"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part2.json"
+          ],
+          "first_positive": "2024-03-28T08:00:00+00:00",
+          "last_positive": "2024-03-28T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 32,
+      "symbols": [
+        "KLAYUSDT",
+        "KAIAUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f75f933759ee49d0af1dfbce7e32144c"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "KLAYUSDT",
+          "kind": "cease",
+          "notice_utc": "2024-10-28T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "61e2aab98dbbd1329b2a1fe4b450c29e89a4f54a87bc9e9dc181a4bf0ae1d827"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2024-10-28T00:00:00+00:00",
+          "last_positive": "2024-10-28T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "KAIAUSDT",
+          "kind": "resume",
+          "notice_utc": "2024-10-31T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "f6b911c55215f95f33b63d71948961a1d30864a60f0c7b460f9ef7ee12a996b8"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2024-10-31T08:00:00+00:00",
+          "last_positive": "2024-10-31T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 33,
+      "symbols": [
+        "GTOUSDT",
+        "GFTUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/2300adb470e54d4ba8db292e54e85a93"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "GTOUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-11-28T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "3806ed7b2febed3c35e1b4cfcb98a4642c96c9c645c0a8a1bd00f99a054332a6"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2022-11-28T00:00:00+00:00",
+          "last_positive": "2022-11-28T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "GFTUSDT",
+          "kind": "resume",
+          "notice_utc": "2023-09-22T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "653fbd538c85e0dde36d451ab4912d5bd7280ec0de5a42902667d7b99ac1ceae"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2023-09-22T08:00:00+00:00",
+          "last_positive": "2023-09-22T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 34,
+      "symbols": [
+        "TVKUSDT",
+        "VANRYUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/1493a2222fa549ce93f7101abe0941bf"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "TVKUSDT",
+          "kind": "cease",
+          "notice_utc": "2023-11-27T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "5faff00f845a362503c24c73f8897979b7e26672a82a8ecf9db15a402dc7796e"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2023-11-27T00:00:00+00:00",
+          "last_positive": "2023-11-27T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "VANRYUSDT",
+          "kind": "resume",
+          "notice_utc": "2023-12-01T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "4ac0962bf941e75067a2fbf04427f41319eedb70a8559cd18338aebe6abf3f8c"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2023-12-01T08:00:00+00:00",
+          "last_positive": "2023-12-01T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 35,
+      "symbols": [
+        "PLAUSDT",
+        "PDAUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f0fafa66fedf4e058aaacb57c206c597"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "PLAUSDT",
+          "kind": "cease",
+          "notice_utc": "2024-02-26T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "a8d430157b5ff0bb694814611c13b1d9ae38f4c0a256c150a420d58cbf499ceb"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2024-02-26T00:00:00+00:00",
+          "last_positive": "2024-02-26T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "PDAUSDT",
+          "kind": "resume",
+          "notice_utc": "2024-03-01T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "1d31fc05b50e004e19435b22b8afb959adc59399394500243946f551ed114256"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2024-03-01T08:00:00+00:00",
+          "last_positive": "2024-03-01T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 36,
+      "symbols": [
+        "LITUSDT",
+        "HEIUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/2a9feaa556f74dcdaa2192366f0e247c"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "LITUSDT",
+          "kind": "cease",
+          "notice_utc": "2025-02-10T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "f405f5b194bed3f3174d8de9582782ed645ce183cef149794c7f950eb4773cbe"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2025-02-10T00:00:00+00:00",
+          "last_positive": "2025-02-10T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "HEIUSDT",
+          "kind": "resume",
+          "notice_utc": "2025-02-13T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "3d138765ad63a538072243aaee9867e314eb0500001a3be90c2530e0a63601d0"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2025-02-13T08:00:00+00:00",
+          "last_positive": "2025-02-13T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 37,
+      "symbols": [
+        "LOKAUSDT",
+        "A2ZUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/551eeaf9861c47b8ad3482f45abf3f38"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "LOKAUSDT",
+          "kind": "cease",
+          "notice_utc": "2025-07-28T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "e9b19ab7c2682bd77de5cab12ba3b370790b3dcca668acb1855853e94a341c13"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2025-07-28T00:00:00+00:00",
+          "last_positive": "2025-07-28T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "A2ZUSDT",
+          "kind": "resume",
+          "notice_utc": "2025-07-30T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "d028db27107044f62a8eeb25ec3ffe4b45985f3031b1e6aa99081dc2712f177e"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2025-07-30T08:00:00+00:00",
+          "last_positive": "2025-07-30T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 38,
+      "symbols": [
+        "BNXUSDT",
+        "BNXUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/4d23ada51a2e4fa182835c77d51ba1a9"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "BNXUSDT",
+          "kind": "cease",
+          "notice_utc": "2023-02-16T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "cc61d44220e5be8ef78763b5fb19e7bae4bdec4c0c99920eac24747cf8bbcd01"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2023-02-16T00:00:00+00:00",
+          "last_positive": "2023-02-16T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "BNXUSDT",
+          "kind": "resume",
+          "notice_utc": "2023-02-22T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "f7300a9687ec3087bf6db89af8e69f2ad43e401eb953c00877283c6fbc85bf89"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2023-02-22T08:00:00+00:00",
+          "last_positive": "2023-02-22T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 39,
+      "symbols": [
+        "BNXUSDT",
+        "FORMUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/2f963977c7274e0583f16f2e26987b61"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "BNXUSDT",
+          "kind": "cease",
+          "notice_utc": "2025-03-18T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "743be2278916a8ab28d7e48c1c69643519a5c7fc3094384ae15047b8197a1eca"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2025-03-18T00:00:00+00:00",
+          "last_positive": "2025-03-18T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "FORMUSDT",
+          "kind": "resume",
+          "notice_utc": "2025-03-19T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "55df950d7beb4c01def1161059a7b57952d477bc02a0581e1f2ad061cc74eaed"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2025-03-19T08:00:00+00:00",
+          "last_positive": "2025-03-19T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 40,
+      "symbols": [
+        "STPTUSDT",
+        "AWEUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f653fab995c348f8a7d510354f475023"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "STPTUSDT",
+          "kind": "cease",
+          "notice_utc": "2025-05-19T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "b26c7d9e57714b4ae48c5dedb0b7ecefd639a099031d228d833b36b288e0fd90"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2025-05-19T00:00:00+00:00",
+          "last_positive": "2025-05-19T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "AWEUSDT",
+          "kind": "resume",
+          "notice_utc": "2025-05-21T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "c5f9dcea146ac40c0ad8ace58fed49c37572c6c2f721909fa526c59978a4e057"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2025-05-21T08:00:00+00:00",
+          "last_positive": "2025-05-21T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 41,
+      "symbols": [
+        "DARUSDT",
+        "DUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/21551cde98784f64b374f8d50ff2a438"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "DARUSDT",
+          "kind": "cease",
+          "notice_utc": "2025-01-06T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "bd696ca3e350400aac122970317d755fcd64405d5abd724ec0108c075916c9c2"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2025-01-06T00:00:00+00:00",
+          "last_positive": "2025-01-06T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "DUSDT",
+          "kind": "resume",
+          "notice_utc": "2025-01-09T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "eccc21aad2a01bd63eed3a322e1412ec33b2cbba1d112fb5d0e2701842272ca8"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2025-01-09T08:00:00+00:00",
+          "last_positive": "2025-01-09T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 42,
+      "symbols": [
+        "MCUSDT",
+        "BEAMXUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/0b171519f1824ee288af7343ec91ce33"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "MCUSDT",
+          "kind": "cease",
+          "notice_utc": "2023-11-07T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "30ec4166c2bb005f81662217188740cf4c685225fe787e19a03a092a77ffc2d7"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2023-11-07T00:00:00+00:00",
+          "last_positive": "2023-11-07T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "BEAMXUSDT",
+          "kind": "resume",
+          "notice_utc": "2023-11-14T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "16d05767232632fedd8c5cc269c89054a9d65ae4f6e2249cf68be24428cc431a"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2023-11-14T08:00:00+00:00",
+          "last_positive": "2023-11-14T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 43,
+      "symbols": [
+        "FRONTUSDT",
+        "SLFUSDT"
+      ],
+      "event": "documented fixed-unit migration",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/3ab5488a00e04d4fb338c77ea28326a8"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "FRONTUSDT",
+          "kind": "cease",
+          "notice_utc": "2024-08-27T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "edcea4d1be6fba51a8f16babf9ee723600465ba549116471514e4030f2e0f55b"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2024-08-27T00:00:00+00:00",
+          "last_positive": "2024-08-27T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "SLFUSDT",
+          "kind": "resume",
+          "notice_utc": "2024-08-30T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "2241fe469d42208089de2487db3555b2451d5ea2e6689e4f9c0339f87496bceb"
+          ],
+          "qc_files": [
+            "fixed_swap_5m_qc_part3.json"
+          ],
+          "first_positive": "2024-08-30T08:00:00+00:00",
+          "last_positive": "2024-08-30T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 44,
+      "symbols": [
+        "AKROUSDT"
+      ],
+      "event": "documented outright delisting; no replacement USDT market in pinned catalogue",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/b140faee7cf9482cb10257308abda245"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "AKROUSDT",
+          "kind": "cease",
+          "notice_utc": "2024-12-25T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "566b63e63db997802cac8659250006165499b8789adcd68d260d962489a90ba8"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2024-12-25T00:00:00+00:00",
+          "last_positive": "2024-12-25T02:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 45,
+      "symbols": [
+        "COCOSUSDT"
+      ],
+      "event": "Same-ticker 1000 old COCOS -> 1 new COCOS; spot halt 2021-01-19T02:00:00Z, announced reopen 2021-01-23T02:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/f555f8013eff42bc9c91eaa48b9da24b"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "COCOSUSDT",
+          "kind": "cease",
+          "notice_utc": "2021-01-19T02:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "5bf78bbd18a6a3439634a727ea45700da13453038b516943d72e03506ddf99cb"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2021-01-19T00:00:00+00:00",
+          "last_positive": "2021-01-19T01:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "COCOSUSDT",
+          "kind": "resume",
+          "notice_utc": "2021-01-23T02:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "0d4226ed8020a28fc14a240dc9add8ec527570006e662f478cb1b28ebdfa19d9"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2021-01-23T02:00:00+00:00",
+          "last_positive": "2021-01-23T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 46,
+      "symbols": [
+        "COCOSUSDT",
+        "COMBOUSDT"
+      ],
+      "event": "COCOS->COMBO 1:1, spot halt 2023-05-29T08:00:00Z; COMBO/USDT scheduled reopen 2023-06-02T08:00:00Z, completion notice 08:10 UTC",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/45852dc155b641bc9e1c23bc41d8ded6",
+        "https://www.binance.com/en/support/announcement/detail/18550322a4944094840831c3efe2d223"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "COCOSUSDT",
+          "kind": "cease",
+          "notice_utc": "2023-05-29T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "5a91cda63d01d23013630f5840911e6fbed704c15db571915f38063c70d76fc7"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2023-05-29T00:00:00+00:00",
+          "last_positive": "2023-05-29T07:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "COMBOUSDT",
+          "kind": "resume",
+          "notice_utc": "2023-06-02T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "0c6bbf75502b6c057a6a095c42cc7b546c50814a080e6c22bff4fe6115ea84b0"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2023-06-02T08:00:00+00:00",
+          "last_positive": "2023-06-02T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 47,
+      "symbols": [
+        "RGTUSDT",
+        "TRIBEUSDT"
+      ],
+      "event": "RGT absorption into existing TRIBE, RGT spot halt 2022-03-14T04:00:00Z; 1 RGT -> 26.705673430 TRIBE. TRIBE/USDT removed 2022-11-28T03:00:00Z, BUSD later removed Dec22. Both RGT and TRIBE overlapped in historical catalogue.",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/be49c81dddca4b7ca68881caee9ff9d0",
+        "https://www.binance.com/en/support/announcement/detail/260d553938db4d568d7d58414fa317fa",
+        "https://www.binance.com/en/support/announcement/detail/f88299165488493cba3e53208c19080d",
+        "https://www.binance.com/en/support/announcement/detail/35a4169422154c838f012331f5f4b425",
+        "https://www.binance.com/en-IN/support/announcement/detail/dfabebf60e9f4a1d898cf2fe107fb39e"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "RGTUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-03-14T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "344d0b8bed37133aaeb0fcdc7341d0fa384ffc31c08c28e76b1fa708f25c240a"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2022-03-14T00:00:00+00:00",
+          "last_positive": "2022-03-14T03:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [
+        "successor_continues_own_history_credit_time_not_proved"
+      ],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 48,
+      "symbols": [
+        "UTKUSDT",
+        "XMNUSDT"
+      ],
+      "event": "UTK delisted in April2026 and XMN listed on Binance Alpha with conditional project conversion options; official exchange cutoff 2026-04-14T14:30:00Z for balance handling, XMNUSDT absent pinned spot catalogue. Exact announced UTK/USDT halt 2026-04-14T14:00:00Z; additional airdrop 2 XMN per 3 UTK, estimated after 2026-04-15T12:00Z, not a spot quote.",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/895c114d247a41159cc7e4c913f42c36"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "UTKUSDT",
+          "kind": "cease",
+          "notice_utc": "2026-04-14T14:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "0d12601b2d7c50d568016bc62ab79bdc23c5472d79dd3ef997230edf46a513ed"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2026-04-14T00:00:00+00:00",
+          "last_positive": "2026-04-14T13:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 49,
+      "symbols": [
+        "BTCSTUSDT"
+      ],
+      "event": "BTCST same ticker 1 old : 10 new; spot halt 2021-03-15 07:00 UTC, announced resume 2021-03-19 07:00 UTC; deposits open 06:00",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/2c08ba9e1a1b409fb6a4a2cb2f5ed58b",
+        "https://www.binance.com/en/support/announcement/detail/ccc3db0c88734132b07ce4c2e02cf973"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "BTCSTUSDT",
+          "kind": "cease",
+          "notice_utc": "2021-03-15T07:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "304298925e3814213b10e2398e4b0fa8e770404f9b7201e560b30d387b7690a1"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2021-03-15T00:00:00+00:00",
+          "last_positive": "2021-03-15T06:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "BTCSTUSDT",
+          "kind": "resume",
+          "notice_utc": "2021-03-19T07:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "16e5a198114e335e9603b315e40ee05b25d8ab4cdb1a9788d7b6a59c15bfd2a5"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2021-03-19T07:00:00+00:00",
+          "last_positive": "2021-03-19T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [
+        "BTCST_class_pending"
+      ],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 50,
+      "symbols": [
+        "QUICKUSDT"
+      ],
+      "event": "QUICK same ticker 1 old : 1000 new; spot halt 2023-07-17 03:00 UTC, actual announced reopen 2023-07-21 08:00 UTC",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/50b38ae7b25a45a7854c94ab67a1e7d0",
+        "https://www.binance.com/en/support/announcement/detail/47e2f3d1110044a9964edee05308bc34"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "QUICKUSDT",
+          "kind": "cease",
+          "notice_utc": "2023-07-17T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "2675d92cdba6ae59ca3de907ffb08098d1ba4a8ec962ad5d979e05ef8c19d5cb"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2023-07-17T00:00:00+00:00",
+          "last_positive": "2023-07-17T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "QUICKUSDT",
+          "kind": "resume",
+          "notice_utc": "2023-07-21T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "f82bb76b3ce4ca2599e3e27ac2e6527e4098e2d17ca994828b634b725ba5e16f"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2023-07-21T08:00:00+00:00",
+          "last_positive": "2023-07-21T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 51,
+      "symbols": [
+        "ORNUSDT",
+        "LUMIAUSDT"
+      ],
+      "event": "ORN\u2192LUMIA 1:1 with supply change; spot halt 2024-10-15 03:00 UTC, LUMIA starts 2024-10-18 09:00 UTC",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/066ba1773ce4480492b983f8d4764c91",
+        "https://www.binance.com/en/support/announcement/detail/2503fe9fb59b415fb89773f60692eb95"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "ORNUSDT",
+          "kind": "cease",
+          "notice_utc": "2024-10-15T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "9d3ad289891e78b4e581a662686ccb4f81e05c3cadc31ec9ef105cf3cab872ac"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2024-10-15T00:00:00+00:00",
+          "last_positive": "2024-10-15T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "LUMIAUSDT",
+          "kind": "resume",
+          "notice_utc": "2024-10-18T09:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "16de13b29b7257b7fe1bb47cdbf8733b637227b64c3ffb4afbaac0bf93fe619b"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2024-10-18T09:00:00+00:00",
+          "last_positive": "2024-10-18T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 52,
+      "symbols": [
+        "OMNIUSDT",
+        "NOMUSDT"
+      ],
+      "event": "OMNI\u2192NOM 1:75; halt 2025-09-29 03:00 UTC, NOM starts 2025-10-01 08:00 UTC",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/13d0a79f79ef4406963dcd7f9d1de325",
+        "https://www.binance.com/en-NG/square/post/30422055655194"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "OMNIUSDT",
+          "kind": "cease",
+          "notice_utc": "2025-09-29T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "65c23b33248b55a457d007a2431ae3c788e9f6f8ea88f3481ad64bb97f59b272"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2025-09-29T00:00:00+00:00",
+          "last_positive": "2025-09-29T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "NOMUSDT",
+          "kind": "resume",
+          "notice_utc": "2025-10-01T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "4e25288b46f8eee2665924bb089f7b54e5ee7adca9368dd8c41a47576464814e"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2025-10-01T08:00:00+00:00",
+          "last_positive": "2025-10-01T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 53,
+      "symbols": [
+        "OMUSDT",
+        "MANTRAUSDT"
+      ],
+      "event": "OM\u2192MANTRA 1:4; halt 2026-03-02 03:00 UTC, MANTRA starts 2026-03-04 08:00 UTC",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/4d13052b4be943f5b155cb9150ca902c",
+        "https://www.binance.com/en/support/announcement/detail/a65e70f8431a40e8b5ce809bbb61ed59"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "OMUSDT",
+          "kind": "cease",
+          "notice_utc": "2026-03-02T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "636b06c6798d39e3de675a207530922b9d418697515b197335754547e5a7b8d1"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2026-03-02T00:00:00+00:00",
+          "last_positive": "2026-03-02T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "MANTRAUSDT",
+          "kind": "resume",
+          "notice_utc": "2026-03-04T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "e2d8f65764742c2adafc85002ba7a96747e1ded24348cef4fb2261a9d3f7dc1c"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2026-03-04T08:00:00+00:00",
+          "last_positive": "2026-03-04T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 54,
+      "symbols": [
+        "STGUSDT",
+        "ZROUSDT"
+      ],
+      "event": "STG merger into already trading ZRO, STG spot halt 2026-10-06 03:00 UTC; ZRO spot unaffected; 1 STG : 0.08634 ZRO; completion notice 2026-10-07 08:00 UTC, actual credited time unknown",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/0c1e8975f48d42c4b856c113926c5fdd",
+        "https://www.binance.com/en/support/announcement/detail/b109477116f6463a91151946e9ac0fdf"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "STGUSDT",
+          "kind": "cease",
+          "notice_utc": "2026-10-06T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "76fb6f20144a7abe9336d02e2443dba90f9a16b18eb1ef5e74763710dfe55e63"
+          ],
+          "qc_files": [
+            "remaining_identity_5m_qc.json"
+          ],
+          "first_positive": "2026-10-06T00:00:00+00:00",
+          "last_positive": "2026-10-06T02:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [
+        "successor_continues_own_history_credit_time_not_proved"
+      ],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 55,
+      "symbols": [
+        "ANYUSDT",
+        "MULTIUSDT"
+      ],
+      "event": "Fixed-ratio spot migration, 1:1",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/d14ebaed2c2d40d591ad377653009151",
+        "https://www.binance.com/en/support/announcement/detail/cd39354caeee4361badf9a57e92cd5da"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "ANYUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-03-30T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "981440a48201319b0e9057dec959304d6f457b5d6d38fe30b69ae8078f27cb21"
+          ],
+          "qc_files": [
+            "migration_boundary_5m_qc.json"
+          ],
+          "first_positive": "2022-03-30T00:00:00+00:00",
+          "last_positive": "2022-03-30T03:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "MULTIUSDT",
+          "kind": "resume",
+          "notice_utc": "2022-04-06T04:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "977a3832a9d88ac66a107fd8005e497d0f795753ebac93b50b9491a8b6037424"
+          ],
+          "qc_files": [
+            "migration_boundary_5m_qc.json"
+          ],
+          "first_positive": "2022-04-06T04:00:00+00:00",
+          "last_positive": "2022-04-06T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 56,
+      "symbols": [
+        "ERNUSDT",
+        "EPICUSDT"
+      ],
+      "event": "Fixed-ratio spot migration, 1:1",
+      "sources": [
+        "https://www.binance.com/en/square/post/20901897089490",
+        "https://www.binance.com/en/support/announcement/detail/53d4f5fd4d9a49ec917d712b1d1fb58e"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "ERNUSDT",
+          "kind": "cease",
+          "notice_utc": "2025-03-10T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "e1bf4bd56ef200a97d47fe4d7a8fea53e6b940d00b3f34e667e4a690e0da8b60"
+          ],
+          "qc_files": [
+            "migration_boundary_5m_qc.json"
+          ],
+          "first_positive": "2025-03-10T00:00:00+00:00",
+          "last_positive": "2025-03-10T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "EPICUSDT",
+          "kind": "resume",
+          "notice_utc": "2025-03-13T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "22256eca1c324c5e5ba65b15d1494b7a2920deda897e780915275892ba5dbe1b"
+          ],
+          "qc_files": [
+            "migration_boundary_5m_qc.json"
+          ],
+          "first_positive": "2025-03-13T08:00:00+00:00",
+          "last_positive": "2025-03-13T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 57,
+      "symbols": [
+        "TONUSDT",
+        "GRAMUSDT"
+      ],
+      "event": "Fixed-ratio spot migration, 1:1",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/fe307fba935b44698fde4db01e84a7eb",
+        "https://www.binance.com/en/support/announcement/detail/8177254072cf4da3b9d8fcaacceb0a2c"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "TONUSDT",
+          "kind": "cease",
+          "notice_utc": "2026-06-30T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "ffc48274570319c93b4e9773b15eb9d6b254e3c85aa292456d3e69da2f9f1568"
+          ],
+          "qc_files": [
+            "migration_boundary_5m_qc.json"
+          ],
+          "first_positive": "2026-06-30T00:00:00+00:00",
+          "last_positive": "2026-06-30T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "GRAMUSDT",
+          "kind": "resume",
+          "notice_utc": "2026-07-02T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "6c8bc8074bbb0ecb45cae62111633c84d817bf7e1c32f9d4db05aa79410a55c7"
+          ],
+          "qc_files": [
+            "migration_boundary_5m_qc.json"
+          ],
+          "first_positive": "2026-07-02T08:00:00+00:00",
+          "last_positive": "2026-07-02T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 58,
+      "symbols": [
+        "FTTUSDT"
+      ],
+      "event": "Same-token spot USDT pair removed then reopened; other quote market remained, not USDT continuity.",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/47642955ae7f4a3688133df8067ac3c2",
+        "https://www.binance.com/en/support/announcement/detail/fe93095a80944d31b42fa7eb2afdb12c"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "FTTUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-11-15T04:30:00Z",
+          "state": "verified",
+          "checksums": [
+            "ce7993f0c52fa97ac562678d7fec391c87985812919f773a8ebe60bfe779460a"
+          ],
+          "qc_files": [
+            "lifecycle_gap_combined.json"
+          ],
+          "first_positive": "2022-11-15T00:00:00+00:00",
+          "last_positive": "2022-11-15T04:25:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "FTTUSDT",
+          "kind": "resume",
+          "notice_utc": "2023-09-22T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "24b61988834407ada36a839a7a88072c71a64c56db3fcf61babc72ab2f0e9512"
+          ],
+          "qc_files": [
+            "lifecycle_gap_combined.json"
+          ],
+          "first_positive": "2023-09-22T08:00:00+00:00",
+          "last_positive": "2023-09-22T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 59,
+      "symbols": [
+        "CVCUSDT"
+      ],
+      "event": "Same-token USDT pair removed then restored; CVC/BUSD remained until later separate cessation.",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/13647176b1594beebe1a8aa3f9f843c8",
+        "https://www.binance.com/en/support/announcement/detail/c968644475a74284a292ecd3af39e6ff",
+        "https://www.binance.com/en/support/announcement/detail/65d22ef74f2f4fb8a71921fe5353781b"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "CVCUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-12-09T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "033abfd9bf2a5696e9b904495e7061d5f7e641ec7afa5f741bd009a767e40f7a"
+          ],
+          "qc_files": [
+            "lifecycle_gap_combined.json"
+          ],
+          "first_positive": "2022-12-09T00:00:00+00:00",
+          "last_positive": "2022-12-09T02:30:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "CVCUSDT",
+          "kind": "resume",
+          "notice_utc": "2023-05-12T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "ee0377144d4a97adcbfed6aa828cfcac0ad8a8f9106fe5be61645d3c0c00b6e0"
+          ],
+          "qc_files": [
+            "lifecycle_gap_combined.json"
+          ],
+          "first_positive": "2023-05-12T08:00:00+00:00",
+          "last_positive": "2023-05-12T23:50:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 60,
+      "symbols": [
+        "KEYUSDT"
+      ],
+      "event": "Same-token USDT pair removed then reopened; no unit conversion.",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/7ec33a2d62974c3490b92ff0780ba461",
+        "https://www.binance.com/en/support/announcement/detail/8ef61bec1227429a910877be141c5af3"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "KEYUSDT",
+          "kind": "cease",
+          "notice_utc": "2023-02-10T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "711e9970dbeb0ff60387ede2c7c42887c0af0251faddaa69b5f4d7752b895c10"
+          ],
+          "qc_files": [
+            "activity_gap_new_5m_qc.json"
+          ],
+          "first_positive": "2023-02-10T00:00:00+00:00",
+          "last_positive": "2023-02-10T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "KEYUSDT",
+          "kind": "resume",
+          "notice_utc": "2023-03-10T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "575161529456ce628b7ae7fd75cf1324aaa7bb02a37fe1db728dc3b5d9aae405"
+          ],
+          "qc_files": [
+            "activity_gap_new_5m_qc.json"
+          ],
+          "first_positive": "2023-03-10T08:00:00+00:00",
+          "last_positive": "2023-03-10T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    },
+    {
+      "identity_row": 61,
+      "symbols": [
+        "VIDTUSDT",
+        "VIDTUSDT"
+      ],
+      "event": "VIDT Datalink -> VIDT DAO same-ticker token swap with unit change.",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/ef40b40af1944bc9b399ad9c52861a04",
+        "https://www.binance.com/en/support/announcement/detail/e7ce7d49c33a49de916a188dacb38f07"
+      ],
+      "checked_boundaries": [
+        {
+          "symbol": "VIDTUSDT",
+          "kind": "cease",
+          "notice_utc": "2022-10-31T03:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "ec827acef1e1a23c832e8071b9d04896f75cf15ce87f42e746ea35fc8cd5587b"
+          ],
+          "qc_files": [
+            "activity_gap_new_5m_qc.json"
+          ],
+          "first_positive": "2022-10-31T00:00:00+00:00",
+          "last_positive": "2022-10-31T02:55:00+00:00",
+          "contradicting_bars": 0
+        },
+        {
+          "symbol": "VIDTUSDT",
+          "kind": "resume",
+          "notice_utc": "2022-11-09T08:00:00Z",
+          "state": "verified",
+          "checksums": [
+            "56b69923e1f36a772041f6e34929b654e523964e888d8b51a5dbb7e5574a8bca"
+          ],
+          "qc_files": [
+            "activity_gap_new_5m_qc.json"
+          ],
+          "first_positive": "2022-11-09T08:00:00+00:00",
+          "last_positive": "2022-11-09T23:55:00+00:00",
+          "contradicting_bars": 0
+        }
+      ],
+      "coverage_flags": [],
+      "credit_state": "separate_review_required_not_inferred_from_clock_checks",
+      "class_or_membership_clearance": false
+    }
+  ],
+  "supplemental_unresolved_continuing_fork": {
+    "state": "archive activity only; no return or price",
+    "source": "https://www.binance.com/en-PH/support/announcement/detail/ade106fd65974a9982fc5a32e063d0b0",
+    "completion": "https://www.binance.com/en/support/announcement/detail/6d0b3851f6934ec58d4f87ac37fd19a5",
+    "announcement_utc": "2020-11-03T07:07:00Z",
+    "balance_snapshot_utc": "2020-11-15T12:00:00Z",
+    "actual_fork_block": 661648,
+    "completion_notice_utc": "2020-11-18T10:38:00Z",
+    "minority_listing": "BCHA/BUSD only, 2020-11-18T11:00:00Z",
+    "notice_spot": "explicitly unaffected",
+    "archive_url": "https://data.binance.vision/data/spot/daily/klines/BCHUSDT/5m/BCHUSDT-5m-2020-11-15.zip",
+    "archive_sha256": "1e16ec2464018b4264a63d6b58fb893006050f7b5c9bb21d789ef70b281cb2a3",
+    "positive_bars": 288,
+    "missing_5m": 0,
+    "unexpected_5m": 0,
+    "duplicate_5m": 0,
+    "note": "BCHN assumed same BCH ticker, historical klines and existing pairs. This is not a new listing or spot cessation. Peer must decide whether a continuing same-ticker chain with a fork airdrop resets rank history under frozen rule. No minority fork bridge or airdrop proceeds. Snapshot time not necessarily actual block time."
+  },
+  "coverage_caution": "All 62 current register entries have one or more archived clock checks; all enumerated requests downloaded/verified. This does not establish exhaustive event discovery, no market activity outside checked day, actual balance credit, or identity eligibility. NPXS/source contradiction and VEN later anomaly remain open. BCH 2020 continuing fork separate, no new ticker."
+}
