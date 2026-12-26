@@ -269,6 +269,11 @@ def measure(t, get):
     return make(t, move)
 
 
+def over_long(t, over, now):
+    """a trade that ended a while ago needs no reading any more"""
+    return over and now - ts(t["closed"]) > pd.Timedelta("1h")
+
+
 def update(root, out, shut, now, get=None, seconds=90, new=()):
     """set the levels of new trades and follow the open and the just closed ones. Returns {id: row}. Never raises for one trade's sake"""
     f = Path(root) / "alerts" / "levels.json"
@@ -285,11 +290,11 @@ def update(root, out, shut, now, get=None, seconds=90, new=()):
                                       scale=t["entry"] / t["fund_entry"] if t.get("fund_entry") else 1., bar="5min", best=0., worst=0., touched={}, order=[])
                 if again or not begun or t["id"] not in new:
                     r["set_later"] = now.isoformat()                                # not on the message of its opening. Set from prices before its entry all the same
-                if t["id"] in new and not again and not late:
-                    try:
-                        r["move"] = moves.measure(t, get, ts(t["opened"]))
-                    except Exception as e:                                          # an extra: the levels stand without it
-                        print(f"levels: {t['market']}: the move could not be measured: {type(e).__name__}: {e}")
+            if "move" not in r and r["levels"] is not None and not over_long(t, over, now) and not late:      # also once for a trade that was open before this was kept
+                try:
+                    r["move"] = moves.measure(t, get, ts(t["opened"]))
+                except Exception as e:                                              # an extra: the levels stand without it
+                    print(f"levels: {t['market']}: the move could not be measured: {type(e).__name__}: {e}")
             if r["levels"] is not None and not late:
                 end = min(ts(t["closed"]), now) if over and t.get("closed") else now
                 n, long_ago = int((now - ts(r["seen"])) / FIVE) + 1, t["market"] not in FUND | {"Gold": 1, "Silver": 1}

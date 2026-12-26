@@ -86,4 +86,6 @@ def patience(t, days):
     """how long without a new best close counts as stalled"""
     if t["rule"] == "fifty_trend":
         return pd.Timedelta("5D")
+    if t["rule"] in NONE:
+        return None
     return pd.Timedelta(days=days / 4) if days else None

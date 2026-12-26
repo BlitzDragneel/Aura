@@ -254,10 +254,10 @@ def pieces(head, blocks, tail):
 def stalled_line(t, r, now):
     """information about an open trade: it was ahead and has made no new best close for a while"""
     d, L = 1 if t.get("side", "long") == "long" else -1, r["levels"]
-    pct = lambda x: f"{100 * (x / L['entry'] - 1) * d:+.2f}%"
+    pct, top = lambda x: f"{100 * (x / L['entry'] - 1) * d:+.2f}%", L["entry"] + d * r["best"] * L["risk"]
     wait = moves.patience(t, levels.lasts(t))
     long = f"{wait / dt.timedelta(days=1):.0f} days" if wait >= dt.timedelta(days=2) else f"{wait / dt.timedelta(hours=1):.0f} hour{'s' if wait > dt.timedelta(hours=1) else ''}"
-    return (f"• {t['market']} {t['side']}: no new best close for {long}.\n  Entry {price(L['entry'])}, best close {price(r['best_close'])} ({pct(r['best_close'])}), now {price(r['last_close'])} ({pct(r['last_close'])}).\n"
+    return (f"• {t['market']} {t['side']}: no new best close for {long}.\n  Entry {price(L['entry'])}, best price {price(top)} ({pct(top)}), now {price(r['last_close'])} ({pct(r['last_close'])}).\n"
             f"  Stop loss: {price(L.get('emergency') or L['stop'])}{'' if L['stop_own'] else ' (guide)'}. TP1 {price(L['tp'][0])}, TP2 {price(L['tp'][1])}, TP3 {price(L['tp'][2])}.\n"
             f"  Rule: {name(t['rule'])}. It stays in until: {levels.closes(t, L)}.")
 

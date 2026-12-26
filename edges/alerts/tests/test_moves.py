@@ -142,7 +142,7 @@ def test_a_stall_is_told_once_and_only_after_the_trade_was_ahead(tmp_path, monke
     assert len(m) == told
     if told:
         x = m[0]["text"]
-        assert "SOL long: no new best close for 6 hours" in x and "best close 106.00 (+6.00%), now 100.20 (+0.20%)" in x and "TP1" in x and "Stop loss" in x and "Information only" in x
+        assert "SOL long: no new best close for 6 hours" in x and "best price 106.10 (+6.10%), now 100.20 (+0.20%)" in x and "TP1" in x and "Stop loss" in x and "Information only" in x
     assert len(s(P.run(tmp_path, T0 + dt.timedelta(hours=8)))) == told
 
 
@@ -159,7 +159,7 @@ def test_a_quiet_rules_stall_is_recorded_not_told(tmp_path, monkeypatch):
 
 def test_patience():
     assert moves.patience(dict(rule="fifty_trend"), None) == pd.Timedelta("5D") and moves.patience(dict(rule="upscout_watch"), 1.) == pd.Timedelta("6h")
-    assert moves.patience(dict(rule="x"), None) is None
+    assert moves.patience(dict(rule="x"), None) is None and moves.patience(dict(rule="btc_gold_invvol"), 30.) is None
 
 
 # ------------------------------------------------- crash buys in thirds, beside the real exit
