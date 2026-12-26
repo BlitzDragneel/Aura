@@ -1,4 +1,4 @@
-Updated 2026-12-26 07:01 UTC - paper only, no keys, no real orders
+Updated 2026-12-26 07:11 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -142,35 +142,35 @@ Updated 2026-12-26 07:01 UTC - paper only, no keys, no real orders
    }
   },
   {
-   "id": "e6ad326285cb4a2e",
+   "id": "d80e82ae467c461d",
    "strategy": "panic5m_watch",
    "sym": "XLMUSDT",
    "side": "long",
    "kind": "limit",
-   "qty": 43.671773,
-   "price": 0.11449043,
-   "placed_at": "2026-12-26T06:50:00+00:00",
-   "expires_at": "2026-12-26T07:05:00+00:00",
+   "qty": 43.709053,
+   "price": 0.11439278,
+   "placed_at": "2026-12-26T07:05:00+00:00",
+   "expires_at": "2026-12-26T07:20:00+00:00",
    "hold_bars": 288,
-   "stop_price": 0.05724522,
+   "stop_price": 0.05719639,
    "target_price": null,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "signal_bar": "2026-12-26T06:45:00+00:00",
+   "signal_bar": "2026-12-26T07:00:00+00:00",
    "exchange_ids": {
     "paper": true
    },
    "status": "pending",
-   "note": "r288 -4.77% <= own q10 -4.53%; sigma 0.141%",
+   "note": "r288 -5.04% <= own q10 -4.53%; sigma 0.141%",
    "valid_for_bars": 3,
-   "ref_price": 0.11514,
+   "ref_price": 0.11504,
    "tf": "5m",
    "src_tf": "5m",
    "plan": {
-    "written": "2026-12-26T07:01:37.116357+00:00",
-    "enters": "if it falls to 0.1145 before Dec 26, 3:05 AM",
-    "why": "fell 4.8% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
-    "out": "at 0.05725 (-50%), an emergency stop",
+    "written": "2026-12-26T07:11:15.581158+00:00",
+    "enters": "if it falls to 0.1144 before Dec 26, 3:20 AM",
+    "why": "fell 5.0% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
+    "out": "at 0.05720 (-50%), an emergency stop",
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "70 won, 151 lost, -2.17% average",
@@ -485,37 +485,6 @@ Updated 2026-12-26 07:01 UTC - paper only, no keys, no real orders
  "today_pnl_paper": 0.803984,
  "recent_log": [
   {
-   "t": "2026-12-26T06:45:53Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "XLMUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-26T07:01:37Z",
-   "event": "expired",
-   "order": "d1253a2d03af43d3",
-   "sym": "XLMUSDT",
-   "strategy": "panic5m_watch",
-   "price": 0.11459089
-  },
-  {
-   "t": "2026-12-26T07:01:37Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic5m_watch",
-   "sym": "XLMUSDT",
-   "kind": "limit",
-   "qty": 43.671773,
-   "price": 0.11449043,
-   "ref": 0.11514,
-   "stop": 0.05724522,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-26T07:05:00+00:00",
-   "why": "r288 -4.77% <= own q10 -4.53%; sigma 0.141%"
-  },
-  {
    "t": "2026-12-26T07:01:37Z",
    "event": "expired",
    "order": "1c551cb4aca34179",
@@ -566,6 +535,37 @@ Updated 2026-12-26 07:01 UTC - paper only, no keys, no real orders
   },
   {
    "t": "2026-12-26T07:01:40Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "XLMUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-26T07:11:15Z",
+   "event": "expired",
+   "order": "e6ad326285cb4a2e",
+   "sym": "XLMUSDT",
+   "strategy": "panic5m_watch",
+   "price": 0.11449043
+  },
+  {
+   "t": "2026-12-26T07:11:15Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic5m_watch",
+   "sym": "XLMUSDT",
+   "kind": "limit",
+   "qty": 43.709053,
+   "price": 0.11439278,
+   "ref": 0.11504,
+   "stop": 0.05719639,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-26T07:20:00+00:00",
+   "why": "r288 -5.04% <= own q10 -4.53%; sigma 0.141%"
+  },
+  {
+   "t": "2026-12-26T07:11:15Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "XLMUSDT",
