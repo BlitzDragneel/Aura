@@ -1,0 +1,580 @@
+{
+  "state": "bounded monthly archive transport and metadata validator; no score",
+  "file_count": 12,
+  "bytes": 4670037,
+  "records": [
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "38418db8b42be89163408d7702f47495e9fd1c88a734269be31cfa4ba2de8766",
+      "bytes": 400229,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "261b2e889627d50a153bc2929f6f0f4c8cdecdf9fa9ab971115f814aed65c949",
+      "daily_count_turnover_conflict_days": [],
+      "daily_parity": "exact",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": null,
+      "first_positive_start": "2018-01-01T00:00:00+00:00",
+      "first_trade_count": 10,
+      "irregular_clock_quarantine": true,
+      "last_offgrid_utc": null,
+      "last_positive_start": "2018-01-31T23:55:00+00:00",
+      "month": "2018-01",
+      "month_candles": 8904,
+      "nonstandard_close_rows": [
+        {
+          "close_offset_us": 16140000,
+          "start_utc": "2018-01-04T03:00:00+00:00"
+        }
+      ],
+      "offgrid_rows": 0,
+      "offgrid_utc_days": [],
+      "receipt_utc": "2026-12-26T23:22:32.663235+00:00",
+      "relative_key": "data/spot/monthly/klines/BCCUSDT/5m/BCCUSDT-5m-2018-01.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "BCCUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 10,
+      "prior_daily_5m_sha256": "4ac1b21269044c6fc02c37df0d8ee40407180f5f1ae9225b821a2c8c5455db15",
+      "first_count_matches_prior_daily_5m": true
+    },
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "41a85378e687e3585f1392166db5fcc3c2574dc2628612981b4bf19e72ef216e",
+      "bytes": 350383,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "86b09fc4af5c96786e7aa4ba0ce4028c53a0127e818b0f1fc9b9107b633bfca3",
+      "daily_count_turnover_conflict_days": [
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "daily_parity": "quarantined_difference",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": "2018-02-09T09:58:16.090000+00:00",
+      "first_positive_start": "2018-02-01T00:00:00+00:00",
+      "first_trade_count": 50,
+      "irregular_clock_quarantine": true,
+      "last_offgrid_utc": "2018-02-10T05:58:16.090000+00:00",
+      "last_positive_start": "2018-02-28T23:55:00+00:00",
+      "month": "2018-02",
+      "month_candles": 7653,
+      "nonstandard_close_rows": [
+        {
+          "close_offset_us": 196089000,
+          "start_utc": "2018-02-08T00:25:00+00:00"
+        },
+        {
+          "close_offset_us": 103909000,
+          "start_utc": "2018-02-10T05:58:16.090000+00:00"
+        },
+        {
+          "close_offset_us": 300999000,
+          "start_utc": "2018-02-11T03:55:00+00:00"
+        }
+      ],
+      "offgrid_rows": 241,
+      "offgrid_utc_days": [
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "receipt_utc": "2026-12-26T23:22:32.878775+00:00",
+      "relative_key": "data/spot/monthly/klines/BCCUSDT/5m/BCCUSDT-5m-2018-02.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "BCCUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 50,
+      "prior_daily_5m_sha256": "ca2320d56712542d2b148d8983ec642af3755222f6156b028b3d0f23b3d1bc39",
+      "first_count_matches_prior_daily_5m": true
+    },
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "cfbce5e151c81166dc7938a834e78c646c7e5d2cb8d1c640cd75765d5bbd86e3",
+      "bytes": 398669,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "f63d473f64f882d2bd13559d9055ad7ec9ece3f9028237b05872d191218cc746",
+      "daily_count_turnover_conflict_days": [
+        "2018-03-04"
+      ],
+      "daily_parity": "quarantined_difference",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": null,
+      "first_positive_start": "2018-03-01T00:00:00+00:00",
+      "first_trade_count": 92,
+      "irregular_clock_quarantine": false,
+      "last_offgrid_utc": null,
+      "last_positive_start": "2018-03-31T23:55:00+00:00",
+      "month": "2018-03",
+      "month_candles": 8928,
+      "nonstandard_close_rows": [],
+      "offgrid_rows": 0,
+      "offgrid_utc_days": [],
+      "receipt_utc": "2026-12-26T23:22:33.087501+00:00",
+      "relative_key": "data/spot/monthly/klines/BCCUSDT/5m/BCCUSDT-5m-2018-03.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "BCCUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 92,
+      "prior_daily_5m_sha256": "754744e9bef490f4a441781aec8d60128a1769852f46d3df78fb97cf607f37c7",
+      "first_count_matches_prior_daily_5m": true
+    },
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "f7cdc947fae7e3c0e334b6cf54965f6c7fbf6abd4873650dbed3b3f47a8c8a73",
+      "bytes": 394044,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "6f36906c4ea049a4bac62a97bce6da85d6e759b0ff04b033794fc798b28eaf61",
+      "daily_count_turnover_conflict_days": [],
+      "daily_parity": "exact",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": null,
+      "first_positive_start": "2018-01-01T00:00:00+00:00",
+      "first_trade_count": 80,
+      "irregular_clock_quarantine": true,
+      "last_offgrid_utc": null,
+      "last_positive_start": "2018-01-31T23:55:00+00:00",
+      "month": "2018-01",
+      "month_candles": 8904,
+      "nonstandard_close_rows": [
+        {
+          "close_offset_us": 15836000,
+          "start_utc": "2018-01-04T03:00:00+00:00"
+        }
+      ],
+      "offgrid_rows": 0,
+      "offgrid_utc_days": [],
+      "receipt_utc": "2026-12-26T23:22:32.703603+00:00",
+      "relative_key": "data/spot/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2018-01.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "BNBUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 80,
+      "prior_daily_5m_sha256": "1a58b37efa1b44d77cf75a1c88bca7fff0db19bec82a668f1ff40db7b99d653a",
+      "first_count_matches_prior_daily_5m": true
+    },
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "9fd5360ceb877ee16d8cc446dea962b7f00736554058579a67d8dd56c72b0cb8",
+      "bytes": 340160,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "167ee718026763923b3dd47f99db8c59a36525e41ef7bf09bee9d5630a6ec05b",
+      "daily_count_turnover_conflict_days": [
+        "2018-02-07",
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "daily_parity": "quarantined_difference",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": "2018-02-09T09:58:15.787000+00:00",
+      "first_positive_start": "2018-02-01T00:00:00+00:00",
+      "first_trade_count": 184,
+      "irregular_clock_quarantine": true,
+      "last_offgrid_utc": "2018-02-10T05:58:15.787000+00:00",
+      "last_positive_start": "2018-02-28T23:55:00+00:00",
+      "month": "2018-02",
+      "month_candles": 7654,
+      "nonstandard_close_rows": [
+        {
+          "close_offset_us": 195786000,
+          "start_utc": "2018-02-08T00:25:00+00:00"
+        },
+        {
+          "close_offset_us": 104212000,
+          "start_utc": "2018-02-10T05:58:15.787000+00:00"
+        },
+        {
+          "close_offset_us": 999000,
+          "start_utc": "2018-02-11T04:00:00+00:00"
+        }
+      ],
+      "offgrid_rows": 241,
+      "offgrid_utc_days": [
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "receipt_utc": "2026-12-26T23:22:32.903011+00:00",
+      "relative_key": "data/spot/monthly/klines/BNBUSDT/5m/BNBUSDT-5m-2018-02.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "BNBUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 184,
+      "prior_daily_5m_sha256": "a55a56361320b04913b315f232c5fdf8bb0a4d3572e871c62fcc210766af304b",
+      "first_count_matches_prior_daily_5m": true
+    },
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "c08222ead41339fe656ac2e4389d365a0cadcc0e24c6e538bb76006e4e9ee5e0",
+      "bytes": 465740,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "0e4810cc35a40c0ed0314dbffd9ae0fae7b14721a46a493d686120556e1a1f75",
+      "daily_count_turnover_conflict_days": [],
+      "daily_parity": "exact",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": null,
+      "first_positive_start": "2018-01-01T00:00:00+00:00",
+      "first_trade_count": 435,
+      "irregular_clock_quarantine": true,
+      "last_offgrid_utc": null,
+      "last_positive_start": "2018-01-31T23:55:00+00:00",
+      "month": "2018-01",
+      "month_candles": 8904,
+      "nonstandard_close_rows": [
+        {
+          "close_offset_us": 14838000,
+          "start_utc": "2018-01-04T03:00:00+00:00"
+        }
+      ],
+      "offgrid_rows": 0,
+      "offgrid_utc_days": [],
+      "receipt_utc": "2026-12-26T23:22:32.722489+00:00",
+      "relative_key": "data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2018-01.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "BTCUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 435,
+      "prior_daily_5m_sha256": "2d6e1d3687798793d7c3c409b1a0899d780a94c9aade64b1ab54c475648f8d24",
+      "first_count_matches_prior_daily_5m": true
+    },
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "44bc33f321fbc4a4dd5c99bec7bbb4ca86e5cc33ddc6459610a18db7ae872c0b",
+      "bytes": 404071,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "037b2a4846cde6fb748aeb556e9dd84d964c1418097b979a2a4063fa3e9321e3",
+      "daily_count_turnover_conflict_days": [
+        "2018-02-05",
+        "2018-02-07",
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "daily_parity": "quarantined_difference",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": "2018-02-09T09:58:14.789000+00:00",
+      "first_positive_start": "2018-02-01T00:00:00+00:00",
+      "first_trade_count": 512,
+      "irregular_clock_quarantine": true,
+      "last_offgrid_utc": "2018-02-10T05:58:14.789000+00:00",
+      "last_positive_start": "2018-02-28T23:55:00+00:00",
+      "month": "2018-02",
+      "month_candles": 7654,
+      "nonstandard_close_rows": [
+        {
+          "close_offset_us": 194788000,
+          "start_utc": "2018-02-08T00:25:00+00:00"
+        },
+        {
+          "close_offset_us": 105210000,
+          "start_utc": "2018-02-10T05:58:14.789000+00:00"
+        },
+        {
+          "close_offset_us": 999000,
+          "start_utc": "2018-02-11T04:00:00+00:00"
+        }
+      ],
+      "offgrid_rows": 241,
+      "offgrid_utc_days": [
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "receipt_utc": "2026-12-26T23:22:32.914108+00:00",
+      "relative_key": "data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2018-02.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "BTCUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 512,
+      "prior_daily_5m_sha256": "a7301758a1d0540333213f8bff3c91e43fcbd19e271ee84caa3ce5f21d26ea65",
+      "first_count_matches_prior_daily_5m": true
+    },
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "de32d7db7914e3450d5d59a6e375d22e20413c4ba64f2eabc67dff0c1bada0bf",
+      "bytes": 437420,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "ed8483832f0db12c7d1e4ae57b6fb4a065a2d773b73e3b983cdabe3702e73b0b",
+      "daily_count_turnover_conflict_days": [],
+      "daily_parity": "exact",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": null,
+      "first_positive_start": "2018-01-01T00:00:00+00:00",
+      "first_trade_count": 281,
+      "irregular_clock_quarantine": true,
+      "last_offgrid_utc": null,
+      "last_positive_start": "2018-01-31T23:55:00+00:00",
+      "month": "2018-01",
+      "month_candles": 8904,
+      "nonstandard_close_rows": [
+        {
+          "close_offset_us": 14849000,
+          "start_utc": "2018-01-04T03:00:00+00:00"
+        }
+      ],
+      "offgrid_rows": 0,
+      "offgrid_utc_days": [],
+      "receipt_utc": "2026-12-26T23:22:32.708591+00:00",
+      "relative_key": "data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2018-01.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "ETHUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 281,
+      "prior_daily_5m_sha256": "9f5d445474200542d7d714c7e571314d18a3f43ab41c9b53f41176b452a863e1",
+      "first_count_matches_prior_daily_5m": true
+    },
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "7bba93a7553f65acb7a1be3ca7b2fcfce4a90b02e2e1b9ae3e90b61f9fc2ae06",
+      "bytes": 377005,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "cbbd7a4d7b529272d382e1aa25920d906e35e73bae29b6fd0b8c3235b018b9bf",
+      "daily_count_turnover_conflict_days": [
+        "2018-02-05",
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "daily_parity": "quarantined_difference",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": "2018-02-09T09:58:14.800000+00:00",
+      "first_positive_start": "2018-02-01T00:00:00+00:00",
+      "first_trade_count": 586,
+      "irregular_clock_quarantine": true,
+      "last_offgrid_utc": "2018-02-10T05:58:14.800000+00:00",
+      "last_positive_start": "2018-02-28T23:55:00+00:00",
+      "month": "2018-02",
+      "month_candles": 7654,
+      "nonstandard_close_rows": [
+        {
+          "close_offset_us": 194799000,
+          "start_utc": "2018-02-08T00:25:00+00:00"
+        },
+        {
+          "close_offset_us": 105199000,
+          "start_utc": "2018-02-10T05:58:14.800000+00:00"
+        },
+        {
+          "close_offset_us": 999000,
+          "start_utc": "2018-02-11T04:00:00+00:00"
+        }
+      ],
+      "offgrid_rows": 241,
+      "offgrid_utc_days": [
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "receipt_utc": "2026-12-26T23:22:33.072609+00:00",
+      "relative_key": "data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2018-02.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "ETHUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 586,
+      "prior_daily_5m_sha256": "40411b52ff96e03ad461673e35a7a102bd4fd2e7e0a9ff27c50c67f556b06fba",
+      "first_count_matches_prior_daily_5m": true
+    },
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "c1ee4ca17a0d57f2b7009a6387c816e42f6d92a797c37934070126ea60381d28",
+      "bytes": 365068,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "6438e666ca8f4f5b9f1f3eecdaaa62b36d64510b05d6b1a0663e05d9a4e11685",
+      "daily_count_turnover_conflict_days": [
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "daily_parity": "quarantined_difference",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": "2018-02-09T09:58:16.812000+00:00",
+      "first_positive_start": "2018-02-01T00:00:00+00:00",
+      "first_trade_count": 41,
+      "irregular_clock_quarantine": true,
+      "last_offgrid_utc": "2018-02-10T05:58:16.812000+00:00",
+      "last_positive_start": "2018-02-28T23:55:00+00:00",
+      "month": "2018-02",
+      "month_candles": 7653,
+      "nonstandard_close_rows": [
+        {
+          "close_offset_us": 196811000,
+          "start_utc": "2018-02-08T00:25:00+00:00"
+        },
+        {
+          "close_offset_us": 103187000,
+          "start_utc": "2018-02-10T05:58:16.812000+00:00"
+        },
+        {
+          "close_offset_us": 300999000,
+          "start_utc": "2018-02-11T03:55:00+00:00"
+        }
+      ],
+      "offgrid_rows": 241,
+      "offgrid_utc_days": [
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "receipt_utc": "2026-12-26T23:22:33.079427+00:00",
+      "relative_key": "data/spot/monthly/klines/LTCUSDT/5m/LTCUSDT-5m-2018-02.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "LTCUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 41,
+      "prior_daily_5m_sha256": "621e9ebeedbaa4b9902184cbd4d1da2f49268ac668939d9d30770764797944bf",
+      "first_count_matches_prior_daily_5m": true
+    },
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "7e979854385dc8aae6de10e9847a868e58a634b4190c3ed46d5feeecf342f3df",
+      "bytes": 391033,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "e7674aeadc4db54b458d2d0ef66449c581748268cbc3485a05ceec16303d4cf8",
+      "daily_count_turnover_conflict_days": [],
+      "daily_parity": "exact",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": null,
+      "first_positive_start": "2018-01-01T00:00:00+00:00",
+      "first_trade_count": 45,
+      "irregular_clock_quarantine": true,
+      "last_offgrid_utc": null,
+      "last_positive_start": "2018-01-31T23:55:00+00:00",
+      "month": "2018-01",
+      "month_candles": 8904,
+      "nonstandard_close_rows": [
+        {
+          "close_offset_us": 16326000,
+          "start_utc": "2018-01-04T03:00:00+00:00"
+        }
+      ],
+      "offgrid_rows": 0,
+      "offgrid_utc_days": [],
+      "receipt_utc": "2026-12-26T23:22:32.889200+00:00",
+      "relative_key": "data/spot/monthly/klines/NEOUSDT/5m/NEOUSDT-5m-2018-01.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "NEOUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 45,
+      "prior_daily_5m_sha256": "835bde69883c10b36ba73eb9bc804ee47e986ed1d336b138f3e850cc109974ad",
+      "first_count_matches_prior_daily_5m": true
+    },
+    {
+      "archive_integrity_verified": true,
+      "archive_sha256": "85c78411d432e90b73f7949f7da83772022c57493dee058c522bf6b8b65fa684",
+      "bytes": 346215,
+      "checksum_reused_from_verified_v2": true,
+      "daily_archive_sha256": "c32904345d15a1900dd8b99552bffdb89278967bfb19189ec3d507ed88e16b5f",
+      "daily_count_turnover_conflict_days": [
+        "2018-02-05",
+        "2018-02-07",
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "daily_parity": "quarantined_difference",
+      "day_candles": 288,
+      "first_day_daily_parity": "exact",
+      "first_offgrid_utc": "2018-02-09T09:58:16.268000+00:00",
+      "first_positive_start": "2018-02-01T00:00:00+00:00",
+      "first_trade_count": 170,
+      "irregular_clock_quarantine": true,
+      "last_offgrid_utc": "2018-02-10T05:58:16.268000+00:00",
+      "last_positive_start": "2018-02-28T23:55:00+00:00",
+      "month": "2018-02",
+      "month_candles": 7653,
+      "nonstandard_close_rows": [
+        {
+          "close_offset_us": 196267000,
+          "start_utc": "2018-02-08T00:25:00+00:00"
+        },
+        {
+          "close_offset_us": 103731000,
+          "start_utc": "2018-02-10T05:58:16.268000+00:00"
+        },
+        {
+          "close_offset_us": 300999000,
+          "start_utc": "2018-02-11T03:55:00+00:00"
+        }
+      ],
+      "offgrid_rows": 241,
+      "offgrid_utc_days": [
+        "2018-02-09",
+        "2018-02-10"
+      ],
+      "receipt_utc": "2026-12-26T23:22:33.079806+00:00",
+      "relative_key": "data/spot/monthly/klines/NEOUSDT/5m/NEOUSDT-5m-2018-02.zip",
+      "request_manifest_sha256": "b91f36f47491f5d3522c9c1dc478ebaee6d3bcd380b2fd68c920bac1b1ca425d",
+      "scope": "raw local only; price fields not inspected",
+      "score_ready": false,
+      "source": "https://s3-ap-northeast-1.amazonaws.com/data.binance.vision/",
+      "state": "active",
+      "symbol": "NEOUSDT",
+      "timestamp_units": "ms",
+      "prior_daily_5m_first_count": 170,
+      "prior_daily_5m_sha256": "353cd7a814e54adee566fbcf6895ebc920f0c2b8d1a8ce9cc9dd5e9025e69295",
+      "first_count_matches_prior_daily_5m": true
+    }
+  ],
+  "note": "All 12 exact checksums cached privately. First boundary count matches previous daily 5m archive. Nonstandard candle closes, shifted grids and daily disagreements quarantine score use, not automatic first-bar exclusion; preserve actual timestamps and do not round. No raw price files shared. Boundary request seed not actual list.",
+  "source_context": {
+    "source": "https://www.binance.com/en/support/announcement/detail/360000737572",
+    "source_metadata": {
+      "state": "publication_metadata_verified",
+      "article_code": "360000737572",
+      "publication_utc": "2018-02-09T09:03:27Z",
+      "title": "System Upgrade Complete",
+      "body_sha256": "97bd0bf15e96f8484237af76d57e96737667027986867a88f4bf85733e3c2f1d",
+      "response_sha256": "232eb8f3baefc527045958359bcfbb87db026ea0ab4767cfbef901622eaeaa42",
+      "revision_history_verified": false,
+      "historical_receipt_verified": false,
+      "endpoint": "https://www.binance.com/bapi/composite/v1/public/cms/article/detail/query?articleCode=360000737572",
+      "retrieved_utc": "2026-12-26T23:22:48.255317+00:00"
+    },
+    "expected_trading_resume": "2018-02-09T10:00:00Z",
+    "scope": "Official exchange upgrade-complete notice coincides with observed shifted bar interval. Expected resume is not proof of actual execution time or exact cause; do not round or bridge clocks."
+  }
+}
