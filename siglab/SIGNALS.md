@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-26 09:46 UTC
+Updated 2026-12-26 10:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-26 09:46 UTC
 
 ## Latest signals
 
+- 26 Dec 10:00 SUIUSD buy S4 @ 0.5755 SL 0.570279 → open
 - 26 Dec 08:45 LINKUSD buy S4 @ 7.804 SL 7.7441 → open
 - 26 Dec 06:30 LTCUSD sell S4 @ 41.68 SL 42.023 → open
 - 26 Dec 06:00 ADAUSD sell S4 @ 0.1278 SL 0.12905 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 311 closed, avg -0.02R, 65% won.
@@ -171,4 +172,3 @@ Updated 2026-12-26 09:46 UTC
 - 25 Dec 13:30 SOLUSD buy S3 @ 61.38 SL 60.91 → closed TP1+BE +0.23R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 205 closed, avg +0.04R, 66% won.
 - 25 Dec 13:30 BTCUSD buy S3 @ 49553.0 SL 49139.88 → closed SL -1.02R. Stopped out after 104 min. Price never reached TP1 (best was 0.8R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 210 closed, avg +0.03R, 66% won.
 - 25 Dec 13:15 LINKUSD sell S7 @ 7.883 SL 7.9413 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 98 closed, avg -0.16R, 60% won.
-- 25 Dec 13:15 LINKUSD buy S3 @ 7.883 SL 7.8247 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 206 closed, avg +0.04R, 66% won.

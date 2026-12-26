@@ -5,7 +5,7 @@
 "since": "2026-12-26T03:01:04.835608+00:00",
 "previous": "WATCH",
 "reasons": [
-"hourly volatility is unusually compressed (0th percentile): squeezes often end in a burst (untested here)",
+"hourly volatility is unusually compressed (1th percentile): squeezes often end in a burst (untested here)",
 "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
 ],
 "plain": "Big-move risk, direction unknown. Watch only: no tested rule is calling a trade.",
@@ -35,14 +35,6 @@
 "open_calls": [],
 "closed_calls": [],
 "pending": [
-{
-"t": "2026-12-19T09:00:00+00:00",
-"price": 3663.6,
-"horizon": "hold",
-"thr": 0.03,
-"watch": false,
-"p": null
-},
 {
 "t": "2026-12-19T10:00:00+00:00",
 "price": 3663.9,
@@ -1190,14 +1182,6 @@
 {
 "t": "2026-12-25T09:00:00+00:00",
 "price": 3643.5,
-"horizon": "swing",
-"thr": 0.01,
-"watch": false,
-"p": 0.081
-},
-{
-"t": "2026-12-25T09:00:00+00:00",
-"price": 3643.5,
 "horizon": "hold",
 "thr": 0.03,
 "watch": false,
@@ -1510,14 +1494,6 @@
 {
 "t": "2026-12-26T05:00:00+00:00",
 "price": 3645.2,
-"horizon": "day",
-"thr": 0.004,
-"watch": true,
-"p": 0.019
-},
-{
-"t": "2026-12-26T05:00:00+00:00",
-"price": 3645.2,
 "horizon": "swing",
 "thr": 0.01,
 "watch": false,
@@ -1602,29 +1578,53 @@
 "thr": 0.03,
 "watch": false,
 "p": null
+},
+{
+"t": "2026-12-26T09:00:00+00:00",
+"price": 3646.0,
+"horizon": "day",
+"thr": 0.004,
+"watch": true,
+"p": 0.028
+},
+{
+"t": "2026-12-26T09:00:00+00:00",
+"price": 3646.0,
+"horizon": "swing",
+"thr": 0.01,
+"watch": false,
+"p": 0.03
+},
+{
+"t": "2026-12-26T09:00:00+00:00",
+"price": 3646.0,
+"horizon": "hold",
+"thr": 0.03,
+"watch": false,
+"p": null
 }
 ],
 "forward": {
 "day": {
-"n": 972,
+"n": 973,
 "big": 124,
-"watch_n": 236,
+"watch_n": 237,
 "watch_big": 20,
-"brier": 106.85764799999997,
+"brier": 106.85800899999997,
 "brier_base": 0.0,
-"scout_n": 972
+"scout_n": 973
 },
 "swing": {
-"n": 952,
+"n": 953,
 "big": 213,
 "watch_n": 262,
 "watch_big": 83,
-"brier": 187.53381100000047,
+"brier": 187.54037200000047,
 "brier_base": 0.0,
-"scout_n": 952
+"scout_n": 953
 },
 "hold": {
-"n": 800,
+"n": 801,
 "big": 146,
 "watch_n": 0,
 "watch_big": 0,
@@ -1634,7 +1634,7 @@
 }
 },
 "calls_record": {},
-"runs": 3998,
+"runs": 3999,
 "created": "2026-11-15T06:42:38",
-"last_run": "2026-12-26T09:46:14.869936+00:00"
+"last_run": "2026-12-26T10:01:09.750286+00:00"
 }
