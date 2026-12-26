@@ -1995,7 +1995,7 @@ window.__omegaCostShare = function(commPct, plan){ var c = +commPct; if(!(c >= 0
 <!-- Mobile header (logo + hamburger) -->
 <header class="mobile-header">
 <button class="hamburger" id="hamburgerBtn" aria-label="Toggle menu">☰</button>
-<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.127 · build 2026-12-25 03:00 UTC</small></div>
+<div class="mh-brand"><span class="mh-glyph">Ω</span> OMEGA <small>v6.5.128 · build 2026-12-26 01:30 UTC</small></div>
 </header>
 <!-- Sidebar -->
 <nav class="sidebar" id="sidebar">
@@ -3612,7 +3612,7 @@ The Daily Plan is grade C. Research, backtests and forward records now run outsi
 <div style="display:grid;grid-template-columns:repeat(auto-fit,minmax(min(260px,100%),1fr));gap:12px;">
 <div style="border:1px solid var(--border);border-radius:10px;padding:12px;">
 <b style="font-size:12.5px;">🌐 Network</b>
-<p class="hint" style="margin:4px 0 8px;">Market data comes from Binance public endpoints (no API keys, read-only). Webhooks are configured in the card above.</p>
+<p class="hint" style="margin:4px 0 8px;">Market data comes from Binance public endpoints (no API keys, read-only). Webhooks are configured in the card below.</p>
 <div id="netStatus" class="hint" style="margin-bottom:6px;">Status: not tested yet.</div>
 <button class="btn-ghost" onclick="omegaNetTest()">Test data connection</button>
 </div>
@@ -11793,7 +11793,7 @@ setInterval(renderOverview, 30000);
   // surviving a reload, repeats folded into one line), with what to do, and shown with the
   // self-test and storage state under Settings → Diagnostics. Anything that looks like a key or
   // token is blanked before it is stored.
-  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.127 \u00b7 build 2026-12-25 03:00 UTC';   // rewritten by the build stamp on every release
+  var DKEY = 'omega_diag_log_v1', BUILD_STAMP = 'v6.5.128 \u00b7 build 2026-12-26 01:30 UTC';   // rewritten by the build stamp on every release
   function redact(s){ return String(s==null?'':s).replace(/((?:api_?key|apikey|key|token|secret|auth|password)=)[^&\s"']+/gi,'$1…').replace(/sk-ant-[A-Za-z0-9_\-]+/g,'sk-ant-…').replace(/Bearer\s+[A-Za-z0-9._\-]+/g,'Bearer …').slice(0,300); }
   function fixFor(msg){ var m = String(msg);
     if(/quota|QuotaExceeded/i.test(m)) return 'Storage full: old simulated journal rows move to the archive automatically; export a backup if this repeats.';
@@ -23717,7 +23717,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function lsSet(k,v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
   var LAST_KEY = 'omega_research_pkg_last_v1';
   function L(){ return window.OMEGA_LAB; }
-  var BUILD = 'v6.5.127 \u00b7 build 2026-12-25 03:00 UTC';   // rewritten by the build stamp on every release
+  var BUILD = 'v6.5.128 \u00b7 build 2026-12-26 01:30 UTC';   // rewritten by the build stamp on every release
   function buildStamp(){ return BUILD; }
   function status(row){
     if(!row) return 'NOT TESTED';
@@ -25256,7 +25256,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       (mine.length ? '<div style="overflow-x:auto;"><table class="creed-events"><thead><tr><th>When (your time)</th><th>Currency</th><th>Release</th><th>In</th></tr></thead><tbody>'+mine.slice(0, 12).map(function(e){ var h = (e.t - now)/3600e3;
         return '<tr><td class="mono">'+esc(when(e.t))+'</td><td><b>'+esc(e.ccy)+'</b></td><td>'+esc(e.title)+'</td><td class="mono">'+(h < 0 ? 'just released' : h < 1 ? Math.round(h*60)+' min' : h < 48 ? Math.round(h)+' h' : Math.round(h/24)+' d')+'</td></tr>'; }).join('')+'</tbody></table></div>'
         : '<p class="hint">No high-impact release left this week'+(sym ? ' for '+esc(cs.join(' or ')) : '')+'.</p>') +
-      '<p class="hint">This week’s high-impact releases only, loaded '+esc(L ? L.ago(cache.at) : '')+'. Unscheduled news — outages, hacks, regulators, wars — is not on any calendar.</p>';
+      '<p class="hint">High-impact releases only, loaded '+esc(L ? L.ago(cache.at) : '')+'. Unscheduled news — outages, hacks, regulators, wars — is not on any calendar.</p>';
   }
   window.OMEGA_EVENTS = { parse:parse, currencies:currencies, windowAt:windowAt, windowFor:windowFor, events:events, refresh:refresh, text:text, render:render, BEFORE:BEFORE, AFTER:AFTER,
     __set:function(list, at){ cache = list ? { at:at || Date.now(), list:list } : null; } };
@@ -27780,6 +27780,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
 .an-deep{ display:flex; gap:12px; justify-content:space-between; align-items:flex-start; flex-wrap:wrap; margin:18px 0 12px; padding:14px 16px; border-radius:14px; border:1px solid var(--border); background:var(--panel); }
 </style>
 <style id="hubCss">
+.btn-primary{ min-height:40px; padding:8px 16px; border-radius:10px; }
 .btn-primary, .ad-btn.primary, .btn.primary{ box-shadow:0 0 0 1px var(--gold), 0 0 16px -5px var(--gold); transition:box-shadow .2s ease, transform .12s ease, filter .2s ease; }
 .btn-primary:hover, .ad-btn.primary:hover, .btn.primary:hover{ box-shadow:0 0 0 1px var(--gold), 0 0 24px -3px var(--gold); filter:brightness(1.06); }
 .btn-outline, .ad-btn, .an-seg button, .bt-filter button, .ad-link{ transition:box-shadow .2s ease, border-color .2s ease, color .2s ease, transform .12s ease; }
@@ -28483,7 +28484,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     A.pools = A.pools.filter(function(p){ return p.atrs <= 12 && Math.abs(p.dist) > 1e-6; });
     // merge pools closer than a quarter ATR (the stronger label wins; weights add up)
     A.pools.sort(function(a, b){ return a.price - b.price; }); var merged = [];
-    A.pools.forEach(function(p){ var m = merged[merged.length-1]; if(m && m.side === p.side && Math.abs(p.price - m.price) < 0.25*atr){ if(p.w > m.w){ m.kind = p.kind; m.label = p.label; m.touches = p.touches; } m.w += p.w; m.also = (m.also || []).concat([p.label]); } else merged.push(Object.assign({}, p)); });
+    A.pools.forEach(function(p){ var m = merged[merged.length-1]; if(m && m.side === p.side && Math.abs(p.price - m.price) < 0.25*atr){ var o = p.label; if(p.w > m.w){ o = m.label; m.kind = p.kind; m.label = p.label; m.touches = p.touches; } m.w += p.w; m.also = (m.also || []).concat(o).filter(function(x){ return x !== m.label; }); } else merged.push(Object.assign({}, p)); });
     A.pools = merged;
     A.above = A.pools.filter(function(p){ return p.side === 'above'; }).sort(function(a, b){ return a.price - b.price; });
     A.below = A.pools.filter(function(p){ return p.side === 'below'; }).sort(function(a, b){ return b.price - a.price; });
@@ -28928,15 +28929,16 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
       trade. A result that only survives perfect fills is fragile. It reads records; it changes nothing. */
 (function(){
   'use strict';
-  var H = 3600e3, KT = 'omega_truth_v1', state = { last:null };
+  var H = 3600e3, KT = 'omega_truth_v1', state = { last:null }, since = Date.now(), hid = 0;   // v6.5.128: time OMEGA was closed or hidden is not the feeds being late
+  document.addEventListener('visibilitychange', function(){ if(document.hidden) hid = Date.now(); else if(hid && Date.now() - hid > 10*60e3) since = Date.now(); });
   function el(id){ return document.getElementById(id); }
   function esc(t){ return String(t).replace(/[&<>"]/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; }); }
   function load(k){ try{ return JSON.parse(localStorage.getItem(k) || 'null'); }catch(e){ return null; } }
   function save(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
   function ago(ms){ if(ms == null) return 'never'; var m = Math.round(ms/60e3); return m < 60 ? m + ' min ago' : m < 2880 ? Math.round(m/60) + ' h ago' : Math.round(m/1440) + ' days ago'; }
   // ── 1. data check (pure, given the Operator and the reads) ──
-  function jobsCheck(jobs, st, now){ return (jobs || []).map(function(j){ var s = (st || {})[j.id] || {}, every = typeof j.every === 'function' ? H : (+j.every || H), age = s.last ? now - s.last : null, on = s.enabled !== false;
-      var status = !on ? 'off' : !s.last ? 'never run' : /^Problem/.test(s.result || '') ? 'failing' : age > 2*every + 10*60e3 ? 'overdue' : 'fresh';
+  function jobsCheck(jobs, st, now, since){ return (jobs || []).map(function(j){ var s = (st || {})[j.id] || {}, every = typeof j.every === 'function' ? H : (+j.every || H), age = s.last ? now - s.last : null, on = s.enabled !== false;
+      var status = !on ? 'off' : !s.last ? 'never run' : /^Problem/.test(s.result || '') ? 'failing' : age > 2*every + 10*60e3 ? (now - (since || 0) > 2*every + 10*60e3 ? 'overdue' : 'catching up') : 'fresh';
       return { id:j.id, label:j.label || j.id, age:age, status:status, result:s.result || '' }; }); }
   function readsCheck(reads, now){ var out = []; Object.keys(reads || {}).forEach(function(sym){ var A = reads[sym]; if(!A) return; if(A.err){ out.push({ sym:sym, ok:false, issues:['could not be read (' + A.err + ')'], prem:null, candleAge:null }); return; }   // v6.5.97: a failed read is a problem, not something to skip
       var candleAge = A.lastH != null ? now - (A.lastH + 1)*H : null, prem = A.pos && A.pos.premium != null ? A.pos.premium : null, issues = [];
@@ -28955,7 +28957,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function run(){ var now = Date.now(), O = window.OMEGA_OPERATOR, reads = {};
     try{ var r1 = window.OMEGA_MREAD.state().reads || {}; Object.keys(r1).forEach(function(k){ reads[k] = r1[k]; }); }catch(e){}
     try{ var r2 = window.OMEGA_DPLAN.state().reads || {}; Object.keys(r2).forEach(function(k){ if(!reads[k] || (r2[k] && r2[k].at > reads[k].at)) reads[k] = r2[k]; }); }catch(e){}
-    var J = O && O.jobs ? jobsCheck(O.jobs(), (O.state() || {}).jobs, now) : [], R = readsCheck(reads, now), bot = load('omega_rguard_bot_v1'), T = load(KT) || {}, btc = btcPrice();
+    var J = O && O.jobs ? jobsCheck(O.jobs(), (O.state() || {}).jobs, now, since) : [], R = readsCheck(reads, now), bot = load('omega_rguard_bot_v1'), T = load(KT) || {}, btc = btcPrice();
     if(bot && btc && !(T.btc0 > 0)){ T = { t0:now, btc0:btc, eq0:bot.eq }; save(KT, T); }
     var bad = J.filter(function(j){ return j.status === 'overdue' || j.status === 'failing'; }), badR = R.filter(function(r){ return !r.ok; });
     state.last = { at:now, jobs:J, reads:R, bad:bad, badR:badR, base:baseline(bot, T, btc), stress:stress(bot) };
@@ -28967,8 +28969,8 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     h += '<p class="dp-p ' + (ok ? 'up' : 'dn') + '"><b>' + (ok ? 'Everything checked is live and consistent.' : (L.bad.length + L.badR.length) + ' problem' + (L.bad.length + L.badR.length === 1 ? '' : 's') + ' found.') + '</b> ' + L.jobs.filter(function(j){ return j.status === 'fresh'; }).length + ' of ' + L.jobs.length + ' Autopilot jobs fresh; ' + L.reads.filter(function(r){ return r.ok; }).length + ' of ' + L.reads.length + ' markets read with current candles and sane prices.</p>';
     if(L.bad.length) h += '<table class="mr-tab"><tr><th>Late or failing</th><th>Last run</th></tr>' + L.bad.map(function(j){ return '<tr><td>' + esc(j.label) + '<br><span class="hint">' + esc(j.result.slice(0, 120)) + '</span></td><td class="dn">' + esc(j.status) + ', ' + ago(j.age) + '</td></tr>'; }).join('') + '</table>';
     if(L.badR.length) h += '<table class="mr-tab"><tr><th>Market</th><th>Problem</th></tr>' + L.badR.map(function(r){ return '<tr><td>' + esc(r.sym.replace('USDT', '')) + '</td><td class="dn">' + esc(r.issues.join('; ')) + '</td></tr>'; }).join('') + '</table>';
-    var never = L.jobs.filter(function(j){ return j.status === 'never run'; }).length, off = L.jobs.filter(function(j){ return j.status === 'off'; }).length;
-    if(never || off) h += '<p class="hint">' + (never ? never + ' job' + (never === 1 ? ' has' : 's have') + ' not run yet (normal right after opening). ' : '') + (off ? off + ' switched off on the Autopilot page.' : '') + '</p>';
+    var cu = L.jobs.filter(function(j){ return j.status === 'catching up'; }).length, never = L.jobs.filter(function(j){ return j.status === 'never run'; }).length, off = L.jobs.filter(function(j){ return j.status === 'off'; }).length;
+    if(cu || never || off) h += '<p class="hint">' + (cu ? cu + ' catching up: OMEGA was closed when due. ' : '') + (never ? never + ' job' + (never === 1 ? ' has' : 's have') + ' not run yet (normal right after opening). ' : '') + (off ? off + ' switched off on the Autopilot page.' : '') + '</p>';
     h += '<p class="hint">Checked ' + ago(Date.now() - L.at) + '. A candle older than 2 hours means a feed stopped; a futures price more than 0.5% from the spot index means something is off.</p></div>'; return h; }
   function baseHtml(){ var L = state.last; if(!L) return ''; var B = L.base, S = L.stress, pc = function(x){ return (x >= 0 ? '+' : '') + (x*100).toFixed(2) + '%'; }, h = '<div class="dp-card"><h3 class="dp-h">Is the bot worth it?</h3>';
     h += B ? '<table class="mr-tab"><tr><td>Growth Bot since ' + new Date(B.since).toISOString().slice(0, 10) + '</td><td><b class="' + (B.bot >= 0 ? 'up' : 'dn') + '">' + pc(B.bot) + '</b></td></tr><tr><td>Holding BTC over the same time</td><td>' + pc(B.btc) + '</td></tr><tr><td>Cash</td><td>0.00%</td></tr></table><p class="dp-p">' + (Math.abs(B.bot - B.btc) < 5e-5 ? 'Level so far: too early to compare.' : B.beats ? 'So far the signals beat simply holding BTC.' : 'So far simply holding BTC did better: the signals have not yet added anything.') + ' Early weeks prove nothing either way.</p>' : '<p class="hint">The baseline starts the first time BTC has been read while the bot exists.</p>';
@@ -30161,7 +30163,7 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
   /* v6.5.127, a test: what was on record at the last unusual 5-minute move, from the server. never which way next */
   function whyIt(){ var y = N && N.why, m = 'margin:0 0 8px'; if(!y.looked_utc) return '<p class="hn-say">Still starting. It looks every 5 minutes.</p>';
     return (y.cards.length ? y.cards.map(function(c){ return '<p class="hn-say" style="margin-bottom:2px"><b>' + esc(c.market) + '</b> ' + pc(c.move_pct) + ' in 5 minutes. ' + esc(c.none ? 'No reason on record.' : c.why.join('. ') + '.') + '</p><p class="om-meta" style="' + m + '">' + esc(when(c)) + ' \u00b7 ' + c.times_usual + '\u00d7 usual.' + esc((c.also.length ? ' At the same time: ' + c.also.join('. ') + '.' : '') + (c.not_checked.length ? ' Not available then: ' + c.not_checked.join(', ') + '.' : '')) + '</p>'; }).join('') + '<p class="hn-say">' + esc(y.after) + '</p>' : '<p class="hn-say">No unusual 5-minute move in the last 4 hours.</p>') +
-      '<p class="om-meta" style="margin:0">A test: ' + y.saved + ' of ' + y.needs + ' big moves saved. A reason here was on record then, not proof.' + (y.missing.length ? '<br>Not available now: ' + esc(y.missing.map(function(q){ return q.what; }).join(', ')) + '.' : '') + '</p>'; }
+      '<p class="om-meta" style="margin:0">A test: ' + y.saved + ' of ' + y.needs + ' big moves saved. A reason here was on record then, not proof.' + (y.missing.length ? '<br>Not checked now: ' + esc(y.missing.map(function(q){ return q.what; }).join(', ')) + '.' : '') + '</p>'; }
   function draw(){ var h = el('homeNow'); if(!h) return; var x = card('Moving now', 'all day and night', moving()) + (N && N.why ? card('Why it moved', 'a test', whyIt()) : '') + card('The next hour', 'a range', hour()) + card('What\u2019s next', 'official dates', due()); if(h.__h !== x){ h.__h = x; h.innerHTML = x; } }
   async function j(u){ var r = await fetch(u, { cache:'no-store' }); if(!r.ok) throw 0; return r.json(); }
   async function pull(){ if(busy || document.hidden || !window.OMEGA_LAPI) return; busy = true; var b = window.OMEGA_LAPI.root(), ok = 0;
@@ -30202,7 +30204,7 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
     if(ck.length) h += '<details><summary>What it has learned (by market state)</summary>' + ck.map(function(k){ var q = k.split(' | '); return '<div class="sa-sub">' + esc(NM[q[0]] || q[0]) + ', ' + esc(q[1]) + ': ' + C[k].n + ' closed, ' + sg(C[k].avg_R) + 'R</div>'; }).join('') + '</details>';
     h += sigs.map(function(x){ var d = new Date(x.logged_ms), st = x.state || {}, cls = x.status === 'closed' ? 'closed' : 'running';
       return '<div class="sa-sig"><div class="sa-top"><b>' + esc(x.symbol) + ' ' + esc(String(x.side).toUpperCase()) + ' · ' + esc(NM[x.setup] || x.setup) + '</b><span class="sa-st ' + cls + '">' + esc(x.status) + '</span></div>'
-        + '<div class="sa-sub">' + d.toLocaleString([], {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'}) + ' · entry ~' + esc(x.ref_price) + ' · stop ' + esc(x.stop) + ' · TP1 ' + esc((x.targets || [])[0]) + ' · TP5 ' + esc((x.targets || [])[4])
+        + '<div class="sa-sub">' + d.toLocaleString([], {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'}) + ' · entry ~' + esc(x.ref_price) + ' · stop ' + esc(x.stop) + (x.targets || []).slice(0, 3).map(function(t, i){ return t == null ? '' : ' · TP' + (i + 1) + ' ' + esc(t); }).join('')
         + (st.trend ? '<br>Market then: trend ' + esc(st.trend) + ', volatility ' + esc(st.vol) + ', ' + esc(st.session) + ' session' : '') + ' · ' + esc(x.grade_at_issue || 'PAPER') + (x.sent ? '' : ' · logged only') + '</div>'
         + (x.status === 'closed' ? '<div class="sa-res"><span class="' + (x.R_ladder > 0 ? 'sa-win' : (x.R_ladder < 0 ? 'sa-loss' : '')) + '">' + esc(x.outcome) + ' ' + sg(x.R_ladder) + 'R</span>' + (x.review ? ' — ' + esc(x.review) : '') + '</div>' : '') + '</div>'; }).join('')
       + (sigs.length ? '' : '<p class="sa-msg">No signals yet.</p>') + '</div>';

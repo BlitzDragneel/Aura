@@ -2,7 +2,7 @@
 export const CALENDAR = `utc,market,event,status,source,trinidad,type,note
 2026-12-24,ALL,"Christmas Eve: US markets close early, thin trading",official,"gov.uk bank holidays, NYSE holidays",all day,thin,
 2026-12-24 23:30,JPY,Tokyo inflation (December),official,stat.go.jp,Thu 24 Dec 2026 07:30 PM,inflation,"Date official, usual time"
-2026-12-25,ALL,Christmas Day: closed,official,"gov.uk bank holidays, NYSE holidays",all day,thin,
+2026-12-25,ALL,"Christmas Day: stocks, gold and currencies closed",official,"gov.uk bank holidays, NYSE holidays",all day,thin,
 2026-12-27 23:50,JPY,"Bank of Japan summary of opinions, 17-18 December",official,boj.or.jp,Sun 27 Dec 2026 07:50 PM,minutes,"Date official, usual time"
 2026-12-28,GBP,London closed (Boxing Day holiday),official,"gov.uk bank holidays, NYSE holidays",all day,thin,
 2026-12-30 19:00,USD,Fed minutes of the 8-9 December meeting,official,federalreserve.gov,Wed 30 Dec 2026 03:00 PM,minutes,
@@ -10,7 +10,7 @@ export const CALENDAR = `utc,market,event,status,source,trinidad,type,note
 2026-12-31,ALL,New Year's Eve: thin trading,official,"gov.uk bank holidays, NYSE holidays",all day,thin,
 2027-01-01,GBP,UK household energy price cap rises,official,read at fxstreet.com,all day,policy,
 2027-01-01,CAD USD,"US threat to raise tariffs on Canadian cars, trucks and parts to 50%. No order signed as of 22 December",expected,"globalnews.ca, 22 Dec 2026",all day,policy,
-2027-01-01,ALL,New Year's Day: closed,official,"gov.uk bank holidays, NYSE holidays",all day,thin,
+2027-01-01,ALL,"New Year's Day: stocks, gold and currencies closed",official,"gov.uk bank holidays, NYSE holidays",all day,thin,
 2027-01-05 07:30,CHF,Swiss inflation (December),official,bfs.admin.ch,Tue 05 Jan 2027 03:30 AM,inflation,
 2027-01-05 13:00,EUR,"German inflation, first estimate (December)",expected,Bigdata.com,Tue 05 Jan 2027 09:00 AM,inflation,
 2027-01-05 15:00,USD,"US factory survey, ISM (December)",expected,"financecalendar.com, Bigdata.com",Tue 05 Jan 2027 11:00 AM,other,
