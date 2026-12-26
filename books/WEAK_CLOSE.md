@@ -1,6 +1,6 @@
 # Weak close, on paper
 
-Updated 2026-12-25 05:01 UTC. No real money. If the day closes in the lowest fifth of its range, buy that close; sell at the first close above the
+Updated 2026-12-26 05:01 UTC. No real money. If the day closes in the lowest fifth of its range, buy that close; sell at the first close above the
 day before's high, or after 10 trading days. Judged once, at 40 finished US500 trades (about 30 a year).
 
 ## US500

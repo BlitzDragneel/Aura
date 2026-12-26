@@ -36,6 +36,43 @@
     "holds": "price should be higher when the time is up",
     "level": null
    }
+  },
+  "386e35382cda43d1": {
+   "id": "386e35382cda43d1",
+   "strategy": "panic_h1",
+   "sym": "PIUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 90.626715,
+   "price": 0.05517137,
+   "placed_at": "2026-12-26T05:00:00+00:00",
+   "expires_at": "2026-12-26T08:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.02758569,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-26T04:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -5.4% <= own q10 -5.0%; sigma 0.72%",
+   "valid_for_bars": 3,
+   "ref_price": 0.05597,
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-26T05:01:35.165776+00:00",
+    "enters": "if it falls to 0.05517 before Dec 26, 4:00 AM",
+    "why": "fell 5.4% in 24 hours, among its own worst tenth of days (5.0% or more). Such falls often overshoot",
+    "out": "at 0.02759 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "36 won, 58 lost, -3.73% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
   }
  },
  "positions": {
@@ -92,47 +129,6 @@
    "entry_bar": "2026-12-01T23:00:00+00:00",
    "tf": "1h",
    "src_tf": "1h"
-  },
-  "72a7769b05c547a8": {
-   "id": "72a7769b05c547a8",
-   "strategy": "panic_h1",
-   "sym": "DNAUSDT",
-   "side": "long",
-   "qty": 39.155611,
-   "entry": 0.12769562,
-   "entry_time": "2026-12-25T05:00:00+00:00",
-   "exit_due": "2026-12-26T05:00:00+00:00",
-   "stop_price": 0.06384781,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r24 -8.6% <= own q10 -6.5%; sigma 1.28%",
-   "entry_bar": "2026-12-25T04:00:00+00:00",
-   "tf": "1h",
-   "src_tf": "1h",
-   "plan": {
-    "written": "2026-12-25T02:01:35.482380+00:00",
-    "enters": "if it falls to 0.1277 before Dec 25, 1:00 AM",
-    "why": "fell 8.6% in 24 hours, among its own worst tenth of days (6.5% or more). Such falls often overshoot",
-    "out": "at 0.06385 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "34 won, 58 lost, -3.98% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-25T05:01:37.042839+00:00",
-   "entry_late_min": 1.6,
-   "entry_reach_price": 0.1277
   },
   "a2c88aa917c14089": {
    "id": "a2c88aa917c14089",
@@ -24815,13 +24811,55 @@
    "exit_late_min": 1.6,
    "exit_reach_price": 0.8721,
    "pnl_reach_usdt": 0.352538
+  },
+  {
+   "id": "72a7769b05c547a8",
+   "strategy": "panic_h1",
+   "sym": "DNAUSDT",
+   "side": "long",
+   "qty": 39.155611,
+   "entry": 0.12769562,
+   "entry_time": "2026-12-25T05:00:00+00:00",
+   "exit_due": "2026-12-26T05:00:00+00:00",
+   "stop_price": 0.06384781,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "limit",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "closed",
+   "exit": 0.1366,
+   "exit_time": "2026-12-26T05:00:00+00:00",
+   "exit_reason": "time",
+   "pnl_usdt": 0.345156,
+   "note": "r24 -8.6% <= own q10 -6.5%; sigma 1.28%",
+   "entry_bar": "2026-12-25T04:00:00+00:00",
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-25T02:01:35.482380+00:00",
+    "enters": "if it falls to 0.1277 before Dec 25, 1:00 AM",
+    "why": "fell 8.6% in 24 hours, among its own worst tenth of days (6.5% or more). Such falls often overshoot",
+    "out": "at 0.06385 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "34 won, 58 lost, -3.98% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   },
+   "entry_acted_at": "2026-12-25T05:01:37.042839+00:00",
+   "entry_late_min": 1.6,
+   "entry_reach_price": 0.1277,
+   "exit_acted_at": "2026-12-26T05:01:34.857810+00:00",
+   "exit_late_min": 1.6,
+   "exit_reach_price": 0.1366,
+   "pnl_reach_usdt": 0.343473
   }
  ],
- "last_bar": "2026-12-26T03:00:00+00:00",
+ "last_bar": "2026-12-26T04:00:00+00:00",
  "seen": [
-  "panic_h1|0GUSDT|2026-12-21T00:00:00+00:00",
-  "panic_h1|TRBUSDT|2026-12-21T00:00:00+00:00",
-  "panic_h1|BIOUSDT|2026-12-21T00:00:00+00:00",
   "panic_h1|SOONUSDT|2026-12-21T00:00:00+00:00",
   "panic_h1|WUSDT|2026-12-21T00:00:00+00:00",
   "panic_h1|SENTUSDT|2026-12-21T00:00:00+00:00",
@@ -29818,17 +29856,20 @@
   "panic_h1|UPUSDT|2026-12-26T00:00:00+00:00",
   "panic_h1|UPUSDT|2026-12-26T01:00:00+00:00",
   "panic_h1|UPUSDT|2026-12-26T02:00:00+00:00",
-  "panic_h1|UPUSDT|2026-12-26T03:00:00+00:00"
+  "panic_h1|UPUSDT|2026-12-26T03:00:00+00:00",
+  "panic_h1|PIUSDT|2026-12-26T04:00:00+00:00",
+  "panic_h1|UPUSDT|2026-12-26T04:00:00+00:00",
+  "panic_h1|YBUSDT|2026-12-26T04:00:00+00:00"
  ],
  "mode": "paper",
  "last_bars": {
-  "climax_a": "2026-12-26T03:00:00+00:00",
-  "panic_h1": "2026-12-26T03:00:00+00:00",
-  "panic_h3": "2026-12-26T03:00:00+00:00",
-  "upscout_watch": "2026-12-26T03:00:00+00:00",
-  "breadth15m_watch": "2026-12-26T04:30:00+00:00",
-  "panic15m_watch": "2026-12-26T04:30:00+00:00",
-  "panic5m_watch": "2026-12-26T04:40:00+00:00",
-  "btc_gold_invvol": "2026-12-26T03:00:00+00:00"
+  "climax_a": "2026-12-26T04:00:00+00:00",
+  "panic_h1": "2026-12-26T04:00:00+00:00",
+  "panic_h3": "2026-12-26T04:00:00+00:00",
+  "upscout_watch": "2026-12-26T04:00:00+00:00",
+  "breadth15m_watch": "2026-12-26T04:45:00+00:00",
+  "panic15m_watch": "2026-12-26T04:45:00+00:00",
+  "panic5m_watch": "2026-12-26T04:55:00+00:00",
+  "btc_gold_invvol": "2026-12-26T04:00:00+00:00"
  }
 }
