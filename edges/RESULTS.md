@@ -1402,3 +1402,13 @@ Credit = HYG over IEI with dividends, daily, trades 2008 to 24 Dec 2026, both ma
 | Credit far weaker than the index explains: short 5 sessions | -40 (-1.7) | -67 / -59 / -10 | -14 (-0.6) | -25 (-1.3) |
 Luck for the family 0.3%. The third is a near miss: nothing in 2014-19, and more than half of it is the market's usual rise. NAS100 alone reads t 3.1 and US30 1.3; do not pick NAS100 out. JNK in place of HYG gives the same picture.
 Weak credit near a high meant smaller rises, not falls: no use for shorts.
+
+## E226 Chip shares leading NAS100, held 5 or 20 days (26 Dec 2026; four versions locked first): all FAIL
+^SOX against ^NDX, daily closes, trades 1996 to 23 Dec 2026. Strong or weak = the 20-day chip move beyond what the index explains, in the top or bottom tenth of its last 250 days. Net bp a trade (weekly t):
+| Version | 1996-2004 / 2005-14 / 2015-26 | 2005-26 | over NAS100's average day, 2005-26 | 16 foreign indices |
+|---|---|---|---|---|
+| Strong chips: buy 5 sessions | +68 / +20 / +20 | +20 (0.9) | -11 (-0.5) | +6 (0.4) |
+| Strong chips: buy 20 sessions | +319 / -60 / +108 | +33 (0.5) | -90 (-1.4) | +19 (0.4) |
+| Weak chips: short 5 sessions | -129 / -43 / -43 | -43 (-2.0) | -12 (-0.6) | -34 (-2.2) |
+| Weak chips: short 20 sessions | -76 / -208 / -77 | -133 (-1.9) | -8 (-0.1) | -57 (-1.1) |
+Luck for the family 2.1%. The buys earn less than an ordinary NAS100 day; the shorts lose because the index rises anyway. US30, US500 and the Composite say the same. The short losses are not a buy signal: over the average day they are nothing.
