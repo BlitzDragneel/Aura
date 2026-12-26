@@ -4893,3 +4893,6 @@ Market now: trend up, volatility low, Asia session
 ⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~49506.1
 Market now: trend up, volatility normal, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.27R). Logged and scored anyway.
+
+## 2026-12-26 10:09:04 UTC
+🔁 Learning: fib pullback against the trend is now MUTED (no trade plans) after 254 live signals (105 separate moments) averaging -0.10R.
