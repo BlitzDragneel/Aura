@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 26 Dec 8:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 26 Dec 8:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -9,7 +9,7 @@ Last 30 days: 47 alarms, 9 with a rule firing, 20 early paper trades, average -2
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
 | 26 Dec 7:19 AM | USDJPY: one market, cause unknown | alarm | 15 min later | looked, no rule fired |  |  |  |
-| 26 Dec 6:57 AM | BTC: one market, cause unknown | alarm | 5 min later | panic5m_watch fired on SUI, WIF, AAVE, AVAX, DOT |  |  |  |
+| 26 Dec 6:57 AM | BTC: one market, cause unknown | alarm | 5 min later | panic5m_watch fired on SUI, WIF, AAVE, AVAX, DOT | -0.19% |  |  |
 | 26 Dec 5:39 AM | BCH: one market, cause unknown | alarm | 8 min later | panic5m_watch fired on AVAX, DOT, ADA, APT, XLM; panic15m_watch fired on APT | -0.80% |  |  |
 | 26 Dec 1:55 AM | GBPUSD: one market, cause unknown | alarm | 7 min later | panic_h1 fired on UP | BTC -0.05% | BTC -0.32% |  |
 | 25 Dec 11:59 PM | BTC, SOL, BNB, DOGE and 5 more: several coins together, cause unknown | alarm | 3 min later | looked, no rule fired | +0.14% | +0.42% |  |
