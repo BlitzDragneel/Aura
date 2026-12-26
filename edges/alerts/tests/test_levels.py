@@ -77,7 +77,7 @@ def test_funds_use_their_own_daily_bars_and_a_crash_its_last_hour():
 
 
 def test_the_first_touch_is_kept_and_a_bar_with_both_counts_the_stop_first():
-    L = dict(entry=100., side=1, risk=2., stop=98., tp=[102., 104., 106.])
+    L = dict(entry=100., side=1, risk=2., stop=98., stop_own=True, stop_kind="stop", tp=[102., 104., 106.])
     row = lambda: dict(levels=L, seen="2026-12-25T10:00:00+00:00", bar="5min", best=0., worst=0., touched={}, order=[], complete=True)
     i = pd.date_range("2026-12-25 09:55", periods=4, freq="5min", tz="UTC")
     b = pd.DataFrame(dict(h=[110, 101, 104.5, 101], l=[90, 99, 100, 97], c=100.), index=i)
@@ -144,3 +144,60 @@ def test_a_trade_open_for_weeks_is_measured_from_the_days_before_its_entry():
     g = Get()
     L = V.measure(trade(rule="btc_gold_invvol", opened="2026-12-02T00:00:00+00:00", due="2027-01-02T00:00:00+00:00"), g)
     assert g.asked == [15 * 24 + 23 * 24 + 15] and L["risk"] == pytest.approx(.5 * .01 * (31 * 24) ** .5 * 100)
+
+
+def coin(times, high, low=99.5):
+    i = pd.DatetimeIndex([pd.Timestamp("2026-12-25 " + x, tz="UTC") for x in times])
+    return pd.DataFrame(dict(h=np.broadcast_to(np.asarray(high, float), len(i)), l=low, c=100.), index=i)
+
+
+def follow(tmp_path, t, now, bars, new=("a",)):
+    get = lambda t_, tf, n: flat() if tf == "1h" and not isinstance(bars, tuple) else (bars[0] if isinstance(bars, tuple) else bars)
+    return V.update(tmp_path, [], [t], pd.Timestamp("2026-12-25 " + now, tz="UTC") if len(now) < 6 else pd.Timestamp(now, tz="UTC"), get, new=set(new))["a"]
+
+
+SHUT = dict(stop=98., stop_far=False, target=106.)
+
+
+def test_what_a_candle_shows_after_the_close_does_not_count(tmp_path):
+    t = trade(**SHUT, closed="2026-12-25T15:12:00+00:00", result=0., why="time")
+    r = follow(tmp_path, t, "15:30", coin(["15:00", "15:05", "15:10", "15:15"], [101, 101, 103, 110]))
+    assert r["complete"] and r["order"] == [] and "holes" not in r                  # 15:10 to 15:15 ends after the close
+
+
+def test_a_missing_candle_is_waited_for_and_never_called_untouched(tmp_path):
+    t = trade(**SHUT, closed="2026-12-25T15:20:00+00:00", result=0., why="time")
+    r = follow(tmp_path, t, "15:21", coin(["15:00", "15:05", "15:15"], 101))
+    assert not r.get("complete") and r["seen"].startswith("2026-12-25T15:10") and V.reached(r) is None
+    r = follow(tmp_path, t, "15:36", coin(["15:00", "15:05", "15:10", "15:15"], [101, 101, 103, 101]), new=())
+    assert r["complete"] and r["order"] == ["tp1"] and "missing" not in V.reached(r)
+
+
+def test_a_candle_that_never_comes_is_said_after_two_days(tmp_path):
+    t, b = trade(**SHUT, closed="2026-12-25T15:20:00+00:00", result=0., why="time"), coin(["15:00", "15:05", "15:15"], [101, 101, 103])
+    follow(tmp_path, t, "15:21", b)
+    r = follow(tmp_path, t, "2026-12-27 16:00", b, new=())
+    assert r["complete"] and r["order"] == ["tp1"] and r["holes"] == 1 and "Some prices were missing" in V.reached(r)
+
+
+def test_an_empty_answer_is_unknown_and_not_untouched(tmp_path):
+    t, b = trade(**SHUT, closed="2026-12-25T15:20:00+00:00", result=0., why="time"), coin([], 101)
+    assert V.reached(follow(tmp_path, t, "15:21", b)) is None
+    r = follow(tmp_path, t, "2026-12-27 16:00", b, new=())
+    assert r["complete"] and r["no_prices"] and V.reached(r) is None
+    f = dict(t, id="f", market="US500", sym=None)
+    assert V.reached(V.update(tmp_path, [], [f], NOW + pd.Timedelta("30min"), lambda *a: b, new={"f"})["f"]) is None
+
+
+def test_words_name_the_guide_and_the_length_of_the_candle():
+    L = V.make(trade(), .04)                                                          # the rule's own stop at 50 is for emergencies, the guide stands at 98
+    row = lambda bar: dict(levels=L, seen="2026-12-25T15:00:00+00:00", bar=bar, best=0., worst=0., touched={}, order=[], complete=True)
+    assert V.reached(V.walk(row("5min"), coin(["15:00"], 101, 97), NOW + pd.Timedelta("1h"))) == "On the way it touched the guide stop."
+    r = V.reached(V.walk(row("1h"), coin(["15:00"], 103, 97), NOW + pd.Timedelta("1h")))
+    assert "within an hour" in r and "the guide stop first" in r
+
+
+def test_nights_and_weekends_of_a_fund_are_no_holes():
+    r = dict(levels=V.make(trade(**SHUT), None), seen="2026-12-25T15:00:00+00:00", bar="5min", best=0., worst=0., touched={}, order=[], complete=True)
+    V.walk(r, coin(["15:00", "20:00"], [101, 103]), NOW + pd.Timedelta("9h"), NOW + pd.Timedelta("9h"))
+    assert r["order"] == ["tp1"] and "holes" not in r

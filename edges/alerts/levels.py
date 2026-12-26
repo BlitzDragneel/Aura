@@ -21,7 +21,7 @@ import pandas as pd
 
 from edges.alerts.plans import px
 
-STEP, DAYS, FIVE = .5, 14, pd.Timedelta("5min")
+STEP, DAYS, FIVE, WAIT = .5, 14, pd.Timedelta("5min"), pd.Timedelta("2D")
 LASTS = {"fifty_boom": 240, "fifty_dip": 168}                                       # hours a trade may last, where the book itself gives no time
 FUND = {"US500": "SPY", "US30": "DIA", "US government bonds": "TLT"}
 OUT = {"fifty_boom": "after 10 days at most", "fifty_dip": "after 7 days at most", "weak_close": "after 10 trading days at most"}
@@ -135,11 +135,19 @@ def short(t, L, clock):
 
 
 # ---------------------------------------------------------------- what price touched
-def walk(r, bars, upto):
-    """go through finished 5-minute (or longer) bars not seen yet. r: the kept row of one trade; its levels stay as they are"""
-    L, scale = r["levels"], r.get("scale") or 1.
+def walk(r, bars, upto, now=None, always_open=False):
+    """go through finished 5-minute (or longer) bars not seen yet. r: the kept row of one trade; its levels stay as they are
+    A bar that ends after `upto` (the close of the trade) is left out: what it shows may have come after the close.
+    always_open: a market that never shuts, so a missing bar is a hole. The walk waits there for later runs, and after two days goes on and says so"""
+    L, scale, step = r["levels"], r.get("scale") or 1., pd.Timedelta(r["bar"])
     d, seen = L["side"], ts(r["seen"])
-    for at, b in bars[(bars.index >= seen) & (bars.index < upto)].iterrows():
+    for at, b in bars[(bars.index >= seen) & (bars.index + step <= upto)].iterrows():
+        if always_open and at > ts(r["seen"]):
+            if at - ts(r["seen"]) < step and step > FIVE:
+                pass                                                                # the first hourly bar after a 5-minute one starts at the full hour
+            elif now is None or now - ts(r["seen"]) <= WAIT:
+                break
+            r["holes"] = r.get("holes", 0) + 1
         hi, lo = float(b.h) * scale, float(b.l) * scale
         up, dn = (hi, lo) if d == 1 else (lo, hi)
         r["best"], r["worst"] = max(r["best"], (up - L["entry"]) * d / L["risk"]), min(r["worst"], (dn - L["entry"]) * d / L["risk"])
@@ -149,7 +157,7 @@ def walk(r, bars, upto):
             r["touched"][n] = at.isoformat()
             r["order"].append(n)
         if "stop" in hit and len(hit) > 1:
-            r["unclear"] = True
+            r["unclear"], r["unclear_bar"] = True, r["bar"]
         r["seen"] = (at + pd.Timedelta(r["bar"])).isoformat()
     r["best"], r["worst"] = round(r["best"], 3), round(r["worst"], 3)
     return r
@@ -159,12 +167,14 @@ def reached(r):
     """in words, for the message when the trade closes"""
     if not r or not r.get("complete") or not r.get("levels") or r.get("no_prices"):
         return None
+    holes = " Some prices were missing, so a touch may not show here." if r.get("holes") else ""
     if not r["order"]:
-        return "On the way it touched none of the levels."
-    names = {"stop": "the stop loss", "tp1": "TP1", "tp2": "TP2", "tp3": "TP3"}
+        return "On the way it touched none of the levels" + (" in the prices there were." if holes else ".") + holes
+    L = r["levels"]
+    names = {"stop": "the stop loss" if L.get("stop_own") and L.get("stop_kind") != "emergency" else "the guide stop", "tp1": "TP1", "tp2": "TP2", "tp3": "TP3"}
     o = [names[x] for x in r["order"]]
     s = "On the way it touched " + (o[0] if len(o) == 1 else f"{o[0]} first, then {', '.join(o[1:])}") + "."
-    return s + (" Two came within 5 minutes, so the stop is counted first." if r.get("unclear") else "")
+    return s + (f" Two came within {'an hour' if r.get('unclear_bar', r.get('bar')) == '1h' else '5 minutes'}, so the stop is counted first." if r.get("unclear") else "") + holes
 
 
 # ---------------------------------------------------------------- prices
@@ -250,13 +260,21 @@ def update(root, out, shut, now, get=None, seconds=90, new=()):
                     tf = "1h" if long_ago and n > 1400 else "5m"
                     r["bar"] = "1h" if tf == "1h" else "5min"
                     b = get(t, tf, min(n // 12 + 2 if tf == "1h" else n + 2, 1400))
-                    walk(r, b[b.index + pd.Timedelta(r["bar"]) <= now], end)
+                    walk(r, b[b.index + pd.Timedelta(r["bar"]) <= now], end, now, long_ago)
+            if over and r["levels"] is not None and not late:
+                left, none_yet = ts(t["closed"]) - ts(r["seen"]), ts(r["seen"]) == ts(t["opened"]).ceil("5min")
+                if left >= (pd.Timedelta(r["bar"]) if long_ago else FIVE) and (long_ago or none_yet):
+                    if now - ts(t["closed"]) <= WAIT:
+                        raise LookupError("prices up to the close are not all there yet")
+                    r["no_prices"] = none_yet
+                if long_ago and left >= FIVE:
+                    r["holes"] = r.get("holes", 0) + 1
             if over and (not late or r["levels"] is None):
                 r.update(complete=True, closed=str(t["closed"]), why=t.get("why"), result=t.get("result"))
         except Exception as e:                                                      # no price this time: the next run goes on from where it stopped
             print(f"levels: {t.get('market')}: {type(e).__name__}: {e}")
             r = T.get(t["id"])
-            if r and over and now - ts(t["closed"]) > pd.Timedelta("2D"):
+            if r and over and now - ts(t["closed"]) > WAIT:
                 r.update(complete=True, closed=str(t["closed"]), no_prices=True)
     f.parent.mkdir(parents=True, exist_ok=True)
     tmp = f.with_name(f.name + ".tmp")
