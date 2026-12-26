@@ -110,6 +110,80 @@
     "holds": "price should be higher when the time is up",
     "level": null
    }
+  },
+  "d1253a2d03af43d3": {
+   "id": "d1253a2d03af43d3",
+   "strategy": "panic5m_watch",
+   "sym": "XLMUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 43.633487,
+   "price": 0.11459089,
+   "placed_at": "2026-12-26T06:35:00+00:00",
+   "expires_at": "2026-12-26T06:50:00+00:00",
+   "hold_bars": 288,
+   "stop_price": 0.05729545,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-26T06:30:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r288 -4.86% <= own q10 -4.53%; sigma 0.141%",
+   "valid_for_bars": 3,
+   "ref_price": 0.11524,
+   "tf": "5m",
+   "src_tf": "5m",
+   "plan": {
+    "written": "2026-12-26T06:45:52.986924+00:00",
+    "enters": "if it falls to 0.1146 before Dec 26, 2:50 AM",
+    "why": "fell 4.9% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
+    "out": "at 0.05730 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "70 won, 151 lost, -2.17% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  "1c551cb4aca34179": {
+   "id": "1c551cb4aca34179",
+   "strategy": "panic5m_watch",
+   "sym": "AVAXUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 0.876193,
+   "price": 5.70650619,
+   "placed_at": "2026-12-26T06:40:00+00:00",
+   "expires_at": "2026-12-26T06:55:00+00:00",
+   "hold_bars": 288,
+   "stop_price": 2.8532531,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-26T06:35:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r288 -4.05% <= own q10 -4.02%; sigma 0.142%",
+   "valid_for_bars": 3,
+   "ref_price": 5.739,
+   "tf": "5m",
+   "src_tf": "5m",
+   "plan": {
+    "written": "2026-12-26T06:45:53.030328+00:00",
+    "enters": "if it falls to 5.707 before Dec 26, 2:55 AM",
+    "why": "fell 4.0% in 24 hours, among its own worst tenth of days (4.0% or more). Such falls often overshoot",
+    "out": "at 2.853 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "70 won, 151 lost, -2.17% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
   }
  },
  "positions": {
@@ -24938,13 +25012,6 @@
  ],
  "last_bar": "2026-12-26T05:00:00+00:00",
  "seen": [
-  "panic_h1|BOMEUSDT|2026-12-21T00:00:00+00:00",
-  "panic_h1|PYTHUSDT|2026-12-21T00:00:00+00:00",
-  "panic_h1|DNAUSDT|2026-12-21T00:00:00+00:00",
-  "panic_h1|SKYUSDT|2026-12-21T00:00:00+00:00",
-  "panic_h1|AIXBTUSDT|2026-12-21T00:00:00+00:00",
-  "panic_h1|COMPUSDT|2026-12-21T00:00:00+00:00",
-  "panic_h1|BILLUSDT|2026-12-21T00:00:00+00:00",
   "panic_h1|ZRXUSDT|2026-12-21T00:00:00+00:00",
   "panic_h1|YGGUSDT|2026-12-21T00:00:00+00:00",
   "panic_h3|BTWUSDT|2026-12-21T00:00:00+00:00",
@@ -29937,7 +30004,14 @@
   "panic15m_watch|AVAXUSDT|2026-12-26T06:00:00+00:00",
   "panic15m_watch|XLMUSDT|2026-12-26T06:00:00+00:00",
   "panic5m_watch|AVAXUSDT|2026-12-26T06:10:00+00:00",
-  "panic5m_watch|XLMUSDT|2026-12-26T06:10:00+00:00"
+  "panic5m_watch|XLMUSDT|2026-12-26T06:10:00+00:00",
+  "panic5m_watch|XLMUSDT|2026-12-26T06:30:00+00:00",
+  "panic5m_watch|AVAXUSDT|2026-12-26T06:35:00+00:00",
+  "panic5m_watch|XLMUSDT|2026-12-26T06:35:00+00:00",
+  "panic15m_watch|AVAXUSDT|2026-12-26T06:30:00+00:00",
+  "panic15m_watch|XLMUSDT|2026-12-26T06:30:00+00:00",
+  "panic5m_watch|AVAXUSDT|2026-12-26T06:40:00+00:00",
+  "panic5m_watch|XLMUSDT|2026-12-26T06:40:00+00:00"
  ],
  "mode": "paper",
  "last_bars": {
@@ -29945,9 +30019,9 @@
   "panic_h1": "2026-12-26T05:00:00+00:00",
   "panic_h3": "2026-12-26T05:00:00+00:00",
   "upscout_watch": "2026-12-26T05:00:00+00:00",
-  "breadth15m_watch": "2026-12-26T06:15:00+00:00",
-  "panic15m_watch": "2026-12-26T06:15:00+00:00",
-  "panic5m_watch": "2026-12-26T06:25:00+00:00",
+  "breadth15m_watch": "2026-12-26T06:30:00+00:00",
+  "panic15m_watch": "2026-12-26T06:30:00+00:00",
+  "panic5m_watch": "2026-12-26T06:40:00+00:00",
   "btc_gold_invvol": "2026-12-26T05:00:00+00:00"
  }
 }
