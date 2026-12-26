@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 26 Dec 9:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 26 Dec 9:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 47 alarms, 9 with a rule firing, 20 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 48 alarms, 10 with a rule firing, 21 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 26 Dec 9:16 AM | HBAR: one market, cause unknown | alarm | 1 min later | panic5m_watch fired on DOT |  |  |  |
 | 26 Dec 7:19 AM | USDJPY: one market, cause unknown | alarm | 15 min later | looked, no rule fired | BTC -0.04% |  |  |
 | 26 Dec 6:57 AM | BTC: one market, cause unknown | alarm | 5 min later | panic5m_watch fired on SUI, WIF, AAVE, AVAX, DOT | -0.19% |  |  |
 | 26 Dec 5:39 AM | BCH: one market, cause unknown | alarm | 8 min later | panic5m_watch fired on AVAX, DOT, ADA, APT, XLM; panic15m_watch fired on APT | -0.80% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 47 alarms, 9 with a rule firing, 20 early paper trades, average -2
 | 24 Dec 11:15 AM | DOT, ADA, WIF: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | -0.38% | -4.02% | -2.29% |
 | 24 Dec 11:14 AM | ADA, XLM, WIF, DOT: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired | -0.67% | -3.65% | -3.65% |
 | 24 Dec 11:12 AM | BTC, XLM, ADA, WIF: a slow big move | strong | 0 min later | looked, no rule fired | +0.35% | -2.27% | -0.48% |
-| 24 Dec 11:00 AM | GBPUSD: one market, cause unknown | alarm | 2 min later | looked, no rule fired | BTC +0.63% | BTC -0.77% | BTC +0.85% |
