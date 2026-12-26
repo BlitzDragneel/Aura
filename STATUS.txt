@@ -1,4 +1,4 @@
-Updated 2026-12-26 08:01 UTC - paper only, no keys, no real orders
+Updated 2026-12-26 08:16 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -142,35 +142,35 @@ Updated 2026-12-26 08:01 UTC - paper only, no keys, no real orders
    }
   },
   {
-   "id": "48b7845141094374",
+   "id": "68297cb0e5324ad5",
    "strategy": "panic5m_watch",
-   "sym": "XLMUSDT",
+   "sym": "DOTUSDT",
    "side": "long",
    "kind": "limit",
-   "qty": 43.716478,
-   "price": 0.11437335,
-   "placed_at": "2026-12-26T07:50:00+00:00",
-   "expires_at": "2026-12-26T08:05:00+00:00",
+   "qty": 9.334359,
+   "price": 0.53565543,
+   "placed_at": "2026-12-26T08:05:00+00:00",
+   "expires_at": "2026-12-26T08:20:00+00:00",
    "hold_bars": 288,
-   "stop_price": 0.05718668,
+   "stop_price": 0.26782772,
    "target_price": null,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "signal_bar": "2026-12-26T07:45:00+00:00",
+   "signal_bar": "2026-12-26T08:00:00+00:00",
    "exchange_ids": {
     "paper": true
    },
    "status": "pending",
-   "note": "r288 -4.80% <= own q10 -4.53%; sigma 0.141%",
+   "note": "r288 -5.32% <= own q10 -5.28%; sigma 0.188%",
    "valid_for_bars": 3,
-   "ref_price": 0.11502,
+   "ref_price": 0.5397,
    "tf": "5m",
    "src_tf": "5m",
    "plan": {
-    "written": "2026-12-26T08:01:37.421510+00:00",
-    "enters": "if it falls to 0.1144 before Dec 26, 4:05 AM",
-    "why": "fell 4.8% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
-    "out": "at 0.05719 (-50%), an emergency stop",
+    "written": "2026-12-26T08:16:21.565675+00:00",
+    "enters": "if it falls to 0.5357 before Dec 26, 4:20 AM",
+    "why": "fell 5.3% in 24 hours, among its own worst tenth of days (5.3% or more). Such falls often overshoot",
+    "out": "at 0.2678 (-50%), an emergency stop",
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "70 won, 151 lost, -2.17% average",
@@ -179,35 +179,72 @@ Updated 2026-12-26 08:01 UTC - paper only, no keys, no real orders
    }
   },
   {
-   "id": "f9799bc1457b4748",
+   "id": "03a948f6d2774a25",
    "strategy": "panic5m_watch",
-   "sym": "AVAXUSDT",
+   "sym": "XLMUSDT",
    "side": "long",
    "kind": "limit",
-   "qty": 0.872483,
-   "price": 5.73077554,
-   "placed_at": "2026-12-26T07:55:00+00:00",
-   "expires_at": "2026-12-26T08:10:00+00:00",
+   "qty": 43.784751,
+   "price": 0.11419501,
+   "placed_at": "2026-12-26T08:05:00+00:00",
+   "expires_at": "2026-12-26T08:20:00+00:00",
    "hold_bars": 288,
-   "stop_price": 2.86538777,
+   "stop_price": 0.05709751,
    "target_price": null,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "signal_bar": "2026-12-26T07:50:00+00:00",
+   "signal_bar": "2026-12-26T08:00:00+00:00",
    "exchange_ids": {
     "paper": true
    },
    "status": "pending",
-   "note": "r288 -4.40% <= own q10 -4.02%; sigma 0.145%",
+   "note": "r288 -5.32% <= own q10 -4.53%; sigma 0.141%",
    "valid_for_bars": 3,
-   "ref_price": 5.764,
+   "ref_price": 0.11484,
    "tf": "5m",
    "src_tf": "5m",
    "plan": {
-    "written": "2026-12-26T08:01:37.525392+00:00",
-    "enters": "if it falls to 5.731 before Dec 26, 4:10 AM",
-    "why": "fell 4.4% in 24 hours, among its own worst tenth of days (4.0% or more). Such falls often overshoot",
-    "out": "at 2.865 (-50%), an emergency stop",
+    "written": "2026-12-26T08:16:21.571704+00:00",
+    "enters": "if it falls to 0.1142 before Dec 26, 4:20 AM",
+    "why": "fell 5.3% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
+    "out": "at 0.05710 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "70 won, 151 lost, -2.17% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "c2312623992f480d",
+   "strategy": "panic5m_watch",
+   "sym": "AVAXUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 0.875112,
+   "price": 5.71355947,
+   "placed_at": "2026-12-26T08:10:00+00:00",
+   "expires_at": "2026-12-26T08:25:00+00:00",
+   "hold_bars": 288,
+   "stop_price": 2.85677974,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-26T08:05:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r288 -4.26% <= own q10 -4.02%; sigma 0.146%",
+   "valid_for_bars": 3,
+   "ref_price": 5.747,
+   "tf": "5m",
+   "src_tf": "5m",
+   "plan": {
+    "written": "2026-12-26T08:16:21.668855+00:00",
+    "enters": "if it falls to 5.714 before Dec 26, 4:25 AM",
+    "why": "fell 4.3% in 24 hours, among its own worst tenth of days (4.0% or more). Such falls often overshoot",
+    "out": "at 2.857 (-50%), an emergency stop",
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "70 won, 151 lost, -2.17% average",
@@ -481,82 +518,98 @@ Updated 2026-12-26 08:01 UTC - paper only, no keys, no real orders
  "today_pnl_paper": 0.693126,
  "recent_log": [
   {
-   "t": "2026-12-26T08:01:37Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "XLMUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-26T08:01:37Z",
-   "event": "closed",
-   "mode": "paper",
-   "strategy": "upscout_watch",
-   "sym": "LTCUSDT",
-   "price": 41.61,
-   "reason": "time",
-   "pnl_usdt": -0.110858
-  },
-  {
-   "t": "2026-12-26T08:01:38Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "AVAXUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-26T08:01:38Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "XLMUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-26T08:01:38Z",
-   "event": "ignored_busy",
-   "rule": "panic_h1",
-   "sym": "UPUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-26T08:01:38Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "YBUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-26T08:01:40Z",
-   "event": "ignored_busy",
-   "rule": "panic15m_watch",
-   "sym": "AVAXUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-26T08:01:40Z",
-   "event": "ignored_busy",
-   "rule": "panic15m_watch",
-   "sym": "XLMUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-26T08:01:41Z",
+   "t": "2026-12-26T08:16:21Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "AVAXUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2026-12-26T08:01:41Z",
+   "t": "2026-12-26T08:16:21Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic5m_watch",
+   "sym": "DOTUSDT",
+   "kind": "limit",
+   "qty": 9.334359,
+   "price": 0.53565543,
+   "ref": 0.5397,
+   "stop": 0.26782772,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-26T08:20:00+00:00",
+   "why": "r288 -5.32% <= own q10 -5.28%; sigma 0.188%"
+  },
+  {
+   "t": "2026-12-26T08:16:21Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic5m_watch",
+   "sym": "XLMUSDT",
+   "kind": "limit",
+   "qty": 43.784751,
+   "price": 0.11419501,
+   "ref": 0.11484,
+   "stop": 0.05709751,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-26T08:20:00+00:00",
+   "why": "r288 -5.32% <= own q10 -4.53%; sigma 0.141%"
+  },
+  {
+   "t": "2026-12-26T08:16:21Z",
+   "event": "expired",
+   "order": "f9799bc1457b4748",
+   "sym": "AVAXUSDT",
+   "strategy": "panic5m_watch",
+   "price": 5.73077554
+  },
+  {
+   "t": "2026-12-26T08:16:21Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic5m_watch",
+   "sym": "AVAXUSDT",
+   "kind": "limit",
+   "qty": 0.875112,
+   "price": 5.71355947,
+   "ref": 5.747,
+   "stop": 2.85677974,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-26T08:25:00+00:00",
+   "why": "r288 -4.26% <= own q10 -4.02%; sigma 0.146%"
+  },
+  {
+   "t": "2026-12-26T08:16:21Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "XLMUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-26T08:16:21Z",
+   "event": "ignored_busy",
+   "rule": "panic15m_watch",
+   "sym": "AVAXUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-26T08:16:21Z",
+   "event": "ignored_busy",
+   "rule": "panic15m_watch",
+   "sym": "XLMUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-26T08:16:21Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "AVAXUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-26T08:16:21Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "XLMUSDT",
