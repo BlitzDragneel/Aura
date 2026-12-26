@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-26 02:00 UTC
+Updated 2026-12-26 02:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ Updated 2026-12-26 02:00 UTC
 | DOGEUSD S1 | 40 | 0.278 | 2.42 | 0.825 | CONFIDENT |
 | DOGEUSD S2 | 40 | 0.031 | 0.25 | 0.7 | PROMISING |
 | DOGEUSD S3 | 39 | 0.059 | 0.44 | 0.692 | PROMISING |
-| DOGEUSD S4 | 40 | -0.148 | -1.17 | 0.6 | PAPER |
+| DOGEUSD S4 | 41 | -0.14 | -1.14 | 0.61 | PAPER |
 | DOGEUSD S5 | 23 | -0.09 | -0.51 | 0.609 | PAPER |
 | DOGEUSD S6 | 30 | -0.016 | -0.11 | 0.7 | PAPER |
 | DOGEUSD S7 | 22 | -0.106 | -0.7 | 0.682 | PAPER |
@@ -70,7 +70,7 @@ Updated 2026-12-26 02:00 UTC
 | SOLUSD S1 | 40 | -0.012 | -0.09 | 0.65 | PAPER |
 | SOLUSD S2 | 40 | -0.073 | -0.59 | 0.65 | PAPER |
 | SOLUSD S3 | 34 | 0.049 | 0.35 | 0.706 | PROMISING |
-| SOLUSD S4 | 40 | -0.021 | -0.18 | 0.7 | PAPER |
+| SOLUSD S4 | 41 | -0.016 | -0.14 | 0.707 | PAPER |
 | SOLUSD S5 | 26 | 0.052 | 0.35 | 0.731 | PROMISING |
 | SOLUSD S6 | 30 | -0.082 | -0.49 | 0.567 | PAPER |
 | SOLUSD S7 | 19 | 0.057 | 0.34 | 0.737 | PROMISING |
@@ -95,7 +95,7 @@ Updated 2026-12-26 02:00 UTC
 | XAGUSD S5 | 25 | -0.072 | -0.53 | 0.64 | PAPER |
 | XAGUSD S6 | 29 | -0.366 | -3.15 | 0.586 | PAPER |
 | XAGUSD S7 | 22 | -0.366 | -2.26 | 0.455 | PAPER |
-| XAUUSD S1 | 39 | 0.125 | 1.12 | 0.744 | PROMISING |
+| XAUUSD S1 | 40 | 0.132 | 1.21 | 0.75 | PROMISING |
 | XAUUSD S2 | 39 | -0.177 | -1.62 | 0.615 | PAPER |
 | XAUUSD S3 | 38 | -0.013 | -0.14 | 0.763 | PAPER |
 | XAUUSD S4 | 39 | 0.04 | 0.35 | 0.692 | PROMISING |
@@ -112,6 +112,7 @@ Updated 2026-12-26 02:00 UTC
 
 ## Latest signals
 
+- 26 Dec 02:15 LTCUSD sell S1 @ 41.97 SL 42.341 → open
 - 26 Dec 02:00 XAUUSD buy S1 @ 3645.9 SL 3638.61 → open
 - 26 Dec 01:45 XAUUSD sell S4 @ 3645.6 SL 3652.89 → open
 - 26 Dec 00:45 AVAXUSD buy S1 @ 5.913 SL 5.8693 → open
@@ -123,10 +124,10 @@ Updated 2026-12-26 02:00 UTC
 - 26 Dec 00:30 BTCUSD buy S1 @ 49781.0 SL 49372.22 → open
 - 26 Dec 00:30 XAGUSD buy S4 @ 42.78 SL 42.6 → open
 - 26 Dec 00:30 XAGUSD buy S1 @ 42.78 SL 42.6 → open
-- 26 Dec 00:15 DOGEUSD buy S4 @ 0.05002 SL 0.049552 → open
+- 26 Dec 00:15 DOGEUSD buy S4 @ 0.05002 SL 0.049552 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 304 closed, avg -0.01R, 65% won.
 - 26 Dec 00:15 XRPUSD buy S4 @ 0.8151 SL 0.807686 → open
 - 26 Dec 00:15 BNBUSD buy S4 @ 466.46 SL 463.32 → open
-- 26 Dec 00:15 SOLUSD buy S4 @ 61.13 SL 60.629 → open
+- 26 Dec 00:15 SOLUSD buy S4 @ 61.13 SL 60.629 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 304 closed, avg -0.01R, 65% won.
 - 26 Dec 00:15 BTCUSD buy S4 @ 49708.8 SL 49300.02 → open
 - 26 Dec 00:00 ETHUSD buy S4 @ 1588.3 SL 1573.77 → open
 - 26 Dec 00:00 XAUUSD buy S3 @ 3644.8 SL 3637.51 → open
@@ -171,4 +172,3 @@ Updated 2026-12-26 02:00 UTC
 - 25 Dec 07:30 ETHUSD sell S5 @ 1567.45 SL 1582.32 → closed SL -1.07R. Stopped out after 21 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 150 closed, avg -0.02R, 69% won.
 - 25 Dec 07:30 BTCUSD sell S5 @ 49450.2 SL 49899.43 → closed SL -1.02R. Stopped out after 20 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 150 closed, avg -0.02R, 69% won.
 - 25 Dec 07:30 BTCUSD buy S4 @ 49450.2 SL 49000.97 → closed TP3 +1.26R. TP3 after 131 min (best 2.2R, worst -0.1R). Lesson so far: fib pullback with the trend: 299 closed, avg -0.03R, 64% won.
-- 25 Dec 07:30 XAGUSD sell S5 @ 42.55 SL 42.73 → closed SL -1.17R. Stopped out after 297 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive against the trend: 160 closed, avg -0.08R, 65% won.

@@ -1,9 +1,9 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-26 02:01 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-26 02:16 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 955.97 USD** · today +5.50 USD from 1 closed trades · 2 open
-All trades: 32, 50% won, average -0.10R, t -0.77
+**Balance 959.90 USD** · today +9.43 USD from 2 closed trades · 1 open
+All trades: 33, 52% won, average -0.08R, t -0.63
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
@@ -12,13 +12,12 @@ Gold volume-breakout test (E185): 0 of 100 trades closed. Judged only at 100.
 ## Open now
 
 - US30 BUY 0.09 lot, big move, placed 24 Dec 15:46, entry 50486.8609375, SL 50354.95, targets [50533.66, 50566.05, 50629.83]
-- XAUUSD BUY 0.01 lot, trend pullback, placed 25 Dec 02:01, entry 3641.98, SL 3636.11, targets [3647.6, 3652.3, 3659.58]
 
 ## What it has learned
 
 | setup | trades | won | avg R | size now |
 |---|---|---|---|---|
-| trend pullback, with the trend | 6 | 83% | +0.35 | normal |
+| trend pullback, with the trend | 7 | 86% | +0.38 | normal |
 | breakout, with the trend | 4 | 50% | +0.08 | normal |
 | stretch fade, against the trend | 2 | 100% | +0.32 | normal |
 | stretch fade, with the trend | 1 | 100% | +0.18 | normal |
@@ -33,6 +32,7 @@ Gold volume-breakout test (E185): 0 of 100 trades closed. Judged only at 100.
 
 ## Closed trades, newest first
 
+- 26 Dec 02:02 XAUUSD BUY 0.01 lot: TP1+timeout, +39 pips, +3.93 USD. In because: uptrend, price closed back above its short average after a dip. Closed at the 24-hour limit (TP1+timeout); the move stalled (best 0.8R, worst -0.2R). Lesson so far: trend pullback with the trend: 548 closed, avg +0.05R, 68% won.
 - 26 Dec 00:32 XAGUSD BUY 0.01 lot: TP1+timeout, +11 pips, +5.50 USD. In because: pulled back half of a strong up-leg. Closed at the 24-hour limit (TP1+timeout); the move stalled (best 1.3R, worst -0.5R). Lesson so far: fib pullback with the trend: 304 closed, avg -0.01R, 65% won.
 - 24 Dec 17:38 NAS100 BUY 0.09 lot: SL, -66 pips, -5.95 USD. In because: moved +219.75 in the last hour, twice its normal hourly range. Stopped out after 126 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). Lesson so far: big move with the trend: 183 closed, avg +0.13R, 73% won.
 - 24 Dec 16:40 XAUUSD SELL 0.01 lot: TP3, +170 pips, +17.00 USD. In because: with the 3-day drift. TP3 after 578 min (best 2.1R, worst -0.6R). Lesson so far: daily bias against the trend: 124 closed, avg -0.15R, 54% won.

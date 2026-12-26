@@ -3,53 +3,53 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-26T02:00:57.050188+00:00",
- "data_source": "binance-futures",
+ "asof": "2026-12-26T02:16:01.556755+00:00",
+ "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.77,
-  "bar": "2026-12-26T01:45:00+00:00",
+  "price": 42.79,
+  "bar": "2026-12-26T02:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 42.77,
-    "ma20": 42.774,
-    "ma50": 42.778400000000005,
-    "slope_atr": -0.16,
-    "bar": "2026-12-26T01:45:00+00:00"
+    "close": 42.79,
+    "ma20": 42.777,
+    "ma50": 42.77660000000001,
+    "slope_atr": -0.1,
+    "bar": "2026-12-26T02:00:00+00:00"
    },
    "1h": {
     "state": "up",
-    "close": 42.77,
-    "ma20": 42.734,
-    "ma50": 42.627399999999994,
-    "slope_atr": 0.51,
+    "close": 42.78,
+    "ma20": 42.727,
+    "ma50": 42.623599999999996,
+    "slope_atr": 0.56,
     "bar": "2026-12-26T01:00:00+00:00"
    },
    "4h": {
     "state": "flat",
-    "close": 42.78,
-    "ma20": 42.197500000000005,
-    "ma50": 42.507,
+    "close": 42.77,
+    "ma20": 42.194,
+    "ma50": 42.5066,
     "slope_atr": 0.79,
     "bar": "2026-12-25T20:00:00+00:00"
    },
    "1d": {
     "state": "down",
-    "close": 42.78,
-    "ma20": 43.5065,
-    "ma50": 45.0956,
+    "close": 42.77,
+    "ma20": 43.5045,
+    "ma50": 45.093,
     "slope_atr": -0.6,
     "bar": "2026-12-25T00:00:00+00:00"
    }
   },
   "volatility": {
-   "atr1h_pct": 0.164,
-   "atr1h_pctile": 17.7,
-   "atr1h": 0.07000000000000028,
-   "rv20d_ann_pct": 54.3,
-   "rv20d_pctile": 54.1,
-   "day_range_pct_median": 3.9,
+   "atr1h_pct": 0.162,
+   "atr1h_pctile": 17.9,
+   "atr1h": 0.0692857142857142,
+   "rv20d_ann_pct": 54.4,
+   "rv20d_pctile": 57.7,
+   "day_range_pct_median": 3.89,
    "regime": "quiet",
    "regime_daily": "normal"
   },
@@ -64,58 +64,58 @@
   },
   "ranges": {
    "24h": {
-    "high": 42.88,
-    "low": 42.55,
-    "to_high_pct": 0.26,
-    "to_low_pct": 0.52,
-    "to_high_atr": 1.6,
-    "to_low_atr": 3.1,
-    "position": 0.67
+    "high": 42.86,
+    "low": 42.53,
+    "to_high_pct": 0.19,
+    "to_low_pct": 0.59,
+    "to_high_atr": 1.2,
+    "to_low_atr": 3.6,
+    "position": 0.76
    },
    "7d": {
     "high": 43.69,
-    "low": 40.79,
-    "to_high_pct": 2.15,
-    "to_low_pct": 4.85,
+    "low": 40.76,
+    "to_high_pct": 2.13,
+    "to_low_pct": 4.96,
     "to_high_atr": 13.1,
-    "to_low_atr": 28.3,
-    "position": 0.68
+    "to_low_atr": 29.2,
+    "position": 0.69
    },
    "30d": {
-    "high": 47.35,
-    "low": 40.79,
+    "high": 47.36,
+    "low": 40.76,
     "to_high_pct": 10.71,
-    "to_low_pct": 4.85,
-    "to_high_atr": 65.4,
-    "to_low_atr": 28.3,
-    "position": 0.3
+    "to_low_pct": 4.96,
+    "to_high_atr": 66.1,
+    "to_low_atr": 29.2,
+    "position": 0.31
    }
   },
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
-  "change_24h_pct": 0.26,
+  "change_24h_pct": 0.23,
   "spot": {
-   "price": 42.573499999999996,
-   "bid": 42.5472,
-   "ask": 42.5998,
-   "spread": 0.0526,
-   "age_s": 14457,
+   "price": 42.57355,
+   "bid": 42.5475,
+   "ask": 42.5996,
+   "spread": 0.0521,
+   "age_s": 15361,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
   },
   "funding": {
    "rate": 0.0,
-   "next_time": 1798257600000,
-   "source": "binance-futures"
+   "next_time": 1798272000000,
+   "source": "okx-swap"
   },
   "scouts": {
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.167,
+    "p_big_move": 0.156,
     "flag": false,
     "detail": {
-     "p_up_move": 0.103,
+     "p_up_move": 0.093,
      "p_down_move": 0.064
     },
     "trained_to": "2025-12-31",
@@ -125,11 +125,11 @@
    "swing": {
     "horizon": "24 h",
     "skill_ok": false,
-    "p_big_move": 0.185,
+    "p_big_move": 0.181,
     "flag": false,
     "detail": {
-     "p_up_move": 0.137,
-     "p_down_move": 0.049
+     "p_up_move": 0.122,
+     "p_down_move": 0.059
     },
     "trained_to": "2025-12-31",
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.55/0.47 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
@@ -256,7 +256,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.77; volatility regime quiet (hourly ATR 0.164% of price, 17.7th percentile).",
+    "Price 42.79; volatility regime quiet (hourly ATR 0.162% of price, 17.9th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
     "Spot XAGUSD 42.57 (stale: market closed)."
    ]
@@ -268,6 +268,6 @@
    ]
   }
  ],
- "runs": 3966,
+ "runs": 3967,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
