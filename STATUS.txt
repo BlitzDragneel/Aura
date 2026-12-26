@@ -1,4 +1,4 @@
-Updated 2026-12-26 02:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-26 03:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,8 +28,46 @@ Updated 2026-12-26 02:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-26T01:00:00+00:00",
- "resting_orders": [],
+ "last_bar": "2026-12-26T02:00:00+00:00",
+ "resting_orders": [
+  {
+   "id": "62a8927cb7434c60",
+   "strategy": "panic_h1",
+   "sym": "UPUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 143.167654,
+   "price": 0.03492409,
+   "placed_at": "2026-12-26T03:00:00+00:00",
+   "expires_at": "2026-12-26T06:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.01746205,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-26T02:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -25.8% <= own q10 -20.0%; sigma 4.14%",
+   "valid_for_bars": 3,
+   "ref_price": 0.03794,
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-26T03:01:37.823213+00:00",
+    "enters": "if it falls to 0.03492 before Dec 26, 2:00 AM",
+    "why": "fell 25.8% in 24 hours, among its own worst tenth of days (20.0% or more). Such falls often overshoot",
+    "out": "at 0.01746 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "35 won, 58 lost, -3.84% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  }
+ ],
  "open_positions": [
   {
    "id": "51892f0bfac24d65",
@@ -84,47 +122,6 @@ Updated 2026-12-26 02:46 UTC - paper only, no keys, no real orders
    "entry_bar": "2026-12-01T23:00:00+00:00",
    "tf": "1h",
    "src_tf": "1h"
-  },
-  {
-   "id": "19086fc2bd9848aa",
-   "strategy": "panic_h1",
-   "sym": "BTWUSDT",
-   "side": "long",
-   "qty": 6.26342,
-   "entry": 0.79828596,
-   "entry_time": "2026-12-25T03:00:00+00:00",
-   "exit_due": "2026-12-26T03:00:00+00:00",
-   "stop_price": 0.39914298,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r24 -26.8% <= own q10 -24.6%; sigma 5.52%",
-   "entry_bar": "2026-12-25T02:00:00+00:00",
-   "tf": "1h",
-   "src_tf": "1h",
-   "plan": {
-    "written": "2026-12-25T00:01:40.655798+00:00",
-    "enters": "if it falls to 0.7983 before Dec 24, 11:00 PM",
-    "why": "fell 26.8% in 24 hours, among its own worst tenth of days (24.6% or more). Such falls often overshoot",
-    "out": "at 0.3991 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "34 won, 58 lost, -3.98% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-25T03:01:56.761077+00:00",
-   "entry_late_min": 1.9,
-   "entry_reach_price": 0.8139
   },
   {
    "id": "72a7769b05c547a8",
@@ -373,29 +370,9 @@ Updated 2026-12-26 02:46 UTC - paper only, no keys, no real orders
    "entry_reach_price": 0.0010482
   }
  ],
- "closed_trades": 904,
- "today_pnl_paper": 0,
+ "closed_trades": 905,
+ "today_pnl_paper": 0.458828,
  "recent_log": [
-  {
-   "t": "2026-12-25T20:01:49Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "UPUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-25T21:01:39Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "UPUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
   {
    "t": "2026-12-25T22:01:48Z",
    "event": "refused",
@@ -475,6 +452,32 @@ Updated 2026-12-26 02:46 UTC - paper only, no keys, no real orders
    "reasons": [
     "3 positions/orders already open (max 3)"
    ]
+  },
+  {
+   "t": "2026-12-26T03:01:37Z",
+   "event": "closed",
+   "mode": "paper",
+   "strategy": "panic_h1",
+   "sym": "BTWUSDT",
+   "price": 0.8721,
+   "reason": "time",
+   "pnl_usdt": 0.458828
+  },
+  {
+   "t": "2026-12-26T03:01:37Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "UPUSDT",
+   "kind": "limit",
+   "qty": 143.167654,
+   "price": 0.03492409,
+   "ref": 0.03794,
+   "stop": 0.01746205,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-26T06:00:00+00:00",
+   "why": "r24 -25.8% <= own q10 -20.0%; sigma 4.14%"
   }
  ]
 }
