@@ -124957,7 +124957,7 @@
     3625.0
    ],
    "R": 7.282,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -124966,7 +124966,15 @@
    "day": "2026-12-25",
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 3641.2,
+   "outcome": "timeout",
+   "R_ladder": -0.577,
+   "R_tp1": -0.577,
+   "pips": -42.0,
+   "closed_ms": 1798265700000,
+   "source": "okx-perp-1m",
+   "review": "Closed at the 24-hour limit (timeout); the move stalled (best 0.0R, worst -0.9R). Lesson so far: breakout against the trend: 237 closed, avg -0.16R, 62% won."
   },
   {
    "id": "ADAUSD-S4-1798181100000",
@@ -129576,11 +129584,11 @@
     "grade": "PROMISING"
    },
    "XAUUSD S2": {
-    "n": 39,
-    "avg_R": -0.177,
-    "t": -1.62,
-    "win": 0.615,
-    "total_R": -6.9,
+    "n": 40,
+    "avg_R": -0.187,
+    "t": -1.75,
+    "win": 0.6,
+    "total_R": -7.48,
     "grade": "PAPER"
    },
    "XAUUSD S3": {
@@ -129689,11 +129697,11 @@
     "total_R": 17.88
    },
    "S2": {
-    "n": 556,
-    "avg_R": -0.01,
-    "t": -0.31,
-    "win": 0.687,
-    "total_R": -5.61
+    "n": 557,
+    "avg_R": -0.011,
+    "t": -0.35,
+    "win": 0.686,
+    "total_R": -6.19
    },
    "S3": {
     "n": 520,
@@ -129732,13 +129740,13 @@
    }
   },
   "all": {
-   "n": 3245,
-   "avg_R": -0.017,
-   "t": -1.23,
+   "n": 3246,
+   "avg_R": -0.018,
+   "t": -1.24,
    "win": 0.662,
-   "total_R": -56.47
+   "total_R": -57.05
   },
-  "open": 21
+  "open": 20
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -129819,11 +129827,11 @@
    "total_R": 17.88
   },
   "S2 | Asia": {
-   "n": 397,
-   "avg_R": 0.022,
-   "t": 0.58,
-   "win": 0.713,
-   "total_R": 8.69
+   "n": 398,
+   "avg_R": 0.02,
+   "t": 0.54,
+   "win": 0.711,
+   "total_R": 8.11
   },
   "S2 | London": {
    "n": 100,
@@ -129840,18 +129848,18 @@
    "total_R": -6.74
   },
   "S2 | against trend": {
-   "n": 237,
-   "avg_R": -0.156,
-   "t": -3.28,
-   "win": 0.616,
-   "total_R": -36.86
+   "n": 238,
+   "avg_R": -0.157,
+   "t": -3.33,
+   "win": 0.613,
+   "total_R": -37.44
   },
   "S2 | compressed": {
-   "n": 237,
-   "avg_R": -0.011,
-   "t": -0.21,
-   "win": 0.679,
-   "total_R": -2.49
+   "n": 238,
+   "avg_R": -0.013,
+   "t": -0.26,
+   "win": 0.676,
+   "total_R": -3.07
   },
   "S2 | expanding": {
    "n": 39,
@@ -129882,11 +129890,11 @@
    "total_R": -10.95
   },
   "S2 | vol low": {
-   "n": 118,
-   "avg_R": -0.0,
-   "t": -0.0,
-   "win": 0.686,
-   "total_R": -0.02
+   "n": 119,
+   "avg_R": -0.005,
+   "t": -0.07,
+   "win": 0.681,
+   "total_R": -0.6
   },
   "S2 | vol normal": {
    "n": 349,
@@ -130292,12 +130300,12 @@
  "adapt": {
   "S2 against": {
    "state": "muted",
-   "n": 121,
-   "avg_R": -0.258,
-   "t": -4.02,
-   "win": 0.479,
-   "total_R": -31.27,
-   "signals": 237
+   "n": 122,
+   "avg_R": -0.261,
+   "t": -4.09,
+   "win": 0.475,
+   "total_R": -31.85,
+   "signals": 238
   },
   "S7 against": {
    "state": "muted",
