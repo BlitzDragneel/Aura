@@ -19,6 +19,7 @@ from pathlib import Path
 
 import pandas as pd
 
+from edges.alerts import moves
 from edges.alerts.plans import px
 
 STEP, DAYS, FIVE, WAIT = .5, 14, pd.Timedelta("5min"), pd.Timedelta("2D")
@@ -107,7 +108,7 @@ def closes(t, L):
     return "the time out" + (", or the emergency stop" if L.get("emergency") else "")
 
 
-def lines(t, L, clock, indent="  "):
+def lines(t, L, clock, indent="  ", move=None):
     """the block under a new trade"""
     side = "BUY" if t.get("side", "long") == "long" else "SELL"
     out = [f"{side}, entry: {px(t['entry'])}"]
@@ -121,6 +122,7 @@ def lines(t, L, clock, indent="  "):
     out += [f"Time out: {ends(t, clock)}"]
     if L is not None or t.get("plan"):
         out += [f"What really closes it: {closes(t, L)}"]
+    out += [x for x in [moves.words(move, t.get("side", "long"))] if x]
     return "\n".join(indent + x for x in out)
 
 
@@ -159,6 +161,12 @@ def walk(r, bars, upto, now=None, always_open=False):
         if "stop" in hit and len(hit) > 1:
             r["unclear"], r["unclear_bar"] = True, r["bar"]
         r["seen"] = (at + pd.Timedelta(r["bar"])).isoformat()
+        shut_at = float(b.c) * scale
+        if "best_close" not in r:                                                   # the entry counts as the first best close
+            r["best_close"], r["best_close_at"] = L["entry"], at.isoformat()
+        if (shut_at - r["best_close"]) * d > 0:
+            r["best_close"], r["best_close_at"] = shut_at, r["seen"]
+        r["last_close"] = shut_at
     r["best"], r["worst"] = round(r["best"], 3), round(r["worst"], 3)
     return r
 
@@ -175,6 +183,24 @@ def reached(r):
     o = [names[x] for x in r["order"]]
     s = "On the way it touched " + (o[0] if len(o) == 1 else f"{o[0]} first, then {', '.join(o[1:])}") + "."
     return s + (f" Two came within {'an hour' if r.get('unclear_bar', r.get('bar')) == '1h' else '5 minutes'}, so the stop is counted first." if r.get("unclear") else "") + holes
+
+
+def stalled(t, r, days):
+    """an open trade that was at least one step ahead and has had no new best close for a quarter of its time (moves.py). Information only"""
+    wait = moves.patience(t, days)
+    if wait is None or not r.get("levels") or r.get("stall") or "best_close" not in r or r["best"] < 1:
+        return False
+    return ts(r["seen"]) - ts(r["best_close_at"]) >= wait
+
+
+def thirds(t, r):
+    """crash buys only, a record beside the real exit: a third sold at each of TP1, TP2 and TP3, whatever is left at the real exit. In %, same costs as the real one"""
+    L, e = r.get("levels"), t["entry"]
+    if t["rule"] != "fifty_crash" or not L or r.get("no_prices") or not t.get("exit") or t.get("result") is None:
+        return None
+    end = t["exit"] / e - 1
+    got = [(x / e - 1) if f"tp{k + 1}" in r["touched"] else end for k, x in enumerate(L["tp"])]
+    return round(t["result"] + 100 * (sum(got) / 3 - end), 3)
 
 
 # ---------------------------------------------------------------- prices
@@ -194,14 +220,20 @@ class Prices:
         import httpx
         m = t["market"]
         if m in FUND:
-            r = dict(interval="1d", range="3mo") if tf == "1d" else dict(interval="5m", range="1mo")
+            r = dict(interval="1d", range="3mo" if n <= 60 else "5y") if tf == "1d" else dict(interval="5m", range="1mo")
             j = httpx.get(f"https://query1.finance.yahoo.com/v8/finance/chart/{FUND[m]}", params=r, headers={"User-Agent": "Mozilla/5.0"}, timeout=20).json()["chart"]["result"][0]
             q = j["indicators"]["quote"][0]
             d = pd.DataFrame(dict(h=q["high"], l=q["low"], c=q["close"]), index=pd.to_datetime(j["timestamp"], unit="s", utc=True)).dropna()
             return d[~d.index.duplicated(keep="last")]
         if m in ("Gold", "Silver"):
             okx = {"Gold": "XAU-USDT-SWAP", "Silver": "XAG-USDT-SWAP"}[m]
-            x = httpx.get("https://www.okx.com/api/v5/market/candles", params=dict(instId=okx, bar={"1h": "1H"}.get(tf, tf), limit=str(min(n, 300))), timeout=20).json()["data"]
+            q, x = dict(instId=okx, bar={"1h": "1H", "1d": "1Dutc"}.get(tf, tf), limit=str(min(n, 300))), []
+            while True:
+                y = httpx.get("https://www.okx.com/api/v5/market/candles", params=q, timeout=20).json()["data"]
+                x += y
+                if len(x) >= n or len(y) < 300:                                     # enough, or no more to have (1,440 at most)
+                    break
+                q["after"] = y[-1][0]
             d = pd.DataFrame([[int(a[0])] + [float(v) for v in a[2:5]] for a in x if a[8] == "1"], columns=["t", "h", "l", "c"]).sort_values("t").set_index("t")
             d.index = pd.to_datetime(d.index, unit="ms", utc=True)
             return d
@@ -253,6 +285,11 @@ def update(root, out, shut, now, get=None, seconds=90, new=()):
                                       scale=t["entry"] / t["fund_entry"] if t.get("fund_entry") else 1., bar="5min", best=0., worst=0., touched={}, order=[])
                 if again or not begun or t["id"] not in new:
                     r["set_later"] = now.isoformat()                                # not on the message of its opening. Set from prices before its entry all the same
+                if t["id"] in new and not again and not late:
+                    try:
+                        r["move"] = moves.measure(t, get, ts(t["opened"]))
+                    except Exception as e:                                          # an extra: the levels stand without it
+                        print(f"levels: {t['market']}: the move could not be measured: {type(e).__name__}: {e}")
             if r["levels"] is not None and not late:
                 end = min(ts(t["closed"]), now) if over and t.get("closed") else now
                 n, long_ago = int((now - ts(r["seen"])) / FIVE) + 1, t["market"] not in FUND | {"Gold": 1, "Silver": 1}
@@ -269,8 +306,12 @@ def update(root, out, shut, now, get=None, seconds=90, new=()):
                     r["no_prices"] = none_yet
                 if long_ago and left >= FIVE:
                     r["holes"] = r.get("holes", 0) + 1
+            if not over and stalled(t, r, lasts(t)):
+                r["stall"] = now.isoformat()
             if over and (not late or r["levels"] is None):
                 r.update(complete=True, closed=str(t["closed"]), why=t.get("why"), result=t.get("result"))
+                if thirds(t, r) is not None:
+                    r["thirds"] = thirds(t, r)
         except Exception as e:                                                      # no price this time: the next run goes on from where it stopped
             print(f"levels: {t.get('market')}: {type(e).__name__}: {e}")
             r = T.get(t["id"])

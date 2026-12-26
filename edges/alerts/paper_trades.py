@@ -18,7 +18,7 @@ import os
 import sys
 from pathlib import Path
 
-from edges.alerts import levels, plans
+from edges.alerts import levels, moves, plans
 
 MARK = "\U0001F4C4 Paper"
 UTC, LOCAL = dt.timezone.utc, dt.timezone(dt.timedelta(hours=-4))          # Trinidad has no summer time
@@ -28,6 +28,7 @@ RULES = {"upscout_watch": "UpScout", "panic_h1": "Panic bounce, 1-hour", "panic_
          "panic5m_watch": "Panic bounce, 5-minute", "panic15m_watch": "Panic bounce, 15-minute",
          "breadth15m_watch": "Market panic, 15-minute", "climax_a": "Climax reversal", "btc_gold_invvol": "Bitcoin and gold mix",
          "oi_move": "Gold and silver, open interest"}
+QUIET = json.loads(Path(__file__).with_name("quiet.json").read_text(encoding="utf-8"))      # rules that are recorded but not sent
 UNREAD = []                                                                # books that could not be read in this run
 WHY = {"time": "time was up", "stop": "hit the stop", "target": "hit the target", "kill": "switched off"}
 
@@ -65,6 +66,11 @@ def clock(t, now):
     t, n = t.astimezone(LOCAL), now.astimezone(LOCAL)
     h = t.strftime("%I:%M %p").lstrip("0")
     return h if t.date() == n.date() else f"{t:%b} {t.day}, {h}"
+
+
+def hushed(t):
+    """a rule that is kept off Telegram. A trade that was announced before the list began still gets its closing message"""
+    return t["rule"] in QUIET["rules"] and when(t["opened"]) >= when(QUIET["since"])
 
 
 def coin(sym):
@@ -142,7 +148,7 @@ def books(root):
 
 
 def waiting_for(root, now):
-    """what each rule is close to buying, with the price or time that would set it off: one line a rule"""
+    """(quiet rules left out) what each rule is close to buying, with the price or time that would set it off: one line a rule"""
     root, L = Path(root), []
 
     def load(p):
@@ -160,7 +166,7 @@ def waiting_for(root, now):
     d = load("home/state.json")
     by = {}
     for o in (d.get("orders") or {}).values():
-        if o.get("price") and when(o.get("expires_at")) and when(o["expires_at"]) > now:
+        if o["strategy"] not in QUIET["rules"] and o.get("price") and when(o.get("expires_at")) and when(o["expires_at"]) > now:
             by.setdefault(o["strategy"], []).append(f"{coin(o['sym'])} falls to {price(o['price'] / (1000 if o['sym'].startswith('1000') else 1))} before {clock(when(o['expires_at']), now)}")
     L += [f"{name(r)}: {'; or '.join(x[:3])}" for r, x in sorted(by.items())]
     looks = sorted((root / "alarm" / "looks").glob("*.json"))
@@ -203,7 +209,7 @@ def name(rule):
     return RULES.get(rule, rule.replace("_", " "))
 
 
-def opened_line(t, now, short=False, lv=None):
+def opened_line(t, now, short=False, lv=None, move=None):
     """Entry, levels and the plan as written before the entry; expose the age of the paper fill."""
     p, at = t.get("plan"), lambda x: clock(when(x), now)
     stamp = f"  Paper event: {at(t['opened'])} Trinidad"
@@ -213,8 +219,9 @@ def opened_line(t, now, short=False, lv=None):
         if t.get("entry_reach") is not None:
             stamp += f", observed then {price(t['entry_reach'])}"
     if short:
-        return f"• {t['market']} {levels.short(t, lv, at)}\n{stamp}.\n  {name(t['rule'])}" + (f": {p['why']}." if p else ".")
-    block = f"• {t['market']} {t['side']}\n{levels.lines(t, lv, at)}\n{stamp}.\n  Rule: {name(t['rule'])}."
+        at_move = f"  {moves.words(move, t.get('side', 'long'))}.\n" if move else ""
+        return f"• {t['market']} {levels.short(t, lv, at)}\n{at_move}{stamp}.\n  {name(t['rule'])}" + (f": {p['why']}." if p else ".")
+    block = f"• {t['market']} {t['side']}\n{levels.lines(t, lv, at, move=move)}\n{stamp}.\n  Rule: {name(t['rule'])}."
     if p:
         block += f" Planned entry: {p['enters']}.\n  Why: {p['why']}.\n  At risk: {p['risk']}.\n  Rule so far: {p['record']}."
     return block
@@ -226,6 +233,8 @@ def closed_line(t, shut, sofar=True, lv=None):
     held = "".join(f"  {x}\n" for x in (v, levels.reached(lv)) if x)
     res = "result unknown" if t.get("result") is None else f"{t['result']:+.2f}%"
     way = f"  Entry {price(t['entry'])}, closed at {price(t['exit'])}.\n" if t.get("exit") and t.get("entry") else ""
+    if lv and lv.get("thirds") is not None:
+        held += f"  Sold in thirds at TP1, TP2 and TP3 it would have made {lv['thirds']:+.2f}% (a side record, not the rule).\n"
     line = f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n{way}{held}"
     return line + f"  {name(t['rule'])} so far: {said(r) if r else 'no finished trades'}." if sofar else line.rstrip("\n")
 
@@ -242,6 +251,22 @@ def pieces(head, blocks, tail):
     return out + [cur + footer]
 
 
+def stalled_line(t, r, now):
+    """information about an open trade: it was ahead and has made no new best close for a while"""
+    d, L = 1 if t.get("side", "long") == "long" else -1, r["levels"]
+    pct = lambda x: f"{100 * (x / L['entry'] - 1) * d:+.2f}%"
+    wait = moves.patience(t, levels.lasts(t))
+    long = f"{wait / dt.timedelta(days=1):.0f} days" if wait >= dt.timedelta(days=2) else f"{wait / dt.timedelta(hours=1):.0f} hour{'s' if wait > dt.timedelta(hours=1) else ''}"
+    return (f"• {t['market']} {t['side']}: no new best close for {long}.\n  Entry {price(L['entry'])}, best close {price(r['best_close'])} ({pct(r['best_close'])}), now {price(r['last_close'])} ({pct(r['last_close'])}).\n"
+            f"  Stop loss: {price(L.get('emergency') or L['stop'])}{'' if L['stop_own'] else ' (guide)'}. TP1 {price(L['tp'][0])}, TP2 {price(L['tp'][1])}, TP3 {price(L['tp'][2])}.\n"
+            f"  Rule: {name(t['rule'])}. It stays in until: {levels.closes(t, L)}.")
+
+
+def stalled_text(rows, now):
+    return pieces(f"{MARK} trade{'s' if len(rows) > 1 else ''} stalled, still open", [stalled_line(t, r, now) for t, r in rows],
+                  "Information only: in tests, getting out on a stall did not earn more, so no rule acts on it.\nNo real money.")
+
+
 def trades_text(new, done, shut, now, lv=None):
     a = [f"{len(new)} opened"] * bool(new) + [f"{len(done)} closed"] * bool(done)
     one = len(new) + len(done) == 1
@@ -249,17 +274,44 @@ def trades_text(new, done, shut, now, lv=None):
     done = sorted(done, key=lambda t: t["rule"])                            # the rule's record once, under its last trade
     ends, lv = {t["rule"]: t["id"] for t in done}, lv or {}
     lev = lambda t: (lv.get(t["id"]) or {}).get("levels")
-    blocks = ([] if one or not new else ["\nOpened"]) + [opened_line(t, now, len(new) > FULL, lev(t)) for t in new] + ([] if one or not done else ["\nClosed"]) + [closed_line(t, shut, ends[t["rule"]] == t["id"], lv.get(t["id"])) for t in done]
-    tail = "Levels marked guide are only a yardstick: the rule was not tested with them and does not trade by them.\n" if new else ""
+    blocks = ([] if one or not new else ["\nOpened"]) + [opened_line(t, now, len(new) > FULL, lev(t), (lv.get(t["id"]) or {}).get("move")) for t in new] + ([] if one or not done else ["\nClosed"]) + [closed_line(t, shut, ends[t["rule"]] == t["id"], lv.get(t["id"])) for t in done]
+    tail = "Lines marked guide are only a yardstick, not a signal: the rule does not trade by them.\n" if new else ""
     return pieces(head, blocks, tail + "No real money.")
+
+
+def earned_back(shut, rule):
+    """100 new ended trades since the rule went quiet, above zero after costs with t 2 or more by day (quiet.json, back_when)"""
+    r = [t for t in shut if t["rule"] == rule and hushed(t) and t.get("result") is not None]
+    if len(r) < 100:
+        return False
+    avg, by = sum(t["result"] for t in r) / len(r), {}
+    for t in r:
+        d = when(t["opened"]).date()
+        by[d] = by.get(d, 0.) + t["result"] - avg
+    k = len(by)
+    return k > 1 and avg > 0 and avg >= 2 * math.sqrt(sum(x * x for x in by.values()) * k / (k - 1)) / len(r)
+
+
+def quiet_text(shut, low, low_out, today):
+    """the rules kept off Telegram, in three lines, so nothing is hidden"""
+    old = [t["result"] for t in shut if t["rule"] in QUIET["rules"] and not hushed(t) and t.get("result") is not None]
+    s = f"Kept quiet, still recorded: {', '.join(name(r) for r in sorted(QUIET['rules'], key=name))}."
+    if old:
+        s += f"\nBefore they went quiet: {len(old)} trade{'s' if len(old) != 1 else ''}, {sum(old) / len(old):+.2f}% average."
+    s += f"\nSince then: " + (f"{len(low)} trade{'s' if len(low) != 1 else ''}, {sum(t['result'] for t in low) / len(low):+.2f}% average" if low else "no finished trades yet") + f" ({len(today)} closed today, {len(low_out)} open)."
+    back = [name(r) for r in QUIET["rules"] if earned_back(shut, r)]
+    return s + (f"\nWorth a new look, it has earned it back: {', '.join(back)}." if back else "")
 
 
 def evening_text(out, shut, now, waiting=(), unread=()):
     end = now.astimezone(LOCAL).replace(hour=EVENING, minute=0, second=0, microsecond=0)
     beg = end - dt.timedelta(days=1)
     inn = lambda x: x is not None and beg <= x.astimezone(LOCAL) < end
-    o = [t for t in out + shut if inn(when(t["opened"]))]
-    c = [t for t in shut if inn(when(t["closed"])) and t.get("result") is not None]
+    off = lambda t: t["rule"] in QUIET["rules"]
+    low, low_out = [t for t in shut if hushed(t) and t.get("result") is not None], [t for t in out if hushed(t)]
+    out = [t for t in out if not hushed(t)]
+    o = [t for t in out + shut if inn(when(t["opened"])) and not hushed(t)]
+    c = [t for t in shut if not hushed(t) and inn(when(t["closed"])) and t.get("result") is not None]
     head = f"{MARK} day, {end:%a %b} {end.day}: {len(o)} opened, {len(c)} closed"
     B = []
     if unread:
@@ -274,12 +326,14 @@ def evening_text(out, shut, now, waiting=(), unread=()):
         B.append("\nWaiting for, before the next buy:")
         B += [f"• {x}" for x in waiting]
     B.append("\nEach rule since the bot runs on time (Dec 23):")
-    rules = sorted({t["rule"] for t in out + shut}, key=name)
+    rules = sorted({t["rule"] for t in out + shut if not off(t)}, key=name)
     fresh = [(r, record(shut, r, FIXED)) for r in rules]
     B += [f"• {name(r)}: {said(x)}" for r, x in fresh if x] or ["• no finished trades yet"]
     B.append("\nBefore that, with late prices:")
     old = [(r, record([t for t in shut if when(t['opened']) < FIXED], r)) for r in rules]
     B += [f"• {name(r)}: {said(x)}" for r, x in old if x]
+    if QUIET["rules"]:
+        B.append("\n" + quiet_text(shut, low, low_out, [t for t in low if inn(when(t["closed"]))]))
     return pieces(head, B, "No real money. No rule here has passed for real trading.")
 
 
@@ -314,8 +368,15 @@ def run(root, now=None, get=None):
         except Exception as e:
             print(f"paper messages: no levels: {type(e).__name__}: {e}")
             lv = {}
+        new, done = [t for t in new if not hushed(t)], [t for t in done if not hushed(t)]
         if new or done:
             add("trades", trades_text(new, done, shut, now, lv))
+        try:                                                                # an extra: a trade's own messages never wait for it
+            slow = [(t, lv[t["id"]]) for t in out if not hushed(t) and (lv.get(t["id"]) or {}).get("stall") == now.isoformat()]
+            if slow:
+                add("stalled", stalled_text(slow, now))
+        except Exception as e:
+            print(f"paper messages: no stall note: {type(e).__name__}: {e}")
         if local.hour >= EVENING and m.get("evening") != str(local.date()):
             try:
                 wait = waiting_for(root, now)

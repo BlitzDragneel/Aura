@@ -1436,3 +1436,9 @@ VIX's 10-day highest close in the top tenth of 250 days, today at least 25% belo
 | 10 sessions | +82 / -46 / +27 | +1 (0.0) | -49 (-0.9) | +22 (0.7) |
 | 20 sessions | +259 / -39 / +54 | +19 (0.2) | -79 (-0.8) | +48 (0.8) |
 Luck for the family 1.1%. Buying a day later changes nothing. By the time fear has dropped the bounce has already happened; worst single trade -29%.
+
+## Built from that into the paper bot's messages (26 Dec 2026): what is shown changes, no rule changes
+- **Kept off Telegram, still traded and recorded:** the four bounce rules (panic_h1, panic5m_watch, panic15m_watch, breadth15m_watch). `edges/alerts/quiet.json` holds the list, the reasons, the way back and what would bring one back. Together 787 ended trades to 25 Dec, -2.02% each, 36% won, t -1.9 by day. One by one only the 5-minute (t -2.1) and the 1-hour rule (t -1.9) lose clearly; the 15-minute one (t -1.4) and the market-wide one (t -0.9) go with them because they are the same idea and none made money in its judged past years (E22, E37, E38, E40). It is the paper record of eight falling weeks, not proof of a loss for ever. UpScout, climax, the pretend 50s, weak close, bonds, gold and silver and the monthly mix are still sent.
+- **How much of a usual move had run** is on each new trade, from candles that had ended before the entry. `edges/alerts/moves.py` gives the study's own figures (696 of 696 checks). UpScout buys while price is still falling in 85% of 106 past trades.
+- **A stalled trade** is told once: at least one step ahead before, then no new best close for a quarter of its time. On past UpScout trades that is 61 of 106; they stood at +3.1% then and ended at +2.6% after costs, so leaving there is no gain once costs are out. Information only.
+- **Crash buys sold in thirds at TP1 to TP3** are kept beside the real exit (`thirds` in alerts/levels.json). To be looked at after 12 crash days, as agreed for those accounts.
