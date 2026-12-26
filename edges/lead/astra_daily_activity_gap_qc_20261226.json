@@ -1,0 +1,295 @@
+{
+  "state": "Calendar-gap QC only; gap not proof of outage or relisting; source verification required. No price or score read.",
+  "complete_through": "2023-10",
+  "months": 73,
+  "exact_archives": 13721,
+  "daily_rows": 409181,
+  "names": 463,
+  "zero_trade_records": [
+    {
+      "symbol": "BCCUSDT",
+      "date": "2018-11-20",
+      "class": "retain"
+    },
+    {
+      "symbol": "BCHDOWNUSDT",
+      "date": "2021-04-14",
+      "class": "exclude"
+    },
+    {
+      "symbol": "BCHUPUSDT",
+      "date": "2021-04-14",
+      "class": "exclude"
+    }
+  ],
+  "trade_count_inconsistencies": [],
+  "internal_positive_day_gaps": [
+    {
+      "symbol": "FTTUSDT",
+      "last": "2022-11-15",
+      "resume": "2023-09-22",
+      "missing_days": 310,
+      "class": "retain",
+      "identity_records": 1
+    },
+    {
+      "symbol": "TUSDUSDT",
+      "last": "2022-09-26",
+      "resume": "2023-03-11",
+      "missing_days": 165,
+      "class": "exclude",
+      "identity_records": 0
+    },
+    {
+      "symbol": "USDCUSDT",
+      "last": "2022-09-26",
+      "resume": "2023-03-11",
+      "missing_days": 165,
+      "class": "exclude",
+      "identity_records": 0
+    },
+    {
+      "symbol": "USDPUSDT",
+      "last": "2022-09-26",
+      "resume": "2023-03-11",
+      "missing_days": 165,
+      "class": "exclude",
+      "identity_records": 0
+    },
+    {
+      "symbol": "BCHDOWNUSDT",
+      "last": "2020-11-09",
+      "resume": "2021-04-15",
+      "missing_days": 156,
+      "class": "exclude",
+      "identity_records": 0
+    },
+    {
+      "symbol": "BCHUPUSDT",
+      "last": "2020-11-09",
+      "resume": "2021-04-15",
+      "missing_days": 156,
+      "class": "exclude",
+      "identity_records": 0
+    },
+    {
+      "symbol": "CVCUSDT",
+      "last": "2022-12-09",
+      "resume": "2023-05-12",
+      "missing_days": 153,
+      "class": "retain",
+      "identity_records": 1
+    },
+    {
+      "symbol": "VENUSDT",
+      "last": "2018-07-23",
+      "resume": "2018-10-19",
+      "missing_days": 87,
+      "class": "retain",
+      "identity_records": 1
+    },
+    {
+      "symbol": "KEYUSDT",
+      "last": "2023-02-10",
+      "resume": "2023-03-10",
+      "missing_days": 27,
+      "class": "retain",
+      "identity_records": 0
+    },
+    {
+      "symbol": "NBTUSDT",
+      "last": "2022-09-11",
+      "resume": "2022-10-01",
+      "missing_days": 19,
+      "class": "pending",
+      "identity_records": 0
+    },
+    {
+      "symbol": "LUNAUSDT",
+      "last": "2022-05-13",
+      "resume": "2022-05-31",
+      "missing_days": 17,
+      "class": "retain",
+      "identity_records": 1
+    },
+    {
+      "symbol": "ETHBEARUSDT",
+      "last": "2020-01-17",
+      "resume": "2020-02-03",
+      "missing_days": 16,
+      "class": "exclude",
+      "identity_records": 0
+    },
+    {
+      "symbol": "ETHBULLUSDT",
+      "last": "2020-01-17",
+      "resume": "2020-02-03",
+      "missing_days": 16,
+      "class": "exclude",
+      "identity_records": 0
+    },
+    {
+      "symbol": "VIDTUSDT",
+      "last": "2022-10-31",
+      "resume": "2022-11-09",
+      "missing_days": 8,
+      "class": "retain",
+      "identity_records": 0
+    },
+    {
+      "symbol": "BNXUSDT",
+      "last": "2023-02-16",
+      "resume": "2023-02-22",
+      "missing_days": 5,
+      "class": "retain",
+      "identity_records": 2
+    },
+    {
+      "symbol": "BTCSTUSDT",
+      "last": "2021-03-15",
+      "resume": "2021-03-19",
+      "missing_days": 3,
+      "class": "pending",
+      "identity_records": 1
+    },
+    {
+      "symbol": "COCOSUSDT",
+      "last": "2021-01-19",
+      "resume": "2021-01-23",
+      "missing_days": 3,
+      "class": "retain",
+      "identity_records": 2
+    },
+    {
+      "symbol": "DREPUSDT",
+      "last": "2021-03-29",
+      "resume": "2021-04-02",
+      "missing_days": 3,
+      "class": "retain",
+      "identity_records": 1
+    },
+    {
+      "symbol": "QUICKUSDT",
+      "last": "2023-07-17",
+      "resume": "2023-07-21",
+      "missing_days": 3,
+      "class": "retain",
+      "identity_records": 1
+    },
+    {
+      "symbol": "SUNUSDT",
+      "last": "2021-06-14",
+      "resume": "2021-06-18",
+      "missing_days": 3,
+      "class": "retain",
+      "identity_records": 1
+    }
+  ],
+  "gap_counts_by_class": {
+    "exclude": 7,
+    "retain": 11,
+    "pending": 2
+  },
+  "gap_source_events": [
+    {
+      "symbols": [
+        "KEYUSDT"
+      ],
+      "event": "Same-token USDT pair removed then reopened; no unit conversion.",
+      "halt_utc": "2023-02-10T03:00:00Z",
+      "resume_utc": "2023-03-10T08:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/7ec33a2d62974c3490b92ff0780ba461",
+        "https://www.binance.com/en/support/announcement/detail/8ef61bec1227429a910877be141c5af3"
+      ],
+      "handling": "Same token, retain own prior eligible USDT daily turnover in 90d window as applicable, but no hourly return across trading hiatus or other quote bridge. No fabricated sale."
+    },
+    {
+      "symbols": [
+        "VIDTUSDT",
+        "VIDTUSDT"
+      ],
+      "event": "VIDT Datalink -> VIDT DAO same-ticker token swap with unit change.",
+      "old_units": 1,
+      "new_units": 10,
+      "old_halt_utc": "2022-10-31T03:00:00Z",
+      "new_open_utc": "2022-11-09T08:00:00Z",
+      "completion_notice_utc": "2022-11-10T06:20:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/ef40b40af1944bc9b399ad9c52861a04",
+        "https://www.binance.com/en/support/announcement/detail/e7ce7d49c33a49de916a188dacb38f07"
+      ],
+      "handling": "Same underlying migration fixed ratio, adjust units without bridging hiatus, credit exact time not established. Convert fallback November11 06 is outside 24h; no hindsight rescue."
+    }
+  ],
+  "gap_source_checks": [
+    {
+      "symbol": "KEYUSDT",
+      "kind": "cease",
+      "notice_utc": "2023-02-10T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/7ec33a2d62974c3490b92ff0780ba461",
+        "https://www.binance.com/en/support/announcement/detail/8ef61bec1227429a910877be141c5af3"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/KEYUSDT/5m/KEYUSDT-5m-2023-02-10.zip",
+      "status": "verified",
+      "sha256": "711e9970dbeb0ff60387ede2c7c42887c0af0251faddaa69b5f4d7752b895c10",
+      "positive_bars": 36,
+      "positive_trade_count": 4102,
+      "first_positive_start": "2023-02-10T00:00:00+00:00",
+      "last_positive_start": "2023-02-10T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "KEYUSDT",
+      "kind": "resume",
+      "notice_utc": "2023-03-10T08:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/7ec33a2d62974c3490b92ff0780ba461",
+        "https://www.binance.com/en/support/announcement/detail/8ef61bec1227429a910877be141c5af3"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/KEYUSDT/5m/KEYUSDT-5m-2023-03-10.zip",
+      "status": "verified",
+      "sha256": "575161529456ce628b7ae7fd75cf1324aaa7bb02a37fe1db728dc3b5d9aae405",
+      "positive_bars": 191,
+      "positive_trade_count": 15587,
+      "first_positive_start": "2023-03-10T08:00:00+00:00",
+      "last_positive_start": "2023-03-10T23:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "VIDTUSDT",
+      "kind": "cease",
+      "notice_utc": "2022-10-31T03:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/ef40b40af1944bc9b399ad9c52861a04",
+        "https://www.binance.com/en/support/announcement/detail/e7ce7d49c33a49de916a188dacb38f07"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/VIDTUSDT/5m/VIDTUSDT-5m-2022-10-31.zip",
+      "status": "verified",
+      "sha256": "ec827acef1e1a23c832e8071b9d04896f75cf15ce87f42e746ea35fc8cd5587b",
+      "positive_bars": 36,
+      "positive_trade_count": 5561,
+      "first_positive_start": "2022-10-31T00:00:00+00:00",
+      "last_positive_start": "2022-10-31T02:55:00+00:00",
+      "contradicting_notice_bars": 0
+    },
+    {
+      "symbol": "VIDTUSDT",
+      "kind": "resume",
+      "notice_utc": "2022-11-09T08:00:00Z",
+      "sources": [
+        "https://www.binance.com/en/support/announcement/detail/ef40b40af1944bc9b399ad9c52861a04",
+        "https://www.binance.com/en/support/announcement/detail/e7ce7d49c33a49de916a188dacb38f07"
+      ],
+      "archive_url": "https://data.binance.vision/data/spot/daily/klines/VIDTUSDT/5m/VIDTUSDT-5m-2022-11-09.zip",
+      "status": "verified",
+      "sha256": "56b69923e1f36a772041f6e34929b654e523964e888d8b51a5dbb7e5574a8bca",
+      "positive_bars": 192,
+      "positive_trade_count": 53292,
+      "first_positive_start": "2022-11-09T08:00:00+00:00",
+      "last_positive_start": "2022-11-09T23:55:00+00:00",
+      "contradicting_notice_bars": 0
+    }
+  ]
+}
