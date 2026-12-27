@@ -44,7 +44,7 @@ def parse_html(data):
 
 HEADER=re.compile(r'Transmission of material in this (?:news )?release is embargoed until\s*(?:USDL-\d{2}-\d+\s*)?'+TIME+r'\s*\(ET\)\s*'+DATE,re.I)
 REPORT=re.compile(r'THE EMPLOYMENT SITUATION\s*[-–—]+\s*('+MONTH+r') (\d{4})',re.I)
-FOLLOW=re.compile(r'(?:The )?Employment Situation for ('+MONTH+r')(?: (\d{4}))? (?:is scheduled to be (?:released|published)|will be (?:released|published)) on '+DATE+r', at '+TIME+r'\s*\(ET\)',re.I)
+FOLLOW=re.compile(r'(?:The )?Employment Situation(?: news release)? for ('+MONTH+r')(?: (\d{4}))? (?:is scheduled to be (?:released|published)|will be (?:released|published)) on '+DATE+r', at '+TIME+r'\s*\(ET\)',re.I)
 REV=ROOT+'/web/empsit/cesnaicsrev.htm'
 EXPECTED={f'{y}-{m:02d}' for y in (2025,2026) for m in range(1,13 if y==2025 else 12)}
 SHIFTS={'2025-09':('2025-10-03','2025-11-20'),'2025-10':('2025-11-07',None),'2025-11':('2025-12-05','2025-12-16'),'2026-01':('2026-02-06','2026-02-11')}
