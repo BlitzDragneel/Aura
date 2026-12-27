@@ -103814,3 +103814,11 @@
 {"t": "2026-12-27T19:01:33Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "CAPUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {"t": "2026-12-27T19:01:33Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "FOGOUSDT", "note": "the rule already holds this coin (as in the research)"}
 {"t": "2026-12-27T19:01:33Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "WETUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-27T20:01:29Z", "event": "expired", "order": "8d48082d4c45443e", "sym": "FOGOUSDT", "strategy": "panic_h1", "price": 0.00116934}
+{"t": "2026-12-27T20:01:30Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "BTWUSDT", "kind": "limit", "qty": 9.323053, "price": 0.53630502, "ref": 0.5861, "stop": 0.26815251, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-27T23:00:00+00:00", "why": "r24 -32.9% <= own q10 -25.3%; sigma 4.44%"}
+{"t": "2026-12-27T20:01:30Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "MOVEUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-27T20:01:30Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "CNPYUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-27T20:01:30Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "FOGOUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-27T20:01:30Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "WETUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-27T20:01:32Z", "event": "order", "mode": "paper", "rule": "upscout_watch", "sym": "TRXUSDT", "kind": "market", "qty": 17.452007, "price": null, "ref": 0.2865, "stop": 0.14325, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-27T21:00:00+00:00", "why": "p_up_move 0.291 >= top-2% threshold 0.284"}
+{"t": "2026-12-27T20:01:32Z", "event": "filled", "mode": "paper", "strategy": "upscout_watch", "sym": "TRXUSDT", "qty": 17.452007, "price": 0.2865, "exit_due": "2026-12-28T20:00:00+00:00", "stop": 0.14325}
