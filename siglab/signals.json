@@ -130382,6 +130382,68 @@
    ],
    "day": "2026-12-27",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "SOLUSD-S1-1798353000000",
+   "symbol": "SOLUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "low",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798353000000,
+   "ref_price": 59.84,
+   "stop": 60.192,
+   "targets": [
+    59.63,
+    59.514,
+    59.23
+   ],
+   "R": 0.3521,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-27",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "AVAXUSD-S2-1798353000000",
+   "symbol": "AVAXUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "low",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1798353000000,
+   "ref_price": 5.74,
+   "stop": 5.7067,
+   "targets": [
+    5.762,
+    5.781,
+    5.8016
+   ],
+   "R": 0.03329,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-27",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -131287,7 +131349,7 @@
    "win": 0.661,
    "total_R": -63.51
   },
-  "open": 20
+  "open": 22
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -131839,15 +131901,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S2 against": {
-   "state": "muted",
-   "n": 123,
-   "avg_R": -0.263,
-   "t": -4.15,
-   "win": 0.472,
-   "total_R": -32.34,
-   "signals": 240
-  },
   "S4 against": {
    "state": "muted",
    "n": 109,
@@ -131865,6 +131918,15 @@
    "win": 0.512,
    "total_R": -7.56,
    "signals": 103
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 123,
+   "avg_R": -0.263,
+   "t": -4.15,
+   "win": 0.472,
+   "total_R": -32.34,
+   "signals": 240
   }
  },
  "adapt_log": [
