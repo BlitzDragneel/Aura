@@ -11511,7 +11511,7 @@ VIEWS.account=()=>{
     ${acPassField("acPass","Password","new-password","At least 8 characters. Three or four words together are easy to remember and hard to guess.")}
     ${acctHasOwn()?`<label class="su-tog"><input type="checkbox" id="acMine" checked><span>What’s saved on this device is mine<small>Untick it if this is someone else’s device. Theirs stays separate from your login.</small></span></label>`:""}
     ${acMsg}<div style="margin-top:14px"><button class="btn pri" id="acGo">Create my login</button></div></form>
-    <ul class="tiny ac-notes"><li>Only you can open what you save. It’s locked on your device before it’s sent.</li><li>You can read everything without a login. This is only for keeping your own things.</li><li>If you’re under 13, ask a parent or guardian first.</li></ul>
+    <ul class="tiny ac-notes"><li><b>If you forget your password:</b> we can’t email you a new one. You’ll get a recovery code on the next screen. Keep it safe, because it’s the only way back in.</li><li>Only you can open what you save. It’s locked on your device before it’s sent.</li><li>You can read everything without a login. This is only for keeping your own things.</li><li>If you’re under 13, ask a parent or guardian first.</li></ul>
     <p class="tiny muted"><a href="#/legal">What’s kept and how to delete it</a></p>`;
 };
 VIEWS.account_after=()=>{ if(!acctMe()||ACCT.out||ACCT.mode) return; if(Date.now()-(ACCT.seen||0)>20e3) acctQueue(300); };
