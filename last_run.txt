@@ -1,27 +1,88 @@
-{"t": "2026-12-27T02:01:37Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "HOMEUSDT", "note": "the rule already holds this coin (as in the research)"}
-{"t": "2026-12-27T02:01:37Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "FOGOUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-27T02:01:37Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "PONSUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-27T02:01:37Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "COREUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-27T02:01:37Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "WETUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-27T02:01:37Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "TRUTHUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-27T02:01:37Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "2ZUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-27T02:01:37Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "XDPUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-27T02:01:37Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "RECALLUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-27T02:01:37Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "ORDERUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-27T02:01:37Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "ZILUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-27T02:16:02Z", "event": "order", "mode": "paper", "rule": "panic15m_watch", "sym": "1000PEPEUSDT", "kind": "limit", "qty": 1339.728303, "price": 0.0037321, "ref": 0.0037567, "stop": 0.00186605, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-27T05:15:00+00:00", "why": "r96 -5.23% <= own q10 -4.74%; sigma 0.328%"}
+{"t": "2026-12-27T02:16:02Z", "event": "order", "mode": "paper", "rule": "panic5m_watch", "sym": "1000PEPEUSDT", "kind": "limit", "qty": 1338.082635, "price": 0.00373669, "ref": 0.0037567, "stop": 0.00186835, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-27T02:30:00+00:00", "why": "r288 -5.23% <= own q10 -4.71%; sigma 0.133%"}
 {
  "bar": "2026-12-27T01:00:00+00:00",
  "evaluated": {
-  "climax_a": 1,
-  "panic_h1": 1,
-  "panic_h3": 1,
-  "panic5m_watch": 1,
+  "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1,
-  "upscout_watch": 1,
-  "btc_gold_invvol": 1
+  "breadth15m_watch": 1
  },
- "placed": [],
+ "placed": [
+  {
+   "id": "a28ae4fce8f844fd",
+   "strategy": "panic15m_watch",
+   "sym": "1000PEPEUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 1339.728303,
+   "price": 0.0037321,
+   "placed_at": "2026-12-27T02:15:00+00:00",
+   "expires_at": "2026-12-27T05:15:00+00:00",
+   "hold_bars": 96,
+   "stop_price": 0.00186605,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-27T02:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r96 -5.23% <= own q10 -4.74%; sigma 0.328%",
+   "valid_for_bars": 12,
+   "ref_price": 0.0037567,
+   "tf": "15m",
+   "src_tf": "5m",
+   "plan": {
+    "written": "2026-12-27T02:16:02.450097+00:00",
+    "enters": "if it falls to 0.000003732 before Dec 27, 1:15 AM",
+    "why": "fell 5.2% in 24 hours, among its own worst tenth of days (4.7% or more). Such falls often overshoot",
+    "out": "at 0.000001866 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "100 won, 172 lost, -1.68% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "4f8638522c9c45ba",
+   "strategy": "panic5m_watch",
+   "sym": "1000PEPEUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 1338.082635,
+   "price": 0.00373669,
+   "placed_at": "2026-12-27T02:15:00+00:00",
+   "expires_at": "2026-12-27T02:30:00+00:00",
+   "hold_bars": 288,
+   "stop_price": 0.00186835,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-27T02:10:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r288 -5.23% <= own q10 -4.71%; sigma 0.133%",
+   "valid_for_bars": 3,
+   "ref_price": 0.0037567,
+   "tf": "5m",
+   "src_tf": "5m",
+   "plan": {
+    "written": "2026-12-27T02:16:02.521632+00:00",
+    "enters": "if it falls to 0.000003737 before Dec 26, 10:30 PM",
+    "why": "fell 5.2% in 24 hours, among its own worst tenth of days (4.7% or more). Such falls often overshoot",
+    "out": "at 0.000001868 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "70 won, 151 lost, -2.17% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  }
+ ],
  "open": 8,
- "resting": 1
+ "resting": 3
 }
