@@ -8014,7 +8014,12 @@
     "BTC": 50258.4,
     "ETH": 1608.64
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "BTC": -0.62,
+     "ETH": -0.61
+    }
+   }
   }
  },
  {
@@ -8069,6 +8074,105 @@
    "start": {
     "BTC": 49949.0,
     "ETH": 1598.81
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261227T2048Z-ADA",
+  "utc": "2026-12-27T20:48:00+00:00",
+  "market": "ADA",
+  "markets": [
+   "ADA"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-27T21:01:39.759228+00:00",
+   "minutes_after_alarm": 13.7,
+   "saw": {
+    "ADA": {
+     "m5": -0.08,
+     "m15": -0.24,
+     "h1": -1.19,
+     "h4": -0.72,
+     "h24": -2.19,
+     "volume_times_usual": 2.4
+    },
+    "BTC": {
+     "m5": -0.22,
+     "m15": -0.41,
+     "h1": -0.86,
+     "h4": -0.25,
+     "h24": 0.65,
+     "volume_times_usual": 2.7
+    },
+    "ETH": {
+     "m5": -0.37,
+     "m15": -0.6,
+     "h1": -1.1,
+     "h4": -0.33,
+     "h24": 0.63,
+     "volume_times_usual": 3.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.267,
+     "BTC": 0.241,
+     "BNB": 0.241,
+     "ETH": 0.234,
+     "UNI": 0.212
+    },
+    "firing": []
+   },
+   "did": "panic_h1 fired on MOVE, CAP",
+   "trades": [
+    {
+     "key": "panic_h1|MOVEUSDT|2026-12-27T20:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "MOVEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.00403135,
+     "signal_bar": "2026-12-27T20:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-27T21:01:39.759228+00:00",
+     "price_then": 0.004177,
+     "exit_due": "2026-12-29T00:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-28T00:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic_h1|CAPUSDT|2026-12-27T20:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "CAPUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.09979479,
+     "signal_bar": "2026-12-27T20:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-27T21:01:39.759228+00:00",
+     "price_then": 0.1025,
+     "exit_due": "2026-12-29T00:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-28T00:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "ADA": 0.1249,
+    "BTC": 49746.2,
+    "ETH": 1589.21
    },
    "after": {}
   }
