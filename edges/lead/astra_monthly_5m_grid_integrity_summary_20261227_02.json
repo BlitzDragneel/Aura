@@ -1,0 +1,37 @@
+{
+  "state": "pre-score clock/count metadata only, no OHLC, no price outcomes; unproved slots are not zero trade or proved halt",
+  "checked_utc": "2026-12-27T02:22:13.441267+00:00",
+  "files": 336,
+  "summed": {
+    "expected_grid_slots": 2944800,
+    "standard_complete_grid_rows": 2923515,
+    "explicit_zero_standard_rows": 57939,
+    "positive_standard_rows": 2865576,
+    "offgrid_rows": 1446,
+    "grid_open_nonstandard_close_rows": 69,
+    "leading_unproved_slots": 0,
+    "trailing_unproved_slots": 6880,
+    "interior_unproved_slots": 14405,
+    "interior_gap_runs": 173
+  },
+  "files_with_interior_unproved_slots": 159,
+  "files_with_leading_or_trailing_unproved_slots": 2,
+  "files_with_explicit_zero_standard_rows": 195,
+  "max_interior_gap_slots": 646,
+  "files_with_positive_span_unproved_slots": 159,
+  "leading_trailing_nonzero_files": [
+    {
+      "symbol": "BCCUSDT",
+      "month": "2018-11",
+      "leading_unproved_slots": 0,
+      "trailing_unproved_slots": 4408
+    },
+    {
+      "symbol": "BCHSVUSDT",
+      "month": "2019-04",
+      "leading_unproved_slots": 0,
+      "trailing_unproved_slots": 2472
+    }
+  ],
+  "notes": "Explicit zero candle distinct from missing calendar clock. No inferred halt. Difference between raw and exact-grid rows should not be converted into price returns."
+}
