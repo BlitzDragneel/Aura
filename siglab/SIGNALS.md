@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 03:15 UTC
+Updated 2026-12-27 03:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-27 03:15 UTC
 
 ## Latest signals
 
+- 27 Dec 03:30 BNBUSD sell S4 @ 466.49 SL 468.32 → open
 - 27 Dec 02:45 XAGUSD buy S3 @ 42.74 SL 42.56 → open
 - 27 Dec 02:45 XAGUSD sell S2 @ 42.74 SL 42.92 → open
 - 27 Dec 02:45 XAUUSD sell S7 @ 3646.5 SL 3653.79 → open
@@ -171,4 +172,3 @@ Updated 2026-12-27 03:15 UTC
 - 26 Dec 02:30 LINKUSD buy S1 @ 7.947 SL 7.8807 → closed SL -1.07R. Stopped out after 27 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 549 closed, avg +0.05R, 68% won.
 - 26 Dec 02:15 LTCUSD sell S1 @ 41.97 SL 42.341 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 557 closed, avg +0.03R, 67% won.
 - 26 Dec 02:00 XAUUSD buy S1 @ 3645.9 SL 3638.61 → closed TP1+timeout +0.26R. Closed at the 24-hour limit (TP1+timeout); the move stalled (best 0.3R, worst -0.3R). Lesson so far: trend pullback with the trend: 560 closed, avg +0.03R, 67% won.
-- 26 Dec 01:45 XAUUSD sell S4 @ 3645.6 SL 3652.89 → closed timeout -0.41R. Closed at the 24-hour limit (timeout); the move stalled (best 0.2R, worst -0.4R). Lesson so far: fib pullback against the trend: 255 closed, avg -0.12R, 64% won.
