@@ -3,7 +3,7 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-27T21:01:05.722982+00:00",
+ "asof": "2026-12-27T21:07:51.900999+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.12,
   "funding": {
-   "rate": 4.75749430522e-05,
+   "rate": 4.93571058629e-05,
    "next_time": 1798416000000,
    "source": "okx-swap"
   },
@@ -111,10 +111,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.133,
-     "n": 1007,
+     "n": 1008,
      "like": false,
      "all": 0.133,
-     "all_n": 1007
+     "all_n": 1008
     }
    },
    "swing": {
@@ -131,10 +131,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.215,
-     "n": 987,
+     "n": 988,
      "like": false,
      "all": 0.215,
-     "all_n": 987
+     "all_n": 988
     }
    }
   }
@@ -145,7 +145,7 @@
    "since": "2026-12-27T20:45:52.585322+00:00",
    "previous": "WATCH",
    "reasons": [
-    "scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1007 readings here",
+    "scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1008 readings here",
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
    "plain": "Big-move risk, direction unknown. Watch only: no tested rule is calling a trade.",
@@ -379,6 +379,6 @@
    ]
   }
  ],
- "runs": 4146,
+ "runs": 4147,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
