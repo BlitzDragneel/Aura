@@ -1619,3 +1619,20 @@ Gold, BTC, EURUSD, GBPUSD, US500, US30, 2005 to Dec 2026, 1 hour, 4 hours and da
 - **The one pass, day chart:** stochastic(14,3) back over 20 above the 200-day average. Buys only: 415, +0.19, t 2.6. It isn't trend riding under another name (6 buys in 100 come while a 20-day-high ride is open, monthly results 0.13 together). It is the up side of the average under another name: any day there makes +0.10, and once holding the up side is taken out nothing is left (t -0.5).
 - Forward test on paper, locked 27 Dec 2026 (md5 98e97d1d): signals 28 Dec 2026 to 16 Nov 2029, one score on 7 Jan 2030, against any other up-side day. About 100 buys, so a miss will mean "no big edge seen". Not in the live bot.
 Use the old name when an idea has one: correction, Donchian breakout (trend riding), capitulation (crash buy), first pullback (first dip), Connors pullback (three-day dip), squeeze (quiet spell), fair value gap, seasonality.
+
+## E245 Dow theory, 20 sessions (27 Dec 2026; three versions locked first): all FAIL
+US30 at its highest close of 60 sessions, with (confirmed) or without (alone) the Dow Transports at theirs within 5 sessions. 1992 to 23 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | to 2004 / 2005-14 / 2015-26 | 2005-26 | over US30's average days, 2005-26 | 16 foreign indices |
+|---|---|---|---|---|
+| Confirmed, buy | +62 / -47 / +6 | -23 (-0.7) | -89 (-2.8) | +12 (0.4) |
+| Alone, short | -26 / -78 / -21 | -46 (-1.5) | +23 (0.7) | -58 (-1.8) |
+| Alone, buy | -32 / +20 / -38 | -12 (-0.4) | -81 (-2.6) | -6 (-0.2) |
+Luck for the family 0.3%. The transports add nothing, and buying US30 at a three-month high has been worse than an ordinary day since 2005.
+
+## E246 Gold out of line with inflation-linked bonds, 10 sessions (27 Dec 2026; two versions locked first): both FAIL
+GLD's 20-session change left over after its usual link with TIP, top or bottom tenth of the last 250 days, Dec 2006 to 24 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | to 2011 / 2012-18 / 2019-26 | all | over gold's average days | silver, own fit |
+|---|---|---|---|---|
+| Fade it | -29 / +1 / +1 | -6 (-0.3) | -6 (-0.3) | -62 (-1.1) |
+| Follow it | -7 / -37 / -37 | -30 (-1.3) | -30 (-1.3) | +16 (0.3) |
+Luck for the family 0.0%. Gold being out of line with real rates does not say which way it goes next.

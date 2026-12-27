@@ -75,5 +75,7 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Bitcoin miners coming back (hash ribbons), bought for 20 or 60 days: E241, both FAIL; it worked to 2021 and has lost since. Free daily network data: community-api.coinmetrics.io
 - [x] A sudden move in the US 10-year yield, NAS100 and gold, with or against it for 10 sessions: E243, all four FAIL
 - [x] Bitcoin against what its holders paid (MVRV below 1 bought, top tenth sold, 20 and 60 days): E244, all four FAIL. Cheap made money in all six spells but less than Bitcoin's average days; selling when dear lost badly
-- [ ] Dow theory (published since 1900): US30 at a 60-session high while the Dow Transports (^DJT, Yahoo) are not, against both at one; US30 bought or sold for 20 sessions. Second set: NAS100 with chips (^SOX) is used up (E226), so use foreign indices on the same days
-- [ ] Gold against inflation-linked bonds: gold's 20-session change left over after its usual link with TIP (250-day fit, today left out), top or bottom tenth of the last 250; gold faded or followed for 10 sessions. Second set: silver with its own fit
+- [x] Dow theory, a new US30 high with or without the transports, 20 sessions: E245, all three FAIL. Buying a 60-session high, confirmed or not, earned less than ordinary days since 2005
+- [x] Gold out of line with inflation-linked bonds (TIP), faded or followed for 10 sessions: E246, both FAIL
+- [ ] The price of crash insurance (^SKEW, Yahoo): in the top or bottom tenth of its last 250 days, NAS100 and US30 bought or sold for 20 sessions, traded at the next close. Not VIX's level or gap (E236). Second set: foreign indices
+- [ ] Oil shocks (published: a sharp oil rise is followed by weaker shares): 20-session change of crude (CL=F) in the top or bottom tenth of the last 250; US30 against it, and gold with it, 20 sessions; mind the negative price of Apr 2020. Second set: foreign indices, silver
