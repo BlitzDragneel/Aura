@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 1:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 1:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -8,7 +8,7 @@ Last 30 days: 72 alarms, 13 with a rule firing, 25 early paper trades, average -
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 27 Dec 12:11 PM | ADA: one market, cause unknown | alarm | 5 min later | looked, no rule fired |  |  |  |
+| 27 Dec 12:11 PM | ADA: one market, cause unknown | alarm | 5 min later | looked, no rule fired | -0.24% |  |  |
 | 27 Dec 9:40 AM | DOGE, ETH, LINK, ADA and 2 more: several coins together, cause unknown | strong | 6 min later | looked, no rule fired | +0.68% |  |  |
 | 27 Dec 9:39 AM | APT, OP, TIA, HBAR: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired | +0.59% |  |  |
 | 27 Dec 9:36 AM | ETH, BTC, SOL, BNB and 24 more: several coins together, cause unknown | strong | 1 min later | looked, no rule fired | +1.01% |  |  |
