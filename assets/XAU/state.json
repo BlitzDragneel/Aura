@@ -36,14 +36,6 @@
 "closed_calls": [],
 "pending": [
 {
-"t": "2026-12-20T11:00:00+00:00",
-"price": 3660.7,
-"horizon": "hold",
-"thr": 0.03,
-"watch": false,
-"p": null
-},
-{
 "t": "2026-12-20T12:00:00+00:00",
 "price": 3660.7,
 "horizon": "hold",
@@ -1190,14 +1182,6 @@
 {
 "t": "2026-12-26T11:00:00+00:00",
 "price": 3646.8,
-"horizon": "swing",
-"thr": 0.01,
-"watch": false,
-"p": 0.026
-},
-{
-"t": "2026-12-26T11:00:00+00:00",
-"price": 3646.8,
 "horizon": "hold",
 "thr": 0.03,
 "watch": false,
@@ -1510,14 +1494,6 @@
 {
 "t": "2026-12-27T07:00:00+00:00",
 "price": 3648.2,
-"horizon": "day",
-"thr": 0.004,
-"watch": true,
-"p": 0.022
-},
-{
-"t": "2026-12-27T07:00:00+00:00",
-"price": 3648.2,
 "horizon": "swing",
 "thr": 0.01,
 "watch": false,
@@ -1602,29 +1578,53 @@
 "thr": 0.03,
 "watch": false,
 "p": null
+},
+{
+"t": "2026-12-27T11:00:00+00:00",
+"price": 3648.0,
+"horizon": "day",
+"thr": 0.004,
+"watch": true,
+"p": 0.031
+},
+{
+"t": "2026-12-27T11:00:00+00:00",
+"price": 3648.0,
+"horizon": "swing",
+"thr": 0.01,
+"watch": false,
+"p": 0.084
+},
+{
+"t": "2026-12-27T11:00:00+00:00",
+"price": 3648.0,
+"horizon": "hold",
+"thr": 0.03,
+"watch": false,
+"p": null
 }
 ],
 "forward": {
 "day": {
-"n": 998,
+"n": 999,
 "big": 124,
-"watch_n": 262,
+"watch_n": 263,
 "watch_big": 20,
-"brier": 106.87133899999995,
+"brier": 106.87182299999995,
 "brier_base": 0.0,
-"scout_n": 998
+"scout_n": 999
 },
 "swing": {
-"n": 978,
+"n": 979,
 "big": 213,
 "watch_n": 262,
 "watch_big": 83,
-"brier": 187.6051190000005,
+"brier": 187.6057950000005,
 "brier_base": 0.0,
-"scout_n": 978
+"scout_n": 979
 },
 "hold": {
-"n": 826,
+"n": 827,
 "big": 146,
 "watch_n": 0,
 "watch_big": 0,
@@ -1634,7 +1634,7 @@
 }
 },
 "calls_record": {},
-"runs": 4108,
+"runs": 4109,
 "created": "2026-11-15T06:42:38",
-"last_run": "2026-12-27T11:46:05.864680+00:00"
+"last_run": "2026-12-27T12:01:10.514045+00:00"
 }

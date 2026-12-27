@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 11:46 UTC
+Updated 2026-12-27 12:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -28,11 +28,11 @@ Updated 2026-12-27 11:46 UTC
 | BTCUSD S1 | 42 | -0.04 | -0.31 | 0.619 | PAPER |
 | BTCUSD S2 | 41 | 0.075 | 0.72 | 0.78 | PROMISING |
 | BTCUSD S3 | 38 | -0.19 | -1.43 | 0.553 | PAPER |
-| BTCUSD S4 | 42 | 0.067 | 0.56 | 0.714 | PROMISING |
+| BTCUSD S4 | 43 | 0.111 | 0.89 | 0.721 | PROMISING |
 | BTCUSD S5 | 24 | 0.03 | 0.17 | 0.667 | PROMISING |
 | BTCUSD S6 | 30 | 0.154 | 1.04 | 0.733 | PROMISING |
 | BTCUSD S7 | 20 | -0.035 | -0.19 | 0.65 | PAPER |
-| DOGEUSD S1 | 41 | 0.246 | 2.1 | 0.805 | CONFIDENT |
+| DOGEUSD S1 | 42 | 0.214 | 1.81 | 0.786 | PROMISING |
 | DOGEUSD S2 | 42 | 0.059 | 0.49 | 0.714 | PROMISING |
 | DOGEUSD S3 | 41 | 0.06 | 0.44 | 0.683 | PROMISING |
 | DOGEUSD S4 | 42 | -0.109 | -0.88 | 0.619 | PAPER |
@@ -55,7 +55,7 @@ Updated 2026-12-27 11:46 UTC
 | LINKUSD S7 | 23 | 0.016 | 0.1 | 0.739 | PROMISING |
 | LTCUSD S1 | 43 | 0.072 | 0.56 | 0.698 | PROMISING |
 | LTCUSD S2 | 42 | -0.26 | -2.17 | 0.548 | PAPER |
-| LTCUSD S3 | 37 | 0.024 | 0.17 | 0.676 | PROMISING |
+| LTCUSD S3 | 38 | -0.006 | -0.04 | 0.658 | PAPER |
 | LTCUSD S4 | 43 | -0.007 | -0.06 | 0.651 | PAPER |
 | LTCUSD S5 | 27 | -0.305 | -2.21 | 0.556 | PAPER |
 | LTCUSD S6 | 30 | -0.082 | -0.54 | 0.633 | PAPER |
@@ -112,8 +112,8 @@ Updated 2026-12-27 11:46 UTC
 
 ## Latest signals
 
-- 27 Dec 10:00 DOGEUSD sell S1 @ 0.04872 SL 0.049026 → open
-- 27 Dec 09:30 LTCUSD sell S3 @ 42.34 SL 42.614 → open
+- 27 Dec 10:00 DOGEUSD sell S1 @ 0.04872 SL 0.049026 → closed SL -1.09R. Stopped out after 117 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.7R). Lesson so far: trend pullback with the trend: 570 closed, avg +0.03R, 67% won.
+- 27 Dec 09:30 LTCUSD sell S3 @ 42.34 SL 42.614 → closed SL -1.09R. Stopped out after 144 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). Lesson so far: stretch fade with the trend: 226 closed, avg -0.01R, 64% won.
 - 27 Dec 08:30 LTCUSD buy S2 @ 42.11 SL 41.841 → closed TP3 +0.91R. TP3 after 75 min (best 1.5R, worst -0.1R). Lesson so far: breakout against the trend: 240 closed, avg -0.16R, 61% won.
 - 27 Dec 07:45 LINKUSD sell S3 @ 7.84 SL 7.8846 → closed SL -1.10R. Stopped out after 58 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). Lesson so far: stretch fade with the trend: 225 closed, avg -0.01R, 64% won.
 - 27 Dec 07:45 XRPUSD buy S2 @ 0.8076 SL 0.80295 → open
@@ -147,7 +147,7 @@ Updated 2026-12-27 11:46 UTC
 - 27 Dec 01:30 ETHUSD buy S1 @ 1580.23 SL 1571.94 → open
 - 27 Dec 01:15 LTCUSD sell S1 @ 42.01 SL 42.266 → closed TP2+BE +0.54R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 567 closed, avg +0.03R, 67% won.
 - 27 Dec 01:15 DOGEUSD sell S2 @ 0.04853 SL 0.048813 → closed TP2+BE +0.44R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 320 closed, avg +0.09R, 74% won.
-- 27 Dec 01:15 BTCUSD buy S4 @ 49195.0 SL 48947.41 → open
+- 27 Dec 01:15 BTCUSD buy S4 @ 49195.0 SL 48947.41 → closed TP3 +1.95R. TP3 after 639 min (best 4.1R, worst -0.3R). Lesson so far: fib pullback with the trend: 320 closed, avg -0.02R, 65% won.
 - 27 Dec 01:00 SUIUSD sell S2 @ 0.5643 SL 0.568643 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 320 closed, avg +0.09R, 74% won.
 - 27 Dec 01:00 LINKUSD buy S4 @ 7.777 SL 7.7316 → closed TP3 +1.50R. TP3 after 471 min (best 2.6R, worst -0.6R). Lesson so far: fib pullback against the trend: 260 closed, avg -0.14R, 63% won.
 - 27 Dec 01:00 AVAXUSD buy S4 @ 5.723 SL 5.6896 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 256 closed, avg -0.13R, 64% won.
