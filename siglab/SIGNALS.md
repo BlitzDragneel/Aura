@@ -1,11 +1,11 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 09:53 UTC
+Updated 2026-12-27 10:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 42 | -0.021 | -0.16 | 0.667 | PAPER |
-| ADAUSD S2 | 41 | -0.033 | -0.28 | 0.683 | PAPER |
+| ADAUSD S2 | 42 | -0.018 | -0.16 | 0.69 | PAPER |
 | ADAUSD S3 | 36 | 0.055 | 0.4 | 0.694 | PROMISING |
 | ADAUSD S4 | 43 | -0.198 | -1.73 | 0.605 | PAPER |
 | ADAUSD S5 | 19 | 0.091 | 0.47 | 0.684 | PROMISING |
@@ -112,6 +112,7 @@ Updated 2026-12-27 09:53 UTC
 
 ## Latest signals
 
+- 27 Dec 10:00 DOGEUSD sell S1 @ 0.04872 SL 0.049026 → open
 - 27 Dec 09:30 LTCUSD sell S3 @ 42.34 SL 42.614 → open
 - 27 Dec 08:30 LTCUSD buy S2 @ 42.11 SL 41.841 → closed TP3 +0.91R. TP3 after 75 min (best 1.5R, worst -0.1R). Lesson so far: breakout against the trend: 240 closed, avg -0.16R, 61% won.
 - 27 Dec 07:45 LINKUSD sell S3 @ 7.84 SL 7.8846 → closed SL -1.10R. Stopped out after 58 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). Lesson so far: stretch fade with the trend: 225 closed, avg -0.01R, 64% won.
@@ -124,7 +125,7 @@ Updated 2026-12-27 09:53 UTC
 - 27 Dec 07:15 XAUUSD buy S1 @ 3647.1 SL 3639.81 → open
 - 27 Dec 06:45 SUIUSD sell S3 @ 0.5695 SL 0.573629 → closed SL -1.08R. Stopped out after 27 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 222 closed, avg +0.01R, 65% won.
 - 27 Dec 06:45 AVAXUSD sell S3 @ 5.753 SL 5.7863 → closed SL -1.10R. Stopped out after 100 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 223 closed, avg +0.00R, 65% won.
-- 27 Dec 06:45 ADAUSD buy S2 @ 0.127 SL 0.126043 → open
+- 27 Dec 06:45 ADAUSD buy S2 @ 0.127 SL 0.126043 → closed TP2+BE +0.57R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 241 closed, avg -0.15R, 61% won.
 - 27 Dec 06:30 AVAXUSD buy S2 @ 5.74 SL 5.7067 → open
 - 27 Dec 06:30 SOLUSD sell S1 @ 59.84 SL 60.192 → closed SL -1.10R. Stopped out after 34 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 567 closed, avg +0.03R, 67% won.
 - 27 Dec 04:30 ADAUSD sell S1 @ 0.1261 SL 0.127086 → closed SL -1.08R. Stopped out after 129 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: trend pullback with the trend: 566 closed, avg +0.03R, 67% won.
@@ -171,4 +172,3 @@ Updated 2026-12-27 09:53 UTC
 - 26 Dec 04:15 LINKUSD buy S3 @ 7.802 SL 7.7359 → closed SL -1.07R. Stopped out after 351 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.9R). Lesson so far: stretch fade with the trend: 217 closed, avg +0.01R, 65% won.
 - 26 Dec 04:15 ADAUSD buy S3 @ 0.1276 SL 0.126393 → closed SL -1.06R. Stopped out after 6 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.9R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 301 closed, avg -0.05R, 66% won.
 - 26 Dec 04:00 LTCUSD sell S2 @ 41.65 SL 42.039 → closed SL -1.06R. Stopped out after 409 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Lesson so far: breakout with the trend: 319 closed, avg +0.10R, 74% won.
-- 26 Dec 04:00 DOGEUSD buy S3 @ 0.0493 SL 0.048832 → closed SL -1.06R. Stopped out after 23 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 301 closed, avg -0.05R, 66% won.
