@@ -1555,3 +1555,13 @@ First record close after at least 60 sessions without one, held 20 sessions, NAS
 | Buy | +137 / +145 / +248 | +233 (2.5) | +97 (1.1) | +49 (1.4); -28 (-0.7) |
 | Short | -194 / -204 / -310 | -295 (-3.2) | -158 (-1.9) | -113 (-3.2); -36 (-0.9) |
 Luck for the family 0.1%. Buying is a near miss, which is a fail: most of the gain is the market's own rise, five Bitcoin trades (+795 on average) carry much of the rest, and foreign indices do not repeat it.
+
+## E239 Broad or narrow market, NAS100 and US30, 10 sessions (27 Dec 2026; four versions locked first): all FAIL
+Gap = 20-session change of the equal-weight S&P fund less SPY; top (broad) or bottom (narrow) tenth of the last 250 days. Trades Jun 2004 to 23 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | 2004-11 / 2012-18 / 2019-26 | all | over the market's average days | small caps as the gap, 1993-2026 |
+|---|---|---|---|---|
+| Broad, buy | -42 / +53 / +12 | +6 (0.2) | -42 (-1.5) | +36 (1.5) |
+| Broad, short | +10 / -85 / -43 | -38 (-1.3) | +11 (0.4) | -68 (-2.8) |
+| Narrow, buy | -20 / -16 / +55 | +8 (0.2) | -40 (-1.1) | +16 (0.4) |
+| Narrow, short | -11 / -16 / -87 | -40 (-1.1) | +8 (0.2) | -47 (-1.4) |
+Luck for the family 1.0%. "Only a few giants are rising" is not a reason to sell, and a broad rise is not a reason to buy.
