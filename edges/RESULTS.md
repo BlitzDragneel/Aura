@@ -1565,3 +1565,13 @@ Gap = 20-session change of the equal-weight S&P fund less SPY; top (broad) or bo
 | Narrow, buy | -20 / -16 / +55 | +8 (0.2) | -40 (-1.1) | +16 (0.4) |
 | Narrow, short | -11 / -16 / -87 | -40 (-1.1) | +8 (0.2) | -47 (-1.4) |
 Luck for the family 1.0%. "Only a few giants are rising" is not a reason to sell, and a broad rise is not a reason to buy.
+
+## E240 Copper against gold as a growth gauge, 10 sessions (27 Dec 2026; four versions locked first): all FAIL
+20-session change of copper less gold futures, top or bottom tenth of the last 250 days, traded both ways, to 23 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | to 2011 / 2012-18 / 2019-26 | all | over the market's average days | second set (16 indices; silver) |
+|---|---|---|---|---|
+| US30 with it | +34 / -13 / -54 | -9 (-0.4) | -11 (-0.6) | -22 (-1.1) |
+| US30 against it | -65 / -19 / +23 | -23 (-1.2) | -21 (-1.1) | -16 (-0.8) |
+| Gold short when copper leads, long when it lags | -44 / -44 / +13 | -22 (-0.9) | -22 (-0.9) | -15 (-0.4) |
+| Gold the opposite | +8 / +7 / -49 | -14 (-0.6) | -14 (-0.6) | -31 (-0.7) |
+Luck for the family 0.0%. The gauge may describe growth; it does not say where US30 or gold goes next.
