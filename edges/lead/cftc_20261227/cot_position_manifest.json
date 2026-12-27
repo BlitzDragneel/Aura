@@ -1,0 +1,149 @@
+{
+  "scope": "CFTC official futures-only report-date table, latest source vintage; paper research context only, no score or trade signal",
+  "publication_warning": "report date is as-of, not release. No row-level original publication times verified; no point-in-time strategy test from this table alone. Pre-launch rows backcast; revised history may differ from original.",
+  "source_backcast": [
+    "https://www.cftc.gov/PressRoom/PressReleases/5943-10",
+    "https://www.cftc.gov/PressRoom/PressReleases/5857-10",
+    "https://www.cftc.gov/PressRoom/PressReleases/5737-09"
+  ],
+  "source_frequency_change": "https://www.cftc.gov/PressRoom/PressReleases/9336-26",
+  "sources": {
+    "TFF": {
+      "dataset": "gpe5-46if",
+      "query_url": "https://publicreporting.cftc.gov/resource/gpe5-46if.json?%24select=cftc_contract_market_code%2Cmarket_and_exchange_names%2Creport_date_as_yyyy_mm_dd%2Copen_interest_all%2Clev_money_positions_long%2Clev_money_positions_short&%24where=cftc_contract_market_code+in+%28%27133741%27%2C%2713874A%27%2C%27124603%27%2C%27099741%27%2C%27096742%27%29&%24order=cftc_contract_market_code%2C+report_date_as_yyyy_mm_dd&%24limit=10000",
+      "captured_utc": "2026-12-27T05:24:20.256417+00:00",
+      "response_sha256": "116636d440cb411ff6cd06c2f82229cb8ce5a3edf04b29ab2c32a643978eb928",
+      "rows": 4748,
+      "category": "leveraged_money",
+      "type": "futures_only"
+    },
+    "DCOT": {
+      "dataset": "72hh-3qpy",
+      "query_url": "https://publicreporting.cftc.gov/resource/72hh-3qpy.json?%24select=cftc_contract_market_code%2Cmarket_and_exchange_names%2Creport_date_as_yyyy_mm_dd%2Copen_interest_all%2Cm_money_positions_long_all%2Cm_money_positions_short_all&%24where=cftc_contract_market_code+in+%28%27088691%27%29&%24order=cftc_contract_market_code%2C+report_date_as_yyyy_mm_dd&%24limit=10000",
+      "captured_utc": "2026-12-27T05:24:21.928575+00:00",
+      "response_sha256": "9a43495b2aea4bce995c9861c0e46c025b42f5f70a9fbcbaded501ad09c54077",
+      "rows": 1073,
+      "category": "managed_money",
+      "type": "futures_only"
+    }
+  },
+  "markets": {
+    "btc": {
+      "code": "133741",
+      "report_family": "TFF",
+      "group": "leveraged_money",
+      "rows": 456,
+      "first_report_date": "2018-04-10",
+      "last_report_date": "2026-12-21",
+      "weekdays": {
+        "Tuesday": 448,
+        "Monday": 7,
+        "Wednesday": 1
+      },
+      "prelaunch_backcast_count": 0,
+      "market_names": [
+        "BITCOIN - CHICAGO MERCANTILE EXCHANGE"
+      ],
+      "sha256": "85a2363a7dcc92a1f129725161cca13da08ac2f3a4c97aa062b96e04a86e38ff",
+      "file": "cot_btc_futures_only.csv"
+    },
+    "emini_sp500": {
+      "code": "13874A",
+      "report_family": "TFF",
+      "group": "leveraged_money",
+      "rows": 1073,
+      "first_report_date": "2006-06-13",
+      "last_report_date": "2026-12-21",
+      "weekdays": {
+        "Tuesday": 1056,
+        "Monday": 15,
+        "Wednesday": 2
+      },
+      "prelaunch_backcast_count": 214,
+      "market_names": [
+        "E-MINI S&P 500 - CHICAGO MERCANTILE EXCHANGE",
+        "E-MINI S&P 500 STOCK INDEX - CHICAGO MERCANTILE EXCHANGE"
+      ],
+      "sha256": "a1fe9af42e65ea1e6053a989135df1eecd09e92451afaa6c27879f617f0ab050",
+      "file": "cot_emini_sp500_futures_only.csv"
+    },
+    "dow_5": {
+      "code": "124603",
+      "report_family": "TFF",
+      "group": "leveraged_money",
+      "rows": 1073,
+      "first_report_date": "2006-06-13",
+      "last_report_date": "2026-12-21",
+      "weekdays": {
+        "Tuesday": 1056,
+        "Monday": 15,
+        "Wednesday": 2
+      },
+      "prelaunch_backcast_count": 214,
+      "market_names": [
+        "DJIA x $5 - CHICAGO BOARD OF TRADE",
+        "DOW JONES INDUSTRIAL AVG- x $5 - CHICAGO BOARD OF TRADE"
+      ],
+      "sha256": "afc7f01256e49dd0be5973cbc9c628bd9ecc7d834a632030b4834e8263539a0e",
+      "file": "cot_dow_5_futures_only.csv"
+    },
+    "euro_fx": {
+      "code": "099741",
+      "report_family": "TFF",
+      "group": "leveraged_money",
+      "rows": 1073,
+      "first_report_date": "2006-06-13",
+      "last_report_date": "2026-12-21",
+      "weekdays": {
+        "Tuesday": 1056,
+        "Monday": 15,
+        "Wednesday": 2
+      },
+      "prelaunch_backcast_count": 214,
+      "market_names": [
+        "EURO FX - CHICAGO MERCANTILE EXCHANGE"
+      ],
+      "sha256": "b4aeba6a42cc6d8fbaa1f8908ccdafca47d63ca7b355102f260a3d1160a67b68",
+      "file": "cot_euro_fx_futures_only.csv"
+    },
+    "british_pound": {
+      "code": "096742",
+      "report_family": "TFF",
+      "group": "leveraged_money",
+      "rows": 1073,
+      "first_report_date": "2006-06-13",
+      "last_report_date": "2026-12-21",
+      "weekdays": {
+        "Tuesday": 1056,
+        "Monday": 15,
+        "Wednesday": 2
+      },
+      "prelaunch_backcast_count": 214,
+      "market_names": [
+        "BRITISH POUND - CHICAGO MERCANTILE EXCHANGE",
+        "BRITISH POUND STERLING - CHICAGO MERCANTILE EXCHANGE"
+      ],
+      "sha256": "24fa441dd0e2966e56ec9bd914c847285fac8aca025b8e7f4985e645c302d0f7",
+      "file": "cot_british_pound_futures_only.csv"
+    },
+    "gold": {
+      "code": "088691",
+      "report_family": "DCOT",
+      "group": "managed_money",
+      "rows": 1073,
+      "first_report_date": "2006-06-13",
+      "last_report_date": "2026-12-21",
+      "weekdays": {
+        "Tuesday": 1056,
+        "Monday": 15,
+        "Wednesday": 2
+      },
+      "prelaunch_backcast_count": 168,
+      "market_names": [
+        "GOLD - COMMODITY EXCHANGE INC."
+      ],
+      "sha256": "c33525e71f0b4f2c87ecca0f20612dd3c046a5538151be3d4efc3313104555ac",
+      "file": "cot_gold_futures_only.csv"
+    }
+  }
+}
