@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 08:16 UTC
+Updated 2026-12-27 08:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Updated 2026-12-27 08:16 UTC
 | ADAUSD S7 | 17 | 0.064 | 0.32 | 0.706 | PROMISING |
 | AVAXUSD S1 | 42 | 0.047 | 0.34 | 0.667 | PROMISING |
 | AVAXUSD S2 | 41 | 0.079 | 0.63 | 0.732 | PROMISING |
-| AVAXUSD S3 | 41 | 0.062 | 0.48 | 0.707 | PROMISING |
+| AVAXUSD S3 | 42 | 0.034 | 0.26 | 0.69 | PROMISING |
 | AVAXUSD S4 | 42 | 0.069 | 0.58 | 0.714 | PROMISING |
 | AVAXUSD S5 | 26 | -0.206 | -1.44 | 0.615 | PAPER |
 | AVAXUSD S6 | 30 | -0.067 | -0.4 | 0.6 | PAPER |
@@ -27,7 +27,7 @@ Updated 2026-12-27 08:16 UTC
 | BNBUSD S7 | 21 | -0.138 | -0.75 | 0.619 | PAPER |
 | BTCUSD S1 | 42 | -0.04 | -0.31 | 0.619 | PAPER |
 | BTCUSD S2 | 41 | 0.075 | 0.72 | 0.78 | PROMISING |
-| BTCUSD S3 | 37 | -0.167 | -1.24 | 0.568 | PAPER |
+| BTCUSD S3 | 38 | -0.19 | -1.43 | 0.553 | PAPER |
 | BTCUSD S4 | 42 | 0.067 | 0.56 | 0.714 | PROMISING |
 | BTCUSD S5 | 24 | 0.03 | 0.17 | 0.667 | PROMISING |
 | BTCUSD S6 | 30 | 0.154 | 1.04 | 0.733 | PROMISING |
@@ -112,16 +112,17 @@ Updated 2026-12-27 08:16 UTC
 
 ## Latest signals
 
+- 27 Dec 08:30 LTCUSD buy S2 @ 42.11 SL 41.841 → open
 - 27 Dec 07:45 LINKUSD sell S3 @ 7.84 SL 7.8846 → open
 - 27 Dec 07:45 XRPUSD buy S2 @ 0.8076 SL 0.80295 → open
 - 27 Dec 07:45 ETHUSD sell S3 @ 1591.7 SL 1599.67 → closed TP1+BE +0.01R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 306 closed, avg -0.05R, 66% won.
 - 27 Dec 07:15 LINKUSD buy S2 @ 7.818 SL 7.7734 → open
 - 27 Dec 07:15 ETHUSD buy S2 @ 1586.41 SL 1578.44 → open
-- 27 Dec 07:15 BTCUSD sell S3 @ 49515.1 SL 49759.51 → open
+- 27 Dec 07:15 BTCUSD sell S3 @ 49515.1 SL 49759.51 → closed SL -1.04R. Stopped out after 70 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). Lesson so far: stretch fade with the trend: 223 closed, avg +0.00R, 65% won.
 - 27 Dec 07:15 BTCUSD buy S2 @ 49515.1 SL 49270.69 → open
 - 27 Dec 07:15 XAUUSD buy S1 @ 3647.1 SL 3639.81 → open
 - 27 Dec 06:45 SUIUSD sell S3 @ 0.5695 SL 0.573629 → closed SL -1.08R. Stopped out after 27 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 222 closed, avg +0.01R, 65% won.
-- 27 Dec 06:45 AVAXUSD sell S3 @ 5.753 SL 5.7863 → open
+- 27 Dec 06:45 AVAXUSD sell S3 @ 5.753 SL 5.7863 → closed SL -1.10R. Stopped out after 100 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 223 closed, avg +0.00R, 65% won.
 - 27 Dec 06:45 ADAUSD buy S2 @ 0.127 SL 0.126043 → open
 - 27 Dec 06:30 AVAXUSD buy S2 @ 5.74 SL 5.7067 → open
 - 27 Dec 06:30 SOLUSD sell S1 @ 59.84 SL 60.192 → closed SL -1.10R. Stopped out after 34 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 567 closed, avg +0.03R, 67% won.
@@ -171,4 +172,3 @@ Updated 2026-12-27 08:16 UTC
 - 26 Dec 04:00 LTCUSD sell S2 @ 41.65 SL 42.039 → closed SL -1.06R. Stopped out after 409 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Lesson so far: breakout with the trend: 319 closed, avg +0.10R, 74% won.
 - 26 Dec 04:00 DOGEUSD buy S3 @ 0.0493 SL 0.048832 → closed SL -1.06R. Stopped out after 23 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 301 closed, avg -0.05R, 66% won.
 - 26 Dec 04:00 BNBUSD buy S3 @ 461.38 SL 458.43 → closed SL -1.10R. Stopped out after 22 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.9R). Lesson so far: stretch fade with the trend: 216 closed, avg +0.01R, 65% won.
-- 26 Dec 04:00 ETHUSD buy S3 @ 1562.13 SL 1547.69 → closed TP2+timeout +1.03R. Closed at the 24-hour limit (TP2+timeout); the move stalled (best 2.0R, worst -0.8R). Lesson so far: stretch fade with the trend: 221 closed, avg +0.01R, 65% won.
