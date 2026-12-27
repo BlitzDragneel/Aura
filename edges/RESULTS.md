@@ -1591,3 +1591,23 @@ Volume at 2, 3 or 5 times the usual for that hour, split by whether the bar rose
 - Selling that stops pushing price down, buyers absorbing selling, volume building bar by bar, weekly open interest on heavy weeks: nothing.
 - Closest: coins turning back up in the 24 hours after a heavy falling hour. Under the mark. Scored once more on 28 Mar 2027, on new hours only.
 Don't test volume as a direction signal again without a new reason. Per-market figures are kept outside this repository because a price source's terms bar publishing them.
+
+## E243 A sudden move in the US 10-year yield, 10 sessions (27 Dec 2026; four versions locked first): all FAIL
+10-session change in the top or bottom tenth of the last 250 days, traded both ways, Nov 2004 to 23 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | 2004-11 / 2012-18 / 2019-26 | all | over the market's average days | second set (16 indices; silver) |
+|---|---|---|---|---|
+| NAS100 with the yield | -20 / -68 / -18 | -34 (-1.4) | -37 (-1.5) | -49 (-2.4) |
+| NAS100 against it | -12 / +37 / -14 | +2 (0.1) | +5 (0.2) | +11 (0.5) |
+| Gold with it | +1 / -49 / -74 | -42 (-1.9) | -43 (-1.9) | +0 (0.0) |
+| Gold against it | -36 / +14 / +39 | +6 (0.3) | +7 (0.3) | -46 (-1.2) |
+Luck for the family 0.0%. Logged first as E242, a number another chat had just used (md5 cecdce49); the plan is unchanged.
+
+## E244 Bitcoin against what its holders paid, MVRV (27 Dec 2026; four versions locked first): all FAIL
+Cheap = MVRV below 1, bought. Dear = top tenth of the last 1000 days, sold short. 2012 to 26 Dec 2026, a day late, after costs. Net % a trade (weekly t):
+| Version | trades, spells | all | mean of spells (t) | over Bitcoin's average days | ether and Litecoin |
+|---|---|---|---|---|---|
+| Cheap, 20 days | 42, 6 | +3.6 (1.8) | +8.5 (2.7), 6 of 6 up | -1.9 (-0.9) | +1.1 (0.8) |
+| Cheap, 60 days | 17, 5 | +12.7 (1.6) | +18.8 (1.8), 4 of 5 up | -4.7 (-0.6) | +6.2 (1.3) |
+| Dear, 20 days, short | 44, 5 | -14.8 (-2.4) | -17.7 (-1.0) | -9.8 (-1.6) | -15.4 (-2.3) |
+| Dear, 60 days, short | 18, 5 | -42.8 (-3.1) | -46.7 (-1.5) | -27.8 (-2.1) | -37.4 (-2.4) |
+Luck for the family 3.0%. MVRV was 0.997 on 26 Dec 2026, so Bitcoin is "cheap" now. Past spells made money, but no more than holding on ordinary days did, with single trades down 27%. Never short Bitcoin because it looks dear.
