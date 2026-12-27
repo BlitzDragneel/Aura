@@ -1,4 +1,4 @@
-Updated 2026-12-27 16:49 UTC - paper only, no keys, no real orders
+Updated 2026-12-27 17:02 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-27 16:49 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-27T15:00:00+00:00",
+ "last_bar": "2026-12-27T16:00:00+00:00",
  "resting_orders": [
   {
    "id": "29ad9b63e5e94fec",
@@ -105,6 +105,44 @@ Updated 2026-12-27 16:49 UTC - paper only, no keys, no real orders
     "holds": "price should be higher when the time is up",
     "level": null
    }
+  },
+  {
+   "id": "8d48082d4c45443e",
+   "strategy": "panic_h1",
+   "sym": "FOGOUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 4275.916329,
+   "price": 0.00116934,
+   "placed_at": "2026-12-27T17:00:00+00:00",
+   "expires_at": "2026-12-27T20:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.00058467,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-27T16:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -10.5% <= own q10 -6.5%; sigma 1.96%",
+   "valid_for_bars": 3,
+   "ref_price": 0.001216,
+   "tf": "1h",
+   "src_tf": "1h",
+   "written_at": "2026-12-27T17:01:59.768508+00:00",
+   "plan": {
+    "written": "2026-12-27T17:01:59.768519+00:00",
+    "enters": "if it falls to 0.001169 before Dec 27, 4:00 PM",
+    "why": "fell 10.5% in 24 hours, among its own worst tenth of days (6.5% or more). Such falls often overshoot",
+    "out": "at 0.0005847 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "38 won, 59 lost, -3.18% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
   }
  ],
  "open_positions": [
@@ -161,100 +199,11 @@ Updated 2026-12-27 16:49 UTC - paper only, no keys, no real orders
    "entry_bar": "2026-12-01T23:00:00+00:00",
    "tf": "1h",
    "src_tf": "1h"
-  },
-  {
-   "id": "1fda05415cf04b52",
-   "strategy": "panic_h1",
-   "sym": "INITUSDT",
-   "side": "long",
-   "qty": 28.081994,
-   "entry": 0.17805004,
-   "entry_time": "2026-12-26T17:00:00+00:00",
-   "exit_due": "2026-12-27T17:00:00+00:00",
-   "stop_price": 0.08902502,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r24 -21.3% <= own q10 -15.2%; sigma 7.83%",
-   "entry_bar": "2026-12-26T16:00:00+00:00",
-   "tf": "1h",
-   "src_tf": "1h",
-   "plan": {
-    "written": "2026-12-26T16:01:48.434716+00:00",
-    "enters": "if it falls to 0.1781 before Dec 26, 3:00 PM",
-    "why": "fell 21.3% in 24 hours, among its own worst tenth of days (15.2% or more). Such falls often overshoot",
-    "out": "at 0.08903 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "36 won, 59 lost, -3.70% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-26T17:01:37.793761+00:00",
-   "entry_late_min": 1.6,
-   "entry_reach_price": 0.2242
   }
  ],
- "closed_trades": 916,
- "today_pnl_paper": 0.39248,
+ "closed_trades": 917,
+ "today_pnl_paper": 2.433067,
  "recent_log": [
-  {
-   "t": "2026-12-27T15:01:30Z",
-   "event": "expired",
-   "order": "8f225a8f7df04c3a",
-   "sym": "HOMEUSDT",
-   "strategy": "panic_h1",
-   "price": 0.00696101
-  },
-  {
-   "t": "2026-12-27T15:01:30Z",
-   "event": "expired",
-   "order": "d16bea9a88814186",
-   "sym": "MOVEUSDT",
-   "strategy": "panic_h1",
-   "price": 0.00410763
-  },
-  {
-   "t": "2026-12-27T15:01:31Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "MOVEUSDT",
-   "kind": "limit",
-   "qty": 1233.225056,
-   "price": 0.00405441,
-   "ref": 0.004201,
-   "stop": 0.00202721,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-27T18:00:00+00:00",
-   "why": "r24 -13.7% <= own q10 -5.8%; sigma 1.78%"
-  },
-  {
-   "t": "2026-12-27T15:01:31Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "CAPUSDT",
-   "kind": "limit",
-   "qty": 52.684502,
-   "price": 0.09490457,
-   "ref": 0.09741,
-   "stop": 0.04745229,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-27T18:00:00+00:00",
-   "why": "r24 -11.0% <= own q10 -5.5%; sigma 1.30%"
-  },
   {
    "t": "2026-12-27T15:01:31Z",
    "event": "refused",
@@ -301,6 +250,49 @@ Updated 2026-12-27 16:49 UTC - paper only, no keys, no real orders
   },
   {
    "t": "2026-12-27T16:01:49Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "WETUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-27T17:01:59Z",
+   "event": "closed",
+   "mode": "paper",
+   "strategy": "panic_h1",
+   "sym": "INITUSDT",
+   "price": 0.25084,
+   "reason": "time",
+   "pnl_usdt": 2.040587
+  },
+  {
+   "t": "2026-12-27T17:01:59Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "MOVEUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-27T17:01:59Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "FOGOUSDT",
+   "kind": "limit",
+   "qty": 4275.916329,
+   "price": 0.00116934,
+   "ref": 0.001216,
+   "stop": 0.00058467,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-27T20:00:00+00:00",
+   "why": "r24 -10.5% <= own q10 -6.5%; sigma 1.96%"
+  },
+  {
+   "t": "2026-12-27T17:01:59Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
