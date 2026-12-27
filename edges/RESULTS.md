@@ -1536,3 +1536,14 @@ Gap = VIX squared / 12 less the S&P 500's real swings over 21 sessions; top or b
 | Fear dear: buy | +119 / +32 / +87 | +66 (1.5) | -32 (-0.8) | +53 (1.5) |
 | Fear cheap: short | -217 / -20 / -79 | -49 (-1.0) | +45 (0.9) | -106 (-3.0) |
 Luck for the family 0.6%. Buying when fear is dear made money in every period, but less than an ordinary 20 sessions since 2005, with a worst trade of -34%. Gold with its own gauge: +24 (0.4) and -75 (-1.6), for information.
+
+## E237 Jumps in public attention, gold and Bitcoin (27 Dec 2026; four versions locked first): all FAIL
+Wikipedia page views; hot = above the 95th percentile of the last year. Traded at the next close with or against the last 5 closes' move, held 5 closes, Jul 2016 to 24 Dec 2026 (the plan says Sep; the data allowed Jul), after costs. Net bp a trade (weekly t):
+| Version | to 2019 / 2020-22 / 2023-26 | all | over the market's average days | second set (silver, ether) |
+|---|---|---|---|---|
+| Gold chased | -47 / -58 / +33 | -14 (-0.6) | -13 (-0.5) | +13 (0.2) |
+| Gold faded | +24 / +35 / -56 | -9 (-0.3) | -10 (-0.4) | -46 (-0.7) |
+| Bitcoin chased | +206 / +268 / +107 | +182 (1.9) | +161 (1.8) | +112 (0.8) |
+| Bitcoin faded | -241 / -303 / -142 | -217 (-2.3) | -196 (-2.1) | -147 (-1.0) |
+Luck for the family 0.1%. Bitcoin chased is a near miss, which is a fail: 93 trades, t 1.2 in 2023-26, weak in ether. Its gain is all from buying after a rise (+350, t 2.7); shorting after a fall lost. Seen afterwards, and close to the Bitcoin trend rule already on paper (E200).
+The SEC insider-trading files could not be tested: www.sec.gov refuses automated downloads from here.
