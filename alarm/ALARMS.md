@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 1:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 1:30 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 59 alarms, 13 with a rule firing, 25 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 60 alarms, 13 with a rule firing, 25 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 27 Dec 1:16 AM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired |  |  |  |
 | 26 Dec 10:33 PM | GBPUSD: one market, cause unknown | alarm | 13 min later | panic5m_watch fired on PEPE | BTC +0.16% |  |  |
 | 26 Dec 10:20 PM | PEPE: one market, cause unknown | strong | 12 min later | panic5m_watch fired on PEPE | +0.65% |  |  |
 | 26 Dec 10:15 PM | ADA, PEPE, ATOM: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +0.24% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 59 alarms, 13 with a rule firing, 25 early paper trades, average -
 | 24 Dec 6:44 PM | DOGE: one market, cause unknown | alarm | 2 min later | looked, no rule fired | +0.96% | +0.72% | +0.96% |
 | 24 Dec 6:19 PM | SOL, XRP: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | -0.38% | +0.26% | +0.15% |
 | 24 Dec 4:15 PM | LTC: one market, cause unknown | alarm | 1 min later | looked, no rule fired | +1.32% | +1.68% | -0.29% |
-| 24 Dec 3:53 PM | AAVE: one market, cause unknown | alarm | 9 min later | panic_h1 fired on DGAI, CT | +0.65% | +1.79% | +1.82% |
