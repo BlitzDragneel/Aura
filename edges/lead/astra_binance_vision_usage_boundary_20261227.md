@@ -1,0 +1,12 @@
+# Binance Vision usage boundary for private OMEGA research — checked 2026-12-27
+
+Primary documents: [Vision Dataset Terms v1.1, updated 2026-12-21](https://github.com/binance/binance-public-data/blob/master/TERMS_AND_CONDITIONS.md), [official FAQ, dated 2026-12-21](https://data.binance.vision/faq.pdf), [public dataset README](https://github.com/binance/binance-public-data). This is a source-use audit, not legal advice.
+
+- The README's code license does not replace the distinct dataset terms. Sections 3 and 4 provide noncommercial access and a separate personal own-funds use permission. Commercial products, paid signals or customer analytics and research directed towards those uses are not covered by personal-trading permission; written enterprise permission or appropriately licensed alternative data is required.
+- FAQ 3, 5–7 makes the purpose of research important: paper simulation or prelaunch development is not automatically noncommercial. Keep private non-production tests isolated from any monetized OMEGA product or customer-facing output.
+- FAQ 9–10 permits backups for permitted research, including private storage when processor requirements are satisfied. Sections 4.6 and FAQ 13 require processing on the user's behalf, no retention beyond processing, training/improvement or secondary use. These conditions have not been independently established for the proposed persistent Library/AI data checkpoint. Do not upload raw or derived market-data caches there pending verification. Do not assume that aggregate indicators escape terms.
+- FAQ 11 says the terms for earlier downloaded copies must be checked separately. Archive integrity and recovery from hashes do not confer additional rights. Respect source access/download limits; do not circumvent restrictions.
+- FAQ 14–16 covers derived results, attribution, noncommercial sharing and separate commercial-use conditions. Keep research proofs and code separate, no raw redistribution, no selling signals or promotion as a product.
+- No new paid license, account action, live trade, deployment or external licensing request. A commercial product would require specific review of all data sources and intended rights. This project can continue with independent, permitted source metadata and public official statistical records without claiming those alone prove a trading edge.
+
+In particular, the lost local 23,594 daily and 536 monthly historical Binance archive inputs remain unavailable; do not perform costly redundant bulk retrieval into ephemeral scratch or unverified durable storage.
