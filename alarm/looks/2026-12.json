@@ -7954,6 +7954,11 @@
      "XAU": -0.09,
      "BTC": -0.12,
      "ETH": -0.12
+    },
+    "1h": {
+     "XAU": -0.16,
+     "BTC": 0.08,
+     "ETH": -0.05
     }
    }
   }
@@ -8008,6 +8013,62 @@
    "start": {
     "BTC": 50258.4,
     "ETH": 1608.64
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261227T2037Z-EURUSD",
+  "utc": "2026-12-27T20:37:00+00:00",
+  "market": "EURUSD",
+  "markets": [
+   "EURUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 26.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-27T20:46:14.533846+00:00",
+   "minutes_after_alarm": 9.2,
+   "saw": {
+    "EURUSD": "no candles here for this market",
+    "BTC": {
+     "m5": -0.37,
+     "m15": -0.62,
+     "h1": -0.41,
+     "h4": 0.1,
+     "h24": 1.05,
+     "volume_times_usual": 1.6
+    },
+    "ETH": {
+     "m5": -0.39,
+     "m15": -0.61,
+     "h1": -0.55,
+     "h4": 0.21,
+     "h24": 1.2,
+     "volume_times_usual": 1.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.291,
+     "BNB": 0.22,
+     "BTC": 0.21,
+     "AAVE": 0.201,
+     "LINK": 0.199
+    },
+    "firing": [
+     "TRX"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49949.0,
+    "ETH": 1598.81
    },
    "after": {}
   }
