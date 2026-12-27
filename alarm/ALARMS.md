@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 12:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 12:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -13,7 +13,7 @@ Last 30 days: 72 alarms, 13 with a rule firing, 25 early paper trades, average -
 | 27 Dec 9:39 AM | APT, OP, TIA, HBAR: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired | +0.59% |  |  |
 | 27 Dec 9:36 AM | ETH, BTC, SOL, BNB and 24 more: several coins together, cause unknown | strong | 1 min later | looked, no rule fired | +1.01% |  |  |
 | 27 Dec 9:33 AM | GBPUSD: one market, cause unknown | alarm | 13 min later | looked, no rule fired | BTC +0.91% |  |  |
-| 27 Dec 8:16 AM | EURUSD: one market, cause unknown | alarm | 0 min later | looked, no rule fired | BTC -0.18% |  |  |
+| 27 Dec 8:16 AM | EURUSD: one market, cause unknown | alarm | 0 min later | looked, no rule fired | BTC -0.18% | BTC +0.13% |  |
 | 27 Dec 4:35 AM | UNI: one market, cause unknown | strong | 11 min later | looked, no rule fired | -0.02% | -0.30% |  |
 | 27 Dec 4:31 AM | DOT, WIF, TIA: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired | -0.40% | -1.12% |  |
 | 27 Dec 4:30 AM | WIF, UNI, DOT, TIA: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | -0.35% | -0.62% |  |
@@ -30,7 +30,7 @@ Last 30 days: 72 alarms, 13 with a rule firing, 25 early paper trades, average -
 | 26 Dec 7:42 PM | USDJPY: one market, cause unknown | alarm | 1 min later | looked, no rule fired | BTC +0.16% | BTC -0.02% |  |
 | 26 Dec 6:40 PM | GBPUSD: one market, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.30% | BTC +0.11% |  |
 | 26 Dec 5:33 PM | ADA: one market, cause unknown | alarm | 14 min later | looked, no rule fired | +0.00% | -0.24% |  |
-| 26 Dec 12:14 PM | HBAR: one market, cause unknown | alarm | 2 min later | looked, no rule fired | -0.41% | +0.11% |  |
+| 26 Dec 12:14 PM | HBAR: one market, cause unknown | alarm | 2 min later | looked, no rule fired | -0.41% | +0.11% | +1.59% |
 | 26 Dec 9:27 AM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.04% | BTC +0.06% | BTC +1.05% |
 | 26 Dec 9:16 AM | HBAR: one market, cause unknown | alarm | 1 min later | panic5m_watch fired on DOT | +0.30% | -0.49% | +0.64% |
 | 26 Dec 7:19 AM | USDJPY: one market, cause unknown | alarm | 15 min later | looked, no rule fired | BTC -0.04% | BTC +0.30% | BTC +0.93% |
