@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-27T17:01:19.292451+00:00",
+ "asof": "2026-12-27T17:15:57.676233+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
   "price": 3649.5,
-  "bar": "2026-12-27T16:45:00+00:00",
+  "bar": "2026-12-27T17:00:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
     "close": 3649.5,
-    "ma20": 3649.345,
-    "ma50": 3648.322,
+    "ma20": 3649.415,
+    "ma50": 3648.3759999999997,
     "slope_atr": 1.02,
-    "bar": "2026-12-27T16:45:00+00:00"
+    "bar": "2026-12-27T17:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -94,11 +94,11 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.08,
   "spot": {
-   "price": 3636.3955,
-   "bid": 3636.078,
-   "ask": 3636.713,
-   "spread": 0.635,
-   "age_s": 154879,
+   "price": 3636.395,
+   "bid": 3636.076,
+   "ask": 3636.714,
+   "spread": 0.638,
+   "age_s": 155757,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -123,10 +123,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.065,
-     "n": 321,
+     "n": 322,
      "like": true,
      "all": 0.124,
-     "all_n": 1003
+     "all_n": 1004
     }
    },
    "swing": {
@@ -145,8 +145,8 @@
      "rate": 0.234,
      "n": 495,
      "like": true,
-     "all": 0.217,
-     "all_n": 983
+     "all": 0.216,
+     "all_n": 984
     }
    }
   }
@@ -272,7 +272,7 @@
    "lines": [
     "Price 3649.5; volatility regime quiet (hourly ATR 0.02% of price, 5.3th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
-    "Spot XAUUSD 3636.40 (stale: market closed)."
+    "Spot XAUUSD 3636.39 (stale: market closed)."
    ]
   },
   {
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4130,
+ "runs": 4131,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
