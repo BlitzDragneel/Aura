@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 26 Dec 11:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 12:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -8,13 +8,13 @@ Last 30 days: 59 alarms, 13 with a rule firing, 25 early paper trades, average -
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 26 Dec 10:33 PM | GBPUSD: one market, cause unknown | alarm | 13 min later | panic5m_watch fired on PEPE |  |  |  |
+| 26 Dec 10:33 PM | GBPUSD: one market, cause unknown | alarm | 13 min later | panic5m_watch fired on PEPE | BTC +0.16% |  |  |
 | 26 Dec 10:20 PM | PEPE: one market, cause unknown | strong | 12 min later | panic5m_watch fired on PEPE | +0.65% |  |  |
 | 26 Dec 10:15 PM | ADA, PEPE, ATOM: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +0.24% |  |  |
 | 26 Dec 10:14 PM | ATOM, PEPE, ADA: several coins together, cause unknown | alarm | 2 min later | panic15m_watch fired on PEPE; panic5m_watch fired on PEPE | +0.15% |  |  |
 | 26 Dec 10:13 PM | PEPE, ATOM, ADA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | -1.22% |  |  |
 | 26 Dec 8:06 PM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.20% |  |  |
-| 26 Dec 7:42 PM | USDJPY: one market, cause unknown | alarm | 1 min later | looked, no rule fired | BTC +0.16% |  |  |
+| 26 Dec 7:42 PM | USDJPY: one market, cause unknown | alarm | 1 min later | looked, no rule fired | BTC +0.16% | BTC -0.02% |  |
 | 26 Dec 6:40 PM | GBPUSD: one market, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.30% | BTC +0.11% |  |
 | 26 Dec 5:33 PM | ADA: one market, cause unknown | alarm | 14 min later | looked, no rule fired | +0.00% | -0.24% |  |
 | 26 Dec 12:14 PM | HBAR: one market, cause unknown | alarm | 2 min later | looked, no rule fired | -0.41% | +0.11% |  |
