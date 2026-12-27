@@ -142,3 +142,13 @@ def test_the_audit_stops_on_time_and_gives_up_on_a_coin_that_is_gone(bots_home):
     t = iter([0.0, 999.0])
     assert A.run(state, None, px=Gone(), clock=lambda: next(t)) == 0               # out of time: nothing written down as failed
     assert [A.run(state, None, px=Gone()) for _ in range(3)] == [1, 1, 0]
+
+
+def test_a_second_exchange_that_did_not_answer_is_asked_again_alone(bots_home):
+    state = dict(closed=[trade("a")], positions={})
+    open(C.path("bots_log.jsonl"), "w").write(line("filled", trade("a"), T0 + 4 * H) + "\n")
+    json.dump(dict(trades=dict(a=dict(found="x", price=104.0, touch=dict(minutes=60, second=None)))), open(C.path("entry_audit.json"), "w"))
+    Px.calls = 0
+    A.run(state, None, px=Px())
+    a = json.load(open(C.path("entry_audit.json")))["trades"]["a"]
+    assert a["touch"]["second"] == 100.5 and a["price"] == 104.0 and Px.calls == 0

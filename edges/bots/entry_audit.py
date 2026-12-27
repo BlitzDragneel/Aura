@@ -19,7 +19,7 @@ from concurrent.futures import ThreadPoolExecutor
 import pandas as pd
 
 from edges.bots import config as C
-from edges.bots.core import tf_delta
+from edges.bots.core import TF_SECONDS, tf_delta
 
 FEE, M1, TRIES = .0005, 60_000, 2
 
@@ -63,7 +63,7 @@ class Prices:
         """(low, high) of that candle on Gate"""
         s, k = self.sym(sym)
         from omega_live.providers import gate_contract
-        d = self.alt.h.get("gate", f"{self.alt.GATE}/futures/usdt/candlesticks", contract=gate_contract(s), interval=tf, **{"from": start // 1000, "to": start // 1000})
+        d = self.alt.h.get("gate", f"{self.alt.GATE}/futures/usdt/candlesticks", contract=gate_contract(s), interval=tf, **{"from": start // 1000, "to": start // 1000 + TF_SECONDS[tf]})
         d = [c for c in d if int(c["t"]) * 1000 == start]
         return (float(d[0]["l"]) * k, float(d[0]["h"]) * k) if d else None
 
@@ -89,12 +89,17 @@ def look(p, found, px):
         r = px.minutes(p["sym"], bar, bar + step)
         hit = [c for c in r if (c[1] < p["entry"] if side == 1 else c[4] > p["entry"])]
         out["touch"] = dict(minutes=len(r), through=len(hit), first=hit[0][0] if hit else None, usd=round(hit[0][5]) if hit else None, best=(min(c[1] for c in r) if side == 1 else max(c[4] for c in r)) if r else None)
-        try:
-            g = px.second(p["sym"], bar, tf)
-            out["touch"]["second"] = g[0 if side == 1 else 1] if g else None
-        except Exception as e:
-            out["touch"]["second_error"] = str(e)[:80]
+        out["touch"].update(compare(p, px))
     return out
+
+
+def compare(p, px):
+    """the best price of the candle that filled it on a second exchange: far from the first one, the fill was one exchange's own spike"""
+    try:
+        g = px.second(p["sym"], ms(p["entry_bar"]), p.get("tf") or "1h")
+        return dict(second=g[0 if p["side"] == "long" else 1]) if g else dict(second=None, second_error="no such candle")
+    except Exception as e:
+        return dict(second=None, second_error=str(e)[:80])
 
 
 def follow(p, a):
@@ -115,7 +120,9 @@ def run(state, market, seconds=150, workers=6, px=None, clock=time.time):
     T = J["trades"]
     left = lambda a: a is None or ("error" in a and a["tries"] < TRIES)
     todo = [p for p in list(state["closed"]) + list(state["positions"].values()) if p.get("entry_now_price") is None and left(T.get(p["id"]))]
-    if not todo:
+    half = lambda a: a and a.get("touch") and a["touch"].get("second") is None and "second_error" not in a["touch"]      # looked at before the second exchange answered
+    again = [p for p in state["closed"] if half(T.get(p["id"]))]
+    if not todo and not again:
         return 0
     t0 = clock()
     with open(C.path("bots_log.jsonl"), encoding="utf-8") as g:
@@ -131,6 +138,10 @@ def run(state, market, seconds=150, workers=6, px=None, clock=time.time):
             return p, dict(error=f"{type(e).__name__}: {e}"[:120], found=found[p["id"]][0], tries=T.get(p["id"], {}).get("tries", 0) + 1)
     with ThreadPoolExecutor(workers) as ex:
         res = list(ex.map(one, todo))
+    for p in again:
+        if clock() - t0 > seconds:
+            break
+        T[p["id"]]["touch"].update(compare(p, px))
     n = 0
     for p, a in res:
         if a is not None:
