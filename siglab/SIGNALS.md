@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 09:16 UTC
+Updated 2026-12-27 09:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-27 09:16 UTC
 
 ## Latest signals
 
+- 27 Dec 09:30 LTCUSD sell S3 @ 42.34 SL 42.614 → open
 - 27 Dec 08:30 LTCUSD buy S2 @ 42.11 SL 41.841 → open
 - 27 Dec 07:45 LINKUSD sell S3 @ 7.84 SL 7.8846 → closed SL -1.10R. Stopped out after 58 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). Lesson so far: stretch fade with the trend: 225 closed, avg -0.01R, 64% won.
 - 27 Dec 07:45 XRPUSD buy S2 @ 0.8076 SL 0.80295 → open
@@ -171,4 +172,3 @@ Updated 2026-12-27 09:16 UTC
 - 26 Dec 04:15 ADAUSD buy S3 @ 0.1276 SL 0.126393 → closed SL -1.06R. Stopped out after 6 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.9R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 301 closed, avg -0.05R, 66% won.
 - 26 Dec 04:00 LTCUSD sell S2 @ 41.65 SL 42.039 → closed SL -1.06R. Stopped out after 409 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). Lesson so far: breakout with the trend: 319 closed, avg +0.10R, 74% won.
 - 26 Dec 04:00 DOGEUSD buy S3 @ 0.0493 SL 0.048832 → closed SL -1.06R. Stopped out after 23 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 301 closed, avg -0.05R, 66% won.
-- 26 Dec 04:00 BNBUSD buy S3 @ 461.38 SL 458.43 → closed SL -1.10R. Stopped out after 22 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.9R). Lesson so far: stretch fade with the trend: 216 closed, avg +0.01R, 65% won.
