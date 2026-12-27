@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 01:31 UTC
+Updated 2026-12-27 01:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -98,7 +98,7 @@ Updated 2026-12-27 01:31 UTC
 | XAUUSD S1 | 40 | 0.132 | 1.21 | 0.75 | PROMISING |
 | XAUUSD S2 | 41 | -0.193 | -1.84 | 0.585 | PAPER |
 | XAUUSD S3 | 40 | -0.015 | -0.16 | 0.75 | PAPER |
-| XAUUSD S4 | 40 | 0.051 | 0.47 | 0.7 | PROMISING |
+| XAUUSD S4 | 41 | 0.04 | 0.37 | 0.683 | PROMISING |
 | XAUUSD S5 | 27 | -0.04 | -0.31 | 0.704 | PAPER |
 | XAUUSD S6 | 30 | -0.039 | -0.27 | 0.667 | PAPER |
 | XAUUSD S7 | 23 | 0.05 | 0.38 | 0.783 | PROMISING |
@@ -164,7 +164,7 @@ Updated 2026-12-27 01:31 UTC
 - 26 Dec 02:30 LINKUSD buy S1 @ 7.947 SL 7.8807 → closed SL -1.07R. Stopped out after 27 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 549 closed, avg +0.05R, 68% won.
 - 26 Dec 02:15 LTCUSD sell S1 @ 41.97 SL 42.341 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 557 closed, avg +0.03R, 67% won.
 - 26 Dec 02:00 XAUUSD buy S1 @ 3645.9 SL 3638.61 → open
-- 26 Dec 01:45 XAUUSD sell S4 @ 3645.6 SL 3652.89 → open
+- 26 Dec 01:45 XAUUSD sell S4 @ 3645.6 SL 3652.89 → closed timeout -0.41R. Closed at the 24-hour limit (timeout); the move stalled (best 0.2R, worst -0.4R). Lesson so far: fib pullback against the trend: 255 closed, avg -0.12R, 64% won.
 - 26 Dec 00:45 AVAXUSD buy S1 @ 5.913 SL 5.8693 → closed SL -1.08R. Stopped out after 127 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 549 closed, avg +0.05R, 68% won.
 - 26 Dec 00:45 DOGEUSD buy S1 @ 0.0502 SL 0.049732 → closed SL -1.06R. Stopped out after 127 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.8R). Lesson so far: trend pullback with the trend: 549 closed, avg +0.05R, 68% won.
 - 26 Dec 00:45 XRPUSD buy S1 @ 0.8186 SL 0.811186 → closed SL -1.07R. Stopped out after 127 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.8R). Lesson so far: trend pullback with the trend: 549 closed, avg +0.05R, 68% won.
