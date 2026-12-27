@@ -5705,5 +5705,288 @@
     }
    }
   }
+ },
+ {
+  "id": "20261227T0213Z-PEPE",
+  "utc": "2026-12-27T02:13:00+00:00",
+  "market": "PEPE",
+  "markets": [
+   "PEPE",
+   "ATOM",
+   "ADA"
+  ],
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 14.3,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-27T02:13:21.064151+00:00",
+   "minutes_after_alarm": 0.4,
+   "saw": {
+    "PEPE": {
+     "m5": -0.61,
+     "m15": -0.63,
+     "h1": -0.66,
+     "h4": -1.4,
+     "h24": -3.89,
+     "volume_times_usual": 2.8
+    },
+    "ATOM": {
+     "m5": -0.21,
+     "m15": 0,
+     "h1": 0,
+     "h4": -0.53,
+     "h24": -2.71,
+     "volume_times_usual": 0.7
+    },
+    "ADA": {
+     "m5": -0.39,
+     "m15": -0.24,
+     "h1": 0.16,
+     "h4": -0.86,
+     "h24": -3.3,
+     "volume_times_usual": 1
+    },
+    "BTC": {
+     "m5": -0.27,
+     "m15": -0.06,
+     "h1": 0.08,
+     "h4": -0.18,
+     "h24": -1.47,
+     "volume_times_usual": 0.6
+    },
+    "ETH": {
+     "m5": -0.22,
+     "m15": -0.06,
+     "h1": 0.15,
+     "h4": 0.1,
+     "h24": -0.58,
+     "volume_times_usual": 0.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "XRP": 0.183,
+     "TRX": 0.161,
+     "UNI": 0.16,
+     "BTC": 0.158,
+     "AAVE": 0.152
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "PEPE": 0.0038074,
+    "ATOM": 0.934,
+    "ADA": 0.1261,
+    "BTC": 49229.6,
+    "ETH": 1579.06
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261227T0214Z-ATOM",
+  "utc": "2026-12-27T02:14:00+00:00",
+  "market": "ATOM",
+  "markets": [
+   "ATOM",
+   "PEPE",
+   "ADA"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.2,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-27T02:16:05.406541+00:00",
+   "minutes_after_alarm": 2.1,
+   "saw": {
+    "ATOM": {
+     "m5": -0.23,
+     "m15": -0.43,
+     "h1": -0.25,
+     "h4": -0.58,
+     "h24": -3.01,
+     "volume_times_usual": 6.0
+    },
+    "PEPE": {
+     "m5": -1.31,
+     "m15": -1.92,
+     "h1": -1.92,
+     "h4": -2.51,
+     "h24": -5.1,
+     "volume_times_usual": 15.1
+    },
+    "ADA": {
+     "m5": -0.32,
+     "m15": -0.55,
+     "h1": -0.16,
+     "h4": -1.02,
+     "h24": -3.46,
+     "volume_times_usual": 1.9
+    },
+    "BTC": {
+     "m5": -0.01,
+     "m15": -0.08,
+     "h1": 0.06,
+     "h4": -0.07,
+     "h24": -1.42,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": -0.05,
+     "m15": -0.1,
+     "h1": 0.13,
+     "h4": 0.21,
+     "h24": -0.49,
+     "volume_times_usual": 1.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "XRP": 0.175,
+     "UNI": 0.161,
+     "BTC": 0.152,
+     "TRX": 0.15,
+     "HBAR": 0.149
+    },
+    "firing": []
+   },
+   "did": "panic15m_watch fired on PEPE; panic5m_watch fired on PEPE",
+   "trades": [
+    {
+     "key": "panic15m_watch|1000PEPEUSDT|2026-12-27T02:00:00+00:00",
+     "rule": "panic15m_watch",
+     "sym": "1000PEPEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.0037321,
+     "signal_bar": "2026-12-27T02:00:00+00:00",
+     "tf": "15m",
+     "seen_at": "2026-12-27T02:16:05.406541+00:00",
+     "price_then": 0.0037567,
+     "exit_due": "2026-12-28T05:15:00+00:00",
+     "hold_bars": 96,
+     "good_until": "2026-12-27T05:15:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|1000PEPEUSDT|2026-12-27T02:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "1000PEPEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.00373669,
+     "signal_bar": "2026-12-27T02:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-27T02:16:05.406541+00:00",
+     "price_then": 0.0037567,
+     "exit_due": "2026-12-28T02:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-27T02:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "ATOM": 0.9311,
+    "PEPE": 0.0037567,
+    "ADA": 0.1257,
+    "BTC": 49222.4,
+    "ETH": 1578.18
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261227T0215Z-ADA",
+  "utc": "2026-12-27T02:15:00+00:00",
+  "market": "ADA",
+  "markets": [
+   "ADA",
+   "PEPE",
+   "ATOM"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.1,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-27T02:16:05.408776+00:00",
+   "minutes_after_alarm": 1.1,
+   "saw": {
+    "ADA": {
+     "m5": -0.32,
+     "m15": -0.55,
+     "h1": -0.16,
+     "h4": -1.02,
+     "h24": -3.46,
+     "volume_times_usual": 1.9
+    },
+    "PEPE": {
+     "m5": -1.31,
+     "m15": -1.92,
+     "h1": -1.92,
+     "h4": -2.51,
+     "h24": -5.1,
+     "volume_times_usual": 15.1
+    },
+    "ATOM": {
+     "m5": -0.23,
+     "m15": -0.43,
+     "h1": -0.25,
+     "h4": -0.58,
+     "h24": -3.01,
+     "volume_times_usual": 6.0
+    },
+    "BTC": {
+     "m5": -0.01,
+     "m15": -0.08,
+     "h1": 0.06,
+     "h4": -0.07,
+     "h24": -1.42,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": -0.05,
+     "m15": -0.1,
+     "h1": 0.13,
+     "h4": 0.21,
+     "h24": -0.49,
+     "volume_times_usual": 1.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "XRP": 0.175,
+     "UNI": 0.161,
+     "BTC": 0.152,
+     "TRX": 0.15,
+     "HBAR": 0.149
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ADA": 0.1257,
+    "PEPE": 0.0037567,
+    "ATOM": 0.9311,
+    "BTC": 49222.4,
+    "ETH": 1578.18
+   },
+   "after": {}
+  }
  }
 ]
