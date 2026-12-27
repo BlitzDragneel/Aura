@@ -92,6 +92,7 @@ def bot_book(root):
         return dict(id=p["id"], rule=p["strategy"], market=coin(p["sym"]), sym=p["sym"], side=p["side"], entry=p["entry"] / x1000,
                     stop=p["stop_price"] / x1000 if p.get("stop_price") else None,
                     stop_far=bool(p.get("stop_price")) and abs(p["stop_price"] / p["entry"] - 1) > .3,
+                    fill_source=p.get("fill_bar_source"), entry_kind=p.get("entry_kind"), fill_bar=p.get("entry_bar"), tf=p.get("tf"),
                     target=p.get("target_price"), due=p.get("exit_due"), opened=p.get("entry_acted_at") or p.get("entry_time"),
                     closed=p.get("exit_acted_at") or p.get("exit_time"), result=res, why=p.get("exit_reason"), plan=p.get("plan"),
                     exit=p["exit"] / x1000 if p.get("exit") else None,
@@ -213,6 +214,19 @@ def opened_line(t, now, short=False, lv=None, move=None):
     """Entry, levels and the plan as written before the entry; expose the age of the paper fill."""
     p, at = t.get("plan"), lambda x: clock(when(x), now)
     stamp = f"  Paper event: {at(t['opened'])} Trinidad"
+    if t.get("entry_kind") == "limit":
+        # The simulated limit belongs to a completed candle, not the notification minute.
+        start = t.get("fill_bar")
+        label = f"  Fill candle started {at(start)} Trinidad ({t.get('tf') or 'unknown interval'})." if start else ""
+        seen = t.get("entry_reach")
+        ref = f"Bot reference {price(seen)} (venue unverified)." if seen else "Bot reference unavailable."
+        title = f"• {t['market']} {t['side']} · Historical paper limit {price(t['entry'])} · NOT a new signal"
+        text = f"{title}\n{stamp}. {ref}"
+        if not short:
+            text += f"\n{label} Candle source {t.get('fill_source') or 'unknown'}. Exact fill time unknown.\n  {levels.short(t, lv, at).split(', ', 1)[-1]}\n  Rule: {name(t['rule'])}."
+            if p:
+                text += f"\n  Why: {p['why']}.\n  Rule so far: {p['record']}."
+        return text
     late = t.get("entry_late_min")
     if isinstance(late, (int, float)) and late > 15:
         stamp += f"; recorded price was {late:.0f} min old"
