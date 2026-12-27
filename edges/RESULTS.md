@@ -1528,3 +1528,11 @@ Change in the fund's tonnes over 5 sessions, top or bottom tenth of the last 250
 | Big outflow, short | -35 / -8 / -112 | -56 (-1.8) | -13 (-0.4) | -116 (-2.1) |
 | Big outflow, buy | -1 / -28 / +77 | +20 (0.6) | -23 (-0.7) | +70 (1.3) |
 Luck for the family 0.3%. Knowing what the big fund bought or sold last week says nothing about gold's next two weeks.
+
+## E236 The price of fear against real swings, NAS100 and US30, 20 sessions (27 Dec 2026; two versions locked first): both FAIL
+Gap = VIX squared / 12 less the S&P 500's real swings over 21 sessions; top or bottom fifth of the last 750 days. Trades 1993 to 23 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | 1993-2004 / 2005-14 / 2015-26 | 2005-26 | over the market's average days, 2005-26 | 16 foreign indices |
+|---|---|---|---|---|
+| Fear dear: buy | +119 / +32 / +87 | +66 (1.5) | -32 (-0.8) | +53 (1.5) |
+| Fear cheap: short | -217 / -20 / -79 | -49 (-1.0) | +45 (0.9) | -106 (-3.0) |
+Luck for the family 0.6%. Buying when fear is dear made money in every period, but less than an ordinary 20 sessions since 2005, with a worst trade of -34%. Gold with its own gauge: +24 (0.4) and -75 (-1.6), for information.
