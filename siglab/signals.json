@@ -128696,14 +128696,22 @@
     1591.26
    ],
    "R": 14.441,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-26",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 1562.13,
+   "outcome": "TP2+timeout",
+   "R_ladder": 1.031,
+   "R_tp1": 0.697,
+   "pips": 148.9,
+   "closed_ms": 1798344000000,
+   "source": "okx-perp-1m",
+   "review": "Closed at the 24-hour limit (TP2+timeout); the move stalled (best 2.0R, worst -0.8R). Lesson so far: stretch fade with the trend: 221 closed, avg +0.01R, 65% won."
   },
   {
    "id": "BNBUSD-S3-1798257600000",
@@ -130525,11 +130533,11 @@
     "grade": "PROMISING"
    },
    "ETHUSD S3": {
-    "n": 39,
-    "avg_R": 0.038,
-    "t": 0.26,
-    "win": 0.641,
-    "total_R": 1.5,
+    "n": 40,
+    "avg_R": 0.063,
+    "t": 0.43,
+    "win": 0.65,
+    "total_R": 2.53,
     "grade": "PROMISING"
    },
    "ETHUSD S4": {
@@ -131085,11 +131093,11 @@
     "total_R": -8.44
    },
    "S3": {
-    "n": 525,
-    "avg_R": -0.029,
-    "t": -0.81,
-    "win": 0.653,
-    "total_R": -15.21
+    "n": 526,
+    "avg_R": -0.027,
+    "t": -0.76,
+    "win": 0.654,
+    "total_R": -14.18
    },
    "S4": {
     "n": 578,
@@ -131121,13 +131129,13 @@
    }
   },
   "all": {
-   "n": 3281,
+   "n": 3282,
    "avg_R": -0.019,
-   "t": -1.35,
+   "t": -1.33,
    "win": 0.661,
-   "total_R": -62.44
+   "total_R": -61.4
   },
-  "open": 20
+  "open": 19
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -131292,11 +131300,11 @@
    "total_R": 29.68
   },
   "S3 | Asia": {
-   "n": 248,
-   "avg_R": -0.186,
-   "t": -3.48,
-   "win": 0.569,
-   "total_R": -46.09
+   "n": 249,
+   "avg_R": -0.181,
+   "t": -3.39,
+   "win": 0.57,
+   "total_R": -45.06
   },
   "S3 | London": {
    "n": 86,
@@ -131341,11 +131349,11 @@
    "total_R": 17.01
   },
   "S3 | normal": {
-   "n": 319,
-   "avg_R": -0.03,
-   "t": -0.63,
-   "win": 0.643,
-   "total_R": -9.6
+   "n": 320,
+   "avg_R": -0.027,
+   "t": -0.56,
+   "win": 0.644,
+   "total_R": -8.57
   },
   "S3 | vol high": {
    "n": 122,
@@ -131362,18 +131370,18 @@
    "total_R": -11.04
   },
   "S3 | vol normal": {
-   "n": 321,
-   "avg_R": -0.001,
-   "t": -0.03,
-   "win": 0.639,
-   "total_R": -0.47
+   "n": 322,
+   "avg_R": 0.002,
+   "t": 0.04,
+   "win": 0.64,
+   "total_R": 0.56
   },
   "S3 | with trend": {
-   "n": 221,
-   "avg_R": 0.005,
-   "t": 0.08,
-   "win": 0.647,
-   "total_R": 1.04
+   "n": 222,
+   "avg_R": 0.009,
+   "t": 0.16,
+   "win": 0.649,
+   "total_R": 2.07
   },
   "S4 | Asia": {
    "n": 443,
@@ -131679,6 +131687,15 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
+  "S2 against": {
+   "state": "muted",
+   "n": 123,
+   "avg_R": -0.263,
+   "t": -4.15,
+   "win": 0.472,
+   "total_R": -32.34,
+   "signals": 240
+  },
   "S7 against": {
    "state": "muted",
    "n": 43,
@@ -131696,15 +131713,6 @@
    "win": 0.565,
    "total_R": -12.29,
    "signals": 258
-  },
-  "S2 against": {
-   "state": "muted",
-   "n": 123,
-   "avg_R": -0.263,
-   "t": -4.15,
-   "win": 0.472,
-   "total_R": -32.34,
-   "signals": 240
   }
  },
  "adapt_log": [

@@ -15,17 +15,17 @@ Built automatically from the research findings, the approved rules and my own fo
 - brief. Day rules were searched on PAXG 2020–23 (hourly correlation with GC 0.984) and checked on GC 1h 2026.
 - Not available: Dukascopy (not attempted); BLS calendars answer 403, so CPI/NFP/PPI were skipped. FOMC dates come from
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 990 readings scored; big moves followed 13% of them, 8% after a WATCH (254 WATCH readings).
+- My own record: 991 readings scored; big moves followed 13% of them, 8% after a WATCH (255 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 970 readings scored; big moves followed 22% of them, 32% after a WATCH (262 WATCH readings).
+- My own record: 971 readings scored; big moves followed 22% of them, 32% after a WATCH (262 WATCH readings).
 
 ## Holding (weeks-months)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 818 readings scored; big moves followed 18% of them - too few to judge yet.
+- My own record: 819 readings scored; big moves followed 18% of them - too few to judge yet.
 
 ## Habits I measure myself
 
