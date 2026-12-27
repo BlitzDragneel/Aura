@@ -214,9 +214,9 @@ def said(r):
 
 
 def reachable(shut, rule, since=None):
-    """the same trades for somebody who acted when the message came, and how many of them that is known for"""
+    """the same trades using detection-time estimates, and how many of them that is known for"""
     a, b = record(shut, rule, since), record(shut, rule, since, "follow")
-    return f" Bought when the message came: {b['avg']:+.2f}%" + (f" ({b['n']} of {a['n']} could be had)" if b["n"] < a["n"] else "") + "." if a and b else ""
+    return f" Estimated from bot detection price: {b['avg']:+.2f}%" + (f" ({b['n']} of {a['n']} priced)" if b["n"] < a["n"] else "") + "." if a and b else ""
 
 
 def offer(t, at):
@@ -260,7 +260,7 @@ def closed_line(t, shut, sofar=True, lv=None):
     res = "result unknown" if t.get("result") is None else f"{t['result']:+.2f}%"
     way = f"  Entry {price(t['entry'])}, closed at {price(t['exit'])}.\n" if t.get("exit") and t.get("entry") else ""
     if t.get("follow") is not None and t.get("result") is not None and abs(t["follow"] - t["result"]) >= .05:
-        way += f"  Bought when the message came: {t['follow']:+.2f}%.\n"
+        way += f"  Estimated from bot detection price: {t['follow']:+.2f}%.\n"
     if lv and lv.get("thirds") is not None:
         held += f"  Sold in thirds at TP1, TP2 and TP3 it would have made {lv['thirds']:+.2f}% (a side record, not the rule).\n"
     line = f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n{way}{held}"
