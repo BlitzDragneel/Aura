@@ -239,7 +239,7 @@ def test_a_closed_trade_and_its_rule_say_what_the_message_would_have_earned(tmp_
     d = dict(c, id="b", sym="XUSDT", pnl_now_usdt=None)
     book(tmp_path, [], [c, d])
     t = new(P.run(tmp_path, now))[-1]
-    assert "Bought when the message came: +4.20%.\n" in t and "Bought when the message came: +4.20% (1 of 2 could be had)." in t
+    assert "Estimated from bot detection price: +4.20%.\n" in t and "Estimated from bot detection price: +4.20% (1 of 2 priced)." in t
 
 
 def test_an_old_trade_takes_its_price_from_the_audit_beside_the_book(tmp_path):
