@@ -393,9 +393,9 @@ def run(root, now=None, get=None):
     local = now.astimezone(LOCAL)
     quiet = local.hour >= 23 or local.hour < 7                              # no sound at night
 
-    def add(kind, texts):
+    def add(kind, texts, **timing):
         for i, t in enumerate(texts):
-            m["messages"].append(dict(id=f"{kind}-{now:%Y%m%dT%H%M%S}-{i}", at=now.isoformat(), state="new", quiet=quiet, text=t))
+            m["messages"].append(dict(id=f"{kind}-{now:%Y%m%dT%H%M%S}-{i}", at=now.isoformat(), state="new", quiet=quiet, text=t, **timing))
     if first:
         add("test", [f"{MARK} trade TEST\nThis is only a test, no trade was made.\n\nFrom now on you get one message here each time the paper bot "
                      f"opens or closes trades, and a summary at 8 PM. Right now {len(out)} paper trades are open.\n\nNo real money."])
@@ -415,7 +415,14 @@ def run(root, now=None, get=None):
             lv = {}
         new, done = [t for t in new if not hushed(t)], [t for t in done if not hushed(t)]
         if new or done:
-            add("trades", trades_text(new, done, shut, now, lv))
+            # A batch shares the oldest entry deadline. Keep close notifications audible.
+            timing = {}
+            if new:
+                timing = dict(first_open=min(when(t["opened"]) for t in new).isoformat(),
+                              last_open=max(when(t["opened"]) for t in new).isoformat(),
+                              has_close=bool(done), recovered=any(t.get("closed") or
+                                  t.get("entry_late_min") not in (None, 0) for t in new))
+            add("trades", trades_text(new, done, shut, now, lv), **timing)
         try:
             wait_o = waiting_orders(root)
             fresh_o = [o for o in wait_o if o["id"] not in m["orders"] and when(o["expires_at"]) > now] if "orders" in m else []
