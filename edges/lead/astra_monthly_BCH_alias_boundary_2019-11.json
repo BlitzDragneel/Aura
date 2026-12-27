@@ -1,0 +1,32 @@
+{
+  "scope": "pre-score identity transition QC, clock and count only; no membership freeze or outcome",
+  "month": "2019-11",
+  "prior_reviewed_alias_evidence": "https://github.com/BlitzDragneel/Aura/commit/75835ce2865928071bd61a803d761ac6e85d59f8",
+  "records": [
+    {
+      "symbol": "BCHABCUSDT",
+      "first_trade_count": 144,
+      "first_positive_start": "2019-11-01T00:00:00+00:00",
+      "last_positive_start": "2019-11-28T01:55:00+00:00",
+      "first_day_daily_parity": "exact",
+      "daily_parity": "exact",
+      "archive_sha256": "e8d64b899951be40e210c1458a31410126116e1ad4c108f0ec72886690c9ea69",
+      "daily_archive_sha256": "7e4ba2b63779cd4a749c4fa8c1c02ecda961f036a9335563c0070e2e639f49c0",
+      "archive_integrity_verified": true,
+      "state": "active"
+    },
+    {
+      "symbol": "BCHUSDT",
+      "first_trade_count": null,
+      "first_positive_start": "2019-11-28T10:00:00+00:00",
+      "last_positive_start": "2019-11-30T23:55:00+00:00",
+      "first_day_daily_parity": "exact",
+      "daily_parity": "exact",
+      "archive_sha256": "736db059e27f56547e8b5e91f646d7870c56f40d0448c34da556fc7dc1bdf872",
+      "daily_archive_sha256": "084b00f7e8bb1692b15782c37355623c3a3cef0beff28646684e85a7768fe101",
+      "archive_integrity_verified": true,
+      "state": "unknown_missing_first_candle"
+    }
+  ],
+  "conclusion": "BCHABC has 144 trades in the first 5m candle; BCH successor has no first-day candle and begins Nov 28 10:00 UTC, after predecessor last positive Nov 28 01:55. Both exact full-month daily count/turnover parity. Missing successor first candle is not an explicit zero; retain physical unresolved state until reviewed identity-boundary convention. This is a known non-overlap alias case, not evidence that the predecessor was inactive."
+}
