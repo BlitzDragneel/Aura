@@ -60,6 +60,29 @@ def _status(call) -> int:
 
 PAPER_MARK = "\U0001F4C4 Paper"          # every paper message starts with this; anything else is never sent
 PAPER_MAX_AGE_H = 3
+ENTRY_WINDOW_S = 15
+
+
+def paper_delivery(m, now):
+    """Never present a historical fill as a current entry. Preserve closing alerts."""
+    text, quiet = m["text"], bool(m.get("quiet"))
+    header = text.split("\n", 1)[0]
+    if "first_open" not in m and not (header.startswith(PAPER_MARK + " trade") and "opened" in header):
+        return text, quiet
+    try:
+        oldest = dt.datetime.fromisoformat(m["first_open"])
+        newest = dt.datetime.fromisoformat(m["last_open"])
+        queued = dt.datetime.fromisoformat(m["at"])
+        age = (now - oldest).total_seconds()
+        if (oldest <= newest <= queued <= now and age < ENTRY_WINDOW_S
+                and m.get("recovered") is False):
+            return f"{PAPER_MARK} fill • {int(age)}s old at dispatch\n" + text, quiet
+    except (KeyError, TypeError, ValueError, OverflowError):
+        pass
+    closing = m.get("has_close") or "closed" in header
+    return (PAPER_MARK + " history • past fills only, no new entry\n" + text,
+            quiet or not closing)
+
 ALARM_MARK = "\U0001F514 OMEGA alarm"
 SITE = os.environ.get("OMEGA_SITE", "https://omega-production-819457be.up.railway.app")
 
@@ -198,6 +221,7 @@ def router(client: httpx.Client | None = None) -> APIRouter:
             for index, m in enumerate(todo):
                 mid, text = str(m.get("id", "")), str(m.get("text", ""))
                 try:
+                    now = dt.datetime.now(dt.timezone.utc)  # after lock, owner lookup and earlier posts
                     age = (now - dt.datetime.fromisoformat(str(m.get("at")))).total_seconds()
                 except (ValueError, TypeError):
                     continue
@@ -209,8 +233,9 @@ def router(client: httpx.Client | None = None) -> APIRouter:
                 if mid in paper_unknown:
                     res["unknown"].append(mid)
                     continue
+                text, silent = paper_delivery(m, now)
                 code = _status(lambda: c.post(f"https://api.telegram.org/bot{tok}/sendMessage", json=dict(
-                    chat_id=who["id"], text=text[:4000], disable_notification=bool(m.get("quiet")))))
+                    chat_id=who["id"], text=text[:4000], disable_notification=silent)))
                 if code == 200:
                     paper_sent[mid] = now
                     res["sent"].append(mid)
