@@ -4984,3 +4984,6 @@ Bitcoin 49,764.10 | 1h trend flat | vol quiet | typical day range 4.44% | big 4h
 Gold 3,648.10 | 1h trend up | vol quiet | typical day range 2.07% | big 4h move chance 2% | day WATCH · swing WAIT · hold WAIT
 Silver 42.80 | 1h trend up | vol quiet | typical day range 3.89% | big 4h move chance 55% | day WATCH · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = move likely, direction unknown.
+
+## 2026-12-27 13:01:11 UTC
+👀 Bitcoin day: WATCH at 49,777.10. Big move likely, direction unknown. hourly volatility is unusually compressed (3th percentile): squeezes often end in a burst (untested here)
