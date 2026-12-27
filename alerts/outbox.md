@@ -4987,3 +4987,6 @@ Calls come only from tested rules. WATCH = move likely, direction unknown.
 
 ## 2026-12-27 13:01:11 UTC
 👀 Bitcoin day: WATCH at 49,777.10. Big move likely, direction unknown. hourly volatility is unusually compressed (3th percentile): squeezes often end in a burst (untested here)
+
+## 2026-12-27 19:01:10 UTC
+👀 Silver day: WATCH at 42.88. Direction unknown. A big move followed 8% of 254 readings like this, and 15% at other times. hourly volatility is unusually compressed (5th percentile): squeezes often end in a burst (untested here)
