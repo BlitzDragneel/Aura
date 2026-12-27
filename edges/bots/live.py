@@ -584,6 +584,12 @@ class Runner:
             d["plan"] = o["plan"]
         if self.mode == "paper":
             d.update(self._reach(p.sym, fill_bar + step, "entry"))
+            if o["kind"] == "limit":
+                frame = self.frames.get(d["tf"], {}).get(p.sym)
+                if frame is not None and fill_bar in frame.index:
+                    d["fill_bar_source"] = frame.attrs.get("source") or "unknown"
+                    d["fill_bar_low"] = float(frame.loc[fill_bar, "l"])
+                    d["fill_bar_high"] = float(frame.loc[fill_bar, "h"])
         self.state.positions[p.id] = d
         C.log("filled", mode=self.mode, strategy=p.strategy, sym=p.sym, qty=p.qty, price=p.entry, exit_due=p.exit_due,
               stop=p.stop_price)
