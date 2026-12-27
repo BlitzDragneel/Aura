@@ -17,6 +17,9 @@ class T(unittest.TestCase):
  def test_published_wording(self):
   r=self.row('8:30 a.m. (ET) Friday, August 7, 2026','JULY 2026',nextslot='The Employment Situation for August 2026 is scheduled to be published on Friday, September 4, 2026, at 8:30 a.m. (ET).',ref='2026-07',url='https://www.bls.gov/news.release/archives/empsit_08072026.htm')
   self.assertEqual(r['next_slot_in_release']['period'],'2026-08')
+ def test_news_release_wording(self):
+  r=self.row('8:30 a.m. (ET) Thursday, July 2, 2026','JUNE 2026',nextslot='The Employment Situation news release for July 2026 is scheduled to be published on Friday, August 7, 2026, at 8:30 a.m. (ET).',ref='2026-06',url='https://www.bls.gov/news.release/archives/empsit_07022026.htm')
+  self.assertEqual(r['next_slot_in_release']['period'],'2026-07')
  def test_wrong_weekday(self):
   with self.assertRaises(ValueError):self.row('8:30 a.m. (ET) Monday, December 16, 2025')
  def test_wrong_period(self):
