@@ -1547,3 +1547,11 @@ Wikipedia page views; hot = above the 95th percentile of the last year. Traded a
 | Bitcoin faded | -241 / -303 / -142 | -217 (-2.3) | -196 (-2.1) | -147 (-1.0) |
 Luck for the family 0.1%. Bitcoin chased is a near miss, which is a fail: 93 trades, t 1.2 in 2023-26, weak in ether. Its gain is all from buying after a rise (+350, t 2.7); shorting after a fall lost. Seen afterwards, and close to the Bitcoin trend rule already on paper (E200).
 The SEC insider-trading files could not be tested: www.sec.gov refuses automated downloads from here.
+
+## E238 The first record high in months (27 Dec 2026; two versions locked first): both FAIL
+First record close after at least 60 sessions without one, held 20 sessions, NAS100 (18), US30 (19), gold (5), Bitcoin (5), 1993 to 24 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | to 2004 / 2005-14 / 2015-26 | 2005-26 | over the market's average days, 2005-26 | 16 foreign indices (all; 2015-26) |
+|---|---|---|---|---|
+| Buy | +137 / +145 / +248 | +233 (2.5) | +97 (1.1) | +49 (1.4); -28 (-0.7) |
+| Short | -194 / -204 / -310 | -295 (-3.2) | -158 (-1.9) | -113 (-3.2); -36 (-0.9) |
+Luck for the family 0.1%. Buying is a near miss, which is a fail: most of the gain is the market's own rise, five Bitcoin trades (+795 on average) carry much of the rest, and foreign indices do not repeat it.
