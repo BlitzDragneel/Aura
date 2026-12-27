@@ -130,47 +130,6 @@
    "tf": "1h",
    "src_tf": "1h"
   },
-  "cb5956ae0c5443c3": {
-   "id": "cb5956ae0c5443c3",
-   "strategy": "panic15m_watch",
-   "sym": "XLMUSDT",
-   "side": "long",
-   "qty": 43.707391,
-   "entry": 0.11439713,
-   "entry_time": "2026-12-26T10:15:00+00:00",
-   "exit_due": "2026-12-27T10:15:00+00:00",
-   "stop_price": 0.05719857,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r96 -4.58% <= own q10 -4.53%; sigma 0.293%",
-   "entry_bar": "2026-12-26T10:00:00+00:00",
-   "tf": "15m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-26T09:31:10.261887+00:00",
-    "enters": "if it falls to 0.1144 before Dec 26, 8:30 AM",
-    "why": "fell 4.6% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
-    "out": "at 0.05720 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "100 won, 172 lost, -1.68% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-26T10:19:03.512037+00:00",
-   "entry_late_min": 4.1,
-   "entry_reach_price": 0.11471
-  },
   "bf218aa1a6f14fa3": {
    "id": "bf218aa1a6f14fa3",
    "strategy": "breadth15m_watch",
@@ -25134,6 +25093,51 @@
    "exit_late_min": 1.6,
    "exit_reach_price": 5.772,
    "pnl_reach_usdt": 0.064383
+  },
+  {
+   "id": "cb5956ae0c5443c3",
+   "strategy": "panic15m_watch",
+   "sym": "XLMUSDT",
+   "side": "long",
+   "qty": 43.707391,
+   "entry": 0.11439713,
+   "entry_time": "2026-12-26T10:15:00+00:00",
+   "exit_due": "2026-12-27T10:15:00+00:00",
+   "stop_price": 0.05719857,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "limit",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "closed",
+   "exit": 0.11598,
+   "exit_time": "2026-12-27T10:15:00+00:00",
+   "exit_reason": "time",
+   "pnl_usdt": 0.065683,
+   "note": "r96 -4.58% <= own q10 -4.53%; sigma 0.293%",
+   "entry_bar": "2026-12-26T10:00:00+00:00",
+   "tf": "15m",
+   "src_tf": "5m",
+   "plan": {
+    "written": "2026-12-26T09:31:10.261887+00:00",
+    "enters": "if it falls to 0.1144 before Dec 26, 8:30 AM",
+    "why": "fell 4.6% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
+    "out": "at 0.05720 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "100 won, 172 lost, -1.68% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   },
+   "entry_acted_at": "2026-12-26T10:19:03.512037+00:00",
+   "entry_late_min": 4.1,
+   "entry_reach_price": 0.11471,
+   "exit_acted_at": "2026-12-27T10:16:06.810575+00:00",
+   "exit_late_min": 1.1,
+   "exit_reach_price": 0.11598,
+   "pnl_reach_usdt": 0.050357
   }
  ],
  "last_bar": "2026-12-27T09:00:00+00:00",
@@ -30145,9 +30149,9 @@
   "panic_h1": "2026-12-27T09:00:00+00:00",
   "panic_h3": "2026-12-27T09:00:00+00:00",
   "upscout_watch": "2026-12-27T09:00:00+00:00",
-  "breadth15m_watch": "2026-12-27T09:45:00+00:00",
-  "panic15m_watch": "2026-12-27T09:45:00+00:00",
-  "panic5m_watch": "2026-12-27T09:55:00+00:00",
+  "breadth15m_watch": "2026-12-27T10:00:00+00:00",
+  "panic15m_watch": "2026-12-27T10:00:00+00:00",
+  "panic5m_watch": "2026-12-27T10:10:00+00:00",
   "btc_gold_invvol": "2026-12-27T09:00:00+00:00"
  }
 }

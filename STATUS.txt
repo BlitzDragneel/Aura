@@ -1,4 +1,4 @@
-Updated 2026-12-27 10:01 UTC - paper only, no keys, no real orders
+Updated 2026-12-27 10:16 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -161,47 +161,6 @@ Updated 2026-12-27 10:01 UTC - paper only, no keys, no real orders
    "src_tf": "1h"
   },
   {
-   "id": "cb5956ae0c5443c3",
-   "strategy": "panic15m_watch",
-   "sym": "XLMUSDT",
-   "side": "long",
-   "qty": 43.707391,
-   "entry": 0.11439713,
-   "entry_time": "2026-12-26T10:15:00+00:00",
-   "exit_due": "2026-12-27T10:15:00+00:00",
-   "stop_price": 0.05719857,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r96 -4.58% <= own q10 -4.53%; sigma 0.293%",
-   "entry_bar": "2026-12-26T10:00:00+00:00",
-   "tf": "15m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-26T09:31:10.261887+00:00",
-    "enters": "if it falls to 0.1144 before Dec 26, 8:30 AM",
-    "why": "fell 4.6% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
-    "out": "at 0.05720 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "100 won, 172 lost, -1.68% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-26T10:19:03.512037+00:00",
-   "entry_late_min": 4.1,
-   "entry_reach_price": 0.11471
-  },
-  {
    "id": "bf218aa1a6f14fa3",
    "strategy": "breadth15m_watch",
    "sym": "AVAXUSDT",
@@ -284,19 +243,9 @@ Updated 2026-12-27 10:01 UTC - paper only, no keys, no real orders
    "entry_reach_price": 0.2242
   }
  ],
- "closed_trades": 914,
- "today_pnl_paper": 0.272169,
+ "closed_trades": 915,
+ "today_pnl_paper": 0.33785200000000004,
  "recent_log": [
-  {
-   "t": "2026-12-27T10:01:34Z",
-   "event": "closed",
-   "mode": "paper",
-   "strategy": "panic15m_watch",
-   "sym": "DOTUSDT",
-   "price": 0.5421,
-   "reason": "time",
-   "pnl_usdt": 0.07047
-  },
   {
    "t": "2026-12-27T10:01:34Z",
    "event": "closed",
@@ -380,6 +329,16 @@ Updated 2026-12-27 10:01 UTC - paper only, no keys, no real orders
    "reasons": [
     "3 positions/orders already open (max 3)"
    ]
+  },
+  {
+   "t": "2026-12-27T10:16:06Z",
+   "event": "closed",
+   "mode": "paper",
+   "strategy": "panic15m_watch",
+   "sym": "XLMUSDT",
+   "price": 0.11598,
+   "reason": "time",
+   "pnl_usdt": 0.065683
   }
  ]
 }
