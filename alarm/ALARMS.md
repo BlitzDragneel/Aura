@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 3:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 4:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -9,7 +9,7 @@ Last 30 days: 62 alarms, 13 with a rule firing, 25 early paper trades, average -
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
 | 27 Dec 3:39 AM | ETH: one market, cause unknown | alarm | 7 min later | looked, no rule fired |  |  |  |
-| 27 Dec 2:35 AM | UNI: one market, cause unknown | alarm | 11 min later | looked, no rule fired |  |  |  |
+| 27 Dec 2:35 AM | UNI: one market, cause unknown | alarm | 11 min later | looked, no rule fired | +0.28% |  |  |
 | 27 Dec 1:16 AM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.10% |  |  |
 | 26 Dec 10:33 PM | GBPUSD: one market, cause unknown | alarm | 13 min later | panic5m_watch fired on PEPE | BTC +0.16% | BTC +0.22% |  |
 | 26 Dec 10:20 PM | PEPE: one market, cause unknown | strong | 12 min later | panic5m_watch fired on PEPE | +0.65% | +0.93% |  |
