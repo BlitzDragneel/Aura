@@ -1494,3 +1494,11 @@ Does rolling out of COMEX contracts push the metal down? GLD and SLV (no contrac
 | Short the 5 sessions before | -110 / +11 / +15 | -24 (-1.0) | +10 (0.4) | -16 (-0.5) |
 | Buy the 5 sessions after | +9 / -13 / +58 | +20 (0.7) | -4 (-0.1) | +88 (2.1) |
 Luck for the family 0%. Notice days are like any other month end. The platinum and palladium figure is the second set of a rule that failed: do not pick it out.
+
+## E232 Many weak signs together, NAS100 and US30, 5 sessions (27 Dec 2026; two versions locked first): both FAIL
+Ridge model on 14 daily signs (own trend, dips, VIX, 10-year yield, dollar, chips, credit, month end), refitted each New Year on earlier years only. Trades 2001 to 23 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | 2001-08 / 2009-17 / 2018-26 | 2005-26 | over the market's average days | same recipe on 16 foreign indices |
+|---|---|---|---|---|
+| Buys and shorts (1,057 trades) | +39 / +10 / +22 | +22 (1.7) | +6 (0.5) | -7 (-0.9) |
+| Buys only (925) | +32 / +27 / +21 | +27 (1.9) | +5 (0.4) | +7 (0.8) |
+Luck for the family 0.8%. The 135 shorts made -8 bp each. The largest weights are high fear and month end, both already on paper through D3 and the turn of the month. Adding the weak signs up does not make a strong one.
