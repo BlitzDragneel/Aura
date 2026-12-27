@@ -1656,3 +1656,11 @@ Crude's 20-session change in the top or bottom tenth of the last 250 days, trade
 | Gold with oil | -139 / -61 / -16 | -72 (-1.9) | -73 (-1.9) | -130 (-1.9) |
 | Gold against oil | +77 / -1 / -45 | +10 (0.3) | +11 (0.3) | +58 (0.8) |
 Luck for the family 0.0%. The published effect is gone since 2002: selling US30 after an oil jump lost 1.1% a trade.
+
+## E249 Do gold miners lead gold? 10 sessions (27 Dec 2026; two versions locked first): both FAIL
+GDX's 10-session change left over after its usual link with GLD, top or bottom tenth of the last 250 days, Jun 2008 to 24 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | to 2011 / 2012-18 / 2019-26 | all | over gold's average days | silver with silver miners |
+|---|---|---|---|---|
+| Gold with the miners | +44 / +54 / +30 | +41 (1.7) | +35 (1.4) | -18 (-0.4) |
+| Gold against the miners | -80 / -90 / -65 | -77 (-3.1) | -71 (-2.8) | -28 (-0.6) |
+Luck for the family 0.0%. Positive in every period but far below the bar (t 3), and silver does not repeat it: not a trade. Do not trade gold against its miners.
