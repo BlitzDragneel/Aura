@@ -7054,6 +7054,10 @@
     "1h": {
      "BTC": 0.91,
      "ETH": 1.14
+    },
+    "4h": {
+     "BTC": 1.09,
+     "ETH": 1.3
     }
    }
   }
@@ -7376,6 +7380,14 @@
      "HBAR": 1.09,
      "BTC": 0.91,
      "ETH": 1.14
+    },
+    "4h": {
+     "APT": 0.62,
+     "OP": -0.14,
+     "TIA": 1.13,
+     "HBAR": 1.05,
+     "BTC": 1.09,
+     "ETH": 1.3
     }
    }
   }
@@ -7506,6 +7518,15 @@
      "NEAR": 0.87,
      "UNI": 0.88,
      "BTC": 0.91
+    },
+    "4h": {
+     "DOGE": 1.06,
+     "ETH": 1.3,
+     "LINK": 0.62,
+     "ADA": 0.48,
+     "NEAR": 1.29,
+     "UNI": 0.35,
+     "BTC": 1.09
     }
    }
   }
@@ -7581,6 +7602,126 @@
      "ETH": -0.23
     }
    }
+  }
+ },
+ {
+  "id": "20261227T1801Z-ETH",
+  "utc": "2026-12-27T18:01:00+00:00",
+  "market": "ETH",
+  "markets": [
+   "ETH",
+   "DOGE",
+   "LINK",
+   "PEPE"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.6,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-27T18:01:53.746017+00:00",
+   "minutes_after_alarm": 0.9,
+   "saw": {
+    "ETH": {
+     "m5": 0.54,
+     "m15": 0.72,
+     "h1": 0.93,
+     "h4": 1.54,
+     "h24": 2.01,
+     "volume_times_usual": 5.7
+    },
+    "DOGE": {
+     "m5": 0.49,
+     "m15": 0.68,
+     "h1": 1.18,
+     "h4": 1.43,
+     "h24": -0.16,
+     "volume_times_usual": 4.1
+    },
+    "LINK": {
+     "m5": 0.37,
+     "m15": 0.61,
+     "h1": 0.57,
+     "h4": 0.88,
+     "h24": 1.21,
+     "volume_times_usual": 2.3
+    },
+    "PEPE": {
+     "m5": 0.59,
+     "m15": 0.87,
+     "h1": 0.95,
+     "h4": 1.8,
+     "h24": -0.84,
+     "volume_times_usual": 3.1
+    },
+    "BTC": {
+     "m5": 0.36,
+     "m15": 0.39,
+     "h1": 0.59,
+     "h4": 1.2,
+     "h24": 1.61,
+     "volume_times_usual": 3.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.264,
+     "BNB": 0.219,
+     "BTC": 0.217,
+     "BCH": 0.208,
+     "UNI": 0.208
+    },
+    "firing": []
+   },
+   "did": "panic_h1 fired on MOVE, WET",
+   "trades": [
+    {
+     "key": "panic_h1|MOVEUSDT|2026-12-27T17:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "MOVEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.00402568,
+     "signal_bar": "2026-12-27T17:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-27T18:01:53.746017+00:00",
+     "price_then": 0.004171,
+     "exit_due": "2026-12-28T21:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-27T21:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic_h1|WETUSDT|2026-12-27T17:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "WETUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.03502541,
+     "signal_bar": "2026-12-27T17:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-27T18:01:53.746017+00:00",
+     "price_then": 0.0365,
+     "exit_due": "2026-12-28T21:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-27T21:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "ETH": 1609.42,
+    "DOGE": 0.04904,
+    "LINK": 7.894,
+    "PEPE": 0.0038401,
+    "BTC": 50160.7
+   },
+   "after": {}
   }
  }
 ]
