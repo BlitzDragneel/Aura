@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 6:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 6:30 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -15,8 +15,8 @@ Last 30 days: 82 alarms, 15 with a rule firing, 29 early paper trades, average -
 | 27 Dec 4:37 PM | EURUSD: one market, cause unknown | alarm | 9 min later | looked, no rule fired | BTC -0.80% |  |  |
 | 27 Dec 4:31 PM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -1.14% |  |  |
 | 27 Dec 3:22 PM | XAU: one market, cause unknown | alarm | 9 min later | looked, no rule fired | -0.16% |  |  |
-| 27 Dec 2:13 PM | ADA: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -0.63% |  |  |
-| 27 Dec 2:07 PM | NEAR: one market, cause unknown | alarm | 9 min later | looked, no rule fired | -1.15% |  |  |
+| 27 Dec 2:13 PM | ADA: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -0.63% | -1.34% |  |
+| 27 Dec 2:07 PM | NEAR: one market, cause unknown | alarm | 9 min later | looked, no rule fired | -1.15% | -1.60% |  |
 | 27 Dec 2:01 PM | ETH, DOGE, LINK, PEPE: several coins together, cause unknown | alarm | 1 min later | panic_h1 fired on MOVE, WET | -0.14% | -1.53% |  |
 | 27 Dec 12:11 PM | ADA: one market, cause unknown | alarm | 5 min later | looked, no rule fired | -0.24% | -0.16% |  |
 | 27 Dec 9:40 AM | DOGE, ETH, LINK, ADA and 2 more: several coins together, cause unknown | strong | 6 min later | looked, no rule fired | +0.68% | +1.06% |  |
