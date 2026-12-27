@@ -1,13 +1,15 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 2:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 2:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 73 alarms, 14 with a rule firing, 27 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 75 alarms, 14 with a rule firing, 27 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 27 Dec 2:13 PM | ADA: one market, cause unknown | alarm | 3 min later | looked, no rule fired |  |  |  |
+| 27 Dec 2:07 PM | NEAR: one market, cause unknown | alarm | 9 min later | looked, no rule fired |  |  |  |
 | 27 Dec 2:01 PM | ETH, DOGE, LINK, PEPE: several coins together, cause unknown | alarm | 1 min later | panic_h1 fired on MOVE, WET |  |  |  |
 | 27 Dec 12:11 PM | ADA: one market, cause unknown | alarm | 5 min later | looked, no rule fired | -0.24% |  |  |
 | 27 Dec 9:40 AM | DOGE, ETH, LINK, ADA and 2 more: several coins together, cause unknown | strong | 6 min later | looked, no rule fired | +0.68% | +1.06% |  |
@@ -46,5 +48,3 @@ Last 30 days: 73 alarms, 14 with a rule firing, 27 early paper trades, average -
 | 25 Dec 4:07 PM | OIL: one market, cause unknown | alarm | 9 min later | looked, no rule fired | BTC +0.21% | BTC +0.75% | BTC +0.06% |
 | 25 Dec 10:47 AM | GBPUSD: one market, cause unknown | alarm | 15 min later | looked, no rule fired | BTC -0.03% | BTC +0.02% | BTC -0.30% |
 | 25 Dec 10:40 AM | AAVE: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.77% | -0.25% | -0.91% |
-| 25 Dec 9:04 AM | BTC, ETH, SOL, BNB and 11 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | +0.32% | -0.38% | -0.55% |
-| 25 Dec 8:15 AM | AAVE: one market, cause unknown | alarm | 1 min later | looked, no rule fired | -1.81% | -4.22% | -4.98% |
