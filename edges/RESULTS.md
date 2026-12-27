@@ -1502,3 +1502,11 @@ Ridge model on 14 daily signs (own trend, dips, VIX, 10-year yield, dollar, chip
 | Buys and shorts (1,057 trades) | +39 / +10 / +22 | +22 (1.7) | +6 (0.5) | -7 (-0.9) |
 | Buys only (925) | +32 / +27 / +21 | +27 (1.9) | +5 (0.4) | +7 (0.8) |
 Luck for the family 0.8%. The 135 shorts made -8 bp each. The largest weights are high fear and month end, both already on paper through D3 and the turn of the month. Adding the weak signs up does not make a strong one.
+
+## E233 NAS100 around big-tech results (27 Dec 2026; two versions locked first): both FAIL
+Apple, Microsoft, Alphabet, Amazon; 89 results seasons Oct 2004 to Nov 2026, dates from SEC filings, after costs. Net bp a trade (weekly t):
+| Version | 2004-11 / 2012-18 / 2019-26 | all | over NAS100's average days | US30 around four big banks' results |
+|---|---|---|---|---|
+| Buy 5 sessions before the first reports, sell on its day | +50 / +37 / -19 | +21 (0.7) | -10 (-0.4) | +34 (1.6) |
+| Buy the session after the last, hold 10 | -1 / +38 / +105 | +49 (1.3) | -13 (-0.4) | +23 (0.9) |
+Luck for the family 0.9%. Whatever single shares do around their results, the index does nothing special.
