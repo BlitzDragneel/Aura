@@ -15,27 +15,27 @@ Built automatically from the research findings, the approved rules and my own fo
 - | Plan (md5) | Horizon | Var. | Best / chosen | Luck (real vs null p95) | 2024 | 2025–26 | Verdict |
 - | E86 handoff rules 15m (856f2ace) | day | 5 | breakout / compression / comp+conf / retest / failed auction, one config each | all below random-entry p95 | −12…−17, t −3…−9 | −13…−17, t −7…−11 (n 800–3,200); gross ≈ 0 | FAIL |
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 993 readings scored; big moves followed 13% of them, 16% after a WATCH (187 WATCH readings).
+- My own record: 994 readings scored; big moves followed 13% of them, 16% after a WATCH (188 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 973 readings scored; big moves followed 22% of them, 22% after a WATCH (704 WATCH readings).
+- My own record: 974 readings scored; big moves followed 22% of them, 22% after a WATCH (705 WATCH readings).
 
 ## Holding (weeks-months)
 
 - Tested rule I can call: btc_gold_invvol (grade B, status paper). Evidence: edges/results/E94_result.json; edges/results/E97_result.json; edges/results/E97_leverage.json; edges/assets/BTC/FINDINGS.md
-- My own record: 821 readings scored; big moves followed 24% of them, 10% after a WATCH (439 WATCH readings).
+- My own record: 822 readings scored; big moves followed 24% of them, 10% after a WATCH (440 WATCH readings).
 
 ## Habits I measure myself
 
-- Over the last 20 days the busiest session was late US (average hourly move 0.54%) and the quietest Asia (0.45%).
+- Over the last 20 days the busiest session was late US (average hourly move 0.54%) and the quietest London (0.45%).
 - A typical day ranges 4.4% from low to high (last 60 days); 47% of those days closed higher.
 - Over the last 30 days the price moved -18.5% (a fact, not a forecast).
 
 ## Right now
 
-- Price 49318.6; volatility regime quiet (hourly ATR 0.5% of price, 0.2th percentile).
+- Price 49307.5; volatility regime quiet (hourly ATR 0.496% of price, 0.0th percentile).
 - Bitcoin trades 24/7; weekend liquidity is thinner.
 
 ## My calls so far
