@@ -1486,3 +1486,11 @@ NAS100, US30, gold, silver, and Bitcoin once it has 6 months of prices. Each mon
 | Plain 6-month return | -0.15 / +4.76 / +0.94 | +2.33 (2.7) | +1.42 (2.1) / +0.04 (0.0) | +0.15 (0.8) | -71% |
 | Return per unit of risk | -0.13 / +3.71 / +1.05 | +1.98 (2.6) | +1.06 (1.7) / +0.15 (0.1) | +0.13 (0.8) | -62% |
 Luck for the family 1.7%. Without its Bitcoin months the rule makes +0.2 to +0.3% a month (t 0.5 to 0.7). It is a bet on Bitcoin's early years. Holding all five equally made +0.8% a month (t 2.6), worst drop -36%.
+
+## E231 Gold and silver around first notice day (27 Dec 2026; two versions locked first): both FAIL
+Does rolling out of COMEX contracts push the metal down? GLD and SLV (no contract jumps), 214 trades, Nov 2004 to 24 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | 2004-11 / 2012-18 / 2019-26 | all | over the same trade at other month ends | platinum and palladium |
+|---|---|---|---|---|
+| Short the 5 sessions before | -110 / +11 / +15 | -24 (-1.0) | +10 (0.4) | -16 (-0.5) |
+| Buy the 5 sessions after | +9 / -13 / +58 | +20 (0.7) | -4 (-0.1) | +88 (2.1) |
+Luck for the family 0%. Notice days are like any other month end. The platinum and palladium figure is the second set of a rule that failed: do not pick it out.
