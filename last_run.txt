@@ -1,12 +1,99 @@
+{"t": "2026-12-27T15:01:30Z", "event": "expired", "order": "8f225a8f7df04c3a", "sym": "HOMEUSDT", "strategy": "panic_h1", "price": 0.00696101}
+{"t": "2026-12-27T15:01:30Z", "event": "expired", "order": "d16bea9a88814186", "sym": "MOVEUSDT", "strategy": "panic_h1", "price": 0.00410763}
+{"t": "2026-12-27T15:01:31Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "MOVEUSDT", "kind": "limit", "qty": 1233.225056, "price": 0.00405441, "ref": 0.004201, "stop": 0.00202721, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-27T18:00:00+00:00", "why": "r24 -13.7% <= own q10 -5.8%; sigma 1.78%"}
+{"t": "2026-12-27T15:01:31Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "CAPUSDT", "kind": "limit", "qty": 52.684502, "price": 0.09490457, "ref": 0.09741, "stop": 0.04745229, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-27T18:00:00+00:00", "why": "r24 -11.0% <= own q10 -5.5%; sigma 1.30%"}
+{"t": "2026-12-27T15:01:31Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "TRUTHUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-27T15:01:31Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "WETUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
- "bar": "2026-12-27T13:00:00+00:00",
+ "bar": "2026-12-27T14:00:00+00:00",
  "evaluated": {
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
  },
- "placed": [],
+ "placed": [
+  {
+   "id": "29ad9b63e5e94fec",
+   "strategy": "panic_h1",
+   "sym": "MOVEUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 1233.225056,
+   "price": 0.00405441,
+   "placed_at": "2026-12-27T15:00:00+00:00",
+   "expires_at": "2026-12-27T18:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.00202721,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-27T14:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -13.7% <= own q10 -5.8%; sigma 1.78%",
+   "valid_for_bars": 3,
+   "ref_price": 0.004201,
+   "tf": "1h",
+   "src_tf": "1h",
+   "written_at": "2026-12-27T15:01:31.422318+00:00",
+   "plan": {
+    "written": "2026-12-27T15:01:31.422328+00:00",
+    "enters": "if it falls to 0.004054 before Dec 27, 2:00 PM",
+    "why": "fell 13.7% in 24 hours, among its own worst tenth of days (5.8% or more). Such falls often overshoot",
+    "out": "at 0.002027 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "37 won, 59 lost, -3.63% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "5aebb52740484619",
+   "strategy": "panic_h1",
+   "sym": "CAPUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 52.684502,
+   "price": 0.09490457,
+   "placed_at": "2026-12-27T15:00:00+00:00",
+   "expires_at": "2026-12-27T18:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.04745229,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-27T14:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -11.0% <= own q10 -5.5%; sigma 1.30%",
+   "valid_for_bars": 3,
+   "ref_price": 0.09741,
+   "tf": "1h",
+   "src_tf": "1h",
+   "written_at": "2026-12-27T15:01:31.424168+00:00",
+   "plan": {
+    "written": "2026-12-27T15:01:31.424176+00:00",
+    "enters": "if it falls to 0.09490 before Dec 27, 2:00 PM",
+    "why": "fell 11.0% in 24 hours, among its own worst tenth of days (5.5% or more). Such falls often overshoot",
+    "out": "at 0.04745 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "37 won, 59 lost, -3.63% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  }
+ ],
  "open": 3,
  "resting": 2
 }
-entry audit: trades looked at 0
