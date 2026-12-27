@@ -1,12 +1,101 @@
+{"t": "2026-12-27T12:01:33Z", "event": "expired", "order": "00fc4e84b08c40d8", "sym": "HOMEUSDT", "strategy": "panic_h1", "price": 0.00692693}
+{"t": "2026-12-27T12:01:33Z", "event": "expired", "order": "9b832ad634b14393", "sym": "MOVEUSDT", "strategy": "panic_h1", "price": 0.00414901}
+{"t": "2026-12-27T12:01:33Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "HOMEUSDT", "kind": "limit", "qty": 718.286571, "price": 0.00696101, "ref": 0.007681, "stop": 0.00348051, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-27T15:00:00+00:00", "why": "r24 -8.1% <= own q10 -6.2%; sigma 4.92%"}
+{"t": "2026-12-27T12:01:33Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "MOVEUSDT", "kind": "limit", "qty": 1217.246929, "price": 0.00410763, "ref": 0.004256, "stop": 0.00205382, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-27T15:00:00+00:00", "why": "r24 -14.4% <= own q10 -5.8%; sigma 1.77%"}
+{"t": "2026-12-27T12:01:33Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "TRUTHUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-27T12:01:33Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "2ZUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-27T12:01:33Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "RECALLUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-27T12:01:33Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "WETUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
- "bar": "2026-12-27T10:00:00+00:00",
+ "bar": "2026-12-27T11:00:00+00:00",
  "evaluated": {
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
  },
- "placed": [],
+ "placed": [
+  {
+   "id": "8f225a8f7df04c3a",
+   "strategy": "panic_h1",
+   "sym": "HOMEUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 718.286571,
+   "price": 0.00696101,
+   "placed_at": "2026-12-27T12:00:00+00:00",
+   "expires_at": "2026-12-27T15:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.00348051,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-27T11:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -8.1% <= own q10 -6.2%; sigma 4.92%",
+   "valid_for_bars": 3,
+   "ref_price": 0.007681,
+   "tf": "1h",
+   "src_tf": "1h",
+   "written_at": "2026-12-27T12:01:33.558888+00:00",
+   "plan": {
+    "written": "2026-12-27T12:01:33.558898+00:00",
+    "enters": "if it falls to 0.006961 before Dec 27, 11:00 AM",
+    "why": "fell 8.1% in 24 hours, among its own worst tenth of days (6.2% or more). Such falls often overshoot",
+    "out": "at 0.003481 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "37 won, 59 lost, -3.63% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "d16bea9a88814186",
+   "strategy": "panic_h1",
+   "sym": "MOVEUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 1217.246929,
+   "price": 0.00410763,
+   "placed_at": "2026-12-27T12:00:00+00:00",
+   "expires_at": "2026-12-27T15:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.00205382,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-27T11:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -14.4% <= own q10 -5.8%; sigma 1.77%",
+   "valid_for_bars": 3,
+   "ref_price": 0.004256,
+   "tf": "1h",
+   "src_tf": "1h",
+   "written_at": "2026-12-27T12:01:33.560647+00:00",
+   "plan": {
+    "written": "2026-12-27T12:01:33.560655+00:00",
+    "enters": "if it falls to 0.004108 before Dec 27, 11:00 AM",
+    "why": "fell 14.4% in 24 hours, among its own worst tenth of days (5.8% or more). Such falls often overshoot",
+    "out": "at 0.002054 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "37 won, 59 lost, -3.63% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  }
+ ],
  "open": 3,
  "resting": 2
 }
-entry audit: trades looked at 0
