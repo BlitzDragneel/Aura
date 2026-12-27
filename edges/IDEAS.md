@@ -93,3 +93,4 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
       volume ratios, 10%-OTM skew, ATM IV and max-pain distance (edges/observer/options_rec.py, recorder/options_*.csv).
       Free history is <= 72 days (OKX) or tick-level only (Deribit), so it is recorded forward. Register the plan BEFORE
       opening the files; first look no earlier than 2027-03-21.
+- [x] **High volume as a signal, any market:** failed 27 Dec 2026 (E242): it tells the size of the next move, not the side. Open only: one score of the coin bounce after a heavy falling hour, 28 Mar 2027, new hours only.
