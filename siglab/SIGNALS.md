@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 13:16 UTC
+Updated 2026-12-27 13:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -12,7 +12,7 @@ Updated 2026-12-27 13:16 UTC
 | ADAUSD S6 | 30 | -0.265 | -1.94 | 0.567 | PAPER |
 | ADAUSD S7 | 17 | 0.064 | 0.32 | 0.706 | PROMISING |
 | AVAXUSD S1 | 42 | 0.047 | 0.34 | 0.667 | PROMISING |
-| AVAXUSD S2 | 41 | 0.079 | 0.63 | 0.732 | PROMISING |
+| AVAXUSD S2 | 42 | 0.103 | 0.83 | 0.738 | PROMISING |
 | AVAXUSD S3 | 42 | 0.034 | 0.26 | 0.69 | PROMISING |
 | AVAXUSD S4 | 42 | 0.069 | 0.58 | 0.714 | PROMISING |
 | AVAXUSD S5 | 26 | -0.206 | -1.44 | 0.615 | PAPER |
@@ -126,7 +126,7 @@ Updated 2026-12-27 13:16 UTC
 - 27 Dec 06:45 SUIUSD sell S3 @ 0.5695 SL 0.573629 → closed SL -1.08R. Stopped out after 27 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 222 closed, avg +0.01R, 65% won.
 - 27 Dec 06:45 AVAXUSD sell S3 @ 5.753 SL 5.7863 → closed SL -1.10R. Stopped out after 100 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 223 closed, avg +0.00R, 65% won.
 - 27 Dec 06:45 ADAUSD buy S2 @ 0.127 SL 0.126043 → closed TP2+BE +0.57R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 241 closed, avg -0.15R, 61% won.
-- 27 Dec 06:30 AVAXUSD buy S2 @ 5.74 SL 5.7067 → open
+- 27 Dec 06:30 AVAXUSD buy S2 @ 5.74 SL 5.7067 → closed TP3 +1.08R. TP3 after 407 min (best 1.8R, worst -0.0R). Lesson so far: breakout against the trend: 242 closed, avg -0.15R, 61% won.
 - 27 Dec 06:30 SOLUSD sell S1 @ 59.84 SL 60.192 → closed SL -1.10R. Stopped out after 34 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Lesson so far: trend pullback with the trend: 567 closed, avg +0.03R, 67% won.
 - 27 Dec 04:30 ADAUSD sell S1 @ 0.1261 SL 0.127086 → closed SL -1.08R. Stopped out after 129 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Lesson so far: trend pullback with the trend: 566 closed, avg +0.03R, 67% won.
 - 27 Dec 04:30 BTCUSD sell S1 @ 49232.5 SL 49481.37 → closed SL -1.04R. Stopped out after 162 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 567 closed, avg +0.03R, 67% won.
