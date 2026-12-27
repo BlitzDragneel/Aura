@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 09:31 UTC
+Updated 2026-12-27 09:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -54,7 +54,7 @@ Updated 2026-12-27 09:31 UTC
 | LINKUSD S6 | 30 | -0.156 | -1.14 | 0.633 | PAPER |
 | LINKUSD S7 | 23 | 0.016 | 0.1 | 0.739 | PROMISING |
 | LTCUSD S1 | 43 | 0.072 | 0.56 | 0.698 | PROMISING |
-| LTCUSD S2 | 41 | -0.289 | -2.42 | 0.537 | PAPER |
+| LTCUSD S2 | 42 | -0.26 | -2.17 | 0.548 | PAPER |
 | LTCUSD S3 | 37 | 0.024 | 0.17 | 0.676 | PROMISING |
 | LTCUSD S4 | 43 | -0.007 | -0.06 | 0.651 | PAPER |
 | LTCUSD S5 | 27 | -0.305 | -2.21 | 0.556 | PAPER |
@@ -113,7 +113,7 @@ Updated 2026-12-27 09:31 UTC
 ## Latest signals
 
 - 27 Dec 09:30 LTCUSD sell S3 @ 42.34 SL 42.614 → open
-- 27 Dec 08:30 LTCUSD buy S2 @ 42.11 SL 41.841 → open
+- 27 Dec 08:30 LTCUSD buy S2 @ 42.11 SL 41.841 → closed TP3 +0.91R. TP3 after 75 min (best 1.5R, worst -0.1R). Lesson so far: breakout against the trend: 240 closed, avg -0.16R, 61% won.
 - 27 Dec 07:45 LINKUSD sell S3 @ 7.84 SL 7.8846 → closed SL -1.10R. Stopped out after 58 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). Lesson so far: stretch fade with the trend: 225 closed, avg -0.01R, 64% won.
 - 27 Dec 07:45 XRPUSD buy S2 @ 0.8076 SL 0.80295 → open
 - 27 Dec 07:45 ETHUSD sell S3 @ 1591.7 SL 1599.67 → closed TP1+BE +0.01R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 306 closed, avg -0.05R, 66% won.
