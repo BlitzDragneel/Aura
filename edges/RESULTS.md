@@ -1636,3 +1636,13 @@ GLD's 20-session change left over after its usual link with TIP, top or bottom t
 | Fade it | -29 / +1 / +1 | -6 (-0.3) | -6 (-0.3) | -62 (-1.1) |
 | Follow it | -7 / -37 / -37 | -30 (-1.3) | -30 (-1.3) | +16 (0.3) |
 Luck for the family 0.0%. Gold being out of line with real rates does not say which way it goes next.
+
+## E247 The price of crash insurance (SKEW), NAS100 and US30, 20 sessions (27 Dec 2026; four versions locked first): all FAIL
+^SKEW in the top or bottom tenth of its last 250 days, traded at the next close, 1992 to 24 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | to 2004 / 2005-14 / 2015-26 | 2005-26 | over the market's average days, 2005-26 | 16 foreign indices |
+|---|---|---|---|---|
+| Dear, buy | +60 / +8 / +5 | +7 (0.2) | -89 (-2.2) | +21 (0.6) |
+| Dear, short | -117 / -66 / -63 | -65 (-1.6) | +31 (0.8) | -85 (-2.5) |
+| Cheap, buy | +116 / -1 / +91 | +45 (0.9) | -49 (-0.9) | +56 (1.5) |
+| Cheap, short | -173 / -57 / -148 | -103 (-2.0) | -9 (-0.2) | -120 (-3.2) |
+Luck for the family 1.9%. "Big players are buying crash protection" has not been a reason to sell: shorting on it lost in every period.

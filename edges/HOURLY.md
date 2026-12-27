@@ -77,5 +77,5 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Bitcoin against what its holders paid (MVRV below 1 bought, top tenth sold, 20 and 60 days): E244, all four FAIL. Cheap made money in all six spells but less than Bitcoin's average days; selling when dear lost badly
 - [x] Dow theory, a new US30 high with or without the transports, 20 sessions: E245, all three FAIL. Buying a 60-session high, confirmed or not, earned less than ordinary days since 2005
 - [x] Gold out of line with inflation-linked bonds (TIP), faded or followed for 10 sessions: E246, both FAIL
-- [ ] The price of crash insurance (^SKEW, Yahoo): in the top or bottom tenth of its last 250 days, NAS100 and US30 bought or sold for 20 sessions, traded at the next close. Not VIX's level or gap (E236). Second set: foreign indices
+- [x] The price of crash insurance (^SKEW), NAS100 and US30 for 20 sessions: E247, all four FAIL
 - [ ] Oil shocks (published: a sharp oil rise is followed by weaker shares): 20-session change of crude (CL=F) in the top or bottom tenth of the last 250; US30 against it, and gold with it, 20 sessions; mind the negative price of Apr 2020. Second set: foreign indices, silver
