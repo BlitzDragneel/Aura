@@ -13,6 +13,7 @@ import threading
 import time
 
 from .providers import TF_MS, ProviderError
+from .release import release
 
 ONE = threading.Lock()       # one helper at a time: memory stays bounded however many ask
 
@@ -26,6 +27,9 @@ def call(*args: str, timeout: float = 150) -> dict:
         p = subprocess.run([sys.executable, "-m", "omega_live.heavy", *args], capture_output=True, text=True, timeout=timeout)
     except subprocess.TimeoutExpired:
         raise ProviderError("the reading took too long; try again")
+    finally:
+        if low_memory():
+            release()
     try:
         out = json.loads(p.stdout.strip().splitlines()[-1])
     except (IndexError, ValueError):

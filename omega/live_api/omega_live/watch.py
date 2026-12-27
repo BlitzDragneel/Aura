@@ -20,6 +20,7 @@ import threading
 from fastapi import APIRouter, Body, HTTPException
 
 from .heavy import ONE
+from .release import release
 
 ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)))))
 ID = re.compile(r"^\d{8}T\d{4}Z-[A-Z0-9]{1,15}(-late)?$")
@@ -63,6 +64,7 @@ def run_look(feed: dict, home: str, timeout: float = 170, root: str = ROOT, warm
         os.killpg(p.pid, signal.SIGKILL)
         p.communicate()
         note = f"the look took longer than {int(timeout)} seconds"
+    release(home)
     want, out = {a["id"] for a in feed["alarms"]}, {}
     for f in sorted(glob.glob(os.path.join(home, "looks", "*.json")))[-2:]:
         try:
