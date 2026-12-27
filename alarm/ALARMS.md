@@ -1,13 +1,15 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 5:15 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 5:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 79 alarms, 15 with a rule firing, 29 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 81 alarms, 15 with a rule firing, 29 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 27 Dec 5:31 PM | GBPUSD, ADA, ATOM, TIA and 1 more: several coins together, cause unknown | very strong | 1 min later | looked, no rule fired |  |  |  |
+| 27 Dec 5:26 PM | BTC, XRP, DOGE, AVAX and 2 more: several coins together, cause unknown | alarm | 6 min later | looked, no rule fired |  |  |  |
 | 27 Dec 4:48 PM | ADA: one market, cause unknown | alarm | 14 min later | panic_h1 fired on MOVE, CAP |  |  |  |
 | 27 Dec 4:37 PM | EURUSD: one market, cause unknown | alarm | 9 min later | looked, no rule fired |  |  |  |
 | 27 Dec 4:31 PM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired |  |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 79 alarms, 15 with a rule firing, 29 early paper trades, average -
 | 26 Dec 1:55 AM | GBPUSD: one market, cause unknown | alarm | 7 min later | panic_h1 fired on UP | BTC -0.05% | BTC -0.32% | BTC +0.52% |
 | 25 Dec 11:59 PM | BTC, SOL, BNB, DOGE and 5 more: several coins together, cause unknown | alarm | 3 min later | looked, no rule fired | +0.14% | +0.42% | +0.56% |
 | 25 Dec 10:56 PM | ETH, XRP: several coins together, cause unknown | alarm | 6 min later | panic_h1 fired on UP | -0.57% | -0.81% | +0.30% |
-| 25 Dec 6:49 PM | USDJPY: one market, cause unknown | alarm | 13 min later | looked, no rule fired | BTC -0.06% | BTC -0.82% | BTC -1.34% |
-| 25 Dec 6:06 PM | BTC, ETH, SOL, XRP and 10 more: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | -0.19% | -0.34% | -1.68% |
