@@ -15,22 +15,22 @@ Built automatically from the research findings, the approved rules and my own fo
 - BLS calendars returned 403, so CPI/NFP were skipped. FOMC dates are from federalreserve.gov.
 - | Plan | md5 | Var. | Discovery best | Luck (95th pct) | Validation | Final | Verdict |
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 994 readings scored; big moves followed 13% of them, 9% after a WATCH (242 WATCH readings).
+- My own record: 995 readings scored; big moves followed 13% of them, 9% after a WATCH (243 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 974 readings scored; big moves followed 27% of them, 20% after a WATCH (91 WATCH readings).
+- My own record: 975 readings scored; big moves followed 27% of them, 20% after a WATCH (91 WATCH readings).
 
 ## Holding (weeks-months)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 822 readings scored; big moves followed 24% of them - too few to judge yet.
+- My own record: 823 readings scored; big moves followed 24% of them - too few to judge yet.
 
 ## Habits I measure myself
 
 - Over the last 20 days the busiest session was New York (average hourly move 0.33%) and the quietest late US (0.20%).
-- At weekends, while spot is closed, the perpetual moves 19% as much per hour as on weekdays: weekend prices are thin and less reliable.
+- At weekends, while spot is closed, the perpetual moves 18% as much per hour as on weekdays: weekend prices are thin and less reliable.
 - A typical day ranges 3.9% from low to high (last 60 days); 55% of those days closed higher.
 - Over the last 30 days the price moved +2.8% (a fact, not a forecast).
 
