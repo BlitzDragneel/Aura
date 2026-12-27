@@ -1575,3 +1575,11 @@ Luck for the family 1.0%. "Only a few giants are rising" is not a reason to sell
 | Gold short when copper leads, long when it lags | -44 / -44 / +13 | -22 (-0.9) | -22 (-0.9) | -15 (-0.4) |
 | Gold the opposite | +8 / +7 / -49 | -14 (-0.6) | -14 (-0.6) | -31 (-0.7) |
 Luck for the family 0.0%. The gauge may describe growth; it does not say where US30 or gold goes next.
+
+## E241 Bitcoin when miners come back, "hash ribbons" (27 Dec 2026; two versions locked first): both FAIL
+30-day average hash rate back above its 60-day average after at least 10 days below; bought a day later. 24 signals 2012 to Aug 2026, after costs. Net % a trade (weekly t):
+| Version | 2012-16 / 2017-21 / 2022-26 | all | over Bitcoin's average days | Litecoin, own hash rate |
+|---|---|---|---|---|
+| Hold 20 days | +5.7 / +4.2 / -2.1 | +1.9 (0.6) | -2.4 (-0.8) | +8.0 (1.1) |
+| Hold 60 days | +127 / +20 / -8.3 | +38 (1.2) | +24 (0.8) | +18 (1.2) |
+Luck for the family 0.3%. The fame rests on Bitcoin's huge early years: since 2022 the 60-day version won 1 of 7. Do not use it.
