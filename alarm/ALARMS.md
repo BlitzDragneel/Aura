@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 8:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 8:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -10,9 +10,9 @@ Last 30 days: 67 alarms, 13 with a rule firing, 25 early paper trades, average -
 |---|---|---|---|---|---|---|---|
 | 27 Dec 8:16 AM | EURUSD: one market, cause unknown | alarm | 0 min later | looked, no rule fired |  |  |  |
 | 27 Dec 4:35 AM | UNI: one market, cause unknown | strong | 11 min later | looked, no rule fired | -0.02% |  |  |
-| 27 Dec 4:31 AM | DOT, WIF, TIA: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired | -0.40% |  |  |
-| 27 Dec 4:30 AM | WIF, UNI, DOT, TIA: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | -0.35% |  |  |
-| 27 Dec 4:28 AM | UNI, WIF: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +1.81% |  |  |
+| 27 Dec 4:31 AM | DOT, WIF, TIA: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired | -0.40% | -1.12% |  |
+| 27 Dec 4:30 AM | WIF, UNI, DOT, TIA: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | -0.35% | -0.62% |  |
+| 27 Dec 4:28 AM | UNI, WIF: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +1.81% | +0.60% |  |
 | 27 Dec 3:39 AM | ETH: one market, cause unknown | alarm | 7 min later | looked, no rule fired | +0.38% | +0.06% |  |
 | 27 Dec 2:35 AM | UNI: one market, cause unknown | alarm | 11 min later | looked, no rule fired | +0.28% | +1.75% |  |
 | 27 Dec 1:16 AM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.10% | BTC +1.28% |  |
