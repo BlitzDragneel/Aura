@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 23:15 UTC
+Updated 2026-12-27 23:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-27 23:15 UTC
 
 ## Latest signals
 
+- 27 Dec 23:30 SOLUSD buy S3 @ 59.45 SL 58.91 → open
 - 27 Dec 21:45 BNBUSD buy S3 @ 466.8 SL 464.12 → closed SL -1.11R. Stopped out after 83 min. Price never reached TP1 (best was 0.8R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 228 closed, avg -0.01R, 64% won.
 - 27 Dec 13:45 DOGEUSD sell S7 @ 0.0482 SL 0.048498 → closed SL -1.09R. Stopped out after 25 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: big move with the trend: 183 closed, avg +0.13R, 73% won.
 - 27 Dec 10:00 DOGEUSD sell S1 @ 0.04872 SL 0.049026 → closed SL -1.09R. Stopped out after 117 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.7R). Lesson so far: trend pullback with the trend: 570 closed, avg +0.03R, 67% won.
@@ -171,4 +172,3 @@ Updated 2026-12-27 23:15 UTC
 - 26 Dec 06:30 LTCUSD sell S4 @ 41.68 SL 42.023 → closed SL -1.07R. Stopped out after 259 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 312 closed, avg -0.02R, 65% won.
 - 26 Dec 06:00 ADAUSD sell S4 @ 0.1278 SL 0.12905 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 311 closed, avg -0.02R, 65% won.
 - 26 Dec 04:15 SUIUSD buy S3 @ 0.5759 SL 0.570093 → closed SL -1.06R. Stopped out after 495 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). Lesson so far: stretch fade with the trend: 218 closed, avg +0.01R, 65% won.
-- 26 Dec 04:15 LINKUSD buy S3 @ 7.802 SL 7.7359 → closed SL -1.07R. Stopped out after 351 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.9R). Lesson so far: stretch fade with the trend: 217 closed, avg +0.01R, 65% won.

@@ -131240,6 +131240,37 @@
    "closed_ms": 1798412880000,
    "source": "okx-perp-1m",
    "review": "Stopped out after 83 min. Price never reached TP1 (best was 0.8R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 228 closed, avg -0.01R, 64% won."
+  },
+  {
+   "id": "SOLUSD-S3-1798414200000",
+   "symbol": "SOLUSD",
+   "setup": "S3",
+   "side": "buy",
+   "why": "stretched far below its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "late",
+    "with_trend": true
+   },
+   "logged_ms": 1798414200000,
+   "ref_price": 59.45,
+   "stop": 58.91,
+   "targets": [
+    59.77,
+    59.9,
+    60.13
+   ],
+   "R": 0.54,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-27",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -132145,7 +132176,7 @@
    "win": 0.66,
    "total_R": -64.77
   },
-  "open": 0
+  "open": 1
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -132697,15 +132728,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S2 against": {
-   "state": "muted",
-   "n": 127,
-   "avg_R": -0.25,
-   "t": -3.96,
-   "win": 0.48,
-   "total_R": -31.71,
-   "signals": 247
-  },
   "S4 against": {
    "state": "muted",
    "n": 109,
@@ -132714,6 +132736,15 @@
    "win": 0.569,
    "total_R": -12.76,
    "signals": 261
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 127,
+   "avg_R": -0.25,
+   "t": -3.96,
+   "win": 0.48,
+   "total_R": -31.71,
+   "signals": 247
   },
   "S7 against": {
    "state": "muted",
