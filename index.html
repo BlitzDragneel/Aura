@@ -11599,8 +11599,8 @@ const stepsHTML=k=>`<ol class="tiny ac-steps">${INSTALL_STEPS[k][1].map(x=>`<li>
     if(isStandalone()||!isHostedHTTPS()) return _ic.apply(this,arguments);
     const k=deviceKind();
     if(inAppBrowser()) return `<p class="tiny" style="margin:0 0 8px"><b>First, open this page in ${k==="iphone"?"Safari":"Chrome"}.</b> You’re inside another app’s browser, which can’t install apps. Copy the link and paste it there.</p><button class="btn" onclick="copyText(location.origin+'/');toast('Link copied.')">Copy the link</button>`;
-    if(deferredPrompt) return `<button class="btn pri" onclick="installPWA()">↓ Install The Scroll</button> <a class="btn" href="#/install">Other devices</a>`;
-    return stepsHTML(k)+`<a class="tiny" href="#/install">Steps for other devices</a>`;
+    if(deferredPrompt) return `<button class="btn pri" onclick="installPWA()">↓ Install The Scroll</button>${currentView==="install"?"":` <a class="btn" href="#/install">Other devices</a>`}`;
+    return currentView==="install"?`<p class="tiny" style="margin:0">Follow the steps for your device below.</p>`:stepsHTML(k)+`<a class="tiny" href="#/install">Steps for other devices</a>`;
   };
 })();
 VIEWS.install=()=>{
@@ -11608,7 +11608,7 @@ VIEWS.install=()=>{
   return `<h1 class="h1">Get the app</h1><p class="lead">Put The Scroll on your phone or computer straight from this page. It’s free, there’s no app store, and it opens with no signal.</p>
   <div class="card" id="installCardBody">${installCardHTML()}</div>
   ${order.map(k=>`<details class="hp-sec" ${k===me?"open":""}><summary>${INSTALL_STEPS[k][0]}</summary><div class="in">${stepsHTML(k)}</div></details>`).join("")}
-  <p class="tiny muted">The first visit downloads the whole Bible, about 14 MB, so use Wi-Fi if you can.</p>`;
+  <p class="tiny muted">The first visit downloads the whole Bible, about 12 MB, so use Wi-Fi if you can.</p>`;
 };
 SCREEN_NAMES.install="Get the app"; try{ TAB_OF.install="more"; }catch(e){}
 (function(){
