@@ -26,6 +26,9 @@ Before every test: read edges/RESULTS.md from E140 on. The live Signal Lab (edge
 - [x] Done 26 Dec, don't repeat (RESULTS.md, "Forced traders and known clocks"): gotobi before and after the fix, month-end currency hedging, even weeks after the Fed, mid-month pay days, bond auctions, bitcoin funds at 4 PM,
       new coins sold against bitcoin, bitcoin's crowded-short rule on eight other futures markets and on ether. All FAIL. Month-end bonds on LQD, MBB, TIP, MUB: PASS, on paper as a second book.
       What it says about where to look: every known clock that is cheap to trade died between 2016 and 2019. Look for flows that are slow, costly or awkward to trade against.
+- [x] Done 27 Dec, don't repeat (RESULTS.md, "Textbook technical analysis"): 52 textbook chart, candle, level and indicator rules on the owner's six markets at 1 hour, 4 hours and days, Fibonacci included. Closed at 1 hour, no new settings.
+      One pass on days (stochastic back over 20 above the 200-day average), but the trend did it: forward test only, one score on 7 Jan 2030. Look up an idea's old name before testing it. Never fade the first touch of a round number.
+      Not scored, still open if volume with usable terms turns up: VWAP, OBV, volume profile. Also not scored: channels, Keltner, cup and handle.
 - [x] Done 26 Dec, don't repeat (RESULTS.md, "Too late in, too long in"): entries only in the middle of a move, profit in parts at TP1 to TP3, out on a stall, out after giving back half. All FAIL on chart rules, trend riding, weak close and crash buys.
       One to record on new days only: crash buys sold in thirds at TP1 to TP3 (+0.2% a buy, t 1.1).
 - [x] Done 24 Dec, don't repeat (RESULTS.md, last two sections): funding income on BTC and ETH, 60/40 rebalancing, oil and gas near against far, VIX near against far, crash bounce on the hardest hit coins,

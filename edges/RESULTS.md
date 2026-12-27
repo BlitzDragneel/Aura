@@ -1611,3 +1611,11 @@ Cheap = MVRV below 1, bought. Dear = top tenth of the last 1000 days, sold short
 | Dear, 20 days, short | 44, 5 | -14.8 (-2.4) | -17.7 (-1.0) | -9.8 (-1.6) | -15.4 (-2.3) |
 | Dear, 60 days, short | 18, 5 | -42.8 (-3.1) | -46.7 (-1.5) | -27.8 (-2.1) | -37.4 (-2.4) |
 Luck for the family 3.0%. MVRV was 0.997 on 26 Dec 2026, so Bitcoin is "cheap" now. Past spells made money, but no more than holding on ordinary days did, with single trades down 27%. Never short Bitcoin because it looks dear.
+
+## Textbook technical analysis on the owner's six markets (27 Dec 2026; plan and marks locked first): one of 52 rules, and the trend did it
+Gold, BTC, EURUSD, GBPUSD, US500, US30, 2005 to Dec 2026, 1 hour, 4 hours and days, next-open entry, after costs, in units of the risk. 52 rules, 148 results.
+- **Corrections** (what we had been calling a bounce or a pullback): over 46,163 pushes, the odds that the push resumes are just the share of the push still left. Fibonacci levels do no better than the levels between them (-0.3 points, t -2.2). Speed, size, time, divergence, the 200 average: nothing after costs.
+- **1 hour: 0 of 52 rules ahead in both periods.** Closed. Fading the first touch of a round number loses (-0.09, t -7.8).
+- **The one pass, day chart:** stochastic(14,3) back over 20 above the 200-day average. Buys only: 415, +0.19, t 2.6. It isn't trend riding under another name (6 buys in 100 come while a 20-day-high ride is open, monthly results 0.13 together). It is the up side of the average under another name: any day there makes +0.10, and once holding the up side is taken out nothing is left (t -0.5).
+- Forward test on paper, locked 27 Dec 2026 (md5 98e97d1d): signals 28 Dec 2026 to 16 Nov 2029, one score on 7 Jan 2030, against any other up-side day. About 100 buys, so a miss will mean "no big edge seen". Not in the live bot.
+Use the old name when an idea has one: correction, Donchian breakout (trend riding), capitulation (crash buy), first pullback (first dip), Connors pullback (three-day dip), squeeze (quiet spell), fair value gap, seasonality.
