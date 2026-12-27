@@ -4782,7 +4782,8 @@
      "good_until": "2026-12-26T09:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -4808,7 +4809,8 @@
      "ETH": 1.13
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261226T0939Z-BCH",
@@ -6807,7 +6809,13 @@
     "BTC": 49785.1,
     "ETH": 1597.75
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "UNI": -0.15,
+     "BTC": -0.09,
+     "ETH": 0.05
+    }
+   }
   }
  }
 ]
