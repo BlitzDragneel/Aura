@@ -1,0 +1,44 @@
+{
+  "retrieval": {
+    "nyfed_sofr.json": {
+      "url": "https://markets.newyorkfed.org/api/rates/secured/sofr/search.json?startDate=2021-08-01&endDate=2026-11-30&type=rate",
+      "status": 200,
+      "sha256": "411869977569b4465325a0eb144d594b0c43835951ca967cf28180dd76f112c5",
+      "bytes": 281849,
+      "retrieved_at": "2026-12-27T21:19:46.540344+00:00"
+    },
+    "fred_sofr.csv": {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=SOFR&cosd=2021-08-01&coed=2026-11-30",
+      "status": 200,
+      "sha256": "31280fb04bca6f62316efef57a1ec7c23a80c40fe0699fcb5b272fc7b13aec27",
+      "bytes": 22030,
+      "retrieved_at": "2026-12-27T21:19:51.851401+00:00"
+    },
+    "fred_iorb.csv": {
+      "url": "https://fred.stlouisfed.org/graph/fredgraph.csv?id=IORB&cosd=2021-08-01&coed=2026-11-30",
+      "status": 200,
+      "sha256": "3575a1ca91a2ed964b47791149df74fe1d2e5c5887bb648ce415df9241048a93",
+      "bytes": 31190,
+      "retrieved_at": "2026-12-27T21:19:57.073554+00:00"
+    }
+  },
+  "scope": [
+    "2021-08-01",
+    "2026-11-30"
+  ],
+  "rights": "Public aggregate reference-rate API use, storage and derivative work permitted subject to NY Fed Terms of Use; private research only. FRED IORB public domain citation requested; SOFR copyright citation required. No individual transactions or raw redistribution.",
+  "source_urls": [
+    "https://www.newyorkfed.org/privacy/termsofuse",
+    "https://markets.newyorkfed.org/static/docs/markets-api.html",
+    "https://www.newyorkfed.org/markets/reference-rates/sofr",
+    "https://fred.stlouisfed.org/series/SOFR",
+    "https://fred.stlouisfed.org/series/IORB"
+  ],
+  "attribution": {
+    "SOFR": "Federal Reserve Bank of New York, Secured Overnight Financing Rate Data; also retrieved from FRED, Federal Reserve Bank of St. Louis, https://fred.stlouisfed.org/series/SOFR. Derived results computed by Astra, not New York Fed. © 2026 Federal Reserve Bank of New York. Content from the New York Fed subject to the Terms of Use at newyorkfed.org.",
+    "IORB": "Board of Governors of the Federal Reserve System (US), Interest Rate on Reserve Balances (IORB Rate) [IORB], retrieved from FRED, Federal Reserve Bank of St. Louis; https://fred.stlouisfed.org/series/IORB.",
+    "notice": "The Secured Overnight Financing Rate (SOFR) data and related information are subject to the Terms of Use posted at newyorkfed.org. The New York Fed is not responsible for publication of the SOFR data by Astra, does not endorse any particular republication, and has no liability for your use."
+  },
+  "value_dates_not_release_receipts": true,
+  "calendar_sha256": "a4671410ac6401ba3e974011685978a5595b65085bb32ea5bda8523ccb2d04c4"
+}
