@@ -78,4 +78,6 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Dow theory, a new US30 high with or without the transports, 20 sessions: E245, all three FAIL. Buying a 60-session high, confirmed or not, earned less than ordinary days since 2005
 - [x] Gold out of line with inflation-linked bonds (TIP), faded or followed for 10 sessions: E246, both FAIL
 - [x] The price of crash insurance (^SKEW), NAS100 and US30 for 20 sessions: E247, all four FAIL
-- [ ] Oil shocks (published: a sharp oil rise is followed by weaker shares): 20-session change of crude (CL=F) in the top or bottom tenth of the last 250; US30 against it, and gold with it, 20 sessions; mind the negative price of Apr 2020. Second set: foreign indices, silver
+- [x] Oil shocks, US30 and gold, with or against for 20 sessions: E248, all four FAIL; the published rule (sell shares after oil jumps) lost in every period
+- [ ] Do gold miners lead gold? 10-session change of GDX left over after its usual link with GLD (250-day fit, today left out), top or bottom tenth of the last 250; gold with or against the miners for 10 sessions. Second set: silver with SIL (from 2010)
+- [ ] Bitcoin around the monthly CME futures expiry (last Friday, settled 4 PM London, from Dec 2017): the 3 days before and the 3 days after, bought or sold; dates by rule, never typed. Second set: ether futures (from Feb 2021), else ether on the same days

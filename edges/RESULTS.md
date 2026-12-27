@@ -1646,3 +1646,13 @@ Luck for the family 0.0%. Gold being out of line with real rates does not say wh
 | Cheap, buy | +116 / -1 / +91 | +45 (0.9) | -49 (-0.9) | +56 (1.5) |
 | Cheap, short | -173 / -57 / -148 | -103 (-2.0) | -9 (-0.2) | -120 (-3.2) |
 Luck for the family 1.9%. "Big players are buying crash protection" has not been a reason to sell: shorting on it lost in every period.
+
+## E248 Oil shocks, US30 and gold, 20 sessions (27 Dec 2026; four versions locked first): all FAIL
+Crude's 20-session change in the top or bottom tenth of the last 250 days, traded both ways, to 24 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | to 2011 / 2012-18 / 2019-26 | all | over the market's average days | second set (16 indices; silver) |
+|---|---|---|---|---|
+| US30 against oil (the published rule) | -63 / -112 / -43 | -69 (-2.0) | -67 (-2.0) | -47 (-1.4) |
+| US30 with oil | +5 / +54 / -15 | +11 (0.3) | +10 (0.3) | -17 (-0.5) |
+| Gold with oil | -139 / -61 / -16 | -72 (-1.9) | -73 (-1.9) | -130 (-1.9) |
+| Gold against oil | +77 / -1 / -45 | +10 (0.3) | +11 (0.3) | +58 (0.8) |
+Luck for the family 0.0%. The published effect is gone since 2002: selling US30 after an oil jump lost 1.1% a trade.
