@@ -129998,6 +129998,105 @@
    ],
    "day": "2026-12-27",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "XAUUSD-S7-1798339500000",
+   "symbol": "XAUUSD",
+   "setup": "S7",
+   "side": "sell",
+   "why": "moved -1.80 in the last hour, twice its normal hourly range",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1798339500000,
+   "ref_price": 3646.5,
+   "stop": 3653.79,
+   "targets": [
+    3644.68,
+    3643.58,
+    3642.49
+   ],
+   "R": 7.293,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-27",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "XAGUSD-S2-1798339500000",
+   "symbol": "XAGUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1798339500000,
+   "ref_price": 42.74,
+   "stop": 42.92,
+   "targets": [
+    42.65,
+    42.623,
+    42.572
+   ],
+   "R": 0.18,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-27",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "XAGUSD-S3-1798339500000",
+   "symbol": "XAGUSD",
+   "setup": "S3",
+   "side": "buy",
+   "why": "stretched far below its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798339500000,
+   "ref_price": 42.74,
+   "stop": 42.56,
+   "targets": [
+    42.83,
+    42.857,
+    43.014
+   ],
+   "R": 0.18,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-27",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -130903,7 +131002,7 @@
    "win": 0.661,
    "total_R": -61.67
   },
-  "open": 18
+  "open": 21
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -131455,14 +131554,14 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S7 against": {
+  "S2 against": {
    "state": "muted",
-   "n": 43,
-   "avg_R": -0.176,
-   "t": -1.63,
-   "win": 0.512,
-   "total_R": -7.56,
-   "signals": 103
+   "n": 123,
+   "avg_R": -0.262,
+   "t": -4.14,
+   "win": 0.472,
+   "total_R": -32.26,
+   "signals": 239
   },
   "S4 against": {
    "state": "muted",
@@ -131473,14 +131572,14 @@
    "total_R": -12.29,
    "signals": 258
   },
-  "S2 against": {
+  "S7 against": {
    "state": "muted",
-   "n": 123,
-   "avg_R": -0.262,
-   "t": -4.14,
-   "win": 0.472,
-   "total_R": -32.26,
-   "signals": 239
+   "n": 43,
+   "avg_R": -0.176,
+   "t": -1.63,
+   "win": 0.512,
+   "total_R": -7.56,
+   "signals": 103
   }
  },
  "adapt_log": [
