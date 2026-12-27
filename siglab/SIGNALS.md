@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 04:15 UTC
+Updated 2026-12-27 04:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-27 04:15 UTC
 
 ## Latest signals
 
+- 27 Dec 04:30 ADAUSD sell S1 @ 0.1261 SL 0.127086 → open
+- 27 Dec 04:30 BTCUSD sell S1 @ 49232.5 SL 49481.37 → open
+- 27 Dec 04:30 XAGUSD buy S7 @ 42.79 SL 42.61 → open
 - 27 Dec 04:15 BNBUSD buy S2 @ 468.1 SL 466.24 → open
 - 27 Dec 03:45 SUIUSD sell S4 @ 0.5638 SL 0.568193 → open
 - 27 Dec 03:45 ETHUSD sell S4 @ 1578.9 SL 1587.39 → open
@@ -169,6 +172,3 @@ Updated 2026-12-27 04:15 UTC
 - 26 Dec 03:00 ETHUSD sell S2 @ 1571.07 SL 1586.02 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 229 closed, avg -0.18R, 60% won.
 - 26 Dec 03:00 BTCUSD sell S2 @ 49506.1 SL 49937.0 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 232 closed, avg -0.17R, 61% won.
 - 26 Dec 03:00 XAGUSD sell S2 @ 42.73 SL 42.91 → closed timeout -0.26R. Closed at the 24-hour limit (timeout); the move stalled (best 0.1R, worst -0.6R). Lesson so far: breakout against the trend: 239 closed, avg -0.16R, 61% won.
-- 26 Dec 02:45 BNBUSD sell S2 @ 465.18 SL 468.1 → closed TP3 +0.69R. TP3 after 70 min (best 1.6R, worst -0.1R). Lesson so far: breakout against the trend: 233 closed, avg -0.17R, 61% won.
-- 26 Dec 02:45 SOLUSD sell S2 @ 60.93 SL 61.421 → closed TP3 +0.88R. TP3 after 70 min (best 2.2R, worst -0.1R). Lesson so far: breakout against the trend: 233 closed, avg -0.17R, 61% won.
-- 26 Dec 02:30 SUIUSD buy S1 @ 0.5871 SL 0.581336 → closed SL -1.06R. Stopped out after 32 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 556 closed, avg +0.03R, 67% won.
