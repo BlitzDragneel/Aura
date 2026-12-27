@@ -1575,3 +1575,19 @@ Luck for the family 1.0%. "Only a few giants are rising" is not a reason to sell
 | Gold short when copper leads, long when it lags | -44 / -44 / +13 | -22 (-0.9) | -22 (-0.9) | -15 (-0.4) |
 | Gold the opposite | +8 / +7 / -49 | -14 (-0.6) | -14 (-0.6) | -31 (-0.7) |
 Luck for the family 0.0%. The gauge may describe growth; it does not say where US30 or gold goes next.
+
+## E241 Bitcoin when miners come back, "hash ribbons" (27 Dec 2026; two versions locked first): both FAIL
+30-day average hash rate back above its 60-day average after at least 10 days below; bought a day later. 24 signals 2012 to Aug 2026, after costs. Net % a trade (weekly t):
+| Version | 2012-16 / 2017-21 / 2022-26 | all | over Bitcoin's average days | Litecoin, own hash rate |
+|---|---|---|---|---|
+| Hold 20 days | +5.7 / +4.2 / -2.1 | +1.9 (0.6) | -2.4 (-0.8) | +8.0 (1.1) |
+| Hold 60 days | +127 / +20 / -8.3 | +38 (1.2) | +24 (0.8) | +18 (1.2) |
+Luck for the family 0.3%. The fame rests on Bitcoin's huge early years: since 2022 the 60-day version won 1 of 7. Do not use it.
+
+## E242 High volume, market by market (27 Dec 2026; seven tests and the marks locked first): no pass
+Volume at 2, 3 or 5 times the usual for that hour, split by whether the bar rose, fell or stalled, next 1 to 24 bars, 5-minute to daily charts, 83 price series from sources other than Binance. Later years held back. Entry at the next bar's open, after costs.
+- 6,154 direction cells: 50 survived the correction for many tries, 22 kept their side later with t 2, **none made money after costs at t 2**.
+- What it does say: the next move is bigger (about 15 to 50% over the next four hours, on every market), at the same bar size and hour. Not which way.
+- Selling that stops pushing price down, buyers absorbing selling, volume building bar by bar, weekly open interest on heavy weeks: nothing.
+- Closest: coins turning back up in the 24 hours after a heavy falling hour. Under the mark. Scored once more on 28 Mar 2027, on new hours only.
+Don't test volume as a direction signal again without a new reason. Per-market figures are kept outside this repository because a price source's terms bar publishing them.
