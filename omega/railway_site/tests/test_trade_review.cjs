@@ -3,7 +3,7 @@ const root=path.join(__dirname,'..'), html=fs.readFileSync(path.join(root,'trade
 function val(key){return JSON.parse(generated.match(new RegExp('export const '+key+' = ("(?:[^"\\\\]|\\\\.)*");'))[1]);}
 assert.equal(val('TRADE_REVIEW_PAGE'),html);
 for(const k of ['TRADE_REVIEW_PAGE','TRADE_REVIEW_LINK','TRADE_REVIEW_CSP','MOVE_PAGE'])assert(packed.includes('var '+k+'='+JSON.stringify(val(k))+';'));
-assert(source.includes("p === '/trade-review'")); assert(packed.includes('if(p==="/trade-review")'));assert(source.includes("APP_LINE + '\\n' + TRADE_REVIEW_LINK"));assert(packed.includes('+TRADE_REVIEW_LINK,'));
+assert(source.includes("p === '/trade-review'")); assert(packed.includes('if(p==="/trade-review")'));assert(source.includes("APP_LINE + '\\n' + TRADE_REVIEW_LINK"));assert(packed.includes('+TRADE_REVIEW_LINK+'));
 const link=val('TRADE_REVIEW_LINK'), csp=val('TRADE_REVIEW_CSP');
 const server=http.createServer((req,res)=>{if(req.url==='/trade-review'){res.writeHead(200,{'Content-Type':'text/html; charset=utf-8','Content-Security-Policy':csp});res.end(html)}else{res.writeHead(200,{'Content-Type':'text/html; charset=utf-8'});res.end('<div id="rguardBody"></div><div id="climaxSigBody"></div><div id="perpAccount"></div><script>'+link+'<\/script>')}});
 (async()=>{const {chromium}=require('playwright');await new Promise(r=>server.listen(0,'127.0.0.1',r));const url='http://127.0.0.1:'+server.address().port;let browser;try{

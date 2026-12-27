@@ -3,7 +3,7 @@ const root=path.join(__dirname,'..'),html=fs.readFileSync(path.join(root,'trade_
 const parse=k=>JSON.parse(generated.match(new RegExp('export const '+k+' = ("(?:[^"\\\\]|\\\\.)*");'))[1]);
 assert.equal(parse('TRADE_REVIEW_PAGE'),html);
 for(const k of ['TRADE_REVIEW_PAGE','TRADE_REVIEW_LINK','TRADE_REVIEW_CSP'])assert(packed.includes('var '+k+'='+JSON.stringify(parse(k))+';'));
-assert(source.includes("p === '/trade-review'"));assert(packed.includes('if(p==="/trade-review")'));assert(source.includes("APP_LINE + '\\n' + TRADE_REVIEW_LINK"));assert(packed.includes('+TRADE_REVIEW_LINK,'));
+assert(source.includes("p === '/trade-review'"));assert(packed.includes('if(p==="/trade-review")'));assert(source.includes("APP_LINE + '\\n' + TRADE_REVIEW_LINK"));assert(packed.includes('+TRADE_REVIEW_LINK+'));
 const script=html.split('<script>')[2].split('</script>')[0];const prefix=script.slice(0,script.indexOf('window.OMEGA_TRADE_REVIEW={calc};')+'window.OMEGA_TRADE_REVIEW={calc};'.length)+'})();';const ctx={window:{}};vm.runInNewContext(prefix,ctx);const c=ctx.window.OMEGA_TRADE_REVIEW.calc;
 const base={symbol:'TEST',venue:'PAPER',origin:'external',signalId:'a',signalTime:Date.now(),side:'long',instrument:'perp',entry:100,stop:98,target:104,mark:101,notional:null,equity:100,free:100,risk:.5,lev:1,fee:.05,slip:5,minimum:1,step:.001};
 let n=0;function check(v,msg){assert(v,msg);n++}const a=c(base);

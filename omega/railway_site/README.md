@@ -67,3 +67,10 @@ Every 5 minutes, 2 minutes after the window ends, for bitcoin, gold, euro, pound
 - Prices are read by the visitor's own browser: gold, silver, euro, pound and yen from `/live/open/candles`, coins from Binance with Hyperliquid as second source, US500 from Hyperliquid. US30 has no free source and says "not read". So does a chart with fewer than 50 finished moves.
 - After changing `move_core.js`, `move.html` or `trade_review.html`, run `build_trade_review.py`, then `tests/test_move.cjs`, `test_trade_review.cjs` and `test_trade_review_math.cjs`.
 - Way back: the site deployment of 6.5.128, or loader COMMIT b4e12843 with HASH 868d24b0.
+
+## All markets, Dec 27, 2026
+- New page `/markets` (`markets.html`): coins, stocks, indexes and funds, metals and energy, currencies and seven private companies, each with its price and change; a tap opens a chart. The visitor's browser reads Hyperliquid, and Binance's spot list on a tap. Links on Home and Signals. Prices only, not a signal.
+- `/markets/rates.json`: the day's currency rates (Frankfurter, central banks), read by the server at most twice an hour. If the server has none, the browser asks Frankfurter itself.
+- After changing the page: `python3 build_markets.py`, then `node tests/test_markets_page.cjs` (needs jsdom; JSDOM=path).
+- The site now serves the newer Prime page (pull request 16: display settings, stress test, CSV export). The app itself is still 6.5.128.
+- Way back: the site deployment of Dec 26, or loader COMMIT e0d1ab09 with HASH 1d041191.
