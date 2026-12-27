@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-27T21:31:07.654460+00:00",
+ "asof": "2026-12-27T21:45:51.190461+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 49687.2,
-  "bar": "2026-12-27T21:15:00+00:00",
+  "price": 49551.0,
+  "bar": "2026-12-27T21:30:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 49687.2,
-    "ma20": 50029.94,
-    "ma50": 49887.043999999994,
-    "slope_atr": -0.02,
-    "bar": "2026-12-27T21:15:00+00:00"
+    "close": 49551.0,
+    "ma20": 50012.604999999996,
+    "ma50": 49881.53400000001,
+    "slope_atr": -0.19,
+    "bar": "2026-12-27T21:30:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.12,
   "funding": {
-   "rate": 5.1542819391e-05,
+   "rate": 4.67954028107e-05,
    "next_time": 1798416000000,
    "source": "okx-swap"
   },
@@ -100,11 +100,11 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.576,
+    "p_big_move": 0.57,
     "flag": true,
     "detail": {
-     "p_up_move": 0.347,
-     "p_down_move": 0.229
+     "p_up_move": 0.33,
+     "p_down_move": 0.239
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
@@ -368,7 +368,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 49687.2; volatility regime normal (hourly ATR 0.813% of price, 25.9th percentile).",
+    "Price 49551.0; volatility regime normal (hourly ATR 0.813% of price, 25.9th percentile).",
     "Bitcoin trades 24/7; weekend liquidity is thinner."
    ]
   },
@@ -379,6 +379,6 @@
    ]
   }
  ],
- "runs": 4149,
+ "runs": 4150,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
