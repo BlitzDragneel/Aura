@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-27T20:01:03.899697+00:00",
+ "asof": "2026-12-27T20:15:58.923738+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 43.01,
-  "bar": "2026-12-27T19:45:00+00:00",
+  "price": 42.99,
+  "bar": "2026-12-27T20:00:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 43.01,
-    "ma20": 42.893,
-    "ma50": 42.8446,
-    "slope_atr": 0.91,
-    "bar": "2026-12-27T19:45:00+00:00"
+    "close": 42.99,
+    "ma20": 42.9,
+    "ma50": 42.848,
+    "slope_atr": 0.95,
+    "bar": "2026-12-27T20:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -98,7 +98,7 @@
    "bid": 42.5472,
    "ask": 42.5998,
    "spread": 0.0526,
-   "age_s": 165664,
+   "age_s": 166559,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -123,10 +123,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.116,
-     "n": 378,
+     "n": 379,
      "like": true,
      "all": 0.131,
-     "all_n": 1006
+     "all_n": 1007
     }
    },
    "swing": {
@@ -143,10 +143,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.261,
-     "n": 329,
+     "n": 330,
      "like": true,
      "all": 0.27,
-     "all_n": 986
+     "all_n": 987
     }
    }
   }
@@ -155,7 +155,7 @@
   "day": {
    "state": "WAIT",
    "since": "2026-12-27T20:01:03.899697+00:00",
-   "previous": "WATCH",
+   "previous": "WAIT",
    "reasons": [
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
@@ -270,7 +270,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 43.01; volatility regime quiet (hourly ATR 0.103% of price, 18.9th percentile).",
+    "Price 42.99; volatility regime quiet (hourly ATR 0.103% of price, 18.9th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
     "Spot XAGUSD 42.57 (stale: market closed)."
    ]
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4142,
+ "runs": 4143,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
