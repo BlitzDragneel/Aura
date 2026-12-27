@@ -7987,6 +7987,11 @@
      "XAU": -0.16,
      "BTC": 0.08,
      "ETH": -0.05
+    },
+    "4h": {
+     "XAU": -0.67,
+     "BTC": -2.25,
+     "ETH": -2.29
     }
    }
   }
@@ -8769,7 +8774,12 @@
     "BTC": 49209.7,
     "ETH": 1575.63
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "BTC": -0.25,
+     "ETH": -0.19
+    }
+   }
   }
  },
  {
@@ -8832,6 +8842,132 @@
     "APT": 0.3381,
     "BTC": 49209.7,
     "ETH": 1575.63
+   },
+   "after": {
+    "15m": {
+     "APT": -0.98,
+     "BTC": -0.25,
+     "ETH": -0.19
+    }
+   }
+  }
+ },
+ {
+  "id": "20261227T2337Z-US100",
+  "utc": "2026-12-27T23:37:00+00:00",
+  "market": "US100",
+  "markets": [
+   "US100"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.3,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-27T23:46:15.288820+00:00",
+   "minutes_after_alarm": 9.3,
+   "saw": {
+    "US100": "no candles here for this market",
+    "BTC": {
+     "m5": -0.06,
+     "m15": 0.16,
+     "h1": -0.47,
+     "h4": -1.98,
+     "h24": -0.27,
+     "volume_times_usual": 2.3
+    },
+    "ETH": {
+     "m5": -0.06,
+     "m15": 0.09,
+     "h1": -0.36,
+     "h4": -2.09,
+     "h24": -0.27,
+     "volume_times_usual": 1.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.292,
+     "BTC": 0.239,
+     "BNB": 0.236,
+     "FIL": 0.234,
+     "UNI": 0.23
+    },
+    "firing": [
+     "TRX"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49165.9,
+    "ETH": 1573.99
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261227T2343Z-ADA",
+  "utc": "2026-12-27T23:43:00+00:00",
+  "market": "ADA",
+  "markets": [
+   "ADA"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-27T23:46:15.290810+00:00",
+   "minutes_after_alarm": 3.3,
+   "saw": {
+    "ADA": {
+     "m5": -0.08,
+     "m15": 0.08,
+     "h1": -0.81,
+     "h4": -2.61,
+     "h24": -2.99,
+     "volume_times_usual": 3.9
+    },
+    "BTC": {
+     "m5": -0.06,
+     "m15": 0.16,
+     "h1": -0.47,
+     "h4": -1.98,
+     "h24": -0.27,
+     "volume_times_usual": 2.3
+    },
+    "ETH": {
+     "m5": -0.06,
+     "m15": 0.09,
+     "h1": -0.36,
+     "h4": -2.09,
+     "h24": -0.27,
+     "volume_times_usual": 1.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.292,
+     "BTC": 0.239,
+     "BNB": 0.236,
+     "FIL": 0.234,
+     "UNI": 0.23
+    },
+    "firing": [
+     "TRX"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ADA": 0.1231,
+    "BTC": 49165.9,
+    "ETH": 1573.99
    },
    "after": {}
   }
