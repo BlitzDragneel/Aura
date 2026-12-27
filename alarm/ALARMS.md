@@ -1,13 +1,15 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 7:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 7:15 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 84 alarms, 15 with a rule firing, 29 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 86 alarms, 15 with a rule firing, 29 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 27 Dec 7:09 PM | APT: one market, cause unknown | alarm | 7 min later | looked, no rule fired |  |  |  |
+| 27 Dec 7:03 PM | OIL: one market, cause unknown | alarm | 13 min later | looked, no rule fired |  |  |  |
 | 27 Dec 6:40 PM | FIL: one market, cause unknown | strong | 8 min later | looked, no rule fired |  |  |  |
 | 27 Dec 6:36 PM | FIL: one market, cause unknown | alarm | 12 min later | looked, no rule fired |  |  |  |
 | 27 Dec 5:33 PM | ADA, GBPUSD, ATOM, TIA and 1 more: several coins together, cause unknown | strong | 3 min later | looked, no rule fired | -0.72% |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 84 alarms, 15 with a rule firing, 29 early paper trades, average -
 | 26 Dec 9:27 AM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.04% | BTC +0.06% | BTC +1.05% |
 | 26 Dec 9:16 AM | HBAR: one market, cause unknown | alarm | 1 min later | panic5m_watch fired on DOT | +0.30% | -0.49% | +0.64% |
 | 26 Dec 7:19 AM | USDJPY: one market, cause unknown | alarm | 15 min later | looked, no rule fired | BTC -0.04% | BTC +0.30% | BTC +0.93% |
-| 26 Dec 6:57 AM | BTC: one market, cause unknown | alarm | 5 min later | panic5m_watch fired on SUI, WIF, AAVE, AVAX, DOT | -0.19% | -0.10% | +0.83% |
-| 26 Dec 5:39 AM | BCH: one market, cause unknown | alarm | 8 min later | panic5m_watch fired on AVAX, DOT, ADA, APT, XLM; panic15m_watch fired on APT | -0.80% | +0.32% | +1.07% |
