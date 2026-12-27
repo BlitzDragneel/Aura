@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 26 Dec 10:45 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 26 Dec 10:53 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -15,7 +15,7 @@ Last 30 days: 59 alarms, 13 with a rule firing, 25 early paper trades, average -
 | 26 Dec 10:13 PM | PEPE, ATOM, ADA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 26 Dec 8:06 PM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.20% |  |  |
 | 26 Dec 7:42 PM | USDJPY: one market, cause unknown | alarm | 1 min later | looked, no rule fired | BTC +0.16% |  |  |
-| 26 Dec 6:40 PM | GBPUSD: one market, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.30% |  |  |
+| 26 Dec 6:40 PM | GBPUSD: one market, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.30% | BTC +0.11% |  |
 | 26 Dec 5:33 PM | ADA: one market, cause unknown | alarm | 14 min later | looked, no rule fired | +0.00% | -0.24% |  |
 | 26 Dec 12:14 PM | HBAR: one market, cause unknown | alarm | 2 min later | looked, no rule fired | -0.41% | +0.11% |  |
 | 26 Dec 9:27 AM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.04% | BTC +0.06% |  |
