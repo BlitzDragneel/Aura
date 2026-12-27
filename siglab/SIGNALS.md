@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 08:45 UTC
+Updated 2026-12-27 09:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -49,7 +49,7 @@ Updated 2026-12-27 08:45 UTC
 | LINKUSD S1 | 41 | -0.224 | -1.69 | 0.537 | PAPER |
 | LINKUSD S2 | 41 | 0.165 | 1.46 | 0.805 | PROMISING |
 | LINKUSD S3 | 36 | -0.27 | -1.9 | 0.5 | PAPER |
-| LINKUSD S4 | 41 | -0.058 | -0.47 | 0.659 | PAPER |
+| LINKUSD S4 | 42 | -0.021 | -0.16 | 0.667 | PAPER |
 | LINKUSD S5 | 27 | 0.131 | 0.78 | 0.704 | PROMISING |
 | LINKUSD S6 | 30 | -0.156 | -1.14 | 0.633 | PAPER |
 | LINKUSD S7 | 23 | 0.016 | 0.1 | 0.739 | PROMISING |
@@ -147,7 +147,7 @@ Updated 2026-12-27 08:45 UTC
 - 27 Dec 01:15 DOGEUSD sell S2 @ 0.04853 SL 0.048813 → closed TP2+BE +0.44R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 320 closed, avg +0.09R, 74% won.
 - 27 Dec 01:15 BTCUSD buy S4 @ 49195.0 SL 48947.41 → open
 - 27 Dec 01:00 SUIUSD sell S2 @ 0.5643 SL 0.568643 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 320 closed, avg +0.09R, 74% won.
-- 27 Dec 01:00 LINKUSD buy S4 @ 7.777 SL 7.7316 → open
+- 27 Dec 01:00 LINKUSD buy S4 @ 7.777 SL 7.7316 → closed TP3 +1.50R. TP3 after 471 min (best 2.6R, worst -0.6R). Lesson so far: fib pullback against the trend: 260 closed, avg -0.14R, 63% won.
 - 27 Dec 01:00 AVAXUSD buy S4 @ 5.723 SL 5.6896 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 256 closed, avg -0.13R, 64% won.
 - 27 Dec 01:00 AVAXUSD sell S1 @ 5.723 SL 5.7564 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 565 closed, avg +0.03R, 67% won.
 - 27 Dec 01:00 XRPUSD sell S4 @ 0.8005 SL 0.804914 → closed TP1+BE +0.04R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 318 closed, avg -0.02R, 65% won.
