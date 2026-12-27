@@ -1510,3 +1510,11 @@ Apple, Microsoft, Alphabet, Amazon; 89 results seasons Oct 2004 to Nov 2026, dat
 | Buy 5 sessions before the first reports, sell on its day | +50 / +37 / -19 | +21 (0.7) | -10 (-0.4) | +34 (1.6) |
 | Buy the session after the last, hold 10 | -1 / +38 / +105 | +49 (1.3) | -13 (-0.4) | +23 (0.9) |
 Luck for the family 0.9%. Whatever single shares do around their results, the index does nothing special.
+
+## E234 Gold around Lunar New Year and Diwali (27 Dec 2026; two versions locked first): both FAIL
+GLD, 44 festivals 2005 to 2026, dates computed, after costs. Net bp a trade (weekly t):
+| Version | 2005-11 / 2012-18 / 2019-26 | all | over gold's average days | silver |
+|---|---|---|---|---|
+| Buy the 15 sessions before | +73 / -22 / +124 | +64 (0.9) | -3 (0.0) | +43 (0.4) |
+| Short the 10 sessions after | -134 / +53 / +97 | +10 (0.2) | +52 (0.8) | -53 (-0.4) |
+Luck for the family 0.3%. The rise before the festivals is gold's usual rise. Lunar New Year alone +107 (1.4), Diwali alone +20 (0.2); neither is a reading to act on.
