@@ -1518,3 +1518,13 @@ GLD, 44 festivals 2005 to 2026, dates computed, after costs. Net bp a trade (wee
 | Buy the 15 sessions before | +73 / -22 / +124 | +64 (0.9) | -3 (0.0) | +43 (0.4) |
 | Short the 10 sessions after | -134 / +53 / +97 | +10 (0.2) | +52 (0.8) | -53 (-0.4) |
 Luck for the family 0.3%. The rise before the festivals is gold's usual rise. Lunar New Year alone +107 (1.4), Diwali alone +20 (0.2); neither is a reading to act on.
+
+## E235 Gold after big money flows in GLD (27 Dec 2026; four versions locked first): all FAIL
+Change in the fund's tonnes over 5 sessions, top or bottom tenth of the last 250 days; traded at the next close, held 10 sessions, 2006 to 24 Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | 2006-11 / 2012-18 / 2019-26 | all | over gold's average days | silver and miners, same days |
+|---|---|---|---|---|
+| Big inflow, buy | +24 / -24 / +11 | +3 (0.1) | -40 (-1.6) | -44 (-0.8) |
+| Big inflow, short | -60 / -12 / -47 | -39 (-1.6) | +4 (0.1) | -2 (0.0) |
+| Big outflow, short | -35 / -8 / -112 | -56 (-1.8) | -13 (-0.4) | -116 (-2.1) |
+| Big outflow, buy | -1 / -28 / +77 | +20 (0.6) | -23 (-0.7) | +70 (1.3) |
+Luck for the family 0.3%. Knowing what the big fund bought or sold last week says nothing about gold's next two weeks.
