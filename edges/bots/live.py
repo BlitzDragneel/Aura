@@ -583,22 +583,38 @@ class Runner:
         if o.get("plan"):
             d["plan"] = o["plan"]
         if self.mode == "paper":
-            d.update(self._reach(p.sym, fill_bar + step, "entry"))
+            d.update(self._reach(p.sym, fill_bar + step, "entry", o["side"], d["src_tf"]))
+            if o["kind"] == "limit":
+                wrote = o.get("written_at")
+                d["order_written_at"], d["fill_until"] = wrote, iso(fill_bar + step)
+                # "after": the candle that filled it had ended before the order existed; "during": it was still running
+                d["order_written"] = None if not wrote else "after" if ts(wrote) >= fill_bar + step else "during" if ts(wrote) > fill_bar else "before"
         self.state.positions[p.id] = d
         C.log("filled", mode=self.mode, strategy=p.strategy, sym=p.sym, qty=p.qty, price=p.entry, exit_due=p.exit_due,
               stop=p.stop_price)
 
-    def _reach(self, sym, price_time, side):
-        """What this run could really have got: when it woke up, how old the recorded price already was, and the newest
-        price it can see. Extra fields only; the recorded entry, exit and pnl stay exactly as before."""
+    def _reach(self, sym, price_time, side, way="long", src_tf="1h"):
+        """What this run could really have got: when it woke up, how old the recorded price already was, the newest candle
+        price it can see, the exchange the candles came from, and the price on offer at this moment (`_now_price`: the
+        ask for a buy, the bid for a sale). Extra fields only; the recorded entry, exit and pnl stay exactly as before."""
         real = pd.Timestamp(self.now_fn())
-        return {f"{side}_acted_at": iso(real), f"{side}_late_min": round((real - ts(price_time)).total_seconds() / 60, 1),
-                f"{side}_reach_price": self.broker.price(sym)}
+        out = {f"{side}_acted_at": iso(real), f"{side}_late_min": round((real - ts(price_time)).total_seconds() / 60, 1),
+               f"{side}_reach_price": self.broker.price(sym)}
+        d = (self.cache.get(src_tf) or {}).get(sym)
+        out[f"{side}_source"] = d.attrs.get("source") if d is not None else None
+        try:
+            q = self.market.quote(sym)
+            px = q["ask" if (side == "entry") == (way == "long") else "bid"]
+            out[f"{side}_now_price"], out[f"{side}_now_source"] = (px if px > 0 else None), q["source"]
+        except Exception as e:                                       # a missing quote never stops a paper trade
+            out[f"{side}_now_price"] = None
+            C.log("no_quote", sym=sym, error=f"{type(e).__name__}: {e}")
+        return out
 
     def _close(self, pid, px, reason, now):
         p = self.state.positions.pop(pid)
         if self.mode == "paper":
-            p.update(self._reach(p["sym"], p["exit_due"] if reason == "time" else now, "exit"))
+            p.update(self._reach(p["sym"], p["exit_due"] if reason == "time" else now, "exit", p["side"], p.get("src_tf") or "1h"))
         sgn = 1 if p["side"] == "long" else -1
         pnl = None
         if px:
@@ -607,6 +623,8 @@ class Runner:
         if self.mode == "paper" and p.get("entry_reach_price") and p.get("exit_reach_price"):
             a, b = p["entry_reach_price"], p["exit_reach_price"]
             p["pnl_reach_usdt"] = round((sgn * (b / a - 1) - 2 * FEES["market"]) * p["qty"] * p["entry"], 6)
+        if self.mode == "paper" and p.get("entry_now_price") and p.get("exit_now_price"):
+            p["pnl_now_usdt"] = round((sgn * (p["exit_now_price"] / p["entry_now_price"] - 1) - 2 * FEES["market"]) * p["qty"] * p["entry"], 6)
         p.update(status="closed", exit=px, exit_time=iso(now), exit_reason=reason, pnl_usdt=pnl)
         self.state.d["closed"].append(p)
         C.log("closed", mode=self.mode, strategy=p["strategy"], sym=p["sym"], price=px, reason=reason, pnl_usdt=pnl)
@@ -723,7 +741,7 @@ class Runner:
                   expires_at=iso(bar + (sg.valid_for_bars + 1) * step), hold_bars=sg.hold_bars, stop_price=stop_px,
                   leverage=L, margin_usdt=margin, signal_bar=iso(bar), note=sg.note)
         rec = o.__dict__.copy()
-        rec.update(valid_for_bars=sg.valid_for_bars, ref_price=ref, tf=tf, src_tf=src_tf or tf)
+        rec.update(valid_for_bars=sg.valid_for_bars, ref_price=ref, tf=tf, src_tf=src_tf or tf, written_at=iso(self.now_fn()))
         try:                                                        # the plan comes before the order and is never changed; it can't stop a trade
             rec["plan"] = plans.for_order(rec, st.d["closed"], iso(self.now_fn()), lambda t: f"{ts(t).tz_convert('America/Port_of_Spain'):%b %-d, %-I:%M %p}")
         except Exception as e:

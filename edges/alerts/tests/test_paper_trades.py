@@ -218,3 +218,52 @@ def test_disappearing_book_keeps_open_id_for_dedup(tmp_path):
     P.run(tmp_path, T0 + dt.timedelta(minutes=15))
     book(tmp_path, [pos("a")], [])
     assert len(P.run(tmp_path, T0 + dt.timedelta(minutes=30))["messages"]) == 1
+
+
+def test_a_waiting_orders_price_is_never_shown_as_one_you_can_get(tmp_path, monkeypatch):
+    monkeypatch.setitem(P.QUIET, "rules", {})
+    book(tmp_path, [], []); P.run(tmp_path, T0)
+    now = T0 + dt.timedelta(minutes=15)
+    a = dict(pos("a", "BTWUSDT"), entry=0.7983, entry_kind="limit", entry_acted_at=now.isoformat(), entry_late_min=1.9, entry_now_price=0.8203, entry_now_source="okx-swap",
+             order_written_at=(now - dt.timedelta(hours=3)).isoformat(), fill_until=now.isoformat())
+    book(tmp_path, [a], [])
+    t = new(P.run(tmp_path, now))[-1]
+    assert "That entry is a waiting order set" in t and "on OKX. Price when this was written: 0.8203 (+2.8%)." in t
+
+
+def test_a_closed_trade_and_its_rule_say_what_the_message_would_have_earned(tmp_path, monkeypatch):
+    monkeypatch.setitem(P.QUIET, "rules", {})
+    now = T0 + dt.timedelta(minutes=15)
+    book(tmp_path, [pos("a"), pos("b", "XUSDT")], []); P.run(tmp_path, T0)
+    c = dict(pos("a"), entry_kind="limit", exit=110., exit_time=now.isoformat(), exit_reason="time", qty=1., entry=100., pnl_usdt=9.93, pnl_now_usdt=4.2)
+    d = dict(c, id="b", sym="XUSDT", pnl_now_usdt=None)
+    book(tmp_path, [], [c, d])
+    t = new(P.run(tmp_path, now))[-1]
+    assert "Bought when the message came: +4.20%.\n" in t and "Bought when the message came: +4.20% (1 of 2 could be had)." in t
+
+
+def test_an_old_trade_takes_its_price_from_the_audit_beside_the_book(tmp_path):
+    c = dict(pos("a"), entry_kind="limit", exit=110., exit_time="2026-12-02T10:00:00+00:00", qty=1., entry=100., pnl_usdt=9.93)
+    book(tmp_path, [], [c])
+    (tmp_path / "home" / "entry_audit.json").write_text(json.dumps(dict(trades={"a": dict(found="2026-12-01T14:00:00Z", price=108.)})))
+    (_, (r,)) = P.bot_book(tmp_path)
+    assert abs(r["follow"] - (100 * (110 / 108 - 1) - .1)) < 1e-3 and round(r["result"], 2) == 9.93
+
+
+def test_an_order_is_told_when_it_is_set_and_only_once(tmp_path, monkeypatch):
+    now = T0 + dt.timedelta(minutes=15)
+    o = dict(id="o1", strategy="panic_h1", sym="BTWUSDT", side="long", kind="limit", price=0.7983, ref_price=0.8915, expires_at=(now + dt.timedelta(hours=3)).isoformat(), plan=dict(why="fell a lot"))
+
+    def put(orders):
+        book(tmp_path, [], [])
+        f = tmp_path / "home" / "state.json"
+        f.write_text(json.dumps(dict(json.loads(f.read_text()), orders={x["id"]: x for x in orders})))
+    monkeypatch.setitem(P.QUIET, "rules", {})
+    put([]); P.run(tmp_path, T0); P.run(tmp_path, T0 + dt.timedelta(minutes=1))
+    put([o]); t = new(P.run(tmp_path, now))[-1]
+    assert "order waiting, not bought yet" in t and "BTW: BUY at 0.7983" in t and "Now 0.8915 (-10.5% to go)" in t
+    n = len(P.run(tmp_path, now + dt.timedelta(minutes=1))["messages"])
+    assert n == len(P.run(tmp_path, now + dt.timedelta(minutes=2))["messages"])
+    monkeypatch.setitem(P.QUIET, "rules", {"panic_h1": "x"})
+    put([dict(o, id="o2")])
+    assert len(P.run(tmp_path, now + dt.timedelta(minutes=3))["messages"]) == n

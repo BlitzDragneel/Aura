@@ -19,6 +19,7 @@ import sys
 from pathlib import Path
 
 from edges.alerts import levels, moves, plans
+from edges.bots import entry_audit
 
 MARK = "\U0001F4C4 Paper"
 UTC, LOCAL = dt.timezone.utc, dt.timezone(dt.timedelta(hours=-4))          # Trinidad has no summer time
@@ -30,6 +31,7 @@ RULES = {"upscout_watch": "UpScout", "panic_h1": "Panic bounce, 1-hour", "panic_
          "oi_move": "Gold and silver, open interest"}
 QUIET = json.loads(Path(__file__).with_name("quiet.json").read_text(encoding="utf-8"))      # rules that are recorded but not sent
 UNREAD = []                                                                # books that could not be read in this run
+VENUE = {"okx-swap": "OKX", "gate-futures": "Gate", "binance": "Binance"}
 WHY = {"time": "time was up", "stop": "hit the stop", "target": "hit the target", "kill": "switched off"}
 
 
@@ -84,11 +86,15 @@ def bot_book(root):
     if not f.exists():
         return [], []
     d = json.loads(f.read_text(encoding="utf-8"))
+    g = f.with_name("entry_audit.json")
+    late = json.loads(g.read_text(encoding="utf-8"))["trades"] if g.exists() else {}      # what the older trades cost when they were really found
 
     def row(p):
         size = (p.get("qty") or 0) * (p.get("entry") or 0)
         x1000 = 1000 if p["sym"].startswith("1000") else 1
         res = None if p.get("pnl_usdt") is None or not size else 100 * p["pnl_usdt"] / size
+        near = p.get("entry_now_price") or (late.get(p["id"]) or {}).get("price")
+        got = 100 * p["pnl_now_usdt"] / size if p.get("pnl_now_usdt") is not None and size else entry_audit.follow(p, late.get(p["id"]))
         return dict(id=p["id"], rule=p["strategy"], market=coin(p["sym"]), sym=p["sym"], side=p["side"], entry=p["entry"] / x1000,
                     stop=p["stop_price"] / x1000 if p.get("stop_price") else None,
                     stop_far=bool(p.get("stop_price")) and abs(p["stop_price"] / p["entry"] - 1) > .3,
@@ -96,7 +102,9 @@ def bot_book(root):
                     closed=p.get("exit_acted_at") or p.get("exit_time"), result=res, why=p.get("exit_reason"), plan=p.get("plan"),
                     exit=p["exit"] / x1000 if p.get("exit") else None,
                     entry_late_min=p.get("entry_late_min"), exit_late_min=p.get("exit_late_min"),
-                    entry_reach=p["entry_reach_price"] / x1000 if p.get("entry_reach_price") else None)
+                    entry_reach=p["entry_reach_price"] / x1000 if p.get("entry_reach_price") else None,
+                    order=p.get("entry_kind") == "limit", order_at=p.get("order_written_at"), fill_until=p.get("fill_until"),
+                    now_price=near / x1000 if near else None, venue=VENUE.get(p.get("entry_now_source") or p.get("entry_source")), follow=got)
     return [row(p) for p in d["positions"].values()], [row(p) for p in d["closed"]]
 
 
@@ -194,8 +202,8 @@ def waiting_for(root, now):
 
 
 # ---------------------------------------------------------------- the words
-def record(shut, rule, since=None):
-    r = [t["result"] for t in shut if t["rule"] == rule and t.get("result") is not None and (since is None or when(t["opened"]) >= since)]
+def record(shut, rule, since=None, key="result"):
+    r = [t[key] for t in shut if t["rule"] == rule and t.get(key) is not None and (since is None or when(t["opened"]) >= since)]
     if not r:
         return None
     return dict(n=len(r), avg=sum(r) / len(r), won=100 * sum(x > 0 for x in r) / len(r))
@@ -203,6 +211,23 @@ def record(shut, rule, since=None):
 
 def said(r):
     return f"{r['n']} trade{'s' if r['n'] != 1 else ''}, {r['avg']:+.2f}% average, {r['won']:.0f}% won"
+
+
+def reachable(shut, rule, since=None):
+    """the same trades for somebody who acted when the message came, and how many of them that is known for"""
+    a, b = record(shut, rule, since), record(shut, rule, since, "follow")
+    return f" Bought when the message came: {b['avg']:+.2f}%" + (f" ({b['n']} of {a['n']} could be had)" if b["n"] < a["n"] else "") + "." if a and b else ""
+
+
+def offer(t, at):
+    """is the entry still to be had: a waiting order fills hours after it was set, and the market has moved on by the time the message goes out"""
+    x, on = t.get("now_price"), f" on {t['venue']}" if t.get("venue") else ""
+    gap = f"{price(x)} ({100 * (x / t['entry'] - 1):+.1f}%)" if x and t.get("entry") else None
+    if t.get("order"):
+        set_at = f" set {at(t['order_at'])}" if t.get("order_at") else ""
+        done = f", filled some time before {at(t['fill_until'])}" if t.get("fill_until") else ", already filled"
+        return f"  That entry is a waiting order{set_at}{done}{on}. " + (f"Price when this was written: {gap}." if gap else "The price now may be different.") + "\n"
+    return f"  Price when this was written{on}: {gap}.\n" if gap else ""
 
 
 def name(rule):
@@ -218,6 +243,7 @@ def opened_line(t, now, short=False, lv=None, move=None):
         stamp += f"; recorded price was {late:.0f} min old"
         if t.get("entry_reach") is not None:
             stamp += f", observed then {price(t['entry_reach'])}"
+    stamp = offer(t, at) + stamp
     if short:
         at_move = f"  {moves.words(move, t.get('side', 'long'))}.\n" if move else ""
         return f"• {t['market']} {levels.short(t, lv, at)}\n{at_move}{stamp}.\n  {name(t['rule'])}" + (f": {p['why']}." if p else ".")
@@ -233,10 +259,12 @@ def closed_line(t, shut, sofar=True, lv=None):
     held = "".join(f"  {x}\n" for x in (v, levels.reached(lv)) if x)
     res = "result unknown" if t.get("result") is None else f"{t['result']:+.2f}%"
     way = f"  Entry {price(t['entry'])}, closed at {price(t['exit'])}.\n" if t.get("exit") and t.get("entry") else ""
+    if t.get("follow") is not None and t.get("result") is not None and abs(t["follow"] - t["result"]) >= .05:
+        way += f"  Bought when the message came: {t['follow']:+.2f}%.\n"
     if lv and lv.get("thirds") is not None:
         held += f"  Sold in thirds at TP1, TP2 and TP3 it would have made {lv['thirds']:+.2f}% (a side record, not the rule).\n"
     line = f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n{way}{held}"
-    return line + f"  {name(t['rule'])} so far: {said(r) if r else 'no finished trades'}." if sofar else line.rstrip("\n")
+    return line + f"  {name(t['rule'])} so far: {said(r) if r else 'no finished trades'}.{reachable(shut, t['rule'])}" if sofar else line.rstrip("\n")
 
 
 def pieces(head, blocks, tail):
@@ -328,13 +356,30 @@ def evening_text(out, shut, now, waiting=(), unread=()):
     B.append("\nEach rule since the bot runs on time (Dec 23):")
     rules = sorted({t["rule"] for t in out + shut if not off(t)}, key=name)
     fresh = [(r, record(shut, r, FIXED)) for r in rules]
-    B += [f"• {name(r)}: {said(x)}" for r, x in fresh if x] or ["• no finished trades yet"]
-    B.append("\nBefore that, with late prices:")
-    old = [(r, record([t for t in shut if when(t['opened']) < FIXED], r)) for r in rules]
-    B += [f"• {name(r)}: {said(x)}" for r, x in old if x]
+    B += [f"• {name(r)}: {said(x)}.{reachable(shut, r, FIXED)}" for r, x in fresh if x] or ["• no finished trades yet"]
+    B.append("\nBefore that, written down hours late, so nobody could have had these prices:")
+    early = [t for t in shut if when(t['opened']) < FIXED]
+    old = [(r, record(early, r)) for r in rules]
+    B += [f"• {name(r)}: {said(x)}.{reachable(early, r)}" for r, x in old if x]
     if QUIET["rules"]:
         B.append("\n" + quiet_text(shut, low, low_out, [t for t in low if inn(when(t["closed"]))]))
     return pieces(head, B, "No real money. No rule here has passed for real trading.")
+
+
+def waiting_orders(root):
+    """the bot's buy orders that wait for a lower price (quiet rules left out)"""
+    f = Path(root) / "home" / "state.json"
+    d = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
+    return [o for o in (d.get("orders") or {}).values() if o.get("kind") == "limit" and o.get("price") and o["strategy"] not in QUIET["rules"]]
+
+
+def orders_text(rows, now):
+    """sent when an order is set, because the message that it filled comes too late to get its price"""
+    def one(o):
+        k = 1000 if o["sym"].startswith("1000") else 1
+        ref = f" Now {price(o['ref_price'] / k)} ({100 * (o['price'] / o['ref_price'] - 1):+.1f}% to go)." if o.get("ref_price") else ""
+        return f"• {coin(o['sym'])}: {'BUY' if o['side'] == 'long' else 'SELL'} at {price(o['price'] / k)}, good until {clock(when(o['expires_at']), now)}.{ref}\n  Rule: {name(o['strategy'])}." + (f" Why: {o['plan']['why']}." if o.get("plan") else "")
+    return pieces(f"{MARK} order{'s' if len(rows) > 1 else ''} waiting, not bought yet", [one(o) for o in rows], "No real money.")
 
 
 # ---------------------------------------------------------------- one run
@@ -371,6 +416,14 @@ def run(root, now=None, get=None):
         new, done = [t for t in new if not hushed(t)], [t for t in done if not hushed(t)]
         if new or done:
             add("trades", trades_text(new, done, shut, now, lv))
+        try:
+            wait_o = waiting_orders(root)
+            fresh_o = [o for o in wait_o if o["id"] not in m["orders"] and when(o["expires_at"]) > now] if "orders" in m else []
+            if fresh_o:
+                add("orders", orders_text(fresh_o, now))
+            m["orders"] = sorted(o["id"] for o in wait_o)
+        except Exception as e:
+            print(f"paper messages: no waiting orders: {type(e).__name__}: {e}")
         try:                                                                # an extra: a trade's own messages never wait for it
             slow = [(t, lv[t["id"]]) for t in out if not hushed(t) and (lv.get(t["id"]) or {}).get("stall") == now.isoformat()]
             if slow:

@@ -174,6 +174,19 @@ class MarketData:
         d.attrs["source"] = src                 # travels with the frame: self.source is shared by the fetch threads
         return d
 
+    def quote(self, sym):
+        """What can be had right now: dict(bid, ask, source), from the exchange whose candles are being used."""
+        try:
+            q = self._get("/fapi/v1/ticker/bookTicker", symbol=sym)
+            return dict(bid=float(q["bidPrice"]), ask=float(q["askPrice"]), source="binance")
+        except (BinanceError, httpx.HTTPError):
+            if not self.fallback:
+                raise
+            alt = self._alt_crypto()
+            asym, mult = self._alt_symbol(sym)
+            q = alt._t_okx([asym])[0]
+            return dict(bid=q["bid"] * mult, ask=q["ask"] * mult, source=q["source"])
+
     def klines(self, sym, tf="1h", limit=1000, now_ms=None):
         df = self.history(sym, tf, limit, now_ms)
         if self.spacing and self.source == "binance":

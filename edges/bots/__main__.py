@@ -54,6 +54,12 @@ def main(argv=None):
         rn = Runner(mode=a.mode)
         if a.once:
             print(json.dumps(rn.cycle(full=True), default=str, indent=1))
+            if rn.mode == "paper" and rn.now_fn().minute >= 10:             # never in the hourly run: its messages come first
+                try:
+                    from edges.bots import entry_audit
+                    print("entry audit: trades looked at", entry_audit.run(rn.state.d, rn.market))
+                except Exception as e:
+                    print(f"entry audit failed: {type(e).__name__}: {e}")
         else:
             rn.run_forever()
     elif a.cmd == "status":
