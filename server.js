@@ -2,9 +2,11 @@
    1. Serves the app's files, with security headers.
    2. Sends a daily verse notification to each phone that asked for one,
       at the time that person chose, in their own time zone.
+   3. Keeps optional logins, so a reader's own things follow them to another
+      device (see accounts.js). Reading never needs one.
 
-   Nothing personal is stored: a subscription is the browser's push address,
-   the chosen time and the time zone. No name, no notes, no prayers.
+   A notification sign-up holds only the browser's push address, the chosen
+   time and the time zone. It is never linked to a login.
    Settings (Railway variables):
      VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY  web-push keys (optional: made and kept in DATA_DIR if absent)
      VAPID_SUBJECT                        https:// or mailto: contact for push services
@@ -58,6 +60,7 @@ const SECURITY = {
   "Permissions-Policy": "camera=(), microphone=(), geolocation=(), payment=(), usb=()",
   "Content-Security-Policy": "default-src 'self' data: blob:; script-src 'self' 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: blob:; font-src 'self' data:; media-src 'self' data: blob:; connect-src 'self' https:; worker-src 'self' blob:; manifest-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
 };
+const ACCOUNTS = require("./accounts.js")(DATA_DIR, (res, code, obj) => json(res, code, obj));
 const cache = new Map(); // file -> {buf, gz, etag}
 function load(file) {
   if (cache.has(file)) return cache.get(file);
@@ -172,7 +175,8 @@ function json(res, code, obj) {
 }
 async function api(req, res, pathname) {
   if (pathname === "/api/push/key" && req.method === "GET") return json(res, PUSH_READY ? 200 : 503, PUSH_READY ? { key: VAPID.publicKey } : { error: "not-configured" });
-  if (pathname === "/api/health") return json(res, 200, { ok: true, push: PUSH_READY, subscribers: Object.keys(SUBS).length });
+  if (pathname.startsWith("/api/account/")) return await ACCOUNTS.handle(req, res, pathname);
+  if (pathname === "/api/health") return json(res, 200, { ok: true, push: PUSH_READY, subscribers: Object.keys(SUBS).length, logins: ACCOUNTS.count() });
   if (pathname === "/api/verse" && req.method === "GET") {
     const tz = new URL(req.url, "http://x").searchParams.get("tz") || "UTC";
     return json(res, 200, verseFor(validTz(tz) ? tz : "UTC"));

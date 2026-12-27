@@ -1,4 +1,4 @@
-/* The Scroll — offline service worker (v3: also keeps the icons and manifest).
+/* The Scroll — offline service worker (v4: also keeps the icons and manifest).
    Serves the app instantly from the device, checks for a newer version in
    the background, and tells the page when one is ready so the reader can
    choose to reload. Nothing is ever sent anywhere but your own host. */
@@ -7,7 +7,7 @@ const ASSETS = ["manifest.webmanifest","icon-192.png","icon-512.png","icon-192-m
 
 self.addEventListener("install", (e) => {
   e.waitUntil((async () => {
-    try { const c = await caches.open(CACHE); await c.add(new Request("./", { cache: "reload" })); } catch (err) {}
+    try { const c = await caches.open(CACHE); await savePage(c, await fetch(new Request("./", { cache: "reload" }))); } catch (err) {}
     /* small files beside the app; each on its own so one miss never blocks the rest */
     try { const c = await caches.open(CACHE); await Promise.all(ASSETS.map(a => c.add(new Request(a, { cache: "reload" })).catch(() => {}))); } catch (err) {}
     self.skipWaiting();
@@ -22,6 +22,13 @@ self.addEventListener("activate", (e) => {
   })());
 });
 
+/* The page is large (about 17 MB). Handing the browser a live download of that size to store can fail
+   part-way, so it is read in full first and then stored in one piece. */
+async function savePage(cache, res) {
+  if (!res || !res.ok) return;
+  const h = new Headers(res.headers); h.delete("content-encoding"); h.delete("content-length");
+  await cache.put("./", new Response(await res.arrayBuffer(), { status: 200, headers: h }));
+}
 /* A version is identified by the server's ETag, else Last-Modified, else size. */
 async function fingerprint(res) {
   if (!res) return "";
@@ -53,7 +60,7 @@ self.addEventListener("fetch", (e) => {
           if (!res || !res.ok) return null;
           const wasSnapshot = cached && cached.headers.get("x-scroll-snapshot") === "1";
           const changed = cached && !wasSnapshot && (await fingerprint(cached)) !== (await fingerprint(res));
-          await cache.put("./", res.clone());
+          await savePage(cache, res.clone());
           if (changed) notify({ type: "scroll-update-ready" });
           return res;
         } catch (err) { return null; }
@@ -86,7 +93,7 @@ self.addEventListener("fetch", (e) => {
 
 self.addEventListener("message", (e) => {
   if (e.data === "cache-now") {
-    e.waitUntil((async () => { try { const c = await caches.open(CACHE); await c.add(new Request("./", { cache: "reload" })); } catch (err) {} })());
+    e.waitUntil((async () => { try { const c = await caches.open(CACHE); await savePage(c, await fetch(new Request("./", { cache: "reload" }))); } catch (err) {} })());
   }
 });
 

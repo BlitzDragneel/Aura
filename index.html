@@ -13,11 +13,11 @@
 <meta name="color-scheme" content="light dark">
 <link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCA2NCA2NCI+PHJlY3Qgd2lkdGg9IjY0IiBoZWlnaHQ9IjY0IiByeD0iMTQiIGZpbGw9IiMxMjFhNDUiLz48cmVjdCB4PSIxNyIgeT0iMjkiIHdpZHRoPSIzMCIgaGVpZ2h0PSIyMCIgZmlsbD0iI2ZiZjFkMiIvPjxyZWN0IHg9IjExIiB5PSIyNiIgd2lkdGg9IjkiIGhlaWdodD0iMjYiIHJ4PSI0LjUiIGZpbGw9IiNlM2I4NTUiLz48cmVjdCB4PSI0NCIgeT0iMjYiIHdpZHRoPSI5IiBoZWlnaHQ9IjI2IiByeD0iNC41IiBmaWxsPSIjZTNiODU1Ii8+PHBhdGggZD0iTTI0IDM1aDE2IiBzdHJva2U9IiM5YjJmMjciIHN0cm9rZS13aWR0aD0iMyIgc3Ryb2tlLWxpbmVjYXA9InJvdW5kIi8+PHBhdGggZD0iTTI0IDQyaDEyIiBzdHJva2U9IiM1ZDRhMmEiIHN0cm9rZS13aWR0aD0iMi42IiBzdHJva2UtbGluZWNhcD0icm91bmQiIG9wYWNpdHk9Ii43Ii8+PHBhdGggZD0iTTMyIDZjMSA2LjUgMy41IDkgMTAgMTAtNi41MDAgMS05IDMuNTAwLTEwIDEwLTEtNi41MDAtMy41MDAtOS0xMC0xMCA2LjUwMC0xIDktMy41MDAgMTAtMTB6IiBmaWxsPSIjZmZlZWI1Ii8+PC9zdmc+">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
-<meta name="description" content="The whole King James Bible, offline — with a Restored Names Edition, the Hebrew and Greek words behind the English (from the Westminster Leningrad Codex and the SBL Greek New Testament), maps, people and lessons from first steps to scholar. Free forever. No account. No invented Scripture.">
+<meta name="description" content="The whole King James Bible, offline — with a Restored Names Edition, the Hebrew and Greek words behind the English (from the Westminster Leningrad Codex and the SBL Greek New Testament), maps, people and lessons from first steps to scholar. Free forever. No account needed. No invented Scripture.">
 <link rel="manifest" href="manifest.webmanifest">
 <meta property="og:type" content="website">
 <meta property="og:title" content="The Scroll — the whole Bible, offline">
-<meta property="og:description" content="The KJV and a Restored Names Edition, the Hebrew and Greek behind the English, maps, people and lessons from first steps to scholar. Free forever, no account.">
+<meta property="og:description" content="The KJV and a Restored Names Edition, the Hebrew and Greek behind the English, maps, people and lessons from first steps to scholar. Free forever, no account needed.">
 <meta name="twitter:card" content="summary">
 <title>The Scroll — the whole Bible, offline</title>
 <style>
@@ -4141,7 +4141,7 @@ function homeBannerHTML(){
 function askName(){
   openSheet("What should we call you?", `
     <input class="field" id="nameBox" maxlength="32" placeholder="Your name or nickname" value="${esc(readerName())}" style="width:100%" oninput="setReaderName(this.value)" onkeydown="if(event.key==='Enter'){closeSheet();render();}">
-    <p class="tiny muted" style="margin:6px 0 0">Kept on this device only.</p>
+    <p class="tiny muted" style="margin:6px 0 0">Kept on this device, and in your login if you have one.</p>
     <div class="row" style="margin-top:12px"><button class="btn pri" onclick="setReaderName(document.getElementById('nameBox').value);closeSheet();render()">Save</button></div>`);
   setTimeout(()=>{ const n=document.getElementById("nameBox"); if(n) n.focus(); },80);
 }
@@ -4288,7 +4288,7 @@ VIEWS.home=()=>{
     <div class="tiny muted">${esc(bookName(votd.id))} ${votd.ch}:${votd.v}</div>
   </a>`:""}
 
-  <p class="home-foot">The whole Bible, nothing hidden \u2014 no account, no fees, no invented Scripture. <a href="#/support">How it stays free \u2192</a></p>`;
+  <p class="home-foot">The whole Bible, nothing hidden \u2014 no fees, no invented Scripture, and no login needed to read. <a href="#/support">${SUPPORT.giftUrl?"Give a gift \u00b7 how it stays free":"How it stays free"} \u2192</a></p>`;
 };
 
 /* =========================================================
@@ -6192,7 +6192,7 @@ VIEWS.more=()=>{
   <div class="hub-sec">Yours</div>
   <div class="hub-grid">
     ${hubCard("marks","heart","Marks, notes & your record","Bookmarks, highlights and notes, and Keeper \u2014 one screen, two tabs.")}
-    ${hubCard("prayer","prayer","Prayer journal","Private and encrypted on this device.")}
+    ${hubCard("prayer","prayer","Prayer journal","Private, and locked with a passphrase only you know.")}
     ${hubCard("memory","memory","Memorize","Verses you are learning by heart.")}
   </div>
   <div class="hub-sec">The app</div>
@@ -6205,7 +6205,7 @@ VIEWS.more=()=>{
   <div class="hub-grid">
     ${hubCard("verify","apparatus","Verification","How every text in the app was checked.")}
     ${hubCard("about","about","About The Scroll","What this app is, and what it is not.")}
-    ${hubCard("legal","study","Terms, privacy & notices","It collects nothing. The full terms and sources.")}
+    ${hubCard("legal","study","Terms, privacy & notices","What is kept, and what never is. The full terms and sources.")}
   </div>`;
 };
 /* ---------------------------------------------------------------
@@ -6986,7 +6986,7 @@ VIEWS.marks=()=>{
       <b>${esc(m.ref)}</b> \u2014 ${esc(String(m.text).slice(0,140))}${String(m.text).length>140?'\u2026':''}</a>`;
   const notes=notesList();
   return `<h1 class="h1">My marks &amp; notes</h1>
-  <p class="lead">Everything you have bookmarked, highlighted, or written a note on \u2014 in canonical order, and stored on this device only.</p>
+  <p class="lead">Everything you have bookmarked, highlighted, or written a note on \u2014 in canonical order.</p>
   <div class="card" style="padding:12px 14px;margin-bottom:12px">
     <div class="row" style="justify-content:space-between;align-items:baseline">
       <div class="eyebrow">Bookmarks</div><span class="pill">${bm.length}</span></div>
@@ -7367,7 +7367,7 @@ VIEWS.adore=()=>{
 VIEWS.prayer=()=>{
   const setup=store.get("prayerMeta",null);
   if(!setup) return `<h1 class="h1">Prayer journal</h1>
-    <p class="lead">A private place for prayers and answers. It's encrypted on this device with a passphrase only you know — not even this app can read it without it.</p>
+    <p class="lead">A private place for prayers and answers. It's encrypted on this device with a passphrase only you know, and not even this app can read it without it. With a login, it's saved there still locked.</p>
     <div class="card">
       <label class="lbl">Choose a passphrase</label>
       <input class="field" id="pp" type="password" placeholder="Something you'll remember">
@@ -7712,7 +7712,7 @@ VIEWS.settings=()=>{
     <div class="card">
     <div class="eyebrow">Your data · on this device</div>
     <p class="tiny" style="margin:6px 0 0"><a href="#/legal">Terms, privacy &amp; notices \u2192</a></p>
-    <p class="tiny muted">The Scroll's storage runs entirely on this device — no account, no server, nothing sent anywhere. Highlights, bookmarks, notes and prayers are kept privately here. A backup file is how you carry them to another device.</p>
+    <p class="tiny muted">Highlights, bookmarks, notes and prayers are kept privately on this device. With a login they're also saved to it, locked so only you can open them. Without one, a backup file is how you carry them to another device.</p>
     <div class="row" id="backendStatus" style="margin:8px 0 2px;flex-wrap:wrap;gap:6px"></div>
     <div class="row" style="margin-top:10px">
       <button class="btn pri" onclick="exportData()">Export backup</button>
@@ -7847,7 +7847,7 @@ function passItOnHTML(){
   const doc=document.documentElement.cloneNode(true);
   try{
     const v=doc.querySelector("#view"); if(v) v.innerHTML="";
-    ["#sheet","#blessOv","#followBar","#toast","#cmdk"].forEach(sel=>{ const e=doc.querySelector(sel); if(e) e.remove(); });
+    ["#sheet","#setup","#updBar","#blessOv","#followBar","#toast","#cmdk"].forEach(sel=>{ const e=doc.querySelector(sel); if(e) e.remove(); });
     const dr=doc.querySelector("#drawer"); if(dr) dr.innerHTML="";
     const tb=doc.querySelector("#tabbar"); if(tb) tb.innerHTML="";
     const bd=doc.querySelector("#backdrop"); if(bd) bd.classList.remove("on");
@@ -7868,7 +7868,7 @@ async function passItOn(){
     const file=new File([blob], passItOnFilename(), {type:"text/html"});
     if(navigator.canShare && navigator.canShare({files:[file]}) && navigator.share){
       await navigator.share({ files:[file], title:"The Scroll \u2014 the whole Bible, offline",
-        text:"The entire Bible in one file. Open it in any browser \u2014 it works with no internet, no account, and costs nothing." });
+        text:"The entire Bible in one file. Open it in any browser \u2014 it works with no internet, needs no account, and costs nothing." });
       toast("Shared. They now have the whole Bible.");
       return;
     }
@@ -7944,7 +7944,7 @@ function dataSafetyCardHTML(){
       <button class="btn" onclick="document.getElementById('imp2').click()">Restore from file</button>
       <input type="file" id="imp2" hidden accept="application/json" onchange="importData(this.files[0])">
     </div>
-    <p class="tiny muted" style="margin:8px 0 0">A backup is a single file. Email it to yourself or drop it in your cloud drive \u2014 then your notes and prayers survive a lost or reset phone. Everything stays private; nothing is sent anywhere by the app.</p>`;
+    <p class="tiny muted" style="margin:8px 0 0">A backup is a single file. Email it to yourself or drop it in your cloud drive \u2014 then your notes and prayers survive a lost or reset phone.</p>`;
 }
 function refreshDataSafety(){ const el=document.getElementById("dataSafetyBody"); if(el) el.innerHTML=dataSafetyCardHTML(); }
 /* A gentle, dismissible home nudge — only when a backup is genuinely overdue. */
@@ -7990,7 +7990,7 @@ function importData(file){
     let count=0;
     const keepKey=(state.settings&&state.settings.ai&&state.settings.ai.key)||"";
     Object.entries(d).forEach(([k,v])=>{ if(typeof k==="string" && k.startsWith("scroll:") && k.length<200 && typeof v==="string"){ let val; try{val=JSON.parse(v);}catch(e){val=v;}
-      const name=k.slice(7); if(!name||name==="__proto__"||name==="constructor"||name==="prototype"||/^(conc:|strongsidx:)/.test(name)) return;
+      const name=k.slice(7); if(!name||name==="__proto__"||name==="constructor"||name==="prototype"||/^(conc:|strongsidx:|acct:)/.test(name)) return;
       val=(typeof cleanStored==="function")?cleanStored(name,val):val; if(val===undefined) return;
       /* a backup never carries an API key; keep the one already on this device */
       if(name==="settings" && val && typeof val==="object"){ if(!val.ai||typeof val.ai!=="object") val.ai={provider:"none",key:"",model:"",endpoint:""}; if(!val.ai.key) val.ai.key=keepKey; }
@@ -8020,7 +8020,7 @@ const SUPPORT={
   sponsorUrl:"",      /* enquiry link for a church / ministry / business sponsor */
   sponsorCredit:"",   /* e.g. "This year given by Grace Chapel, Scarborough" */
   costs:[
-    ["Web hosting","Free \u2014 the app is a single file"],
+    ["Web hosting","a few US dollars a month"],
     ["Domain name","about US$12 a year"],
     ["Google Play listing","US$25, one time"],
     ["Apple Developer Program","US$99 a year \u2014 only needed for the iOS App Store"]
@@ -8036,7 +8036,7 @@ VIEWS.support=()=>{
 
   <div class="card">
     <div class="eyebrow">1 · It costs almost nothing to run</div>
-    <p>The whole app — all 66 books, the study engine, your prayers — lives on your device and works offline. There's no server bill for reading, no per-user cost. That's a deliberate design choice so free can actually mean free.</p>
+    <p>The whole app — all 66 books, the study engine, your prayers — lives on your device and works offline. The server only hands out the app, sends the daily verse and keeps the locked copy for people who choose a login. That keeps the cost small, so free can actually mean free.</p>
   </div>
   <div class="card">
     <div class="eyebrow">2 · Gifts, never fees</div>
@@ -8117,7 +8117,7 @@ function welcomeHTML(){
     <div class="wel-sec">
       <label class="lbl" for="welName">What should we call you?</label>
       <input class="field" id="welName" maxlength="32" placeholder="Your name or nickname (optional)" value="${esc(readerName())}" oninput="setReaderName(this.value)">
-      <p class="tiny muted" style="margin:6px 0 0">Kept on this device only. It is never sent anywhere.</p>
+      <p class="tiny muted" style="margin:6px 0 0">Kept on this device, unless you choose to make a login.</p>
     </div>
 
     <div class="wel-sec">
@@ -8148,7 +8148,7 @@ function welcomeHTML(){
     </div>
 
     <div class="wel-sec" style="border:0;padding-top:4px">
-      <p class="tiny muted" style="margin:0 0 10px">Nothing you do here leaves your device \u2014 no account, no tracking, no servers. Provided free, as is, and not professional advice.</p>
+      <p class="tiny muted" style="margin:0 0 10px">Nothing you write here leaves your device unless you make a login. No tracking. Provided free, as is, and not professional advice.</p>
       <button class="btn pri" style="width:100%" onclick="welcomeDone()">Begin reading</button>
     </div>
   </div>`;
@@ -8306,16 +8306,23 @@ VIEWS.legal=()=>{
 
   <div class="card" style="border-left:3px solid var(--ok)">
     <div class="eyebrow" style="color:var(--ok)">Privacy \u2014 the short version</div>
-    <p style="margin:8px 0 0"><b>This app collects nothing. None of your data ever leaves your device.</b></p>
+    <p style="margin:8px 0 0"><b>Without a login, none of your data ever leaves your device. With one, it is locked on your device first, and only you can open it.</b></p>
     <ul class="tiny" style="margin:8px 0 0;padding-left:18px;line-height:1.8;color:var(--tx-2)">
-      <li>No account, no sign-up, no email address.</li>
-      <li>No analytics, no tracking, no advertising, no cookies for tracking.</li>
-      <li>No servers of ours \u2014 there is nowhere for your data to be sent.</li>
-      <li>Your highlights, bookmarks, notes, prayers and reading progress are stored only in this browser on this device.</li>
+      <li>You never need a login to read or use anything here.</li>
+      <li>No analytics, no tracking, no advertising, no tracking cookies. Nothing is sold or shared.</li>
       <li>Read-aloud is performed by your own device's built-in speech; no audio is uploaded.</li>
-      <li>Deleting the app's data, or clearing your browser storage, erases everything permanently \u2014 we cannot recover it, because we never had it.</li>
+      <li>The daily verse, if you turn it on, keeps this phone's notification address, the time you chose and your time zone. It is not linked to a login.</li>
     </ul>
-    <p class="tiny muted" style="margin:10px 0 0">Because no personal data is collected or transmitted, there is no data controller processing your information through this app, and no data for anyone to request, export or sell. If you use the optional cloud-AI feature with your own API key, that request goes directly from your device to the provider you chose, under <i>their</i> terms and privacy policy \u2014 not ours.</p>
+    <p style="margin:14px 0 0"><b>If you make a login</b></p>
+    <ul class="tiny" style="margin:8px 0 0;padding-left:18px;line-height:1.8;color:var(--tx-2)">
+      <li>The Scroll's server keeps your login name, a scrambled form of your password that can't be turned back into it, and the dates you joined and last used it. We never ask for your email address, phone number or real name.</li>
+      <li>It also keeps one locked bundle: your name on the Home screen, notes, highlights, bookmarks, prayers, plans, memory verses, lessons, reading record and settings. The key is made from your password on your own device and is never sent, so we can't read it.</li>
+      <li>One cookie keeps you signed in. It does nothing else.</li>
+      <li>We can't reset a lost password. Your recovery code is the only other way in.</li>
+      <li><b>More \u2192 Your profile \u2192 Delete my login</b> removes the login and the bundle from the server at once.</li>
+      <li>The server is run by Railway, in the United States. If you are under 13, ask a parent or guardian before making a login.</li>
+    </ul>
+    <p class="tiny muted" style="margin:10px 0 0">Without a login, clearing your browser's storage erases your things for good, and we can't bring them back. If you use the optional cloud-AI feature with your own API key, that request goes directly from your device to the provider you chose, under <i>their</i> terms and privacy policy, not ours. If you give a gift, that happens on PayPal's site under PayPal's terms, and it is never linked to your login.</p>
   </div>
 
   <div class="card">
@@ -8926,8 +8933,13 @@ try{
    WHAT'S NEW \u2014 shown once after an update, never on a first open.
    Add a new entry at the TOP when you publish; keep each line plain.
    --------------------------------------------------------------- */
-const APP_VERSION="2026.12.21";
+const APP_VERSION="2026.12.27";
 const CHANGELOG=[
+  {v:"2026.12.27", items:[
+    "New: your own profile. Make a free login and your notes, marks, prayers and place follow you to any phone or computer. You never need one to read.",
+    "Private by design: what you save to your login is locked on your device first, so only you can open it.",
+    "New: Get the app \u2014 step-by-step instructions for Android, iPhone and computers."
+  ]},
   {v:"2026.12.21", items:[
     "New: Daily verse \u2014 a new verse on your lock screen every day, at the time you choose. Tap it to read on. (On iPhone, add The Scroll to your Home Screen first.)"
   ]},
@@ -9786,6 +9798,18 @@ html body #view .td .td-acts button.btn.pri{ -webkit-text-fill-color:#1b1530 !im
 .rd-tips{ margin:10px 0 14px; border-left:3px solid var(--gilt); }
 .rd-tips ul{ margin:8px 0 12px; padding-left:18px; line-height:1.6; font-size:14px; color:var(--tx-2); }
 #chapterText .verse{ -webkit-touch-callout:none; }
+
+/* ---- your profile ---- */
+.ac-msg{ margin:12px 0 0; padding:10px 12px; border-radius:10px; background:var(--rubric-bg); border:1px solid var(--rubric-lo); color:var(--tx); font-size:14px; line-height:1.5; }
+.ac-pass{ display:flex; gap:8px; } .ac-pass .field{ flex:1; min-width:0; } .ac-pass .btn{ flex:none; min-width:64px; justify-content:center; }
+form.card .field{ font-size:16px; width:100%; box-sizing:border-box; min-height:46px; } form.card .su-lbl:first-of-type{ margin-top:0; } form.card .btn{ min-height:46px; }
+.ac-code{ text-align:center; } .ac-code > b{ display:block; font-family:var(--mono,ui-monospace,monospace); font-size:clamp(17px,5.2vw,23px); letter-spacing:.04em; overflow-wrap:anywhere; -webkit-user-select:all; user-select:all; }
+.ac-who{ display:flex; align-items:center; gap:14px; } .ac-who b{ display:block; font-family:var(--serif); font-size:20px; }
+.ac-av{ flex:none; width:52px; height:52px; border-radius:50%; display:grid; place-items:center; font-family:var(--serif); font-size:24px; background:var(--rubric-lo); color:var(--on-rubric,#fff); }
+.ac-notes{ margin:14px 0 8px; padding-left:18px; line-height:1.7; color:var(--tx-2); }
+.ac-have{ display:flex; align-items:center; justify-content:center; flex-wrap:wrap; gap:12px; margin-top:22px; font-size:14px; color:var(--tx-2); } .ac-have .btn{ min-height:44px; }
+.ac-steps{ margin:0 0 8px; padding-left:20px; line-height:1.75; }
+.home-login{ border-left:3px solid var(--gilt); margin-bottom:16px; }
 </style>
 <script>
 /* ============================================================
@@ -9846,7 +9870,7 @@ function setupStepHTML(i){
     <p class="su-p">The whole Bible, offline and free. Let’s set it up the way you like — it takes about a minute.</p>
     <label class="su-lbl" for="suName">What should we call you?</label>
     <input class="field" id="suName" maxlength="32" autocomplete="given-name" placeholder="Your name or nickname (optional)" value="${esc(readerName())}" style="width:100%;box-sizing:border-box;font-size:16px" oninput="setReaderName(this.value)" onkeydown="if(event.key==='Enter'){event.preventDefault();setupGo(1)}">
-    <p class="tiny muted" style="margin:8px 0 0">Kept on this device only. It is never sent anywhere — there is no account and no tracking.</p>`;
+    <p class="tiny muted" style="margin:8px 0 0">Kept on this device, unless you choose to make a login. No tracking, no email address.</p>`;
   if(i===1) return `
     <h2 class="su-h">Choose your look</h2>
     <p class="su-p">The whole app takes on your colour. Watch it change as you tap.</p>
@@ -10008,15 +10032,15 @@ const HELP_KB=[
  {id:"memory",t:"Memorising verses",k:"memorize memorise memory verse learn by heart remember recite flashcard",
   a:"Open <b>Memorize</b> and add a verse. The app hides it and lets you practise until you know it by heart.",v:"memory",b:"Open Memorize"},
  {id:"prayer",t:"The prayer journal",k:"prayer journal pray private diary encrypted password requests answered",
-  a:"<b>Prayer journal</b> keeps your prayers private and encrypted on this device. You can mark a prayer as answered. Nothing in it is ever sent anywhere.",v:"prayer",b:"Open Prayer journal"},
+  a:"<b>Prayer journal</b> keeps your prayers private and encrypted on this device. You can mark a prayer as answered. If you have a login, the journal is saved there still locked, so nobody else can read it.",v:"prayer",b:"Open Prayer journal"},
  {id:"offline",t:"Using the app with no signal",k:"offline no internet signal wifi data connection airplane works without save for offline cache download",
   a:"The whole Bible is inside the app, so once it has opened fully it works with no signal. <b>Settings</b> shows whether this device is offline-ready and has a <b>Save for offline</b> button if it is not yet.",v:"settings",b:"Open Settings"},
  {id:"install",t:"Installing the app on your phone or computer",k:"install download app home screen add icon phone android iphone ipad desktop computer get the app store apk",
-  a:"<b>iPhone / iPad:</b> open the app in Safari, tap <b>Share</b>, then <b>Add to Home Screen</b>.<br><b>Android / computer:</b> open the browser menu and choose <b>Install app</b> or <b>Add to Home screen</b>. Settings shows an Install button when your browser offers one. Installed, it opens full-screen and works offline.",v:"settings",b:"Open Settings"},
+  a:"<b>Android:</b> in Chrome, tap <b>\u22ee</b>, then <b>Install and create shortcut</b>, then <b>Install</b>.<br><b>iPhone / iPad:</b> in Safari, tap <b>Share</b>, then <b>Add to Home Screen</b>, then <b>Add</b>.<br><b>Computer:</b> in Chrome or Edge, click the install icon in the address bar.<br><b>Get the app</b> has every step. Installed, it opens full-screen and works offline.",v:"install",b:"Get the app"},
  {id:"backup",t:"Backing up and restoring your data",k:"backup back up export import restore new phone transfer move lose data save file sync devices",
-  a:"<b>Settings → Export backup</b> saves your marks, notes, plans and settings to one file. Keep it somewhere safe. On another device, use <b>Import</b> in the same place. Your data lives only on your device, so a backup is the only copy besides it.",v:"settings",b:"Open Settings"},
+  a:"<b>Settings → Export backup</b> saves your marks, notes, plans and settings to one file. Keep it somewhere safe. On another device, use <b>Import</b> in the same place. Without a login, your data lives only on your device, so a backup is the only copy besides it.",v:"settings",b:"Open Settings"},
  {id:"privacy",t:"Privacy and what the app collects",k:"privacy data collect track tracking account login sign up personal information safe secure ads analytics",
-  a:"The app collects nothing. There is no account, no tracking, no ads and no server — your name, notes and prayers stay on this device. The one exception is the optional AI connection, which sends only the question you ask, and only after asking you.",v:"legal",b:"Read the privacy notes"},
+  a:"No tracking and no ads. Without a login, your name, notes and prayers stay on this device. If you make a login, they are locked on your device first and then saved, so only you can open them. The optional AI connection sends only the question you ask, and only after asking you.",v:"legal",b:"Read the privacy notes"},
  {id:"free",t:"Cost: is it free?",k:"free cost price pay money subscription donate donation gift premium paywall charge",
   a:"Yes. The Scroll is free and always will be. Nothing is behind a paywall. <b>How it stays free</b> explains the running costs.",v:"support",b:"How it stays free"},
  {id:"rne",t:"The Restored Names Edition",k:"restored names edition rne yhwh yahweh elohim adonai name of god divine names lord kyrios theos jehovah hashem",
@@ -10050,7 +10074,7 @@ const HELP_KB=[
  {id:"wipe",t:"Erasing your data",k:"delete erase wipe clear reset remove all data start over factory uninstall",
   a:"<b>Settings → Wipe everything</b> erases all your data on this device. It cannot be undone, so export a backup first if you might want it back. You can also reset just the settings to their defaults there.",v:"settings",b:"Open Settings"},
  {id:"name",t:"Changing your name",k:"change name nickname call me greeting my name rename",
-  a:"Run the first-time setup again from the bottom of this screen and type a new name on the first step. It is kept on this device only.",v:null,setup:true},
+  a:"Run the first-time setup again from the bottom of this screen and type a new name on the first step, or change it on <b>More \u2192 Your profile</b> if you have a login.",v:null,setup:true},
  {id:"update",t:"Updating the app",k:"update new version upgrade latest refresh whats new changelog",
   a:"When a newer version is published, a bar appears offering <b>Update now</b>. It never reloads on its own. After an update, a short What’s new note lists the changes.",v:null},
  {id:"slow",t:"If the app feels slow",k:"slow laggy lag stutter freeze performance speed battery smooth jank fast heavy",
@@ -10412,7 +10436,7 @@ function sanitizeStore(){
 
 /* ---- Backups: only the reader's own data. The search indexes the app builds
    for itself (13 MB and more) are left out; they are rebuilt on the device. ---- */
-const BACKUP_SKIP=/^(conc:|strongsidx:)/;
+const BACKUP_SKIP=/^(conc:|strongsidx:|acct:)/;
 window.exportData=exportData=function(){
   const data={}; for(const k of store.keys()){ if(k==="lastBackup"||BACKUP_SKIP.test(k)) continue;
     let v=store.get(k);
@@ -10563,21 +10587,21 @@ try{ TAB_OF.prefs="more"; }catch(e){}
   window.setupStepHTML=setupStepHTML=function(i){
     let h=_st.apply(this,arguments);
     if(i===SETUP_STEPS-1) h+=`<span class="su-lbl">Using another browser or device too?</span>
-      <div class="card" style="margin:0"><p class="tiny" style="margin:0 0 10px">Your choices are saved on this device. Send yourself a settings link and open it there once — no account needed, and you won’t have to set up again.</p>
+      <div class="card" style="margin:0"><p class="tiny" style="margin:0 0 10px">Your choices are saved on this device. Send yourself a settings link and open it there once, and you won’t have to set up again. A login does this for you, and brings your notes and marks too.</p>
       <button class="btn" onclick="copyPrefsLink()">Copy my settings link</button></div>`;
     return h;
   };
   const _help=VIEWS.help;
   VIEWS.help=function(){ return _help.apply(this,arguments).replace('<details class="hp-sec"><summary>First-time setup</summary>',
     `<details class="hp-sec"><summary>Your settings on another device</summary><div class="in">
-      <p style="margin:0 0 10px">Your preferences are saved on this device and stay when you close the app. Each browser — and the installed app on iPhone — keeps its own copy, so to bring them somewhere else, copy your settings link and open it there once. Notes and prayers move with <b>Settings → Export backup</b>.</p>
+      <p style="margin:0 0 10px">Your preferences are saved on this device and stay when you close the app. Each browser — and the installed app on iPhone — keeps its own copy, so to bring them somewhere else, copy your settings link and open it there once. Notes and prayers move with a login (<b>More → Your profile</b>) or with <b>Settings → Export backup</b>.</p>
       <button class="btn" onclick="copyPrefsLink()">Copy my settings link</button></div></details>
     <details class="hp-sec"><summary>First-time setup</summary>`); };
 })();
 if(store.get("noticeAccepted",false)) setTimeout(askPersist,4000);
 HELP_KB.push(
  {id:"keep",t:"Why setup keeps coming back / keeping your settings",k:"settings reset forget forgot keep keeps set save saved everytime remember preferences every each time always again asks asking lost login log in account sign in sync other device browser phone computer transfer",
-  a:"Your preferences are saved on this device and stay when you close the app — there is no account to log into. Setup only appears again in a <b>different</b> browser, a private window, an app’s built-in browser (opening the link inside Instagram or Messenger), or the installed app on iPhone, because each keeps its own storage. To bring your settings there, use <b>Copy my settings link</b> below and open the link once. Installing the app to your home screen keeps everything safest.",v:null},
+  a:"Your preferences are saved on this device and stay when you close the app. The easiest way to have them everywhere is a login: <b>More → Your profile</b>. Setup only appears again in a <b>different</b> browser, a private window, an app’s built-in browser (opening the link inside Instagram or Messenger), or the installed app on iPhone, because each keeps its own storage. To bring your settings there, use <b>Copy my settings link</b> below and open the link once. Installing the app to your home screen keeps everything safest.",v:null},
 );
 HELP_IDX=null;
 
@@ -11045,6 +11069,559 @@ async function dpOff(){
 HELP_KB.push(
  {id:"daily",t:"A verse on your lock screen every day",k:"notification notifications daily verse reminder lock screen home screen every day morning alert push automatic post quote quotes",
   a:"Tap <b>Daily verse</b> on Home, choose a time and allow notifications. A new verse then arrives on your lock screen every day; tap it to open the verse. On iPhone, add The Scroll to your Home Screen first (iOS 16.4 or later).",v:"today",b:"Open Today\u2019s verse"}
+);
+HELP_IDX=null;
+
+
+/* ============================================================
+   YOUR LOGIN 2026.12.27 — a profile that follows the reader.
+   Optional: nothing in the app needs it. With a login, the reader's
+   own things (notes, highlights, bookmarks, prayers, plans, memory
+   verses, place and settings) are saved to The Scroll's server and
+   come back on any phone or computer they sign in on.
+   Everything is LOCKED ON THIS DEVICE FIRST, with a key made from the
+   password. The server is never sent the password or the key, so it
+   holds only a sealed bundle nobody else can open. That also means a
+   lost password can only be replaced with the reader's recovery code.
+   ============================================================ */
+const ACCT_KEYS={bm:"map",hl:"map",notes:"map",plans:"map",vocabSR:"map",pathQuiz:"map",settings:"map",
+  pathDone:"set",teachDone:"set",history:"recent",recentPlaces:"recent",chain:"val",
+  prayers:"list",prayerExtra:"list",cards:"list",companions:"list","keeper:log":"list","keeper:on":"val",
+  prayerMeta:"val",lastread:"newest",lastLesson:"newest",readerName:"val",tipsRead:"val"};
+/* these change on nearly every tap: they travel with the next real save rather than causing one */
+const ACCT_QUIET={"keeper:log":1,history:1,recentPlaces:1,chain:1,lastread:1,lastLesson:1,tipsRead:1};
+const ACCT_ROUNDS=600000;
+const ACCT={busy:false,again:false,timer:0,out:false,err:"",mode:"create",pending:null,code:"",msg:""};
+const acctMe=()=>{ const m=store.get("acct:me",null); return (m&&typeof m==="object"&&typeof m.name==="string")?m:null; };
+const acctOn=()=>!!acctMe();
+const acctWhere=()=>location.protocol==="https:"||location.hostname==="localhost"||location.hostname==="127.0.0.1";
+const RAW_SET=store.set, RAW_DEL=store.del;
+/* kept in the device's database only: a key object that cannot be copied out, never written as text */
+function acctKeep(k,v){ MEM.set(k,v); if(IDB) return idbPut(IDB,k,v).catch(()=>{}); return Promise.resolve(); }
+
+/* ---- comparing and joining two copies ---- */
+function acctCanon(v){
+  if(v===undefined) return "";
+  return JSON.stringify(v,(k,x)=>(x&&typeof x==="object"&&!Array.isArray(x))?Object.keys(x).sort().reduce((o,q)=>{ o[q]=x[q]; return o; },{}):x);
+}
+const acctSame=(a,b)=>acctCanon(a)===acctCanon(b);
+const acctCopy=v=>v===undefined?undefined:JSON.parse(JSON.stringify(v));
+const acctIsMap=v=>!!v&&typeof v==="object"&&!Array.isArray(v);
+function acctItemId(key,x){
+  if(key==="prayers") return "p"+x.id;
+  if(key==="prayerExtra") return "s"+x.salt;
+  if(key==="cards") return "c"+x.ref;
+  return acctCanon(x);
+}
+/* b: what both sides last agreed on, l: this device, r: the saved copy. A side that did not change
+   gives way to the one that did, so a removed bookmark stays removed and a new note is never lost. */
+function acctJoin(b,l,r,prefer){
+  if(acctSame(l,r)||acctSame(r,b)) return l;
+  if(acctSame(l,b)) return r;
+  if(l===undefined) return r;
+  if(r===undefined) return l;
+  return prefer(l,r);
+}
+function acctJoinKey(key,b,l,r,mine){
+  const pick=(x,y)=>mine?x:y;
+  const kind=ACCT_KEYS[key];
+  if(kind==="map"){
+    if(l===undefined&&r===undefined) return undefined;
+    const B=acctIsMap(b)?b:{},L=acctIsMap(l)?l:{},R=acctIsMap(r)?r:{},o={};
+    const how=(x,y)=>{
+      if(key==="notes") return (+x.at||0)>=(+y.at||0)?x:y;
+      if(key==="plans") return Math.max(+x||0,+y||0);
+      if(key==="vocabSR") return (+x.due||0)>=(+y.due||0)?x:y;
+      return pick(x,y); };
+    for(const k of new Set([...Object.keys(R),...Object.keys(L)])){ if(k==="__proto__") continue; const v=acctJoin(B[k],L[k],R[k],how); if(v!==undefined) o[k]=v; }
+    return o;
+  }
+  if(kind==="set"||kind==="list"){
+    if(l===undefined&&r===undefined) return undefined;
+    const id=x=>kind==="set"?String(x):acctItemId(key,x);
+    const ix=a=>new Map((Array.isArray(a)?a:[]).filter(x=>x!==null&&x!==undefined).map(x=>[id(x),x]));
+    const B=ix(b),L=ix(l),R=ix(r),out=[];
+    for(const k of new Set([...L.keys(),...R.keys()])){ const v=acctJoin(B.get(k),L.get(k),R.get(k),pick); if(v!==undefined) out.push(v); }
+    if(key==="prayers") out.sort((x,y)=>(+y.id||0)-(+x.id||0));
+    if(key==="keeper:log"){ out.sort((x,y)=>(+x.t||0)-(+y.t||0)); return out.slice(-KEEP_CAP); }
+    return out;
+  }
+  if(kind==="recent"){
+    return acctJoin(b,l,r,(x,y)=>{ const s=new Set(),o=[]; for(const i of [].concat(x||[],y||[])){ const k=key==="history"?i:(i&&i.id+"."+i.ch); if(!s.has(k)){ s.add(k); o.push(i); } } return o.slice(0,key==="history"?12:8); });
+  }
+  if(kind==="newest") return acctJoin(b,l,r,(x,y)=>((x&&+x.at)||0)>=((y&&+y.at)||0)?x:y);
+  return acctJoin(b,l,r,pick);
+}
+function acctMerge(b,l,r,mine){
+  const o={}; b=b||{}; l=Object.assign({},l); r=Object.assign({},r);
+  /* two prayer journals with different passphrases: keep both. The saved one stays in front,
+     the other waits beside it until the reader gives its passphrase. */
+  const lm=l.prayerMeta,rm=r.prayerMeta;
+  if(lm&&rm&&lm.salt!==rm.salt){
+    const mineHas=(l.prayers||[]).length, theirsHas=(r.prayers||[]).length;
+    if(mineHas&&theirsHas) l.prayerExtra=(l.prayerExtra||[]).filter(x=>x.salt!==lm.salt).concat([{salt:lm.salt,meta:lm,prayers:l.prayers}]);
+    if(mineHas&&!theirsHas){ r.prayerMeta=lm; r.prayers=l.prayers; } else { l.prayerMeta=rm; l.prayers=r.prayers; }
+    b=Object.assign({},b,{prayers:undefined,prayerMeta:undefined});
+  }
+  for(const k in ACCT_KEYS){ const v=acctJoinKey(k,b[k],l[k],r[k],mine); if(v!==undefined) o[k]=v; }
+  return o;
+}
+/* the reader's own things, without an AI key or choices that belong to this one device */
+function acctSnap(){
+  const o={};
+  for(const k in ACCT_KEYS){ if(!MEM.has(k)) continue; let v=acctCopy(MEM.get(k));
+    if(k==="settings"&&v){ delete v.ai; delete v.perf; }
+    if(k==="pathDone"||k==="teachDone") v=Array.isArray(v)?v.slice().sort():v;
+    if(v!==undefined&&v!==null) o[k]=v; }
+  return o;
+}
+function acctApply(next){
+  const cur=acctSnap(), oldTrans=state.settings.trans; let changed=0, loud=0;
+  for(const k in ACCT_KEYS){
+    let v=next[k]; if(v!==undefined&&typeof cleanStored==="function") v=cleanStored(k,acctCopy(v));
+    if(k==="settings"){ if(!v) continue; delete v.ai; delete v.perf; if(acctSame(v,cur.settings)) continue;
+      v=Object.assign({},v,{ai:(state.settings||{}).ai,perf:(state.settings||{}).perf}); }
+    else if(acctSame(v,cur[k])) continue;
+    changed++; if(!ACCT_QUIET[k]) loud++;
+    if(v===undefined) RAW_DEL.call(store,k); else RAW_SET.call(store,k,v);
+    if(k==="prayerMeta"||k==="prayers"){ if(k==="prayerMeta") prayerKey=null; }
+    if(k==="readerName"){ try{ if(v) localStorage.setItem("scroll:name",v); else localStorage.removeItem("scroll:name"); }catch(e){} }
+  }
+  if(!changed) return 0;
+  try{ marksLoad(); notesLoad(); chainLoad(); compLoad(); kLoad(); }catch(e){}
+  const s=store.get("settings",null);
+  if(s&&!acctSame(cur.settings,acctSnap().settings)){
+    state.settings=s; normalizeSettings(); const want=state.settings.trans;
+    try{ shownReset(); }catch(e){} applySettings();
+    if(want!==oldTrans&&TRANSLATIONS[want]){ state.settings.trans=oldTrans; Promise.resolve(setTranslation(want)).then(()=>render()).catch(()=>{}); }
+  }
+  return loud?2:1;
+}
+/* never redraw a screen someone is typing on */
+function acctRedraw(){
+  const a=document.activeElement, typing=a&&/^(INPUT|TEXTAREA|SELECT)$/.test(a.tagName);
+  const sh=document.getElementById("sheet"), open=sh&&sh.style.display!=="none";
+  if(typing||open||document.getElementById("setup")||currentView==="read"||(typeof FOLLOW!=="undefined"&&FOLLOW.on)) return;
+  if(/^(home|marks|plans|memory|more|settings|prayer|keeper|account)$/.test(currentView)){ const y=window.scrollY; render(); requestAnimationFrame(()=>window.scrollTo(0,y)); }
+}
+
+/* ---- locks ---- */
+const acctBytes=n=>crypto.getRandomValues(new Uint8Array(n));
+function acctB64(u){ let s=""; for(let i=0;i<u.length;i+=32768) s+=String.fromCharCode.apply(null,u.subarray(i,i+32768)); return btoa(s); }
+const acctAes=raw=>crypto.subtle.importKey("raw",raw,"AES-GCM",false,["encrypt","decrypt"]);
+async function acctBox(key,u8){ const iv=acctBytes(12); return {iv:acctB64(iv),ct:acctB64(new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv},key,u8)))}; }
+async function acctUnbox(key,o){ return new Uint8Array(await crypto.subtle.decrypt({name:"AES-GCM",iv:unb64(o.iv)},key,unb64(o.ct))); }
+async function acctFromPass(pass,salt){
+  const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(String(pass).normalize("NFKC")),"PBKDF2",false,["deriveBits"]);
+  const u=new Uint8Array(await crypto.subtle.deriveBits({name:"PBKDF2",salt:unb64(salt),iterations:ACCT_ROUNDS,hash:"SHA-256"},base,512));
+  return {auth:acctB64(u.slice(0,32)),key:await acctAes(u.slice(32))};
+}
+const ACCT_ABC="0123456789ABCDEFGHJKMNPQRSTVWXYZ";
+function acctNewCode(){ const c=[...acctBytes(20)].map(x=>ACCT_ABC[x&31]).join(""); return c.match(/.{4}/g).join("-"); }
+const acctCodeClean=c=>String(c||"").toUpperCase().replace(/O/g,"0").replace(/[IL]/g,"1").replace(/[^0-9A-Z]/g,"");
+async function acctFromCode(code,name){
+  const base=await crypto.subtle.importKey("raw",new TextEncoder().encode(acctCodeClean(code)),"HKDF",false,["deriveBits"]);
+  const bits=async info=>new Uint8Array(await crypto.subtle.deriveBits({name:"HKDF",hash:"SHA-256",salt:new TextEncoder().encode("the-scroll:"+name),info:new TextEncoder().encode(info)},base,256));
+  return {auth:acctB64(await bits("check")),key:await acctAes(await bits("lock"))};
+}
+/* a fresh set of locks around the same data key */
+async function acctLocks(raw,name,pass){
+  const salt=acctB64(acctBytes(16)), code=acctNewCode(), p=await acctFromPass(pass,salt), c=await acctFromCode(code,name);
+  return {code,send:{salt,auth:p.auth,wrapped:await acctBox(p.key,raw),recAuth:c.auth,recWrapped:await acctBox(c.key,raw)}};
+}
+async function acctSeal(key,snap){
+  let body=new TextEncoder().encode(JSON.stringify({v:1,d:snap})), zip=0;
+  if(typeof CompressionStream!=="undefined"){ body=new Uint8Array(await new Response(new Blob([body]).stream().pipeThrough(new CompressionStream("gzip"))).arrayBuffer()); zip=1; }
+  const iv=acctBytes(12), ct=new Uint8Array(await crypto.subtle.encrypt({name:"AES-GCM",iv},key,body));
+  const out=new Uint8Array(13+ct.length); out[0]=zip; out.set(iv,1); out.set(ct,13); return acctB64(out);
+}
+async function acctOpen(key,data){
+  if(!data) return {};
+  const u=unb64(data); let body=new Uint8Array(await crypto.subtle.decrypt({name:"AES-GCM",iv:u.slice(1,13)},key,u.slice(13)));
+  if(u[0]===1) body=new Uint8Array(await new Response(new Blob([body]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer());
+  const o=JSON.parse(new TextDecoder().decode(body)); return acctIsMap(o.d)?o.d:{};
+}
+
+/* ---- talking to the server ---- */
+async function acctCall(what,body){
+  let r;
+  try{ r=await fetch("/api/account/"+what,body===undefined?{cache:"no-store",credentials:"same-origin"}
+    :{method:"POST",credentials:"same-origin",headers:{"Content-Type":"application/json","X-Scroll":"1"},body:JSON.stringify(body)}); }
+  catch(e){ throw Object.assign(new Error("offline"),{code:"offline"}); }
+  let j=null; try{ j=await r.json(); }catch(e){}
+  if(r.ok&&j) return j;
+  throw Object.assign(new Error("server"),{code:(j&&j.error)||(r.status===404?"noserver":"server"),status:r.status,j});
+}
+function acctWhy(e){
+  switch(e&&e.code){
+    case "offline": return "There’s no connection right now. Try again when you’re online.";
+    case "wrong": return "That didn’t match. Check the login name and what you typed, then try again.";
+    case "taken": return "That login name is already in use. Try another.";
+    case "slow-down": return "Too many tries. Please wait an hour and try again.";
+    case "full": return "New logins are paused for now. Everything still works without one.";
+    case "too-big": return "There’s more saved here than a login can hold. Use Export backup in Settings instead.";
+    case "noserver": case "not-configured": return "Logins work at The Scroll’s main address. Open it there and try again.";
+    default: return "Something went wrong. Nothing was lost. Please try again.";
+  }
+}
+
+/* ---- saving ---- */
+function acctQueue(ms){ if(!acctOn()) return; clearTimeout(ACCT.timer); ACCT.timer=setTimeout(()=>acctSync(),ms||2500); }
+store.set=function(k,v){ RAW_SET.call(store,k,v); if(ACCT_KEYS[k]&&acctOn()){ if(!ACCT_QUIET[k]) acctQueue(2500); else if(!ACCT.timer) acctQueue(60000); } };
+store.del=function(k){ RAW_DEL.call(store,k); if(ACCT_KEYS[k]) acctQueue(2500); };
+async function acctSync(force){
+  const me=acctMe(), key=MEM.get("acct:key"); clearTimeout(ACCT.timer); ACCT.timer=0;
+  if(!me||!ACCT.ready) return false;
+  if(ACCT.busy){ ACCT.again=true; return false; }
+  if(!(key instanceof CryptoKey)){ ACCT.out=true; acctLine(); return false; }
+  ACCT.busy=true; let ok=false; acctLine();
+  try{
+    const mine=()=>{ const m=acctMe(); if(!m||m.name!==me.name) throw Object.assign(new Error("changed"),{code:"changed"}); return m; };
+    const s=await acctCall("me"); if(!s.name||s.name!==me.name) throw Object.assign(new Error("out"),{code:"signed-out"});
+    let rev=me.rev, base=store.get("acct:base",{}), remote=base;
+    if(s.rev!==rev){ const d=await acctCall("data"); remote=await acctOpen(key,d.data); rev=d.rev; }
+    for(let i=0;i<5;i++){
+      mine();
+      const merged=acctMerge(base,acctSnap(),remote,true);
+      const did=acctApply(merged);
+      RAW_SET.call(store,"acct:base",remote); RAW_SET.call(store,"acct:me",Object.assign(mine(),{rev}));
+      if(did===2) acctRedraw();
+      const now=acctSnap(), diff=Object.keys(ACCT_KEYS).filter(k=>!acctSame(now[k],remote[k]));
+      if(!diff.length){ ok=true; break; }
+      if(!force&&!diff.some(k=>!ACCT_QUIET[k])&&Date.now()-(+me.at||0)<10*60e3){ ok=true; break; }
+      try{
+        const r=await acctCall("data",{rev,data:await acctSeal(key,now)});
+        mine(); RAW_SET.call(store,"acct:base",now); RAW_SET.call(store,"acct:me",Object.assign(mine(),{rev:r.rev,at:Date.now()})); ok=true; break;
+      }catch(e){ if(e.status!==409||!e.j||typeof e.j.data!=="string") throw e; base=remote; remote=await acctOpen(key,e.j.data); rev=e.j.rev; }
+    }
+    ACCT.out=false; ACCT.err=ok?"":"server";
+    if(ok) ACCT.seen=Date.now();
+  }catch(e){
+    if(e.code==="signed-out") ACCT.out=true; else if(e.code!=="changed") ACCT.err=e.code||"server";
+  }
+  ACCT.busy=false; acctLine();
+  if(ACCT.again){ ACCT.again=false; acctQueue(1500); }
+  return ok;
+}
+/* true when this device holds something the login does not have yet */
+function acctUnsaved(){ const b=store.get("acct:base",{}), n=acctSnap(); return Object.keys(ACCT_KEYS).some(k=>!ACCT_QUIET[k]&&!acctSame(n[k],b[k])); }
+function acctStatus(){
+  if(ACCT.out) return "Signed out by the server. Sign in again to keep saving.";
+  if(ACCT.busy) return "Saving…";
+  if(acctUnsaved()) return ACCT.err==="offline"||!navigator.onLine?"Saved on this device. It goes to your login when you’re online.":ACCT.err?"Not saved to your login yet. It will try again.":"Saving in a moment…";
+  return "Everything is saved to your login.";
+}
+function acctLine(){ const el=document.getElementById("acctLine"); if(el) el.textContent=acctStatus(); const b=document.getElementById("acctAgain"); if(b) b.style.display=ACCT.out?"":"none"; }
+const ACCT_BC=(()=>{ try{ return new BroadcastChannel("scroll-login"); }catch(e){ return null; } })();
+if(ACCT_BC) ACCT_BC.onmessage=()=>{ location.reload(); };   /* another tab signed in or out */
+document.addEventListener("visibilitychange",()=>{ if(!acctOn()) return; if(document.hidden){ if(acctUnsaved()) acctSync(); } else if(Date.now()-(ACCT.seen||0)>20e3) acctQueue(400); });
+window.addEventListener("online",()=>acctQueue(1500));
+setInterval(()=>{ if(!document.hidden&&acctOn()&&!ACCT.out) acctSync(); },5*60e3);
+(function(){ const _h=hydrateStore; window.hydrateStore=hydrateStore=async function(){ await _h.apply(this,arguments); ACCT.ready=true; if(acctOn()) acctQueue(3500); }; })();
+
+/* ---- signing in and out ---- */
+function acctHasOwn(){ let n=0; try{ n=dataFootprint().total; }catch(e){} try{ n+=pathDone().size+teachDone().size+Object.keys(vSR()).length; }catch(e){} return n; }
+const acctClean=n=>String(n||"").trim().toLowerCase();
+function acctNameBad(n){ return /@/.test(n)?"Use a login name, not an email address.":!/^[a-z0-9](?:[a-z0-9._-]{1,22})[a-z0-9]$/.test(n)?"A login name is 3 to 24 letters or numbers, with no spaces.":""; }
+function acctPassBad(p,n){
+  if(p.length<8) return "Use at least 8 characters for the password.";
+  if(p.length>200) return "That password is too long.";
+  if(/^(.)\1+$/.test(p)||/^(password|12345678|123456789|1234567890|qwertyui|qwerty123|jesuschrist|iloveyou|godisgood|thescroll)\d*$/i.test(p)||(n&&p.toLowerCase().replace(/\d+$/,"")===n)) return "That password is too easy to guess. Try three or four words together.";
+  return "";
+}
+function acctStash(){ RAW_SET.call(store,"acct:guest",{snap:acctSnap(),ai:(state.settings||{}).ai}); }
+/* put a login in place on this device. how: "add" joins what is here to it, "apart" sets what is here aside */
+async function acctAdopt(p,how){
+  if(!p.isNew||how==="apart"){ if(how==="apart") acctStash(); else RAW_DEL.call(store,"acct:guest"); }
+  await acctKeep("acct:key",p.key);
+  const here=how==="apart"?{}:acctSnap();
+  const next=p.isNew?(how==="apart"?p.remote:here):acctMerge({},here,p.remote,false);
+  acctApply(next);
+  RAW_SET.call(store,"acct:base",p.remote); RAW_SET.call(store,"acct:me",{name:p.name,rev:p.rev,at:Date.now()});
+  try{ store.set("noticeAccepted",store.get("noticeAccepted",0)||Date.now()); const su=document.getElementById("setup"); if(su) su.remove(); }catch(e){}
+  ACCT.out=false; ACCT.err=""; ACCT.pending=null; try{ askPersist(); }catch(e){}
+  try{ refreshBanner(); }catch(e){}
+  await acctSync(true); if(ACCT_BC) ACCT_BC.postMessage("in");
+}
+function acctBusy(on,label){ const b=document.getElementById("acGo"); if(b){ if(on){ b.dataset.t=b.textContent; b.textContent=label||"One moment…"; } else if(b.dataset.t) b.textContent=b.dataset.t; b.disabled=!!on; } }
+function acctSay(t){ const el=document.getElementById("acMsg"); if(el){ el.textContent=t||""; el.style.display=t?"":"none"; } }
+const acVal=id=>{ const e=document.getElementById(id); return e?e.value:""; };
+async function acctCreate(ev){
+  if(ev) ev.preventDefault();
+  const shown=acVal("acName").trim(), name=acctClean(shown), pass=acVal("acPass");
+  const bad=acctNameBad(name)||acctPassBad(pass,name); if(bad){ acctSay(bad); return false; }
+  const own=acctHasOwn()&&!!document.getElementById("acMine"), apart=own&&!document.getElementById("acMine").checked;
+  acctSay(""); acctBusy(true,"Making your login…");
+  try{
+    const raw=acctBytes(32), key=await acctAes(raw), L=await acctLocks(raw,name,pass);
+    if(!apart&&!readerName()) setReaderName(shown);
+    const snap=apart?{readerName:shown.slice(0,32),settings:acctSnap().settings}:acctSnap();
+    const r=await acctCall("create",Object.assign({name,data:await acctSeal(key,snap)},L.send));
+    ACCT.code=L.code; ACCT.mode="code"; ACCT.next="done";
+    await acctAdopt({name:r.name,rev:r.rev,key,remote:snap,isNew:true},apart?"apart":"add");
+    acctPaint();
+  }catch(e){ acctBusy(false); acctSay(acctWhy(e)); }
+  return false;
+}
+async function acctUse(name,key,rev,data){
+  const me=acctMe(), remote=await acctOpen(key,data);
+  if(me&&me.name===name){ await acctKeep("acct:key",key); ACCT.out=false; await acctSync(true); if(ACCT_BC) ACCT_BC.postMessage("in"); return "same"; }
+  const p={name,key,rev,remote};
+  if(acctHasOwn()){ ACCT.pending=p; return "ask"; }
+  await acctAdopt(p,"apart"); return "in";
+}
+async function acctSignIn(ev){
+  if(ev) ev.preventDefault();
+  const name=acctClean(acVal("acName")), pass=acVal("acPass"), me=acctMe();
+  const bad=acctNameBad(name)||(pass?"":"Type your password."); if(bad){ acctSay(bad); return false; }
+  if(me&&me.name!==name){ acctSay("This device is using the login “"+me.name+"”. Sign out of it first."); return false; }
+  acctSay(""); acctBusy(true,"Signing in…");
+  try{
+    const s=await acctCall("salt",{name}), p=await acctFromPass(pass,s.salt), r=await acctCall("login",{name,auth:p.auth});
+    const key=await acctAes(await acctUnbox(p.key,r.wrapped));
+    const how=await acctUse(r.name,key,r.rev,r.data);
+    if(how==="ask"){ ACCT.mode="choose"; acctPaint(); return false; }
+    acctWelcome();
+  }catch(e){ acctBusy(false); acctSay(acctWhy(e)); }
+  return false;
+}
+function acctWelcome(){ ACCT.mode=""; toast(readerName()?("Welcome back, "+readerName()+"."):"You’re signed in."); go("home"); }
+async function acctChoose(how){
+  const p=ACCT.pending; if(!p) return; document.querySelectorAll("#acChoose button").forEach(b=>b.disabled=true);
+  await acctAdopt(p,how);
+  if(ACCT.code){ ACCT.mode="code"; acctPaint(); } else acctWelcome();
+}
+async function acctRecover(ev){
+  if(ev) ev.preventDefault();
+  const name=acctClean(acVal("acName")), code=acctCodeClean(acVal("acCode")), pass=acVal("acPass"), me=acctMe();
+  const bad=acctNameBad(name)||(code.length!==20?"A recovery code has 20 letters and numbers. Check it and try again.":"")||acctPassBad(pass,name); if(bad){ acctSay(bad); return false; }
+  if(me&&me.name!==name){ acctSay("This device is using the login “"+me.name+"”. Sign out of it first."); return false; }
+  acctSay(""); acctBusy(true,"Checking…");
+  try{
+    const c=await acctFromCode(code,name), a=await acctCall("recover",{name,recAuth:c.auth});
+    const raw=await acctUnbox(c.key,a.recWrapped), key=await acctAes(raw), L=await acctLocks(raw,name,pass);
+    const r=await acctCall("recover",{name,recAuth:c.auth,next:L.send});
+    ACCT.code=L.code; ACCT.next="done";
+    const how=await acctUse(r.name,key,r.rev,r.data);
+    ACCT.mode=how==="ask"?"choose":"code"; acctPaint();
+  }catch(e){ acctBusy(false); acctSay(e.code==="wrong"?"That login name and code don’t go together. Check both and try again.":acctWhy(e)); }
+  return false;
+}
+async function acctChangePass(ev){
+  if(ev) ev.preventDefault();
+  const me=acctMe(), old=acVal("acOld"), pass=acVal("acPass"); if(!me) return false;
+  const bad=(old?"":"Type your current password.")||acctPassBad(pass,me.name); if(bad){ acctSay(bad); return false; }
+  acctSay(""); acctBusy(true,"Changing…");
+  try{
+    const s=await acctCall("salt",{name:me.name}), p=await acctFromPass(old,s.salt), w=await acctCall("check",{auth:p.auth});
+    const raw=await acctUnbox(p.key,w.wrapped), L=await acctLocks(raw,me.name,pass);
+    await acctCall("password",{auth:p.auth,next:L.send});
+    ACCT.code=L.code; ACCT.mode="code"; ACCT.next="password"; acctPaint();
+  }catch(e){ acctBusy(false); acctSay(e.code==="wrong"?"Your current password didn’t match.":acctWhy(e)); }
+  return false;
+}
+function acctLeave(){
+  /* this reader's things leave the device; whatever was here before the login comes back */
+  const g=store.get("acct:guest",null), ai=(g&&g.ai)||{provider:"none",key:"",model:"",endpoint:""};
+  const back=(g&&g.snap)||{settings:acctSnap().settings};
+  for(const k of ["acct:me","acct:key","acct:base","acct:guest","nudgeDismissed","lastBackup"]) RAW_DEL.call(store,k);
+  prayerKey=null; kClose(); state.settings.ai=ai; acctApply(back); RAW_SET.call(store,"settings",Object.assign({},store.get("settings",{}),{ai}));
+  try{ if(!back.readerName) localStorage.removeItem("scroll:name"); }catch(e){}
+}
+async function acctSignOut(all){
+  const me=acctMe(); if(!me) return;
+  const saved=await acctSync(true);
+  if(!saved&&acctUnsaved()&&!confirm("Some of what you did here hasn’t reached your login yet. If you sign out now, it will be lost. Sign out anyway?")) return;
+  if(saved&&!confirm(all?"Sign out on every device? Everything is saved to your login.":"Sign out? Everything is saved to your login, and it leaves this device until you sign in again.")) return;
+  try{ await acctCall("logout",{all:!!all}); }catch(e){ if(all&&e.code!=="signed-out"){ toast(acctWhy(e)); return; } }
+  acctLeave(); if(ACCT_BC) ACCT_BC.postMessage("out");
+  await new Promise(r=>setTimeout(r,250)); location.hash="#/home"; location.reload();
+}
+async function acctDelete(ev){
+  if(ev) ev.preventDefault();
+  const me=acctMe(), pass=acVal("acPass"); if(!me||!pass){ acctSay("Type your password."); return false; }
+  if(!confirm("Delete the login “"+me.name+"” for good? What’s on this device stays here. Other devices keep what they have but stop saving.")) return false;
+  acctBusy(true,"Deleting…");
+  try{
+    const s=await acctCall("salt",{name:me.name}), p=await acctFromPass(pass,s.salt); await acctCall("delete",{auth:p.auth});
+    for(const k of ["acct:me","acct:key","acct:base","acct:guest"]) RAW_DEL.call(store,k);
+    ACCT.mode="create"; toast("Your login is deleted. Everything here stays on this device."); if(ACCT_BC) ACCT_BC.postMessage("out"); go("more");
+  }catch(e){ acctBusy(false); acctSay(e.code==="wrong"?"That password didn’t match.":acctWhy(e)); }
+  return false;
+}
+
+/* ---- the screen ---- */
+function acctMode(m){ ACCT.mode=m; if(currentView!=="account") go("account"); else acctPaint(); }
+function acctPaint(){ if(currentView==="account") render(); }
+const acMsg=`<p class="ac-msg" id="acMsg" role="alert" style="display:none"></p>`;
+function acPassField(id,label,auto,hint){ return `<label class="su-lbl" for="${id}">${label}</label><div class="ac-pass"><input class="field" id="${id}" type="password" autocomplete="${auto}" maxlength="200" autocapitalize="none" spellcheck="false"><button type="button" class="btn" onclick="acctPeek('${id}',this)" aria-label="Show or hide the password">Show</button></div>${hint?`<p class="tiny muted" style="margin:6px 0 0">${hint}</p>`:""}`; }
+function acctPeek(id,b){ const i=document.getElementById(id); if(!i) return; const s=i.type==="password"; i.type=s?"text":"password"; b.textContent=s?"Hide":"Show"; }
+const acNameField=(v,hint)=>`<label class="su-lbl" for="acName">Login name</label><input class="field" id="acName" name="username" autocomplete="username" autocapitalize="none" spellcheck="false" maxlength="24" value="${esc(v||"")}">${hint?`<p class="tiny muted" style="margin:6px 0 0">${hint}</p>`:""}`;
+const acTabs=m=>`<div class="su-seg" role="group" aria-label="Sign in or create a login" style="margin:4px 0 6px"><button class="${m==="create"?"on":""}" aria-pressed="${m==="create"}" onclick="acctMode('create')">Create a login</button><button class="${m==="signin"?"on":""}" aria-pressed="${m==="signin"}" onclick="acctMode('signin')">Sign in</button></div>`;
+VIEWS.account=()=>{
+  const me=acctMe(); let m=ACCT.mode;
+  if(m==="code"&&ACCT.code) return `<h1 class="h1">Keep your recovery code</h1>
+    <p class="lead">If you ever forget your password, this code is the only way back in. We can’t reset it for you, because we can’t open what you save.</p>
+    <div class="card ac-code"><b id="acCodeShow">${esc(ACCT.code)}</b><p class="tiny muted" style="margin:8px 0 0">Login name: <b>${esc((me&&me.name)||"")}</b></p></div>
+    <div class="row"><button class="btn pri" onclick="acctCodeCopy()">Copy the code</button><button class="btn" onclick="acctCodeSave()">Save as a file</button></div>
+    <p class="tiny muted" style="margin:12px 0">A screenshot or a piece of paper works too. ${ACCT.next==="password"?"Your old code no longer works. ":""}You won’t see this code again.</p>
+    <button class="btn" onclick="acctCodeDone()">I’ve kept it</button>`;
+  if(m==="choose"&&ACCT.pending){ const n=acctHasOwn(); return `<h1 class="h1">Is this yours too?</h1>
+    <p class="lead">This device already has ${n} saved thing${n===1?"":"s"}, like notes, marks or lessons.</p>
+    <div id="acChoose" style="display:grid;gap:10px"><button class="btn pri" onclick="acctChoose('add')">Yes, add them to my login</button>
+    <button class="btn" onclick="acctChoose('apart')">No, keep them separate</button></div>
+    <p class="tiny muted" style="margin:12px 0 0">Kept separate, they wait on this device and come back when you sign out.</p>`; }
+  if(me&&m==="password") return `<h1 class="h1">Change your password</h1>
+    <form class="card" onsubmit="return acctChangePass(event)"><input type="text" name="username" autocomplete="username" value="${esc(me.name)}" hidden>
+    ${acPassField("acOld","Current password","current-password")}${acPassField("acPass","New password","new-password","At least 8 characters. Three or four words together are easy to remember and hard to guess.")}
+    ${acMsg}<div class="row" style="margin-top:14px"><button class="btn pri" id="acGo">Change it</button><button type="button" class="btn" onclick="acctMode('')">Cancel</button></div></form>
+    <p class="tiny muted">Your other devices will be signed out, and you’ll get a new recovery code.</p>`;
+  if(me&&m==="delete") return `<h1 class="h1">Delete your login</h1>
+    <p class="lead">This removes your login and everything saved to it from The Scroll’s server. What’s on this device stays here.</p>
+    <form class="card" onsubmit="return acctDelete(event)"><input type="text" name="username" autocomplete="username" value="${esc(me.name)}" hidden>${acPassField("acPass","Your password","current-password")}
+    ${acMsg}<div class="row" style="margin-top:14px"><button class="btn pri" id="acGo">Delete my login</button><button type="button" class="btn" onclick="acctMode('')">Keep it</button></div></form>`;
+  if(me&&ACCT.out&&m!=="forgot"){ return `<h1 class="h1">Sign in again</h1><p class="lead">Your things are still on this device. Sign in to keep saving them to your login.</p>
+    <form class="card" onsubmit="return acctSignIn(event)">${acNameField(me.name)}${acPassField("acPass","Password","current-password")}
+    ${acMsg}<div class="row" style="margin-top:14px"><button class="btn pri" id="acGo">Sign in</button><button type="button" class="btn" onclick="acctMode('forgot')">Forgot password</button></div></form>
+    <button class="btn ghost" onclick="acctSignOut(false)">Sign out on this device</button>`; }
+  if(m==="forgot") return `<h1 class="h1">Forgot your password?</h1><p class="lead">Use the recovery code you kept when you made your login.</p>
+    <form class="card" onsubmit="return acctRecover(event)">${acNameField(me?me.name:ACCT.typed)}
+    <label class="su-lbl" for="acCode">Recovery code</label><input class="field" id="acCode" autocomplete="off" autocapitalize="characters" spellcheck="false" placeholder="XXXX-XXXX-XXXX-XXXX-XXXX" maxlength="40">
+    ${acPassField("acPass","New password","new-password","At least 8 characters.")}
+    ${acMsg}<div class="row" style="margin-top:14px"><button class="btn pri" id="acGo">Set new password</button><button type="button" class="btn" onclick="acctMode('signin')">Back</button></div></form>
+    <p class="tiny muted">No code? If a device is still signed in, change the password there: <b>More → Your profile</b>. If not, the login can’t be opened, and you can make a new one.</p>`;
+  if(me){
+    const P=dataFootprint().parts, bits=[["note",P.notes],["highlight",P.highlights],["bookmark",P.bookmarks],["prayer",P.prayers],["memory verse",P.memory],["plan",P.plans]].filter(x=>x[1]).map(x=>`<li><span>${x[0][0].toUpperCase()+x[0].slice(1)}s</span><b>${x[1]}</b></li>`).join("");
+    return `<h1 class="h1">Your profile</h1>
+    <div class="card"><div class="ac-who"><span class="ac-av" aria-hidden="true">${esc((readerName()||me.name).slice(0,1).toUpperCase())}</span><div><b>${esc(readerName()||me.name)}</b><span class="tiny muted">Login name: ${esc(me.name)}</span></div></div>
+      <p class="tiny" id="acctLine" role="status" style="margin:12px 0 0;color:var(--tx-2)">${esc(acctStatus())}</p>
+      <label class="su-lbl" for="acShown">Name on your Home screen</label><input class="field" id="acShown" maxlength="32" value="${esc(readerName())}" oninput="setReaderName(this.value)"></div>
+    ${bits?`<ul class="su-sum">${bits}</ul>`:""}
+    <div class="card"><b>On another phone or computer</b><p class="tiny" style="margin:6px 0 0;color:var(--tx-2)">Open The Scroll there, go to <b>More → Your profile → Sign in</b>, and everything here follows you.</p></div>
+    <div class="row"><button class="btn pri" onclick="acctSignOut(false)">Sign out</button><button class="btn" onclick="acctMode('password')">Change password</button></div>
+    <div class="row" style="margin-top:10px"><button class="btn ghost" onclick="acctSignOut(true)">Sign out everywhere</button><button class="btn ghost" onclick="acctMode('delete')">Delete my login</button></div>`;
+  }
+  if(!acctWhere()) return `<h1 class="h1">Your profile</h1><p class="lead">This copy of The Scroll is a file, so it keeps everything on this device. Logins work at the main address.</p><a class="btn pri" href="${MAIN_URL}#/account">Open the main address</a>`;
+  if(m==="signin") return `<h1 class="h1">Your profile</h1>${acTabs("signin")}
+    <form class="card" onsubmit="return acctSignIn(event)">${acNameField(ACCT.typed)}${acPassField("acPass","Password","current-password")}
+    ${acMsg}<div class="row" style="margin-top:14px"><button class="btn pri" id="acGo">Sign in</button><button type="button" class="btn" onclick="ACCT.typed=acVal('acName');acctMode('forgot')">Forgot password</button></div></form>`;
+  return `<h1 class="h1">Your profile</h1>
+    <p class="lead">A free login keeps your notes, marks, prayers and place, and brings them to any phone or computer.</p>${acTabs("create")}
+    <form class="card" onsubmit="return acctCreate(event)">${acNameField("","3 to 24 letters or numbers. No email needed.")}
+    ${acPassField("acPass","Password","new-password","At least 8 characters. Three or four words together are easy to remember and hard to guess.")}
+    ${acctHasOwn()?`<label class="su-tog"><input type="checkbox" id="acMine" checked><span>What’s saved on this device is mine<small>Untick it if this is someone else’s device. Theirs stays separate from your login.</small></span></label>`:""}
+    ${acMsg}<div style="margin-top:14px"><button class="btn pri" id="acGo">Create my login</button></div></form>
+    <ul class="tiny ac-notes"><li>Only you can open what you save. It’s locked on your device before it’s sent.</li><li>You can read everything without a login. This is only for keeping your own things.</li><li>If you’re under 13, ask a parent or guardian first.</li></ul>
+    <p class="tiny muted"><a href="#/legal">What’s kept and how to delete it</a></p>`;
+};
+VIEWS.account_after=()=>{ if(!acctMe()||ACCT.out||ACCT.mode) return; if(Date.now()-(ACCT.seen||0)>20e3) acctQueue(300); };
+function acctCodeCopy(){ copyText(ACCT.code); toast("Recovery code copied. Paste it somewhere safe."); }
+function acctCodeSave(){
+  const me=acctMe(), t="The Scroll: recovery code\r\n\r\nLogin name: "+((me&&me.name)||"")+"\r\nRecovery code: "+ACCT.code+"\r\n\r\nUse it at "+location.origin+"/#/account under Forgot password.\r\nKeep it private: anyone with this code can open your login.\r\n";
+  const a=document.createElement("a"); a.href=URL.createObjectURL(new Blob([t],{type:"text/plain"})); a.download="the-scroll-recovery-code.txt"; document.body.appendChild(a); a.click(); a.remove(); setTimeout(()=>{ try{ URL.revokeObjectURL(a.href); }catch(e){} },4000);
+}
+function acctCodeDone(){ const first=ACCT.next!=="password"; ACCT.code=""; ACCT.mode=""; if(first){ toast("Your profile is ready."); go("home"); } else { toast("Password changed."); acctPaint(); } }
+SCREEN_NAMES.account="Your profile"; try{ TAB_OF.account="more"; }catch(e){}
+
+/* ---- a second prayer journal, met when two devices each had one ---- */
+(function(){
+  const _pl=prayerList; window.prayerList=prayerList=function(){
+    const x=store.get("prayerExtra",[]); const h=_pl.apply(this,arguments);
+    if(!Array.isArray(x)||!x.length) return h;
+    return h+`<div class="card"><b>Prayers from another device</b><p class="tiny" style="margin:6px 0 10px;color:var(--tx-2)">Another journal came in with its own passphrase. Type that passphrase once to bring its prayers in here.</p>
+      <input class="field" id="ppx" type="password" placeholder="The other journal’s passphrase"><button class="btn" style="margin-top:10px" onclick="acctJournalJoin()">Bring them in</button></div>`;
+  };
+})();
+async function acctJournalJoin(){
+  const pass=acVal("ppx"), xs=store.get("prayerExtra",[]); if(!pass||!prayerKey) return;
+  const left=[]; let list=(store.get("prayers",[])||[]).slice(), n=0;
+  for(const x of xs){
+    try{ const k=await deriveKey(pass,unb64(x.salt)), add=[]; for(const p of x.prayers||[]) add.push({id:p.id,data:await enc(prayerKey,await dec(k,p.data))});
+      for(const p of add){ while(list.some(q=>q.id===p.id)) p.id++; list.push(p); n++; } }
+    catch(e){ left.push(x); }
+  }
+  if(!n){ toast("That passphrase didn’t work."); return; }
+  list.sort((a,b)=>b.id-a.id); store.set("prayers",list); if(left.length) store.set("prayerExtra",left); else store.set("prayerExtra",[]);
+  toast(n+" prayer"+(n===1?"":"s")+" brought in."); render();
+}
+
+/* ---- the ways in: Home, More, Settings, first-time setup, backup notice ---- */
+(function(){
+  const _hx=homeExtrasHTML;
+  window.homeExtrasHTML=homeExtrasHTML=function(){
+    let h=_hx.apply(this,arguments); if(!acctWhere()) return h;
+    if(acctOn()&&ACCT.out) return h+`<div class="card home-login"><b>Sign in again</b><p class="tiny muted" style="margin:4px 0 10px">Your things are safe on this device, but new ones aren’t reaching your login.</p><a class="btn" href="#/account">Sign in</a></div>`;
+    if(acctOn()||store.get("loginCardOff",false)) return h;
+    return h+`<div class="card home-login" id="homeLogin"><div class="row" style="justify-content:space-between;align-items:flex-start;gap:10px;flex-wrap:nowrap">
+      <div><b>Your own profile</b><p class="tiny muted" style="margin:4px 0 0">Keep your notes, marks and place on every phone and computer. Free and private.</p></div>
+      <button class="upd-x" aria-label="Not now" onclick="store.set('loginCardOff',Date.now());document.getElementById('homeLogin').remove()">✕</button></div>
+      <div class="row" style="margin-top:10px"><button class="btn pri" onclick="acctMode('create')">Create a login</button><button class="btn" onclick="acctMode('signin')">Sign in</button></div></div>`;
+  };
+  const _more=VIEWS.more;
+  VIEWS.more=function(){ const me=acctMe(); return _more.apply(this,arguments).replace('<div class="hub-grid">','<div class="hub-grid">'+hubCard("account","heart","Your profile",me?("Signed in as "+me.name+". "+acctStatus()):"Sign in, or make a free login, and your things follow you to any device.")); };
+  const _set=VIEWS.settings;
+  VIEWS.settings=function(){ const me=acctMe(); return _set.apply(this,arguments)+`<div class="card"><div class="eyebrow">Your profile · login</div>
+    <p class="tiny" style="margin:8px 0 10px">${me?("Signed in as <b>"+esc(me.name)+"</b>. "+esc(acctStatus())):"Make a free login to keep your things and bring them to another device."}</p><a class="btn pri" href="#/account">${me?"Open your profile":"Create a login or sign in"}</a></div>`; };
+  const _bn=homeBackupNudge;
+  window.homeBackupNudge=homeBackupNudge=function(){ if(acctOn()&&!ACCT.out) return ""; const h=_bn.apply(this,arguments);
+    return h&&acctWhere()&&!acctOn()?h.replace('<button class="btn ghost"','<button class="btn" onclick="acctMode(\'create\')">Create a login</button><button class="btn ghost"'):h; };
+  const _bs=backupStatus;
+  window.backupStatus=backupStatus=function(){ const s=_bs.apply(this,arguments); if(acctOn()&&!ACCT.out&&s.total) return {level:"ok",total:s.total,msg:acctStatus()}; return s; };
+  const _st=setupStepHTML;
+  window.setupStepHTML=setupStepHTML=function(i){
+    let h=_st.apply(this,arguments); if(!acctWhere()||acctOn()) return h;
+    if(i===0) h+=`<div class="ac-have"><span>Already have a login?</span><button class="btn" onclick="acctFromSetup('signin')">Sign in</button></div>`;
+    if(i===SETUP_STEPS-1) h=h.replace('<ul class="su-sum">',`<div class="card" style="margin:0 0 14px;border-left:3px solid var(--gilt)"><b>Make it your own</b><p class="tiny" style="margin:4px 0 10px;color:var(--tx-2)">A free login keeps your notes, marks and place, and brings them to any phone or computer.</p><button class="btn" onclick="acctFromSetup('create')">Create my login</button></div><ul class="su-sum">`);
+    return h;
+  };
+  const _wipe=wipeAll;
+  window.wipeAll=wipeAll=async function(){
+    if(!acctOn()) return _wipe.apply(this,arguments);
+    if(!confirm("This signs you out and erases everything on this device. What’s saved to your login stays there"+(acctUnsaved()?", but some newer things haven’t reached it yet and will be lost":"")+". Continue?")) return;
+    try{ await acctCall("logout",{}); }catch(e){}
+    await store.clear(); prayerKey=null; toast("Everything wiped."); setTimeout(()=>location.reload(),300);
+  };
+})();
+function acctFromSetup(m){ setupKeepName(); try{ store.set("noticeAccepted",Date.now()); }catch(e){} const el=document.getElementById("setup"); if(el) el.remove(); acctMode(m); render(); }
+
+/* ---- getting the app: exact steps for each kind of device ---- */
+const INSTALL_STEPS={
+  android:["Android phone or tablet",["Open The Scroll in <b>Chrome</b>.","Tap the <b>⋮</b> menu at the top right.","Tap <b>Install and create shortcut</b> (some phones say <b>Install app</b> or <b>Add to Home screen</b>).","Tap <b>Install</b>. The Scroll appears with your other apps."]],
+  iphone:["iPhone or iPad",["Open The Scroll in <b>Safari</b>.","Tap <b>Share</b>, the square with an arrow pointing up. If you don’t see it, tap <b>⋯</b> first, then <b>Share</b>.","Scroll down and tap <b>Add to Home Screen</b>. Not in the list? Tap <b>Edit Actions</b> at the bottom and add it.","Turn on <b>Open as Web App</b> if you see it, then tap <b>Add</b>.","Open The Scroll from your Home Screen and sign in there."]],
+  computer:["Windows, Mac or Chromebook",["Open The Scroll in <b>Chrome</b> or <b>Edge</b>.","Click the install icon at the right end of the address bar.","No icon? In Chrome open <b>⋮</b>, then <b>Cast, save and share</b>, then <b>Install page as app</b>. In Edge open <b>⋯</b>, then <b>More tools</b>, <b>Apps</b>, <b>Install this site as an app</b>.","On a Mac with Safari: <b>File</b>, then <b>Add to Dock</b>."]]
+};
+function deviceKind(){ return isIOSDevice()?"iphone":/Android/i.test(navigator.userAgent)?"android":"computer"; }
+function inAppBrowser(){ return /FBAN|FBAV|Instagram|Line\/|musical_ly|BytedanceWebview|TikTok|Snapchat|; wv\)/i.test(navigator.userAgent); }
+const stepsHTML=k=>`<ol class="tiny ac-steps">${INSTALL_STEPS[k][1].map(x=>`<li>${x}</li>`).join("")}</ol>`;
+(function(){
+  const _ic=installCardHTML;
+  window.installCardHTML=installCardHTML=function(){
+    if(isStandalone()||!isHostedHTTPS()) return _ic.apply(this,arguments);
+    const k=deviceKind();
+    if(inAppBrowser()) return `<p class="tiny" style="margin:0 0 8px"><b>First, open this page in ${k==="iphone"?"Safari":"Chrome"}.</b> You’re inside another app’s browser, which can’t install apps. Copy the link and paste it there.</p><button class="btn" onclick="copyText(location.origin+'/');toast('Link copied.')">Copy the link</button>`;
+    if(deferredPrompt) return `<button class="btn pri" onclick="installPWA()">↓ Install The Scroll</button> <a class="btn" href="#/install">Other devices</a>`;
+    return stepsHTML(k)+`<a class="tiny" href="#/install">Steps for other devices</a>`;
+  };
+})();
+VIEWS.install=()=>{
+  const me=deviceKind(), order=[me].concat(Object.keys(INSTALL_STEPS).filter(k=>k!==me));
+  return `<h1 class="h1">Get the app</h1><p class="lead">Put The Scroll on your phone or computer straight from this page. It’s free, there’s no app store, and it opens with no signal.</p>
+  <div class="card" id="installCardBody">${installCardHTML()}</div>
+  ${order.map(k=>`<details class="hp-sec" ${k===me?"open":""}><summary>${INSTALL_STEPS[k][0]}</summary><div class="in">${stepsHTML(k)}</div></details>`).join("")}
+  <p class="tiny muted">The first visit downloads the whole Bible, about 14 MB, so use Wi-Fi if you can.</p>`;
+};
+SCREEN_NAMES.install="Get the app"; try{ TAB_OF.install="more"; }catch(e){}
+(function(){
+  const _more=VIEWS.more;
+  VIEWS.more=function(){ return _more.apply(this,arguments).replace(/(<div class="hub-sec">The app<\/div>\s*<div class="hub-grid">)/,(m)=>m+(isStandalone()?"":hubCard("install","home","Get the app","Put The Scroll on your phone or computer, step by step."))); };
+})();
+HELP_KB.push(
+ {id:"login",t:"Your profile: making a login and signing in",k:"login log in sign in sign up signup account profile create make register password username sync other device phone computer family",
+  a:"Open <b>More → Your profile</b>. Choose a login name and a password, and keep the recovery code you’re given. Then sign in the same way on any other phone or computer, and your notes, marks, prayers and place follow you. You never need a login to read. Your own AI key is never saved to it.",v:"account",b:"Open Your profile"},
+ {id:"forgot",t:"Forgotten password or recovery code",k:"forgot forgotten lost reset password recovery code locked out cant sign in login",
+  a:"On <b>Your profile</b>, tap <b>Sign in → Forgot password</b> and use the recovery code you kept. No code? A device that is still signed in can change the password. We can’t reset it for you, because only you can open what you save.",v:"account",b:"Open Your profile"},
+ {id:"share-device",t:"Sharing one phone or computer",k:"share family two people several persons same phone computer children wife husband profile switch sign out",
+  a:"Give each person their own login. <b>Sign out</b> on <b>Your profile</b> puts your things away, then the next person signs in and sees only theirs.",v:"account",b:"Open Your profile"}
 );
 HELP_IDX=null;
 
