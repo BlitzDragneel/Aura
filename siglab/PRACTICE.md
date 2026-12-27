@@ -1,18 +1,17 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-27 19:01 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-27 19:16 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 966.12 USD** · today +0.00 USD from 0 closed trades · 3 open
-All trades: 34, 53% won, average -0.06R, t -0.46
+**Balance 978.52 USD** · today +12.40 USD from 1 closed trades · 2 open
+All trades: 35, 54% won, average -0.01R, t -0.09
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
-Gold volume-breakout test (E185): 1 of 100 trades closed, average +0.64R. Judged only at 100.
+Gold volume-breakout test (E185): 2 of 100 trades closed, average +1.09R. Judged only at 100.
 
 ## Open now
 
 - US30 BUY 0.09 lot, big move, placed 24 Dec 15:46, entry 50486.8609375, SL 50354.95, targets [50533.66, 50566.05, 50629.83]
-- XAUUSD BUY 0.04 lot, volume breakout, placed 26 Dec 19:01, entry 3647.8, SL 3645.8, targets [3651.8]
 - XAGUSD BUY 0.01 lot, fib pullback, placed 27 Dec 00:01, entry 42.78, SL 42.6, targets [42.87, 42.897, 43.108]
 
 ## What it has learned
@@ -31,9 +30,11 @@ Gold volume-breakout test (E185): 1 of 100 trades closed, average +0.64R. Judged
 | daily bias, with the trend | 1 | 0% | -0.78 | normal |
 | big move, against the trend | 2 | 0% | -0.95 | normal |
 | big move, with the trend | 2 | 0% | -0.64 | normal |
+| volume breakout, with the trend | 1 | 100% | +1.55 | normal |
 
 ## Closed trades, newest first
 
+- 27 Dec 19:02 XAUUSD BUY 0.04 lot: timeout, +31 pips, +12.40 USD. In because: closed above an 8-hour range on 2.1x its normal volume. Closed at the 24-hour limit (timeout); the move stalled (best 2.3R, worst -0.7R).
 - 26 Dec 22:26 BTCUSD BUY 0.02 lot: TP2+BE, +311 pips, +6.22 USD. In because: stretched far below its 4-hour average. Reached TP2 then came back to the entry (best 1.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 220 closed, avg +0.00R, 64% won.
 - 26 Dec 02:02 XAUUSD BUY 0.01 lot: TP1+timeout, +39 pips, +3.93 USD. In because: uptrend, price closed back above its short average after a dip. Closed at the 24-hour limit (TP1+timeout); the move stalled (best 0.8R, worst -0.2R). Lesson so far: trend pullback with the trend: 548 closed, avg +0.05R, 68% won.
 - 26 Dec 00:32 XAGUSD BUY 0.01 lot: TP1+timeout, +11 pips, +5.50 USD. In because: pulled back half of a strong up-leg. Closed at the 24-hour limit (TP1+timeout); the move stalled (best 1.3R, worst -0.5R). Lesson so far: fib pullback with the trend: 304 closed, avg -0.01R, 65% won.
