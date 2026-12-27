@@ -32,6 +32,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from edges.alerts import measured
 from edges.alerts.notify import send
 from edges.auditor import core
 from edges.auditor.data import Prices
@@ -386,12 +387,12 @@ def scout_flags(state_root: Path, S: dict) -> list[str]:
         return []
     lines = []
     for _, r in new.sort_values("t").tail(8).iterrows():
-        kinds = [n for n, c in (("big UP move likely", "flag_up_move"), ("big DOWN move likely", "flag_down_move"),
+        kinds = [n for n, c in (("flagged for a big UP move", "flag_up_move"), ("flagged for a big DOWN move", "flag_down_move"),
                                 ("trend turning UP", "flag_turn_up"), ("trend turning DOWN", "flag_turn_down")) if r[c] == 1]
-        lines.append(f"{r.sym.replace('USDT', '')} {r.close:g}: " + ", ".join(kinds) + f" (up {r.p_up_move:.0%} / down {r.p_down_move:.0%} in 24h)")
+        lines.append(f"{r.sym.replace('USDT', '')} {r.close:g}: " + ", ".join(kinds))
     def fr(k):
         n, h, b = rec[k]
-        return f"{n} scored, {h:.0%} came true vs {b:.0%} normally" if n and h is not None and b is not None else "no scored calls yet"
+        return f"{n} scored, {h:.0%} came true vs {b:.0%} normally" if n >= measured.NEED and h is not None and b is not None else f"{n} scored, too few for a hit rate"
     return ["🔭 Scouts (24-hour forecasts, information only, not trade signals):\n" + "\n".join(lines)
             + f"\nUpScout record: {fr('up_move')}. DownScout record: {fr('down_move')}."]
 

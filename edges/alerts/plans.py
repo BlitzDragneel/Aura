@@ -6,7 +6,10 @@ plan = dict(written, enters, why, out, gain, risk, record, holds, level)
 from __future__ import annotations
 
 import math
+import os
 import re
+
+from edges.alerts import measured
 
 KEYS = ("written", "enters", "why", "out", "gain", "risk", "record", "holds", "level")
 
@@ -56,6 +59,16 @@ def pct(x):
     return f"{abs(float(x)):.1f}%"
 
 
+def upscout_record():
+    """how often its picks came true: the paper bot's folder sits beside the scouts' one. A missing record never stops a plan."""
+    try:
+        from edges.bots import config as C
+        t = measured.upscout(os.path.dirname(os.path.abspath(C.home())))
+        return f". {t}" if t else ""
+    except Exception:
+        return ""
+
+
 def order_why(rule, note):
     n = re.findall(r"-?\d+(?:\.\d+)?(?:e-?\d+)?", note or "")
     try:
@@ -67,7 +80,8 @@ def order_why(rule, note):
             return f"fell {pct(m[1])} in 24 hours while {b[1]}% of all coins were having one of their worst days. Panic across the market often bounces"
         if rule == "upscout_watch":
             m = re.search(r"p_up_move ([\d.]+) >= top-2% threshold ([\d.]+)", note)
-            return f"UpScout gives it a {float(m[1]):.0%} chance of a big rise in 24 hours, and it acts from {float(m[2]):.0%}"
+            float(m[1])
+            return f"UpScout ranks it in the top 2% of its readings for a big rise in 24 hours{upscout_record()}"
         if rule == "climax_a":
             m = re.search(r"fell ([\d.]+) sigma on ([\d.]+)x volume, closed at (\d+)%", note)
             return f"fell {m[1]} times its usual hour on {m[2]} times its usual volume, then closed back up at {m[3]}% of the range. Sellers look spent"

@@ -20,6 +20,8 @@ from pathlib import Path
 
 import httpx
 
+from edges.alerts import measured
+
 ASSETS = ("BTC", "XAU", "XAG")
 LOUD = {"WATCH", "SETUP", "TRIGGERED", "CONFIRMED"}
 
@@ -37,8 +39,9 @@ def changes(state: dict, memory: dict) -> list[str]:
         if st != memory.get(key):
             if st in LOUD:
                 why = (h.get("reasons") or [""])[0]
-                if st == "WATCH":
-                    out.append(f"👀 {name} {hz}: WATCH at {fmt_price(price)}. Big move likely, direction unknown. {why}")
+                if st == "WATCH":                     # a scout's reason already carries its own measured rate: one rate a message
+                    rec = "" if why.startswith("scout:") else "Direction unknown. " + measured.watch((state.get("forward") or {}).get(hz)) + " "
+                    out.append(f"👀 {name} {hz}: WATCH at {fmt_price(price)}. {rec}{why}")
                 else:
                     out.append(f"📣 {name} {hz}: {st} {h.get('direction') or ''} at {fmt_price(price)}. {why}")
             memory[key] = st
@@ -119,11 +122,11 @@ def summary(states: list[dict]) -> str:
         r = s.get("read") or {}
         v, sc = r.get("volatility") or {}, (r.get("scouts") or {}).get("day") or {}
         hz = " · ".join(f"{k} {h.get('state')}" for k, h in (s.get("horizons") or {}).items())
-        p = sc.get("p_big_move")
+        big = measured.big_move(sc.get("measured"), sc.get("horizon") or "4 h")      # what followed, not the chance the scout states
         lines.append(f"{s.get('name', s['asset'])} {fmt_price(r.get('price'))} | 1h trend {((r.get('trend') or {}).get('1h') or {}).get('state', '?')}"
                      f" | vol {v.get('regime', '?')} | typical day range {v.get('day_range_pct_median', '?')}%"
-                     + (f" | big 4h move chance {p * 100:.0f}%" if isinstance(p, (int, float)) else "") + f" | {hz}")
-    lines.append("Calls come only from tested rules. WATCH = move likely, direction unknown.")
+                     + (f" | {big}" if big else "") + f" | {hz}")
+    lines.append("Calls come only from tested rules. WATCH = something to watch, direction unknown.")
     return "\n".join(lines)
 
 

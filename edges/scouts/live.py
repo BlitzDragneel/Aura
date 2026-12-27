@@ -20,6 +20,7 @@ ROOT = os.path.dirname(os.path.dirname(os.path.dirname(os.path.abspath(__file__)
 sys.path.insert(0, os.path.join(ROOT, "omega", "live_api"))
 from omega_live.providers import Crypto, Http, ProviderError  # noqa: E402
 
+from edges.alerts.measured import NEED, NEED_DAYS  # noqa: E402
 from edges.scouts.model import features, H  # noqa: E402
 from edges.scouts.forward import model_digest, update as update_forward  # noqa: E402
 
@@ -143,9 +144,16 @@ def board(allp, meta, state):
                   "over hundreds of scored calls (history: UpScout AUC 0.61, DownScout 0.57 in 2025–26)."]
     else:
         lines.append("Not enough scored predictions yet (needs 50+; each is scored once its horizon has passed: 4 h fast, 24 h hourly).")
+    rows = []
+    for t in ("up_move", "down_move"):                       # the chance it stated beside what came: read the second one
+        for band, g in s.groupby(pd.cut(s[f"p_{t}"], [-.001, .1, .2, .3, 1], labels=["up to 10%", "10% to 20%", "20% to 30%", "over 30%"]), observed=True):
+            if len(g) >= NEED and g.time.astype(str).str[:10].nunique() >= NEED_DAYS:
+                rows.append(f"| {'UpScout' if t == 'up_move' else 'DownScout'} | {band} | {g[f'y_{t}'].mean():.1%} | {len(g)} |")
+    if rows:
+        lines += ["", "## What it said, and what came", "", "| Scout | it said | it came | scored |", "|---|---|---|---|"] + rows
     last = allp[allp.time == allp.time.max()].sort_values("p_up_move", ascending=False)
     lines += ["", f"## Latest call ({allp.time.max()[:16]} UTC)", "",
-              f"| coin | P(up move {'4h' if FAST else '24h'}) | P(down move {'4h' if FAST else '24h'}) | P(trend turns up) | P(trend turns down) | flags |", "|---|---|---|---|---|---|"]
+              f"| coin | says up move {'4h' if FAST else '24h'} | says down move {'4h' if FAST else '24h'} | says trend turns up | says trend turns down | flags |", "|---|---|---|---|---|---|"]
     for _, r in last.iterrows():
         fl = " ".join(n for n, k in (("UP", "flag_up_move"), ("DOWN", "flag_down_move"), ("TURN↑", "flag_turn_up"),
                                      ("TURN↓", "flag_turn_down")) if r[k] == 1)

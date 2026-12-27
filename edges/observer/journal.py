@@ -61,6 +61,16 @@ def market_day(h, day):
                 active_session=str(by_sess.idxmax()))
 
 
+def call_rate(x):
+    """the candle memory's call with how often calls like it were right (not the chance it states)"""
+    m = x.get("measured")
+    if not m:
+        return ""
+    if m.get("rate") is None:
+        return f" (only {m.get('n', 0)} calls scored, too few for a hit rate)"
+    return f" ({'calls like it' if m.get('like') else 'its calls'} were right {m['rate']:.0%} of {m['n']})"
+
+
 def main(state_dir, day=None):
     root = Path(state_dir)
     jd = root / "journal"; jd.mkdir(parents=True, exist_ok=True)
@@ -169,7 +179,7 @@ def main(state_dir, day=None):
             x = r.get("latest", {})
             fw = f"{r.get('scored', 0)} scored" + (f", right {r['all_right']:.0%}" if "all_right" in r else "") + \
                  (f"; its CALLS right {r['calls_right']:.0%} of {r['calls_scored']}" if "calls_right" in r else f"; {r.get('calls_scored', 0)} calls scored")
-            L.append(f"- {MARKETS.get(sym, sym)}: now {x.get('call')} (P up next hour {x.get('p_up1h')}, P right {x.get('p_right')}); record: {fw}")
+            L.append(f"- {MARKETS.get(sym, sym)}: now {x.get('call')}{call_rate(x)}; record: {fw}")
         mf = Path(state_dir) / "memory" / "mistakes.csv"
         if mf.exists():
             M = pd.read_csv(mf); M = M[M.bar.astype(str).str[:10] == str(day)]

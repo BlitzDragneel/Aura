@@ -22,6 +22,7 @@ from pathlib import Path
 import numpy as np
 import pandas as pd
 
+from edges.alerts import measured
 from edges.assetbots import machine, market, notebook, rules
 from edges.assetbots.scout import ScoutReader
 
@@ -304,8 +305,7 @@ class AssetBot:
         v, rs = read.get("volatility", {}), []
         sc = (read.get("scouts") or {}).get(horizon if horizon != "hold" else "swing") or {}
         if horizon in ("day", "swing") and sc.get("flag"):
-            rs.append(f"scout: {sc['p_big_move']:.0%} chance of a big move in {sc['horizon']} (top of its range; "
-                      "direction unknown)")
+            rs.append(f"scout: top of its range, direction unknown; {measured.big_move(sc.get('measured'), sc['horizon'])}")
         if horizon == "day":
             p = v.get("atr1h_pctile")
             if p is not None and p >= 90:
@@ -338,6 +338,10 @@ class AssetBot:
         self._extra = {}
         scouts = self.scouts.read(bars, self.spec)
         read = market.read(bars, now, self.spec, quote, funding, scouts)
+        for hz in ("day", "swing"):                       # beside the scout's own chance: how often a big move really followed
+            sc = (read.get("scouts") or {}).get(hz)
+            if isinstance(sc, dict) and sc.get("p_big_move") is not None:
+                sc["measured"] = measured.rate(measured.desk_rows(self.dir, hz), sc["p_big_move"])
         approved = rules.load_approved() if self.approved is None else self.approved
 
         # 3. open calls

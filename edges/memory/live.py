@@ -23,6 +23,7 @@ import httpx
 import numpy as np
 import pandas as pd
 
+from edges.alerts import measured
 from edges.alerts.notify import send
 from edges.memory import bigmove
 from edges.memory.features import RICH, describe_rich, outcomes
@@ -195,6 +196,8 @@ def summary(C):
     last = C.iloc[-1]
     r["latest"] = dict(bar=str(C.index[-1]), call=last.call, p_right=None if pd.isna(last.p_right) else round(float(last.p_right), 3),
                        p_up1h=round(float(last.p_up1h), 3), p_big4h=round(float(last.p_big4h), 3), med1h_pct=round(float(last.med1h_pct), 3))
+    if last.call != "no call" and not pd.isna(last.p_right):         # how often calls like this one were right, beside what it says of itself
+        r["latest"]["measured"] = measured.rate(((t.date(), p, ok == 1) for t, p, ok in zip(calls.index, calls.p_right, calls.right)), float(last.p_right), .025)
     return r
 
 
