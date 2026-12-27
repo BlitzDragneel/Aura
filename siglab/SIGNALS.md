@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 23:01 UTC
+Updated 2026-12-27 23:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Updated 2026-12-27 23:01 UTC
 | AVAXUSD S7 | 20 | -0.053 | -0.28 | 0.65 | PAPER |
 | BNBUSD S1 | 42 | -0.074 | -0.52 | 0.595 | PAPER |
 | BNBUSD S2 | 42 | 0.15 | 1.38 | 0.81 | PROMISING |
-| BNBUSD S3 | 39 | -0.2 | -1.5 | 0.538 | PAPER |
+| BNBUSD S3 | 40 | -0.223 | -1.69 | 0.525 | PAPER |
 | BNBUSD S4 | 43 | -0.301 | -2.51 | 0.535 | PAPER |
 | BNBUSD S5 | 23 | 0.076 | 0.46 | 0.739 | PROMISING |
 | BNBUSD S6 | 30 | 0.031 | 0.21 | 0.7 | PROMISING |
@@ -87,7 +87,7 @@ Updated 2026-12-27 23:01 UTC
 | US30 S4 | 17 | 0.174 | 0.79 | 0.706 | PROMISING |
 | US30 S5 | 14 | 0.414 | 1.36 | 0.714 | PAPER |
 | US30 S6 | 13 | 0.229 | 0.66 | 0.692 | PAPER |
-| US30 S7 | 13 | 0.295 | 0.59 | 0.462 | PAPER |
+| US30 S7 | 14 | 0.254 | 0.54 | 0.429 | PAPER |
 | XAGUSD S1 | 42 | -0.017 | -0.15 | 0.595 | PAPER |
 | XAGUSD S2 | 42 | -0.283 | -2.59 | 0.5 | PAPER |
 | XAGUSD S3 | 40 | 0.04 | 0.38 | 0.675 | PROMISING |
@@ -112,7 +112,7 @@ Updated 2026-12-27 23:01 UTC
 
 ## Latest signals
 
-- 27 Dec 21:45 BNBUSD buy S3 @ 466.8 SL 464.12 → open
+- 27 Dec 21:45 BNBUSD buy S3 @ 466.8 SL 464.12 → closed SL -1.11R. Stopped out after 83 min. Price never reached TP1 (best was 0.8R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 228 closed, avg -0.01R, 64% won.
 - 27 Dec 13:45 DOGEUSD sell S7 @ 0.0482 SL 0.048498 → closed SL -1.09R. Stopped out after 25 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: big move with the trend: 183 closed, avg +0.13R, 73% won.
 - 27 Dec 10:00 DOGEUSD sell S1 @ 0.04872 SL 0.049026 → closed SL -1.09R. Stopped out after 117 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.7R). Lesson so far: trend pullback with the trend: 570 closed, avg +0.03R, 67% won.
 - 27 Dec 09:30 LTCUSD sell S3 @ 42.34 SL 42.614 → closed SL -1.09R. Stopped out after 144 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). Lesson so far: stretch fade with the trend: 226 closed, avg -0.01R, 64% won.

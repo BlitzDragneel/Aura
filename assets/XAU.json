@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-27T23:01:10.340423+00:00",
+ "asof": "2026-12-27T23:15:53.740753+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3650.6,
-  "bar": "2026-12-27T22:45:00+00:00",
+  "price": 3637.2,
+  "bar": "2026-12-27T23:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 3650.6,
-    "ma20": 3652.125,
-    "ma50": 3650.348,
-    "slope_atr": -0.03,
-    "bar": "2026-12-27T22:45:00+00:00"
+    "close": 3637.2,
+    "ma20": 3651.4449999999997,
+    "ma50": 3650.13,
+    "slope_atr": -0.24,
+    "bar": "2026-12-27T23:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -93,14 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 0.08,
   "spot": {
-   "price": 3636.3955,
-   "bid": 3636.078,
-   "ask": 3636.713,
-   "spread": 0.635,
-   "age_s": 176470,
-   "stale": true,
-   "note": "market closed or feed paused",
-   "source": "swissquote"
+   "price": 3629.775,
+   "bid": 3629.456,
+   "ask": 3630.094,
+   "spread": 0.638,
+   "age_s": 0,
+   "stale": false,
+   "note": null,
+   "source": "swissquote",
+   "perp_premium_pct": 0.205
   },
   "funding": {
    "rate": 0.0,
@@ -121,11 +122,11 @@
     "label": "own scout on PAXG/USDT spot hourly (24/7 gold-backed token, a proxy); validation AUC 0.67/0.71 (up/down); UNTESTED as a trading signal",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.097,
-     "n": 362,
+     "rate": 0.096,
+     "n": 363,
      "like": true,
      "all": 0.123,
-     "all_n": 1009
+     "all_n": 1010
     }
    },
    "swing": {
@@ -145,7 +146,7 @@
      "n": 601,
      "like": true,
      "all": 0.215,
-     "all_n": 989
+     "all_n": 990
     }
    }
   }
@@ -269,8 +270,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3650.6; volatility regime normal (hourly ATR 0.086% of price, 28.8th percentile).",
-    "Spot XAUUSD 3636.40 (stale: market closed)."
+    "Price 3637.2; volatility regime normal (hourly ATR 0.086% of price, 28.8th percentile).",
+    "Spot XAUUSD 3629.78; the perpetual trades +0.20% from spot."
    ]
   },
   {
@@ -280,6 +281,6 @@
    ]
   }
  ],
- "runs": 4155,
+ "runs": 4156,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

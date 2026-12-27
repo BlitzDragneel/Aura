@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-27T23:01:05.011167+00:00",
+ "asof": "2026-12-27T23:15:49.455923+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 49554.6,
-  "bar": "2026-12-27T22:45:00+00:00",
+  "price": 49209.7,
+  "bar": "2026-12-27T23:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 49554.6,
-    "ma20": 49924.67,
-    "ma50": 49867.944,
-    "slope_atr": -0.36,
-    "bar": "2026-12-27T22:45:00+00:00"
+    "close": 49209.7,
+    "ma20": 49875.034999999996,
+    "ma50": 49856.935999999994,
+    "slope_atr": -0.45,
+    "bar": "2026-12-27T23:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.12,
   "funding": {
-   "rate": 3.36252448082e-05,
+   "rate": 3.16888472008e-05,
    "next_time": 1798416000000,
    "source": "okx-swap"
   },
@@ -100,21 +100,21 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.562,
+    "p_big_move": 0.576,
     "flag": true,
     "detail": {
-     "p_up_move": 0.356,
-     "p_down_move": 0.206
+     "p_up_move": 0.336,
+     "p_down_move": 0.24
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.133,
-     "n": 1009,
+     "n": 1010,
      "like": false,
      "all": 0.133,
-     "all_n": 1009
+     "all_n": 1010
     }
    },
    "swing": {
@@ -134,7 +134,7 @@
      "n": 135,
      "like": true,
      "all": 0.214,
-     "all_n": 989
+     "all_n": 990
     }
    }
   }
@@ -145,7 +145,7 @@
    "since": "2026-12-27T20:45:52.585322+00:00",
    "previous": "WATCH",
    "reasons": [
-    "scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1009 readings here",
+    "scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1010 readings here",
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
    "plain": "Big-move risk, direction unknown. Watch only: no tested rule is calling a trade.",
@@ -368,7 +368,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 49554.6; volatility regime normal (hourly ATR 0.857% of price, 34.8th percentile).",
+    "Price 49209.7; volatility regime normal (hourly ATR 0.857% of price, 34.8th percentile).",
     "Bitcoin trades 24/7; weekend liquidity is thinner."
    ]
   },
@@ -379,6 +379,6 @@
    ]
   }
  ],
- "runs": 4155,
+ "runs": 4156,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
