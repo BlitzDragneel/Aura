@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 06:01 UTC
+Updated 2026-12-27 06:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@ Updated 2026-12-27 06:01 UTC
 | SUIUSD S1 | 42 | 0.148 | 1.18 | 0.738 | PROMISING |
 | SUIUSD S2 | 42 | 0.037 | 0.29 | 0.667 | PROMISING |
 | SUIUSD S3 | 40 | -0.043 | -0.35 | 0.675 | PAPER |
-| SUIUSD S4 | 41 | -0.056 | -0.46 | 0.659 | PAPER |
+| SUIUSD S4 | 42 | -0.08 | -0.66 | 0.643 | PAPER |
 | SUIUSD S5 | 24 | 0.09 | 0.55 | 0.708 | PROMISING |
 | SUIUSD S6 | 30 | -0.185 | -1.15 | 0.533 | PAPER |
 | SUIUSD S7 | 19 | 0.048 | 0.25 | 0.684 | PROMISING |
@@ -116,7 +116,7 @@ Updated 2026-12-27 06:01 UTC
 - 27 Dec 04:30 BTCUSD sell S1 @ 49232.5 SL 49481.37 → open
 - 27 Dec 04:30 XAGUSD buy S7 @ 42.79 SL 42.61 → open
 - 27 Dec 04:15 BNBUSD buy S2 @ 468.1 SL 466.24 → open
-- 27 Dec 03:45 SUIUSD sell S4 @ 0.5638 SL 0.568193 → open
+- 27 Dec 03:45 SUIUSD sell S4 @ 0.5638 SL 0.568193 → closed SL -1.07R. Stopped out after 149 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 319 closed, avg -0.01R, 65% won.
 - 27 Dec 03:45 ETHUSD sell S4 @ 1578.9 SL 1587.39 → open
 - 27 Dec 03:30 BNBUSD sell S4 @ 466.49 SL 468.32 → closed SL -1.15R. Stopped out after 37 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 258 closed, avg -0.13R, 64% won.
 - 27 Dec 02:45 XAGUSD buy S3 @ 42.74 SL 42.56 → open
