@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 01:01 UTC
+Updated 2026-12-27 01:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2026-12-27 01:01 UTC
 
 ## Latest signals
 
+- 27 Dec 01:15 LTCUSD sell S1 @ 42.01 SL 42.266 → open
+- 27 Dec 01:15 DOGEUSD sell S2 @ 0.04853 SL 0.048813 → open
+- 27 Dec 01:15 BTCUSD buy S4 @ 49195.0 SL 48947.41 → open
 - 27 Dec 01:00 SUIUSD sell S2 @ 0.5643 SL 0.568643 → open
 - 27 Dec 01:00 LINKUSD buy S4 @ 7.777 SL 7.7316 → open
 - 27 Dec 01:00 AVAXUSD buy S4 @ 5.723 SL 5.6896 → open
@@ -169,6 +172,3 @@ Updated 2026-12-27 01:01 UTC
 - 26 Dec 00:30 XAGUSD buy S4 @ 42.78 SL 42.6 → closed timeout -0.12R. Closed at the 24-hour limit (timeout); the move stalled (best 0.3R, worst -0.3R). Lesson so far: fib pullback with the trend: 314 closed, avg -0.02R, 65% won.
 - 26 Dec 00:30 XAGUSD buy S1 @ 42.78 SL 42.6 → closed timeout -0.12R. Closed at the 24-hour limit (timeout); the move stalled (best 0.3R, worst -0.3R). Lesson so far: trend pullback with the trend: 559 closed, avg +0.03R, 67% won.
 - 26 Dec 00:15 DOGEUSD buy S4 @ 0.05002 SL 0.049552 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 304 closed, avg -0.01R, 65% won.
-- 26 Dec 00:15 XRPUSD buy S4 @ 0.8151 SL 0.807686 → closed SL -1.06R. Stopped out after 173 min. Price never reached TP1 (best was 0.8R in favour, TP1 needed 0.8R). Lesson so far: fib pullback with the trend: 310 closed, avg -0.01R, 65% won.
-- 26 Dec 00:15 BNBUSD buy S4 @ 466.46 SL 463.32 → closed SL -1.09R. Stopped out after 158 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.9R). Lesson so far: fib pullback with the trend: 308 closed, avg -0.01R, 65% won.
-- 26 Dec 00:15 SOLUSD buy S4 @ 61.13 SL 60.629 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 304 closed, avg -0.01R, 65% won.
