@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-27 14:01 UTC
+Updated 2026-12-27 14:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -38,7 +38,7 @@ Updated 2026-12-27 14:01 UTC
 | DOGEUSD S4 | 42 | -0.109 | -0.88 | 0.619 | PAPER |
 | DOGEUSD S5 | 23 | -0.09 | -0.51 | 0.609 | PAPER |
 | DOGEUSD S6 | 30 | -0.016 | -0.11 | 0.7 | PAPER |
-| DOGEUSD S7 | 22 | -0.106 | -0.7 | 0.682 | PAPER |
+| DOGEUSD S7 | 23 | -0.149 | -0.98 | 0.652 | PAPER |
 | ETHUSD S1 | 42 | -0.072 | -0.56 | 0.619 | PAPER |
 | ETHUSD S2 | 42 | 0.063 | 0.57 | 0.762 | PROMISING |
 | ETHUSD S3 | 41 | 0.062 | 0.43 | 0.659 | PROMISING |
@@ -112,7 +112,7 @@ Updated 2026-12-27 14:01 UTC
 
 ## Latest signals
 
-- 27 Dec 13:45 DOGEUSD sell S7 @ 0.0482 SL 0.048498 → open
+- 27 Dec 13:45 DOGEUSD sell S7 @ 0.0482 SL 0.048498 → closed SL -1.09R. Stopped out after 25 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: big move with the trend: 183 closed, avg +0.13R, 73% won.
 - 27 Dec 10:00 DOGEUSD sell S1 @ 0.04872 SL 0.049026 → closed SL -1.09R. Stopped out after 117 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.7R). Lesson so far: trend pullback with the trend: 570 closed, avg +0.03R, 67% won.
 - 27 Dec 09:30 LTCUSD sell S3 @ 42.34 SL 42.614 → closed SL -1.09R. Stopped out after 144 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). Lesson so far: stretch fade with the trend: 226 closed, avg -0.01R, 64% won.
 - 27 Dec 08:30 LTCUSD buy S2 @ 42.11 SL 41.841 → closed TP3 +0.91R. TP3 after 75 min (best 1.5R, worst -0.1R). Lesson so far: breakout against the trend: 240 closed, avg -0.16R, 61% won.
