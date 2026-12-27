@@ -129227,6 +129227,68 @@
    ],
    "day": "2026-12-27",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "ADAUSD-S4-1798330500000",
+   "symbol": "ADAUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798330500000,
+   "ref_price": 0.1265,
+   "stop": 0.127457,
+   "targets": [
+    0.126,
+    0.1256,
+    0.1248
+   ],
+   "R": 0.0009571,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-27",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "SUIUSD-S1-1798330500000",
+   "symbol": "SUIUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798330500000,
+   "ref_price": 0.5687,
+   "stop": 0.572986,
+   "targets": [
+    0.56576,
+    0.564401,
+    0.561701
+   ],
+   "R": 0.0042857,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-27",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -130132,7 +130194,7 @@
    "win": 0.661,
    "total_R": -62.21
   },
-  "open": 11
+  "open": 13
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -130684,15 +130746,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S2 against": {
-   "state": "muted",
-   "n": 123,
-   "avg_R": -0.262,
-   "t": -4.14,
-   "win": 0.472,
-   "total_R": -32.26,
-   "signals": 239
-  },
   "S7 against": {
    "state": "muted",
    "n": 43,
@@ -130710,6 +130763,15 @@
    "win": 0.575,
    "total_R": -11.39,
    "signals": 255
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 123,
+   "avg_R": -0.262,
+   "t": -4.14,
+   "win": 0.472,
+   "total_R": -32.26,
+   "signals": 239
   }
  },
  "adapt_log": [
