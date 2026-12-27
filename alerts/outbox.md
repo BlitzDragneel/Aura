@@ -4977,3 +4977,10 @@ Market now: trend up, volatility low, London session
 ⚡ Bitcoin: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~49515.1
 Market now: trend down, volatility low, London session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.26R). Logged and scored anyway.
+
+## 2026-12-27 11:01:28 UTC
+🌅 OMEGA morning read
+Bitcoin 49,764.10 | 1h trend flat | vol quiet | typical day range 4.44% | big 4h move chance 30% | day WATCH · swing WATCH · hold CONFIRMED
+Gold 3,648.10 | 1h trend up | vol quiet | typical day range 2.07% | big 4h move chance 2% | day WATCH · swing WAIT · hold WAIT
+Silver 42.80 | 1h trend up | vol quiet | typical day range 3.89% | big 4h move chance 55% | day WATCH · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = move likely, direction unknown.
