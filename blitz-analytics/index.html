@@ -1,0 +1,51 @@
+<!doctype html><meta charset=utf-8><meta name=viewport content="width=device-width,initial-scale=1"><title>Blitz Analytics | Statement review</title>
+<style>
+*{box-sizing:border-box}body{background:#eef3f5;color:#122943;font:16px/1.5 system-ui;margin:0}main{max-width:820px;margin:auto;background:white;padding:5%}header{border-top:6px solid #047965;padding-top:14px;color:#047965;font-weight:800;letter-spacing:2px}h1{font-size:clamp(25px,5vw,38px);line-height:1.1}section{display:grid;grid-template-columns:1fr 1fr;gap:8px}article{background:#102c45;color:white;padding:16px;border-radius:9px}b{display:block;font-size:24px;color:#88eed5}table{width:100%;border-collapse:collapse;font-size:14px}td,th{text-align:right;border-bottom:1px solid #ccd9df;padding:9px 2px}td:first-child,th:first-child{text-align:left;overflow-wrap:anywhere}aside,details{background:#edf8f5;padding:16px;margin:20px 0}textarea{width:100%;height:155px}button,input{font:inherit;padding:8px;max-width:100%;margin:4px 0}button{background:#047965;color:white;border:0;border-radius:6px}small{color:#536578}summary{cursor:pointer}#err{color:maroon}@media print{details,button{display:none}main{padding:0}*{print-color-adjust:exact}body{background:white;font-size:14px}article{padding:10px}}
+</style><main><header>BLITZ / ANALYTICS</header>
+<details><summary>Review your own records · processed locally</summary>
+<p>Paste up to 5,000 settled results in order, oldest first. Use one currency. Each line needs a category, signed profit or loss before costs, and costs. No header or commas within fields. For bets subtract the stake from total payout. For results already net of fees, enter zero costs and select net mode. Exclude transfers and open positions. Remove personal details.</p>
+<label>Currency <input id="cc" value="USD" size=5 maxlength=6></label>
+<label><input type=checkbox id="net"> Already net</label>
+<p><label>Import three-column CSV without headers <input id="file" type=file accept=".csv"></label></p><textarea id="data" aria-label="Statement rows"></textarea>
+<button id="run">Build report</button> <button onclick="location.reload()">Reset demo</button><div id="err" role=alert></div></details>
+<div id="report"></div><button id="print" onclick="window.print()">Print / Save PDF</button></main>
+<script>
+const el=id=>document.getElementById(id),demo='Crypto,30,2\nForex,20,2\nCrypto,-40,2\nForex,10,2\nCrypto,-15,2'
+el('data').value=demo
+function build(){
+let raw=el('data').value.trim(),cc=el('cc').value.trim().toUpperCase(),net=el('net').checked,sample=raw===demo
+let series=[0],total=0,fees=0,peak=0,dd=0,w=0,groups=new Map(),lines=raw.split(/\r?\n/)
+if(!/^[A-Z]{3,6}$/.test(cc)||lines.length>5000)throw Error('Check currency or row count.')
+for(let [i,row] of lines.entries()){
+let a=row.split(',').map(x=>x.trim()),[k,g,f]=a
+if(a.length!==3||!/^[a-zA-Z0-9 ._/-]{1,24}$/.test(k)||!/^[-+]?\d{1,9}(\.\d{1,2})?$/.test(g)||!/^\d{1,9}(\.\d{1,2})?$/.test(f)||net&&+f)throw Error('Check row '+(i+1)+'. Use category, result, costs with up to two decimals. Net mode requires zero costs.')
+let fee=Math.round(f*100),v=Math.round(g*100)-fee
+total+=v;fees+=fee;peak=Math.max(total,peak);dd=Math.max(dd,peak-total);w+=v>0
+series.push(total)
+let z=groups.get(k)||[0,0,0];z[0]++;z[1]+=v>0;z[2]+=v;groups.set(k,z)
+}
+let money=x=>(x/100).toFixed(2),n=lines.length
+el('report').innerHTML='<p>'+(sample?'ILLUSTRATIVE SAMPLE • FICTIONAL DATA':'USER-SUPPLIED RECORDS • UNVERIFIED')+' / '+cc+'</p><h1>'+w+' of '+n+' profitable. '+(total<0?'Still down ':total>0?'Up ':'Break-even ')+money(Math.abs(total))+' '+cc+'.</h1><section>'+[['Net result',money(total)],['Profitable rows',(100*w/n).toFixed(1)+'%'],['Largest drawdown',money(dd)],['Average per row',money(total/n)]].map(([a,b])=>'<article>'+a+'<b>'+b+'</b></article>').join('')+'</section><aside>'+(net?'Reported results already include costs. No further fees deducted.':'Before costs, the result was '+money(total+fees)+' '+cc+'. Costs of '+money(fees)+' '+cc+' brought it to '+money(total)+' '+cc+'.')+'</aside><h3>Where the result came from</h3><table><tr><th>Category</th><th>Rows</th><th>Profitable</th><th>Net</th></tr>'+[...groups].map(([k,[a,b,c]])=>'<tr><td>'+k+'</td><td>'+a+'</td><td>'+b+'</td><td>'+money(c)+'</td></tr>').join('')+'</table><p>'+(sample?'Crypto contributed a 31.00 loss while forex gained 26.00. Check whether the 42.00 net loss followed the original risk limit. Five entries cannot establish which market performs better.':'Check the totals against the original statement. Review missing rows and duplicated fees before drawing conclusions.')+'</p><small>Drawdown measures the largest decline from a prior peak in cumulative settled results, starting at zero. Flat rows count in the denominator. Historical summary only. No forecast or trading recommendations.</small>'+(sample?'<aside><strong>Get your own statement review · TT$100</strong><br>Up to 50 settled bets or trades in one currency. Includes a PDF breakdown and one written observation. Reply REVIEW to the sender for a format check.</aside>':'')
+const lo=Math.min(...series), hi=Math.max(...series)
+const y=value=>95-90*(value-lo)/(hi-lo||1)
+const points=series.map((v,i)=>[i*500/n,y(v)].join(',')).join(' ')
+el('report').querySelector('section').insertAdjacentHTML('afterend',
+ '<h3>Cumulative net result · '+cc+'</h3><svg viewBox="0 0 500 100" role="img" aria-label="Running net result from zero"><path stroke="#8899aa" stroke-dasharray="4 4" d="M0 '+y(0)+'h500"/><polyline stroke="#047965" stroke-width="2" fill="none" points="'+points+'"/></svg>')
+el('err').textContent='';el('print').hidden=false}
+document.querySelector('details').oninput=()=>{el('report').innerHTML='';el('print').hidden=true}
+el('file').onchange=async()=>{
+ const file=el('file').files[0]
+ if(!file)return
+ el('data').value=''
+ el('run').disabled=true
+ el('file').disabled=true
+ try{
+  if(file.size>500000)throw Error('Maximum file size is 500 KB.')
+  el('data').value=await file.text()
+  el('err').textContent='Confirm currency and fee mode before building.'
+ }catch(e){el('err').textContent=e.message}
+ finally{el('run').disabled=false;el('file').disabled=false}
+}
+el('run').onclick=()=>{try{build();document.querySelector('details').open=false}catch(e){el('err').textContent=e.message}}
+build()
+</script>
