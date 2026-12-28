@@ -1,38 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 994.34,
- "open": [
-  {
-   "signal": {
-    "id": "XAGUSD-S4-1798419600000",
-    "symbol": "XAGUSD",
-    "setup": "S4",
-    "side": "sell",
-    "why": "bounced back half of a strong down-leg",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "expanding",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798419600000,
-    "ref_price": 42.78,
-    "stop": 42.96,
-    "targets": [
-     42.69,
-     42.663,
-     42.636
-    ],
-    "R": 0.18,
-    "basis": null
-   },
-   "placed_ms": 1798419674049,
-   "lots": 0.01,
-   "cell": "S4 with",
-   "fill": 42.71
-  }
- ],
+ "balance": 980.34,
+ "open": [],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -736,6 +705,25 @@
    "R": 1.158,
    "why_in": "stretched far below its 4-hour average",
    "why_out": "TP3 after 16 min (best 1.5R, worst -0.1R). Lesson so far: stretch fade with the trend: 231 closed, avg -0.01R, 64% won."
+  },
+  {
+   "id": "XAGUSD-S4-1798419600000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S4",
+   "cell": "S4 with",
+   "lots": 0.01,
+   "placed_ms": 1798419674049,
+   "fill": 42.71,
+   "stop": 42.96,
+   "outcome": "SL",
+   "closed_ms": 1798420140000,
+   "pips": -28.0,
+   "usd": -14.0,
+   "balance": 980.34,
+   "R": -1.556,
+   "why_in": "bounced back half of a strong down-leg",
+   "why_out": "Stopped out after 7 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 325 closed, avg -0.01R, 65% won."
   }
  ],
  "skipped": [
@@ -1153,6 +1141,11 @@
    "id": "XAUUSD-S4-1798419600000",
    "ms": 1798420024693,
    "why": "too late: price had passed the stop or first target"
+  },
+  {
+   "id": "BTCUSD-S4-1798420500000",
+   "ms": 1798420571160,
+   "why": "benched: fib pullback against the trend keeps losing"
   }
  ],
  "seen": [
@@ -1276,6 +1269,7 @@
   "XAGUSD-S7-1798416000000",
   "XAUUSD-S2-1798416900000",
   "XAUUSD-S4-1798419600000",
-  "XAGUSD-S4-1798419600000"
+  "XAGUSD-S4-1798419600000",
+  "BTCUSD-S4-1798420500000"
  ]
 }
