@@ -3,7 +3,7 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-28T01:01:07.587483+00:00",
+ "asof": "2026-12-28T01:06:58.396302+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
@@ -93,15 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.56,
   "spot": {
-   "price": 42.58555,
-   "bid": 42.5585,
-   "ask": 42.6126,
-   "spread": 0.0541,
+   "price": 42.77005,
+   "bid": 42.7415,
+   "ask": 42.7986,
+   "spread": 0.0571,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.457
+   "perp_premium_pct": 0.023
   },
   "funding": {
    "rate": 0.0,
@@ -125,8 +125,8 @@
      "rate": 0.138,
      "n": 327,
      "like": true,
-     "all": 0.132,
-     "all_n": 1011
+     "all": 0.131,
+     "all_n": 1012
     }
    },
    "swing": {
@@ -142,11 +142,11 @@
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.55/0.47 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.251,
-     "n": 315,
+     "rate": 0.25,
+     "n": 316,
      "like": true,
      "all": 0.268,
-     "all_n": 991
+     "all_n": 992
     }
    }
   }
@@ -271,7 +271,7 @@
    "title": "Right now",
    "lines": [
     "Price 42.78; volatility regime normal (hourly ATR 0.346% of price, 32.1th percentile).",
-    "Spot XAGUSD 42.59; the perpetual trades +0.46% from spot."
+    "Spot XAGUSD 42.77; the perpetual trades +0.02% from spot."
    ]
   },
   {
@@ -281,6 +281,6 @@
    ]
   }
  ],
- "runs": 4163,
+ "runs": 4164,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
