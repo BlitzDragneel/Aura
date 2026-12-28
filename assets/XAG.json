@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-28T22:01:15.029382+00:00",
+ "asof": "2026-12-28T22:16:01.132790+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 41.98,
-  "bar": "2026-12-28T21:45:00+00:00",
+  "price": 41.95,
+  "bar": "2026-12-28T22:00:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 41.98,
-    "ma20": 41.87,
-    "ma50": 41.8534,
-    "slope_atr": 0.4,
-    "bar": "2026-12-28T21:45:00+00:00"
+    "close": 41.95,
+    "ma20": 41.87349999999999,
+    "ma50": 41.856399999999994,
+    "slope_atr": 0.46,
+    "bar": "2026-12-28T22:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -97,14 +97,13 @@
    "bid": 41.8722,
    "ask": 41.9308,
    "spread": 0.0586,
-   "age_s": 75,
-   "stale": false,
-   "note": null,
-   "source": "swissquote",
-   "perp_premium_pct": 0.187
+   "age_s": 961,
+   "stale": true,
+   "note": "market closed or feed paused",
+   "source": "swissquote"
   },
   "funding": {
-   "rate": 0.0002306905718549,
+   "rate": 0.0001918717666371,
    "next_time": 1798502400000,
    "source": "okx-swap"
   },
@@ -122,11 +121,11 @@
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.57/0.61 (up/down); UNTESTED as a trading signal",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.12,
-     "n": 426,
+     "rate": 0.119,
+     "n": 427,
      "like": true,
      "all": 0.133,
-     "all_n": 1032
+     "all_n": 1033
     }
    },
    "swing": {
@@ -146,7 +145,7 @@
      "n": 148,
      "like": true,
      "all": 0.283,
-     "all_n": 1012
+     "all_n": 1013
     }
    }
   }
@@ -270,8 +269,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 41.98; volatility regime normal (hourly ATR 0.495% of price, 36.6th percentile).",
-    "Spot XAGUSD 41.90; the perpetual trades +0.19% from spot."
+    "Price 41.95; volatility regime normal (hourly ATR 0.495% of price, 36.6th percentile).",
+    "Spot XAGUSD 41.90 (stale: market closed)."
    ]
   },
   {
@@ -281,6 +280,6 @@
    ]
   }
  ],
- "runs": 4250,
+ "runs": 4251,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
