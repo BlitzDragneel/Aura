@@ -81,5 +81,7 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] Oil shocks, US30 and gold, with or against for 20 sessions: E248, all four FAIL; the published rule (sell shares after oil jumps) lost in every period
 - [x] Do gold miners lead gold, 10 sessions: E249, both FAIL. Going with the miners earned a little in all three periods (t 1.65, bar 3) but lost on silver
 - [x] Bitcoin 3 days before and after the monthly CME futures expiry: E250, all four FAIL
-- [ ] Money hiding in safe shares: utilities (XLU, Yahoo, from Dec 1998) against SPY over 20 sessions, top or bottom tenth of the last 250; NAS100 and US30 bought or sold for 20 sessions. Second set: foreign indices at their next close
-- [ ] The winter half-year (published: shares earn most from November to April): US30 (from 1950 if Yahoo has it, else 1992) and NAS100 held from the last October close to the last April close, against the summer half; about 35 to 75 trades, so judge the gap between halves too. Second set: foreign indices
+- [x] Money hiding in safe shares (XLU against SPY), NAS100 and US30 for 20 sessions: E251, all four FAIL
+- [x] The winter half-year, NAS100 and US30: E252, both FAIL; since 2005 winter earned less than the market's average days
+- [ ] A sudden rise of the yen (JPY=X, Yahoo; carry trades being closed): the dollar's 5-day fall against it in the top tenth of the last 250; NAS100 and US30 bought or sold for 5 sessions at the next close. Second set: foreign indices
+- [ ] Ether against Bitcoin as appetite for risk: ETH/BTC 20-day change in the top or bottom tenth of the last 250 (Bitstamp days, from 2017); Bitcoin bought or sold for 10 days. Second set: litecoin and XRP on the same days

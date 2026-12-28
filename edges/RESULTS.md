@@ -1674,3 +1674,21 @@ The 72 hours before and after 16:00 London on the last Friday (109 expiries, Dec
 | After, buy | +60 / +56 / -28 | +30 (0.6) | -4 (-0.1) | +68 (1.1) |
 | After, short | -89 / -86 / -1 | -59 (-1.3) | -25 (-0.5) | -97 (-1.5) |
 Luck for the family 0.0%. The "pushed down into expiry" pattern reversed in 2021-23, and the days after are ordinary Bitcoin days.
+
+## E251 Money hiding in safe shares, NAS100 and US30, 20 sessions (28 Dec 2026; four versions locked first): all FAIL
+Utilities (XLU) against SPY over 20 sessions, top (hiding) or bottom (bold) tenth of the last 250 days, Jan 2000 to Dec 2026, after costs. Net bp a trade (weekly t):
+| Version | to 2004 / 2005-14 / 2015-26 | 2005-26 | over the market's average days, 2005-26 | 16 foreign indices |
+|---|---|---|---|---|
+| Hiding, short | -19 / -121 / -33 | -73 (-1.1) | +22 (0.3) | -56 (-1.0) |
+| Hiding, buy | -38 / +63 / -25 | +15 (0.2) | -80 (-1.2) | -8 (-0.2) |
+| Bold, buy | +43 / -47 / +148 | +60 (1.0) | -36 (-0.6) | +39 (0.8) |
+| Bold, short | -99 / -11 / -206 | -117 (-2.0) | -22 (-0.4) | -103 (-2.1) |
+Luck for the family 1.0%.
+
+## E252 The winter half-year, NAS100 and US30 (28 Dec 2026; two versions locked first): both FAIL
+Last October close to last April close (buy) and the summer half (short), finished halves, after costs. Net % a half (weekly t):
+| Version | to 2004 / 2005-14 / 2015-26 | 2005-26 | over the market's average days, 2005-26 | 16 foreign indices |
+|---|---|---|---|---|
+| Winter, buy | +8.0 / +3.4 / +3.2 | +3.3 (1.6) | -2.5 (-1.2) | +7.2 (4.1) |
+| Summer, short | -2.8 / -3.4 / -7.6 | -5.7 (-2.6) | +0.4 (0.2) | -2.6 (-1.3) |
+Luck for the family 0.2%. Abroad winter really was the better half, but on our two markets it has earned less than ordinary days since 2005. "Sell in May" lost money.
