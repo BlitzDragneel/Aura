@@ -1,37 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 986.25,
+ "balance": 993.58,
  "open": [
-  {
-   "signal": {
-    "id": "XAUUSD-S6-1798441200000",
-    "symbol": "XAUUSD",
-    "setup": "S6",
-    "side": "sell",
-    "why": "with the 3-day drift",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798441200000,
-    "ref_price": 3609.5,
-    "stop": 3624.59,
-    "targets": [
-     3605.73,
-     3603.47,
-     3601.2
-    ],
-    "R": 15.086,
-    "basis": null
-   },
-   "placed_ms": 1798441283844,
-   "lots": 0.01,
-   "cell": "S6 with",
-   "fill": 3611.0
-  },
   {
    "signal": {
     "id": "BTCUSD-S6-1798441200000",
@@ -89,7 +59,8 @@
    },
    "placed_ms": 1798443078819,
    "lots": 0.01,
-   "cell": "S5 with"
+   "cell": "S5 with",
+   "fill": 41.74
   }
  ],
  "closed": [
@@ -871,6 +842,25 @@
    "R": 0.272,
    "why_in": "with the 3-day drift",
    "why_out": "TP3 after 9 min (best 0.7R, worst -0.0R). Lesson so far: daily bias with the trend: 293 closed, avg -0.02R, 68% won."
+  },
+  {
+   "id": "XAUUSD-S6-1798441200000",
+   "symbol": "XAUUSD",
+   "side": "sell",
+   "setup": "S6",
+   "cell": "S6 with",
+   "lots": 0.01,
+   "placed_ms": 1798441283844,
+   "fill": 3611.0,
+   "stop": 3624.59,
+   "outcome": "TP3",
+   "closed_ms": 1798443540000,
+   "pips": 73.3,
+   "usd": 7.33,
+   "balance": 993.58,
+   "R": 0.486,
+   "why_in": "with the 3-day drift",
+   "why_out": "TP3 after 37 min (best 0.7R, worst -0.0R). Lesson so far: daily bias with the trend: 301 closed, avg +0.01R, 69% won."
   }
  ],
  "skipped": [
@@ -1318,6 +1308,11 @@
    "id": "BTCUSD-S5-1798443000000",
    "ms": 1798443078819,
    "why": "already in a trade on this market"
+  },
+  {
+   "id": "BTCUSD-S3-1798443900000",
+   "ms": 1798443968858,
+   "why": "already in a trade on this market"
   }
  ],
  "seen": [
@@ -1453,6 +1448,7 @@
   "BTCUSD-S2-1798442100000",
   "XAUUSD-S5-1798443000000",
   "XAGUSD-S5-1798443000000",
-  "BTCUSD-S5-1798443000000"
+  "BTCUSD-S5-1798443000000",
+  "BTCUSD-S3-1798443900000"
  ]
 }
