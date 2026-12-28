@@ -1698,3 +1698,10 @@ Luck for the family 0.2%. Abroad winter really was the better half, but on our t
 - **Holding high-interest currencies**, as two real funds ran it: DBV 2006-22 +0.3% a year (t 0.1), CEW 2009-26 +0.6% (t 0.4), before taking off cash. Closed.
 - **Korea's Bitcoin price gap** (won price against dollar price, own 90-day average, next 7 days, 2020-26): low gap bought t 0.5 and under Bitcoin's own average week, high gap shorted t -1.5. No link with the next week. Closed.
 - **The yuan alone** stood out in the first test, so it was checked at tradable USD/CNH prices: 2015-26 t 2.2, but 2020-26 t 0.8, before interest. Six more held-back currencies never looked at (PHP, IDR, VND, PEN, ILS, RON): t -1.6, one of six above zero. Luck of the pick.
+
+## Offering the price on a prediction market, and token releases (28 Dec 2026; plans locked first, 12 versions): all FAIL
+- **Offering the price on Polymarket** (order books and trades of 3,100 markets, 10 samples; choosing Jun to Aug, judging Sep to Dec): a small resting offer one cent better than the best price lost 3.3 cents a dollar on the judging samples (t -7.3, all four kinds of market below zero, rebate counted). All makers together: -3.0 cents, then -5.6. Quiet hours only: t 0.5. Closed.
+- **Answers that must add to one:** buying every "No" paid in July in New York weather, never in 22 market-days of December. Closed.
+- **Near-certain answers (0.98 or more, held to the end):** 71 of 71 won, but only 17 events; larger outside records show the rare loss eats the gain. Not proven, not on paper.
+- **Coins about to release locked tokens** (monthly lists, Feb to Jul 2026, short the biggest fifth, buy the rest): -3.0% a month, 2 of 5 months above zero, after taking out one coin whose listed price is wrong. No big edge seen.
+- Data: Marketlens samples (CC BY 4.0), OrcaLayer Research (CC BY 4.0), hrishi-tailor/prediction-market-calibration and CH4RL3I/honest-odds (MIT), Cryip token release lists (CC0).
