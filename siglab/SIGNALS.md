@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-28 11:01 UTC
+Updated 2026-12-28 11:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -67,7 +67,7 @@ Updated 2026-12-28 11:01 UTC
 | NAS100 S5 | 14 | -0.073 | -0.29 | 0.571 | PAPER |
 | NAS100 S6 | 12 | 0.368 | 1.2 | 0.75 | PAPER |
 | NAS100 S7 | 10 | -0.166 | -0.47 | 0.4 | PAPER |
-| SOLUSD S1 | 42 | -0.063 | -0.49 | 0.619 | PAPER |
+| SOLUSD S1 | 43 | -0.06 | -0.47 | 0.628 | PAPER |
 | SOLUSD S2 | 43 | -0.072 | -0.6 | 0.651 | PAPER |
 | SOLUSD S3 | 36 | 0.02 | 0.15 | 0.694 | PROMISING |
 | SOLUSD S4 | 43 | 0.01 | 0.09 | 0.721 | PROMISING |
@@ -114,7 +114,7 @@ Updated 2026-12-28 11:01 UTC
 
 - 28 Dec 10:45 AVAXUSD sell S1 @ 5.565 SL 5.6216 → open
 - 28 Dec 10:30 BTCUSD sell S1 @ 48252.6 SL 48722.29 → open
-- 28 Dec 09:45 SOLUSD sell S1 @ 58.75 SL 59.35 → open
+- 28 Dec 09:45 SOLUSD sell S1 @ 58.75 SL 59.35 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 578 closed, avg +0.04R, 67% won.
 - 28 Dec 07:45 DOGEUSD buy S3 @ 0.04671 SL 0.046223 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 310 closed, avg -0.05R, 66% won.
 - 28 Dec 07:45 BTCUSD buy S3 @ 47731.9 SL 47298.34 → closed TP3 +0.87R. TP3 after 60 min (best 1.4R, worst -0.2R). Lesson so far: stretch fade against the trend: 311 closed, avg -0.05R, 66% won.
 - 28 Dec 07:30 SUIUSD sell S5 @ 0.5472 SL 0.553671 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 195 closed, avg +0.08R, 70% won.
