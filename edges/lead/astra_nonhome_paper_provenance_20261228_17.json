@@ -1,0 +1,254 @@
+{
+  "paper_only": true,
+  "tree": "6c366bae40dd763c24a2868f31d913a407c31373",
+  "pr_head": "f4567e28edb99e09c1fe11365bc9c291156d4c54",
+  "source_git_blobs": {
+    "producer": "39ea6db0f48bb6aec15ab7b84cde7c28acc8df7b",
+    "receiver": "423ab0d7a0a490a7a4e3ca3c7c2e87713712f3fb"
+  },
+  "source_sha256": {
+    "../omega-timing-v3/edges/alerts/paper_trades.py": "4af96fbcfe287ee6fcd642b2a19123cda06cfce6f9c58904cc9cef64b65d495d",
+    "../omega-timing-v3/omega/live_api/omega_live/alerts.py": "79a6242480612217a0fbe46f77aa7bee9757fda2497ea85ea178e5633a01965c"
+  },
+  "books": {
+    "assets/XAG/state.json": {
+      "blob": "bc65b21fabdd47d283aa935c0fbba6b627e94bd1",
+      "role": "asset monitor, not read by metals_book",
+      "open_calls": 0,
+      "closed_calls": 0,
+      "pending_forecasts": 196
+    },
+    "assets/XAU/state.json": {
+      "blob": "3b67ef3b461245524d6f2a6822060f8a21fc3243",
+      "role": "asset monitor, not read by metals_book",
+      "open_calls": 0,
+      "closed_calls": 0,
+      "pending_forecasts": 196
+    },
+    "books/fifty_boom.json": {
+      "blob": "a7309908d07bc63db6a1657a9a2a213dc09c23f6",
+      "role": "paper alert input",
+      "opened": 0,
+      "closed": 0,
+      "waiting_list_count": 2,
+      "raw_row_keys": [],
+      "row_requirements": []
+    },
+    "books/fifty_crash.json": {
+      "blob": "f8034eb33da080d1532d2b0aeabc75ce25490f60",
+      "role": "paper alert input",
+      "opened": 0,
+      "closed": 0,
+      "waiting_list_count": 1,
+      "raw_row_keys": [],
+      "row_requirements": []
+    },
+    "books/fifty_dip.json": {
+      "blob": "8fb39b8448661cf73591fdac92910086aa8da015",
+      "role": "paper alert input",
+      "opened": 0,
+      "closed": 0,
+      "waiting_list_count": 0,
+      "raw_row_keys": [],
+      "row_requirements": []
+    },
+    "books/fifty_trend.json": {
+      "blob": "c4550ca034bb48881c8ad5ac0d3d2cfe4d4ddc12",
+      "role": "paper alert input",
+      "opened": 3,
+      "closed": 0,
+      "waiting_list_count": 2,
+      "raw_row_keys": [
+        "best",
+        "day",
+        "due",
+        "entry",
+        "funding",
+        "id",
+        "mark",
+        "market",
+        "opened",
+        "plan",
+        "side",
+        "stop",
+        "target",
+        "unit",
+        "usd",
+        "worst"
+      ],
+      "row_requirements": [
+        {
+          "status": "open",
+          "missing_or_null": [
+            "instrument",
+            "source",
+            "paper",
+            "fill_at",
+            "detected_at",
+            "bar_at",
+            "tf",
+            "late_min",
+            "entry_kind",
+            "quote_price",
+            "quote_source",
+            "quote_received_at"
+          ],
+          "declared_supported_source": false,
+          "explicit_paper": false,
+          "count": 1
+        },
+        {
+          "status": "open",
+          "missing_or_null": [
+            "instrument",
+            "source",
+            "paper",
+            "fill_at",
+            "detected_at",
+            "bar_at",
+            "tf",
+            "late_min",
+            "entry_kind",
+            "quote_price",
+            "quote_source",
+            "quote_received_at"
+          ],
+          "declared_supported_source": false,
+          "explicit_paper": false,
+          "count": 1
+        },
+        {
+          "status": "open",
+          "missing_or_null": [
+            "instrument",
+            "source",
+            "paper",
+            "fill_at",
+            "detected_at",
+            "bar_at",
+            "tf",
+            "late_min",
+            "entry_kind",
+            "quote_price",
+            "quote_source",
+            "quote_received_at"
+          ],
+          "declared_supported_source": false,
+          "explicit_paper": false,
+          "count": 1
+        }
+      ]
+    },
+    "books/month_end_bonds.json": {
+      "blob": "3ed899dc2d865429242d03d54cd1a3c1ceaeed8a",
+      "role": "paper alert input",
+      "opened": 0,
+      "closed": 0,
+      "waiting_list_count": 0,
+      "raw_row_keys": [],
+      "row_requirements": []
+    },
+    "books/month_end_other_bonds.json": {
+      "blob": "cc496fec2e6b1ebc000ba43d2cebaf72043159c0",
+      "role": "paper alert input",
+      "opened": 0,
+      "closed": 0,
+      "waiting_list_count": 0,
+      "raw_row_keys": [],
+      "row_requirements": []
+    },
+    "books/weak_close.json": {
+      "blob": "97f09a1ed757f6657fd596dcd20183d7770e1896",
+      "role": "paper alert input",
+      "opened": 0,
+      "closed": 0,
+      "waiting_list_count": 0,
+      "raw_row_keys": [],
+      "row_requirements": []
+    },
+    "watch/oi_move_okx_XAG.json": {
+      "blob": "e5fd83348293e6206ca66bb37aa5ca89dfbd2213",
+      "role": "paper alert input",
+      "opened": 0,
+      "closed": 0,
+      "waiting_list_count": 0,
+      "raw_row_keys": [],
+      "row_requirements": []
+    },
+    "watch/oi_move_okx_XAU.json": {
+      "blob": "2f827fb5ab89e3aae3e2442e83419ec0e5186483",
+      "role": "paper alert input",
+      "opened": 0,
+      "closed": 2,
+      "waiting_list_count": 0,
+      "raw_row_keys": [
+        "atr",
+        "bar",
+        "dir",
+        "entry",
+        "entry_t",
+        "exit",
+        "exit_t",
+        "net_pct",
+        "oi_source",
+        "plan",
+        "r4_pct",
+        "stop",
+        "target",
+        "why",
+        "z_oi"
+      ],
+      "row_requirements": [
+        {
+          "status": "closed",
+          "missing_or_null": [
+            "instrument",
+            "source",
+            "paper",
+            "fill_at",
+            "detected_at",
+            "bar_at",
+            "tf",
+            "late_min",
+            "entry_kind",
+            "quote_price",
+            "quote_source",
+            "quote_received_at"
+          ],
+          "declared_supported_source": false,
+          "explicit_paper": false,
+          "count": 1
+        },
+        {
+          "status": "closed",
+          "missing_or_null": [
+            "instrument",
+            "source",
+            "paper",
+            "fill_at",
+            "detected_at",
+            "bar_at",
+            "tf",
+            "late_min",
+            "entry_kind",
+            "quote_price",
+            "quote_source",
+            "quote_received_at"
+          ],
+          "declared_supported_source": false,
+          "explicit_paper": false,
+          "count": 1
+        }
+      ]
+    }
+  },
+  "tests": {
+    "actual_3_open_extra_2_closed_metals_no_unread": true,
+    "toy_valid_single_observation": true,
+    "actual_legacy_nonhome_history": true,
+    "synthetic_mixed_valid_legacy_entire_history": true,
+    "synthetic_mixed_close_audible": true,
+    "synthetic_close_only_unchanged": true
+  },
+  "conclusion": "No V3-eligible non-home entry evidenced. Empty books are zero observed rows not proof of zero opportunities. Asset forecast state is not the OI paper-trade book. Mixed valid home plus legacy non-home entry becomes history by design; hypothetical only, no actual observed mixed event. Consider separating future messages by eligibility only after peer review; no source invention, new quote requests, historical rewrite, trade or deploy."
+}
