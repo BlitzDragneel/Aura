@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-28T23:31:15.291414+00:00",
+ "asof": "2026-12-28T23:46:11.290926+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3608.0,
-  "bar": "2026-12-28T23:15:00+00:00",
+  "price": 3613.5,
+  "bar": "2026-12-28T23:30:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 3608.0,
-    "ma20": 3599.1799999999994,
-    "ma50": 3598.7639999999997,
-    "slope_atr": 0.6,
-    "bar": "2026-12-28T23:15:00+00:00"
+    "close": 3613.5,
+    "ma20": 3600.1700000000005,
+    "ma50": 3598.9339999999997,
+    "slope_atr": 0.85,
+    "bar": "2026-12-28T23:30:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.54,
   "spot": {
-   "price": 3602.215,
-   "bid": 3601.896,
-   "ask": 3602.534,
-   "spread": 0.638,
-   "age_s": 1,
+   "price": 3606.1405,
+   "bid": 3605.823,
+   "ask": 3606.458,
+   "spread": 0.635,
+   "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.161
+   "perp_premium_pct": 0.204
   },
   "funding": {
-   "rate": 0.0001512322011522,
+   "rate": 0.0001366672441238,
    "next_time": 1798502400000,
    "source": "okx-swap"
   },
@@ -270,8 +270,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3608.0; volatility regime normal (hourly ATR 0.236% of price, 35.4th percentile).",
-    "Spot XAUUSD 3602.22; the perpetual trades +0.16% from spot."
+    "Price 3613.5; volatility regime normal (hourly ATR 0.236% of price, 35.4th percentile).",
+    "Spot XAUUSD 3606.14; the perpetual trades +0.20% from spot."
    ]
   },
   {
@@ -281,6 +281,6 @@
    ]
   }
  ],
- "runs": 4256,
+ "runs": 4257,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
