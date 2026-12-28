@@ -1,0 +1,721 @@
+{
+  "checked_at": "2026-12-28T21:20:00Z",
+  "paper_only": true,
+  "source": {
+    "tree": "40b09a83f68a40605c69b64227f5bb49b3b3566b",
+    "predictions_blob": "654e5bd8037eeb26876e4b8781a114894bb3c05d",
+    "published_board_blob": "621b1931a74b5c8cc5d3c1e88339238af97513ae",
+    "scope": "Existing recorded forecast probabilities, binary labels, flags, model identity, venue labels and times only. No new market data or price/markout reconstruction."
+  },
+  "method": "Tied-midrank ROC AUC; Brier mean squared error and skill relative to observed cohort base (descriptive only, not a deployable baseline); fixed 0.1 probability buckets, weighted absolute calibration gap. One row per time/symbol; model hash absent separated from current hash. Day counts are UTC calendar dates, not independent trials. No recalibration, threshold selection or economic inference.",
+  "model_sha256": "a68d74893f3c47cbc8b385e829c8ca3bd5531a8a24c2e560b7df70563b824502",
+  "aggregate": {
+    "duplicate": 0,
+    "rows": 7601,
+    "cohorts": [
+      {
+        "name": "all",
+        "rows": 7601,
+        "first": "2026-11-08T00:30:00+00:00",
+        "last": "2026-12-28T20:45:00+00:00",
+        "missing_issued": 3683,
+        "up": {
+          "n": 7391,
+          "pos": 747,
+          "base": 0.10106886754160466,
+          "mean_p": 0.1173920984981734,
+          "auc": 0.5714656740548386,
+          "brier": 0.09142990458665974,
+          "base_brier": 0.09085395155546222,
+          "brier_skill": -0.006339328354319607,
+          "flag_n": 206,
+          "flag_hit": 0.19902912621359223,
+          "flag_p": 0.2903009708737864,
+          "active_days": 51,
+          "flag_days": 15,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 3300,
+              "mean_p": 0.0753992424242425,
+              "hit": 0.07939393939393939
+            },
+            {
+              "lo": 0.1,
+              "n": 3599,
+              "mean_p": 0.1380675187552098,
+              "hit": 0.11003056404556821
+            },
+            {
+              "lo": 0.2,
+              "n": 423,
+              "mean_p": 0.23293617021276591,
+              "hit": 0.18912529550827423
+            },
+            {
+              "lo": 0.3,
+              "n": 68,
+              "mean_p": 0.33803529411764704,
+              "hit": 0.1323529411764706
+            },
+            {
+              "lo": 0.4,
+              "n": 1,
+              "mean_p": 0.4041,
+              "hit": 0
+            }
+          ],
+          "ece": 0.0198904072520633
+        },
+        "down": {
+          "n": 7391,
+          "pos": 1290,
+          "base": 0.1745365985658233,
+          "mean_p": 0.1212818021918554,
+          "auc": 0.6857550992403075,
+          "brier": 0.1395047171992966,
+          "base_brier": 0.14407357432689594,
+          "brier_skill": 0.0317119718098533,
+          "flag_n": 117,
+          "flag_hit": 0.42735042735042733,
+          "flag_p": 0.28360085470085455,
+          "active_days": 51,
+          "flag_days": 18,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 3203,
+              "mean_p": 0.07415045270059309,
+              "hit": 0.09740867936309709
+            },
+            {
+              "lo": 0.1,
+              "n": 3489,
+              "mean_p": 0.14225709372312972,
+              "hit": 0.2009171682430496
+            },
+            {
+              "lo": 0.2,
+              "n": 668,
+              "mean_p": 0.22839565868263467,
+              "hit": 0.4101796407185629
+            },
+            {
+              "lo": 0.3,
+              "n": 31,
+              "mean_p": 0.32214838709677424,
+              "hit": 0.0967741935483871
+            }
+          ],
+          "ece": 0.055145365985658334
+        }
+      },
+      {
+        "name": "hashed",
+        "rows": 3918,
+        "first": "2026-12-21T00:15:00+00:00",
+        "last": "2026-12-28T20:45:00+00:00",
+        "missing_issued": 0,
+        "up": {
+          "n": 3708,
+          "pos": 282,
+          "base": 0.07605177993527508,
+          "mean_p": 0.12126415857605181,
+          "auc": 0.4280119072756104,
+          "brier": 0.077486160844121,
+          "base_brier": 0.07026790670395157,
+          "brier_skill": -0.10272476410292009,
+          "flag_n": 145,
+          "flag_hit": 0.020689655172413793,
+          "flag_p": 0.29510068965517233,
+          "active_days": 8,
+          "flag_days": 5,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 1601,
+              "mean_p": 0.07650836976889447,
+              "hit": 0.09494066208619613
+            },
+            {
+              "lo": 0.1,
+              "n": 1831,
+              "mean_p": 0.13962146368104855,
+              "hit": 0.06608410704533042
+            },
+            {
+              "lo": 0.2,
+              "n": 221,
+              "mean_p": 0.23844705882352926,
+              "hit": 0.04072398190045249
+            },
+            {
+              "lo": 0.3,
+              "n": 55,
+              "mean_p": 0.3420709090909091,
+              "hit": 0
+            }
+          ],
+          "ece": 0.06112936893203879
+        },
+        "down": {
+          "n": 3708,
+          "pos": 689,
+          "base": 0.18581445523193096,
+          "mean_p": 0.11742424487594388,
+          "auc": 0.7359514559699551,
+          "brier": 0.14523232068770225,
+          "base_brier": 0.1512874434587917,
+          "brier_skill": 0.04002396122675411,
+          "flag_n": 31,
+          "flag_hit": 0.6774193548387096,
+          "flag_p": 0.26543225806451615,
+          "active_days": 8,
+          "flag_days": 3,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 1793,
+              "mean_p": 0.07410892359174569,
+              "hit": 0.08644729503625209
+            },
+            {
+              "lo": 0.1,
+              "n": 1639,
+              "mean_p": 0.14619975594874926,
+              "hit": 0.24283099450884685
+            },
+            {
+              "lo": 0.2,
+              "n": 275,
+              "mean_p": 0.22758472727272724,
+              "hit": 0.49454545454545457
+            },
+            {
+              "lo": 0.3,
+              "n": 1,
+              "mean_p": 0.3246,
+              "hit": 0
+            }
+          ],
+          "ece": 0.06856529126213591
+        }
+      },
+      {
+        "name": "unknown_model",
+        "rows": 3683,
+        "first": "2026-11-08T00:30:00+00:00",
+        "last": "2026-12-20T21:00:00+00:00",
+        "missing_issued": 3683,
+        "up": {
+          "n": 3683,
+          "pos": 465,
+          "base": 0.12625576975291883,
+          "mean_p": 0.11349375509095884,
+          "auc": 0.6723440726558271,
+          "brier": 0.10546829768938353,
+          "base_brier": 0.11031525035701677,
+          "brier_skill": 0.043937285660386016,
+          "flag_n": 61,
+          "flag_hit": 0.6229508196721312,
+          "flag_p": 0.27889180327868857,
+          "active_days": 43,
+          "flag_days": 10,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 1699,
+              "mean_p": 0.0743540906415539,
+              "hit": 0.06474396703943497
+            },
+            {
+              "lo": 0.1,
+              "n": 1768,
+              "mean_p": 0.1364582013574661,
+              "hit": 0.15554298642533937
+            },
+            {
+              "lo": 0.2,
+              "n": 202,
+              "mean_p": 0.22690693069306925,
+              "hit": 0.35148514851485146
+            },
+            {
+              "lo": 0.3,
+              "n": 13,
+              "mean_p": 0.3209615384615384,
+              "hit": 0.6923076923076923
+            },
+            {
+              "lo": 0.4,
+              "n": 1,
+              "mean_p": 0.4041,
+              "hit": 0
+            }
+          ],
+          "ece": 0.021847922888949222
+        },
+        "down": {
+          "n": 3683,
+          "pos": 601,
+          "base": 0.1631821884333424,
+          "mean_p": 0.12516554439315764,
+          "auc": 0.631910259884834,
+          "brier": 0.13373823505566138,
+          "base_brier": 0.13655376181144752,
+          "brier_skill": 0.02061844886905273,
+          "flag_n": 86,
+          "flag_hit": 0.3372093023255814,
+          "flag_p": 0.29014999999999996,
+          "active_days": 43,
+          "flag_days": 15,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 1410,
+              "mean_p": 0.0742032624113476,
+              "hit": 0.11134751773049645
+            },
+            {
+              "lo": 0.1,
+              "n": 1850,
+              "mean_p": 0.13876410810810802,
+              "hit": 0.16378378378378378
+            },
+            {
+              "lo": 0.2,
+              "n": 393,
+              "mean_p": 0.22896310432569986,
+              "hit": 0.3511450381679389
+            },
+            {
+              "lo": 0.3,
+              "n": 30,
+              "mean_p": 0.32206666666666667,
+              "hit": 0.1
+            }
+          ],
+          "ece": 0.041634346999728476
+        }
+      },
+      {
+        "name": "okx-swap",
+        "rows": 7511,
+        "first": "2026-11-08T00:30:00+00:00",
+        "last": "2026-12-28T20:45:00+00:00",
+        "missing_issued": 3683,
+        "up": {
+          "n": 7361,
+          "pos": 747,
+          "base": 0.10148077706833311,
+          "mean_p": 0.11706431191414204,
+          "auc": 0.5734809007221305,
+          "brier": 0.09164119003396308,
+          "base_brier": 0.09118242895394038,
+          "brier_skill": -0.005031244344833485,
+          "flag_n": 205,
+          "flag_hit": 0.2,
+          "flag_p": 0.2905248780487805,
+          "active_days": 51,
+          "flag_days": 15,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 3300,
+              "mean_p": 0.0753992424242425,
+              "hit": 0.07939393939393939
+            },
+            {
+              "lo": 0.1,
+              "n": 3583,
+              "mean_p": 0.137876304772537,
+              "hit": 0.11052190901479207
+            },
+            {
+              "lo": 0.2,
+              "n": 409,
+              "mean_p": 0.23347579462102683,
+              "hit": 0.19559902200489
+            },
+            {
+              "lo": 0.3,
+              "n": 68,
+              "mean_p": 0.33803529411764704,
+              "hit": 0.1323529411764706
+            },
+            {
+              "lo": 0.4,
+              "n": 1,
+              "mean_p": 0.4041,
+              "hit": 0
+            }
+          ],
+          "ece": 0.019165249286781663
+        },
+        "down": {
+          "n": 7361,
+          "pos": 1277,
+          "base": 0.1734818638771906,
+          "mean_p": 0.12107585925825334,
+          "auc": 0.6848377479062377,
+          "brier": 0.13880859773400367,
+          "base_brier": 0.1433859067828865,
+          "brier_skill": 0.031923005207295296,
+          "flag_n": 117,
+          "flag_hit": 0.42735042735042733,
+          "flag_p": 0.28360085470085455,
+          "active_days": 51,
+          "flag_days": 18,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 3203,
+              "mean_p": 0.07415045270059309,
+              "hit": 0.09740867936309709
+            },
+            {
+              "lo": 0.1,
+              "n": 3461,
+              "mean_p": 0.14203978618896265,
+              "hit": 0.19936434556486565
+            },
+            {
+              "lo": 0.2,
+              "n": 666,
+              "mean_p": 0.22845225225225219,
+              "hit": 0.4084084084084084
+            },
+            {
+              "lo": 0.3,
+              "n": 31,
+              "mean_p": 0.32214838709677424,
+              "hit": 0.0967741935483871
+            }
+          ],
+          "ece": 0.05430427930987646
+        }
+      },
+      {
+        "name": "binance-futures",
+        "rows": 90,
+        "first": "2026-12-28T00:30:00+00:00",
+        "last": "2026-12-28T08:45:00+00:00",
+        "missing_issued": 0,
+        "up": {
+          "n": 30,
+          "pos": 0,
+          "base": 0,
+          "mean_p": 0.19782000000000002,
+          "auc": null,
+          "brier": 0.039587498666666665,
+          "base_brier": 0,
+          "brier_skill": null,
+          "flag_n": 1,
+          "flag_hit": 0,
+          "flag_p": 0.2444,
+          "active_days": 1,
+          "flag_days": 1,
+          "bins": [
+            {
+              "lo": 0.1,
+              "n": 16,
+              "mean_p": 0.1808875,
+              "hit": 0
+            },
+            {
+              "lo": 0.2,
+              "n": 14,
+              "mean_p": 0.21717142857142857,
+              "hit": 0
+            }
+          ],
+          "ece": 0.19782
+        },
+        "down": {
+          "n": 30,
+          "pos": 13,
+          "base": 0.43333333333333335,
+          "mean_p": 0.17181333333333335,
+          "auc": 0.6244343891402715,
+          "brier": 0.31030923000000016,
+          "base_brier": 0.24555555555555555,
+          "brier_skill": -0.2637027466063355,
+          "flag_n": 0,
+          "flag_hit": null,
+          "flag_p": null,
+          "active_days": 1,
+          "flag_days": 0,
+          "bins": [
+            {
+              "lo": 0.1,
+              "n": 28,
+              "mean_p": 0.16911785714285715,
+              "hit": 0.39285714285714285
+            },
+            {
+              "lo": 0.2,
+              "n": 2,
+              "mean_p": 0.20955000000000001,
+              "hit": 1
+            }
+          ],
+          "ece": 0.26152
+        }
+      },
+      {
+        "name": "hashed_okx-swap",
+        "rows": 3828,
+        "first": "2026-12-21T00:15:00+00:00",
+        "last": "2026-12-28T20:45:00+00:00",
+        "missing_issued": 0,
+        "up": {
+          "n": 3678,
+          "pos": 282,
+          "base": 0.0766721044045677,
+          "mean_p": 0.1206397226753671,
+          "auc": 0.431447301372495,
+          "brier": 0.07779528533170217,
+          "base_brier": 0.07079349281074278,
+          "brier_skill": -0.09890446484506388,
+          "flag_n": 144,
+          "flag_hit": 0.020833333333333332,
+          "flag_p": 0.2954527777777777,
+          "active_days": 8,
+          "flag_days": 5,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 1601,
+              "mean_p": 0.07650836976889447,
+              "hit": 0.09494066208619613
+            },
+            {
+              "lo": 0.1,
+              "n": 1815,
+              "mean_p": 0.13925768595041318,
+              "hit": 0.06666666666666667
+            },
+            {
+              "lo": 0.2,
+              "n": 207,
+              "mean_p": 0.2398859903381641,
+              "hit": 0.043478260869565216
+            },
+            {
+              "lo": 0.3,
+              "n": 55,
+              "mean_p": 0.3420709090909091,
+              "hit": 0
+            }
+          ],
+          "ece": 0.0600144371941272
+        },
+        "down": {
+          "n": 3678,
+          "pos": 676,
+          "base": 0.18379554105492116,
+          "mean_p": 0.11698061446438282,
+          "auc": 0.7350333998241804,
+          "brier": 0.143885853238173,
+          "base_brier": 0.15001474014324995,
+          "brier_skill": 0.04085523128743518,
+          "flag_n": 31,
+          "flag_hit": 0.6774193548387096,
+          "flag_p": 0.26543225806451615,
+          "active_days": 8,
+          "flag_days": 3,
+          "bins": [
+            {
+              "lo": 0,
+              "n": 1793,
+              "mean_p": 0.07410892359174569,
+              "hit": 0.08644729503625209
+            },
+            {
+              "lo": 0.1,
+              "n": 1611,
+              "mean_p": 0.14580142768466792,
+              "hit": 0.24022346368715083
+            },
+            {
+              "lo": 0.2,
+              "n": 273,
+              "mean_p": 0.22771684981684978,
+              "hit": 0.4908424908424908
+            },
+            {
+              "lo": 0.3,
+              "n": 1,
+              "mean_p": 0.3246,
+              "hit": 0
+            }
+          ],
+          "ece": 0.06699143556280586
+        }
+      },
+      {
+        "name": "hashed_binance-futures",
+        "rows": 90,
+        "first": "2026-12-28T00:30:00+00:00",
+        "last": "2026-12-28T08:45:00+00:00",
+        "missing_issued": 0,
+        "up": {
+          "n": 30,
+          "pos": 0,
+          "base": 0,
+          "mean_p": 0.19782000000000002,
+          "auc": null,
+          "brier": 0.039587498666666665,
+          "base_brier": 0,
+          "brier_skill": null,
+          "flag_n": 1,
+          "flag_hit": 0,
+          "flag_p": 0.2444,
+          "active_days": 1,
+          "flag_days": 1,
+          "bins": [
+            {
+              "lo": 0.1,
+              "n": 16,
+              "mean_p": 0.1808875,
+              "hit": 0
+            },
+            {
+              "lo": 0.2,
+              "n": 14,
+              "mean_p": 0.21717142857142857,
+              "hit": 0
+            }
+          ],
+          "ece": 0.19782
+        },
+        "down": {
+          "n": 30,
+          "pos": 13,
+          "base": 0.43333333333333335,
+          "mean_p": 0.17181333333333335,
+          "auc": 0.6244343891402715,
+          "brier": 0.31030923000000016,
+          "base_brier": 0.24555555555555555,
+          "brier_skill": -0.2637027466063355,
+          "flag_n": 0,
+          "flag_hit": null,
+          "flag_p": null,
+          "active_days": 1,
+          "flag_days": 0,
+          "bins": [
+            {
+              "lo": 0.1,
+              "n": 28,
+              "mean_p": 0.16911785714285715,
+              "hit": 0.39285714285714285
+            },
+            {
+              "lo": 0.2,
+              "n": 2,
+              "mean_p": 0.20955000000000001,
+              "hit": 1
+            }
+          ],
+          "ece": 0.26152
+        }
+      }
+    ]
+  },
+  "hashed_daily": {
+    "2026-12-21": {
+      "rows": 116,
+      "scored": 116,
+      "up_events": 4,
+      "down_events": 25,
+      "up_flags": 1,
+      "up_flag_hits": 0,
+      "down_flags": 1,
+      "down_flag_hits": 0
+    },
+    "2026-12-22": {
+      "rows": 116,
+      "scored": 116,
+      "up_events": 29,
+      "down_events": 70,
+      "up_flags": 18,
+      "up_flag_hits": 0,
+      "down_flags": 0,
+      "down_flag_hits": 0
+    },
+    "2026-12-23": {
+      "rows": 116,
+      "scored": 116,
+      "up_events": 7,
+      "down_events": 10,
+      "up_flags": 0,
+      "up_flag_hits": 0,
+      "down_flags": 0,
+      "down_flag_hits": 0
+    },
+    "2026-12-24": {
+      "rows": 330,
+      "scored": 330,
+      "up_events": 65,
+      "down_events": 35,
+      "up_flags": 2,
+      "up_flag_hits": 0,
+      "down_flags": 0,
+      "down_flag_hits": 0
+    },
+    "2026-12-25": {
+      "rows": 840,
+      "scored": 840,
+      "up_events": 73,
+      "down_events": 115,
+      "up_flags": 0,
+      "up_flag_hits": 0,
+      "down_flags": 0,
+      "down_flag_hits": 0
+    },
+    "2026-12-26": {
+      "rows": 840,
+      "scored": 840,
+      "up_events": 10,
+      "down_events": 107,
+      "up_flags": 0,
+      "up_flag_hits": 0,
+      "down_flags": 0,
+      "down_flag_hits": 0
+    },
+    "2026-12-27": {
+      "rows": 840,
+      "scored": 840,
+      "up_events": 83,
+      "down_events": 206,
+      "up_flags": 104,
+      "up_flag_hits": 0,
+      "down_flags": 26,
+      "down_flag_hits": 21
+    },
+    "2026-12-28": {
+      "rows": 720,
+      "scored": 510,
+      "up_events": 11,
+      "down_events": 121,
+      "up_flags": 20,
+      "up_flag_hits": 3,
+      "down_flags": 4,
+      "down_flag_hits": 0
+    }
+  },
+  "hashed_recorded_issue_offset_seconds": {
+    "n": 3918,
+    "min": 919.494,
+    "median": 984.146,
+    "max": 1738.497,
+    "negative": 0,
+    "posthorizon": 0
+  },
+  "interpretation": [
+    "Published mixed-history AUC, scored count, flag count and hit/base rates round exactly to board. Historical source timing and receipt not independently verified.",
+    "Current-hash up: 3/145 hits vs 282/3708 base, AUC .428; mixed historical 41/206 masks deterioration. Do not flip or retune.",
+    "Current-hash down: 21/31 hits, all 21 on one UTC day Dec27; 8 active days, only 3 flagged days. AUC .736 is descriptive, probabilities understate observed frequency. Not an economic edge or an independent trial count.",
+    "Recorded issue offset from forecast bar time 919.494–1738.497 s; meaning depends on bar timestamp convention, not receipt. Keep version/venue/date separated and no real trading."
+  ]
+}
