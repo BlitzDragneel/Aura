@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-28T07:16:06.773868+00:00",
+ "asof": "2026-12-28T07:31:09.474500+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3607.8,
-  "bar": "2026-12-28T07:00:00+00:00",
+  "price": 3605.2,
+  "bar": "2026-12-28T07:15:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 3607.8,
-    "ma20": 3608.0200000000004,
-    "ma50": 3628.8619999999996,
-    "slope_atr": -0.58,
-    "bar": "2026-12-28T07:00:00+00:00"
+    "close": 3605.2,
+    "ma20": 3607.4900000000002,
+    "ma50": 3627.9440000000004,
+    "slope_atr": -0.44,
+    "bar": "2026-12-28T07:15:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.54,
   "spot": {
-   "price": 3599.375,
-   "bid": 3599.056,
-   "ask": 3599.694,
+   "price": 3598.585,
+   "bid": 3598.266,
+   "ask": 3598.904,
    "spread": 0.638,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.234
+   "perp_premium_pct": 0.184
   },
   "funding": {
-   "rate": 0.0001013584488674,
+   "rate": 9.31783477036e-05,
    "next_time": 1798444800000,
    "source": "okx-swap"
   },
@@ -270,8 +270,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3607.8; volatility regime normal (hourly ATR 0.418% of price, 71.6th percentile).",
-    "Spot XAUUSD 3599.38; the perpetual trades +0.23% from spot."
+    "Price 3605.2; volatility regime normal (hourly ATR 0.418% of price, 71.6th percentile).",
+    "Spot XAUUSD 3598.59; the perpetual trades +0.18% from spot."
    ]
   },
   {
@@ -281,6 +281,6 @@
    ]
   }
  ],
- "runs": 4189,
+ "runs": 4190,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
