@@ -5089,3 +5089,9 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 
 ## 2026-12-28 12:46:12 UTC
 🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 2.4) while price moved -0.32% in 4h → SELL near 3,598.40, stop 3,605.12, target 3,584.96, 4h max.
+
+## 2026-12-28 13:01:12 UTC
+👀 Silver day: WATCH at 41.90. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1023 readings here
+
+## 2026-12-28 13:01:14 UTC
+🧪 Gold watch-list paper trade closed (stop): -0.23% after costs
