@@ -5018,3 +5018,12 @@ Market now: trend up, volatility high, late session
 ⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3626.3
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-28 01:01:14 UTC
+⚡ Gold: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~3640.9
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+⚡ Silver: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~42.78
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.

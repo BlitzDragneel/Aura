@@ -131516,7 +131516,7 @@
     3622.31
    ],
    "R": 7.253,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -131525,7 +131525,15 @@
    "day": "2026-12-28",
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 3626.2,
+   "outcome": "TP2+BE",
+   "R_ladder": 0.177,
+   "R_tp1": 0.205,
+   "pips": 13.0,
+   "closed_ms": 1798418880000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 326 closed, avg +0.10R, 74% won."
   },
   {
    "id": "BNBUSD-S4-1798417800000",
@@ -131557,6 +131565,72 @@
    ],
    "day": "2026-12-28",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "XAUUSD-S4-1798419600000",
+   "symbol": "XAUUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798419600000,
+   "ref_price": 3640.9,
+   "stop": 3648.18,
+   "targets": [
+    3639.08,
+    3637.99,
+    3636.9
+   ],
+   "R": 7.282,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-28",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "XAGUSD-S4-1798419600000",
+   "symbol": "XAGUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798419600000,
+   "ref_price": 42.78,
+   "stop": 42.96,
+   "targets": [
+    42.69,
+    42.663,
+    42.636
+   ],
+   "R": 0.18,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-28",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -132300,11 +132374,11 @@
     "grade": "PROMISING"
    },
    "XAUUSD S2": {
-    "n": 42,
-    "avg_R": -0.18,
-    "t": -1.74,
-    "win": 0.595,
-    "total_R": -7.54,
+    "n": 43,
+    "avg_R": -0.171,
+    "t": -1.7,
+    "win": 0.605,
+    "total_R": -7.36,
     "grade": "PAPER"
    },
    "XAUUSD S3": {
@@ -132413,11 +132487,11 @@
     "total_R": 17.18
    },
    "S2": {
-    "n": 573,
+    "n": 574,
     "avg_R": -0.009,
-    "t": -0.28,
-    "win": 0.684,
-    "total_R": -5.12
+    "t": -0.27,
+    "win": 0.685,
+    "total_R": -4.94
    },
    "S3": {
     "n": 538,
@@ -132456,13 +132530,13 @@
    }
   },
   "all": {
-   "n": 3326,
+   "n": 3327,
    "avg_R": -0.019,
    "t": -1.36,
    "win": 0.66,
-   "total_R": -63.42
+   "total_R": -63.24
   },
-  "open": 5
+  "open": 6
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -132543,11 +132617,11 @@
    "total_R": 17.18
   },
   "S2 | Asia": {
-   "n": 408,
+   "n": 409,
    "avg_R": 0.019,
-   "t": 0.51,
-   "win": 0.708,
-   "total_R": 7.78
+   "t": 0.53,
+   "win": 0.709,
+   "total_R": 7.96
   },
   "S2 | London": {
    "n": 105,
@@ -132578,11 +132652,11 @@
    "total_R": -2.15
   },
   "S2 | expanding": {
-   "n": 40,
-   "avg_R": -0.039,
-   "t": -0.28,
-   "win": 0.6,
-   "total_R": -1.55
+   "n": 41,
+   "avg_R": -0.033,
+   "t": -0.25,
+   "win": 0.61,
+   "total_R": -1.37
   },
   "S2 | late": {
    "n": 24,
@@ -132599,11 +132673,11 @@
    "total_R": -1.43
   },
   "S2 | vol high": {
-   "n": 89,
-   "avg_R": -0.123,
-   "t": -1.57,
-   "win": 0.652,
-   "total_R": -10.95
+   "n": 90,
+   "avg_R": -0.12,
+   "t": -1.54,
+   "win": 0.656,
+   "total_R": -10.78
   },
   "S2 | vol low": {
    "n": 129,
@@ -132620,11 +132694,11 @@
    "total_R": 5.37
   },
   "S2 | with trend": {
-   "n": 326,
-   "avg_R": 0.096,
-   "t": 2.28,
-   "win": 0.739,
-   "total_R": 31.39
+   "n": 327,
+   "avg_R": 0.097,
+   "t": 2.3,
+   "win": 0.74,
+   "total_R": 31.57
   },
   "S3 | Asia": {
    "n": 254,
@@ -133014,15 +133088,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S4 against": {
-   "state": "muted",
-   "n": 109,
-   "avg_R": -0.117,
-   "t": -1.87,
-   "win": 0.569,
-   "total_R": -12.76,
-   "signals": 261
-  },
   "S7 against": {
    "state": "muted",
    "n": 45,
@@ -133031,6 +133096,15 @@
    "win": 0.511,
    "total_R": -8.15,
    "signals": 106
+  },
+  "S4 against": {
+   "state": "muted",
+   "n": 109,
+   "avg_R": -0.117,
+   "t": -1.87,
+   "win": 0.569,
+   "total_R": -12.76,
+   "signals": 261
   },
   "S2 against": {
    "state": "muted",
