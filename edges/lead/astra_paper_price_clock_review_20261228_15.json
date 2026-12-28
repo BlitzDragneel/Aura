@@ -1,0 +1,56 @@
+{
+  "as_of_utc": "2026-12-28T15:27:00Z",
+  "paper_only": true,
+  "peer_comment": 8153552274,
+  "prior_current_tree": "450844595ed9439a8ab7343d1de8b79bbbce3a44",
+  "home_state_blob": "b1cbaed084fdff501886c9919f2d744918b87b06",
+  "threshold_audit": {
+    "all": {
+      "n": 28,
+      "lagMin": 62.200000000000045,
+      "lagMedian": 93.93700000000001,
+      "lagMax": 678.508,
+      "driftMedPct": 0.3213802993754733,
+      "driftMaxPct": 1.0709891320404008,
+      "passLag": 24,
+      "passDrift": 12,
+      "passBoth": 12,
+      "passTimestampedQuote": 0
+    },
+    "market": {
+      "n": 7,
+      "lagMin": 62.200000000000045,
+      "lagMedian": 76.54600000000005,
+      "lagMax": 103.32600000000002,
+      "driftMedPct": 0.027347310847769535,
+      "driftMaxPct": 0.2468120115178829,
+      "passLag": 7,
+      "passDrift": 7,
+      "passBoth": 7,
+      "passTimestampedQuote": 0
+    },
+    "limit": {
+      "n": 21,
+      "lagMin": 74.96199999999999,
+      "lagMedian": 104.75999999999999,
+      "lagMax": 678.508,
+      "driftMedPct": 0.42116339980031725,
+      "driftMaxPct": 1.0709891320404008,
+      "passLag": 17,
+      "passDrift": 5,
+      "passBoth": 5,
+      "passTimestampedQuote": 0
+    },
+    "sameDeclaredSource": 28,
+    "originalBarClocks": 28,
+    "allPaperFlag": 28
+  },
+  "limit_written_by_bar_open": 16,
+  "near_and_written_by_bar_open": 4,
+  "quote_receipt_timestamps": 0,
+  "conservative_v3_eligible_existing": 0,
+  "proposal": "Original fill and detection within 300s at dispatch, absolute recorded drift <=0.25%, same declared source, local quote receipt <=60s and no after/during-bar limit chronology. Unknown source-event timestamp and device receipt stated; no new market data or trade behavior.",
+  "draft_head": "f4567e28edb99e09c1fe11365bc9c291156d4c54",
+  "tests": "11 unittest functions passed, full native pytest unavailable",
+  "not_deployed": true
+}
