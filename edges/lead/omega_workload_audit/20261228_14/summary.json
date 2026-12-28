@@ -1,0 +1,148 @@
+{
+  "as_of_utc": "2026-12-28T14:23:00Z",
+  "paper_only": true,
+  "source": {
+    "workflow_tree": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+    "workflow_blob": "eff41f014a0a1ac9b91e68e7f75ae010969e723f",
+    "code_ref": "claude/trading-edge-research-bots-gpkvi1",
+    "code_ref_tree": "6d363c4fd493e6902f4b4dc3858c1d3e386ed6b9",
+    "files": {
+      "edges/bots/state.py": "0cf41987b9755b0ea3042b5176c7f63510995cb7",
+      "edges/bots/config.py": "d9833fba7f41a1c95f5ecd9e657584df4f6bc7ae",
+      "edges/bots/__main__.py": "b4176cf6cd441383aca2678d466c4d8335439b96",
+      "edges/bots/strategies/upscout_watch.py": "e6a633658eca614e0e229e67641de456e103f01f",
+      "edges/bots/core.py": "12bb87d12b4c331aa5c1b9409c23e4e92c5bb38d",
+      "edges/alerts/paper_trades.py": "97f57c09e9a08acc5f02b92c4c7a064096f94636",
+      "edges/bots/strategies/panic_h1.py": "3ef6be6992f8d69a70ef8d9a795944e7b5fac30a",
+      "edges/bots/strategies/_intraday.py": "c34b22769c525a5dbf00a40e507bf95ec4a112f5",
+      "edges/bots/strategies/_panic_tf.py": "8c638fa9ac909f969ccc41c3fdd3e3049b73411d",
+      "edges/bots/live.py": "5810167328194f188a0976cb2db0daca1da335ea",
+      "edges/bots/strategies/breadth15m_watch.py": "2ef9b18302c2ea9bd7872ffbbafffb204ab86e3f"
+    },
+    "config_blob": "6cebb13e7fa209fb0f08e674320ce88a3d5eed98",
+    "approved_blob": "fd2b9967cd0d8b3093c55d94ded94b0e32587a46",
+    "bot_state_tree": "ce415657762b6b6ad26498404608e0a89cc09e6a",
+    "home_blob": "ad6c84f65a64b59d568b3d64fea8185c021c9363",
+    "safe_config": {
+      "mode": "paper",
+      "live": false,
+      "strategies": [],
+      "universe": "all",
+      "history_bars": 1000,
+      "poll_delay_s": 20,
+      "check_every_s": 60
+    }
+  },
+  "static_findings": [
+    {
+      "finding": "Warm loop is not a low-latency alert worker",
+      "evidence": "live.py 811-827 uses next shortest bar plus poll_delay_s=20; actual pinned harmless config is paper, poll_delay_s=20. CLI --once calls cycle then entry audit at minute>=10. run_forever only runs cycles; it does not invoke alerts.paper_trades or delivery. No claim that loop timing is observed."
+    },
+    {
+      "finding": "Full-cycle barrier and synchronous work",
+      "evidence": "live.py 341-372 needs() spans all rules and open/resting positions; refresh() 434-469 materializes all ThreadPoolExecutor results before cache writes and _derive; cycle() 518-540 executes every due rule/event then saves state. _reach() timestamps before synchronous market.quote. Workflow executes weak-close, bonds, fifty, levels+alerts and pushes state before delivery. No external requests made by audit."
+    },
+    {
+      "finding": "Exact-minute helper ambiguous",
+      "evidence": "core.py bar_time/is_current supports both bar open and wall clock; exact boundary returns current open, 1ms later previous open. Passing a source-finalized event clock directly into wall-clock helper without explicit bar identity is unsafe."
+    },
+    {
+      "finding": "Catch-up state advancement",
+      "evidence": "evaluate_rule catches strategy exception and returns []; cycle advances last_bars after return, including missing frames; stalled/missing input must be recorded separately, not counted evaluated-zero."
+    },
+    {
+      "finding": "Late stop/timeout ordering counterexample",
+      "evidence": "PaperBroker.check_position scans completed bars through now; Runner.settle checks stops before expiry time. Synthetic only; actual recorded exit clocks show no stop after due among existing home closed rows."
+    }
+  ],
+  "fixture": {
+    "paper_only": true,
+    "synthetic": true,
+    "instruments": 30,
+    "initial_rows_per_symbol": 9318,
+    "steps": 12,
+    "parity_comparisons": 360,
+    "exact_source_core_sha": "9019 bytes, blob 12bb87d12b4c331aa5c1b9409c23e4e92c5bb38d",
+    "full": {
+      "n": 12,
+      "min_ms": 54.178,
+      "median_ms": 59.806,
+      "max_ms": 70.715
+    },
+    "incremental": {
+      "n": 12,
+      "min_ms": 47.434,
+      "median_ms": 54.001,
+      "max_ms": 70.123
+    },
+    "ratio_median": 1.107,
+    "boundary": {
+      "exact_5m": "2026-12-28 14:00:00+00:00",
+      "plus_1ms_5m": "2026-12-28 13:55:00+00:00",
+      "exact_15m": "2026-12-28 14:00:00+00:00",
+      "plus_1ms_15m": "2026-12-28 13:45:00+00:00",
+      "exact_1h": "2026-12-28 14:00:00+00:00",
+      "plus_1ms_1h": "2026-12-28 13:00:00+00:00"
+    },
+    "revision_counterexample": "changed old complete bin is not reflected by append-only update; full rebuild required",
+    "caveat": "CPU-only 30 synthetic in-memory frames; not network, disk, source arrival, strategy execution, broker, alert or actual provider ACK. No speed claim for production. Incremental candidate only when prior complete rows immutable and same source; gap corrections, source changes, old revisions and rolling-window semantics require invalidation/calculation parity."
+  },
+  "settlement_fixture": {
+    "synthetic": true,
+    "exact_source_blob": "5810167328194f188a0976cb2db0daca1da335ea",
+    "cases": {
+      "on_time_no_stop": [
+        {
+          "reason": "time",
+          "price": 103,
+          "clock": "2026-12-28T14:00:00+00:00"
+        }
+      ],
+      "late_same_path_post_deadline_stop": [
+        {
+          "reason": "stop",
+          "price": 95,
+          "clock": "2026-12-28T15:00:01+00:00"
+        }
+      ],
+      "pre_deadline_stop": [
+        {
+          "reason": "stop",
+          "price": 95,
+          "clock": "2026-12-28T14:00:00+00:00"
+        }
+      ],
+      "late_missing_timeout_bar_stale_close": [
+        {
+          "reason": "time",
+          "price": 100,
+          "clock": "2026-12-28T15:00:01+00:00"
+        }
+      ],
+      "late_no_predeadline_close_uses_postdeadline_price": [
+        {
+          "reason": "time",
+          "price": 104,
+          "clock": "2026-12-28T15:00:01+00:00"
+        }
+      ]
+    },
+    "interpretation": "Same toy path on-time versus late settle: a stop first reached after scheduled timeout can override the earlier timeout because check_position scans through now before the time exit; if timeout candle is absent, exit may use an older close or newest later close. This demonstrates code path only; it does not establish actual ledger incidence or venue fills. Candidate fix would bound stop scan at min(now,exit_due), settle chronological close clocks, and explicitly mark missing timeout price unresolved; retain original ledger. Test missing/final/limit fill same-bar ordering, catch-up guards and no hindsight before any patch."
+  },
+  "existing_home_ledger_clock_audit": {
+    "closed": 917,
+    "unique": 917,
+    "stop": 4,
+    "validStopClocks": 4,
+    "stopRecordedAfterDue": 0,
+    "stopRecordedExactlyAtDue": 0,
+    "stopRecordedBeforeDue": 4,
+    "timeExits": 913,
+    "validTimeClocks": 913,
+    "timeRecordedAfterDue": 0,
+    "stopAfterDueByRule": {},
+    "maxStopRecordedLateSeconds": null,
+    "note": "exit_time is settlement clock, not the exact intrabar stop occurrence. Counts identify candidates for audit only, not proof of incorrect stop or profit."
+  },
+  "acceptance": "Do not promote or replace rule results. Keep the current historical catch-up ledger immutable. An isolated paper-only staged worker needs explicit source-finalized bar IDs, missing/late evidence status, exact clocks and idempotency, preserve cross-sectional breadth membership; do not change rule calculations, skip persistence, or introduce partial bars. Verify on fixture parity, repeat evidence by timeframe, 100 consecutive eligible events over ≥14 days and p95 ACK <15s after source close. No deployment, price acquisition or order."
+}
