@@ -5104,3 +5104,6 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 
 ## 2026-12-28 14:01:19 UTC
 👀 Gold day: WATCH at 3,598.20. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1024 readings here
+
+## 2026-12-28 14:44:40 UTC
+👀 Bitcoin day: WATCH at 48,408.10. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1025 readings here

@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-28 14:16 UTC
+Updated 2026-12-28 14:44 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -102,7 +102,7 @@ Updated 2026-12-28 14:16 UTC
 | XAUUSD S5 | 28 | -0.026 | -0.21 | 0.714 | PAPER |
 | XAUUSD S6 | 31 | -0.025 | -0.18 | 0.677 | PAPER |
 | XAUUSD S7 | 25 | 0.02 | 0.16 | 0.76 | PROMISING |
-| XRPUSD S1 | 42 | 0.253 | 2.07 | 0.786 | CONFIDENT |
+| XRPUSD S1 | 43 | 0.25 | 2.1 | 0.791 | CONFIDENT |
 | XRPUSD S2 | 43 | 0.083 | 0.7 | 0.744 | PROMISING |
 | XRPUSD S3 | 39 | -0.144 | -1.12 | 0.615 | PAPER |
 | XRPUSD S4 | 42 | -0.104 | -0.83 | 0.619 | PAPER |
@@ -112,7 +112,8 @@ Updated 2026-12-28 14:16 UTC
 
 ## Latest signals
 
-- 28 Dec 14:00 XRPUSD sell S1 @ 0.7661 SL 0.772479 → open
+- 28 Dec 14:30 LINKUSD sell S1 @ 7.455 SL 7.5196 → open
+- 28 Dec 14:00 XRPUSD sell S1 @ 0.7661 SL 0.772479 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 583 closed, avg +0.03R, 67% won.
 - 28 Dec 13:15 SUIUSD sell S1 @ 0.5481 SL 0.554086 → open
 - 28 Dec 13:15 XRPUSD sell S4 @ 0.7657 SL 0.772607 → open
 - 28 Dec 12:00 BNBUSD sell S1 @ 454.49 SL 457.96 → closed SL -1.08R. Stopped out after 81 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 582 closed, avg +0.04R, 67% won.
@@ -171,4 +172,3 @@ Updated 2026-12-28 14:16 UTC
 - 28 Dec 04:30 LINKUSD sell S2 @ 7.59 SL 7.6692 → closed TP3 +0.87R. TP3 after 162 min (best 1.7R, worst -0.4R). Lesson so far: breakout with the trend: 328 closed, avg +0.10R, 74% won.
 - 28 Dec 04:30 AVAXUSD sell S2 @ 5.607 SL 5.6633 → closed TP3 +0.87R. TP3 after 162 min (best 1.8R, worst -0.4R). Lesson so far: breakout with the trend: 328 closed, avg +0.10R, 74% won.
 - 28 Dec 03:00 XAGUSD buy S3 @ 41.82 SL 41.576 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 307 closed, avg -0.05R, 66% won.
-- 28 Dec 02:00 XAGUSD sell S2 @ 42.23 SL 42.443 → closed TP3 +0.50R. TP3 after 15 min (best 0.8R, worst -0.1R). Lesson so far: breakout with the trend: 327 closed, avg +0.10R, 74% won.

@@ -134313,6 +134313,45 @@
     0.752718
    ],
    "R": 0.0063786,
+   "status": "closed",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-28",
+   "grade_at_issue": "CONFIDENT",
+   "fill": 0.7661,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.129,
+   "R_tp1": 0.53,
+   "pips": 10.7,
+   "closed_ms": 1798468200000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 583 closed, avg +0.03R, 67% won."
+  },
+  {
+   "id": "LINKUSD-S1-1798468200000",
+   "symbol": "LINKUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "compressed",
+    "session": "New York",
+    "with_trend": true
+   },
+   "logged_ms": 1798468200000,
+   "ref_price": 7.455,
+   "stop": 7.5196,
+   "targets": [
+    7.418,
+    7.3804,
+    7.323
+   ],
+   "R": 0.06457,
    "status": "open",
    "target_odds": [
     60,
@@ -134320,7 +134359,7 @@
     20
    ],
    "day": "2026-12-28",
-   "grade_at_issue": "CONFIDENT"
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -135112,11 +135151,11 @@
     "grade": "PROMISING"
    },
    "XRPUSD S1": {
-    "n": 42,
-    "avg_R": 0.253,
-    "t": 2.07,
-    "win": 0.786,
-    "total_R": 10.62,
+    "n": 43,
+    "avg_R": 0.25,
+    "t": 2.1,
+    "win": 0.791,
+    "total_R": 10.74,
     "grade": "CONFIDENT"
    },
    "XRPUSD S2": {
@@ -135170,11 +135209,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 583,
+    "n": 584,
     "avg_R": 0.034,
-    "t": 0.99,
+    "t": 1.0,
     "win": 0.671,
-    "total_R": 19.9
+    "total_R": 20.03
    },
    "S2": {
     "n": 585,
@@ -135220,11 +135259,11 @@
    }
   },
   "all": {
-   "n": 3397,
+   "n": 3398,
    "avg_R": -0.011,
    "t": -0.8,
    "win": 0.665,
-   "total_R": -37.54
+   "total_R": -37.41
   },
   "open": 4
  },
@@ -135244,18 +135283,18 @@
    "total_R": -5.74
   },
   "S1 | New York": {
-   "n": 31,
-   "avg_R": -0.027,
-   "t": -0.17,
-   "win": 0.613,
-   "total_R": -0.83
+   "n": 32,
+   "avg_R": -0.022,
+   "t": -0.14,
+   "win": 0.625,
+   "total_R": -0.7
   },
   "S1 | compressed": {
-   "n": 348,
+   "n": 349,
    "avg_R": 0.034,
-   "t": 0.77,
-   "win": 0.678,
-   "total_R": 11.75
+   "t": 0.78,
+   "win": 0.679,
+   "total_R": 11.88
   },
   "S1 | expanding": {
    "n": 21,
@@ -135293,18 +135332,18 @@
    "total_R": -6.79
   },
   "S1 | vol normal": {
-   "n": 366,
+   "n": 367,
    "avg_R": 0.072,
-   "t": 1.61,
-   "win": 0.683,
-   "total_R": 26.27
+   "t": 1.62,
+   "win": 0.684,
+   "total_R": 26.4
   },
   "S1 | with trend": {
-   "n": 583,
+   "n": 584,
    "avg_R": 0.034,
-   "t": 0.99,
+   "t": 1.0,
    "win": 0.671,
-   "total_R": 19.9
+   "total_R": 20.03
   },
   "S2 | Asia": {
    "n": 416,
@@ -135778,6 +135817,15 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
+  "S7 against": {
+   "state": "muted",
+   "n": 45,
+   "avg_R": -0.181,
+   "t": -1.71,
+   "win": 0.511,
+   "total_R": -8.15,
+   "signals": 106
+  },
   "S4 against": {
    "state": "muted",
    "n": 111,
@@ -135795,15 +135843,6 @@
    "win": 0.48,
    "total_R": -31.71,
    "signals": 247
-  },
-  "S7 against": {
-   "state": "muted",
-   "n": 45,
-   "avg_R": -0.181,
-   "t": -1.71,
-   "win": 0.511,
-   "total_R": -8.15,
-   "signals": 106
   }
  },
  "adapt_log": [
