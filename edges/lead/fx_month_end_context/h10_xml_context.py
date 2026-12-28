@@ -21,7 +21,7 @@ def read_xml(raw):
                     if parse_val(v) is None:raise ValueError('A lacks numeric value')
                     val=parse_val(v)
                 elif status=='ND':
-                    if v not in (None,'','ND','.'):raise ValueError('ND has value')
+                    if v not in (None,'','ND','.','-9999'):raise ValueError('ND has value')
                     val=None
                 else:raise ValueError('unknown status')
                 add(rates,d,val);status_counts[status]=status_counts.get(status,0)+1
@@ -40,7 +40,7 @@ def main():
         qcs[name]=align(rates[name],fred);sources[name]={'FRED':fm,'Board_series':meta[name],'unit':unit,'attribution':'Board of Governors of the Federal Reserve System (US), H.10 Foreign Exchange Rates, via Board and FRED Federal Reserve Bank of St. Louis.'}
         print(name,qcs[name],flush=True)
     rows=month_rows(rates);assert len(rows)==215
-    result={'prereg_commit':'cb646db2943e65666999fd0af68e693c3b870d15','transport_addendum':'7c9e0e2d77e61ebd97069edf2273125dd9b47936','Board_XML':{'url':'https://www.federalreserve.gov/releases/h10/data/FRB_h10_xml.zip','method':'official public browser XML link','download_observed_utc_approx':'2026-12-28T00:22Z','zip_bytes':len(b),'zip_sha256':sha,'xml_sha256':hashlib.sha256(raw).hexdigest(),'document_prepared_zone_unspecified':prepared},'sources':sources,'qc':qcs,'rows':rows,'result':evaluate(rows),'limitations':'Retrospective noon buying benchmark, publicly released next week, no contemporaneous historical receipt or executable quotes; no direction, trade or return. Two publication paths of same source, not independent quotes. Source rights public domain, attribution requested. No raw data redistributed.'}
+    result={'prereg_commit':'cb646db2943e65666999fd0af68e693c3b870d15','transport_addendum':'7c9e0e2d77e61ebd97069edf2273125dd9b47936','Board_XML':{'url':'https://www.federalreserve.gov/releases/h10/data/FRB_h10_xml.zip','method':'official public browser XML link','download_observed_utc_approx':'2026-12-28T00:22Z','zip_bytes':len(b),'zip_sha256':sha,'xml_sha256':hashlib.sha256(raw).hexdigest(),'document_prepared_zone_unspecified':prepared},'sources':sources,'qc':qcs,'rows':rows,'result':evaluate(rows),'known_vintage_revision_source':'https://www.federalreserve.gov/datadownload/choose.aspx?rel=h10 (Dec8 2026 correction of Nov30 and Dec7 DDP files; latest vintage only).','limitations':'Retrospective noon buying benchmark, publicly released next week, no contemporaneous historical receipt or executable quotes; no direction, trade or return. Two publication paths of same source, not independent quotes. Source rights public domain, attribution requested. No raw data redistributed.'}
     Path('h10_context_result_20261228.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps({k:v for k,v in result['result'].items() if k!='years'},indent=2))
 if __name__=='__main__':main()
