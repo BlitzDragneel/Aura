@@ -1,0 +1,360 @@
+{
+  "as_of_utc": "2026-12-28T11:23:08Z",
+  "paper_only": true,
+  "scope": "Pinned Claude research branch; static registry/attempt-ledger/result headings/approved-list audit, not backtest or actual independent hypothesis test count.",
+  "source": {
+    "tree": "2e4ae195970dbbbe273f1f1badc3893c15592535",
+    "registry": "9d8e227a6190836705d77eec4661a7bec912d34b",
+    "attempts": "deb757303671ef51622ef7c57bbff11f61f00e72",
+    "results": "6dbdd9c53c4ec8dc396358a205257c6d48fbab03",
+    "hourly": "8045cb152ba700490afdd480da6b8d368cd43180",
+    "protocol": "c61ab15dfbab655f9816522d808fbf73f3cd36f4",
+    "approved": "fd2b9967cd0d8b3093c55d94ded94b0e32587a46"
+  },
+  "counts": {
+    "regRows": 191,
+    "regUniqueHash": 190,
+    "regUniquePath": 186,
+    "regUniquePathHash": 191,
+    "regFirst": "2026-11-05T01:33:08Z",
+    "regLast": "2026-12-28T01:29:36Z",
+    "duplicateHashRows": [
+      {
+        "md5": "66ac124a348cbfc55bbe414f4488ea13",
+        "n": 2,
+        "paths": [
+          "plans/E167_abs_bigmove.md",
+          "plans/E168_abs_bigmove.md"
+        ]
+      }
+    ],
+    "multiVersionPaths": [
+      {
+        "path": "plans/E184_gold_1h_volume_break.md",
+        "n": 3,
+        "uniqueHashes": 3
+      },
+      {
+        "path": "plans/E187_day_open_map.md",
+        "n": 2,
+        "uniqueHashes": 2
+      },
+      {
+        "path": "plans/E189R_episode_timing.md",
+        "n": 2,
+        "uniqueHashes": 2
+      },
+      {
+        "path": "plans/E200_btc_trend.md",
+        "n": 2,
+        "uniqueHashes": 2
+      }
+    ],
+    "distinctENumberLabels": 183,
+    "registryPathsMissingFromTree": [
+      "plans/E167_abs_bigmove.md",
+      "plans/E242_yield_jump.md"
+    ],
+    "attemptRows": 3821,
+    "invalidStrictJSON": 36,
+    "uniqueAttemptRawLines": 3636,
+    "uniqueAttemptPlanNamesPerPeriod": 3483,
+    "uniquePlanReferences": 181,
+    "matchedRegistryHashes": 172,
+    "unmatchedAttemptRows": 41,
+    "unmatchedAttemptRefs": [
+      "E81",
+      "E82",
+      "0af512662e09c3cf0da8304108e565b7",
+      "c4eec631330b22e62108ca8297ae1665",
+      "d87ea906aa601630b375b7634c85c155",
+      "3328cc3822d2380deef5cb27798bbb5e",
+      "d057e2c05f9994f0ccb1326c10bea146",
+      "8e7565e9c185b79ffb6fbf74a5e14ddd",
+      "c6445e1fa1581b9f543b1013d060f548"
+    ],
+    "registeredUniqueHashesWithoutExactAttempt": 18,
+    "registeredPathsWithoutAnyMatchingHash": [
+      "plans/E50_common_bot2.md",
+      "plans/E63_common_bot3.md",
+      "plans/E81_trend_scouts.md",
+      "plans/E82_fast_scouts.md",
+      "plans/E86_common_btc.md",
+      "plans/E120_common_xag.md",
+      "plans/E100_common_xau.md",
+      "plans/E185_gold_volume_break_forward.md",
+      "plans/E193V_checks.md",
+      "plans/E194_regimes.md",
+      "plans/E195_dip_forward.md",
+      "plans/E198_turn_paper.md",
+      "plans/E199_late_entry.md",
+      "plans/E201_btc_breakout_paper.md",
+      "plans/E211_btc_dip_paper.md",
+      "plans/E214_small_book.md"
+    ],
+    "periods": {
+      "discovery": 2124,
+      "validation": 152,
+      "final": 576,
+      "validation_INFO_ONLY": 2,
+      "final_INFO_ONLY": 6,
+      "all": 258,
+      "final_info": 4,
+      "select": 33,
+      "eval": 18,
+      "check": 6,
+      "val": 400,
+      "oos2022-23": 13,
+      "oos2021-25": 1,
+      "disc": 66,
+      "W1": 2,
+      "W2": 2,
+      "2026-01..04": 2,
+      "2025-03..2025-12": 2,
+      "2024-08-01..2025-12-10": 1,
+      "test": 18,
+      "2024-08..2026-12": 1,
+      "unseen": 1,
+      "unseen coins": 2,
+      "forward": 117,
+      "2005+": 6,
+      "2026-02-28..2026-12-24": 3,
+      "2021-12..2026-11": 1,
+      "(missing)": 4
+    },
+    "duplicateTupleRows": 338,
+    "explicitPassFields": {
+      "false": 211,
+      "true": 4,
+      "\"info\"": 2
+    }
+  },
+  "strict_ingestion_note": "All 36 strict JSON failures contain unquoted NaN; temporarily normalize to null only for counting keys, not numeric scoring. No rows deleted or fixed. No raw ledger copied.",
+  "repeated_tuple_detail": {
+    "tuples_with_multiple_rows": 329,
+    "repeated_rows_beyond_first": 338,
+    "tuples_with_different_normalized_records": 153,
+    "exact_identical_only_tuples": 176,
+    "unmatched_counts": {
+      "E81": 8,
+      "E82": 8,
+      "0af512662e09c3cf0da8304108e565b7": 1,
+      "c4eec631330b22e62108ca8297ae1665": 2,
+      "d87ea906aa601630b375b7634c85c155": 4,
+      "3328cc3822d2380deef5cb27798bbb5e": 4,
+      "d057e2c05f9994f0ccb1326c10bea146": 10,
+      "8e7565e9c185b79ffb6fbf74a5e14ddd": 3,
+      "c6445e1fa1581b9f543b1013d060f548": 1
+    }
+  },
+  "recent_197_252": {
+    "registry_rows": 56,
+    "unique_plan_paths": 55,
+    "unique_plan_hashes": 56,
+    "coarse_manual_families": [
+      {
+        "family": "mixed_replication",
+        "plans": [
+          "plans/E197_fresh_indices.md"
+        ]
+      },
+      {
+        "family": "calendar_scheduled",
+        "plans": [
+          "plans/E198_turn_paper.md",
+          "plans/E205_fed_days.md",
+          "plans/E206_expiry_week.md",
+          "plans/E215_btc_turn.md",
+          "plans/E217_fed_gold_btc.md",
+          "plans/E220_us_holidays.md",
+          "plans/E223_fed_afternoon.md",
+          "plans/E231_first_notice_day.md",
+          "plans/E233_big_tech_results.md",
+          "plans/E234_gold_festivals.md",
+          "plans/E250_cme_expiry.md",
+          "plans/E252_winter_half.md"
+        ]
+      },
+      {
+        "family": "dip_reversal_or_fade",
+        "plans": [
+          "plans/E199_late_entry.md",
+          "plans/E202_gold_dollar_dips.md",
+          "plans/E209_weekly_dip.md",
+          "plans/E210_btc_dip.md",
+          "plans/E211_btc_dip_paper.md",
+          "plans/E213_gold_after_nas_fall.md",
+          "plans/E219_dip_real_prices.md",
+          "plans/E224_night_after_weak_day.md",
+          "plans/E228_bounce_after_deep_fall.md"
+        ]
+      },
+      {
+        "family": "momentum_breakout",
+        "plans": [
+          "plans/E200_btc_trend.md",
+          "plans/E201_btc_breakout_paper.md",
+          "plans/E203_metals_breakout.md",
+          "plans/E208_failed_breaks.md",
+          "plans/E216_index_breakout.md",
+          "plans/E218_quiet_day_break.md",
+          "plans/E221_noise_band.md",
+          "plans/E222_opening_range.md",
+          "plans/E238_record_highs.md"
+        ]
+      },
+      {
+        "family": "cross_market_relative_confirmation",
+        "plans": [
+          "plans/E204_silver_catchup.md",
+          "plans/E207_btc_after_nas.md",
+          "plans/E212_nas_us30_gap.md",
+          "plans/E225_credit_against_stocks.md",
+          "plans/E226_chips_lead_nas100.md",
+          "plans/E239_breadth.md",
+          "plans/E240_copper_gold.md",
+          "plans/E242_yield_jump.md",
+          "plans/E245_dow_theory.md",
+          "plans/E246_gold_tips.md",
+          "plans/E248_oil_shocks.md",
+          "plans/E249_miners_lead_gold.md",
+          "plans/E251_safe_shares.md"
+        ]
+      },
+      {
+        "family": "volatility_risk_sentiment",
+        "plans": [
+          "plans/E227_fear_coming_down.md",
+          "plans/E229_fear_gauge_switch.md",
+          "plans/E236_price_of_fear.md",
+          "plans/E247_crash_insurance.md"
+        ]
+      },
+      {
+        "family": "flows_attention_onchain",
+        "plans": [
+          "plans/E235_gold_fund_flows.md",
+          "plans/E237_public_attention.md",
+          "plans/E241_miners_return.md",
+          "plans/E244_holders_cost.md"
+        ]
+      },
+      {
+        "family": "relative_rotation",
+        "plans": [
+          "plans/E230_strongest_of_five.md"
+        ]
+      },
+      {
+        "family": "portfolio_diagnostic",
+        "plans": [
+          "plans/E214_small_book.md"
+        ]
+      },
+      {
+        "family": "ensemble",
+        "plans": [
+          "plans/E232_many_weak_signs.md"
+        ]
+      }
+    ],
+    "explicit_result_headings": [
+      "## E197 The two near misses on ten untouched indices, 2005+ (24 Dec 2026): Monday dip FAILS, turn of the month passes exactly on the line",
+      "## E199 What a late entry costs on the live dip signal (24 Dec 2026, description; NAS100 D3 with the 3-ATR stop, net bp, weekly t)",
+      "## E200 Bitcoin trend trades, days to weeks (24 Dec 2026): FAIL, with a real near miss (20-day breakout)",
+      "## E202 Gold dips while the dollar is weak, held for days (24 Dec 2026): FAIL, nothing there",
+      "## E203 The Bitcoin 20/10-day breakout, unchanged, on gold and silver (24 Dec 2026): FAIL on both",
+      "## E204 Does silver catch up after a gold breakout? (24 Dec 2026): FAIL",
+      "## E205 NAS100 around Fed decisions and first Fridays (24 Dec 2026): FAIL; the Fed-day effect was real and has faded",
+      "## E206 NAS100 in options-expiry week and the week after (24 Dec 2026): FAIL",
+      "## E207 Bitcoin after a strong or weak NAS100 close (24 Dec 2026): FAIL, no follow-through",
+      "## E208 Failed breakdowns and breakouts on daily closes, all five markets (24 Dec 2026): FAIL",
+      "## E209 The dip idea on weekly closes, NAS100 and US30 (24 Dec 2026): FAIL, one mild near miss",
+      "## E210 The live NAS100 dip rule, unchanged, on Bitcoin (24 Dec 2026): FAIL, a near miss; paper record E211 running",
+      "## E212 NAS100 against US30: does a big gap close or widen? (24 Dec 2026): FAIL both ways",
+      "## E213 Gold after a hard NAS100 fall (24 Dec 2026): FAIL, no rush into gold you can still catch",
+      "## E214 The four daily trades as one small account (24 Dec 2026): description, flattering by design",
+      "## E215 The turn-of-month rule, unchanged, on Bitcoin (25 Dec 2026): FAIL",
+      "## E216 The 20/10-day breakout, unchanged, long only, on NAS100 and US30 (25 Dec 2026): FAIL",
+      "## E217 Gold and Bitcoin around scheduled Fed decisions, bought (25 Dec 2026; five versions locked first): all FAIL",
+      "## E218 A close out of an unusually quiet day (narrowest range of 7), followed, all five markets (25 Dec 2026; four versions locked first): all FAIL",
+      "## E219 The NAS100 dip signal at real CFD prices (25 Dec 2026; timing study, plan locked first): holds, an evening entry is as good as the close",
+      "## E220 Trading days next to a US market holiday, NAS100 and US30 (25 Dec 2026; three versions locked first): all FAIL",
+      "## E221 The published \"noise band\" day trade on NAS100 (25 Dec 2026; plan locked first, two versions): FAIL after costs, a clear effect before them",
+      "## E222 The published 5-minute opening range day trade on NAS100 (25 Dec 2026; plan locked first, two versions): FAIL, costs take all of it",
+      "## E223 NAS100 in the hours after a Fed decision (25 Dec 2026; four versions locked first): all FAIL, a coin flip",
+      "## E224 NAS100 at night after a weak day (25 Dec 2026; four versions locked first): all FAIL; one is close, too thin after costs",
+      "## E225 Junk bonds against NAS100 and US30, held 5 to 10 days (25 Dec 2026; four versions locked first): all FAIL, one near miss",
+      "## E226 Chip shares leading NAS100, held 5 or 20 days (26 Dec 2026; four versions locked first): all FAIL",
+      "## E227 Fear coming down: buy after VIX drops a quarter from a peak (26 Dec 2026; two versions locked first): both FAIL",
+      "## E228 A strong bounce after a deep fall, held 20 sessions (26 Dec 2026; two versions locked first): both FAIL",
+      "## E229 Fear gauge switch on the paper book's share trades (26 Dec 2026; one version locked first): FAIL",
+      "## E230 Hold the strongest of the five for a month (26 Dec 2026; two versions locked first): both FAIL",
+      "## E231 Gold and silver around first notice day (27 Dec 2026; two versions locked first): both FAIL",
+      "## E232 Many weak signs together, NAS100 and US30, 5 sessions (27 Dec 2026; two versions locked first): both FAIL",
+      "## E233 NAS100 around big-tech results (27 Dec 2026; two versions locked first): both FAIL",
+      "## E234 Gold around Lunar New Year and Diwali (27 Dec 2026; two versions locked first): both FAIL",
+      "## E235 Gold after big money flows in GLD (27 Dec 2026; four versions locked first): all FAIL",
+      "## E236 The price of fear against real swings, NAS100 and US30, 20 sessions (27 Dec 2026; two versions locked first): both FAIL",
+      "## E237 Jumps in public attention, gold and Bitcoin (27 Dec 2026; four versions locked first): all FAIL",
+      "## E238 The first record high in months (27 Dec 2026; two versions locked first): both FAIL",
+      "## E239 Broad or narrow market, NAS100 and US30, 10 sessions (27 Dec 2026; four versions locked first): all FAIL",
+      "## E240 Copper against gold as a growth gauge, 10 sessions (27 Dec 2026; four versions locked first): all FAIL",
+      "## E241 Bitcoin when miners come back, \"hash ribbons\" (27 Dec 2026; two versions locked first): both FAIL",
+      "## E242 High volume, market by market (27 Dec 2026; seven tests and the marks locked first): no pass",
+      "## E243 A sudden move in the US 10-year yield, 10 sessions (27 Dec 2026; four versions locked first): all FAIL",
+      "## E244 Bitcoin against what its holders paid, MVRV (27 Dec 2026; four versions locked first): all FAIL",
+      "## E245 Dow theory, 20 sessions (27 Dec 2026; three versions locked first): all FAIL",
+      "## E246 Gold out of line with inflation-linked bonds, 10 sessions (27 Dec 2026; two versions locked first): both FAIL",
+      "## E247 The price of crash insurance (SKEW), NAS100 and US30, 20 sessions (27 Dec 2026; four versions locked first): all FAIL",
+      "## E248 Oil shocks, US30 and gold, 20 sessions (27 Dec 2026; four versions locked first): all FAIL",
+      "## E249 Do gold miners lead gold? 10 sessions (27 Dec 2026; two versions locked first): both FAIL",
+      "## E250 Bitcoin around the monthly CME futures expiry (28 Dec 2026; four versions locked first): all FAIL",
+      "## E251 Money hiding in safe shares, NAS100 and US30, 20 sessions (28 Dec 2026; four versions locked first): all FAIL",
+      "## E252 The winter half-year, NAS100 and US30 (28 Dec 2026; two versions locked first): both FAIL"
+    ],
+    "heading_count": 53,
+    "heading_fail_count": 50,
+    "warning": "A plan/path or broad label is not an independent test. Family tags are an illustrative coding of recent filenames and overlaps, not an exhaustive factor census or p-value adjustment denominator. E242 registry path vs E243 result header and E167 alias illustrate renaming/ID collision."
+  },
+  "pass_ledger": {
+    "rows_true": 4,
+    "unique_tuples_true": 3,
+    "labels": [
+      "E187 F0",
+      "E193 D3",
+      "E197 R5"
+    ],
+    "notes": [
+      "E187 same-data reproduction is not independent confirmation and source coverage/timing remain limited.",
+      "D3 independent ideal close vs next-session timing fails; not direct executable fill.",
+      "R5 selected after E196; prereg explicitly says new markets are correlated, support not proof. Two rows under same tuple n2604 vs2594, t2.45 vs2.40, excess t2.29 vs2.24. Reconciliation not double counting; R5 plan-specific threshold 2.24."
+    ],
+    "approved_paper_count": 8,
+    "approved_grade_count": {
+      "A": 1,
+      "B": 3,
+      "C": 4
+    },
+    "no_live_approved_list_entries": true
+  },
+  "independent_null_illustration": {
+    "tests": 55,
+    "per_test_alpha": 0.05,
+    "expected_false": 2.75,
+    "probability_at_least_one": 0.9404614448944706,
+    "bonferroni_per_test": 0.0009090909090909091,
+    "warning": "Hypothetical independent valid null tests only; not an estimate or correction for observed correlated, overlapping plans, not a reason to mark any actual strategy as false."
+  },
+  "recommendations": [
+    "Keep stable family_id, variant_id, preregistered plan SHA256/commit, code commit, dataset inventory+time/venue, explicit run UUID/attempt version/parent linkage, raw strict JSON finite numbers or null+reason. Preserve all invalid, failure, no-trade and superseded rows; link duplicate paths and exact repeats without inflated independent count.",
+    "Commit final evaluation windows once, embargo overlapping feature/holding periods. If any outcome seen, it becomes exploratory; same-data rerun verifies implementation but never supplies new statistical evidence. Another highly correlated market over same dates is support, not independent time evidence.",
+    "Before looking at holdout, freeze all variants and benchmark; use joint date/week-block randomization/maxT with family-level multiplicity (or Holm on valid preregistered p-values). Across search rounds, declare finite independent families or prospective alpha budget. No post-hoc t-statistics or registry-row count as correction denominator.",
+    "Promote only after positive after-cost net expectation and paired excess vs baseline, cost stress, credible execution/timing, annual/regime stability, adequate clustered sample, independent untouched prospective data and reviewed paper record. Frequency and capital risk reported; never force daily signal. No production modification or trades authorized."
+  ],
+  "literature": [
+    "https://www.nber.org/papers/w20592",
+    "https://onlinelibrary.wiley.com/doi/abs/10.1111/1468-0262.00152",
+    "https://www.ssc.wisc.edu/~bhansen/718/RomanoWolf2005.pdf"
+  ]
+}
