@@ -1,44 +1,5 @@
 {
- "orders": {
-  "a8ef323bcc8e4412": {
-   "id": "a8ef323bcc8e4412",
-   "strategy": "panic5m_watch",
-   "sym": "HBARUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 112.125851,
-   "price": 0.04459275,
-   "placed_at": "2026-12-28T21:30:00+00:00",
-   "expires_at": "2026-12-28T21:45:00+00:00",
-   "hold_bars": 288,
-   "stop_price": 0.02229638,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-28T21:25:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r288 -4.57% <= own q10 -4.38%; sigma 0.199%",
-   "valid_for_bars": 3,
-   "ref_price": 0.04495,
-   "tf": "5m",
-   "src_tf": "5m",
-   "written_at": "2026-12-28T21:31:27.828852+00:00",
-   "plan": {
-    "written": "2026-12-28T21:31:27.828868+00:00",
-    "enters": "if it falls to 0.04459 before Dec 28, 5:45 PM",
-    "why": "fell 4.6% in 24 hours, among its own worst tenth of days (4.4% or more). Such falls often overshoot",
-    "out": "at 0.02230 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "70 won, 151 lost, -2.17% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  }
- },
+ "orders": {},
  "positions": {
   "51892f0bfac24d65": {
    "id": "51892f0bfac24d65",
@@ -26743,19 +26704,6 @@
  ],
  "last_bar": "2026-12-28T20:00:00+00:00",
  "seen": [
-  "panic_h1|HOMEUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|ONDOUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|OUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|ARBUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|KATUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|DOTUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|RESOLVUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|GALAUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|LDOUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|POLUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|IMXUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|PROSUSDT|2026-12-22T13:00:00+00:00",
-  "panic_h1|SANDUSDT|2026-12-22T13:00:00+00:00",
   "panic_h1|LIGHTUSDT|2026-12-22T13:00:00+00:00",
   "panic_h1|MORPHOUSDT|2026-12-22T13:00:00+00:00",
   "panic_h1|MAGICUSDT|2026-12-22T13:00:00+00:00",
@@ -31742,7 +31690,20 @@
   "panic5m_watch|HBARUSDT|2026-12-28T21:25:00+00:00",
   "panic5m_watch|LINKUSDT|2026-12-28T21:25:00+00:00",
   "panic5m_watch|LTCUSDT|2026-12-28T21:25:00+00:00",
-  "panic5m_watch|OPUSDT|2026-12-28T21:25:00+00:00"
+  "panic5m_watch|OPUSDT|2026-12-28T21:25:00+00:00",
+  "panic5m_watch|APTUSDT|2026-12-28T21:30:00+00:00",
+  "panic5m_watch|HBARUSDT|2026-12-28T21:30:00+00:00",
+  "panic5m_watch|LINKUSDT|2026-12-28T21:30:00+00:00",
+  "panic5m_watch|LTCUSDT|2026-12-28T21:30:00+00:00",
+  "panic5m_watch|OPUSDT|2026-12-28T21:30:00+00:00",
+  "panic5m_watch|APTUSDT|2026-12-28T21:35:00+00:00",
+  "panic5m_watch|HBARUSDT|2026-12-28T21:35:00+00:00",
+  "panic5m_watch|LTCUSDT|2026-12-28T21:35:00+00:00",
+  "panic5m_watch|OPUSDT|2026-12-28T21:35:00+00:00",
+  "panic15m_watch|APTUSDT|2026-12-28T21:30:00+00:00",
+  "panic15m_watch|LTCUSDT|2026-12-28T21:30:00+00:00",
+  "panic5m_watch|APTUSDT|2026-12-28T21:40:00+00:00",
+  "panic5m_watch|LTCUSDT|2026-12-28T21:40:00+00:00"
  ],
  "mode": "paper",
  "last_bars": {
@@ -31750,9 +31711,9 @@
   "panic_h1": "2026-12-28T20:00:00+00:00",
   "panic_h3": "2026-12-28T20:00:00+00:00",
   "upscout_watch": "2026-12-28T20:00:00+00:00",
-  "breadth15m_watch": "2026-12-28T21:15:00+00:00",
-  "panic15m_watch": "2026-12-28T21:15:00+00:00",
-  "panic5m_watch": "2026-12-28T21:25:00+00:00",
+  "breadth15m_watch": "2026-12-28T21:30:00+00:00",
+  "panic15m_watch": "2026-12-28T21:30:00+00:00",
+  "panic5m_watch": "2026-12-28T21:40:00+00:00",
   "btc_gold_invvol": "2026-12-28T20:00:00+00:00"
  }
 }
