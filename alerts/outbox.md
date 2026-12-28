@@ -5046,3 +5046,8 @@ Market now: trend down, volatility high, Asia session
 ⚡ Silver: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~42.23
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2026-12-28 03:01:14 UTC
+⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~41.82
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).

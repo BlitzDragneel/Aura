@@ -1,7 +1,37 @@
 {
  "started_ms": 1797936363758,
  "balance": 982.94,
- "open": [],
+ "open": [
+  {
+   "signal": {
+    "id": "XAGUSD-S3-1798426800000",
+    "symbol": "XAGUSD",
+    "setup": "S3",
+    "side": "buy",
+    "why": "stretched far below its 4-hour average",
+    "state": {
+     "trend": "down",
+     "vol": "high",
+     "shape": "expanding",
+     "session": "Asia",
+     "with_trend": false
+    },
+    "logged_ms": 1798426800000,
+    "ref_price": 41.82,
+    "stop": 41.576,
+    "targets": [
+     41.91,
+     41.947,
+     41.983
+    ],
+    "R": 0.2443,
+    "basis": null
+   },
+   "placed_ms": 1798426874492,
+   "lots": 0.01,
+   "cell": "S3 against"
+  }
+ ],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -1302,6 +1332,7 @@
   "BTCUSD-S4-1798420500000",
   "XAUUSD-S1-1798421400000",
   "XAGUSD-S1-1798421400000",
-  "XAGUSD-S2-1798423200000"
+  "XAGUSD-S2-1798423200000",
+  "XAGUSD-S3-1798426800000"
  ]
 }
