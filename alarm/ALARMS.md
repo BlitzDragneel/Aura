@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 3:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 3:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 103 alarms, 21 with a rule firing, 50 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 104 alarms, 22 with a rule firing, 53 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 28 Dec 3:20 AM | DOT: one market, cause unknown | strong | 12 min later | panic5m_watch fired on LINK, TIA, XRP |  |  |  |
 | 28 Dec 3:15 AM | EURUSD, BTC, ETH, BNB and 25 more: most markets at once | strong | 1 min later | looked, no rule fired |  |  |  |
 | 28 Dec 3:14 AM | GBPUSD, FIL, SEI, BTC and 25 more: most markets at once | very strong | 2 min later | looked, no rule fired |  |  |  |
 | 28 Dec 3:13 AM | BTC, FIL, SEI, ETH and 25 more: most markets at once | strong | 1 min later | panic5m_watch fired on SEI |  |  |  |
@@ -15,7 +16,7 @@ Last 30 days: 103 alarms, 21 with a rule firing, 50 early paper trades, average 
 | 28 Dec 3:07 AM | LTC: one market, cause unknown | alarm | 9 min later | panic5m_watch fired on SEI, DOT; breadth15m_watch fired on APT, ARB, OP; panic15m_watch fired on DOT, SEI |  |  |  |
 | 28 Dec 2:59 AM | USDJPY: one market, cause unknown | alarm | 3 min later | panic5m_watch fired on OP, APT, ARB, INJ |  |  |  |
 | 28 Dec 2:35 AM | EURUSD: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on OP, APT, ARB, INJ; panic15m_watch fired on APT |  |  |  |
-| 28 Dec 2:15 AM | USDJPY: a slow big move | strong | 0 min later | panic15m_watch fired on ARB; panic5m_watch fired on ARB, INJ |  |  |  |
+| 28 Dec 2:15 AM | USDJPY: a slow big move | strong | 0 min later | panic15m_watch fired on ARB; panic5m_watch fired on ARB, INJ | BTC -0.88% |  |  |
 | 28 Dec 1:45 AM | NEAR: one market, cause unknown | alarm | 1 min later | looked, no rule fired | -1.76% |  |  |
 | 28 Dec 12:04 AM | GBPUSD: one market, cause unknown | alarm | 12 min later | looked, no rule fired | BTC -0.26% |  |  |
 | 27 Dec 9:52 PM | OIL: one market, cause unknown | alarm | 10 min later | panic_h1 fired on BIGTIME | BTC -0.58% | BTC -0.81% |  |
@@ -47,4 +48,3 @@ Last 30 days: 103 alarms, 21 with a rule firing, 50 early paper trades, average 
 | 27 Dec 8:16 AM | EURUSD: one market, cause unknown | alarm | 0 min later | looked, no rule fired | BTC -0.18% | BTC +0.13% |  |
 | 27 Dec 4:35 AM | UNI: one market, cause unknown | strong | 11 min later | looked, no rule fired | -0.02% | -0.30% |  |
 | 27 Dec 4:31 AM | DOT, WIF, TIA: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired | -0.40% | -1.12% |  |
-| 27 Dec 4:30 AM | WIF, UNI, DOT, TIA: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | -0.35% | -0.62% |  |
