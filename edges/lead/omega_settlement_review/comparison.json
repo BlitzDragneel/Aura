@@ -1,0 +1,80 @@
+{
+  "paper_only": true,
+  "source_original_blob": "5810167328194f188a0976cb2db0daca1da335ea",
+  "pr19_v3_blob": "7e165c82a546dbdeb46baa84c660e54fb9cdcec4",
+  "original_replay_commit": "08f6d28293b7df2f0caff9e4f33382a78b130874",
+  "synthetic_cases": {
+    "on_time_no_stop": {
+      "old": {
+        "reason": "time",
+        "price": 103.0,
+        "clock": "2026-12-28T14:00:00+00:00"
+      },
+      "proposal": {
+        "status": "modeled_close",
+        "reason": "time",
+        "price": 103.0,
+        "observed_bar_close": "2026-12-28T14:00:00+00:00",
+        "checked_at": "2026-12-28T14:00:00+00:00"
+      }
+    },
+    "late_same_path_post_deadline_stop": {
+      "old": {
+        "reason": "stop",
+        "price": 95.0,
+        "clock": "2026-12-28T15:00:01+00:00"
+      },
+      "proposal": {
+        "status": "modeled_close",
+        "reason": "time",
+        "price": 103.0,
+        "observed_bar_close": "2026-12-28T14:00:00+00:00",
+        "checked_at": "2026-12-28T15:00:01+00:00"
+      }
+    },
+    "pre_deadline_stop": {
+      "old": {
+        "reason": "stop",
+        "price": 95.0,
+        "clock": "2026-12-28T14:00:00+00:00"
+      },
+      "proposal": {
+        "status": "modeled_close",
+        "reason": "stop",
+        "price": 95.0,
+        "observed_bar_close": "2026-12-28T14:00:00+00:00",
+        "checked_at": "2026-12-28T14:00:00+00:00"
+      }
+    },
+    "late_missing_timeout_bar_stale_close": {
+      "old": {
+        "reason": "time",
+        "price": 100.0,
+        "clock": "2026-12-28T15:00:01+00:00"
+      },
+      "proposal": {
+        "status": "unresolved",
+        "reason": "missing_or_duplicate_stop_bar",
+        "price": null,
+        "observed_bar_close": "2026-12-28T14:00:00+00:00",
+        "checked_at": "2026-12-28T15:00:01+00:00"
+      }
+    },
+    "late_no_predeadline_close_uses_postdeadline_price": {
+      "old": {
+        "reason": "time",
+        "price": 104.0,
+        "clock": "2026-12-28T15:00:01+00:00"
+      },
+      "proposal": {
+        "status": "unresolved",
+        "reason": "missing_or_duplicate_stop_bar",
+        "price": null,
+        "observed_bar_close": "2026-12-28T14:00:00+00:00",
+        "checked_at": "2026-12-28T15:00:01+00:00"
+      }
+    }
+  },
+  "unittest_passed": 19,
+  "scope": "Review-only pure function; no integration, no live/venue outcomes, no historical rewrite."
+}
