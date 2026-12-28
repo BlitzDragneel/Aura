@@ -1,0 +1,119 @@
+{
+  "paper_only": true,
+  "source_tree": "9d76c09d1d8dc7e4f655307e91dfe834ec60ae89",
+  "ledger_blob": "772e0228ae1071db525544b6500dd5d68e9a5496",
+  "summary_blob": "eafd83b1efede4b6ee0135283a3e493747a928d8",
+  "forward_source_blob": "ccb664b950cb93d6c6041064918d85bc0c7ab721",
+  "model_meta_blob": "a86afd5d6fa0354a21b62fa3a1d9c49328e936e7",
+  "latest_brief_blob": "c7c090e3199713a3e299ef771a76de442cfa5389",
+  "n": 145,
+  "counts": {
+    "SCORED": 65,
+    "BLOCKED_OVERLAP": 55,
+    "BLOCKED_CONFLICT": 25
+  },
+  "distinct_ids": 145,
+  "distinct_symbols": 29,
+  "unique_forecast_bars": 9,
+  "unique_entry_due": 9,
+  "active_days": 5,
+  "mean_gross_bp": -133.50834365038565,
+  "mean_net20_bp": -153.50834365038568,
+  "mean_net40_bp": -173.5083436503856,
+  "wins_net20": 6,
+  "positive_gross": 11,
+  "equal_day_mean_net20_bp": -107.92526997490502,
+  "days": [
+    {
+      "day": "2026-12-21",
+      "n": 1,
+      "mean_net20_bp": -41.43163309044072,
+      "mean_gross_bp": -21.431633090440716
+    },
+    {
+      "day": "2026-12-22",
+      "n": 18,
+      "mean_net20_bp": -308.02383204045736,
+      "mean_gross_bp": -288.02383204045736
+    },
+    {
+      "day": "2026-12-24",
+      "n": 2,
+      "mean_net20_bp": -15.18604892069229,
+      "mean_gross_bp": 4.81395107930771
+    },
+    {
+      "day": "2026-12-27",
+      "n": 26,
+      "mean_net20_bp": -151.5103231002731,
+      "mean_gross_bp": -131.5103231002731
+    },
+    {
+      "day": "2026-12-28",
+      "n": 18,
+      "mean_net20_bp": -23.474512722661665,
+      "mean_gross_bp": -3.4745127226616503
+    }
+  ],
+  "exact_5day_resample_ci_95_bp": [
+    -218.15357362846754,
+    -23.75055127542973
+  ],
+  "all_days_negative": true,
+  "gross_arithmetic_max_abs_error": 0,
+  "cost20_max_error": 0,
+  "cost40_max_error": 0,
+  "strict_entry_after_lock_violations": 0,
+  "entry_grid_mismatches": 0,
+  "issue_before_bar_close": 0,
+  "locked_before_issue": 0,
+  "lock_delay_over45min": 0,
+  "scored_before_due": 0,
+  "non4h": 0,
+  "minimum_up_threshold_rows": 0,
+  "conflict_status_disagreements": 0,
+  "scored_overlaps": 0,
+  "blocked_overlap_without_prior_scored": 0,
+  "source_counts": {
+    "okx-swap": 144,
+    "binance-futures": 1
+  },
+  "scored_source_counts": {
+    "okx-swap": 65
+  },
+  "model_hashes": [
+    "a68d74893f3c47cbc8b385e829c8ca3bd5531a8a24c2e560b7df70563b824502"
+  ],
+  "calibration_possible_from_ledger": false,
+  "explanation": "Existing stored outcome markouts only; no new quotes or funding. Exact resampling over 5^5 day sequences descriptive, not inferential; no verified out-of-sample receipt/immutable locks, actual execution, costs, or market labels for calibration. Denominator 65 scored, 80 blocked, not 145 trades.",
+  "stored_summary": {
+    "mode": "PAPER_RESEARCH_ONLY",
+    "cohorts": [
+      {
+        "model_sha256": "a68d74893f3c47cbc8b385e829c8ca3bd5531a8a24c2e560b7df70563b824502",
+        "counts": {
+          "SCORED": 65,
+          "BLOCKED_OVERLAP": 55,
+          "BLOCKED_CONFLICT": 25
+        },
+        "scored": 65,
+        "verdict": "WATCH_ONLY",
+        "active_days": 5,
+        "mean_net20_bp": -153.50834365038568,
+        "mean_net40_bp": -173.50834365038568,
+        "daily_bootstrap_lower_bp": -218.15357362846754,
+        "wins_net20": 0.09230769230769231,
+        "candidate_sample_met": false,
+        "note": "Paper markouts only; fixed assumed costs; no live or automatic promotion."
+      }
+    ],
+    "trade_signal": "NO TRADE"
+  },
+  "latest_report": "NO TRADE",
+  "notes": [
+    "Arithmetic and chronology agree with stored aggregate, no missing pending/unresolved in this snapshot; same-source full bar evidence cannot be independently reconstructed from summary rows.",
+    "Only 5 active UTC days, 9 forecast timestamps; fails prespecified >=100 days >=200 scored, and negative both-cost return. Do not tune or select after outcomes.",
+    "Distinct from hourly UpScout U1 PR21, which is separate and unreviewed.",
+    "Board probability labels aren't trade win probabilities. No historical market retrieval or order."
+  ]
+}
