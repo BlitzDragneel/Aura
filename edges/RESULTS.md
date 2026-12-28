@@ -1664,3 +1664,13 @@ GDX's 10-session change left over after its usual link with GLD, top or bottom t
 | Gold with the miners | +44 / +54 / +30 | +41 (1.7) | +35 (1.4) | -18 (-0.4) |
 | Gold against the miners | -80 / -90 / -65 | -77 (-3.1) | -71 (-2.8) | -28 (-0.6) |
 Luck for the family 0.0%. Positive in every period but far below the bar (t 3), and silver does not repeat it: not a trade. Do not trade gold against its miners.
+
+## E250 Bitcoin around the monthly CME futures expiry (28 Dec 2026; four versions locked first): all FAIL
+The 72 hours before and after 16:00 London on the last Friday (109 expiries, Dec 2017 to 24 Dec 2026), Bitstamp hourly, after costs. Net bp a trade (weekly t):
+| Version | to 2020 / 2021-23 / 2024-26 | all | over Bitcoin's average 72 hours | ether from Feb 2021 |
+|---|---|---|---|---|
+| Before, buy | -175 / +102 / -75 | -50 (-1.0) | -84 (-1.7) | -31 (-0.5) |
+| Before, short | +146 / -131 / +46 | +21 (0.4) | +55 (1.1) | +2 (0.0) |
+| After, buy | +60 / +56 / -28 | +30 (0.6) | -4 (-0.1) | +68 (1.1) |
+| After, short | -89 / -86 / -1 | -59 (-1.3) | -25 (-0.5) | -97 (-1.5) |
+Luck for the family 0.0%. The "pushed down into expiry" pattern reversed in 2021-23, and the days after are ordinary Bitcoin days.

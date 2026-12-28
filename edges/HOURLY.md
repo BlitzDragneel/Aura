@@ -80,4 +80,6 @@ A quiet hour: one line. Something real (a pass, a break, a correction, a decisio
 - [x] The price of crash insurance (^SKEW), NAS100 and US30 for 20 sessions: E247, all four FAIL
 - [x] Oil shocks, US30 and gold, with or against for 20 sessions: E248, all four FAIL; the published rule (sell shares after oil jumps) lost in every period
 - [x] Do gold miners lead gold, 10 sessions: E249, both FAIL. Going with the miners earned a little in all three periods (t 1.65, bar 3) but lost on silver
-- [ ] Bitcoin around the monthly CME futures expiry (last Friday, settled 4 PM London, from Dec 2017): the 3 days before and the 3 days after, bought or sold; dates by rule, never typed. Second set: ether futures (from Feb 2021), else ether on the same days
+- [x] Bitcoin 3 days before and after the monthly CME futures expiry: E250, all four FAIL
+- [ ] Money hiding in safe shares: utilities (XLU, Yahoo, from Dec 1998) against SPY over 20 sessions, top or bottom tenth of the last 250; NAS100 and US30 bought or sold for 20 sessions. Second set: foreign indices at their next close
+- [ ] The winter half-year (published: shares earn most from November to April): US30 (from 1950 if Yahoo has it, else 1992) and NAS100 held from the last October close to the last April close, against the summer half; about 35 to 75 trades, so judge the gap between halves too. Second set: foreign indices
