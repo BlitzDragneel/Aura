@@ -5004,3 +5004,12 @@ session drive: 349 closed, avg -0.00R, 67% won
 daily bias: 415 closed, avg -0.06R, 64% won
 big move: 289 closed, avg +0.02R, 68% won
 Earning trust: ADAUSD S3 (PROMISING, 36 closed, +0.06R), ADAUSD S5 (PROMISING, 19 closed, +0.09R), ADAUSD S7 (PROMISING, 17 closed, +0.06R), AVAXUSD S1 (PROMISING, 42 closed, +0.05R), AVAXUSD S2 (PROMISING, 42 closed, +0.10R), AVAXUSD S3 (PROMISING, 42 closed, +0.03R), AVAXUSD S4 (PROMISING, 42 closed, +0.07R), BNBUSD S2 (PROMISING, 42 closed, +0.15R), BNBUSD S5 (PROMISING, 23 closed, +0.08R), BNBUSD S6 (PROMISING, 30 closed, +0.03R), BTCUSD S2 (PROMISING, 42 closed, +0.09R), BTCUSD S4 (PROMISING, 43 closed, +0.11R), BTCUSD S5 (PROMISING, 24 closed, +0.03R), BTCUSD S6 (PROMISING, 30 closed, +0.15R), DOGEUSD S1 (PROMISING, 42 closed, +0.21R), DOGEUSD S2 (PROMISING, 42 closed, +0.06R), DOGEUSD S3 (PROMISING, 41 closed, +0.06R), ETHUSD S2 (PROMISING, 42 closed, +0.06R), ETHUSD S3 (PROMISING, 41 closed, +0.06R), ETHUSD S5 (PROMISING, 25 closed, +0.09R), ETHUSD S6 (PROMISING, 30 closed, +0.03R), ETHUSD S7 (PROMISING, 22 closed, +0.40R), LINKUSD S2 (PROMISING, 42 closed, +0.17R), LINKUSD S5 (PROMISING, 27 closed, +0.13R), LINKUSD S7 (PROMISING, 23 closed, +0.02R), LTCUSD S1 (PROMISING, 43 closed, +0.07R), LTCUSD S7 (PROMISING, 17 closed, +0.41R), NAS100 S1 (PROMISING, 15 closed, +0.33R), SOLUSD S3 (PROMISING, 35 closed, +0.02R), SOLUSD S5 (PROMISING, 26 closed, +0.05R), SOLUSD S7 (PROMISING, 19 closed, +0.06R), SUIUSD S1 (PROMISING, 42 closed, +0.15R), SUIUSD S2 (PROMISING, 42 closed, +0.04R), SUIUSD S5 (PROMISING, 24 closed, +0.09R), SUIUSD S7 (PROMISING, 19 closed, +0.05R), US30 S4 (PROMISING, 17 closed, +0.17R), XAGUSD S3 (PROMISING, 40 closed, +0.04R), XAUUSD S1 (PROMISING, 42 closed, +0.14R), XAUUSD S4 (PROMISING, 42 closed, +0.05R), XAUUSD S7 (PROMISING, 24 closed, +0.01R), XRPUSD S1 (CONFIDENT, 42 closed, +0.25R), XRPUSD S2 (PROMISING, 42 closed, +0.08R)
+
+## 2026-12-28 00:01:18 UTC
+⚡ Gold: BIG MOVE under way right now (moved -22.60 in the last hour, twice its normal hourly range), price ~3628.0
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.20R). Logged and scored anyway.
+
+⚡ Silver: BIG MOVE under way right now (moved -0.36 in the last hour, twice its normal hourly range), price ~42.54
+Market now: trend up, volatility high, late session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.20R). Logged and scored anyway.

@@ -1,7 +1,37 @@
 {
  "started_ms": 1797936363758,
  "balance": 985.94,
- "open": [],
+ "open": [
+  {
+   "signal": {
+    "id": "XAUUSD-S3-1798416000000",
+    "symbol": "XAUUSD",
+    "setup": "S3",
+    "side": "buy",
+    "why": "stretched far below its 4-hour average",
+    "state": {
+     "trend": "up",
+     "vol": "high",
+     "shape": "expanding",
+     "session": "late",
+     "with_trend": true
+    },
+    "logged_ms": 1798416000000,
+    "ref_price": 3628.0,
+    "stop": 3620.74,
+    "targets": [
+     3629.81,
+     3630.9,
+     3631.99
+    ],
+    "R": 7.256,
+    "basis": null
+   },
+   "placed_ms": 1798416078149,
+   "lots": 0.01,
+   "cell": "S3 with"
+  }
+ ],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -1083,6 +1113,16 @@
    "id": "US30-S7-1798126200000",
    "ms": 1798415169906,
    "why": "no price data for the trade"
+  },
+  {
+   "id": "XAUUSD-S7-1798416000000",
+   "ms": 1798416078149,
+   "why": "benched: big move against the trend keeps losing"
+  },
+  {
+   "id": "XAGUSD-S7-1798416000000",
+   "ms": 1798416078149,
+   "why": "benched: big move against the trend keeps losing"
   }
  ],
  "seen": [
@@ -1200,6 +1240,9 @@
   "BTCUSD-S1-1798345800000",
   "XAUUSD-S1-1798355700000",
   "BTCUSD-S2-1798355700000",
-  "BTCUSD-S3-1798355700000"
+  "BTCUSD-S3-1798355700000",
+  "XAUUSD-S3-1798416000000",
+  "XAUUSD-S7-1798416000000",
+  "XAGUSD-S7-1798416000000"
  ]
 }
