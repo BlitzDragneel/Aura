@@ -1,10 +1,10 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-28 11:16 UTC
+Updated 2026-12-28 11:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
-| ADAUSD S1 | 42 | -0.021 | -0.16 | 0.667 | PAPER |
+| ADAUSD S1 | 43 | -0.009 | -0.07 | 0.674 | PAPER |
 | ADAUSD S2 | 42 | -0.018 | -0.16 | 0.69 | PAPER |
 | ADAUSD S3 | 36 | 0.055 | 0.4 | 0.694 | PROMISING |
 | ADAUSD S4 | 44 | -0.192 | -1.7 | 0.614 | PAPER |
@@ -112,6 +112,7 @@ Updated 2026-12-28 11:16 UTC
 
 ## Latest signals
 
+- 28 Dec 11:30 ETHUSD sell S1 @ 1536.27 SL 1550.64 → open
 - 28 Dec 10:45 AVAXUSD sell S1 @ 5.565 SL 5.6216 → open
 - 28 Dec 10:30 BTCUSD sell S1 @ 48252.6 SL 48722.29 → open
 - 28 Dec 09:45 SOLUSD sell S1 @ 58.75 SL 59.35 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 578 closed, avg +0.04R, 67% won.
@@ -156,7 +157,7 @@ Updated 2026-12-28 11:16 UTC
 - 28 Dec 07:00 BTCUSD sell S6 @ 48370.8 SL 48804.36 → closed TP2+BE +0.36R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 301 closed, avg +0.01R, 69% won.
 - 28 Dec 07:00 XAGUSD sell S6 @ 42.06 SL 42.391 → closed TP3 +0.33R. TP3 after 11 min (best 0.8R, worst -0.1R). Lesson so far: daily bias with the trend: 291 closed, avg -0.02R, 68% won.
 - 28 Dec 07:00 XAUUSD sell S6 @ 3609.5 SL 3624.59 → closed TP3 +0.38R. TP3 after 39 min (best 0.6R, worst -0.1R). Lesson so far: daily bias with the trend: 295 closed, avg -0.01R, 68% won.
-- 28 Dec 06:45 ADAUSD sell S1 @ 0.1234 SL 0.12475 → open
+- 28 Dec 06:45 ADAUSD sell S1 @ 0.1234 SL 0.12475 → closed TP2+BE +0.52R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 579 closed, avg +0.04R, 67% won.
 - 28 Dec 06:45 DOGEUSD sell S1 @ 0.0476 SL 0.048093 → closed TP3 +1.18R. TP3 after 59 min (best 1.9R, worst -0.3R). Lesson so far: trend pullback with the trend: 577 closed, avg +0.03R, 67% won.
 - 28 Dec 06:45 BNBUSD sell S2 @ 457.21 SL 460.26 → closed TP3 +0.99R. TP3 after 59 min (best 1.8R, worst -0.5R). Lesson so far: breakout with the trend: 333 closed, avg +0.11R, 74% won.
 - 28 Dec 06:45 ETHUSD sell S2 @ 1546.28 SL 1560.56 → open
@@ -171,4 +172,3 @@ Updated 2026-12-28 11:16 UTC
 - 28 Dec 01:30 XAUUSD sell S1 @ 3631.2 SL 3638.46 → closed TP3 +0.37R. TP3 after 1 min (best 0.7R, worst -0.3R). Lesson so far: trend pullback with the trend: 574 closed, avg +0.03R, 67% won.
 - 28 Dec 01:15 LINKUSD sell S4 @ 7.684 SL 7.7675 → closed TP3 +0.74R. TP3 after 187 min (best 1.4R, worst -0.1R). Lesson so far: fib pullback with the trend: 329 closed, avg -0.00R, 66% won.
 - 28 Dec 01:15 AVAXUSD sell S4 @ 5.696 SL 5.7523 → closed TP3 +0.83R. TP3 after 111 min (best 1.5R, worst -0.0R). Lesson so far: fib pullback with the trend: 326 closed, avg -0.01R, 65% won.
-- 28 Dec 01:15 DOGEUSD sell S4 @ 0.04816 SL 0.048689 → closed TP3 +0.93R. TP3 after 187 min (best 1.7R, worst -0.1R). Lesson so far: fib pullback with the trend: 329 closed, avg -0.00R, 66% won.
