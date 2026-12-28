@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-28 08:31 UTC
+Updated 2026-12-28 08:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -27,7 +27,7 @@ Updated 2026-12-28 08:31 UTC
 | BNBUSD S7 | 21 | -0.138 | -0.75 | 0.619 | PAPER |
 | BTCUSD S1 | 42 | -0.04 | -0.31 | 0.619 | PAPER |
 | BTCUSD S2 | 43 | 0.091 | 0.91 | 0.791 | PROMISING |
-| BTCUSD S3 | 38 | -0.19 | -1.43 | 0.553 | PAPER |
+| BTCUSD S3 | 39 | -0.162 | -1.23 | 0.564 | PAPER |
 | BTCUSD S4 | 44 | 0.124 | 1.02 | 0.727 | PROMISING |
 | BTCUSD S5 | 25 | 0.032 | 0.2 | 0.68 | PROMISING |
 | BTCUSD S6 | 30 | 0.154 | 1.04 | 0.733 | PROMISING |
@@ -50,16 +50,16 @@ Updated 2026-12-28 08:31 UTC
 | LINKUSD S2 | 43 | 0.192 | 1.75 | 0.814 | PROMISING |
 | LINKUSD S3 | 36 | -0.27 | -1.9 | 0.5 | PAPER |
 | LINKUSD S4 | 43 | -0.003 | -0.02 | 0.674 | PAPER |
-| LINKUSD S5 | 27 | 0.131 | 0.78 | 0.704 | PROMISING |
+| LINKUSD S5 | 28 | 0.129 | 0.8 | 0.714 | PROMISING |
 | LINKUSD S6 | 31 | -0.122 | -0.89 | 0.645 | PAPER |
 | LINKUSD S7 | 23 | 0.016 | 0.1 | 0.739 | PROMISING |
 | LTCUSD S1 | 44 | 0.091 | 0.72 | 0.705 | PROMISING |
 | LTCUSD S2 | 43 | -0.233 | -1.94 | 0.558 | PAPER |
 | LTCUSD S3 | 39 | -0.003 | -0.02 | 0.667 | PAPER |
 | LTCUSD S4 | 44 | -0.005 | -0.04 | 0.659 | PAPER |
-| LTCUSD S5 | 27 | -0.305 | -2.21 | 0.556 | PAPER |
+| LTCUSD S5 | 28 | -0.291 | -2.17 | 0.571 | PAPER |
 | LTCUSD S6 | 31 | -0.052 | -0.35 | 0.645 | PAPER |
-| LTCUSD S7 | 17 | 0.407 | 2.39 | 0.882 | PROMISING |
+| LTCUSD S7 | 18 | 0.39 | 2.42 | 0.889 | PROMISING |
 | NAS100 S1 | 15 | 0.334 | 1.28 | 0.8 | PROMISING |
 | NAS100 S2 | 12 | 0.0 | 0.0 | 0.583 | PAPER |
 | NAS100 S3 | 14 | 0.44 | 1.18 | 0.714 | PAPER |
@@ -78,7 +78,7 @@ Updated 2026-12-28 08:31 UTC
 | SUIUSD S2 | 43 | 0.059 | 0.46 | 0.674 | PROMISING |
 | SUIUSD S3 | 41 | -0.068 | -0.56 | 0.659 | PAPER |
 | SUIUSD S4 | 43 | -0.076 | -0.63 | 0.651 | PAPER |
-| SUIUSD S5 | 24 | 0.09 | 0.55 | 0.708 | PROMISING |
+| SUIUSD S5 | 25 | 0.093 | 0.59 | 0.72 | PROMISING |
 | SUIUSD S6 | 31 | -0.146 | -0.92 | 0.548 | PAPER |
 | SUIUSD S7 | 19 | 0.048 | 0.25 | 0.684 | PROMISING |
 | US30 S1 | 13 | -0.259 | -0.99 | 0.462 | PAPER |
@@ -113,10 +113,10 @@ Updated 2026-12-28 08:31 UTC
 ## Latest signals
 
 - 28 Dec 07:45 DOGEUSD buy S3 @ 0.04671 SL 0.046223 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 310 closed, avg -0.05R, 66% won.
-- 28 Dec 07:45 BTCUSD buy S3 @ 47731.9 SL 47298.34 → open
-- 28 Dec 07:30 SUIUSD sell S5 @ 0.5472 SL 0.553671 → open
-- 28 Dec 07:30 LTCUSD sell S5 @ 40.53 SL 40.914 → open
-- 28 Dec 07:30 LINKUSD sell S5 @ 7.483 SL 7.5616 → open
+- 28 Dec 07:45 BTCUSD buy S3 @ 47731.9 SL 47298.34 → closed TP3 +0.87R. TP3 after 60 min (best 1.4R, worst -0.2R). Lesson so far: stretch fade against the trend: 311 closed, avg -0.05R, 66% won.
+- 28 Dec 07:30 SUIUSD sell S5 @ 0.5472 SL 0.553671 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 195 closed, avg +0.08R, 70% won.
+- 28 Dec 07:30 LTCUSD sell S5 @ 40.53 SL 40.914 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 195 closed, avg +0.08R, 70% won.
+- 28 Dec 07:30 LINKUSD sell S5 @ 7.483 SL 7.5616 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 195 closed, avg +0.08R, 70% won.
 - 28 Dec 07:30 AVAXUSD sell S5 @ 5.534 SL 5.5901 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 188 closed, avg +0.08R, 69% won.
 - 28 Dec 07:30 ADAUSD sell S5 @ 0.1223 SL 0.123629 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 188 closed, avg +0.08R, 69% won.
 - 28 Dec 07:30 DOGEUSD sell S5 @ 0.04695 SL 0.047437 → open
@@ -128,7 +128,7 @@ Updated 2026-12-28 08:31 UTC
 - 28 Dec 07:30 XAGUSD sell S5 @ 41.73 SL 42.061 → closed TP2+BE +0.12R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 188 closed, avg +0.08R, 69% won.
 - 28 Dec 07:30 XAUUSD sell S5 @ 3605.2 SL 3620.29 → closed TP3 +0.37R. TP3 after 22 min (best 0.6R, worst -0.0R). Lesson so far: session drive with the trend: 188 closed, avg +0.08R, 69% won.
 - 28 Dec 07:15 SUIUSD buy S3 @ 0.5481 SL 0.541629 → open
-- 28 Dec 07:15 LTCUSD sell S7 @ 40.54 SL 40.924 → open
+- 28 Dec 07:15 LTCUSD sell S7 @ 40.54 SL 40.924 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 186 closed, avg +0.12R, 72% won.
 - 28 Dec 07:15 LTCUSD buy S3 @ 40.54 SL 40.156 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 308 closed, avg -0.05R, 66% won.
 - 28 Dec 07:15 LINKUSD buy S3 @ 7.483 SL 7.4044 → open
 - 28 Dec 07:15 AVAXUSD buy S3 @ 5.536 SL 5.4799 → open
