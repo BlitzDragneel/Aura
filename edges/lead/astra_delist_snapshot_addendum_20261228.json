@@ -1,0 +1,50 @@
+{
+  "as_of_utc": "2026-12-28T15:27:00Z",
+  "paper_only": true,
+  "price_data_requested": false,
+  "prior_snapshot": {
+    "commit": "cbac518cf2fc73bc7a3ea5a5aa736b4e804cef8f",
+    "sha256": "1636676e5e4ee1b7cf144244ebdd591c8ef9cb650c13d918ef3e422410c321b1",
+    "source_ids": 513,
+    "unchanged": true
+  },
+  "prior_qc": {
+    "part1_blob": "da3070392aa5d5f824ddd645c8cf452dbf2ed20b",
+    "part2_blob": "6b316319b20ce8f4f5828538e93d9246ada28b45"
+  },
+  "reviewed": [
+    {
+      "article_id": "360026666152",
+      "url": "https://www.binance.com/en/support/announcement/detail/360026666152",
+      "publication_clock": "2019-04-15T14:18:56Z",
+      "web_minute_confirmed": true,
+      "classification": "ordinary_provisional_full_token",
+      "asset": "BCHSV",
+      "prior_symbol": "BCHSVUSDT",
+      "end_utc": "2019-04-22T10:00:00Z",
+      "candidate_next_15m_utc": "2019-04-15T14:30:00Z",
+      "reason": "Issuer explicitly says all trading pairs for BCHSV ceased. No historical receipt or exact instrument availability proven.",
+      "score_ready": false
+    },
+    {
+      "article_id": "dcb2722913ee4dec9a8be29da9e3aeb0",
+      "url": "https://www.binance.com/en/support/announcement/detail/dcb2722913ee4dec9a8be29da9e3aeb0",
+      "publication_clock": "2020-11-09T11:07:14.782Z",
+      "web_minute_confirmed": true,
+      "classification": "exclude_pair_only",
+      "asset": "HC",
+      "prior_symbol": "HCUSDT",
+      "pair_end_utc": "2020-11-10T12:00:00Z",
+      "candidate_next_15m_utc": null,
+      "reason": "Issuer lists HC/USDT among seven pair removals and explicitly says the assets remain tradeable on other pairs; not full token forced exit.",
+      "score_ready": false
+    }
+  ],
+  "updated_union_count": 515,
+  "ordinary_provisional_notices": 59,
+  "scope_rulings": {
+    "swaps_mergers_renames": "separate class only",
+    "COVER": "excluded; stopped before notice"
+  },
+  "caveat": "Append-only metadata, not an eligible or scored trade list. No proof original historical receipt or venue data licensing; all prices on hold."
+}
