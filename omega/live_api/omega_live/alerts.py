@@ -63,24 +63,85 @@ PAPER_MAX_AGE_H = 3
 ENTRY_WINDOW_S = 15
 
 
+def _aware_clock(value):
+    """Reject naive, missing, non-string, and malformed timestamps rather than assuming UTC."""
+    if not isinstance(value, str):
+        raise ValueError("clock missing")
+    stamp = dt.datetime.fromisoformat(value)
+    if stamp.tzinfo is None or stamp.utcoffset() is None:
+        raise ValueError("clock has no timezone")
+    return stamp.astimezone(dt.timezone.utc)
+
+
+def _paper_open_count(header):
+    # Every split chunk uses the same header and entry-clock list.
+    if header.startswith(PAPER_MARK + " trade opened"):
+        return 1
+    match = re.match(re.escape(PAPER_MARK) + r" trades: ([1-9][0-9]*) opened(?:,|$| \(more\))", header)
+    return int(match.group(1)) if match else 0
+
+
+def _paper_age_v2(m, now, header):
+    """Oldest consistent original paper-fill age, or None. No market or fill claim."""
+    try:
+        if type(m.get("timing_version")) is not int or m["timing_version"] != 2:
+            return None
+        entries = m.get("entry_clocks")
+        number = _paper_open_count(header)
+        if not isinstance(entries, list) or number == 0 or len(entries) != number:
+            return None
+        queued = _aware_clock(m.get("at"))
+        if now.tzinfo is None or now.utcoffset() is None or queued > now:
+            return None
+        oldest = None
+        ids = set()
+        steps = {"5m": 300, "15m": 900, "1h": 3600, "3h": 10800, "4h": 14400, "1d": 86400}
+        for item in entries:
+            if not isinstance(item, dict):
+                return None
+            ident = item.get("id")
+            if not isinstance(ident, str) or not ident.strip() or ident in ids:
+                return None
+            ids.add(ident)
+            if not all(isinstance(item.get(k), str) and item[k].strip() for k in ("instrument", "rule")):
+                return None
+            # These are explicitly declared paper-data sources, not execution-venue proof.
+            if item.get("source") not in ("okx-swap", "gate-futures", "binance"):
+                return None
+            if item.get("paper") is not True or item.get("closed") is not False:
+                return None
+            fill = _aware_clock(item.get("fill_at"))
+            detect = _aware_clock(item.get("detected_at"))
+            bar = _aware_clock(item.get("bar_at"))
+            step = steps.get(item.get("tf"))
+            if not step or fill != bar + dt.timedelta(seconds=step):
+                return None
+            if not fill <= detect <= queued <= now:
+                return None
+            late = item.get("late_min")
+            # Missing and boolean false are not zero. One decimal minute rounds to 3s.
+            if type(late) not in (int, float) or late != 0 or (detect - fill).total_seconds() > 3.01:
+                return None
+            oldest = fill if oldest is None else min(oldest, fill)
+        age = (now - oldest).total_seconds()
+        return age if 0 <= age < ENTRY_WINDOW_S else None
+    except (KeyError, TypeError, ValueError, OverflowError):
+        return None
+
+
 def paper_delivery(m, now):
-    """Never present a historical fill as a current entry. Preserve closing alerts."""
+    """Only consistent original paper clocks can be fresh; preserve closure delivery."""
     text, quiet = m["text"], bool(m.get("quiet"))
     header = text.split("\n", 1)[0]
-    if "first_open" not in m and not (header.startswith(PAPER_MARK + " trade") and "opened" in header):
+    is_entry = ("entry_clocks" in m or "first_open" in m or
+                (header.startswith(PAPER_MARK + " trade") and "opened" in header))
+    if not is_entry:
         return text, quiet
-    try:
-        oldest = dt.datetime.fromisoformat(m["first_open"])
-        newest = dt.datetime.fromisoformat(m["last_open"])
-        queued = dt.datetime.fromisoformat(m["at"])
-        age = (now - oldest).total_seconds()
-        if (oldest <= newest <= queued <= now and age < ENTRY_WINDOW_S
-                and m.get("recovered") is False):
-            return f"{PAPER_MARK} fill • {int(age)}s old at dispatch\n" + text, quiet
-    except (KeyError, TypeError, ValueError, OverflowError):
-        pass
-    closing = m.get("has_close") or "closed" in header
-    return (PAPER_MARK + " history • past fills only, no new entry\n" + text,
+    age = _paper_age_v2(m, now, header)
+    if age is not None:
+        return f"{PAPER_MARK} observation • {int(age)}s old at dispatch (paper only; not a live entry)\n" + text, quiet
+    closing = m.get("has_close") is True or "closed" in header
+    return (PAPER_MARK + " history • past or unverified fills only, no new entry\n" + text,
             quiet or not closing)
 
 ALARM_MARK = "\U0001F514 OMEGA alarm"
