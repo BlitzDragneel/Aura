@@ -1,5 +1,11 @@
-{"t": "2026-12-28T06:16:06Z", "event": "order", "mode": "paper", "rule": "panic15m_watch", "sym": "ARBUSDT", "kind": "limit", "qty": 51.321172, "price": 0.09742568, "ref": 0.09807, "stop": 0.04871284, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-28T09:15:00+00:00", "why": "r96 -5.41% <= own q10 -5.31%; sigma 0.330%"}
-{"t": "2026-12-28T06:16:06Z", "event": "order", "mode": "paper", "rule": "panic5m_watch", "sym": "ARBUSDT", "kind": "limit", "qty": 51.418995, "price": 0.09724033, "ref": 0.09807, "stop": 0.04862017, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-28T06:30:00+00:00", "why": "r288 -5.41% <= own q10 -5.34%; sigma 0.212%"}
+{"t": "2026-12-28T06:31:05Z", "event": "ignored_busy", "rule": "panic5m_watch", "sym": "ARBUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-28T06:31:05Z", "event": "ignored_busy", "rule": "panic5m_watch", "sym": "ARBUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-28T06:31:05Z", "event": "expired", "order": "7a521bbad6a54f8b", "sym": "ARBUSDT", "strategy": "panic5m_watch", "price": 0.09724033}
+{"t": "2026-12-28T06:31:05Z", "event": "ignored_busy", "rule": "panic15m_watch", "sym": "ARBUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-28T06:31:06Z", "event": "order", "mode": "paper", "rule": "panic15m_watch", "sym": "INJUSDT", "kind": "limit", "qty": 1.021619, "price": 4.89419602, "ref": 4.928, "stop": 2.44709801, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-28T09:30:00+00:00", "why": "r96 -5.03% <= own q10 -4.87%; sigma 0.344%"}
+{"t": "2026-12-28T06:31:06Z", "event": "order", "mode": "paper", "rule": "panic15m_watch", "sym": "OPUSDT", "kind": "limit", "qty": 83.494673, "price": 0.05988406, "ref": 0.06027, "stop": 0.02994203, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-28T09:30:00+00:00", "why": "r96 -5.03% <= own q10 -5.03%; sigma 0.321%"}
+{"t": "2026-12-28T06:31:06Z", "event": "order", "mode": "paper", "rule": "panic5m_watch", "sym": "ARBUSDT", "kind": "limit", "qty": 51.634624, "price": 0.09683425, "ref": 0.09766, "stop": 0.04841713, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-28T06:45:00+00:00", "why": "r288 -6.19% <= own q10 -5.34%; sigma 0.212%"}
+{"t": "2026-12-28T06:31:06Z", "event": "order", "mode": "paper", "rule": "panic5m_watch", "sym": "INJUSDT", "kind": "limit", "qty": 1.023465, "price": 4.88536725, "ref": 4.928, "stop": 2.44268363, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-28T06:45:00+00:00", "why": "r288 -5.03% <= own q10 -4.83%; sigma 0.217%"}
 {
  "bar": "2026-12-28T05:00:00+00:00",
  "evaluated": {
@@ -9,36 +15,36 @@
  },
  "placed": [
   {
-   "id": "84966f39b7cc4995",
+   "id": "d46930fc3e204242",
    "strategy": "panic15m_watch",
-   "sym": "ARBUSDT",
+   "sym": "INJUSDT",
    "side": "long",
    "kind": "limit",
-   "qty": 51.321172,
-   "price": 0.09742568,
-   "placed_at": "2026-12-28T06:15:00+00:00",
-   "expires_at": "2026-12-28T09:15:00+00:00",
+   "qty": 1.021619,
+   "price": 4.89419602,
+   "placed_at": "2026-12-28T06:30:00+00:00",
+   "expires_at": "2026-12-28T09:30:00+00:00",
    "hold_bars": 96,
-   "stop_price": 0.04871284,
+   "stop_price": 2.44709801,
    "target_price": null,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "signal_bar": "2026-12-28T06:00:00+00:00",
+   "signal_bar": "2026-12-28T06:15:00+00:00",
    "exchange_ids": {
     "paper": true
    },
    "status": "pending",
-   "note": "r96 -5.41% <= own q10 -5.31%; sigma 0.330%",
+   "note": "r96 -5.03% <= own q10 -4.87%; sigma 0.344%",
    "valid_for_bars": 12,
-   "ref_price": 0.09807,
+   "ref_price": 4.928,
    "tf": "15m",
    "src_tf": "5m",
-   "written_at": "2026-12-28T06:16:06.216118+00:00",
+   "written_at": "2026-12-28T06:31:05.998928+00:00",
    "plan": {
-    "written": "2026-12-28T06:16:06.216136+00:00",
-    "enters": "if it falls to 0.09743 before Dec 28, 5:15 AM",
-    "why": "fell 5.4% in 24 hours, among its own worst tenth of days (5.3% or more). Such falls often overshoot",
-    "out": "at 0.04871 (-50%), an emergency stop",
+    "written": "2026-12-28T06:31:05.998940+00:00",
+    "enters": "if it falls to 4.894 before Dec 28, 5:30 AM",
+    "why": "fell 5.0% in 24 hours, among its own worst tenth of days (4.9% or more). Such falls often overshoot",
+    "out": "at 2.447 (-50%), an emergency stop",
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "103 won, 172 lost, -1.65% average",
@@ -47,36 +53,112 @@
    }
   },
   {
-   "id": "7a521bbad6a54f8b",
-   "strategy": "panic5m_watch",
-   "sym": "ARBUSDT",
+   "id": "4caa840abc324d39",
+   "strategy": "panic15m_watch",
+   "sym": "OPUSDT",
    "side": "long",
    "kind": "limit",
-   "qty": 51.418995,
-   "price": 0.09724033,
-   "placed_at": "2026-12-28T06:15:00+00:00",
-   "expires_at": "2026-12-28T06:30:00+00:00",
-   "hold_bars": 288,
-   "stop_price": 0.04862017,
+   "qty": 83.494673,
+   "price": 0.05988406,
+   "placed_at": "2026-12-28T06:30:00+00:00",
+   "expires_at": "2026-12-28T09:30:00+00:00",
+   "hold_bars": 96,
+   "stop_price": 0.02994203,
    "target_price": null,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "signal_bar": "2026-12-28T06:10:00+00:00",
+   "signal_bar": "2026-12-28T06:15:00+00:00",
    "exchange_ids": {
     "paper": true
    },
    "status": "pending",
-   "note": "r288 -5.41% <= own q10 -5.34%; sigma 0.212%",
+   "note": "r96 -5.03% <= own q10 -5.03%; sigma 0.321%",
+   "valid_for_bars": 12,
+   "ref_price": 0.06027,
+   "tf": "15m",
+   "src_tf": "5m",
+   "written_at": "2026-12-28T06:31:06.004155+00:00",
+   "plan": {
+    "written": "2026-12-28T06:31:06.004165+00:00",
+    "enters": "if it falls to 0.05988 before Dec 28, 5:30 AM",
+    "why": "fell 5.0% in 24 hours, among its own worst tenth of days (5.0% or more). Such falls often overshoot",
+    "out": "at 0.02994 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "103 won, 172 lost, -1.65% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "84fa5cf85c164cab",
+   "strategy": "panic5m_watch",
+   "sym": "ARBUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 51.634624,
+   "price": 0.09683425,
+   "placed_at": "2026-12-28T06:30:00+00:00",
+   "expires_at": "2026-12-28T06:45:00+00:00",
+   "hold_bars": 288,
+   "stop_price": 0.04841713,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-28T06:25:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r288 -6.19% <= own q10 -5.34%; sigma 0.212%",
    "valid_for_bars": 3,
-   "ref_price": 0.09807,
+   "ref_price": 0.09766,
    "tf": "5m",
    "src_tf": "5m",
-   "written_at": "2026-12-28T06:16:06.317838+00:00",
+   "written_at": "2026-12-28T06:31:06.045637+00:00",
    "plan": {
-    "written": "2026-12-28T06:16:06.317853+00:00",
-    "enters": "if it falls to 0.09724 before Dec 28, 2:30 AM",
-    "why": "fell 5.4% in 24 hours, among its own worst tenth of days (5.3% or more). Such falls often overshoot",
-    "out": "at 0.04862 (-50%), an emergency stop",
+    "written": "2026-12-28T06:31:06.045650+00:00",
+    "enters": "if it falls to 0.09683 before Dec 28, 2:45 AM",
+    "why": "fell 6.2% in 24 hours, among its own worst tenth of days (5.3% or more). Such falls often overshoot",
+    "out": "at 0.04842 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "70 won, 151 lost, -2.17% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "4add40d5232f4d22",
+   "strategy": "panic5m_watch",
+   "sym": "INJUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 1.023465,
+   "price": 4.88536725,
+   "placed_at": "2026-12-28T06:30:00+00:00",
+   "expires_at": "2026-12-28T06:45:00+00:00",
+   "hold_bars": 288,
+   "stop_price": 2.44268363,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-28T06:25:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r288 -5.03% <= own q10 -4.83%; sigma 0.217%",
+   "valid_for_bars": 3,
+   "ref_price": 4.928,
+   "tf": "5m",
+   "src_tf": "5m",
+   "written_at": "2026-12-28T06:31:06.046277+00:00",
+   "plan": {
+    "written": "2026-12-28T06:31:06.046283+00:00",
+    "enters": "if it falls to 4.885 before Dec 28, 2:45 AM",
+    "why": "fell 5.0% in 24 hours, among its own worst tenth of days (4.8% or more). Such falls often overshoot",
+    "out": "at 2.443 (-50%), an emergency stop",
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "70 won, 151 lost, -2.17% average",
@@ -86,6 +168,6 @@
   }
  ],
  "open": 6,
- "resting": 2
+ "resting": 5
 }
 entry audit: trades looked at 0
