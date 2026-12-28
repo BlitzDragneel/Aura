@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 11:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 11:30 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -15,8 +15,8 @@ Last 30 days: 93 alarms, 16 with a rule firing, 30 early paper trades, average -
 | 27 Dec 8:19 PM | EURUSD: one market, cause unknown | alarm | 12 min later | looked, no rule fired | BTC -0.29% |  |  |
 | 27 Dec 7:43 PM | ADA: one market, cause unknown | alarm | 3 min later | looked, no rule fired | +0.16% |  |  |
 | 27 Dec 7:37 PM | US100: one market, cause unknown | alarm | 9 min later | looked, no rule fired | BTC -0.22% |  |  |
-| 27 Dec 7:09 PM | APT: one market, cause unknown | alarm | 7 min later | looked, no rule fired | -0.44% |  |  |
-| 27 Dec 7:03 PM | OIL: one market, cause unknown | alarm | 13 min later | looked, no rule fired | BTC -0.34% |  |  |
+| 27 Dec 7:09 PM | APT: one market, cause unknown | alarm | 7 min later | looked, no rule fired | -0.44% | -1.39% |  |
+| 27 Dec 7:03 PM | OIL: one market, cause unknown | alarm | 13 min later | looked, no rule fired | BTC -0.34% | BTC -1.44% |  |
 | 27 Dec 6:40 PM | FIL: one market, cause unknown | strong | 8 min later | looked, no rule fired | -0.12% | -0.23% |  |
 | 27 Dec 6:36 PM | FIL: one market, cause unknown | alarm | 12 min later | looked, no rule fired | -0.12% | -0.23% |  |
 | 27 Dec 5:33 PM | ADA, GBPUSD, ATOM, TIA and 1 more: several coins together, cause unknown | strong | 3 min later | looked, no rule fired | -0.72% | -1.12% |  |
