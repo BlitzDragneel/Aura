@@ -1,9 +1,9 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-28 02:16 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-28 02:31 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 980.34 USD** · today -5.60 USD from 2 closed trades · 1 open
-All trades: 38, 55% won, average -0.00R, t -0.0
+**Balance 982.94 USD** · today -3.00 USD from 3 closed trades · 0 open
+All trades: 39, 56% won, average +0.01R, t 0.05
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
@@ -11,14 +11,14 @@ Gold volume-breakout test (E185): 2 of 100 trades closed, average +1.09R. Judged
 
 ## Open now
 
-- XAGUSD SELL 0.01 lot, breakout, placed 28 Dec 02:01, entry 42.19, SL 42.443, targets [42.14, 42.108, 42.076]
+- none
 
 ## What it has learned
 
 | setup | trades | won | avg R | size now |
 |---|---|---|---|---|
 | trend pullback, with the trend | 7 | 86% | +0.38 | normal |
-| breakout, with the trend | 4 | 50% | +0.08 | normal |
+| breakout, with the trend | 5 | 60% | +0.11 | normal |
 | stretch fade, against the trend | 2 | 100% | +0.32 | normal |
 | stretch fade, with the trend | 3 | 100% | +0.69 | normal |
 | fib pullback, against the trend | 4 | 50% | +0.02 | normal |
@@ -33,6 +33,7 @@ Gold volume-breakout test (E185): 2 of 100 trades closed, average +1.09R. Judged
 
 ## Closed trades, newest first
 
+- 28 Dec 02:15 XAGUSD SELL 0.01 lot: TP3, +5 pips, +2.60 USD. In because: closed below the last 4 hours' low on a wide bar. TP3 after 13 min (best 0.6R, worst -0.0R). Lesson so far: breakout with the trend: 328 closed, avg +0.10R, 74% won.
 - 28 Dec 01:09 XAGUSD SELL 0.01 lot: SL, -28 pips, -14.00 USD. In because: bounced back half of a strong down-leg. Stopped out after 7 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 325 closed, avg -0.01R, 65% won.
 - 28 Dec 00:18 XAUUSD BUY 0.01 lot: TP3, +84 pips, +8.40 USD. In because: stretched far below its 4-hour average. TP3 after 16 min (best 1.5R, worst -0.1R). Lesson so far: stretch fade with the trend: 231 closed, avg -0.01R, 64% won.
 - 27 Dec 19:19 XAGUSD BUY 0.01 lot: TP3, +15 pips, +7.42 USD. In because: pulled back half of a strong up-leg. TP3 after 1157 min (best 1.9R, worst -0.2R). Lesson so far: fib pullback with the trend: 323 closed, avg -0.01R, 65% won.

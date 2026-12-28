@@ -1,38 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 980.34,
- "open": [
-  {
-   "signal": {
-    "id": "XAGUSD-S2-1798423200000",
-    "symbol": "XAGUSD",
-    "setup": "S2",
-    "side": "sell",
-    "why": "closed below the last 4 hours' low on a wide bar",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "expanding",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798423200000,
-    "ref_price": 42.23,
-    "stop": 42.443,
-    "targets": [
-     42.14,
-     42.108,
-     42.076
-    ],
-    "R": 0.2129,
-    "basis": null
-   },
-   "placed_ms": 1798423278059,
-   "lots": 0.01,
-   "cell": "S2 with",
-   "fill": 42.19
-  }
- ],
+ "balance": 982.94,
+ "open": [],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -755,6 +724,25 @@
    "R": -1.556,
    "why_in": "bounced back half of a strong down-leg",
    "why_out": "Stopped out after 7 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: fib pullback with the trend: 325 closed, avg -0.01R, 65% won."
+  },
+  {
+   "id": "XAGUSD-S2-1798423200000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S2",
+   "cell": "S2 with",
+   "lots": 0.01,
+   "placed_ms": 1798423278059,
+   "fill": 42.19,
+   "stop": 42.443,
+   "outcome": "TP3",
+   "closed_ms": 1798424100000,
+   "pips": 5.2,
+   "usd": 2.6,
+   "balance": 982.94,
+   "R": 0.244,
+   "why_in": "closed below the last 4 hours' low on a wide bar",
+   "why_out": "TP3 after 13 min (best 0.6R, worst -0.0R). Lesson so far: breakout with the trend: 328 closed, avg +0.10R, 74% won."
   }
  ],
  "skipped": [
