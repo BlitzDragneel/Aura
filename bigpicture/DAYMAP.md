@@ -1,12 +1,12 @@
 # Day map
 
-Updated 2026-12-28 14:45 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-28 14:47 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,650.70** · now 3,598.50 (below by 52.20) · a normal day moves 79.29 high to low, today 64.10 so far
+**Open 3,650.70** · now 3,591.30 (below by 59.40) · a normal day moves 79.29 high to low, today 64.10 so far
 
-- **Day type:** TREND DOWN likely (trend-day odds 53%, normal is 24%)
+- **Day type:** TREND DOWN likely (trend-day odds 60%, normal is 24%)
 - **Closes below the open:** 89% of similar days did
 - **What changes it:** a 1-hour close back above 3,650.70. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 3,694.05 or a low near 3,544.05
