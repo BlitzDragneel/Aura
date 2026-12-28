@@ -5041,3 +5041,8 @@ Market now: trend down, volatility high, Asia session
 ⚡ Silver: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~42.56
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
+
+## 2026-12-28 02:01:18 UTC
+⚡ Silver: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~42.23
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.

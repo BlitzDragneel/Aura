@@ -131925,6 +131925,39 @@
    "closed_ms": 1798421940000,
    "source": "okx-perp-1m",
    "review": "TP3 after 9 min (best 0.9R, worst -0.2R). Lesson so far: trend pullback with the trend: 574 closed, avg +0.03R, 67% won."
+  },
+  {
+   "id": "XAGUSD-S2-1798423200000",
+   "symbol": "XAGUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798423200000,
+   "ref_price": 42.23,
+   "stop": 42.443,
+   "targets": [
+    42.14,
+    42.108,
+    42.076
+   ],
+   "R": 0.2129,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-28",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -132830,7 +132863,7 @@
    "win": 0.661,
    "total_R": -61.36
   },
-  "open": 9
+  "open": 10
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -133391,15 +133424,6 @@
    "total_R": -12.66,
    "signals": 262
   },
-  "S7 against": {
-   "state": "muted",
-   "n": 45,
-   "avg_R": -0.181,
-   "t": -1.71,
-   "win": 0.511,
-   "total_R": -8.15,
-   "signals": 106
-  },
   "S2 against": {
    "state": "muted",
    "n": 127,
@@ -133408,6 +133432,15 @@
    "win": 0.48,
    "total_R": -31.71,
    "signals": 247
+  },
+  "S7 against": {
+   "state": "muted",
+   "n": 45,
+   "avg_R": -0.181,
+   "t": -1.71,
+   "win": 0.511,
+   "total_R": -8.15,
+   "signals": 106
   }
  },
  "adapt_log": [
