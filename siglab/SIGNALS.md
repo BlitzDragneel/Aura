@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-28 09:31 UTC
+Updated 2026-12-28 09:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-28 09:31 UTC
 
 ## Latest signals
 
+- 28 Dec 09:45 SOLUSD sell S1 @ 58.75 SL 59.35 → open
 - 28 Dec 07:45 DOGEUSD buy S3 @ 0.04671 SL 0.046223 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 310 closed, avg -0.05R, 66% won.
 - 28 Dec 07:45 BTCUSD buy S3 @ 47731.9 SL 47298.34 → closed TP3 +0.87R. TP3 after 60 min (best 1.4R, worst -0.2R). Lesson so far: stretch fade against the trend: 311 closed, avg -0.05R, 66% won.
 - 28 Dec 07:30 SUIUSD sell S5 @ 0.5472 SL 0.553671 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 195 closed, avg +0.08R, 70% won.
@@ -171,4 +172,3 @@ Updated 2026-12-28 09:31 UTC
 - 28 Dec 01:15 DOGEUSD sell S4 @ 0.04816 SL 0.048689 → closed TP3 +0.93R. TP3 after 187 min (best 1.7R, worst -0.1R). Lesson so far: fib pullback with the trend: 329 closed, avg -0.00R, 66% won.
 - 28 Dec 01:15 SOLUSD sell S4 @ 59.75 SL 60.345 → closed TP3 +0.74R. TP3 after 111 min (best 1.4R, worst -0.1R). Lesson so far: fib pullback with the trend: 326 closed, avg -0.01R, 65% won.
 - 28 Dec 01:15 ETHUSD sell S4 @ 1574.33 SL 1589.94 → closed TP3 +0.72R. TP3 after 328 min (best 2.1R, worst -0.1R). Lesson so far: fib pullback against the trend: 264 closed, avg -0.12R, 64% won.
-- 28 Dec 01:15 BTCUSD sell S4 @ 49151.6 SL 49606.91 → closed TP3 +0.72R. TP3 after 72 min (best 1.3R, worst -0.1R). Lesson so far: fib pullback against the trend: 262 closed, avg -0.13R, 63% won.
