@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-28 12:31 UTC
+Updated 2026-12-28 12:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -25,7 +25,7 @@ Updated 2026-12-28 12:31 UTC
 | BNBUSD S5 | 24 | 0.076 | 0.48 | 0.75 | PROMISING |
 | BNBUSD S6 | 31 | 0.06 | 0.41 | 0.71 | PROMISING |
 | BNBUSD S7 | 21 | -0.138 | -0.75 | 0.619 | PAPER |
-| BTCUSD S1 | 42 | -0.04 | -0.31 | 0.619 | PAPER |
+| BTCUSD S1 | 43 | -0.036 | -0.29 | 0.628 | PAPER |
 | BTCUSD S2 | 43 | 0.091 | 0.91 | 0.791 | PROMISING |
 | BTCUSD S3 | 39 | -0.162 | -1.23 | 0.564 | PAPER |
 | BTCUSD S4 | 44 | 0.124 | 1.02 | 0.727 | PROMISING |
@@ -39,7 +39,7 @@ Updated 2026-12-28 12:31 UTC
 | DOGEUSD S5 | 23 | -0.09 | -0.51 | 0.609 | PAPER |
 | DOGEUSD S6 | 31 | 0.022 | 0.16 | 0.71 | PROMISING |
 | DOGEUSD S7 | 23 | -0.149 | -0.98 | 0.652 | PAPER |
-| ETHUSD S1 | 42 | -0.072 | -0.56 | 0.619 | PAPER |
+| ETHUSD S1 | 43 | -0.069 | -0.55 | 0.628 | PAPER |
 | ETHUSD S2 | 42 | 0.063 | 0.57 | 0.762 | PROMISING |
 | ETHUSD S3 | 42 | 0.035 | 0.25 | 0.643 | PROMISING |
 | ETHUSD S4 | 44 | -0.089 | -0.77 | 0.659 | PAPER |
@@ -113,9 +113,9 @@ Updated 2026-12-28 12:31 UTC
 ## Latest signals
 
 - 28 Dec 12:00 BNBUSD sell S1 @ 454.49 SL 457.96 → open
-- 28 Dec 11:30 ETHUSD sell S1 @ 1536.27 SL 1550.64 → open
+- 28 Dec 11:30 ETHUSD sell S1 @ 1536.27 SL 1550.64 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 580 closed, avg +0.04R, 67% won.
 - 28 Dec 10:45 AVAXUSD sell S1 @ 5.565 SL 5.6216 → open
-- 28 Dec 10:30 BTCUSD sell S1 @ 48252.6 SL 48722.29 → open
+- 28 Dec 10:30 BTCUSD sell S1 @ 48252.6 SL 48722.29 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 580 closed, avg +0.04R, 67% won.
 - 28 Dec 09:45 SOLUSD sell S1 @ 58.75 SL 59.35 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 578 closed, avg +0.04R, 67% won.
 - 28 Dec 07:45 DOGEUSD buy S3 @ 0.04671 SL 0.046223 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 310 closed, avg -0.05R, 66% won.
 - 28 Dec 07:45 BTCUSD buy S3 @ 47731.9 SL 47298.34 → closed TP3 +0.87R. TP3 after 60 min (best 1.4R, worst -0.2R). Lesson so far: stretch fade against the trend: 311 closed, avg -0.05R, 66% won.

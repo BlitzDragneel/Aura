@@ -5086,3 +5086,6 @@ Bitcoin 48,177.60 | 1h trend down | vol normal | typical day range 4.44% | a big
 Gold 3,606.90 | 1h trend down | vol active | typical day range 2.07% | a big move in 4 h followed 13% of 1021 readings here | day WAIT · swing WAIT · hold WAIT
 Silver 41.82 | 1h trend down | vol active | typical day range 3.89% | a big move in 4 h followed 16% of 129 readings like this, 13% of all | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = something to watch, direction unknown.
+
+## 2026-12-28 12:46:12 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 2.4) while price moved -0.32% in 4h → SELL near 3,598.40, stop 3,605.12, target 3,584.96, 4h max.
