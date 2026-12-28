@@ -1,66 +1,7 @@
 {
  "started_ms": 1797936363758,
  "balance": 980.34,
- "open": [
-  {
-   "signal": {
-    "id": "XAUUSD-S1-1798421400000",
-    "symbol": "XAUUSD",
-    "setup": "S1",
-    "side": "sell",
-    "why": "downtrend, price closed back below its short average after a bounce",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "expanding",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798421400000,
-    "ref_price": 3631.2,
-    "stop": 3638.46,
-    "targets": [
-     3629.38,
-     3628.3,
-     3627.21
-    ],
-    "R": 7.262,
-    "basis": null
-   },
-   "placed_ms": 1798421478474,
-   "lots": 0.01,
-   "cell": "S1 with"
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S1-1798421400000",
-    "symbol": "XAGUSD",
-    "setup": "S1",
-    "side": "sell",
-    "why": "downtrend, price closed back below its short average after a bounce",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "expanding",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798421400000,
-    "ref_price": 42.56,
-    "stop": 42.74,
-    "targets": [
-     42.47,
-     42.443,
-     42.416
-    ],
-    "R": 0.18,
-    "basis": null
-   },
-   "placed_ms": 1798421478474,
-   "lots": 0.01,
-   "cell": "S1 with"
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -1205,6 +1146,16 @@
    "id": "BTCUSD-S4-1798420500000",
    "ms": 1798420571160,
    "why": "benched: fib pullback against the trend keeps losing"
+  },
+  {
+   "id": "XAUUSD-S1-1798421400000",
+   "ms": 1798422367141,
+   "why": "too late: price had passed the stop or first target"
+  },
+  {
+   "id": "XAGUSD-S1-1798421400000",
+   "ms": 1798422367141,
+   "why": "too late: price had passed the stop or first target"
   }
  ],
  "seen": [

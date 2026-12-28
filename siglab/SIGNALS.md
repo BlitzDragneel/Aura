@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-28 01:31 UTC
+Updated 2026-12-28 01:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -88,14 +88,14 @@ Updated 2026-12-28 01:31 UTC
 | US30 S5 | 14 | 0.414 | 1.36 | 0.714 | PAPER |
 | US30 S6 | 13 | 0.229 | 0.66 | 0.692 | PAPER |
 | US30 S7 | 14 | 0.254 | 0.54 | 0.429 | PAPER |
-| XAGUSD S1 | 42 | -0.017 | -0.15 | 0.595 | PAPER |
+| XAGUSD S1 | 43 | -0.003 | -0.03 | 0.605 | PAPER |
 | XAGUSD S2 | 42 | -0.283 | -2.59 | 0.5 | PAPER |
 | XAGUSD S3 | 40 | 0.04 | 0.38 | 0.675 | PROMISING |
 | XAGUSD S4 | 44 | -0.218 | -2.3 | 0.5 | PAPER |
 | XAGUSD S5 | 25 | -0.072 | -0.53 | 0.64 | PAPER |
 | XAGUSD S6 | 30 | -0.332 | -2.83 | 0.6 | PAPER |
 | XAGUSD S7 | 24 | -0.287 | -1.81 | 0.5 | PAPER |
-| XAUUSD S1 | 42 | 0.141 | 1.36 | 0.762 | PROMISING |
+| XAUUSD S1 | 43 | 0.146 | 1.44 | 0.767 | PROMISING |
 | XAUUSD S2 | 43 | -0.171 | -1.7 | 0.605 | PAPER |
 | XAUUSD S3 | 42 | -0.004 | -0.05 | 0.762 | PAPER |
 | XAUUSD S4 | 43 | 0.056 | 0.54 | 0.698 | PROMISING |
@@ -112,8 +112,8 @@ Updated 2026-12-28 01:31 UTC
 
 ## Latest signals
 
-- 28 Dec 01:30 XAGUSD sell S1 @ 42.56 SL 42.74 → open
-- 28 Dec 01:30 XAUUSD sell S1 @ 3631.2 SL 3638.46 → open
+- 28 Dec 01:30 XAGUSD sell S1 @ 42.56 SL 42.74 → closed TP3 +0.57R. TP3 after 9 min (best 0.9R, worst -0.2R). Lesson so far: trend pullback with the trend: 574 closed, avg +0.03R, 67% won.
+- 28 Dec 01:30 XAUUSD sell S1 @ 3631.2 SL 3638.46 → closed TP3 +0.37R. TP3 after 1 min (best 0.7R, worst -0.3R). Lesson so far: trend pullback with the trend: 574 closed, avg +0.03R, 67% won.
 - 28 Dec 01:15 LINKUSD sell S4 @ 7.684 SL 7.7675 → open
 - 28 Dec 01:15 AVAXUSD sell S4 @ 5.696 SL 5.7523 → open
 - 28 Dec 01:15 DOGEUSD sell S4 @ 0.04816 SL 0.048689 → open

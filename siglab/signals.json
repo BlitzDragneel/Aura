@@ -131866,7 +131866,7 @@
     3627.21
    ],
    "R": 7.262,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -131875,7 +131875,15 @@
    "day": "2026-12-28",
    "grade_at_issue": "PROMISING",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 3631.2,
+   "outcome": "TP3",
+   "R_ladder": 0.372,
+   "R_tp1": 0.223,
+   "pips": 27.0,
+   "closed_ms": 1798421460000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 1 min (best 0.7R, worst -0.3R). Lesson so far: trend pullback with the trend: 574 closed, avg +0.03R, 67% won."
   },
   {
    "id": "XAGUSD-S1-1798421400000",
@@ -131899,7 +131907,7 @@
     42.416
    ],
    "R": 0.18,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -131908,7 +131916,15 @@
    "day": "2026-12-28",
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 42.57,
+   "outcome": "TP3",
+   "R_ladder": 0.571,
+   "R_tp1": 0.412,
+   "pips": 9.7,
+   "closed_ms": 1798421940000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 9 min (best 0.9R, worst -0.2R). Lesson so far: trend pullback with the trend: 574 closed, avg +0.03R, 67% won."
   }
  ],
  "sent_day": {},
@@ -132588,11 +132604,11 @@
     "grade": "PAPER"
    },
    "XAGUSD S1": {
-    "n": 42,
-    "avg_R": -0.017,
-    "t": -0.15,
-    "win": 0.595,
-    "total_R": -0.71,
+    "n": 43,
+    "avg_R": -0.003,
+    "t": -0.03,
+    "win": 0.605,
+    "total_R": -0.14,
     "grade": "PAPER"
    },
    "XAGUSD S2": {
@@ -132644,11 +132660,11 @@
     "grade": "PAPER"
    },
    "XAUUSD S1": {
-    "n": 42,
-    "avg_R": 0.141,
-    "t": 1.36,
-    "win": 0.762,
-    "total_R": 5.92,
+    "n": 43,
+    "avg_R": 0.146,
+    "t": 1.44,
+    "win": 0.767,
+    "total_R": 6.29,
     "grade": "PROMISING"
    },
    "XAUUSD S2": {
@@ -132758,11 +132774,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 574,
-    "avg_R": 0.03,
-    "t": 0.86,
-    "win": 0.667,
-    "total_R": 17.18
+    "n": 576,
+    "avg_R": 0.031,
+    "t": 0.91,
+    "win": 0.668,
+    "total_R": 18.12
    },
    "S2": {
     "n": 574,
@@ -132808,21 +132824,21 @@
    }
   },
   "all": {
-   "n": 3330,
-   "avg_R": -0.019,
-   "t": -1.34,
-   "win": 0.66,
-   "total_R": -62.31
+   "n": 3332,
+   "avg_R": -0.018,
+   "t": -1.32,
+   "win": 0.661,
+   "total_R": -61.36
   },
-  "open": 11
+  "open": 9
  },
  "record_by_context": {
   "S1 | Asia": {
-   "n": 440,
-   "avg_R": 0.032,
-   "t": 0.78,
-   "win": 0.661,
-   "total_R": 13.87
+   "n": 442,
+   "avg_R": 0.034,
+   "t": 0.84,
+   "win": 0.663,
+   "total_R": 14.81
   },
   "S1 | London": {
    "n": 73,
@@ -132846,11 +132862,11 @@
    "total_R": 10.06
   },
   "S1 | expanding": {
-   "n": 19,
-   "avg_R": 0.451,
-   "t": 2.87,
-   "win": 0.895,
-   "total_R": 8.57
+   "n": 21,
+   "avg_R": 0.453,
+   "t": 3.19,
+   "win": 0.905,
+   "total_R": 9.51
   },
   "S1 | late": {
    "n": 30,
@@ -132867,11 +132883,11 @@
    "total_R": -1.44
   },
   "S1 | vol high": {
-   "n": 86,
-   "avg_R": -0.008,
-   "t": -0.11,
-   "win": 0.733,
-   "total_R": -0.71
+   "n": 88,
+   "avg_R": 0.003,
+   "t": 0.04,
+   "win": 0.739,
+   "total_R": 0.23
   },
   "S1 | vol low": {
    "n": 127,
@@ -132888,11 +132904,11 @@
    "total_R": 24.68
   },
   "S1 | with trend": {
-   "n": 574,
-   "avg_R": 0.03,
-   "t": 0.86,
-   "win": 0.667,
-   "total_R": 17.18
+   "n": 576,
+   "avg_R": 0.031,
+   "t": 0.91,
+   "win": 0.668,
+   "total_R": 18.12
   },
   "S2 | Asia": {
    "n": 409,
@@ -133375,15 +133391,6 @@
    "total_R": -12.66,
    "signals": 262
   },
-  "S2 against": {
-   "state": "muted",
-   "n": 127,
-   "avg_R": -0.25,
-   "t": -3.96,
-   "win": 0.48,
-   "total_R": -31.71,
-   "signals": 247
-  },
   "S7 against": {
    "state": "muted",
    "n": 45,
@@ -133392,6 +133399,15 @@
    "win": 0.511,
    "total_R": -8.15,
    "signals": 106
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 127,
+   "avg_R": -0.25,
+   "t": -3.96,
+   "win": 0.48,
+   "total_R": -31.71,
+   "signals": 247
   }
  },
  "adapt_log": [
