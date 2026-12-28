@@ -9492,6 +9492,10 @@
     "1h": {
      "BTC": -0.58,
      "ETH": -0.39
+    },
+    "4h": {
+     "BTC": -0.81,
+     "ETH": -0.51
     }
    }
   }
@@ -9617,6 +9621,121 @@
     "NEAR": 2.155,
     "BTC": 48401.4,
     "ETH": 1557.06
+   },
+   "after": {
+    "15m": {
+     "NEAR": -0.79,
+     "BTC": -0.01,
+     "ETH": -0.03
+    }
+   }
+  }
+ },
+ {
+  "id": "20261228T0615Z-USDJPY",
+  "utc": "2026-12-28T06:15:00+00:00",
+  "market": "USDJPY",
+  "markets": [
+   "USDJPY"
+  ],
+  "cause": "slow",
+  "size": "strong",
+  "times_usual": null,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-28T06:15:18.084445+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "USDJPY": "no candles here for this market",
+    "BTC": {
+     "m5": -0.02,
+     "m15": -0.02,
+     "h1": 0.17,
+     "h4": -0.64,
+     "h24": -1.73,
+     "volume_times_usual": 0.9
+    },
+    "ETH": {
+     "m5": -0.09,
+     "m15": -0.1,
+     "h1": -0.01,
+     "h4": -0.57,
+     "h24": -1.41,
+     "volume_times_usual": 1
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "PEPE": 0.23,
+     "AVAX": 0.213,
+     "APT": 0.211,
+     "DOT": 0.209,
+     "ADA": 0.195
+    },
+    "firing": []
+   },
+   "did": "panic15m_watch fired on ARB; panic5m_watch fired on ARB, INJ",
+   "trades": [
+    {
+     "key": "panic15m_watch|ARBUSDT|2026-12-28T06:00:00+00:00",
+     "rule": "panic15m_watch",
+     "sym": "ARBUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.09739,
+     "signal_bar": "2026-12-28T06:00:00+00:00",
+     "tf": "15m",
+     "seen_at": "2026-12-28T06:15:18.084445+00:00",
+     "price_then": 0.09804,
+     "exit_due": "2026-12-29T09:15:00+00:00",
+     "hold_bars": 96,
+     "good_until": "2026-12-28T09:15:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|ARBUSDT|2026-12-28T06:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "ARBUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.09721,
+     "signal_bar": "2026-12-28T06:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-28T06:15:18.084445+00:00",
+     "price_then": 0.09804,
+     "exit_due": "2026-12-29T06:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-28T06:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|INJUSDT|2026-12-28T06:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "INJUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 4.887,
+     "signal_bar": "2026-12-28T06:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-28T06:15:18.084445+00:00",
+     "price_then": 4.93,
+     "exit_due": "2026-12-29T06:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-28T06:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48386.3,
+    "ETH": 1554.92
    },
    "after": {}
   }
