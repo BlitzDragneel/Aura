@@ -1692,3 +1692,9 @@ Last October close to last April close (buy) and the summer half (short), finish
 | Winter, buy | +8.0 / +3.4 / +3.2 | +3.3 (1.6) | -2.5 (-1.2) | +7.2 (4.1) |
 | Summer, short | -2.8 / -3.4 / -7.6 | -5.7 (-2.6) | +0.4 (0.2) | -2.6 (-1.3) |
 Luck for the family 0.2%. Abroad winter really was the better half, but on our two markets it has earned less than ordinary days since 2005. "Sell in May" lost money.
+
+## Slow and awkward flows in currencies and Bitcoin (28 Dec 2026; four plans locked first, 9 versions and 6 looks): all FAIL
+- **Trend in currencies their central bank holds back** (SGD, INR, TWD, KRW, THB, CNY, MYR; 60-day sign, a day late, after costs): 2015-26 +1.2% a year, t 0.7. Before costs to 2014 t 4 to 5 at 5, 20 and 60 days, so it was real; since 2015 the costs take it. Free currencies: below zero.
+- **Holding high-interest currencies**, as two real funds ran it: DBV 2006-22 +0.3% a year (t 0.1), CEW 2009-26 +0.6% (t 0.4), before taking off cash. Closed.
+- **Korea's Bitcoin price gap** (won price against dollar price, own 90-day average, next 7 days, 2020-26): low gap bought t 0.5 and under Bitcoin's own average week, high gap shorted t -1.5. No link with the next week. Closed.
+- **The yuan alone** stood out in the first test, so it was checked at tradable USD/CNH prices: 2015-26 t 2.2, but 2020-26 t 0.8, before interest. Six more held-back currencies never looked at (PHP, IDR, VND, PEN, ILS, RON): t -1.6, one of six above zero. Luck of the pick.
