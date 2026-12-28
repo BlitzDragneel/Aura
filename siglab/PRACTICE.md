@@ -1,9 +1,9 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-28 00:16 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-28 00:31 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 985.94 USD** · today +0.00 USD from 0 closed trades · 1 open
-All trades: 36, 56% won, average +0.01R, t 0.08
+**Balance 994.34 USD** · today +8.40 USD from 1 closed trades · 0 open
+All trades: 37, 57% won, average +0.04R, t 0.32
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
@@ -11,7 +11,7 @@ Gold volume-breakout test (E185): 2 of 100 trades closed, average +1.09R. Judged
 
 ## Open now
 
-- XAUUSD BUY 0.01 lot, stretch fade, placed 28 Dec 00:01, entry 3622.3, SL 3620.74, targets [3629.81, 3630.9, 3631.99]
+- none
 
 ## What it has learned
 
@@ -20,7 +20,7 @@ Gold volume-breakout test (E185): 2 of 100 trades closed, average +1.09R. Judged
 | trend pullback, with the trend | 7 | 86% | +0.38 | normal |
 | breakout, with the trend | 4 | 50% | +0.08 | normal |
 | stretch fade, against the trend | 2 | 100% | +0.32 | normal |
-| stretch fade, with the trend | 2 | 100% | +0.46 | normal |
+| stretch fade, with the trend | 3 | 100% | +0.69 | normal |
 | fib pullback, against the trend | 4 | 50% | +0.02 | normal |
 | fib pullback, with the trend | 5 | 80% | +0.29 | normal |
 | session drive, against the trend | 2 | 0% | -0.76 | normal |
@@ -33,6 +33,7 @@ Gold volume-breakout test (E185): 2 of 100 trades closed, average +1.09R. Judged
 
 ## Closed trades, newest first
 
+- 28 Dec 00:18 XAUUSD BUY 0.01 lot: TP3, +84 pips, +8.40 USD. In because: stretched far below its 4-hour average. TP3 after 16 min (best 1.5R, worst -0.1R). Lesson so far: stretch fade with the trend: 231 closed, avg -0.01R, 64% won.
 - 27 Dec 19:19 XAGUSD BUY 0.01 lot: TP3, +15 pips, +7.42 USD. In because: pulled back half of a strong up-leg. TP3 after 1157 min (best 1.9R, worst -0.2R). Lesson so far: fib pullback with the trend: 323 closed, avg -0.01R, 65% won.
 - 27 Dec 19:02 XAUUSD BUY 0.04 lot: timeout, +31 pips, +12.40 USD. In because: closed above an 8-hour range on 2.1x its normal volume. Closed at the 24-hour limit (timeout); the move stalled (best 2.3R, worst -0.7R).
 - 26 Dec 22:26 BTCUSD BUY 0.02 lot: TP2+BE, +311 pips, +6.22 USD. In because: stretched far below its 4-hour average. Reached TP2 then came back to the entry (best 1.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 220 closed, avg +0.00R, 64% won.
