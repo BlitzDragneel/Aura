@@ -1705,3 +1705,32 @@ Luck for the family 0.2%. Abroad winter really was the better half, but on our t
 - **Near-certain answers (0.98 or more, held to the end):** 71 of 71 won, but only 17 events; larger outside records show the rare loss eats the gain. Not proven, not on paper.
 - **Coins about to release locked tokens** (monthly lists, Feb to Jul 2026, short the biggest fifth, buy the rest): -3.0% a month, 2 of 5 months above zero, after taking out one coin whose listed price is wrong. No big edge seen.
 - Data: Marketlens samples (CC BY 4.0), OrcaLayer Research (CC BY 4.0), hrishi-tailor/prediction-market-calibration and CH4RL3I/honest-odds (MIT), Cryip token release lists (CC0).
+
+## The hourly scouts live, forward verdict (28 Dec 2026): information only, no trade
+First written score of UpScout and DownScout: 5,688 calls that have ended, 30 coins, 7 Nov to 28 Dec 2026, but only 51 separate days. A flat 20 bp a round trip.
+| Scout | AUC (95% range by day) | flags, days | hit when flagged, usual rate | net per flag | net per flag day (t) |
+|---|---|---|---|---|---|
+| UpScout | 0.605 (0.49 to 0.72) | 53, 13 | 15.1%, 6.8% | -14 bp | +91 bp (1.3) |
+| DownScout | 0.648 (0.56 to 0.72) | 92, 9 | 7.6%, 14.0% | -145 bp | +22 bp (0.2) |
+- DownScout ranks coins better than chance, but its flags come true less often than an ordinary call and lose money. Never short on them.
+- UpScout's flags hit twice the usual rate, on 13 days, which proves nothing yet. It says 13% on average and 7% came, so its percentages are too high.
+- The board counts its costs differently (+3 and -148 bp a trade); the verdict is the same. `edges/lead/scout_verdict.py`. Next look at 40 flag days.
+
+## E253 UpScout after Bitcoin's own 5% day (28 Dec 2026): plan locked, no result
+Only entries from 29 Dec 2026 count. One score at 20 separate entry days or on 31 Dec 2027. md5 6f22fa18.
+
+## E254 Oil and gas, the day after a big surprise in the US stock report (28 Dec 2026; two versions locked first): both FAIL
+Surprise = actual less forecast, bigger than two thirds of the last 52. USO and UNG, in at the report day's close, out at the next close, Jan 2008 to Apr 2025 (the forecast data ends there), 302 oil and 274 gas trades. Assumed costs 6 and 25 bp. Net bp a trade (weekly t):
+| Version | to 2019 | 2020 to Apr 2025 | all | oil / gas | before costs | front futures, no roll days | beats random days |
+|---|---|---|---|---|---|---|---|
+| Follow it | -11 (-1.1) | +8 (0.3) | -5 (-0.5) | -1 / -9 | +11 | -22 (-1.6) | 84% |
+| Fade it | -21 (-2.1) | -41 (-1.5) | -27 (-2.5) | -13 / -43 | -11 | -9 (-0.7) | 17% |
+The surprise is real news: on the report day itself oil moved 0.55% (t 4.2) and gas 1.46% (t 7.4) its way. By that day's close it is in the price. In at the next open is no better (-6 and -24 bp).
+About 32 bp a trade was the smallest edge this many trades could show at t 3, so a small one can't be ruled out; it would not pay for gas. The two price sources disagree on the sign before costs, which also says there is nothing there.
+Forecasts come from a third-party copy of the Forex Factory calendar; EIA's own site refuses downloads from here.
+The run that made E253, E254 and the scout verdict could not push; all three were saved from its log at 13:30 UTC the same day. Plan fingerprints match and the scout score was repeated exactly. E254 was not run a second time: its numbers are as that run printed them.
+
+## Answers to the weekly review 2026-W53 (28 Dec 2026)
+- **S1 with (+0.18R) and S4 with (+0.16R) this week:** no re-test. Over all live signals they stand at -0.04R (235 moments) and -0.01R (136). S2 with and S4 against, last week's good ones, gave -0.03R and -0.28R this week: weekly winners do not last.
+- **Bitcoin liquidation bursts (+38 bp the hour after, 45 bursts):** the week before it was -1 bp on 52. The recorder now holds six weeks, so one locked test is queued in IDEAS.md.
+- **Candle memory over 54% on 500+ calls:** silver only (54.1% of 1,792). Gold 53.5, Bitcoin 52.4, NAS100 51.8, US30 47.8. Queued for silver alone.
