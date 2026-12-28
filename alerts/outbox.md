@@ -5101,3 +5101,6 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 
 ## 2026-12-28 13:46:01 UTC
 🧪 Gold watch-list paper trade closed (stop): -0.28% after costs
+
+## 2026-12-28 14:01:19 UTC
+👀 Gold day: WATCH at 3,598.20. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1024 readings here

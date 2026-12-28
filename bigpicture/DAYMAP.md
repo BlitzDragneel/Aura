@@ -1,10 +1,10 @@
 # Day map
 
-Updated 2026-12-28 13:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-28 14:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,650.70** · now 3,598.00 (below by 52.70) · a normal day moves 79.29 high to low, today 64.10 so far
+**Open 3,650.70** · now 3,598.20 (below by 52.50) · a normal day moves 79.29 high to low, today 64.10 so far
 
 - **Day type:** TREND DOWN likely (trend-day odds 53%, normal is 24%)
 - **Closes below the open:** 89% of similar days did
@@ -22,27 +22,27 @@ Updated 2026-12-28 13:46 UTC. Odds from 4,500 past days, not signals. Prices for
 
 ## Bitcoin
 
-**Open 49,256** · now 48,840 (below by 416) · a normal day moves 2,408 high to low, today 1,770 so far
+**Open 49,256** · now 48,603 (below by 653) · a normal day moves 2,408 high to low, today 1,770 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 14%, normal is 24%)
-- **Closes below the open:** 70% of similar days did
+- **Day type:** weak DOWN lean, more likely a range (trend-day odds 20%, normal is 24%)
+- **Closes below the open:** 84% of similar days did
 - **What changes it:** a 1-hour close back above 49,256. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 50,900 or a low near 46,170
 
 ## NAS100
 
-**Open 28,241** · now 28,031 (below by 210) · a normal day moves 755 high to low, today 422 so far
+**Open 28,241** · now 28,073 (below by 168) · a normal day moves 755 high to low, today 422 so far
 
-- **Day type:** weak DOWN lean, more likely a range (trend-day odds 27%, normal is 24%)
-- **Closes below the open:** 79% of similar days did
+- **Day type:** RANGE / no trend yet (trend-day odds 23%, normal is 24%)
+- **Closes below the open:** 67% of similar days did
 - **What changes it:** a 1-hour close back above 28,241. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 28,881 or a low near 27,263
 
 ## US30
 
-**Open 50,852** · now 50,682 (below by 170) · a normal day moves 831 high to low, today 241 so far
+**Open 50,852** · now 50,711 (below by 141) · a normal day moves 831 high to low, today 241 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 30%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 27%, normal is 24%)
 - **Closes below the open:** 67% of similar days did
 - **What changes it:** a 1-hour close back above 50,852. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 51,770 or a low near 49,767

@@ -133315,14 +133315,22 @@
     7.5716
    ],
    "R": 0.07864,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-28",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 7.482,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.11,
+   "R_tp1": 0.445,
+   "pips": 11.4,
+   "closed_ms": 1798465680000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 317 closed, avg -0.04R, 66% won."
   },
   {
    "id": "LTCUSD-S3-1798442100000",
@@ -134282,6 +134290,37 @@
    ],
    "day": "2026-12-28",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XRPUSD-S1-1798466400000",
+   "symbol": "XRPUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "New York",
+    "with_trend": true
+   },
+   "logged_ms": 1798466400000,
+   "ref_price": 0.7661,
+   "stop": 0.772479,
+   "targets": [
+    0.76226,
+    0.758899,
+    0.752718
+   ],
+   "R": 0.0063786,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-28",
+   "grade_at_issue": "CONFIDENT"
   }
  ],
  "sent_day": {},
@@ -134641,11 +134680,11 @@
     "grade": "PROMISING"
    },
    "LINKUSD S3": {
-    "n": 36,
-    "avg_R": -0.27,
-    "t": -1.9,
-    "win": 0.5,
-    "total_R": -9.72,
+    "n": 37,
+    "avg_R": -0.26,
+    "t": -1.87,
+    "win": 0.514,
+    "total_R": -9.61,
     "grade": "PAPER"
    },
    "LINKUSD S4": {
@@ -135145,11 +135184,11 @@
     "total_R": 0.86
    },
    "S3": {
-    "n": 548,
+    "n": 549,
     "avg_R": -0.031,
     "t": -0.88,
-    "win": 0.651,
-    "total_R": -16.92
+    "win": 0.652,
+    "total_R": -16.81
    },
    "S4": {
     "n": 597,
@@ -135181,11 +135220,11 @@
    }
   },
   "all": {
-   "n": 3396,
+   "n": 3397,
    "avg_R": -0.011,
    "t": -0.8,
    "win": 0.665,
-   "total_R": -37.65
+   "total_R": -37.54
   },
   "open": 4
  },
@@ -135359,11 +135398,11 @@
    "total_R": -45.34
   },
   "S3 | London": {
-   "n": 99,
-   "avg_R": -0.203,
-   "t": -2.69,
-   "win": 0.576,
-   "total_R": -20.14
+   "n": 100,
+   "avg_R": -0.2,
+   "t": -2.67,
+   "win": 0.58,
+   "total_R": -20.03
   },
   "S3 | New York": {
    "n": 112,
@@ -135373,11 +135412,11 @@
    "total_R": 32.18
   },
   "S3 | against trend": {
-   "n": 317,
-   "avg_R": -0.043,
-   "t": -0.97,
-   "win": 0.662,
-   "total_R": -13.57
+   "n": 318,
+   "avg_R": -0.042,
+   "t": -0.96,
+   "win": 0.664,
+   "total_R": -13.46
   },
   "S3 | compressed": {
    "n": 110,
@@ -135401,11 +135440,11 @@
    "total_R": 16.38
   },
   "S3 | normal": {
-   "n": 335,
+   "n": 336,
    "avg_R": -0.031,
-   "t": -0.68,
-   "win": 0.642,
-   "total_R": -10.52
+   "t": -0.67,
+   "win": 0.643,
+   "total_R": -10.41
   },
   "S3 | vol high": {
    "n": 127,
@@ -135422,11 +135461,11 @@
    "total_R": -14.66
   },
   "S3 | vol normal": {
-   "n": 332,
+   "n": 333,
    "avg_R": 0.0,
-   "t": 0.0,
-   "win": 0.639,
-   "total_R": 0.05
+   "t": 0.01,
+   "win": 0.64,
+   "total_R": 0.16
   },
   "S3 | with trend": {
    "n": 231,
@@ -135739,14 +135778,14 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S4 against": {
+  "S2 against": {
    "state": "muted",
-   "n": 111,
-   "avg_R": -0.105,
-   "t": -1.68,
-   "win": 0.577,
-   "total_R": -11.6,
-   "signals": 265
+   "n": 127,
+   "avg_R": -0.25,
+   "t": -3.96,
+   "win": 0.48,
+   "total_R": -31.71,
+   "signals": 247
   },
   "S7 against": {
    "state": "muted",
@@ -135757,14 +135796,14 @@
    "total_R": -8.15,
    "signals": 106
   },
-  "S2 against": {
+  "S4 against": {
    "state": "muted",
-   "n": 127,
-   "avg_R": -0.25,
-   "t": -3.96,
-   "win": 0.48,
-   "total_R": -31.71,
-   "signals": 247
+   "n": 111,
+   "avg_R": -0.105,
+   "t": -1.68,
+   "win": 0.577,
+   "total_R": -11.6,
+   "signals": 265
   }
  },
  "adapt_log": [
