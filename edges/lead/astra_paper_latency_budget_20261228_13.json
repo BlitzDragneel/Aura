@@ -1,0 +1,326 @@
+{
+  "as_of_utc": "2026-12-28T13:22:00Z",
+  "source": {
+    "prior_pinned_commit": "bde59981bd1ec1481f63abac6759d5b8be8fcc15",
+    "prior_path": "edges/lead/astra_paper_workflow_latency_20261228_09.json",
+    "current_tree": "5ea319105f2184cd50796ededab2aa3da4bca8c0",
+    "home_state_blob": "a340eb45972fced59e8223b4d2158086d08a56f2",
+    "paper_blob": "c64ce860a5ff055a3109dfa105e617f7d8b43261"
+  },
+  "new_queue": {
+    "recorded_at": "2026-12-28T13:16:18.758572+00:00",
+    "state": "sent",
+    "has_close": true,
+    "recovered": true,
+    "first_open": "2026-12-28T12:45:00+00:00",
+    "original_entry_clock": "2026-12-28T12:45:00+00:00",
+    "entry_acted_at": "2026-12-28T12:46:23.455678+00:00",
+    "interpretation": "Queue state only; no delivery or receipt verification; combined closure stays audible."
+  },
+  "scope": "Clock sensitivity replay on pre-existing matched workflow rows. Paper-only; no price retrieval, network operations or live signals.",
+  "note": "Counterfactual arithmetic keeps observed evaluation times constant; hypothetical startup/tail values are assumptions, not measured worker performance. Delivery-step start is not Telegram send/receipt. Events clustered by run. No profitability inference.",
+  "scenarios": {
+    "observed_to_delivery_step": {
+      "n": 18,
+      "under_15s": 0,
+      "min_s": 73,
+      "median_s": 100,
+      "max_s": 400,
+      "groups": 6,
+      "all_group_events_under_15s": 0
+    },
+    "ideal_zero_pre_only": {
+      "n": 18,
+      "under_15s": 0,
+      "min_s": 17,
+      "median_s": 32,
+      "max_s": 155,
+      "groups": 6,
+      "all_group_events_under_15s": 0
+    },
+    "ideal_zero_tail_only": {
+      "n": 18,
+      "under_15s": 0,
+      "min_s": 62.2,
+      "median_s": 76.448,
+      "max_s": 374.703,
+      "groups": 6,
+      "all_group_events_under_15s": 0
+    },
+    "impossible_zero_pre_and_tail_lower_bound": {
+      "n": 18,
+      "under_15s": 14,
+      "min_s": 6.2,
+      "median_s": 7.646,
+      "max_s": 134.573,
+      "groups": 6,
+      "all_group_events_under_15s": 4
+    },
+    "hypothetical_1s_pre_3s_tail": {
+      "n": 18,
+      "under_15s": 14,
+      "min_s": 10.2,
+      "median_s": 11.646,
+      "max_s": 138.573,
+      "groups": 6,
+      "all_group_events_under_15s": 4
+    },
+    "hypothetical_3s_pre_5s_tail": {
+      "n": 18,
+      "under_15s": 6,
+      "min_s": 14.2,
+      "median_s": 15.646,
+      "max_s": 142.573,
+      "groups": 6,
+      "all_group_events_under_15s": 3
+    }
+  },
+  "by_rule": {
+    "breadth15m_watch": {
+      "observed_to_delivery_step": {
+        "n": 4,
+        "under_15s": 0,
+        "min_s": 73,
+        "median_s": 100,
+        "max_s": 100,
+        "groups": 2,
+        "all_group_events_under_15s": 0
+      },
+      "ideal_zero_pre_only": {
+        "n": 4,
+        "under_15s": 0,
+        "min_s": 17,
+        "median_s": 32,
+        "max_s": 32,
+        "groups": 2,
+        "all_group_events_under_15s": 0
+      },
+      "ideal_zero_tail_only": {
+        "n": 4,
+        "under_15s": 0,
+        "min_s": 62.2,
+        "median_s": 76.255,
+        "max_s": 76.546,
+        "groups": 2,
+        "all_group_events_under_15s": 0
+      },
+      "impossible_zero_pre_and_tail_lower_bound": {
+        "n": 4,
+        "under_15s": 4,
+        "min_s": 6.2,
+        "median_s": 8.255,
+        "max_s": 8.546,
+        "groups": 2,
+        "all_group_events_under_15s": 2
+      },
+      "hypothetical_1s_pre_3s_tail": {
+        "n": 4,
+        "under_15s": 4,
+        "min_s": 10.2,
+        "median_s": 12.255,
+        "max_s": 12.546,
+        "groups": 2,
+        "all_group_events_under_15s": 2
+      },
+      "hypothetical_3s_pre_5s_tail": {
+        "n": 4,
+        "under_15s": 1,
+        "min_s": 14.2,
+        "median_s": 16.255,
+        "max_s": 16.546,
+        "groups": 2,
+        "all_group_events_under_15s": 1
+      }
+    },
+    "panic15m_watch": {
+      "observed_to_delivery_step": {
+        "n": 7,
+        "under_15s": 0,
+        "min_s": 100,
+        "median_s": 100,
+        "max_s": 126,
+        "groups": 4,
+        "all_group_events_under_15s": 0
+      },
+      "ideal_zero_pre_only": {
+        "n": 7,
+        "under_15s": 0,
+        "min_s": 24,
+        "median_s": 32,
+        "max_s": 50,
+        "groups": 4,
+        "all_group_events_under_15s": 0
+      },
+      "ideal_zero_tail_only": {
+        "n": 7,
+        "under_15s": 0,
+        "min_s": 74.962,
+        "median_s": 82.446,
+        "max_s": 104.958,
+        "groups": 4,
+        "all_group_events_under_15s": 0
+      },
+      "impossible_zero_pre_and_tail_lower_bound": {
+        "n": 7,
+        "under_15s": 5,
+        "min_s": 6.325,
+        "median_s": 7.174,
+        "max_s": 28.958,
+        "groups": 4,
+        "all_group_events_under_15s": 3
+      },
+      "hypothetical_1s_pre_3s_tail": {
+        "n": 7,
+        "under_15s": 5,
+        "min_s": 10.325,
+        "median_s": 11.174,
+        "max_s": 32.958,
+        "groups": 4,
+        "all_group_events_under_15s": 3
+      },
+      "hypothetical_3s_pre_5s_tail": {
+        "n": 7,
+        "under_15s": 3,
+        "min_s": 14.325,
+        "median_s": 15.174,
+        "max_s": 36.958,
+        "groups": 4,
+        "all_group_events_under_15s": 2
+      }
+    },
+    "panic5m_watch": {
+      "observed_to_delivery_step": {
+        "n": 5,
+        "under_15s": 0,
+        "min_s": 100,
+        "median_s": 100,
+        "max_s": 400,
+        "groups": 1,
+        "all_group_events_under_15s": 0
+      },
+      "ideal_zero_pre_only": {
+        "n": 5,
+        "under_15s": 0,
+        "min_s": 32,
+        "median_s": 32,
+        "max_s": 32,
+        "groups": 1,
+        "all_group_events_under_15s": 0
+      },
+      "ideal_zero_tail_only": {
+        "n": 5,
+        "under_15s": 0,
+        "min_s": 75.555,
+        "median_s": 75.92,
+        "max_s": 374.703,
+        "groups": 1,
+        "all_group_events_under_15s": 0
+      },
+      "impossible_zero_pre_and_tail_lower_bound": {
+        "n": 5,
+        "under_15s": 5,
+        "min_s": 6.506,
+        "median_s": 7.555,
+        "max_s": 7.92,
+        "groups": 1,
+        "all_group_events_under_15s": 1
+      },
+      "hypothetical_1s_pre_3s_tail": {
+        "n": 5,
+        "under_15s": 5,
+        "min_s": 10.506,
+        "median_s": 11.555,
+        "max_s": 11.92,
+        "groups": 1,
+        "all_group_events_under_15s": 1
+      },
+      "hypothetical_3s_pre_5s_tail": {
+        "n": 5,
+        "under_15s": 2,
+        "min_s": 14.506,
+        "median_s": 15.555,
+        "max_s": 15.92,
+        "groups": 1,
+        "all_group_events_under_15s": 0
+      }
+    },
+    "panic_h1": {
+      "observed_to_delivery_step": {
+        "n": 2,
+        "under_15s": 0,
+        "min_s": 213,
+        "median_s": 213,
+        "max_s": 213,
+        "groups": 1,
+        "all_group_events_under_15s": 0
+      },
+      "ideal_zero_pre_only": {
+        "n": 2,
+        "under_15s": 0,
+        "min_s": 155,
+        "median_s": 155,
+        "max_s": 155,
+        "groups": 1,
+        "all_group_events_under_15s": 0
+      },
+      "ideal_zero_tail_only": {
+        "n": 2,
+        "under_15s": 0,
+        "min_s": 192.393,
+        "median_s": 192.483,
+        "max_s": 192.573,
+        "groups": 1,
+        "all_group_events_under_15s": 0
+      },
+      "impossible_zero_pre_and_tail_lower_bound": {
+        "n": 2,
+        "under_15s": 0,
+        "min_s": 134.393,
+        "median_s": 134.483,
+        "max_s": 134.573,
+        "groups": 1,
+        "all_group_events_under_15s": 0
+      },
+      "hypothetical_1s_pre_3s_tail": {
+        "n": 2,
+        "under_15s": 0,
+        "min_s": 138.393,
+        "median_s": 138.483,
+        "max_s": 138.573,
+        "groups": 1,
+        "all_group_events_under_15s": 0
+      },
+      "hypothetical_3s_pre_5s_tail": {
+        "n": 2,
+        "under_15s": 0,
+        "min_s": 142.393,
+        "median_s": 142.483,
+        "max_s": 142.573,
+        "groups": 1,
+        "all_group_events_under_15s": 0
+      }
+    }
+  },
+  "acceptance_contract": {
+    "same_event_id": [
+      "source_bar_close_utc",
+      "source_received_utc",
+      "decision_utc",
+      "durable_queue_commit_utc",
+      "delivery_attempt_started_utc",
+      "provider_ack_utc"
+    ],
+    "required_context": [
+      "worker_build_sha",
+      "run_id",
+      "source_id",
+      "instrument_id",
+      "paper_only",
+      "bar_complete",
+      "clock_sync_error_bound_ms",
+      "idempotency_key"
+    ],
+    "policy": "Use original source close as reference. Validate timezone/ordered UTC clocks, monotonic local spans, clock-skew bound and source event uniqueness. Log missing clock as null+reason, provider ACK is not device receipt. Cold starts, restarts, delayed/missing messages, retry and reconnect are separate cohorts. Retain all failures in denominator.",
+    "staging_gate": "No trading/exchange requests in replay. A future staged worker must demonstrate p95 source-close to provider ACK <15s with >=100 consecutive predeclared eligible paper observations, >=14 days, zero duplicated or stale-as-fresh classifications. Require a fixed test configuration and independent review; threshold is engineering target only."
+  }
+}
