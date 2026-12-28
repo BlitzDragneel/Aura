@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 7:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 7:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -13,7 +13,7 @@ Last 30 days: 128 alarms, 42 with a rule firing, 202 early paper trades, average
 | 28 Dec 3:45 PM | TRX: one market, cause unknown | strong | 1 min later | looked, no rule fired | -0.12% |  |  |
 | 28 Dec 3:39 PM | FIL, TRX: several coins together, cause unknown | alarm | 7 min later | panic5m_watch fired on AVAX, HBAR, SUI, XRP, DOT, ETC, TIA, XLM | +0.39% |  |  |
 | 28 Dec 3:38 PM | TRX, FIL: several coins together, cause unknown | strong | 1 min later | looked, no rule fired | +0.02% |  |  |
-| 28 Dec 3:14 PM | LTC: one market, cause unknown | alarm | 2 min later | panic5m_watch fired on AVAX, FIL, HBAR, SUI, XRP, ETC, XLM; panic15m_watch fired on SUI | +0.18% |  |  |
+| 28 Dec 3:14 PM | LTC: one market, cause unknown | alarm | 2 min later | panic5m_watch fired on AVAX, FIL, HBAR, SUI, XRP, ETC, XLM; panic15m_watch fired on SUI | +0.18% | +1.20% |  |
 | 28 Dec 12:46 PM | LTC: a big day under way | strong | 0 min later | panic5m_watch fired on BCH, FIL, HBAR, XLM, XRP, ETC, SUI; panic15m_watch fired on BCH | +0.76% | -0.15% |  |
 | 28 Dec 12:29 PM | LTC: one market, cause unknown | strong | 0 min later | panic5m_watch fired on AVAX, FIL, HBAR, XLM, XRP | -1.02% | -1.69% |  |
 | 28 Dec 11:13 AM | OIL: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on XLM, FIL, HBAR, XRP; panic15m_watch fired on FIL, HBAR | BTC -0.25% | BTC -0.25% |  |
