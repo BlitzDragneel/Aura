@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-28 03:01 UTC
+Updated 2026-12-28 03:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Updated 2026-12-28 03:01 UTC
 | AVAXUSD S1 | 42 | 0.047 | 0.34 | 0.667 | PROMISING |
 | AVAXUSD S2 | 42 | 0.103 | 0.83 | 0.738 | PROMISING |
 | AVAXUSD S3 | 42 | 0.034 | 0.26 | 0.69 | PROMISING |
-| AVAXUSD S4 | 42 | 0.069 | 0.58 | 0.714 | PROMISING |
+| AVAXUSD S4 | 43 | 0.087 | 0.73 | 0.721 | PROMISING |
 | AVAXUSD S5 | 26 | -0.206 | -1.44 | 0.615 | PAPER |
 | AVAXUSD S6 | 30 | -0.067 | -0.4 | 0.6 | PAPER |
 | AVAXUSD S7 | 20 | -0.053 | -0.28 | 0.65 | PAPER |
@@ -70,7 +70,7 @@ Updated 2026-12-28 03:01 UTC
 | SOLUSD S1 | 42 | -0.063 | -0.49 | 0.619 | PAPER |
 | SOLUSD S2 | 42 | -0.075 | -0.61 | 0.643 | PAPER |
 | SOLUSD S3 | 36 | 0.02 | 0.15 | 0.694 | PROMISING |
-| SOLUSD S4 | 42 | -0.007 | -0.06 | 0.714 | PAPER |
+| SOLUSD S4 | 43 | 0.01 | 0.09 | 0.721 | PROMISING |
 | SOLUSD S5 | 26 | 0.052 | 0.35 | 0.731 | PROMISING |
 | SOLUSD S6 | 30 | -0.082 | -0.49 | 0.567 | PAPER |
 | SOLUSD S7 | 19 | 0.057 | 0.34 | 0.737 | PROMISING |
@@ -90,7 +90,7 @@ Updated 2026-12-28 03:01 UTC
 | US30 S7 | 14 | 0.254 | 0.54 | 0.429 | PAPER |
 | XAGUSD S1 | 43 | -0.003 | -0.03 | 0.605 | PAPER |
 | XAGUSD S2 | 43 | -0.265 | -2.44 | 0.512 | PAPER |
-| XAGUSD S3 | 40 | 0.04 | 0.38 | 0.675 | PROMISING |
+| XAGUSD S3 | 41 | 0.039 | 0.38 | 0.659 | PROMISING |
 | XAGUSD S4 | 44 | -0.218 | -2.3 | 0.5 | PAPER |
 | XAGUSD S5 | 25 | -0.072 | -0.53 | 0.64 | PAPER |
 | XAGUSD S6 | 30 | -0.332 | -2.83 | 0.6 | PAPER |
@@ -112,14 +112,14 @@ Updated 2026-12-28 03:01 UTC
 
 ## Latest signals
 
-- 28 Dec 03:00 XAGUSD buy S3 @ 41.82 SL 41.576 → open
+- 28 Dec 03:00 XAGUSD buy S3 @ 41.82 SL 41.576 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 307 closed, avg -0.05R, 66% won.
 - 28 Dec 02:00 XAGUSD sell S2 @ 42.23 SL 42.443 → closed TP3 +0.50R. TP3 after 15 min (best 0.8R, worst -0.1R). Lesson so far: breakout with the trend: 327 closed, avg +0.10R, 74% won.
 - 28 Dec 01:30 XAGUSD sell S1 @ 42.56 SL 42.74 → closed TP3 +0.57R. TP3 after 9 min (best 0.9R, worst -0.2R). Lesson so far: trend pullback with the trend: 574 closed, avg +0.03R, 67% won.
 - 28 Dec 01:30 XAUUSD sell S1 @ 3631.2 SL 3638.46 → closed TP3 +0.37R. TP3 after 1 min (best 0.7R, worst -0.3R). Lesson so far: trend pullback with the trend: 574 closed, avg +0.03R, 67% won.
 - 28 Dec 01:15 LINKUSD sell S4 @ 7.684 SL 7.7675 → open
-- 28 Dec 01:15 AVAXUSD sell S4 @ 5.696 SL 5.7523 → open
+- 28 Dec 01:15 AVAXUSD sell S4 @ 5.696 SL 5.7523 → closed TP3 +0.83R. TP3 after 111 min (best 1.5R, worst -0.0R). Lesson so far: fib pullback with the trend: 326 closed, avg -0.01R, 65% won.
 - 28 Dec 01:15 DOGEUSD sell S4 @ 0.04816 SL 0.048689 → open
-- 28 Dec 01:15 SOLUSD sell S4 @ 59.75 SL 60.345 → open
+- 28 Dec 01:15 SOLUSD sell S4 @ 59.75 SL 60.345 → closed TP3 +0.74R. TP3 after 111 min (best 1.4R, worst -0.1R). Lesson so far: fib pullback with the trend: 326 closed, avg -0.01R, 65% won.
 - 28 Dec 01:15 ETHUSD sell S4 @ 1574.33 SL 1589.94 → open
 - 28 Dec 01:15 BTCUSD sell S4 @ 49151.6 SL 49606.91 → closed TP3 +0.72R. TP3 after 72 min (best 1.3R, worst -0.1R). Lesson so far: fib pullback against the trend: 262 closed, avg -0.13R, 63% won.
 - 28 Dec 01:00 XAGUSD sell S4 @ 42.78 SL 42.96 → closed TP3 +0.48R. TP3 after 0 min (best 1.1R, worst -0.0R). Lesson so far: fib pullback with the trend: 323 closed, avg -0.01R, 65% won.
