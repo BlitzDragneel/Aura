@@ -13878,5 +13878,114 @@
     }
    }
   }
+ },
+ {
+  "id": "20261228T1306Z-USDJPY",
+  "utc": "2026-12-28T13:06:00+00:00",
+  "market": "USDJPY",
+  "markets": [
+   "USDJPY"
+  ],
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 10.9,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-28T13:06:17.070845+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "USDJPY": "no candles here for this market",
+    "BTC": {
+     "m5": 0.01,
+     "m15": 0.05,
+     "h1": 0.37,
+     "h4": 0.29,
+     "h24": -2.93,
+     "volume_times_usual": 0.5
+    },
+    "ETH": {
+     "m5": 0.04,
+     "m15": 0.09,
+     "h1": 0.38,
+     "h4": 0.19,
+     "h24": -3.58,
+     "volume_times_usual": 0.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "DOT": 0.223,
+     "ARB": 0.196,
+     "TRX": 0.195,
+     "APT": 0.19,
+     "ATOM": 0.182
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on HBAR, SUI, XRP",
+   "trades": [
+    {
+     "key": "panic5m_watch|HBARUSDT|2026-12-28T13:00:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "HBARUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.0444,
+     "signal_bar": "2026-12-28T13:00:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-28T13:06:17.070845+00:00",
+     "price_then": 0.04477,
+     "exit_due": "2026-12-29T13:20:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-28T13:20:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|SUIUSDT|2026-12-28T13:00:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "SUIUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.5439,
+     "signal_bar": "2026-12-28T13:00:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-28T13:06:17.070845+00:00",
+     "price_then": 0.5481,
+     "exit_due": "2026-12-29T13:20:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-28T13:20:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|XRPUSDT|2026-12-28T13:00:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "XRPUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.7597,
+     "signal_bar": "2026-12-28T13:00:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-28T13:06:17.070845+00:00",
+     "price_then": 0.7649,
+     "exit_due": "2026-12-29T13:20:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-28T13:20:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48309.7,
+    "ETH": 1535.25
+   },
+   "after": {}
+  }
  }
 ]

@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 9:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 9:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 115 alarms, 31 with a rule firing, 146 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 116 alarms, 32 with a rule firing, 149 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 28 Dec 9:06 AM | USDJPY: one market, cause unknown | strong | 0 min later | panic5m_watch fired on HBAR, SUI, XRP |  |  |  |
 | 28 Dec 8:27 AM | GBPUSD: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on HBAR, SUI, XRP, AAVE, FIL, LINK, UNI, XLM |  |  |  |
 | 28 Dec 7:17 AM | HBAR, ADA, NEAR: several coins together, cause unknown | alarm | 14 min later | panic5m_watch fired on LINK, LTC, XLM | -0.47% |  |  |
 | 28 Dec 7:15 AM | NEAR, ATOM, ADA, HBAR: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +0.57% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 115 alarms, 31 with a rule firing, 146 early paper trades, average
 | 27 Dec 4:48 PM | ADA: one market, cause unknown | alarm | 14 min later | panic_h1 fired on MOVE, CAP | +0.08% | -0.88% |  |
 | 27 Dec 4:37 PM | EURUSD: one market, cause unknown | alarm | 9 min later | looked, no rule fired | BTC -0.80% | BTC -1.78% |  |
 | 27 Dec 4:31 PM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -1.14% | BTC -2.20% |  |
-| 27 Dec 3:22 PM | XAU: one market, cause unknown | alarm | 9 min later | looked, no rule fired | -0.16% | -0.67% |  |
