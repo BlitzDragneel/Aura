@@ -131743,14 +131743,22 @@
     1550.09
    ],
    "R": 15.606,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-28",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 1574.33,
+   "outcome": "TP3",
+   "R_ladder": 0.723,
+   "R_tp1": 0.197,
+   "pips": 112.9,
+   "closed_ms": 1798440180000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 328 min (best 2.1R, worst -0.1R). Lesson so far: fib pullback against the trend: 264 closed, avg -0.12R, 64% won."
   },
   {
    "id": "SOLUSD-S4-1798420500000",
@@ -132226,6 +132234,130 @@
    ],
    "day": "2026-12-28",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "ETHUSD-S2-1798440300000",
+   "symbol": "ETHUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798440300000,
+   "ref_price": 1546.28,
+   "stop": 1560.56,
+   "targets": [
+    1541.92,
+    1535.3,
+    1520.5
+   ],
+   "R": 14.283,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-28",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "BNBUSD-S2-1798440300000",
+   "symbol": "BNBUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798440300000,
+   "ref_price": 457.21,
+   "stop": 460.26,
+   "targets": [
+    455.74,
+    454.45,
+    451.66
+   ],
+   "R": 3.046,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-28",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "DOGEUSD-S1-1798440300000",
+   "symbol": "DOGEUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798440300000,
+   "ref_price": 0.0476,
+   "stop": 0.048093,
+   "targets": [
+    0.0473,
+    0.04705,
+    0.046692
+   ],
+   "R": 0.0004929,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-28",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "ADAUSD-S1-1798440300000",
+   "symbol": "ADAUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798440300000,
+   "ref_price": 0.1234,
+   "stop": 0.12475,
+   "targets": [
+    0.12256,
+    0.1219,
+    0.1208
+   ],
+   "R": 0.00135,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-28",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -132537,11 +132669,11 @@
     "grade": "PROMISING"
    },
    "ETHUSD S4": {
-    "n": 43,
-    "avg_R": -0.107,
-    "t": -0.92,
-    "win": 0.651,
-    "total_R": -4.62,
+    "n": 44,
+    "avg_R": -0.089,
+    "t": -0.77,
+    "win": 0.659,
+    "total_R": -3.9,
     "grade": "PAPER"
    },
    "ETHUSD S5": {
@@ -133096,11 +133228,11 @@
     "total_R": -18.32
    },
    "S4": {
-    "n": 596,
-    "avg_R": -0.053,
-    "t": -1.69,
+    "n": 597,
+    "avg_R": -0.052,
+    "t": -1.65,
     "win": 0.648,
-    "total_R": -31.82
+    "total_R": -31.1
    },
    "S5": {
     "n": 349,
@@ -133125,13 +133257,13 @@
    }
   },
   "all": {
-   "n": 3342,
+   "n": 3343,
    "avg_R": -0.017,
-   "t": -1.2,
+   "t": -1.18,
    "win": 0.661,
-   "total_R": -55.9
+   "total_R": -55.17
   },
-  "open": 6
+  "open": 9
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -133380,11 +133512,11 @@
    "total_R": -3.35
   },
   "S4 | Asia": {
-   "n": 457,
-   "avg_R": -0.094,
-   "t": -2.6,
-   "win": 0.628,
-   "total_R": -42.99
+   "n": 458,
+   "avg_R": -0.092,
+   "t": -2.56,
+   "win": 0.629,
+   "total_R": -42.27
   },
   "S4 | London": {
    "n": 47,
@@ -133401,11 +133533,11 @@
    "total_R": 3.49
   },
   "S4 | against trend": {
-   "n": 264,
-   "avg_R": -0.122,
-   "t": -2.72,
-   "win": 0.636,
-   "total_R": -32.29
+   "n": 265,
+   "avg_R": -0.119,
+   "t": -2.65,
+   "win": 0.638,
+   "total_R": -31.57
   },
   "S4 | compressed": {
    "n": 229,
@@ -133429,18 +133561,18 @@
    "total_R": 4.81
   },
   "S4 | normal": {
-   "n": 322,
-   "avg_R": -0.061,
-   "t": -1.4,
-   "win": 0.646,
-   "total_R": -19.68
+   "n": 323,
+   "avg_R": -0.059,
+   "t": -1.35,
+   "win": 0.647,
+   "total_R": -18.95
   },
   "S4 | vol high": {
-   "n": 128,
-   "avg_R": 0.201,
-   "t": 3.79,
-   "win": 0.844,
-   "total_R": 25.75
+   "n": 129,
+   "avg_R": 0.205,
+   "t": 3.88,
+   "win": 0.845,
+   "total_R": 26.47
   },
   "S4 | vol low": {
    "n": 114,
@@ -133683,15 +133815,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S2 against": {
-   "state": "muted",
-   "n": 127,
-   "avg_R": -0.25,
-   "t": -3.96,
-   "win": 0.48,
-   "total_R": -31.71,
-   "signals": 247
-  },
   "S4 against": {
    "state": "muted",
    "n": 111,
@@ -133699,7 +133822,7 @@
    "t": -1.68,
    "win": 0.577,
    "total_R": -11.6,
-   "signals": 264
+   "signals": 265
   },
   "S7 against": {
    "state": "muted",
@@ -133709,6 +133832,15 @@
    "win": 0.511,
    "total_R": -8.15,
    "signals": 106
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 127,
+   "avg_R": -0.25,
+   "t": -3.96,
+   "win": 0.48,
+   "total_R": -31.71,
+   "signals": 247
   }
  },
  "adapt_log": [
