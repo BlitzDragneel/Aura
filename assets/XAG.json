@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-28T10:15:55.924175+00:00",
+ "asof": "2026-12-28T10:31:05.518136+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 41.83,
-  "bar": "2026-12-28T10:00:00+00:00",
+  "price": 41.81,
+  "bar": "2026-12-28T10:15:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 41.83,
-    "ma20": 41.894,
-    "ma50": 42.177,
-    "slope_atr": -0.36,
-    "bar": "2026-12-28T10:00:00+00:00"
+    "close": 41.81,
+    "ma20": 41.882,
+    "ma50": 42.158,
+    "slope_atr": -0.46,
+    "bar": "2026-12-28T10:15:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.56,
   "spot": {
-   "price": 41.774,
-   "bid": 41.7482,
-   "ask": 41.7998,
-   "spread": 0.0516,
+   "price": 41.73305,
+   "bid": 41.7088,
+   "ask": 41.7573,
+   "spread": 0.0485,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.134
+   "perp_premium_pct": 0.184
   },
   "funding": {
-   "rate": 0.000213344729795,
+   "rate": 0.0002089887811692,
    "next_time": 1798473600000,
    "source": "okx-swap"
   },
@@ -270,8 +270,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 41.83; volatility regime active (hourly ATR 0.904% of price, 82.7th percentile).",
-    "Spot XAGUSD 41.77; the perpetual trades +0.13% from spot."
+    "Price 41.81; volatility regime active (hourly ATR 0.904% of price, 82.7th percentile).",
+    "Spot XAGUSD 41.73; the perpetual trades +0.18% from spot."
    ]
   },
   {
@@ -281,6 +281,6 @@
    ]
   }
  ],
- "runs": 4202,
+ "runs": 4203,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

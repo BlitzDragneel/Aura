@@ -5074,3 +5074,8 @@ Market now: trend down, volatility high, London session
 ⚡ Bitcoin: SESSION DRIVE right now (London open drive), price ~47912.2
 Market now: trend down, volatility normal, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-28 10:31:16 UTC
+⚡ Bitcoin: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~48252.6
+Market now: trend down, volatility high, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
