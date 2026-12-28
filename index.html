@@ -10944,7 +10944,7 @@ HELP_IDX=null;
    the reader picks, in their own time zone. The browser gives the
    server only a push address: no name, no account.
    ============================================================ */
-const MAIN_URL="https://the-scroll-production.up.railway.app/";
+const MAIN_URL="https://thescrollkjv.up.railway.app/";
 function dpLocal(){ const d=store.get("dailyPush",null); return (d&&typeof d==="object"&&Number.isInteger(d.h)&&Number.isInteger(d.m))?d:null; }
 function dpTimeStr(h,m){ const d=new Date(); d.setHours(h,m,0,0); return d.toLocaleTimeString([], {hour:"numeric",minute:"2-digit"}); }
 function b64urlToBytes(b){ b=String(b).replace(/-/g,"+").replace(/_/g,"/"); const s=atob(b+"===".slice((b.length+3)%4)); const u=new Uint8Array(s.length); for(let i=0;i<s.length;i++) u[i]=s.charCodeAt(i); return u; }

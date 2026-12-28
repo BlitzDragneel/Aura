@@ -35,7 +35,7 @@ if (!VAPID.publicKey || !VAPID.privateKey) {
   catch (e) { VAPID = webpush.generateVAPIDKeys(); try { fs.writeFileSync(kf, JSON.stringify(VAPID), { mode: 0o600 }); } catch (err) { console.error("could not keep keys", err.message); } }
 }
 const PUSH_READY = !!(VAPID && VAPID.publicKey && VAPID.privateKey);
-if (PUSH_READY) webpush.setVapidDetails(process.env.VAPID_SUBJECT || "https://the-scroll-production.up.railway.app", VAPID.publicKey, VAPID.privateKey);
+if (PUSH_READY) webpush.setVapidDetails(process.env.VAPID_SUBJECT || "https://thescrollkjv.up.railway.app", VAPID.publicKey, VAPID.privateKey);
 const MAX_SUBS = 50000;
 
 /* ---------- static files ---------- */
