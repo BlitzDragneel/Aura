@@ -9709,7 +9709,7 @@
      "exit_due": "2026-12-29T06:30:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-28T06:30:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -9736,6 +9736,156 @@
    "start": {
     "BTC": 48386.3,
     "ETH": 1554.92
+   },
+   "after": {
+    "15m": {
+     "BTC": 0.01,
+     "ETH": 0.04
+    }
+   }
+  }
+ },
+ {
+  "id": "20261228T0635Z-EURUSD",
+  "utc": "2026-12-28T06:35:00+00:00",
+  "market": "EURUSD",
+  "markets": [
+   "EURUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-28T06:46:35.135312+00:00",
+   "minutes_after_alarm": 11.6,
+   "saw": {
+    "EURUSD": "no candles here for this market",
+    "BTC": {
+     "m5": -0.12,
+     "m15": -0.32,
+     "h1": -0.34,
+     "h4": -0.82,
+     "h24": -2.2,
+     "volume_times_usual": 2.3
+    },
+    "ETH": {
+     "m5": -0.4,
+     "m15": -0.6,
+     "h1": -0.69,
+     "h4": -0.88,
+     "h24": -2.19,
+     "volume_times_usual": 4.7
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "PEPE": 0.23,
+     "AVAX": 0.208,
+     "DOT": 0.208,
+     "APT": 0.203,
+     "ATOM": 0.188
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on OP, APT, ARB, INJ; panic15m_watch fired on APT",
+   "trades": [
+    {
+     "key": "panic5m_watch|OPUSDT|2026-12-28T06:30:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "OPUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.05974935,
+     "signal_bar": "2026-12-28T06:30:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-28T06:46:35.135312+00:00",
+     "price_then": 0.06034,
+     "exit_due": "2026-12-29T06:50:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-28T06:50:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|APTUSDT|2026-12-28T06:35:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "APTUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.32623176,
+     "signal_bar": "2026-12-28T06:35:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-28T06:46:35.135312+00:00",
+     "price_then": 0.3287,
+     "exit_due": "2026-12-29T06:55:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-28T06:55:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic15m_watch|APTUSDT|2026-12-28T06:30:00+00:00",
+     "rule": "panic15m_watch",
+     "sym": "APTUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.32658802,
+     "signal_bar": "2026-12-28T06:30:00+00:00",
+     "tf": "15m",
+     "seen_at": "2026-12-28T06:46:35.135312+00:00",
+     "price_then": 0.3287,
+     "exit_due": "2026-12-29T09:45:00+00:00",
+     "hold_bars": 96,
+     "good_until": "2026-12-28T09:45:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|ARBUSDT|2026-12-28T06:40:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "ARBUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.09689822,
+     "signal_bar": "2026-12-28T06:40:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-28T06:46:35.135312+00:00",
+     "price_then": 0.09772,
+     "exit_due": "2026-12-29T07:00:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-28T07:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|INJUSDT|2026-12-28T06:40:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "INJUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 4.87175798,
+     "signal_bar": "2026-12-28T06:40:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-28T06:46:35.135312+00:00",
+     "price_then": 4.914,
+     "exit_due": "2026-12-29T07:00:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-28T07:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48235.4,
+    "ETH": 1546.28
    },
    "after": {}
   }
