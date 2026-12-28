@@ -131843,6 +131843,72 @@
    ],
    "day": "2026-12-28",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "XAUUSD-S1-1798421400000",
+   "symbol": "XAUUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798421400000,
+   "ref_price": 3631.2,
+   "stop": 3638.46,
+   "targets": [
+    3629.38,
+    3628.3,
+    3627.21
+   ],
+   "R": 7.262,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-28",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "XAGUSD-S1-1798421400000",
+   "symbol": "XAGUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798421400000,
+   "ref_price": 42.56,
+   "stop": 42.74,
+   "targets": [
+    42.47,
+    42.443,
+    42.416
+   ],
+   "R": 0.18,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-28",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -132748,7 +132814,7 @@
    "win": 0.66,
    "total_R": -62.31
   },
-  "open": 9
+  "open": 11
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -133300,6 +133366,15 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
+  "S4 against": {
+   "state": "muted",
+   "n": 110,
+   "avg_R": -0.115,
+   "t": -1.86,
+   "win": 0.573,
+   "total_R": -12.66,
+   "signals": 262
+  },
   "S2 against": {
    "state": "muted",
    "n": 127,
@@ -133317,15 +133392,6 @@
    "win": 0.511,
    "total_R": -8.15,
    "signals": 106
-  },
-  "S4 against": {
-   "state": "muted",
-   "n": 110,
-   "avg_R": -0.115,
-   "t": -1.86,
-   "win": 0.573,
-   "total_R": -12.66,
-   "signals": 262
   }
  },
  "adapt_log": [
