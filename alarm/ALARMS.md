@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 10:47 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 11:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 118 alarms, 34 with a rule firing, 158 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 119 alarms, 35 with a rule firing, 161 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 28 Dec 10:56 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on HBAR, XLM, XRP |  |  |  |
 | 28 Dec 9:51 AM | AAVE: one market, cause unknown | alarm | 11 min later | panic15m_watch fired on LINK; panic5m_watch fired on LINK |  |  |  |
 | 28 Dec 9:24 AM | BTC: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on HBAR, FIL, LINK, ETC, SUI, XLM, XRP | -0.23% |  |  |
 | 28 Dec 9:06 AM | USDJPY: one market, cause unknown | strong | 0 min later | panic5m_watch fired on HBAR, SUI, XRP | BTC +0.56% |  |  |
@@ -15,8 +16,8 @@ Last 30 days: 118 alarms, 34 with a rule firing, 158 early paper trades, average
 | 28 Dec 7:17 AM | HBAR, ADA, NEAR: several coins together, cause unknown | alarm | 14 min later | panic5m_watch fired on LINK, LTC, XLM | -0.47% |  |  |
 | 28 Dec 7:15 AM | NEAR, ATOM, ADA, HBAR: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +0.57% |  |  |
 | 28 Dec 7:14 AM | ATOM, ADA, NEAR: several coins together, cause unknown | alarm | 2 min later | panic5m_watch fired on TIA, FIL, LINK, XLM, XRP, LTC, SUI | -0.30% |  |  |
-| 28 Dec 6:45 AM | USDJPY: one market, cause unknown | strong | 0 min later | panic5m_watch fired on FIL, TIA, XLM, HBAR, SUI; panic15m_watch fired on FIL, SUI, TIA, XLM | BTC +0.26% |  |  |
-| 28 Dec 6:41 AM | WIF: one market, cause unknown | alarm | 5 min later | panic5m_watch fired on FIL, LINK, TIA, XLM, AAVE, HBAR, LTC, SUI, UNI; panic15m_watch fired on FIL, LINK, SUI, TIA, XLM | +0.65% |  |  |
+| 28 Dec 6:45 AM | USDJPY: one market, cause unknown | strong | 0 min later | panic5m_watch fired on FIL, TIA, XLM, HBAR, SUI; panic15m_watch fired on FIL, SUI, TIA, XLM | BTC +0.26% | BTC +0.79% |  |
+| 28 Dec 6:41 AM | WIF: one market, cause unknown | alarm | 5 min later | panic5m_watch fired on FIL, LINK, TIA, XLM, AAVE, HBAR, LTC, SUI, UNI; panic15m_watch fired on FIL, LINK, SUI, TIA, XLM | +0.65% | +1.30% |  |
 | 28 Dec 5:33 AM | USDJPY: one market, cause unknown | alarm | 14 min later | panic5m_watch fired on FIL, HBAR, LINK, TIA, UNI, XLM, AVAX, DOT, SUI | BTC -0.30% | BTC +1.12% |  |
 | 28 Dec 5:24 AM | APT: one market, cause unknown | alarm | 7 min later | looked, no rule fired | -0.34% | -0.58% |  |
 | 28 Dec 5:17 AM | EURUSD: one market, cause unknown | alarm | 14 min later | panic5m_watch fired on HBAR, FIL, LINK, UNI, XLM, DOT, SUI | BTC -0.16% | BTC +0.39% |  |
@@ -47,4 +48,3 @@ Last 30 days: 118 alarms, 34 with a rule firing, 158 early paper trades, average
 | 27 Dec 5:33 PM | ADA, GBPUSD, ATOM, TIA and 1 more: several coins together, cause unknown | strong | 3 min later | looked, no rule fired | -0.72% | -1.12% |  |
 | 27 Dec 5:31 PM | GBPUSD, ADA, ATOM, TIA and 1 more: several coins together, cause unknown | very strong | 1 min later | looked, no rule fired | BTC -0.16% | BTC -1.36% |  |
 | 27 Dec 5:26 PM | BTC, XRP, DOGE, AVAX and 2 more: several coins together, cause unknown | alarm | 6 min later | looked, no rule fired | -0.16% | -1.36% |  |
-| 27 Dec 4:48 PM | ADA: one market, cause unknown | alarm | 14 min later | panic_h1 fired on MOVE, CAP | +0.08% | -0.88% |  |
