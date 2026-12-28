@@ -5056,3 +5056,8 @@ Market now: trend down, volatility high, Asia session
 ⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~48370.8
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-28 07:16:15 UTC
+⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~47960.7
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
