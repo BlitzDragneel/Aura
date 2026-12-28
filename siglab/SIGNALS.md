@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-28 13:31 UTC
+Updated 2026-12-28 13:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -40,7 +40,7 @@ Updated 2026-12-28 13:31 UTC
 | DOGEUSD S6 | 31 | 0.022 | 0.16 | 0.71 | PROMISING |
 | DOGEUSD S7 | 23 | -0.149 | -0.98 | 0.652 | PAPER |
 | ETHUSD S1 | 43 | -0.069 | -0.55 | 0.628 | PAPER |
-| ETHUSD S2 | 42 | 0.063 | 0.57 | 0.762 | PROMISING |
+| ETHUSD S2 | 43 | 0.068 | 0.63 | 0.767 | PROMISING |
 | ETHUSD S3 | 42 | 0.035 | 0.25 | 0.643 | PROMISING |
 | ETHUSD S4 | 44 | -0.089 | -0.77 | 0.659 | PAPER |
 | ETHUSD S5 | 26 | 0.084 | 0.5 | 0.692 | PROMISING |
@@ -163,7 +163,7 @@ Updated 2026-12-28 13:31 UTC
 - 28 Dec 06:45 ADAUSD sell S1 @ 0.1234 SL 0.12475 → closed TP2+BE +0.52R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 579 closed, avg +0.04R, 67% won.
 - 28 Dec 06:45 DOGEUSD sell S1 @ 0.0476 SL 0.048093 → closed TP3 +1.18R. TP3 after 59 min (best 1.9R, worst -0.3R). Lesson so far: trend pullback with the trend: 577 closed, avg +0.03R, 67% won.
 - 28 Dec 06:45 BNBUSD sell S2 @ 457.21 SL 460.26 → closed TP3 +0.99R. TP3 after 59 min (best 1.8R, worst -0.5R). Lesson so far: breakout with the trend: 333 closed, avg +0.11R, 74% won.
-- 28 Dec 06:45 ETHUSD sell S2 @ 1546.28 SL 1560.56 → open
+- 28 Dec 06:45 ETHUSD sell S2 @ 1546.28 SL 1560.56 → closed TP2+BE +0.29R. Reached TP2 then came back to the entry (best 1.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 337 closed, avg +0.11R, 75% won.
 - 28 Dec 06:15 LTCUSD sell S2 @ 41.31 SL 41.681 → closed TP3 +0.92R. TP3 after 49 min (best 1.8R, worst -0.2R). Lesson so far: breakout with the trend: 328 closed, avg +0.10R, 74% won.
 - 28 Dec 06:00 LTCUSD sell S1 @ 41.54 SL 41.911 → closed TP3 +0.92R. TP3 after 63 min (best 1.8R, worst -0.0R). Lesson so far: trend pullback with the trend: 576 closed, avg +0.03R, 67% won.
 - 28 Dec 04:30 SUIUSD sell S2 @ 0.5565 SL 0.562771 → closed TP3 +0.96R. TP3 after 162 min (best 1.9R, worst -0.4R). Lesson so far: breakout with the trend: 328 closed, avg +0.10R, 74% won.
