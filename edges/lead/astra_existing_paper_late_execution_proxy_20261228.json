@@ -1,0 +1,399 @@
+{
+  "as_of_utc": "2026-12-28T12:20:07Z",
+  "paper_only": true,
+  "scope": "Retrospective read-only arithmetic on existing user paper ledger and already-written adjacent entry-audit records; zero new exchange-price requests, no actual fills or account P&L. Do not treat as independent backtest or causal latency effect.",
+  "source": {
+    "tree": "b6434a4e44475b5a6ea50f33266c0b6f78400ee4",
+    "home": "3a268b2f658045fd04cb1af5aa1094a98e3fbb11",
+    "audit": "4799e94c21fcff594eb7c36c09b91991a92a3c3e",
+    "code_ref": "2e4ae195970dbbbe273f1f1badc3893c15592535",
+    "function": "edges/bots/entry_audit.py::follow",
+    "fee_per_side": 0.0005
+  },
+  "method": {
+    "book": "100*pnl_usdt/(qty*entry)",
+    "original_same_fee": "100*(side*(bookExit/bookEntry-1)-.001)",
+    "entry_only": "Replicate stored audit follow(): require finite positive entry proxy/book exit, found<book exit_time, not past stop; 100*(side*(bookExit/a.price-1)-.001) rounded to four decimals.",
+    "both_end": "Same cohort with existing a.exit_price: 100*(side*(a.exit_price/a.price-1)-.001). Sensitivity only; audit price timestamps and exit-found clocks not stored, no book-path or execution proof.",
+    "day_means": "Equal weight per UTC exit-day mean, unadjusted t on day means descriptive, not causal or an IID inference.",
+    "trim": "Drop top ceil(5% * n) per rule on both-end proxy; retrospective sensitivity only."
+  },
+  "aggregate": {
+    "all": {
+      "total": 917,
+      "status": {
+        "paired_entry_proxy": 915,
+        "audit_missing": 1,
+        "already_closed_on_detection": 1
+      },
+      "bookAllMean": -1.5909737668003756,
+      "paired_n": 915,
+      "book_on_paired": -1.5259722670428357,
+      "original_same_fee": -1.545349374465642,
+      "follow_entry_only": -0.7033277595628408,
+      "delta_entry_only": 0.8420216149028005,
+      "positive_book_paired": 354,
+      "positive_follow": 430,
+      "both_end_n": 914,
+      "both_entry_only": -0.7105188183807432,
+      "both_proxy": -0.3135351253043456,
+      "both_delta": 0.39698369307639914,
+      "both_positive": 486,
+      "formula_mismatch_gt_0_01pct": 591,
+      "possible_late_entry_minute_after_book_exit": 0,
+      "late_min_present": 915,
+      "late_gt60min": 717,
+      "reach_n": 15
+    },
+    "by": {
+      "panic_h1": {
+        "total": 97,
+        "status": {
+          "paired_entry_proxy": 95,
+          "audit_missing": 1,
+          "already_closed_on_detection": 1
+        },
+        "bookAllMean": -3.1766243536972985,
+        "paired_n": 95,
+        "book_on_paired": -2.5839393947040885,
+        "original_same_fee": -2.6139389831626083,
+        "follow_entry_only": -2.9723978947368423,
+        "delta_entry_only": -0.35845891157423326,
+        "positive_book_paired": 38,
+        "positive_follow": 43,
+        "both_end_n": 94,
+        "both_entry_only": -3.066458510638298,
+        "both_proxy": -2.414441623317069,
+        "both_delta": 0.6520168873212295,
+        "both_positive": 46,
+        "formula_mismatch_gt_0_01pct": 95,
+        "possible_late_entry_minute_after_book_exit": 0,
+        "late_min_present": 95,
+        "late_gt60min": 77,
+        "reach_n": 5
+      },
+      "panic5m_watch": {
+        "total": 221,
+        "status": {
+          "paired_entry_proxy": 221
+        },
+        "bookAllMean": -2.1659646076916315,
+        "paired_n": 221,
+        "book_on_paired": -2.1659646076916315,
+        "original_same_fee": -2.1959648723969485,
+        "follow_entry_only": -0.7966656108597291,
+        "delta_entry_only": 1.3992992615372217,
+        "positive_book_paired": 70,
+        "positive_follow": 99,
+        "both_end_n": 221,
+        "both_entry_only": -0.7966656108597291,
+        "both_proxy": -0.39120224667571823,
+        "both_delta": 0.4054633641840109,
+        "both_positive": 117,
+        "formula_mismatch_gt_0_01pct": 221,
+        "possible_late_entry_minute_after_book_exit": 0,
+        "late_min_present": 221,
+        "late_gt60min": 144,
+        "reach_n": 0
+      },
+      "panic15m_watch": {
+        "total": 275,
+        "status": {
+          "paired_entry_proxy": 275
+        },
+        "bookAllMean": -1.648700621082088,
+        "paired_n": 275,
+        "book_on_paired": -1.648700621082088,
+        "original_same_fee": -1.678700937632728,
+        "follow_entry_only": -1.0453210909090915,
+        "delta_entry_only": 0.6333798467236373,
+        "positive_book_paired": 103,
+        "positive_follow": 117,
+        "both_end_n": 275,
+        "both_entry_only": -1.0453210909090915,
+        "both_proxy": -0.8458179977543017,
+        "both_delta": 0.1995030931547891,
+        "both_positive": 129,
+        "formula_mismatch_gt_0_01pct": 275,
+        "possible_late_entry_minute_after_book_exit": 0,
+        "late_min_present": 275,
+        "late_gt60min": 221,
+        "reach_n": 3
+      },
+      "upscout_watch": {
+        "total": 123,
+        "status": {
+          "paired_entry_proxy": 123
+        },
+        "bookAllMean": 0.7139731131927882,
+        "paired_n": 123,
+        "book_on_paired": 0.7139731131927882,
+        "original_same_fee": 0.7139729435810096,
+        "follow_entry_only": 0.6952747967479679,
+        "delta_entry_only": -0.01869814683304272,
+        "positive_book_paired": 65,
+        "positive_follow": 68,
+        "both_end_n": 123,
+        "both_entry_only": 0.6952747967479679,
+        "both_proxy": 1.3059732005437152,
+        "both_delta": 0.6106984037957479,
+        "both_positive": 77,
+        "formula_mismatch_gt_0_01pct": 0,
+        "possible_late_entry_minute_after_book_exit": 0,
+        "late_min_present": 123,
+        "late_gt60min": 108,
+        "reach_n": 6
+      },
+      "breadth15m_watch": {
+        "total": 200,
+        "status": {
+          "paired_entry_proxy": 200
+        },
+        "bookAllMean": -1.507334528358964,
+        "paired_n": 200,
+        "book_on_paired": -1.507334528358964,
+        "original_same_fee": -1.5073341616784415,
+        "follow_entry_only": 0.09887650000000044,
+        "delta_entry_only": 1.606210661678443,
+        "positive_book_paired": 78,
+        "positive_follow": 103,
+        "both_end_n": 200,
+        "both_entry_only": 0.09887650000000044,
+        "both_proxy": 0.5062669567512063,
+        "both_delta": 0.4073904567512063,
+        "both_positive": 117,
+        "formula_mismatch_gt_0_01pct": 0,
+        "possible_late_entry_minute_after_book_exit": 0,
+        "late_min_present": 200,
+        "late_gt60min": 167,
+        "reach_n": 1
+      },
+      "climax_a": {
+        "total": 1,
+        "status": {
+          "paired_entry_proxy": 1
+        },
+        "bookAllMean": -5.07132000079924,
+        "paired_n": 1,
+        "book_on_paired": -5.07132000079924,
+        "original_same_fee": -5.07131931166348,
+        "follow_entry_only": -2.9348,
+        "delta_entry_only": 2.1365193116634797,
+        "positive_book_paired": 0,
+        "positive_follow": 0,
+        "both_end_n": 1,
+        "both_entry_only": -2.9348,
+        "both_proxy": -2.446041055718473,
+        "both_delta": 0.488758944281527,
+        "both_positive": 0,
+        "formula_mismatch_gt_0_01pct": 0,
+        "possible_late_entry_minute_after_book_exit": 0,
+        "late_min_present": 1,
+        "late_gt60min": 0,
+        "reach_n": 0
+      }
+    },
+    "latest_time": "2026-12-27",
+    "earliest_time": "2026-11-09"
+  },
+  "per_rule_sensitivity": {
+    "panic_h1": {
+      "paired_days": {
+        "book": {
+          "days": 47,
+          "mean_day_pct": -2.6957259059867504,
+          "t_day_mean": -1.4012596096201662
+        },
+        "entry": {
+          "days": 47,
+          "mean_day_pct": -3.410542553191489,
+          "t_day_mean": -1.9200271885601792
+        },
+        "both": {
+          "days": 47,
+          "mean_day_pct": -2.6478325741963937,
+          "t_day_mean": -1.8000114379625278
+        }
+      },
+      "split": {
+        "before_Dec1": {
+          "n": 40,
+          "both_proxy_avg": -3.4866459643398136,
+          "follow_avg": -3.3886300000000005
+        },
+        "Dec1_on": {
+          "n": 54,
+          "both_proxy_avg": -1.6202161855224422,
+          "follow_avg": -2.827812962962963
+        }
+      },
+      "both_no_best5pct": -3.8940544534624744
+    },
+    "panic5m_watch": {
+      "paired_days": {
+        "book": {
+          "days": 28,
+          "mean_day_pct": 0.31761254255098426,
+          "t_day_mean": 0.3786928841184048
+        },
+        "entry": {
+          "days": 28,
+          "mean_day_pct": -0.40086788740975293,
+          "t_day_mean": -0.7344436142609942
+        },
+        "both": {
+          "days": 28,
+          "mean_day_pct": -0.37053066729712336,
+          "t_day_mean": -0.5766825883004016
+        }
+      },
+      "split": {
+        "before_Dec1": {
+          "n": 124,
+          "both_proxy_avg": -0.7399804252631695,
+          "follow_avg": -1.2030459677419352
+        },
+        "Dec1_on": {
+          "n": 97,
+          "both_proxy_avg": 0.054658517704117233,
+          "follow_avg": -0.27716907216494807
+        }
+      },
+      "both_no_best5pct": -0.9633632650227303
+    },
+    "panic15m_watch": {
+      "paired_days": {
+        "book": {
+          "days": 33,
+          "mean_day_pct": 0.7970910212980776,
+          "t_day_mean": 0.982708777170251
+        },
+        "entry": {
+          "days": 33,
+          "mean_day_pct": 0.16617701383371353,
+          "t_day_mean": 0.2831890197727364
+        },
+        "both": {
+          "days": 33,
+          "mean_day_pct": 0.26945097768980875,
+          "t_day_mean": 0.42901677259382726
+        }
+      },
+      "split": {
+        "before_Dec1": {
+          "n": 143,
+          "both_proxy_avg": -0.8631634602555519,
+          "follow_avg": -1.6765440559440554
+        },
+        "Dec1_on": {
+          "n": 132,
+          "both_proxy_avg": -0.8270270800446141,
+          "follow_avg": -0.36149621212121236
+        }
+      },
+      "both_no_best5pct": -1.416941380175585
+    },
+    "upscout_watch": {
+      "paired_days": {
+        "book": {
+          "days": 27,
+          "mean_day_pct": 0.6067156367365082,
+          "t_day_mean": 0.8243455331002523
+        },
+        "entry": {
+          "days": 27,
+          "mean_day_pct": 0.10582156525573191,
+          "t_day_mean": 0.1697163053366348
+        },
+        "both": {
+          "days": 27,
+          "mean_day_pct": 0.19722097604930566,
+          "t_day_mean": 0.24759981624691302
+        }
+      },
+      "split": {
+        "before_Dec1": {
+          "n": 48,
+          "both_proxy_avg": 1.4042835082770047,
+          "follow_avg": 0.6432354166666666
+        },
+        "Dec1_on": {
+          "n": 75,
+          "both_proxy_avg": 1.2430546035944108,
+          "follow_avg": 0.7285800000000007
+        }
+      },
+      "both_no_best5pct": 0.44889564071328253
+    },
+    "breadth15m_watch": {
+      "paired_days": {
+        "book": {
+          "days": 16,
+          "mean_day_pct": -0.23216648939143808,
+          "t_day_mean": -0.23308202119115964
+        },
+        "entry": {
+          "days": 16,
+          "mean_day_pct": 0.05394780869621264,
+          "t_day_mean": 0.07790662696376154
+        },
+        "both": {
+          "days": 16,
+          "mean_day_pct": 0.5958589118615774,
+          "t_day_mean": 0.8538640670936029
+        }
+      },
+      "split": {
+        "before_Dec1": {
+          "n": 112,
+          "both_proxy_avg": -0.3805256199010358,
+          "follow_avg": -1.1604714285714282
+        },
+        "Dec1_on": {
+          "n": 88,
+          "both_proxy_avg": 1.6349120543086044,
+          "follow_avg": 1.7016829545454544
+        }
+      },
+      "both_no_best5pct": -0.07060439206126844
+    },
+    "climax_a": {
+      "paired_days": {
+        "book": {
+          "days": 1,
+          "mean_day_pct": -5.07132000079924,
+          "t_day_mean": null
+        },
+        "entry": {
+          "days": 1,
+          "mean_day_pct": -2.9348,
+          "t_day_mean": null
+        },
+        "both": {
+          "days": 1,
+          "mean_day_pct": -2.446041055718473,
+          "t_day_mean": null
+        }
+      },
+      "split": {
+        "before_Dec1": {
+          "n": 0,
+          "both_proxy_avg": null,
+          "follow_avg": null
+        },
+        "Dec1_on": {
+          "n": 1,
+          "both_proxy_avg": -2.446041055718473,
+          "follow_avg": -2.9348
+        }
+      },
+      "both_no_best5pct": null
+    }
+  },
+  "limits": [
+    "917 closed all unique, 915 paired, 914 both proxy, 717 paired entry_late_min >60m. These are modeled records Nov9-Dec27, 2026, not actual owner trades.",
+    "Source code audit at() chooses first available open within 5 minutes after detection, not guaranteed exact first minute; no saved timestamp for price or exit detection. found_times matches old logs by strategy/symbol/price/time-out instead of explicit ID, possible ambiguous lineage. follow intentionally ignores stored exit proxy, uses modeled book exit. Both-end proxy can reflect hypothetical counterfactual exit, not actual fills; different costs and no executable spread, funding or liquidity. 591 records differ by >0.01 percentage point between book and equal fee arithmetic; isolate original equal-fee model vs follow rather than calling whole difference delay.",
+    "UpScout 123 closed trade-wise +1.306% both proxy but equal-close-day t=.248 and best-5%-trim+.449%; Breadth15m 200 +.506% trade-wise, equal-day t=.854, trimmed -.071%; no robust independent promotion. H1 panic both -2.414%, 5m -.391%, 15m -.846%. No rule approved based on this retrospective."
+  ],
+  "no_price_records_shared": true
+}
