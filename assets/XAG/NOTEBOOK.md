@@ -15,29 +15,29 @@ Built automatically from the research findings, the approved rules and my own fo
 - BLS calendars returned 403, so CPI/NFP were skipped. FOMC dates are from federalreserve.gov.
 - | Plan | md5 | Var. | Discovery best | Luck (95th pct) | Validation | Final | Verdict |
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 1017 readings scored; big moves followed 13% of them, 8% after a WATCH (255 WATCH readings).
+- My own record: 1018 readings scored; big moves followed 13% of them, 8% after a WATCH (255 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 997 readings scored; big moves followed 27% of them, 20% after a WATCH (91 WATCH readings).
+- My own record: 998 readings scored; big moves followed 27% of them, 20% after a WATCH (91 WATCH readings).
 
 ## Holding (weeks-months)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 845 readings scored; big moves followed 24% of them - too few to judge yet.
+- My own record: 846 readings scored; big moves followed 24% of them - too few to judge yet.
 
 ## Habits I measure myself
 
 - Over the last 20 days the busiest session was New York (average hourly move 0.33%) and the quietest late US (0.20%).
-- At weekends, while spot is closed, the perpetual moves 17% as much per hour as on weekdays: weekend prices are thin and less reliable.
+- At weekends, while spot is closed, the perpetual moves 18% as much per hour as on weekdays: weekend prices are thin and less reliable.
 - A typical day ranges 3.9% from low to high (last 60 days); 55% of those days closed higher.
 - Over the last 30 days the price moved -3.1% (a fact, not a forecast).
 
 ## Right now
 
-- Price 42.15; volatility regime normal (hourly ATR 0.766% of price, 67.1th percentile).
-- Spot XAGUSD 42.09; the perpetual trades +0.14% from spot.
+- Price 42.06; volatility regime normal (hourly ATR 0.788% of price, 70.0th percentile).
+- Spot XAGUSD 41.96; the perpetual trades +0.24% from spot.
 
 ## My calls so far
 

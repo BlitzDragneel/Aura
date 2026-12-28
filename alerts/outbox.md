@@ -5051,3 +5051,8 @@ Market now: trend down, volatility high, Asia session
 ⚡ Silver: stretch fade right now (stretched far below its 4-hour average), price ~41.82
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-28 07:01:23 UTC
+⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~48370.8
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
