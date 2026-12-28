@@ -8,6 +8,8 @@ def fixture(value='1.25',status='A'):
 class T(unittest.TestCase):
  def test_valid(self):
   r,meta,p=read_xml(fixture());self.assertEqual(set(r),set(MAP));self.assertEqual(r['EURUSD'][date(2009,1,2)],Decimal('1.25'));self.assertIsNone(r['EURUSD'][date(2009,1,5)])
+ def test_nd_sentinel(self):
+  r,_,_=read_xml(fixture(value='-9999',status='ND'));self.assertIsNone(r['USDJPY'][date(2009,1,2)])
  def test_nd_value(self):
   with self.assertRaises(ValueError):read_xml(fixture(status='ND'))
  def test_bad_freq(self):
