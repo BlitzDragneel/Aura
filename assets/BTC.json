@@ -3,36 +3,36 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-28T11:45:51.583016+00:00",
+ "asof": "2026-12-28T12:01:08.479204+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 48278.5,
-  "bar": "2026-12-28T11:30:00+00:00",
+  "price": 48127.4,
+  "bar": "2026-12-28T11:45:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 48278.5,
-    "ma20": 48156.765,
-    "ma50": 48470.816000000006,
-    "slope_atr": -0.19,
-    "bar": "2026-12-28T11:30:00+00:00"
+    "close": 48127.4,
+    "ma20": 48144.595,
+    "ma50": 48451.626000000004,
+    "slope_atr": -0.18,
+    "bar": "2026-12-28T11:45:00+00:00"
    },
    "1h": {
     "state": "down",
-    "close": 48177.6,
-    "ma20": 49065.19,
-    "ma50": 49272.094000000005,
-    "slope_atr": -0.9,
-    "bar": "2026-12-28T10:00:00+00:00"
+    "close": 48127.4,
+    "ma20": 48975.675,
+    "ma50": 49258.31,
+    "slope_atr": -0.95,
+    "bar": "2026-12-28T11:00:00+00:00"
    },
    "4h": {
     "state": "flat",
-    "close": 47980.8,
-    "ma20": 49430.735,
-    "ma50": 47738.956000000006,
-    "slope_atr": 0.19,
-    "bar": "2026-12-28T04:00:00+00:00"
+    "close": 48127.4,
+    "ma20": 49369.854999999996,
+    "ma50": 47771.898,
+    "slope_atr": -0.03,
+    "bar": "2026-12-28T08:00:00+00:00"
    },
    "1d": {
     "state": "flat",
@@ -44,9 +44,9 @@
    }
   },
   "volatility": {
-   "atr1h_pct": 0.913,
-   "atr1h_pctile": 42.2,
-   "atr1h": 439.82142857142804,
+   "atr1h_pct": 0.906,
+   "atr1h_pctile": 42.0,
+   "atr1h": 436.03571428571377,
    "rv20d_ann_pct": 64.3,
    "rv20d_pctile": 88.1,
    "day_range_pct_median": 4.44,
@@ -55,7 +55,7 @@
   },
   "session": {
    "name": "London",
-   "utc_hour": 11,
+   "utc_hour": 12,
    "weekday": "Monday",
    "weekend": false,
    "note": "Bitcoin trades 24/7"
@@ -64,27 +64,27 @@
    "24h": {
     "high": 50440.0,
     "low": 47650.0,
-    "to_high_pct": 4.7,
-    "to_low_pct": 1.11,
-    "to_high_atr": 5.1,
-    "to_low_atr": 1.2,
-    "position": 0.19
+    "to_high_pct": 4.81,
+    "to_low_pct": 1.0,
+    "to_high_atr": 5.3,
+    "to_low_atr": 1.1,
+    "position": 0.17
    },
    "7d": {
     "high": 50686.0,
     "low": 44423.0,
-    "to_high_pct": 5.21,
-    "to_low_pct": 8.45,
-    "to_high_atr": 5.7,
+    "to_high_pct": 5.32,
+    "to_low_pct": 8.34,
+    "to_high_atr": 5.9,
     "to_low_atr": 8.5,
-    "position": 0.6
+    "position": 0.59
    },
    "30d": {
     "high": 61485.0,
     "low": 40762.0,
-    "to_high_pct": 27.62,
-    "to_low_pct": 18.19,
-    "to_high_atr": 30.3,
+    "to_high_pct": 27.75,
+    "to_low_pct": 18.07,
+    "to_high_atr": 30.6,
     "to_low_atr": 16.9,
     "position": 0.36
    }
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.14,
   "funding": {
-   "rate": -8.586079794e-06,
+   "rate": -1.03848119826e-05,
    "next_time": 1798473600000,
    "source": "okx-swap"
   },
@@ -100,18 +100,18 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.343,
+    "p_big_move": 0.361,
     "flag": false,
     "detail": {
-     "p_up_move": 0.146,
-     "p_down_move": 0.197
+     "p_up_move": 0.162,
+     "p_down_move": 0.199
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.207,
-     "n": 232,
+     "rate": 0.213,
+     "n": 216,
      "like": true,
      "all": 0.134,
      "all_n": 1022
@@ -120,18 +120,18 @@
    "swing": {
     "horizon": "24 h",
     "skill_ok": true,
-    "p_big_move": 0.273,
+    "p_big_move": 0.299,
     "flag": false,
     "detail": {
-     "p_up_move": 0.125,
-     "p_down_move": 0.148
+     "p_up_move": 0.152,
+     "p_down_move": 0.147
     },
     "trained_to": "2026-12-01",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.263,
-     "n": 422,
+     "rate": 0.28,
+     "n": 379,
      "like": true,
      "all": 0.216,
      "all_n": 1002
@@ -288,34 +288,34 @@
  "recent_calls": [],
  "forward": {
   "day": {
-   "scored": 1022,
+   "scored": 1023,
    "big_move_rate": 0.134,
    "watch_readings": 201,
    "big_move_rate_when_watch": 0.164,
    "big_move_rate_otherwise": 0.127,
-   "scout_brier": 0.1279,
+   "scout_brier": 0.1278,
    "enough": true,
-   "text": "1022 readings scored; big moves followed 13% of them, 16% after a WATCH (201 WATCH readings)"
+   "text": "1023 readings scored; big moves followed 13% of them, 16% after a WATCH (201 WATCH readings)"
   },
   "swing": {
-   "scored": 1002,
+   "scored": 1003,
    "big_move_rate": 0.216,
-   "watch_readings": 733,
-   "big_move_rate_when_watch": 0.213,
+   "watch_readings": 734,
+   "big_move_rate_when_watch": 0.214,
    "big_move_rate_otherwise": 0.223,
-   "scout_brier": 0.1722,
+   "scout_brier": 0.1724,
    "enough": true,
-   "text": "1002 readings scored; big moves followed 22% of them, 21% after a WATCH (733 WATCH readings)"
+   "text": "1003 readings scored; big moves followed 22% of them, 21% after a WATCH (734 WATCH readings)"
   },
   "hold": {
-   "scored": 850,
-   "big_move_rate": 0.244,
-   "watch_readings": 468,
+   "scored": 851,
+   "big_move_rate": 0.243,
+   "watch_readings": 469,
    "big_move_rate_when_watch": 0.111,
    "big_move_rate_otherwise": 0.406,
    "scout_brier": null,
    "enough": true,
-   "text": "850 readings scored; big moves followed 24% of them, 11% after a WATCH (468 WATCH readings)"
+   "text": "851 readings scored; big moves followed 24% of them, 11% after a WATCH (469 WATCH readings)"
   },
   "calls": {
    "closed": 0,
@@ -339,21 +339,21 @@
     "| Plan (md5) | Horizon | Var. | Best / chosen | Luck (real vs null p95) | 2024 | 2025\u201326 | Verdict |",
     "| E86 handoff rules 15m (856f2ace) | day | 5 | breakout / compression / comp+conf / retest / failed auction, one config each | all below random-entry p95 | \u221212\u2026\u221217, t \u22123\u2026\u22129 | \u221213\u2026\u221217, t \u22127\u2026\u221211 (n 800\u20133,200); gross \u2248 0 | FAIL |",
     "No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.",
-    "My own record: 1022 readings scored; big moves followed 13% of them, 16% after a WATCH (201 WATCH readings)."
+    "My own record: 1023 readings scored; big moves followed 13% of them, 16% after a WATCH (201 WATCH readings)."
    ]
   },
   {
    "title": "Swing trades (1-20 days)",
    "lines": [
     "No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.",
-    "My own record: 1002 readings scored; big moves followed 22% of them, 21% after a WATCH (733 WATCH readings)."
+    "My own record: 1003 readings scored; big moves followed 22% of them, 21% after a WATCH (734 WATCH readings)."
    ]
   },
   {
    "title": "Holding (weeks-months)",
    "lines": [
     "Tested rule I can call: btc_gold_invvol (grade B, status paper). Evidence: edges/results/E94_result.json; edges/results/E97_result.json; edges/results/E97_leverage.json; edges/assets/BTC/FINDINGS.md",
-    "My own record: 850 readings scored; big moves followed 24% of them, 11% after a WATCH (468 WATCH readings)."
+    "My own record: 851 readings scored; big moves followed 24% of them, 11% after a WATCH (469 WATCH readings)."
    ]
   },
   {
@@ -367,7 +367,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 48278.5; volatility regime normal (hourly ATR 0.913% of price, 42.2th percentile).",
+    "Price 48127.4; volatility regime normal (hourly ATR 0.906% of price, 42.0th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -378,6 +378,6 @@
    ]
   }
  ],
- "runs": 4208,
+ "runs": 4209,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
