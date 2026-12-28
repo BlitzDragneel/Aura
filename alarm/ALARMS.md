@@ -1,18 +1,19 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 4:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 4:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 127 alarms, 41 with a rule firing, 199 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 128 alarms, 42 with a rule firing, 202 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 28 Dec 4:27 PM | ADA: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on HBAR, ETC, XRP |  |  |  |
 | 28 Dec 4:07 PM | SOL: one market, cause unknown | alarm | 9 min later | panic5m_watch fired on HBAR, XRP, ETC |  |  |  |
 | 28 Dec 3:45 PM | TRX: one market, cause unknown | strong | 1 min later | looked, no rule fired |  |  |  |
 | 28 Dec 3:39 PM | FIL, TRX: several coins together, cause unknown | alarm | 7 min later | panic5m_watch fired on AVAX, HBAR, SUI, XRP, DOT, ETC, TIA, XLM |  |  |  |
 | 28 Dec 3:38 PM | TRX, FIL: several coins together, cause unknown | strong | 1 min later | looked, no rule fired |  |  |  |
-| 28 Dec 3:14 PM | LTC: one market, cause unknown | alarm | 2 min later | panic5m_watch fired on AVAX, FIL, HBAR, SUI, XRP, ETC, XLM; panic15m_watch fired on SUI |  |  |  |
+| 28 Dec 3:14 PM | LTC: one market, cause unknown | alarm | 2 min later | panic5m_watch fired on AVAX, FIL, HBAR, SUI, XRP, ETC, XLM; panic15m_watch fired on SUI | +0.18% |  |  |
 | 28 Dec 12:46 PM | LTC: a big day under way | strong | 0 min later | panic5m_watch fired on BCH, FIL, HBAR, XLM, XRP, ETC, SUI; panic15m_watch fired on BCH | +0.76% |  |  |
 | 28 Dec 12:29 PM | LTC: one market, cause unknown | strong | 0 min later | panic5m_watch fired on AVAX, FIL, HBAR, XLM, XRP | -1.02% |  |  |
 | 28 Dec 11:13 AM | OIL: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on XLM, FIL, HBAR, XRP; panic15m_watch fired on FIL, HBAR | BTC -0.25% | BTC -0.25% |  |
@@ -47,4 +48,3 @@ Last 30 days: 127 alarms, 41 with a rule firing, 199 early paper trades, average
 | 27 Dec 9:14 PM | GBPUSD: one market, cause unknown | alarm | 2 min later | looked, no rule fired | BTC -0.93% | BTC -1.73% |  |
 | 27 Dec 9:00 PM | XAU: one market, cause unknown | alarm | 2 min later | looked, no rule fired | -0.49% | -0.52% |  |
 | 27 Dec 8:19 PM | EURUSD: one market, cause unknown | alarm | 12 min later | looked, no rule fired | BTC -0.29% | BTC -1.66% |  |
-| 27 Dec 7:43 PM | ADA: one market, cause unknown | alarm | 3 min later | looked, no rule fired | +0.16% | -0.08% |  |
