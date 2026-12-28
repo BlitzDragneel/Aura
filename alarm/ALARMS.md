@@ -1,16 +1,18 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 6:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 6:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 109 alarms, 26 with a rule firing, 105 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 111 alarms, 28 with a rule firing, 128 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 28 Dec 6:45 AM | USDJPY: one market, cause unknown | strong | 0 min later | panic5m_watch fired on FIL, TIA, XLM, HBAR, SUI; panic15m_watch fired on FIL, SUI, TIA, XLM |  |  |  |
+| 28 Dec 6:41 AM | WIF: one market, cause unknown | alarm | 5 min later | panic5m_watch fired on FIL, LINK, TIA, XLM, AAVE, HBAR, LTC, SUI, UNI; panic15m_watch fired on FIL, LINK, SUI, TIA, XLM |  |  |  |
 | 28 Dec 5:33 AM | USDJPY: one market, cause unknown | alarm | 14 min later | panic5m_watch fired on FIL, HBAR, LINK, TIA, UNI, XLM, AVAX, DOT, SUI |  |  |  |
-| 28 Dec 5:24 AM | APT: one market, cause unknown | alarm | 7 min later | looked, no rule fired |  |  |  |
-| 28 Dec 5:17 AM | EURUSD: one market, cause unknown | alarm | 14 min later | panic5m_watch fired on HBAR, FIL, LINK, UNI, XLM, DOT, SUI |  |  |  |
+| 28 Dec 5:24 AM | APT: one market, cause unknown | alarm | 7 min later | looked, no rule fired | -0.34% |  |  |
+| 28 Dec 5:17 AM | EURUSD: one market, cause unknown | alarm | 14 min later | panic5m_watch fired on HBAR, FIL, LINK, UNI, XLM, DOT, SUI | BTC -0.16% |  |  |
 | 28 Dec 4:01 AM | OIL: one market, cause unknown | strong | 1 min later | panic5m_watch fired on ATOM, DOT, LINK, SUI, XRP, AAVE | BTC +0.45% |  |  |
 | 28 Dec 3:45 AM | OIL: one market, cause unknown | alarm | 1 min later | panic5m_watch fired on DOT, LINK, NEAR, SUI, XRP, AAVE, ADA, AVAX, BCH, BNB, DOGE, ETC, FIL, TIA, XLM; breadth15m_watch fired on INJ; panic15m_watch fired on AAVE, ADA, AVAX, BCH, BNB, DOGE, ETC, FIL, LINK, NEAR, SUI, TIA, XLM, XRP | BTC +0.92% |  |  |
 | 28 Dec 3:20 AM | DOT: one market, cause unknown | strong | 12 min later | panic5m_watch fired on LINK, TIA, XRP | -0.84% |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 109 alarms, 26 with a rule firing, 105 early paper trades, average
 | 27 Dec 2:07 PM | NEAR: one market, cause unknown | alarm | 9 min later | looked, no rule fired | -1.15% | -1.60% |  |
 | 27 Dec 2:01 PM | ETH, DOGE, LINK, PEPE: several coins together, cause unknown | alarm | 1 min later | panic_h1 fired on MOVE, WET | -0.14% | -1.53% |  |
 | 27 Dec 12:11 PM | ADA: one market, cause unknown | alarm | 5 min later | looked, no rule fired | -0.24% | -0.16% |  |
-| 27 Dec 9:40 AM | DOGE, ETH, LINK, ADA and 2 more: several coins together, cause unknown | strong | 6 min later | looked, no rule fired | +0.68% | +1.06% |  |
-| 27 Dec 9:39 AM | APT, OP, TIA, HBAR: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired | +0.59% | +0.62% |  |
