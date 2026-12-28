@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 10:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 10:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -43,7 +43,7 @@ Last 30 days: 93 alarms, 16 with a rule firing, 30 early paper trades, average -
 | 27 Dec 2:35 AM | UNI: one market, cause unknown | alarm | 11 min later | looked, no rule fired | +0.28% | +1.75% |  |
 | 27 Dec 1:16 AM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.10% | BTC +1.28% |  |
 | 26 Dec 10:33 PM | GBPUSD: one market, cause unknown | alarm | 13 min later | panic5m_watch fired on PEPE | BTC +0.16% | BTC +0.22% |  |
-| 26 Dec 10:20 PM | PEPE: one market, cause unknown | strong | 12 min later | panic5m_watch fired on PEPE | +0.65% | +0.93% |  |
+| 26 Dec 10:20 PM | PEPE: one market, cause unknown | strong | 12 min later | panic5m_watch fired on PEPE | +0.65% | +0.93% | -0.10% |
 | 26 Dec 10:15 PM | ADA, PEPE, ATOM: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +0.24% | +0.48% | -1.43% |
 | 26 Dec 10:14 PM | ATOM, PEPE, ADA: several coins together, cause unknown | alarm | 2 min later | panic15m_watch fired on PEPE; panic5m_watch fired on PEPE | +0.15% | +0.40% | -1.51% |
 | 26 Dec 10:13 PM | PEPE, ATOM, ADA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | -1.22% | -0.91% | -1.80% |
