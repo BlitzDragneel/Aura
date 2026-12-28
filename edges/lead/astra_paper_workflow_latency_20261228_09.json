@@ -1,0 +1,1873 @@
+{
+  "as_of_utc": "2026-12-28T09:18:00Z",
+  "paper_only": true,
+  "scope": "Latest 100 repository-wide run metadata, fixed snapshot; filter exact workflow id 410768678, path omega-paper-bot.yml. All 22 returned run IDs queried for job and step clock metadata (no logs).",
+  "source": {
+    "workflow_id": 410768678,
+    "main_head": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+    "workflow_blob": "eff41f014a0a1ac9b91e68e7f75ae010969e723f",
+    "bot_state_tree": "9bf8aa76f9b462c7fb88957da19f595c00fe595e",
+    "book_blob": "a75366a102ecb4be8a45de5549777704aca20dd8",
+    "paper_blob": "6af9fb213550a77bfb78dc214b731321c3836403"
+  },
+  "workflow": {
+    "cron": "7,22,37,52 * * * *",
+    "dispatch_enabled": true,
+    "cancel_in_progress": false,
+    "mutable_code_ref": "claude/trading-edge-research-bots-gpkvi1",
+    "description": "Checkout code and state, setup Python, install dependencies, one paper cycle, weak close/bonds/high-risk books, compose paper alerts, save state, invoke delivery step only if pending new messages; this is a GitHub job, not continuous polling. Workflow run head is workflow/main, not actual code checkout commit.",
+    "error_note": "One paper cycle swallows nonzero exit with echo, so successful job/step is not proof of successful paper evaluation; zero-duration delivery step cannot establish send or receipt."
+  },
+  "metrics": {
+    "run_created_to_cycle_start": {
+      "n": 22,
+      "min": 30,
+      "median": 37.5,
+      "max": 67,
+      "ge15": 22
+    },
+    "install_duration": {
+      "n": 22,
+      "min": 14,
+      "median": 18,
+      "max": 22,
+      "ge15": 20
+    },
+    "cycle_duration": {
+      "n": 22,
+      "min": 6,
+      "median": 7,
+      "max": 137,
+      "ge15": 6
+    },
+    "cycle_start_to_delivery_start": {
+      "n": 22,
+      "min": 13,
+      "median": 20,
+      "max": 155,
+      "ge15": 20
+    },
+    "cycle_end_to_delivery_start": {
+      "n": 22,
+      "min": 5,
+      "median": 13,
+      "max": 23,
+      "ge15": 7
+    },
+    "run_created_to_delivery_start": {
+      "n": 22,
+      "min": 51,
+      "median": 59.5,
+      "max": 185,
+      "ge15": 22
+    },
+    "delivery_step_duration": {
+      "n": 22,
+      "min": 0,
+      "median": 0,
+      "max": 0,
+      "ge15": 0
+    },
+    "inter_dispatch": {
+      "n": 21,
+      "min": 90,
+      "median": 897,
+      "max": 917,
+      "ge15": 21
+    },
+    "event_count": {
+      "workflow_dispatch": 21,
+      "schedule": 1
+    }
+  },
+  "cohort": {
+    "postMergeEntries": 20,
+    "postMergeOpen": 20,
+    "postMergeQueue": 3,
+    "cohortInRunEnvelope": 18,
+    "matched": 18,
+    "matchCaveat": "Unique timestamp within cycle step ±1s due to second precision, not explicit run ID linkage or Telegram actual dispatch.",
+    "fillToCycleStart": {
+      "n": 18,
+      "min": 56,
+      "median": 68,
+      "max": 368,
+      "ge15": 18
+    },
+    "cycleStartToAction": {
+      "n": 18,
+      "min": 6.2,
+      "median": 7.6465,
+      "max": 134.573,
+      "ge15": 4
+    },
+    "fillToAction": {
+      "n": 18,
+      "min": 62.2,
+      "median": 76.4485,
+      "max": 374.703,
+      "ge15": 18
+    },
+    "actToDeliveryStep": {
+      "n": 18,
+      "min": 10.8,
+      "median": 23.745,
+      "max": 25.494,
+      "ge15": 17
+    },
+    "fillToDeliveryStep": {
+      "n": 18,
+      "min": 73,
+      "median": 100,
+      "max": 400,
+      "ge15": 18
+    }
+  },
+  "step_rows": [
+    {
+      "id": 52224628043,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T04:30:25Z",
+      "started_at": "2026-12-28T04:30:25Z",
+      "updated_at": "2026-12-28T04:31:23Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T04:30:34Z",
+      "job_end": "2026-12-28T04:31:23Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T04:30:35Z",
+          "end": "2026-12-28T04:30:36Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T04:30:36Z",
+          "end": "2026-12-28T04:30:39Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T04:30:39Z",
+          "end": "2026-12-28T04:30:43Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T04:30:44Z",
+          "end": "2026-12-28T04:31:04Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T04:31:04Z",
+          "end": "2026-12-28T04:31:10Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T04:31:10Z",
+          "end": "2026-12-28T04:31:11Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T04:31:11Z",
+          "end": "2026-12-28T04:31:11Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T04:31:11Z",
+          "end": "2026-12-28T04:31:12Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T04:31:12Z",
+          "end": "2026-12-28T04:31:15Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T04:31:15Z",
+          "end": "2026-12-28T04:31:19Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T04:31:19Z",
+          "end": "2026-12-28T04:31:19Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52226486370,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T04:45:31Z",
+      "started_at": "2026-12-28T04:45:31Z",
+      "updated_at": "2026-12-28T04:46:52Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T04:45:38Z",
+      "job_end": "2026-12-28T04:46:51Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T04:45:39Z",
+          "end": "2026-12-28T04:45:40Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T04:45:40Z",
+          "end": "2026-12-28T04:45:42Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T04:45:42Z",
+          "end": "2026-12-28T04:45:46Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T04:45:47Z",
+          "end": "2026-12-28T04:46:01Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T04:46:01Z",
+          "end": "2026-12-28T04:46:34Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T04:46:34Z",
+          "end": "2026-12-28T04:46:35Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T04:46:35Z",
+          "end": "2026-12-28T04:46:35Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T04:46:35Z",
+          "end": "2026-12-28T04:46:35Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T04:46:35Z",
+          "end": "2026-12-28T04:46:38Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T04:46:38Z",
+          "end": "2026-12-28T04:46:48Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T04:46:48Z",
+          "end": "2026-12-28T04:46:48Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52228229170,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T05:00:28Z",
+      "started_at": "2026-12-28T05:00:28Z",
+      "updated_at": "2026-12-28T05:03:37Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T05:00:35Z",
+      "job_end": "2026-12-28T05:03:36Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T05:00:36Z",
+          "end": "2026-12-28T05:00:37Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T05:00:37Z",
+          "end": "2026-12-28T05:00:40Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T05:00:40Z",
+          "end": "2026-12-28T05:00:43Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T05:00:44Z",
+          "end": "2026-12-28T05:00:58Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T05:00:58Z",
+          "end": "2026-12-28T05:03:15Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T05:03:15Z",
+          "end": "2026-12-28T05:03:16Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T05:03:16Z",
+          "end": "2026-12-28T05:03:16Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T05:03:16Z",
+          "end": "2026-12-28T05:03:18Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T05:03:18Z",
+          "end": "2026-12-28T05:03:24Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T05:03:24Z",
+          "end": "2026-12-28T05:03:33Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T05:03:33Z",
+          "end": "2026-12-28T05:03:33Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52230098472,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T05:15:22Z",
+      "started_at": "2026-12-28T05:15:22Z",
+      "updated_at": "2026-12-28T05:16:24Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T05:15:37Z",
+      "job_end": "2026-12-28T05:16:23Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T05:15:37Z",
+          "end": "2026-12-28T05:15:40Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T05:15:40Z",
+          "end": "2026-12-28T05:15:43Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T05:15:43Z",
+          "end": "2026-12-28T05:15:47Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T05:15:48Z",
+          "end": "2026-12-28T05:16:06Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T05:16:06Z",
+          "end": "2026-12-28T05:16:12Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T05:16:12Z",
+          "end": "2026-12-28T05:16:13Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T05:16:13Z",
+          "end": "2026-12-28T05:16:13Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T05:16:13Z",
+          "end": "2026-12-28T05:16:13Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T05:16:13Z",
+          "end": "2026-12-28T05:16:17Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T05:16:17Z",
+          "end": "2026-12-28T05:16:21Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T05:16:21Z",
+          "end": "2026-12-28T05:16:21Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52232098383,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T05:30:37Z",
+      "started_at": "2026-12-28T05:30:37Z",
+      "updated_at": "2026-12-28T05:31:35Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T05:30:46Z",
+      "job_end": "2026-12-28T05:31:34Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T05:30:47Z",
+          "end": "2026-12-28T05:30:48Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T05:30:48Z",
+          "end": "2026-12-28T05:30:52Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T05:30:52Z",
+          "end": "2026-12-28T05:30:55Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T05:30:57Z",
+          "end": "2026-12-28T05:31:17Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T05:31:17Z",
+          "end": "2026-12-28T05:31:23Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T05:31:23Z",
+          "end": "2026-12-28T05:31:24Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T05:31:24Z",
+          "end": "2026-12-28T05:31:24Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T05:31:24Z",
+          "end": "2026-12-28T05:31:25Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T05:31:25Z",
+          "end": "2026-12-28T05:31:28Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T05:31:28Z",
+          "end": "2026-12-28T05:31:30Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T05:31:30Z",
+          "end": "2026-12-28T05:31:30Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52234024181,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T05:45:19Z",
+      "started_at": "2026-12-28T05:45:19Z",
+      "updated_at": "2026-12-28T05:46:22Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T05:45:34Z",
+      "job_end": "2026-12-28T05:46:21Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T05:45:35Z",
+          "end": "2026-12-28T05:45:37Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T05:45:37Z",
+          "end": "2026-12-28T05:45:40Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T05:45:40Z",
+          "end": "2026-12-28T05:45:43Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T05:45:46Z",
+          "end": "2026-12-28T05:46:02Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T05:46:02Z",
+          "end": "2026-12-28T05:46:11Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T05:46:11Z",
+          "end": "2026-12-28T05:46:11Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T05:46:11Z",
+          "end": "2026-12-28T05:46:11Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T05:46:11Z",
+          "end": "2026-12-28T05:46:12Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T05:46:12Z",
+          "end": "2026-12-28T05:46:15Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T05:46:15Z",
+          "end": "2026-12-28T05:46:16Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T05:46:16Z",
+          "end": "2026-12-28T05:46:16Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52235725881,
+      "event": "schedule",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T05:59:00Z",
+      "started_at": "2026-12-28T05:59:00Z",
+      "updated_at": "2026-12-28T05:59:56Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T05:59:08Z",
+      "job_end": "2026-12-28T05:59:55Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T05:59:09Z",
+          "end": "2026-12-28T05:59:09Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T05:59:09Z",
+          "end": "2026-12-28T05:59:13Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T05:59:13Z",
+          "end": "2026-12-28T05:59:16Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T05:59:18Z",
+          "end": "2026-12-28T05:59:36Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T05:59:36Z",
+          "end": "2026-12-28T05:59:45Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T05:59:45Z",
+          "end": "2026-12-28T05:59:46Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T05:59:46Z",
+          "end": "2026-12-28T05:59:46Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T05:59:46Z",
+          "end": "2026-12-28T05:59:47Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T05:59:47Z",
+          "end": "2026-12-28T05:59:50Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T05:59:50Z",
+          "end": "2026-12-28T05:59:51Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T05:59:51Z",
+          "end": "2026-12-28T05:59:51Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52235920862,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T06:00:30Z",
+      "started_at": "2026-12-28T06:00:30Z",
+      "updated_at": "2026-12-28T06:01:52Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T06:00:37Z",
+      "job_end": "2026-12-28T06:01:52Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T06:00:38Z",
+          "end": "2026-12-28T06:00:38Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T06:00:38Z",
+          "end": "2026-12-28T06:00:41Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T06:00:41Z",
+          "end": "2026-12-28T06:00:45Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T06:00:46Z",
+          "end": "2026-12-28T06:01:01Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T06:01:01Z",
+          "end": "2026-12-28T06:01:32Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T06:01:32Z",
+          "end": "2026-12-28T06:01:32Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T06:01:32Z",
+          "end": "2026-12-28T06:01:32Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T06:01:32Z",
+          "end": "2026-12-28T06:01:34Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T06:01:34Z",
+          "end": "2026-12-28T06:01:37Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T06:01:37Z",
+          "end": "2026-12-28T06:01:49Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T06:01:49Z",
+          "end": "2026-12-28T06:01:49Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52237897317,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T06:15:23Z",
+      "started_at": "2026-12-28T06:15:23Z",
+      "updated_at": "2026-12-28T06:16:21Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T06:15:32Z",
+      "job_end": "2026-12-28T06:16:20Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T06:15:33Z",
+          "end": "2026-12-28T06:15:33Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T06:15:33Z",
+          "end": "2026-12-28T06:15:36Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T06:15:36Z",
+          "end": "2026-12-28T06:15:40Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T06:15:41Z",
+          "end": "2026-12-28T06:16:00Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T06:16:00Z",
+          "end": "2026-12-28T06:16:06Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T06:16:06Z",
+          "end": "2026-12-28T06:16:07Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T06:16:07Z",
+          "end": "2026-12-28T06:16:07Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T06:16:07Z",
+          "end": "2026-12-28T06:16:08Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T06:16:08Z",
+          "end": "2026-12-28T06:16:11Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T06:16:11Z",
+          "end": "2026-12-28T06:16:17Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T06:16:17Z",
+          "end": "2026-12-28T06:16:17Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52239924672,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T06:30:25Z",
+      "started_at": "2026-12-28T06:30:25Z",
+      "updated_at": "2026-12-28T06:31:22Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T06:30:34Z",
+      "job_end": "2026-12-28T06:31:22Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T06:30:34Z",
+          "end": "2026-12-28T06:30:35Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T06:30:35Z",
+          "end": "2026-12-28T06:30:38Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T06:30:38Z",
+          "end": "2026-12-28T06:30:42Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T06:30:43Z",
+          "end": "2026-12-28T06:30:59Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T06:30:59Z",
+          "end": "2026-12-28T06:31:06Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T06:31:06Z",
+          "end": "2026-12-28T06:31:06Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T06:31:06Z",
+          "end": "2026-12-28T06:31:07Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T06:31:07Z",
+          "end": "2026-12-28T06:31:07Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T06:31:07Z",
+          "end": "2026-12-28T06:31:10Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T06:31:10Z",
+          "end": "2026-12-28T06:31:18Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T06:31:18Z",
+          "end": "2026-12-28T06:31:18Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52242005437,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T06:45:22Z",
+      "started_at": "2026-12-28T06:45:22Z",
+      "updated_at": "2026-12-28T06:47:02Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T06:46:02Z",
+      "job_end": "2026-12-28T06:47:02Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T06:46:03Z",
+          "end": "2026-12-28T06:46:05Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T06:46:05Z",
+          "end": "2026-12-28T06:46:08Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T06:46:08Z",
+          "end": "2026-12-28T06:46:09Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T06:46:12Z",
+          "end": "2026-12-28T06:46:29Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T06:46:29Z",
+          "end": "2026-12-28T06:46:36Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T06:46:36Z",
+          "end": "2026-12-28T06:46:36Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T06:46:36Z",
+          "end": "2026-12-28T06:46:36Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T06:46:36Z",
+          "end": "2026-12-28T06:46:37Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T06:46:37Z",
+          "end": "2026-12-28T06:46:41Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T06:46:41Z",
+          "end": "2026-12-28T06:46:56Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T06:46:56Z",
+          "end": "2026-12-28T06:46:56Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52244130318,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T07:00:39Z",
+      "started_at": "2026-12-28T07:00:39Z",
+      "updated_at": "2026-12-28T07:02:12Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T07:00:48Z",
+      "job_end": "2026-12-28T07:02:11Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T07:00:49Z",
+          "end": "2026-12-28T07:00:50Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T07:00:50Z",
+          "end": "2026-12-28T07:00:56Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T07:00:56Z",
+          "end": "2026-12-28T07:01:00Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T07:01:02Z",
+          "end": "2026-12-28T07:01:21Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T07:01:21Z",
+          "end": "2026-12-28T07:01:53Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T07:01:53Z",
+          "end": "2026-12-28T07:01:54Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T07:01:54Z",
+          "end": "2026-12-28T07:01:54Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T07:01:54Z",
+          "end": "2026-12-28T07:01:55Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T07:01:55Z",
+          "end": "2026-12-28T07:01:59Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T07:01:59Z",
+          "end": "2026-12-28T07:02:06Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T07:02:06Z",
+          "end": "2026-12-28T07:02:06Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52246232711,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T07:15:32Z",
+      "started_at": "2026-12-28T07:15:32Z",
+      "updated_at": "2026-12-28T07:16:45Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T07:15:40Z",
+      "job_end": "2026-12-28T07:16:45Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T07:15:41Z",
+          "end": "2026-12-28T07:15:41Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T07:15:41Z",
+          "end": "2026-12-28T07:15:45Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T07:15:45Z",
+          "end": "2026-12-28T07:15:49Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T07:15:50Z",
+          "end": "2026-12-28T07:16:08Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T07:16:08Z",
+          "end": "2026-12-28T07:16:17Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T07:16:17Z",
+          "end": "2026-12-28T07:16:17Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T07:16:17Z",
+          "end": "2026-12-28T07:16:18Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T07:16:18Z",
+          "end": "2026-12-28T07:16:18Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T07:16:18Z",
+          "end": "2026-12-28T07:16:31Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T07:16:31Z",
+          "end": "2026-12-28T07:16:40Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T07:16:40Z",
+          "end": "2026-12-28T07:16:40Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52248402757,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T07:30:37Z",
+      "started_at": "2026-12-28T07:30:37Z",
+      "updated_at": "2026-12-28T07:31:43Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T07:30:47Z",
+      "job_end": "2026-12-28T07:31:43Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T07:30:48Z",
+          "end": "2026-12-28T07:30:48Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T07:30:48Z",
+          "end": "2026-12-28T07:30:51Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T07:30:51Z",
+          "end": "2026-12-28T07:30:55Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T07:30:56Z",
+          "end": "2026-12-28T07:31:16Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T07:31:16Z",
+          "end": "2026-12-28T07:31:23Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T07:31:23Z",
+          "end": "2026-12-28T07:31:24Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T07:31:24Z",
+          "end": "2026-12-28T07:31:24Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T07:31:24Z",
+          "end": "2026-12-28T07:31:25Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T07:31:25Z",
+          "end": "2026-12-28T07:31:32Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T07:31:32Z",
+          "end": "2026-12-28T07:31:40Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T07:31:40Z",
+          "end": "2026-12-28T07:31:40Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52250500438,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T07:45:22Z",
+      "started_at": "2026-12-28T07:45:22Z",
+      "updated_at": "2026-12-28T07:46:18Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T07:45:30Z",
+      "job_end": "2026-12-28T07:46:17Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T07:45:31Z",
+          "end": "2026-12-28T07:45:31Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T07:45:31Z",
+          "end": "2026-12-28T07:45:35Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T07:45:35Z",
+          "end": "2026-12-28T07:45:39Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T07:45:40Z",
+          "end": "2026-12-28T07:45:56Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T07:45:56Z",
+          "end": "2026-12-28T07:46:03Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T07:46:03Z",
+          "end": "2026-12-28T07:46:03Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T07:46:03Z",
+          "end": "2026-12-28T07:46:03Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T07:46:03Z",
+          "end": "2026-12-28T07:46:04Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T07:46:04Z",
+          "end": "2026-12-28T07:46:11Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T07:46:11Z",
+          "end": "2026-12-28T07:46:13Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T07:46:13Z",
+          "end": "2026-12-28T07:46:13Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52252621635,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T08:00:31Z",
+      "started_at": "2026-12-28T08:00:31Z",
+      "updated_at": "2026-12-28T08:02:09Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T08:00:50Z",
+      "job_end": "2026-12-28T08:02:09Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T08:00:51Z",
+          "end": "2026-12-28T08:00:52Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T08:00:52Z",
+          "end": "2026-12-28T08:00:55Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T08:00:55Z",
+          "end": "2026-12-28T08:00:59Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T08:01:00Z",
+          "end": "2026-12-28T08:01:16Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T08:01:16Z",
+          "end": "2026-12-28T08:01:48Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T08:01:48Z",
+          "end": "2026-12-28T08:01:48Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T08:01:48Z",
+          "end": "2026-12-28T08:01:48Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T08:01:48Z",
+          "end": "2026-12-28T08:01:50Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T08:01:50Z",
+          "end": "2026-12-28T08:01:58Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T08:01:58Z",
+          "end": "2026-12-28T08:02:06Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T08:02:06Z",
+          "end": "2026-12-28T08:02:06Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52253608876,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T08:07:09Z",
+      "started_at": "2026-12-28T08:07:09Z",
+      "updated_at": "2026-12-28T08:08:07Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T08:07:18Z",
+      "job_end": "2026-12-28T08:08:07Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T08:07:19Z",
+          "end": "2026-12-28T08:07:20Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T08:07:20Z",
+          "end": "2026-12-28T08:07:23Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T08:07:23Z",
+          "end": "2026-12-28T08:07:27Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T08:07:28Z",
+          "end": "2026-12-28T08:07:47Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T08:07:47Z",
+          "end": "2026-12-28T08:07:53Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T08:07:53Z",
+          "end": "2026-12-28T08:07:53Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T08:07:53Z",
+          "end": "2026-12-28T08:07:54Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T08:07:54Z",
+          "end": "2026-12-28T08:07:54Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T08:07:54Z",
+          "end": "2026-12-28T08:07:59Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T08:07:59Z",
+          "end": "2026-12-28T08:08:04Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T08:08:04Z",
+          "end": "2026-12-28T08:08:04Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52254857602,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T08:15:21Z",
+      "started_at": "2026-12-28T08:15:21Z",
+      "updated_at": "2026-12-28T08:16:22Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T08:15:29Z",
+      "job_end": "2026-12-28T08:16:21Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T08:15:30Z",
+          "end": "2026-12-28T08:15:30Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T08:15:30Z",
+          "end": "2026-12-28T08:15:35Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T08:15:35Z",
+          "end": "2026-12-28T08:15:39Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T08:15:40Z",
+          "end": "2026-12-28T08:15:58Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T08:15:58Z",
+          "end": "2026-12-28T08:16:04Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T08:16:04Z",
+          "end": "2026-12-28T08:16:05Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T08:16:05Z",
+          "end": "2026-12-28T08:16:05Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T08:16:05Z",
+          "end": "2026-12-28T08:16:06Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T08:16:06Z",
+          "end": "2026-12-28T08:16:11Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T08:16:11Z",
+          "end": "2026-12-28T08:16:18Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T08:16:18Z",
+          "end": "2026-12-28T08:16:18Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52257177221,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T08:30:28Z",
+      "started_at": "2026-12-28T08:30:28Z",
+      "updated_at": "2026-12-28T08:31:46Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T08:30:49Z",
+      "job_end": "2026-12-28T08:31:45Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T08:30:50Z",
+          "end": "2026-12-28T08:30:51Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T08:30:51Z",
+          "end": "2026-12-28T08:30:56Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T08:30:56Z",
+          "end": "2026-12-28T08:31:00Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T08:31:03Z",
+          "end": "2026-12-28T08:31:20Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T08:31:20Z",
+          "end": "2026-12-28T08:31:26Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T08:31:26Z",
+          "end": "2026-12-28T08:31:26Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T08:31:26Z",
+          "end": "2026-12-28T08:31:27Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T08:31:27Z",
+          "end": "2026-12-28T08:31:27Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T08:31:27Z",
+          "end": "2026-12-28T08:31:32Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T08:31:32Z",
+          "end": "2026-12-28T08:31:40Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T08:31:40Z",
+          "end": "2026-12-28T08:31:40Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52259441080,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T08:45:22Z",
+      "started_at": "2026-12-28T08:45:22Z",
+      "updated_at": "2026-12-28T08:46:23Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T08:45:29Z",
+      "job_end": "2026-12-28T08:46:23Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T08:45:30Z",
+          "end": "2026-12-28T08:45:31Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T08:45:31Z",
+          "end": "2026-12-28T08:45:34Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T08:45:34Z",
+          "end": "2026-12-28T08:45:38Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T08:45:38Z",
+          "end": "2026-12-28T08:46:00Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T08:46:00Z",
+          "end": "2026-12-28T08:46:07Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T08:46:07Z",
+          "end": "2026-12-28T08:46:07Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T08:46:07Z",
+          "end": "2026-12-28T08:46:08Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T08:46:08Z",
+          "end": "2026-12-28T08:46:08Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T08:46:08Z",
+          "end": "2026-12-28T08:46:14Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T08:46:14Z",
+          "end": "2026-12-28T08:46:20Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T08:46:20Z",
+          "end": "2026-12-28T08:46:20Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52261723697,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T09:00:30Z",
+      "started_at": "2026-12-28T09:00:30Z",
+      "updated_at": "2026-12-28T09:01:57Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T09:00:38Z",
+      "job_end": "2026-12-28T09:01:56Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T09:00:39Z",
+          "end": "2026-12-28T09:00:40Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T09:00:40Z",
+          "end": "2026-12-28T09:00:43Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T09:00:43Z",
+          "end": "2026-12-28T09:00:47Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T09:00:49Z",
+          "end": "2026-12-28T09:01:06Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T09:01:06Z",
+          "end": "2026-12-28T09:01:38Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T09:01:38Z",
+          "end": "2026-12-28T09:01:38Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T09:01:38Z",
+          "end": "2026-12-28T09:01:39Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T09:01:39Z",
+          "end": "2026-12-28T09:01:40Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T09:01:40Z",
+          "end": "2026-12-28T09:01:44Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T09:01:44Z",
+          "end": "2026-12-28T09:01:50Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T09:01:50Z",
+          "end": "2026-12-28T09:01:50Z",
+          "conclusion": "success"
+        }
+      }
+    },
+    {
+      "id": 52264136369,
+      "event": "workflow_dispatch",
+      "head_sha": "4149dd4431ca05715919dc30507d44e88fbaa7c5",
+      "created_at": "2026-12-28T09:15:36Z",
+      "started_at": "2026-12-28T09:15:36Z",
+      "updated_at": "2026-12-28T09:16:39Z",
+      "status": "completed",
+      "conclusion": "success",
+      "job_start": "2026-12-28T09:15:44Z",
+      "job_end": "2026-12-28T09:16:38Z",
+      "steps": {
+        "Set up job": {
+          "start": "2026-12-28T09:15:45Z",
+          "end": "2026-12-28T09:15:46Z",
+          "conclusion": "success"
+        },
+        "Code": {
+          "start": "2026-12-28T09:15:46Z",
+          "end": "2026-12-28T09:15:49Z",
+          "conclusion": "success"
+        },
+        "Saved state": {
+          "start": "2026-12-28T09:15:49Z",
+          "end": "2026-12-28T09:15:53Z",
+          "conclusion": "success"
+        },
+        "Install": {
+          "start": "2026-12-28T09:15:54Z",
+          "end": "2026-12-28T09:16:12Z",
+          "conclusion": "success"
+        },
+        "One paper cycle": {
+          "start": "2026-12-28T09:16:12Z",
+          "end": "2026-12-28T09:16:19Z",
+          "conclusion": "success"
+        },
+        "Weak close": {
+          "start": "2026-12-28T09:16:19Z",
+          "end": "2026-12-28T09:16:19Z",
+          "conclusion": "success"
+        },
+        "Month-end bonds": {
+          "start": "2026-12-28T09:16:19Z",
+          "end": "2026-12-28T09:16:20Z",
+          "conclusion": "success"
+        },
+        "HIGH RISK": {
+          "start": "2026-12-28T09:16:20Z",
+          "end": "2026-12-28T09:16:20Z",
+          "conclusion": "success"
+        },
+        "Paper trades opened": {
+          "start": "2026-12-28T09:16:20Z",
+          "end": "2026-12-28T09:16:26Z",
+          "conclusion": "success"
+        },
+        "Save state": {
+          "start": "2026-12-28T09:16:26Z",
+          "end": "2026-12-28T09:16:36Z",
+          "conclusion": "success"
+        },
+        "Deliver them": {
+          "start": "2026-12-28T09:16:36Z",
+          "end": "2026-12-28T09:16:36Z",
+          "conclusion": "success"
+        }
+      }
+    }
+  ],
+  "clock_matches": [
+    {
+      "strategy": "panic_h1",
+      "entryClock": "2026-12-28T05:00:00+00:00",
+      "actedClock": "2026-12-28T05:03:12.393843+00:00",
+      "matchCount": 1,
+      "runId": 52228229170,
+      "fillToAction": 192.393,
+      "actToDeliveryStep": 20.607,
+      "fillToCycleStart": 58,
+      "cycleStartToAction": 134.393,
+      "fillToDeliveryStep": 213
+    },
+    {
+      "strategy": "panic_h1",
+      "entryClock": "2026-12-28T05:00:00+00:00",
+      "actedClock": "2026-12-28T05:03:12.573067+00:00",
+      "matchCount": 1,
+      "runId": 52228229170,
+      "fillToAction": 192.573,
+      "actToDeliveryStep": 20.427,
+      "fillToCycleStart": 58,
+      "cycleStartToAction": 134.573,
+      "fillToDeliveryStep": 213
+    },
+    {
+      "strategy": "panic15m_watch",
+      "entryClock": "2026-12-28T06:45:00+00:00",
+      "actedClock": "2026-12-28T06:46:35.325866+00:00",
+      "matchCount": 1,
+      "runId": 52242005437,
+      "fillToAction": 95.325,
+      "actToDeliveryStep": 20.675,
+      "fillToCycleStart": 89,
+      "cycleStartToAction": 6.325,
+      "fillToDeliveryStep": 116
+    },
+    {
+      "strategy": "panic5m_watch",
+      "entryClock": "2026-12-28T07:10:00+00:00",
+      "actedClock": "2026-12-28T07:16:14.506923+00:00",
+      "matchCount": 1,
+      "runId": 52246232711,
+      "fillToAction": 374.506,
+      "actToDeliveryStep": 25.494,
+      "fillToCycleStart": 368,
+      "cycleStartToAction": 6.506,
+      "fillToDeliveryStep": 400
+    },
+    {
+      "strategy": "panic5m_watch",
+      "entryClock": "2026-12-28T07:10:00+00:00",
+      "actedClock": "2026-12-28T07:16:14.703136+00:00",
+      "matchCount": 1,
+      "runId": 52246232711,
+      "fillToAction": 374.703,
+      "actToDeliveryStep": 25.297,
+      "fillToCycleStart": 368,
+      "cycleStartToAction": 6.703,
+      "fillToDeliveryStep": 400
+    },
+    {
+      "strategy": "panic15m_watch",
+      "entryClock": "2026-12-28T07:15:00+00:00",
+      "actedClock": "2026-12-28T07:16:14.962738+00:00",
+      "matchCount": 1,
+      "runId": 52246232711,
+      "fillToAction": 74.962,
+      "actToDeliveryStep": 25.038,
+      "fillToCycleStart": 68,
+      "cycleStartToAction": 6.962,
+      "fillToDeliveryStep": 100
+    },
+    {
+      "strategy": "panic15m_watch",
+      "entryClock": "2026-12-28T07:15:00+00:00",
+      "actedClock": "2026-12-28T07:16:15.174651+00:00",
+      "matchCount": 1,
+      "runId": 52246232711,
+      "fillToAction": 75.174,
+      "actToDeliveryStep": 24.826,
+      "fillToCycleStart": 68,
+      "cycleStartToAction": 7.174,
+      "fillToDeliveryStep": 100
+    },
+    {
+      "strategy": "panic15m_watch",
+      "entryClock": "2026-12-28T07:15:00+00:00",
+      "actedClock": "2026-12-28T07:16:15.366783+00:00",
+      "matchCount": 1,
+      "runId": 52246232711,
+      "fillToAction": 75.366,
+      "actToDeliveryStep": 24.634,
+      "fillToCycleStart": 68,
+      "cycleStartToAction": 7.366,
+      "fillToDeliveryStep": 100
+    },
+    {
+      "strategy": "panic5m_watch",
+      "entryClock": "2026-12-28T07:15:00+00:00",
+      "actedClock": "2026-12-28T07:16:15.555608+00:00",
+      "matchCount": 1,
+      "runId": 52246232711,
+      "fillToAction": 75.555,
+      "actToDeliveryStep": 24.445,
+      "fillToCycleStart": 68,
+      "cycleStartToAction": 7.555,
+      "fillToDeliveryStep": 100
+    },
+    {
+      "strategy": "panic5m_watch",
+      "entryClock": "2026-12-28T07:15:00+00:00",
+      "actedClock": "2026-12-28T07:16:15.738324+00:00",
+      "matchCount": 1,
+      "runId": 52246232711,
+      "fillToAction": 75.738,
+      "actToDeliveryStep": 24.262,
+      "fillToCycleStart": 68,
+      "cycleStartToAction": 7.738,
+      "fillToDeliveryStep": 100
+    },
+    {
+      "strategy": "panic5m_watch",
+      "entryClock": "2026-12-28T07:15:00+00:00",
+      "actedClock": "2026-12-28T07:16:15.920767+00:00",
+      "matchCount": 1,
+      "runId": 52246232711,
+      "fillToAction": 75.92,
+      "actToDeliveryStep": 24.08,
+      "fillToCycleStart": 68,
+      "cycleStartToAction": 7.92,
+      "fillToDeliveryStep": 100
+    },
+    {
+      "strategy": "breadth15m_watch",
+      "entryClock": "2026-12-28T07:15:00+00:00",
+      "actedClock": "2026-12-28T07:16:16.159319+00:00",
+      "matchCount": 1,
+      "runId": 52246232711,
+      "fillToAction": 76.159,
+      "actToDeliveryStep": 23.841,
+      "fillToCycleStart": 68,
+      "cycleStartToAction": 8.159,
+      "fillToDeliveryStep": 100
+    },
+    {
+      "strategy": "breadth15m_watch",
+      "entryClock": "2026-12-28T07:15:00+00:00",
+      "actedClock": "2026-12-28T07:16:16.351123+00:00",
+      "matchCount": 1,
+      "runId": 52246232711,
+      "fillToAction": 76.351,
+      "actToDeliveryStep": 23.649,
+      "fillToCycleStart": 68,
+      "cycleStartToAction": 8.351,
+      "fillToDeliveryStep": 100
+    },
+    {
+      "strategy": "breadth15m_watch",
+      "entryClock": "2026-12-28T07:15:00+00:00",
+      "actedClock": "2026-12-28T07:16:16.546317+00:00",
+      "matchCount": 1,
+      "runId": 52246232711,
+      "fillToAction": 76.546,
+      "actToDeliveryStep": 23.454,
+      "fillToCycleStart": 68,
+      "cycleStartToAction": 8.546,
+      "fillToDeliveryStep": 100
+    },
+    {
+      "strategy": "panic15m_watch",
+      "entryClock": "2026-12-28T07:30:00+00:00",
+      "actedClock": "2026-12-28T07:31:22.446520+00:00",
+      "matchCount": 1,
+      "runId": 52248402757,
+      "fillToAction": 82.446,
+      "actToDeliveryStep": 17.554,
+      "fillToCycleStart": 76,
+      "cycleStartToAction": 6.446,
+      "fillToDeliveryStep": 100
+    },
+    {
+      "strategy": "breadth15m_watch",
+      "entryClock": "2026-12-28T07:45:00+00:00",
+      "actedClock": "2026-12-28T07:46:02.200488+00:00",
+      "matchCount": 1,
+      "runId": 52250500438,
+      "fillToAction": 62.2,
+      "actToDeliveryStep": 10.8,
+      "fillToCycleStart": 56,
+      "cycleStartToAction": 6.2,
+      "fillToDeliveryStep": 73
+    },
+    {
+      "strategy": "panic15m_watch",
+      "entryClock": "2026-12-28T08:00:00+00:00",
+      "actedClock": "2026-12-28T08:01:44.760865+00:00",
+      "matchCount": 1,
+      "runId": 52252621635,
+      "fillToAction": 104.76,
+      "actToDeliveryStep": 21.24,
+      "fillToCycleStart": 76,
+      "cycleStartToAction": 28.76,
+      "fillToDeliveryStep": 126
+    },
+    {
+      "strategy": "panic15m_watch",
+      "entryClock": "2026-12-28T08:00:00+00:00",
+      "actedClock": "2026-12-28T08:01:44.958170+00:00",
+      "matchCount": 1,
+      "runId": 52252621635,
+      "fillToAction": 104.958,
+      "actToDeliveryStep": 21.042,
+      "fillToCycleStart": 76,
+      "cycleStartToAction": 28.958,
+      "fillToDeliveryStep": 126
+    }
+  ],
+  "conclusions": [
+    "Measured scheduling/polling and startup account for most latency before evaluation; 22/22 starts >=30s after workflow creation, so optimizing the Telegram step alone cannot meet 15s from original fill.",
+    "5m bars may wait until a later 15m workflow; two 07:10 entries matched 07:15 cycle (368s before evaluation). Four observed positions took >3m to be detected; two due later bar-poll and two due 134s in-cycle duration. Timing match is inference, not explicit lineage.",
+    "All 18 matched entries were intentionally hushed rules; step start at 73–400s from modeled fill is a path clock, not dispatch/receipt. No new paper queue events or cohort closures relative prior check.",
+    "21 workflow_dispatch runs and one schedule; trigger identity and exact checkout/deployed version unknown. No need to change cadence before validated strategies; if justified, use a persistent paper-only event consumer with preloaded dependencies, completed candle/event timestamps and explicit instrumentation; do not make a 15s promise until independently timed."
+  ],
+  "no_price_fetch": true,
+  "no_orders": true,
+  "no_deployment": true
+}
