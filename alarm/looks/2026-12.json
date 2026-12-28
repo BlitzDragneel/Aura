@@ -9302,5 +9302,78 @@
    },
    "after": {}
   }
+ },
+ {
+  "id": "20261228T0152Z-OIL",
+  "utc": "2026-12-28T01:52:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-28T02:01:35.814563+00:00",
+   "minutes_after_alarm": 9.6,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": -0.06,
+     "m15": -0.29,
+     "h1": -0.82,
+     "h4": -1.7,
+     "h24": -0.96,
+     "volume_times_usual": 2.8
+    },
+    "ETH": {
+     "m5": 0.03,
+     "m15": -0.16,
+     "h1": -0.7,
+     "h4": -1.28,
+     "h24": -0.96,
+     "volume_times_usual": 2.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ADA": 0.248,
+     "XLM": 0.243,
+     "PEPE": 0.239,
+     "DOT": 0.228,
+     "ATOM": 0.218
+    },
+    "firing": []
+   },
+   "did": "panic_h1 fired on BIGTIME",
+   "trades": [
+    {
+     "key": "panic_h1|BIGTIMEUSDT|2026-12-28T01:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "BIGTIMEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.00440252,
+     "signal_bar": "2026-12-28T01:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-28T02:01:35.814563+00:00",
+     "price_then": 0.004559,
+     "exit_due": "2026-12-29T05:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-28T05:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48789.8,
+    "ETH": 1564.56
+   },
+   "after": {}
+  }
  }
 ]
