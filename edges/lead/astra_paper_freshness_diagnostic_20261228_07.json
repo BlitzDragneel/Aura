@@ -1,0 +1,102 @@
+{
+  "as_of_utc": "2026-12-28T07:21:05Z",
+  "paper_only": true,
+  "scope": "Pinned bot-state tree 6a1625dd0723e38367bafa90127a47787a008f22 observed around 07:18 UTC; entries with entry_time OR entry_acted_at on/after merge 2026-12-27T11:38:48Z. No exchange data, no real P&L, no delivery API call.",
+  "blobs": {
+    "home": "15b5c26c7be41e699a47530001cf305caf5d76b6",
+    "paper": "f216434ad41bc21bba672f39ad4200301b1830e5",
+    "levels": "6fae431a3d093707fcd50fd8a8e138b6423242e4",
+    "entry_audit": "4799e94c21fcff594eb7c36c09b91991a92a3c3e"
+  },
+  "pr17": {
+    "merge": "0e0075210f309e16bb10b0849449c41ae2face49",
+    "merged": true,
+    "production_api_commit": "unverified; Railway access prompted approval; no retry",
+    "dispatch_window_seconds": 15
+  },
+  "aggregate": {
+    "cohort": 16,
+    "open": 16,
+    "byStrategy": {
+      "upscout_watch": 1,
+      "panic_h1": 3,
+      "panic15m_watch": 4,
+      "panic5m_watch": 5,
+      "breadth15m_watch": 3
+    },
+    "lagSeconds": {
+      "min": 74.962,
+      "median": 76.4485,
+      "max": 374.703,
+      "ge15": 16,
+      "gt180": 4
+    },
+    "oldClosesAfterMerge": 1,
+    "closesByStrategy": {
+      "panic_h1": 1
+    },
+    "closedMissingExitClock": 0,
+    "closedMissingActedClock": 0,
+    "closedMissingResult": 0,
+    "closedKnownAudit": 1,
+    "closedTracked": 1,
+    "byReason": {
+      "time": 1
+    },
+    "paperQueue": {
+      "total": 36,
+      "last_answer_keys": [
+        "at",
+        "said"
+      ],
+      "postMergeEntries": 1,
+      "postMergeTotal": 3,
+      "matched": 16
+    }
+  },
+  "source_policy": {
+    "hushed_since": "2026-12-26T21:45:00Z",
+    "hushed_rules": [
+      "panic_h1",
+      "panic5m_watch",
+      "panic15m_watch",
+      "breadth15m_watch"
+    ],
+    "hushed_entries": 15,
+    "visible_entries": 1,
+    "rule_version_on_cohort_rows": 0,
+    "all_entry_times_and_acted_times_present": 16,
+    "all_paper_id_and_source_fields_present": 16,
+    "all_levels_ids_present": 16,
+    "cohort_closed": 0,
+    "cohort_audit": 0,
+    "warning": "Source-field presence is not exact venue/instrument or executable fill provenance; no outcome on entry cohort."
+  },
+  "queue_open_event": {
+    "id": "trades-20261227T200135-0",
+    "book_id": "d1a3b2a485564ec7",
+    "matching_method": "unique opened time and visible rule/symbol, not explicit message-to-trade foreign key",
+    "original_fill_clock": "2026-12-27T20:00:00Z",
+    "acted_at": "2026-12-27T20:01:32.549984Z",
+    "queued_at": "2026-12-27T20:01:35.880764Z",
+    "queue_delay_from_action_s": 3.33078,
+    "queue_delay_from_fill_s": 95.880764,
+    "state": "sent",
+    "recovered_flag": true,
+    "expected_with_pr17": "history/quiet (recovered true); actual transmitted body, dispatch timestamp and Telegram receipt unverified",
+    "last_answer_clock": "2026-12-28T00:01:52.024558Z",
+    "last_answer_note": "global most recent answer, not per-message receipt"
+  },
+  "recommendations": [
+    "Separate signal/bar-close/actual fill clock from bot detection/acted clock; first_open currently follows acted_at when present. Missing lateness is not fresh provenance. Fail closed if fill time, source or clock chain is missing or inconsistent.",
+    "Persist non-sensitive paper trade IDs and associated queue ID, original event and detection timestamps, enqueue/dispatch/API acknowledgment UTC, age class, deployed rule+API commit, Telegram message ID/status (not chat ID), and exact outcome status—no secrets, no private balances.",
+    "Do not interpret sent (API acknowledgement classification) as user receipt, nor tracked open IDs as notified. Keep recovery/history and intentional hush separate from missing-data and no-entry states.",
+    "Measure actual end-to-end freshness distribution prospectively before any real-time claim. Do not force or un-hush unvalidated rules."
+  ],
+  "ladder": {
+    "enrolled": 5,
+    "pending": 5,
+    "stale_recovered": 2,
+    "scored": 0
+  }
+}
