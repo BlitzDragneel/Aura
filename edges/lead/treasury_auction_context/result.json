@@ -1,0 +1,544 @@
+{
+  "paper_only": true,
+  "context_not_trade": true,
+  "early": {
+    "n_total": 132,
+    "counts": {
+      "source_missing": 2,
+      "history_missing": 24,
+      "low": 40,
+      "neutral": 46,
+      "boundary_tie": 2,
+      "high": 18
+    },
+    "source_coverage": 0.9848484848484849,
+    "n_scored": 104,
+    "means_bp": {
+      "high": 1.3888888888888888,
+      "low": 1.9,
+      "neutral": -1.7826086956521738
+    },
+    "all_scored_mean_bp": 0.18269230769230768,
+    "high_minus_low_bp": -0.5111111111111111,
+    "welch_t": -0.20944183272201167
+  },
+  "held_out": {
+    "n_total": 98,
+    "counts": {
+      "low": 41,
+      "neutral": 27,
+      "high": 17,
+      "source_missing": 1,
+      "history_missing": 12
+    },
+    "source_coverage": 0.9897959183673469,
+    "n_scored": 85,
+    "means_bp": {
+      "high": 2.8823529411764706,
+      "low": 2.268292682926829,
+      "neutral": -0.4444444444444444
+    },
+    "all_scored_mean_bp": 1.5294117647058822,
+    "high_minus_low_bp": 0.6140602582496415,
+    "welch_t": 0.20678708314743988
+  },
+  "held_year_bootstrap": {
+    "seed": 81228,
+    "n": 10000,
+    "valid": 10000,
+    "ci95_bp": [
+      -7.0,
+      5.7774327122153215
+    ]
+  },
+  "held_leave_year_out": {
+    "2019": 0.4465811965811963,
+    "2020": -1.4484126984126982,
+    "2021": 0.6391096979332271,
+    "2022": -1.0964912280701753,
+    "2023": 1.5580286168521462,
+    "2024": 3.1269841269841265,
+    "2025": 0.5,
+    "2026": 0.8825757575757578
+  },
+  "gates": {
+    "both_positive": false,
+    "min_count_each": false,
+    "hold_t_ge2": false,
+    "hold_year_boot_lower_gt_zero": false,
+    "source_coverage_ge80_both": true,
+    "hold_leave_year_out_positive": false,
+    "hold_high_above_neutral_low_below": false
+  },
+  "all_gates_pass": false,
+  "annual": {
+    "2008": {
+      "n_total": 12,
+      "counts": {
+        "source_missing": 2,
+        "history_missing": 10
+      },
+      "source_coverage": 0.8333333333333334,
+      "n_scored": 0,
+      "means_bp": {
+        "high": null,
+        "low": null,
+        "neutral": null
+      },
+      "all_scored_mean_bp": null,
+      "high_minus_low_bp": null,
+      "welch_t": null
+    },
+    "2009": {
+      "n_total": 12,
+      "counts": {
+        "history_missing": 9,
+        "low": 2,
+        "neutral": 1
+      },
+      "source_coverage": 1.0,
+      "n_scored": 3,
+      "means_bp": {
+        "high": null,
+        "low": 17.0,
+        "neutral": 12.0
+      },
+      "all_scored_mean_bp": 15.333333333333334,
+      "high_minus_low_bp": null,
+      "welch_t": null
+    },
+    "2010": {
+      "n_total": 12,
+      "counts": {
+        "boundary_tie": 2,
+        "history_missing": 4,
+        "low": 2,
+        "neutral": 4
+      },
+      "source_coverage": 1.0,
+      "n_scored": 6,
+      "means_bp": {
+        "high": null,
+        "low": -5.5,
+        "neutral": 3.5
+      },
+      "all_scored_mean_bp": 0.5,
+      "high_minus_low_bp": null,
+      "welch_t": null
+    },
+    "2011": {
+      "n_total": 12,
+      "counts": {
+        "low": 5,
+        "history_missing": 1,
+        "high": 2,
+        "neutral": 4
+      },
+      "source_coverage": 1.0,
+      "n_scored": 11,
+      "means_bp": {
+        "high": -4.5,
+        "low": -5.0,
+        "neutral": -4.25
+      },
+      "all_scored_mean_bp": -4.636363636363637,
+      "high_minus_low_bp": 0.5,
+      "welch_t": 0.07576627302822694
+    },
+    "2012": {
+      "n_total": 12,
+      "counts": {
+        "neutral": 5,
+        "high": 3,
+        "low": 4
+      },
+      "source_coverage": 1.0,
+      "n_scored": 12,
+      "means_bp": {
+        "high": 2.3333333333333335,
+        "low": 6.0,
+        "neutral": -2.4
+      },
+      "all_scored_mean_bp": 1.5833333333333333,
+      "high_minus_low_bp": -3.6666666666666665,
+      "welch_t": -0.5900859588644022
+    },
+    "2013": {
+      "n_total": 12,
+      "counts": {
+        "high": 3,
+        "low": 3,
+        "neutral": 6
+      },
+      "source_coverage": 1.0,
+      "n_scored": 12,
+      "means_bp": {
+        "high": 1.6666666666666667,
+        "low": 5.333333333333333,
+        "neutral": -6.0
+      },
+      "all_scored_mean_bp": -1.25,
+      "high_minus_low_bp": -3.666666666666666,
+      "welch_t": -0.41023077734551083
+    },
+    "2014": {
+      "n_total": 12,
+      "counts": {
+        "neutral": 5,
+        "low": 4,
+        "high": 3
+      },
+      "source_coverage": 1.0,
+      "n_scored": 12,
+      "means_bp": {
+        "high": -4.666666666666667,
+        "low": 4.0,
+        "neutral": -1.6
+      },
+      "all_scored_mean_bp": -0.5,
+      "high_minus_low_bp": -8.666666666666668,
+      "welch_t": -1.162174406295953
+    },
+    "2015": {
+      "n_total": 12,
+      "counts": {
+        "neutral": 2,
+        "low": 10
+      },
+      "source_coverage": 1.0,
+      "n_scored": 12,
+      "means_bp": {
+        "high": null,
+        "low": -1.1,
+        "neutral": -3.0
+      },
+      "all_scored_mean_bp": -1.4166666666666667,
+      "high_minus_low_bp": null,
+      "welch_t": null
+    },
+    "2016": {
+      "n_total": 12,
+      "counts": {
+        "low": 6,
+        "neutral": 2,
+        "high": 4
+      },
+      "source_coverage": 1.0,
+      "n_scored": 12,
+      "means_bp": {
+        "high": 6.25,
+        "low": 2.0,
+        "neutral": 1.0
+      },
+      "all_scored_mean_bp": 3.25,
+      "high_minus_low_bp": 4.25,
+      "welch_t": 0.8282670281856132
+    },
+    "2017": {
+      "n_total": 12,
+      "counts": {
+        "low": 2,
+        "neutral": 8,
+        "high": 2
+      },
+      "source_coverage": 1.0,
+      "n_scored": 12,
+      "means_bp": {
+        "high": 3.5,
+        "low": 1.0,
+        "neutral": -2.875
+      },
+      "all_scored_mean_bp": -1.1666666666666667,
+      "high_minus_low_bp": 2.5,
+      "welch_t": 0.24968808471946113
+    },
+    "2018": {
+      "n_total": 12,
+      "counts": {
+        "low": 2,
+        "neutral": 9,
+        "high": 1
+      },
+      "source_coverage": 1.0,
+      "n_scored": 12,
+      "means_bp": {
+        "high": 4.0,
+        "low": 9.5,
+        "neutral": -0.8888888888888888
+      },
+      "all_scored_mean_bp": 1.25,
+      "high_minus_low_bp": -5.5,
+      "welch_t": null
+    },
+    "2019": {
+      "n_total": 14,
+      "counts": {
+        "low": 5,
+        "neutral": 5,
+        "high": 4
+      },
+      "source_coverage": 1.0,
+      "n_scored": 14,
+      "means_bp": {
+        "high": 1.5,
+        "low": -2.0,
+        "neutral": -0.6
+      },
+      "all_scored_mean_bp": -0.5,
+      "high_minus_low_bp": 3.5,
+      "welch_t": 0.6937837940228375
+    },
+    "2020": {
+      "n_total": 12,
+      "counts": {
+        "neutral": 3,
+        "low": 5,
+        "high": 3,
+        "source_missing": 1
+      },
+      "source_coverage": 0.9166666666666666,
+      "n_scored": 11,
+      "means_bp": {
+        "high": 10.0,
+        "low": -1.6,
+        "neutral": -6.333333333333333
+      },
+      "all_scored_mean_bp": 0.2727272727272727,
+      "high_minus_low_bp": 11.6,
+      "welch_t": 1.123200270957073
+    },
+    "2021": {
+      "n_total": 12,
+      "counts": {
+        "history_missing": 8,
+        "low": 4
+      },
+      "source_coverage": 1.0,
+      "n_scored": 4,
+      "means_bp": {
+        "high": null,
+        "low": 2.5,
+        "neutral": null
+      },
+      "all_scored_mean_bp": 2.5,
+      "high_minus_low_bp": null,
+      "welch_t": null
+    },
+    "2022": {
+      "n_total": 12,
+      "counts": {
+        "history_missing": 4,
+        "low": 3,
+        "high": 5
+      },
+      "source_coverage": 1.0,
+      "n_scored": 8,
+      "means_bp": {
+        "high": 7.0,
+        "low": 2.3333333333333335,
+        "neutral": null
+      },
+      "all_scored_mean_bp": 5.25,
+      "high_minus_low_bp": 4.666666666666666,
+      "welch_t": 1.2125871481662562
+    },
+    "2023": {
+      "n_total": 12,
+      "counts": {
+        "neutral": 8,
+        "low": 4
+      },
+      "source_coverage": 1.0,
+      "n_scored": 12,
+      "means_bp": {
+        "high": null,
+        "low": 11.0,
+        "neutral": -4.5
+      },
+      "all_scored_mean_bp": 0.6666666666666666,
+      "high_minus_low_bp": null,
+      "welch_t": null
+    },
+    "2024": {
+      "n_total": 12,
+      "counts": {
+        "low": 5,
+        "neutral": 4,
+        "high": 3
+      },
+      "source_coverage": 1.0,
+      "n_scored": 12,
+      "means_bp": {
+        "high": -7.333333333333333,
+        "low": 4.6,
+        "neutral": 6.25
+      },
+      "all_scored_mean_bp": 2.1666666666666665,
+      "high_minus_low_bp": -11.933333333333334,
+      "welch_t": -1.5465553281727211
+    },
+    "2025": {
+      "n_total": 12,
+      "counts": {
+        "neutral": 4,
+        "low": 7,
+        "high": 1
+      },
+      "source_coverage": 1.0,
+      "n_scored": 12,
+      "means_bp": {
+        "high": 1.0,
+        "low": 1.1428571428571428,
+        "neutral": 4.5
+      },
+      "all_scored_mean_bp": 2.25,
+      "high_minus_low_bp": -0.1428571428571428,
+      "welch_t": null
+    },
+    "2026": {
+      "n_total": 12,
+      "counts": {
+        "low": 8,
+        "neutral": 3,
+        "high": 1
+      },
+      "source_coverage": 1.0,
+      "n_scored": 12,
+      "means_bp": {
+        "high": -1.0,
+        "low": 2.375,
+        "neutral": 1.0
+      },
+      "all_scored_mean_bp": 1.75,
+      "high_minus_low_bp": -3.375,
+      "welch_t": null
+    }
+  },
+  "new_reopen_descriptive": {
+    "Yes": {
+      "early": {
+        "n_total": 88,
+        "counts": {
+          "source_missing": 1,
+          "history_missing": 12,
+          "low": 29,
+          "neutral": 31,
+          "boundary_tie": 2,
+          "high": 13
+        },
+        "source_coverage": 0.9886363636363636,
+        "n_scored": 73,
+        "means_bp": {
+          "high": -1.1538461538461537,
+          "low": 1.3793103448275863,
+          "neutral": -1.096774193548387
+        },
+        "all_scored_mean_bp": -0.1232876712328767,
+        "high_minus_low_bp": -2.53315649867374,
+        "welch_t": -0.9396274666370878
+      },
+      "hold": {
+        "n_total": 66,
+        "counts": {
+          "low": 23,
+          "high": 11,
+          "neutral": 19,
+          "source_missing": 1,
+          "history_missing": 12
+        },
+        "source_coverage": 0.9848484848484849,
+        "n_scored": 53,
+        "means_bp": {
+          "high": 7.818181818181818,
+          "low": 0.6086956521739131,
+          "neutral": -1.3157894736842106
+        },
+        "all_scored_mean_bp": 1.4150943396226414,
+        "high_minus_low_bp": 7.209486166007905,
+        "welch_t": 2.1653153365727187
+      }
+    },
+    "No": {
+      "early": {
+        "n_total": 44,
+        "counts": {
+          "source_missing": 1,
+          "history_missing": 12,
+          "neutral": 15,
+          "low": 11,
+          "high": 5
+        },
+        "source_coverage": 0.9772727272727273,
+        "n_scored": 31,
+        "means_bp": {
+          "high": 8.0,
+          "low": 3.272727272727273,
+          "neutral": -3.2
+        },
+        "all_scored_mean_bp": 0.9032258064516129,
+        "high_minus_low_bp": 4.727272727272727,
+        "welch_t": 1.1215651778132931
+      },
+      "hold": {
+        "n_total": 32,
+        "counts": {
+          "neutral": 8,
+          "high": 6,
+          "low": 18
+        },
+        "source_coverage": 1.0,
+        "n_scored": 32,
+        "means_bp": {
+          "high": -6.166666666666667,
+          "low": 4.388888888888889,
+          "neutral": 1.625
+        },
+        "all_scored_mean_bp": 1.71875,
+        "high_minus_low_bp": -10.555555555555557,
+        "welch_t": -3.0151179121591163
+      }
+    }
+  },
+  "same_date_class_means_sensitivity": {
+    "early": {
+      "n_total": 104,
+      "counts": {
+        "low": 40,
+        "neutral": 46,
+        "high": 18
+      },
+      "source_coverage": 1.0,
+      "n_scored": 104,
+      "means_bp": {
+        "high": 1.3888888888888888,
+        "low": 1.9,
+        "neutral": -1.7826086956521738
+      },
+      "all_scored_mean_bp": 0.18269230769230768,
+      "high_minus_low_bp": -0.5111111111111111,
+      "welch_t": -0.20944183272201167
+    },
+    "hold": {
+      "n_total": 85,
+      "counts": {
+        "low": 41,
+        "neutral": 27,
+        "high": 17
+      },
+      "source_coverage": 1.0,
+      "n_scored": 85,
+      "means_bp": {
+        "high": 2.8823529411764706,
+        "low": 2.268292682926829,
+        "neutral": -0.4444444444444444
+      },
+      "all_scored_mean_bp": 1.5294117647058822,
+      "high_minus_low_bp": 0.6140602582496415,
+      "welch_t": 0.20678708314743988
+    }
+  },
+  "inputs_sha256": {
+    "source_manifest_v3.json": "aa696186fdea00017ef6799dda4cc0905f132904e8699bee751ce34807e42ba9",
+    "official_cmt10.json": "8039d014c4fb74732524cfb0e814a47aa5c4056e3444b018d61941a880827139"
+  }
+}
