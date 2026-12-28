@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 8:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 8:57 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -9,7 +9,7 @@ Last 30 days: 115 alarms, 31 with a rule firing, 146 early paper trades, average
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
 | 28 Dec 8:27 AM | GBPUSD: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on HBAR, SUI, XRP, AAVE, FIL, LINK, UNI, XLM |  |  |  |
-| 28 Dec 7:17 AM | HBAR, ADA, NEAR: several coins together, cause unknown | alarm | 14 min later | panic5m_watch fired on LINK, LTC, XLM |  |  |  |
+| 28 Dec 7:17 AM | HBAR, ADA, NEAR: several coins together, cause unknown | alarm | 14 min later | panic5m_watch fired on LINK, LTC, XLM | -0.47% |  |  |
 | 28 Dec 7:15 AM | NEAR, ATOM, ADA, HBAR: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +0.57% |  |  |
 | 28 Dec 7:14 AM | ATOM, ADA, NEAR: several coins together, cause unknown | alarm | 2 min later | panic5m_watch fired on TIA, FIL, LINK, XLM, XRP, LTC, SUI | -0.30% |  |  |
 | 28 Dec 6:45 AM | USDJPY: one market, cause unknown | strong | 0 min later | panic5m_watch fired on FIL, TIA, XLM, HBAR, SUI; panic15m_watch fired on FIL, SUI, TIA, XLM | BTC +0.26% |  |  |
