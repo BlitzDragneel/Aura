@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 993.58,
+ "balance": 996.25,
  "open": [
   {
    "signal": {
@@ -31,36 +31,6 @@
    "lots": 0.02,
    "cell": "S6 with",
    "fill": 48458.2
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S5-1798443000000",
-    "symbol": "XAGUSD",
-    "setup": "S5",
-    "side": "sell",
-    "why": "London open drive",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "normal",
-     "session": "London",
-     "with_trend": true
-    },
-    "logged_ms": 1798443000000,
-    "ref_price": 41.73,
-    "stop": 42.061,
-    "targets": [
-     41.64,
-     41.59,
-     41.541
-    ],
-    "R": 0.3314,
-    "basis": null
-   },
-   "placed_ms": 1798443078819,
-   "lots": 0.01,
-   "cell": "S5 with",
-   "fill": 41.74
   }
  ],
  "closed": [
@@ -861,6 +831,25 @@
    "R": 0.486,
    "why_in": "with the 3-day drift",
    "why_out": "TP3 after 37 min (best 0.7R, worst -0.0R). Lesson so far: daily bias with the trend: 301 closed, avg +0.01R, 69% won."
+  },
+  {
+   "id": "XAGUSD-S5-1798443000000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S5",
+   "cell": "S5 with",
+   "lots": 0.01,
+   "placed_ms": 1798443078819,
+   "fill": 41.74,
+   "stop": 42.061,
+   "outcome": "TP2+BE",
+   "closed_ms": 1798444560000,
+   "pips": 5.3,
+   "usd": 2.67,
+   "balance": 996.25,
+   "R": 0.16,
+   "why_in": "London open drive",
+   "why_out": "Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 194 closed, avg +0.08R, 70% won."
   }
  ],
  "skipped": [

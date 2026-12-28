@@ -1,9 +1,9 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-28 07:46 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-28 08:01 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 993.58 USD** · today +7.64 USD from 6 closed trades · 2 open
-All trades: 42, 57% won, average +0.02R, t 0.18
+**Balance 996.25 USD** · today +10.31 USD from 7 closed trades · 1 open
+All trades: 43, 58% won, average +0.03R, t 0.21
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
@@ -12,7 +12,6 @@ Gold volume-breakout test (E185): 2 of 100 trades closed, average +1.09R. Judged
 ## Open now
 
 - BTCUSD SELL 0.02 lot, daily bias, placed 28 Dec 07:01, entry 48458.2, SL 48804.36, targets [48215.58, 48028.28, 47631.14]
-- XAGUSD SELL 0.01 lot, session drive, placed 28 Dec 07:31, entry 41.74, SL 42.061, targets [41.64, 41.59, 41.541]
 
 ## What it has learned
 
@@ -25,7 +24,7 @@ Gold volume-breakout test (E185): 2 of 100 trades closed, average +1.09R. Judged
 | fib pullback, against the trend | 4 | 50% | +0.02 | normal |
 | fib pullback, with the trend | 6 | 67% | -0.01 | normal |
 | session drive, against the trend | 2 | 0% | -0.76 | normal |
-| session drive, with the trend | 2 | 0% | -1.02 | normal |
+| session drive, with the trend | 3 | 33% | -0.63 | normal |
 | daily bias, against the trend | 2 | 50% | +0.15 | normal |
 | daily bias, with the trend | 3 | 67% | -0.01 | normal |
 | big move, against the trend | 2 | 0% | -0.95 | normal |
@@ -34,6 +33,7 @@ Gold volume-breakout test (E185): 2 of 100 trades closed, average +1.09R. Judged
 
 ## Closed trades, newest first
 
+- 28 Dec 07:56 XAGUSD SELL 0.01 lot: TP2+BE, +5 pips, +2.67 USD. In because: London open drive. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 194 closed, avg +0.08R, 70% won.
 - 28 Dec 07:39 XAUUSD SELL 0.01 lot: TP3, +73 pips, +7.33 USD. In because: with the 3-day drift. TP3 after 37 min (best 0.7R, worst -0.0R). Lesson so far: daily bias with the trend: 301 closed, avg +0.01R, 69% won.
 - 28 Dec 07:11 XAGUSD SELL 0.01 lot: TP3, +9 pips, +4.48 USD. In because: with the 3-day drift. TP3 after 9 min (best 0.7R, worst -0.0R). Lesson so far: daily bias with the trend: 293 closed, avg -0.02R, 68% won.
 - 28 Dec 03:03 XAGUSD BUY 0.01 lot: TP1+BE, -2 pips, -1.17 USD. In because: stretched far below its 4-hour average. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 308 closed, avg -0.05R, 66% won.
