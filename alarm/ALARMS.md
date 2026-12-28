@@ -1,16 +1,17 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 2:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 3:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 97 alarms, 18 with a rule firing, 38 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 98 alarms, 19 with a rule firing, 42 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 28 Dec 2:59 AM | USDJPY: one market, cause unknown | alarm | 3 min later | panic5m_watch fired on OP, APT, ARB, INJ |  |  |  |
 | 28 Dec 2:35 AM | EURUSD: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on OP, APT, ARB, INJ; panic15m_watch fired on APT |  |  |  |
 | 28 Dec 2:15 AM | USDJPY: a slow big move | strong | 0 min later | panic15m_watch fired on ARB; panic5m_watch fired on ARB, INJ |  |  |  |
-| 28 Dec 1:45 AM | NEAR: one market, cause unknown | alarm | 1 min later | looked, no rule fired |  |  |  |
+| 28 Dec 1:45 AM | NEAR: one market, cause unknown | alarm | 1 min later | looked, no rule fired | -1.76% |  |  |
 | 28 Dec 12:04 AM | GBPUSD: one market, cause unknown | alarm | 12 min later | looked, no rule fired | BTC -0.26% |  |  |
 | 27 Dec 9:52 PM | OIL: one market, cause unknown | alarm | 10 min later | panic_h1 fired on BIGTIME | BTC -0.58% | BTC -0.81% |  |
 | 27 Dec 9:41 PM | USDJPY: one market, cause unknown | alarm | 5 min later | looked, no rule fired | BTC -0.61% | BTC -1.08% |  |
@@ -44,7 +45,6 @@ Last 30 days: 97 alarms, 18 with a rule firing, 38 early paper trades, average -
 | 27 Dec 4:30 AM | WIF, UNI, DOT, TIA: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | -0.35% | -0.62% |  |
 | 27 Dec 4:28 AM | UNI, WIF: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +1.81% | +0.60% |  |
 | 27 Dec 3:39 AM | ETH: one market, cause unknown | alarm | 7 min later | looked, no rule fired | +0.38% | +0.06% |  |
-| 27 Dec 2:35 AM | UNI: one market, cause unknown | alarm | 11 min later | looked, no rule fired | +0.28% | +1.75% |  |
+| 27 Dec 2:35 AM | UNI: one market, cause unknown | alarm | 11 min later | looked, no rule fired | +0.28% | +1.75% | -3.23% |
 | 27 Dec 1:16 AM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.10% | BTC +1.28% | BTC -1.82% |
 | 26 Dec 10:33 PM | GBPUSD: one market, cause unknown | alarm | 13 min later | panic5m_watch fired on PEPE | BTC +0.16% | BTC +0.22% | BTC -1.17% |
-| 26 Dec 10:20 PM | PEPE: one market, cause unknown | strong | 12 min later | panic5m_watch fired on PEPE | +0.65% | +0.93% | -0.10% |
