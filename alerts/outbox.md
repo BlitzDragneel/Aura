@@ -5095,3 +5095,6 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 
 ## 2026-12-28 13:01:14 UTC
 🧪 Gold watch-list paper trade closed (stop): -0.23% after costs
+
+## 2026-12-28 13:31:08 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 2.77) while price moved -0.53% in 4h → SELL near 3,590.30, stop 3,599.11, target 3,572.69, 4h max.
