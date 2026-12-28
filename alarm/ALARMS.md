@@ -1,14 +1,15 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 12:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 12:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 120 alarms, 36 with a rule firing, 167 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 121 alarms, 37 with a rule firing, 172 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 28 Dec 11:13 AM | OIL: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on XLM, FIL, HBAR, XRP; panic15m_watch fired on FIL, HBAR |  |  |  |
+| 28 Dec 12:29 PM | LTC: one market, cause unknown | strong | 0 min later | panic5m_watch fired on AVAX, FIL, HBAR, XLM, XRP |  |  |  |
+| 28 Dec 11:13 AM | OIL: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on XLM, FIL, HBAR, XRP; panic15m_watch fired on FIL, HBAR | BTC -0.25% |  |  |
 | 28 Dec 10:56 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on HBAR, XLM, XRP | BTC +0.29% |  |  |
 | 28 Dec 9:51 AM | AAVE: one market, cause unknown | alarm | 11 min later | panic15m_watch fired on LINK; panic5m_watch fired on LINK | -1.06% |  |  |
 | 28 Dec 9:24 AM | BTC: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on HBAR, FIL, LINK, ETC, SUI, XLM, XRP | -0.23% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 120 alarms, 36 with a rule firing, 167 early paper trades, average
 | 27 Dec 6:40 PM | FIL: one market, cause unknown | strong | 8 min later | looked, no rule fired | -0.12% | -0.23% |  |
 | 27 Dec 6:36 PM | FIL: one market, cause unknown | alarm | 12 min later | looked, no rule fired | -0.12% | -0.23% |  |
 | 27 Dec 5:33 PM | ADA, GBPUSD, ATOM, TIA and 1 more: several coins together, cause unknown | strong | 3 min later | looked, no rule fired | -0.72% | -1.12% |  |
-| 27 Dec 5:31 PM | GBPUSD, ADA, ATOM, TIA and 1 more: several coins together, cause unknown | very strong | 1 min later | looked, no rule fired | BTC -0.16% | BTC -1.36% |  |
