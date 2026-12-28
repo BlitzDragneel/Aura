@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 3:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 3:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 104 alarms, 22 with a rule firing, 53 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 105 alarms, 23 with a rule firing, 83 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 28 Dec 3:45 AM | OIL: one market, cause unknown | alarm | 1 min later | panic5m_watch fired on DOT, LINK, NEAR, SUI, XRP, AAVE, ADA, AVAX, BCH, BNB, DOGE, ETC, FIL, TIA, XLM; breadth15m_watch fired on INJ; panic15m_watch fired on AAVE, ADA, AVAX, BCH, BNB, DOGE, ETC, FIL, LINK, NEAR, SUI, TIA, XLM, XRP |  |  |  |
 | 28 Dec 3:20 AM | DOT: one market, cause unknown | strong | 12 min later | panic5m_watch fired on LINK, TIA, XRP |  |  |  |
 | 28 Dec 3:15 AM | EURUSD, BTC, ETH, BNB and 25 more: most markets at once | strong | 1 min later | looked, no rule fired |  |  |  |
 | 28 Dec 3:14 AM | GBPUSD, FIL, SEI, BTC and 25 more: most markets at once | very strong | 2 min later | looked, no rule fired |  |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 104 alarms, 22 with a rule firing, 53 early paper trades, average 
 | 27 Dec 9:33 AM | GBPUSD: one market, cause unknown | alarm | 13 min later | looked, no rule fired | BTC +0.91% | BTC +1.09% |  |
 | 27 Dec 8:16 AM | EURUSD: one market, cause unknown | alarm | 0 min later | looked, no rule fired | BTC -0.18% | BTC +0.13% |  |
 | 27 Dec 4:35 AM | UNI: one market, cause unknown | strong | 11 min later | looked, no rule fired | -0.02% | -0.30% |  |
-| 27 Dec 4:31 AM | DOT, WIF, TIA: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired | -0.40% | -1.12% |  |
