@@ -22,8 +22,9 @@ class PaperClock(unittest.TestCase):
         self.entry = dict(id="fixture-A", rule="fixture", instrument="SYNTHUSDT",
                           source="okx-swap", paper=True, closed=False,
                           fill_at=self.stamp, detected_at=self.stamp, bar_at=self.bar,
-                          tf="1h", late_min=0)
-        self.msg = dict(text=PAPER_MARK + " trade opened", at=self.stamp, timing_version=2,
+                          tf="1h", late_min=0, entry_kind="market", paper_price=100, quote_price=100,
+                          quote_source="okx-swap", quote_received_at=self.stamp)
+        self.msg = dict(text=PAPER_MARK + " trade opened", at=self.stamp, timing_version=3,
                         entry_clocks=[self.entry], first_open=self.stamp, last_open=self.stamp,
                         recovered=True)  # deliberately historical on legacy consumer
 
@@ -40,8 +41,13 @@ class PaperClock(unittest.TestCase):
     def test_original_boundary(self):
         self.assertIn("14s old", self.check(14.99)[0])
         self.assertIn("not a live entry", self.check()[0])
-        self.assertHistory(self.check(15))
+        self.assertIn("observation", self.check(60)[0])
+        self.assertHistory(self.check(60.001))  # quote-receipt window, not fill window
         self.assertHistory(self.check(-1))
+        at = (self.now + dt.timedelta(seconds=270)).isoformat()
+        e = dict(detected_at=at, quote_received_at=at, late_min=4.5)
+        self.assertIn("300s old", self.check(300, entry=e, at=at)[0])
+        self.assertHistory(self.check(300.001, entry=e, at=at))
 
     def test_missing_or_contradictory_original_clock(self):
         for p in ({"fill_at":None},{"detected_at":None},{"bar_at":None},{"tf":None},
@@ -56,13 +62,28 @@ class PaperClock(unittest.TestCase):
             with self.subTest(late=late):
                 self.assertHistory(self.check(entry={"late_min":late}))
         later = (self.now + dt.timedelta(seconds=4)).isoformat()
-        self.assertHistory(self.check(5, entry={"detected_at":later}, at=later))
+        self.assertHistory(self.check(5, entry={"detected_at":later,"quote_received_at":later}, at=later))
 
     def test_absent_identity_or_record_proof(self):
         for p in ({"source":None},{"source":"other"},{"paper":False},{"paper":None},
                   {"paper":1},{"instrument":""},{"rule":""},{"id":""},{"closed":True},{"closed":None}):
             with self.subTest(p=p):
                 self.assertHistory(self.check(entry=p))
+
+    def test_price_and_quote_clock(self):
+        self.assertIn("0.250%", self.check(entry={"quote_price":100.25})[0])
+        self.assertIn("provider quote time unverified", self.check()[0])
+        for patch in ({"quote_price":100.251},{"quote_price":99.749},{"quote_price":True},
+                      {"quote_price":float("inf")},{"paper_price":0},{"paper_price":None},
+                      {"quote_price":None},{"quote_source":"gate-futures"},{"quote_source":None},
+                      {"quote_received_at":None},{"quote_received_at":self.stamp[:-6]},
+                      {"quote_received_at":(self.now+dt.timedelta(seconds=1)).isoformat()}):
+            with self.subTest(patch=patch):
+                self.assertHistory(self.check(entry=patch))
+        before=(self.now-dt.timedelta(hours=1,seconds=1)).isoformat()
+        self.assertIn("observation", self.check(entry={"entry_kind":"limit","order_written_at":before})[0])
+        for order in (None,self.stamp,(self.now-dt.timedelta(minutes=59)).isoformat()):
+            self.assertHistory(self.check(entry={"entry_kind":"limit","order_written_at":order}))
 
     def test_batch_count_duplicate_stale_and_mixed(self):
         head = PAPER_MARK + " trades: 2 opened"
@@ -72,8 +93,8 @@ class PaperClock(unittest.TestCase):
         self.assertHistory(self.check(text=head,entry_clocks=[self.entry]))
         self.assertHistory(self.check(text=head,entry_clocks=[self.entry,self.entry]))
         self.assertHistory(self.check(text=head,entry_clocks=[self.entry,{**fresh2,"fill_at":None}]))
-        self.assertHistory(self.check(60,text=head+", 1 closed",entry_clocks=[self.entry,fresh2],has_close=True),False)
-        self.assertHistory(self.check(60,text=head+", 1 closed",entry_clocks=[self.entry,fresh2],has_close=True,quiet=True),True)
+        self.assertHistory(self.check(61,text=head+", 1 closed",entry_clocks=[self.entry,fresh2],has_close=True),False)
+        self.assertHistory(self.check(61,text=head+", 1 closed",entry_clocks=[self.entry,fresh2],has_close=True,quiet=True),True)
 
     def test_legacy_and_nonentry(self):
         self.assertHistory(paper_delivery({"text":self.msg["text"],"at":self.stamp,"first_open":self.stamp,
@@ -81,10 +102,43 @@ class PaperClock(unittest.TestCase):
         self.assertHistory(paper_delivery({"text":self.msg["text"]},self.now))
         self.assertHistory(self.check(at="bad"))
         self.assertHistory(self.check(timing_version=True))
+        self.assertHistory(self.check(timing_version=2))
         close = PAPER_MARK + " trade closed"
         self.assertEqual(paper_delivery({"text":close},self.now),(close,False))
         status = PAPER_MARK + " day: 1 opened, 1 closed"
         self.assertEqual(paper_delivery({"text":status},self.now),(status,False))
+
+class ReceiptClock(unittest.TestCase):
+    def test_existing_quote_receipt_clock(self):
+        import pandas as pd
+        root = Path(__file__).resolve().parents[3]
+        tree = ast.parse((root / "edges/bots/live.py").read_text())
+        runner = next(n for n in tree.body if isinstance(n, ast.ClassDef) and n.name == "Runner")
+        reach = next(n for n in runner.body if isinstance(n, ast.FunctionDef) and n.name == "_reach")
+        funcs = [n for n in tree.body if isinstance(n, ast.FunctionDef) and n.name in {"iso", "ts"}]
+        env = dict(pd=pd, C=SimpleNamespace(log=lambda *args, **kwargs: None))
+        exec(compile(ast.Module(body=funcs+[reach],type_ignores=[]),"<actual receipt method>","exec"),env)
+        a = pd.Timestamp("2026-12-28T12:00:00Z")
+        b = a + pd.Timedelta(seconds=2)
+        clocks = iter([a,b])
+        calls = []
+        def received(symbol):
+            calls.append(symbol)
+            return dict(ask=100.2,bid=99.9,source="okx-swap")
+        mock = SimpleNamespace(now_fn=lambda:next(clocks),broker=SimpleNamespace(price=lambda _:100),
+                               cache={},market=SimpleNamespace(quote=received))
+        result=env["_reach"](mock,"TOY",a,"entry","long","1h")
+        self.assertEqual(calls,["TOY"])
+        self.assertEqual(result["entry_acted_at"],a.isoformat())
+        self.assertEqual(result["entry_quote_received_at"],b.isoformat())
+        self.assertEqual(result["entry_now_price"],100.2)
+        mock.now_fn=lambda:a
+        def failed(_):
+            raise RuntimeError("fixture")
+        mock.market.quote=failed
+        bad=env["_reach"](mock,"TOY",a,"entry","long","1h")
+        self.assertNotIn("entry_quote_received_at",bad)
+        self.assertIsNone(bad["entry_now_price"])
 
 class ProducerDispatchIntegration(unittest.TestCase):
     def setUp(self):
@@ -105,7 +159,8 @@ class ProducerDispatchIntegration(unittest.TestCase):
         r=dict(id="synthetic-1",strategy="fixture",sym="SYNTHUSDT",side="long",
                qty=1,entry=100,entry_time=now.isoformat(),entry_acted_at=now.isoformat(),
                entry_bar=(now-dt.timedelta(hours=1)).isoformat(),tf="1h",entry_late_min=0,
-               entry_source="okx-swap",exchange_ids={"paper":True})
+               entry_source="okx-swap",exchange_ids={"paper":True},entry_kind="market",
+               entry_now_price=100,entry_now_source="okx-swap",entry_quote_received_at=now.isoformat())
         r.update(changes)
         with TemporaryDirectory() as temp:
             root=Path(temp);(root/"home").mkdir()
@@ -153,7 +208,8 @@ class ProducerDispatchIntegration(unittest.TestCase):
 
     def test_real_producer_to_mocked_endpoint_old_or_missing(self):
         for change in ({"entry_time":"2026-12-01T00:00:00+00:00"},{"entry_late_min":None},
-                       {"entry_acted_at":None},{"exchange_ids":[]},{"tf":None}):
+                       {"entry_acted_at":None},{"exchange_ids":[]},{"tf":None},{"entry_quote_received_at":None},
+                       {"entry_now_source":"gate-futures"},{"entry_now_price":101}):
             with self.subTest(change=change):
                 row,now=self.fixture(**change)
                 response,sent=self.endpoint([self.message(row,now)])
