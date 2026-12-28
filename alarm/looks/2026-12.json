@@ -7853,7 +7853,8 @@
      "good_until": "2026-12-27T21:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic_h1|WETUSDT|2026-12-27T17:00:00+00:00",
@@ -7871,7 +7872,8 @@
      "good_until": "2026-12-27T21:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -7912,7 +7914,8 @@
      "BTC": -3.14
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261227T1807Z-NEAR",
@@ -8423,6 +8426,11 @@
      "ADA": -0.88,
      "BTC": -1.11,
      "ETH": -0.85
+    },
+    "24h": {
+     "ADA": -2.4,
+     "BTC": -2.21,
+     "ETH": -2.19
     }
    }
   }
@@ -15303,9 +15311,13 @@
      "exit_due": "2026-12-29T22:15:00+00:00",
      "hold_bars": 96,
      "good_until": "2026-12-28T22:15:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "51bdb293936548e6",
+     "regular_price": 0.54268344,
+     "regular_acted_at": "2026-12-28T21:01:28.946226+00:00",
+     "regular_price_then": 0.5436
     },
     {
      "key": "panic5m_watch|ETCUSDT|2026-12-28T19:10:00+00:00",
