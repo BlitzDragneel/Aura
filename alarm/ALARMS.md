@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 4:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 4:07 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -16,7 +16,7 @@ Last 30 days: 106 alarms, 24 with a rule firing, 89 early paper trades, average 
 | 28 Dec 3:13 AM | BTC, FIL, SEI, ETH and 25 more: most markets at once | strong | 1 min later | panic5m_watch fired on SEI |  |  |  |
 | 28 Dec 3:12 AM | SEI, FIL, BTC, ETH and 17 more: most markets at once | alarm | 4 min later | looked, no rule fired |  |  |  |
 | 28 Dec 3:07 AM | LTC: one market, cause unknown | alarm | 9 min later | panic5m_watch fired on SEI, DOT; breadth15m_watch fired on APT, ARB, OP; panic15m_watch fired on DOT, SEI |  |  |  |
-| 28 Dec 2:59 AM | USDJPY: one market, cause unknown | alarm | 3 min later | panic5m_watch fired on OP, APT, ARB, INJ |  |  |  |
+| 28 Dec 2:59 AM | USDJPY: one market, cause unknown | alarm | 3 min later | panic5m_watch fired on OP, APT, ARB, INJ | BTC -0.81% |  |  |
 | 28 Dec 2:35 AM | EURUSD: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on OP, APT, ARB, INJ; panic15m_watch fired on APT | BTC -1.04% |  |  |
 | 28 Dec 2:15 AM | USDJPY: a slow big move | strong | 0 min later | panic15m_watch fired on ARB; panic5m_watch fired on ARB, INJ | BTC -0.88% |  |  |
 | 28 Dec 1:45 AM | NEAR: one market, cause unknown | alarm | 1 min later | looked, no rule fired | -1.76% |  |  |
