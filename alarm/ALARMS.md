@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 10:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 10:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -10,7 +10,7 @@ Last 30 days: 93 alarms, 16 with a rule firing, 30 early paper trades, average -
 |---|---|---|---|---|---|---|---|
 | 27 Dec 9:52 PM | OIL: one market, cause unknown | alarm | 10 min later | panic_h1 fired on BIGTIME |  |  |  |
 | 27 Dec 9:41 PM | USDJPY: one market, cause unknown | alarm | 5 min later | looked, no rule fired |  |  |  |
-| 27 Dec 9:14 PM | GBPUSD: one market, cause unknown | alarm | 2 min later | looked, no rule fired |  |  |  |
+| 27 Dec 9:14 PM | GBPUSD: one market, cause unknown | alarm | 2 min later | looked, no rule fired | BTC -0.93% |  |  |
 | 27 Dec 9:00 PM | XAU: one market, cause unknown | alarm | 2 min later | looked, no rule fired | -0.49% |  |  |
 | 27 Dec 8:19 PM | EURUSD: one market, cause unknown | alarm | 12 min later | looked, no rule fired | BTC -0.29% |  |  |
 | 27 Dec 7:43 PM | ADA: one market, cause unknown | alarm | 3 min later | looked, no rule fired | +0.16% |  |  |
@@ -44,7 +44,7 @@ Last 30 days: 93 alarms, 16 with a rule firing, 30 early paper trades, average -
 | 27 Dec 1:16 AM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.10% | BTC +1.28% |  |
 | 26 Dec 10:33 PM | GBPUSD: one market, cause unknown | alarm | 13 min later | panic5m_watch fired on PEPE | BTC +0.16% | BTC +0.22% |  |
 | 26 Dec 10:20 PM | PEPE: one market, cause unknown | strong | 12 min later | panic5m_watch fired on PEPE | +0.65% | +0.93% |  |
-| 26 Dec 10:15 PM | ADA, PEPE, ATOM: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +0.24% | +0.48% |  |
-| 26 Dec 10:14 PM | ATOM, PEPE, ADA: several coins together, cause unknown | alarm | 2 min later | panic15m_watch fired on PEPE; panic5m_watch fired on PEPE | +0.15% | +0.40% |  |
-| 26 Dec 10:13 PM | PEPE, ATOM, ADA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | -1.22% | -0.91% |  |
+| 26 Dec 10:15 PM | ADA, PEPE, ATOM: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +0.24% | +0.48% | -1.43% |
+| 26 Dec 10:14 PM | ATOM, PEPE, ADA: several coins together, cause unknown | alarm | 2 min later | panic15m_watch fired on PEPE; panic5m_watch fired on PEPE | +0.15% | +0.40% | -1.51% |
+| 26 Dec 10:13 PM | PEPE, ATOM, ADA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | -1.22% | -0.91% | -1.80% |
 | 26 Dec 8:06 PM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.20% | BTC +0.12% | BTC -0.28% |
