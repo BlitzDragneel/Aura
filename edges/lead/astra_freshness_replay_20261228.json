@@ -1,0 +1,428 @@
+{
+  "paper_only": true,
+  "synthetic": true,
+  "merge_commit": "0e0075210f309e16bb10b0849449c41ae2face49",
+  "source_sha256": {
+    "paper_trades.py": "56b7477c02ccefbf016afef608b184ac4f5c4e15ce2885f7e9ef336a7e5d7329",
+    "alerts.py": "58db98f00021666de0999882085f04b7a00f06fa68420664e97203c6a6e75c30"
+  },
+  "assertions": 23,
+  "counterexamples": [
+    "old_fill_fresh_action_missing_late",
+    "old_fill_fresh_action_zero_late",
+    "missing_original_fill",
+    "future_original_fill",
+    "missing_action_clock",
+    "missing_lateness_on_fresh_record",
+    "boolean_false_lateness",
+    "source_unknown",
+    "naive_actual_fill_and_action",
+    "duplicate_event_id",
+    "mixed_fresh_and_old_missing_late"
+  ],
+  "cases": [
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "fresh_paper_only",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "fresh_exact",
+      "counterexample": false
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "fresh_paper_only",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "dispatch_14_99",
+      "counterexample": false
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "history",
+        "quiet": true
+      },
+      "reference": "history",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "dispatch_15",
+      "counterexample": false
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "unknown_lateness",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "old_fill_fresh_action_missing_late",
+      "counterexample": true
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "inconsistent_lateness",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "old_fill_fresh_action_zero_late",
+      "counterexample": true
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "unknown_clock",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "missing_original_fill",
+      "counterexample": true
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "clock_order",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "future_original_fill",
+      "counterexample": true
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "unknown_clock",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "missing_action_clock",
+      "counterexample": true
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "unknown_lateness",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "missing_lateness_on_fresh_record",
+      "counterexample": true
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "unknown_lateness",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "boolean_false_lateness",
+      "counterexample": true
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "history",
+        "quiet": true
+      },
+      "reference": "history",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": true,
+        "has_close": false
+      },
+      "name": "known_recovery",
+      "counterexample": false
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "unknown_provenance",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "source_unknown",
+      "counterexample": true
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "unknown_clock",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "naive_actual_fill_and_action",
+      "counterexample": true
+    },
+    {
+      "upstream_rows": 2,
+      "queued_entries": 2,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "unknown_identity",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "duplicate_event_id",
+      "counterexample": true
+    },
+    {
+      "upstream_rows": 2,
+      "queued_entries": 2,
+      "actual": {
+        "kind": "fresh",
+        "quiet": false
+      },
+      "reference": "unknown_lateness",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "mixed_fresh_and_old_missing_late",
+      "counterexample": true
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "history",
+        "quiet": false
+      },
+      "reference": "history",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": true,
+        "has_close": true
+      },
+      "name": "mixed_recovered_and_close",
+      "counterexample": false
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "history",
+        "quiet": true
+      },
+      "reference": "history",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": true,
+        "has_close": true
+      },
+      "name": "mixed_recovered_and_close_quiet_hours",
+      "counterexample": false
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "history",
+        "quiet": true
+      },
+      "reference": "unverified_queue",
+      "queue_clock_fields": {
+        "at": "2026-12-27T20:00:02+00:00"
+      },
+      "name": "legacy_open_no_metadata",
+      "counterexample": false
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "history",
+        "quiet": false
+      },
+      "reference": "unverified_queue",
+      "queue_clock_fields": {
+        "at": "2026-12-27T20:00:02+00:00"
+      },
+      "name": "legacy_mixed_open_close_no_metadata",
+      "counterexample": false
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "history",
+        "quiet": true
+      },
+      "reference": "unverified_queue",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "bad",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "invalid_at_metadata",
+      "counterexample": false
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "history",
+        "quiet": true
+      },
+      "reference": "unverified_queue",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T19:59:59+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": false,
+        "has_close": false
+      },
+      "name": "contradictory_queue_clocks",
+      "counterexample": false
+    },
+    {
+      "upstream_rows": 1,
+      "queued_entries": 1,
+      "actual": {
+        "kind": "history",
+        "quiet": true
+      },
+      "reference": "unverified_queue",
+      "queue_clock_fields": {
+        "first_open": "2026-12-27T20:00:00+00:00",
+        "last_open": "2026-12-27T20:00:00+00:00",
+        "at": "2026-12-27T20:00:02+00:00",
+        "recovered": null,
+        "has_close": false
+      },
+      "name": "missing_recovery_flag",
+      "counterexample": false
+    },
+    {
+      "upstream_rows": 0,
+      "queued_entries": 0,
+      "actual": {
+        "kind": "unchanged",
+        "quiet": false
+      },
+      "reference": "close_only",
+      "queue_clock_fields": {
+        "at": "2026-12-27T20:00:02+00:00"
+      },
+      "name": "close_only",
+      "counterexample": false
+    }
+  ],
+  "caveat": "Synthetic AST extraction of upstream row conversion, recent_event, exact timing expression, dispatch classifier. No real Telegram receipt or market execution tested; entry_audit.follow stubbed because irrelevant to clocks. Reference is conservative proposed evidence policy, not production."
+}
