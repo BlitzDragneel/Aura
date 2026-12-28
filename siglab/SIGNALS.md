@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-28 15:16 UTC
+Updated 2026-12-28 15:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -46,7 +46,7 @@ Updated 2026-12-28 15:16 UTC
 | ETHUSD S5 | 26 | 0.084 | 0.5 | 0.692 | PROMISING |
 | ETHUSD S6 | 31 | 0.056 | 0.35 | 0.677 | PROMISING |
 | ETHUSD S7 | 22 | 0.397 | 2.63 | 0.864 | PROMISING |
-| LINKUSD S1 | 41 | -0.224 | -1.69 | 0.537 | PAPER |
+| LINKUSD S1 | 42 | -0.244 | -1.86 | 0.524 | PAPER |
 | LINKUSD S2 | 43 | 0.192 | 1.75 | 0.814 | PROMISING |
 | LINKUSD S3 | 37 | -0.26 | -1.87 | 0.514 | PAPER |
 | LINKUSD S4 | 43 | -0.003 | -0.02 | 0.674 | PAPER |
@@ -105,17 +105,17 @@ Updated 2026-12-28 15:16 UTC
 | XRPUSD S1 | 43 | 0.25 | 2.1 | 0.791 | CONFIDENT |
 | XRPUSD S2 | 43 | 0.083 | 0.7 | 0.744 | PROMISING |
 | XRPUSD S3 | 39 | -0.144 | -1.12 | 0.615 | PAPER |
-| XRPUSD S4 | 42 | -0.104 | -0.83 | 0.619 | PAPER |
+| XRPUSD S4 | 43 | -0.099 | -0.8 | 0.628 | PAPER |
 | XRPUSD S5 | 26 | 0.003 | 0.02 | 0.692 | PROMISING |
 | XRPUSD S6 | 31 | -0.047 | -0.3 | 0.613 | PAPER |
 | XRPUSD S7 | 18 | -0.013 | -0.07 | 0.722 | PAPER |
 
 ## Latest signals
 
-- 28 Dec 14:30 LINKUSD sell S1 @ 7.455 SL 7.5196 → open
+- 28 Dec 14:30 LINKUSD sell S1 @ 7.455 SL 7.5196 → closed SL -1.07R. Stopped out after 60 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 584 closed, avg +0.03R, 67% won.
 - 28 Dec 14:00 XRPUSD sell S1 @ 0.7661 SL 0.772479 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 583 closed, avg +0.03R, 67% won.
 - 28 Dec 13:15 SUIUSD sell S1 @ 0.5481 SL 0.554086 → open
-- 28 Dec 13:15 XRPUSD sell S4 @ 0.7657 SL 0.772607 → open
+- 28 Dec 13:15 XRPUSD sell S4 @ 0.7657 SL 0.772607 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 331 closed, avg +0.00R, 66% won.
 - 28 Dec 12:00 BNBUSD sell S1 @ 454.49 SL 457.96 → closed SL -1.08R. Stopped out after 81 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 582 closed, avg +0.04R, 67% won.
 - 28 Dec 11:30 ETHUSD sell S1 @ 1536.27 SL 1550.64 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 580 closed, avg +0.04R, 67% won.
 - 28 Dec 10:45 AVAXUSD sell S1 @ 5.565 SL 5.6216 → open
