@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-28 00:01 UTC
+Updated 2026-12-28 00:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -69,7 +69,7 @@ Updated 2026-12-28 00:01 UTC
 | NAS100 S7 | 10 | -0.166 | -0.47 | 0.4 | PAPER |
 | SOLUSD S1 | 42 | -0.063 | -0.49 | 0.619 | PAPER |
 | SOLUSD S2 | 42 | -0.075 | -0.61 | 0.643 | PAPER |
-| SOLUSD S3 | 35 | 0.017 | 0.12 | 0.686 | PROMISING |
+| SOLUSD S3 | 36 | 0.02 | 0.15 | 0.694 | PROMISING |
 | SOLUSD S4 | 42 | -0.007 | -0.06 | 0.714 | PAPER |
 | SOLUSD S5 | 26 | 0.052 | 0.35 | 0.731 | PROMISING |
 | SOLUSD S6 | 30 | -0.082 | -0.49 | 0.567 | PAPER |
@@ -94,14 +94,14 @@ Updated 2026-12-28 00:01 UTC
 | XAGUSD S4 | 43 | -0.234 | -2.45 | 0.488 | PAPER |
 | XAGUSD S5 | 25 | -0.072 | -0.53 | 0.64 | PAPER |
 | XAGUSD S6 | 30 | -0.332 | -2.83 | 0.6 | PAPER |
-| XAGUSD S7 | 23 | -0.32 | -1.98 | 0.478 | PAPER |
+| XAGUSD S7 | 24 | -0.287 | -1.81 | 0.5 | PAPER |
 | XAUUSD S1 | 42 | 0.141 | 1.36 | 0.762 | PROMISING |
 | XAUUSD S2 | 42 | -0.18 | -1.74 | 0.595 | PAPER |
 | XAUUSD S3 | 41 | -0.013 | -0.14 | 0.756 | PAPER |
 | XAUUSD S4 | 42 | 0.049 | 0.46 | 0.69 | PROMISING |
 | XAUUSD S5 | 27 | -0.04 | -0.31 | 0.704 | PAPER |
 | XAUUSD S6 | 30 | -0.039 | -0.27 | 0.667 | PAPER |
-| XAUUSD S7 | 24 | 0.005 | 0.04 | 0.75 | PROMISING |
+| XAUUSD S7 | 25 | 0.02 | 0.16 | 0.76 | PROMISING |
 | XRPUSD S1 | 42 | 0.253 | 2.07 | 0.786 | CONFIDENT |
 | XRPUSD S2 | 42 | 0.082 | 0.68 | 0.738 | PROMISING |
 | XRPUSD S3 | 38 | -0.12 | -0.92 | 0.632 | PAPER |
@@ -112,13 +112,14 @@ Updated 2026-12-28 00:01 UTC
 
 ## Latest signals
 
+- 28 Dec 00:15 XAUUSD sell S2 @ 3626.3 SL 3633.55 → open
 - 28 Dec 00:00 SUIUSD sell S4 @ 0.5637 SL 0.570021 → open
 - 28 Dec 00:00 LTCUSD sell S4 @ 41.79 SL 42.18 → open
 - 28 Dec 00:00 ADAUSD sell S4 @ 0.1236 SL 0.125114 → open
-- 28 Dec 00:00 XAGUSD sell S7 @ 42.54 SL 42.72 → open
-- 28 Dec 00:00 XAUUSD sell S7 @ 3628.0 SL 3635.26 → open
+- 28 Dec 00:00 XAGUSD sell S7 @ 42.54 SL 42.72 → closed TP3 +0.48R. TP3 after 2 min (best 0.9R, worst -0.0R). Lesson so far: big move against the trend: 104 closed, avg -0.17R, 60% won.
+- 28 Dec 00:00 XAUUSD sell S7 @ 3628.0 SL 3635.26 → closed TP3 +0.39R. TP3 after 0 min (best 0.7R, worst -0.0R). Lesson so far: big move against the trend: 104 closed, avg -0.17R, 60% won.
 - 28 Dec 00:00 XAUUSD buy S3 @ 3628.0 SL 3620.74 → open
-- 27 Dec 23:30 SOLUSD buy S3 @ 59.45 SL 58.91 → open
+- 27 Dec 23:30 SOLUSD buy S3 @ 59.45 SL 58.91 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 229 closed, avg -0.02R, 63% won.
 - 27 Dec 21:45 BNBUSD buy S3 @ 466.8 SL 464.12 → closed SL -1.11R. Stopped out after 83 min. Price never reached TP1 (best was 0.8R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 228 closed, avg -0.01R, 64% won.
 - 27 Dec 13:45 DOGEUSD sell S7 @ 0.0482 SL 0.048498 → closed SL -1.09R. Stopped out after 25 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: big move with the trend: 183 closed, avg +0.13R, 73% won.
 - 27 Dec 10:00 DOGEUSD sell S1 @ 0.04872 SL 0.049026 → closed SL -1.09R. Stopped out after 117 min. Price never reached TP1 (best was 0.6R in favour, TP1 needed 0.7R). Lesson so far: trend pullback with the trend: 570 closed, avg +0.03R, 67% won.
@@ -171,4 +172,3 @@ Updated 2026-12-28 00:01 UTC
 - 27 Dec 00:00 DOGEUSD sell S4 @ 0.04888 SL 0.049185 → closed TP3 +1.15R. TP3 after 133 min (best 2.1R, worst -0.0R). Lesson so far: fib pullback with the trend: 316 closed, avg -0.02R, 65% won.
 - 27 Dec 00:00 SOLUSD sell S4 @ 59.94 SL 60.291 → closed TP2+BE +0.35R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 316 closed, avg -0.02R, 65% won.
 - 27 Dec 00:00 XAGUSD buy S4 @ 42.78 SL 42.6 → closed TP3 +0.82R. TP3 after 1159 min (best 1.9R, worst -0.2R). Lesson so far: fib pullback with the trend: 322 closed, avg -0.01R, 65% won.
-- 26 Dec 11:15 ADAUSD sell S1 @ 0.1272 SL 0.128514 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 558 closed, avg +0.03R, 67% won.
