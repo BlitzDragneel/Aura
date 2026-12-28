@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 4:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 4:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -11,16 +11,16 @@ Last 30 days: 106 alarms, 24 with a rule firing, 89 early paper trades, average 
 | 28 Dec 4:01 AM | OIL: one market, cause unknown | strong | 1 min later | panic5m_watch fired on ATOM, DOT, LINK, SUI, XRP, AAVE |  |  |  |
 | 28 Dec 3:45 AM | OIL: one market, cause unknown | alarm | 1 min later | panic5m_watch fired on DOT, LINK, NEAR, SUI, XRP, AAVE, ADA, AVAX, BCH, BNB, DOGE, ETC, FIL, TIA, XLM; breadth15m_watch fired on INJ; panic15m_watch fired on AAVE, ADA, AVAX, BCH, BNB, DOGE, ETC, FIL, LINK, NEAR, SUI, TIA, XLM, XRP |  |  |  |
 | 28 Dec 3:20 AM | DOT: one market, cause unknown | strong | 12 min later | panic5m_watch fired on LINK, TIA, XRP |  |  |  |
-| 28 Dec 3:15 AM | EURUSD, BTC, ETH, BNB and 25 more: most markets at once | strong | 1 min later | looked, no rule fired |  |  |  |
-| 28 Dec 3:14 AM | GBPUSD, FIL, SEI, BTC and 25 more: most markets at once | very strong | 2 min later | looked, no rule fired |  |  |  |
-| 28 Dec 3:13 AM | BTC, FIL, SEI, ETH and 25 more: most markets at once | strong | 1 min later | panic5m_watch fired on SEI |  |  |  |
-| 28 Dec 3:12 AM | SEI, FIL, BTC, ETH and 17 more: most markets at once | alarm | 4 min later | looked, no rule fired |  |  |  |
-| 28 Dec 3:07 AM | LTC: one market, cause unknown | alarm | 9 min later | panic5m_watch fired on SEI, DOT; breadth15m_watch fired on APT, ARB, OP; panic15m_watch fired on DOT, SEI |  |  |  |
+| 28 Dec 3:15 AM | EURUSD, BTC, ETH, BNB and 25 more: most markets at once | strong | 1 min later | looked, no rule fired | BTC +0.02% |  |  |
+| 28 Dec 3:14 AM | GBPUSD, FIL, SEI, BTC and 25 more: most markets at once | very strong | 2 min later | looked, no rule fired | BTC +0.02% |  |  |
+| 28 Dec 3:13 AM | BTC, FIL, SEI, ETH and 25 more: most markets at once | strong | 1 min later | panic5m_watch fired on SEI | -0.48% |  |  |
+| 28 Dec 3:12 AM | SEI, FIL, BTC, ETH and 17 more: most markets at once | alarm | 4 min later | looked, no rule fired | -0.45% |  |  |
+| 28 Dec 3:07 AM | LTC: one market, cause unknown | alarm | 9 min later | panic5m_watch fired on SEI, DOT; breadth15m_watch fired on APT, ARB, OP; panic15m_watch fired on DOT, SEI | +0.07% |  |  |
 | 28 Dec 2:59 AM | USDJPY: one market, cause unknown | alarm | 3 min later | panic5m_watch fired on OP, APT, ARB, INJ | BTC -0.81% |  |  |
 | 28 Dec 2:35 AM | EURUSD: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on OP, APT, ARB, INJ; panic15m_watch fired on APT | BTC -1.04% |  |  |
 | 28 Dec 2:15 AM | USDJPY: a slow big move | strong | 0 min later | panic15m_watch fired on ARB; panic5m_watch fired on ARB, INJ | BTC -0.88% |  |  |
 | 28 Dec 1:45 AM | NEAR: one market, cause unknown | alarm | 1 min later | looked, no rule fired | -1.76% |  |  |
-| 28 Dec 12:04 AM | GBPUSD: one market, cause unknown | alarm | 12 min later | looked, no rule fired | BTC -0.26% |  |  |
+| 28 Dec 12:04 AM | GBPUSD: one market, cause unknown | alarm | 12 min later | looked, no rule fired | BTC -0.26% | BTC -0.94% |  |
 | 27 Dec 9:52 PM | OIL: one market, cause unknown | alarm | 10 min later | panic_h1 fired on BIGTIME | BTC -0.58% | BTC -0.81% |  |
 | 27 Dec 9:41 PM | USDJPY: one market, cause unknown | alarm | 5 min later | looked, no rule fired | BTC -0.61% | BTC -1.08% |  |
 | 27 Dec 9:14 PM | GBPUSD: one market, cause unknown | alarm | 2 min later | looked, no rule fired | BTC -0.93% | BTC -1.73% |  |
