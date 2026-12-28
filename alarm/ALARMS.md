@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 5:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 5:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -9,7 +9,7 @@ Last 30 days: 128 alarms, 42 with a rule firing, 202 early paper trades, average
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
 | 28 Dec 4:27 PM | ADA: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on HBAR, ETC, XRP |  |  |  |
-| 28 Dec 4:07 PM | SOL: one market, cause unknown | alarm | 9 min later | panic5m_watch fired on HBAR, XRP, ETC |  |  |  |
+| 28 Dec 4:07 PM | SOL: one market, cause unknown | alarm | 9 min later | panic5m_watch fired on HBAR, XRP, ETC | -0.17% |  |  |
 | 28 Dec 3:45 PM | TRX: one market, cause unknown | strong | 1 min later | looked, no rule fired | -0.12% |  |  |
 | 28 Dec 3:39 PM | FIL, TRX: several coins together, cause unknown | alarm | 7 min later | panic5m_watch fired on AVAX, HBAR, SUI, XRP, DOT, ETC, TIA, XLM | +0.39% |  |  |
 | 28 Dec 3:38 PM | TRX, FIL: several coins together, cause unknown | strong | 1 min later | looked, no rule fired | +0.02% |  |  |
