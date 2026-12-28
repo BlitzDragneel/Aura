@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 27 Dec 11:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 27 Dec 11:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -8,7 +8,7 @@ Last 30 days: 93 alarms, 16 with a rule firing, 30 early paper trades, average -
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 27 Dec 9:52 PM | OIL: one market, cause unknown | alarm | 10 min later | panic_h1 fired on BIGTIME |  |  |  |
+| 27 Dec 9:52 PM | OIL: one market, cause unknown | alarm | 10 min later | panic_h1 fired on BIGTIME | BTC -0.58% |  |  |
 | 27 Dec 9:41 PM | USDJPY: one market, cause unknown | alarm | 5 min later | looked, no rule fired | BTC -0.61% |  |  |
 | 27 Dec 9:14 PM | GBPUSD: one market, cause unknown | alarm | 2 min later | looked, no rule fired | BTC -0.93% |  |  |
 | 27 Dec 9:00 PM | XAU: one market, cause unknown | alarm | 2 min later | looked, no rule fired | -0.49% |  |  |
