@@ -134392,6 +134392,68 @@
    "closed_ms": 1798471800000,
    "source": "okx-perp-1m",
    "review": "Stopped out after 60 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 584 closed, avg +0.03R, 67% won."
+  },
+  {
+   "id": "LINKUSD-S3-1798502400000",
+   "symbol": "LINKUSD",
+   "setup": "S3",
+   "side": "sell",
+   "why": "stretched far above its 4-hour average",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "normal",
+    "session": "late",
+    "with_trend": true
+   },
+   "logged_ms": 1798502400000,
+   "ref_price": 7.582,
+   "stop": 7.6491,
+   "targets": [
+    7.5446,
+    7.5124,
+    7.459
+   ],
+   "R": 0.06707,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-29",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "SUIUSD-S3-1798502400000",
+   "symbol": "SUIUSD",
+   "setup": "S3",
+   "side": "sell",
+   "why": "stretched far above its 4-hour average",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "late",
+    "with_trend": true
+   },
+   "logged_ms": 1798502400000,
+   "ref_price": 0.5557,
+   "stop": 0.561221,
+   "targets": [
+    0.551559,
+    0.549201,
+    0.5458
+   ],
+   "R": 0.0055214,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-29",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -135297,7 +135359,7 @@
    "win": 0.665,
    "total_R": -38.04
   },
-  "open": 0
+  "open": 2
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -135849,14 +135911,14 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S7 against": {
+  "S4 against": {
    "state": "muted",
-   "n": 45,
-   "avg_R": -0.181,
-   "t": -1.71,
-   "win": 0.511,
-   "total_R": -8.15,
-   "signals": 106
+   "n": 111,
+   "avg_R": -0.105,
+   "t": -1.68,
+   "win": 0.577,
+   "total_R": -11.6,
+   "signals": 265
   },
   "S2 against": {
    "state": "muted",
@@ -135867,14 +135929,14 @@
    "total_R": -31.71,
    "signals": 247
   },
-  "S4 against": {
+  "S7 against": {
    "state": "muted",
-   "n": 111,
-   "avg_R": -0.105,
-   "t": -1.68,
-   "win": 0.577,
-   "total_R": -11.6,
-   "signals": 265
+   "n": 45,
+   "avg_R": -0.181,
+   "t": -1.71,
+   "win": 0.511,
+   "total_R": -8.15,
+   "signals": 106
   }
  },
  "adapt_log": [

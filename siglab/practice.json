@@ -1,7 +1,31 @@
 {
  "started_ms": 1797936363758,
  "balance": 1000.53,
- "open": [],
+ "open": [
+  {
+   "signal": {
+    "id": "XAUUSD-V1-1798502400000",
+    "symbol": "XAUUSD",
+    "setup": "V1",
+    "side": "buy",
+    "why": "closed above an 8-hour range on 3.1x its normal volume",
+    "state": {
+     "with_trend": false
+    },
+    "logged_ms": 1798502400000,
+    "ref_price": 3609.2,
+    "stop": 3591.1,
+    "targets": [
+     3645.4
+    ],
+    "R": 18.1,
+    "basis": null
+   },
+   "placed_ms": 1798502494521,
+   "lots": 0.01,
+   "cell": "V1 against"
+  }
+ ],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -1432,6 +1456,7 @@
   "XAGUSD-S5-1798443000000",
   "BTCUSD-S5-1798443000000",
   "BTCUSD-S3-1798443900000",
-  "BTCUSD-S1-1798453800000"
+  "BTCUSD-S1-1798453800000",
+  "XAUUSD-V1-1798502400000"
  ]
 }
