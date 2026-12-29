@@ -135343,14 +135343,22 @@
     1540.47
    ],
    "R": 13.486,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-29",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 1566.0,
+   "outcome": "SL",
+   "R_ladder": -1.074,
+   "R_tp1": -1.074,
+   "pips": -144.9,
+   "closed_ms": 1798514280000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 63 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 594 closed, avg +0.02R, 66% won."
   },
   {
    "id": "LINKUSD-S1-1798510500000",
@@ -135452,6 +135460,39 @@
    ],
    "day": "2026-12-29",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "BTCUSD-S4-1798515000000",
+   "symbol": "BTCUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798515000000,
+   "ref_price": 48967.5,
+   "stop": 49350.34,
+   "targets": [
+    48825.09,
+    48666.59,
+    48278.01
+   ],
+   "R": 382.836,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-29",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -135739,11 +135780,11 @@
     "grade": "PAPER"
    },
    "ETHUSD S1": {
-    "n": 43,
-    "avg_R": -0.069,
-    "t": -0.55,
-    "win": 0.628,
-    "total_R": -2.98,
+    "n": 44,
+    "avg_R": -0.092,
+    "t": -0.73,
+    "win": 0.614,
+    "total_R": -4.06,
     "grade": "PAPER"
    },
    "ETHUSD S2": {
@@ -136301,11 +136342,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 594,
-    "avg_R": 0.02,
-    "t": 0.58,
-    "win": 0.663,
-    "total_R": 11.8
+    "n": 595,
+    "avg_R": 0.018,
+    "t": 0.53,
+    "win": 0.662,
+    "total_R": 10.73
    },
    "S2": {
     "n": 587,
@@ -136351,21 +136392,21 @@
    }
   },
   "all": {
-   "n": 3424,
+   "n": 3425,
    "avg_R": -0.012,
-   "t": -0.88,
+   "t": -0.9,
    "win": 0.665,
-   "total_R": -41.26
+   "total_R": -42.34
   },
   "open": 6
  },
  "record_by_context": {
   "S1 | Asia": {
-   "n": 452,
-   "avg_R": 0.022,
-   "t": 0.55,
-   "win": 0.655,
-   "total_R": 9.96
+   "n": 453,
+   "avg_R": 0.02,
+   "t": 0.49,
+   "win": 0.653,
+   "total_R": 8.88
   },
   "S1 | London": {
    "n": 78,
@@ -136403,18 +136444,18 @@
    "total_R": 9.04
   },
   "S1 | normal": {
-   "n": 220,
-   "avg_R": -0.035,
-   "t": -0.61,
-   "win": 0.618,
-   "total_R": -7.75
+   "n": 221,
+   "avg_R": -0.04,
+   "t": -0.69,
+   "win": 0.615,
+   "total_R": -8.82
   },
   "S1 | vol high": {
-   "n": 95,
-   "avg_R": -0.051,
-   "t": -0.73,
-   "win": 0.705,
-   "total_R": -4.89
+   "n": 96,
+   "avg_R": -0.062,
+   "t": -0.87,
+   "win": 0.698,
+   "total_R": -5.96
   },
   "S1 | vol low": {
    "n": 127,
@@ -136431,11 +136472,11 @@
    "total_R": 23.48
   },
   "S1 | with trend": {
-   "n": 594,
-   "avg_R": 0.02,
-   "t": 0.58,
-   "win": 0.663,
-   "total_R": 11.8
+   "n": 595,
+   "avg_R": 0.018,
+   "t": 0.53,
+   "win": 0.662,
+   "total_R": 10.73
   },
   "S2 | Asia": {
    "n": 418,
@@ -136909,15 +136950,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S2 against": {
-   "state": "muted",
-   "n": 128,
-   "avg_R": -0.246,
-   "t": -3.93,
-   "win": 0.484,
-   "total_R": -31.51,
-   "signals": 249
-  },
   "S7 against": {
    "state": "muted",
    "n": 45,
@@ -136926,6 +136958,15 @@
    "win": 0.511,
    "total_R": -8.15,
    "signals": 106
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 128,
+   "avg_R": -0.246,
+   "t": -3.93,
+   "win": 0.484,
+   "total_R": -31.51,
+   "signals": 249
   },
   "S4 against": {
    "state": "muted",
