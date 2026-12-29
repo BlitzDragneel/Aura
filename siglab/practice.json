@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 992.06,
+ "balance": 985.07,
  "open": [
   {
    "signal": {
@@ -25,36 +25,6 @@
    "lots": 0.01,
    "cell": "V1 against",
    "fill": 3611.9
-  },
-  {
-   "signal": {
-    "id": "BTCUSD-S1-1798510500000",
-    "symbol": "BTCUSD",
-    "setup": "S1",
-    "side": "sell",
-    "why": "downtrend, price closed back below its short average after a bounce",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798510500000,
-    "ref_price": 48718.7,
-    "stop": 49090.84,
-    "targets": [
-     48569.85,
-     48405.73,
-     48013.13
-    ],
-    "R": 372.136,
-    "basis": null
-   },
-   "placed_ms": 1798510568943,
-   "lots": 0.02,
-   "cell": "S1 with",
-   "fill": 48751.5
   }
  ],
  "closed": [
@@ -931,6 +901,25 @@
    "R": -0.735,
    "why_in": "downtrend, price closed back below its short average after a bounce",
    "why_out": "Stopped out after 10 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 591 closed, avg +0.03R, 67% won."
+  },
+  {
+   "id": "BTCUSD-S1-1798510500000",
+   "symbol": "BTCUSD",
+   "side": "sell",
+   "setup": "S1",
+   "cell": "S1 with",
+   "lots": 0.02,
+   "placed_ms": 1798510568943,
+   "fill": 48751.5,
+   "stop": 49090.84,
+   "outcome": "SL",
+   "closed_ms": 1798511700000,
+   "pips": -349.3,
+   "usd": -6.99,
+   "balance": 985.07,
+   "R": -0.939,
+   "why_in": "downtrend, price closed back below its short average after a bounce",
+   "why_out": "Stopped out after 18 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 594 closed, avg +0.02R, 66% won."
   }
  ],
  "skipped": [

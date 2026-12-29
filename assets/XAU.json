@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-29T02:31:07.989884+00:00",
+ "asof": "2026-12-29T02:46:03.394280+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3612.2,
-  "bar": "2026-12-29T02:15:00+00:00",
+  "price": 3615.6,
+  "bar": "2026-12-29T02:30:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 3612.2,
-    "ma20": 3607.065,
-    "ma50": 3601.314,
-    "slope_atr": 0.42,
-    "bar": "2026-12-29T02:15:00+00:00"
+    "close": 3615.6,
+    "ma20": 3607.875,
+    "ma50": 3601.552,
+    "slope_atr": 0.39,
+    "bar": "2026-12-29T02:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.52,
   "spot": {
-   "price": 3605.6549999999997,
-   "bid": 3605.336,
-   "ask": 3605.974,
+   "price": 3609.955,
+   "bid": 3609.636,
+   "ask": 3610.274,
    "spread": 0.638,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.182
+   "perp_premium_pct": 0.156
   },
   "funding": {
-   "rate": 6.43905976663e-05,
+   "rate": 6.37130804892e-05,
    "next_time": 1798531200000,
    "source": "okx-swap"
   },
@@ -270,8 +270,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3612.2; volatility regime normal (hourly ATR 0.268% of price, 37.4th percentile).",
-    "Spot XAUUSD 3605.65; the perpetual trades +0.18% from spot."
+    "Price 3615.6; volatility regime normal (hourly ATR 0.268% of price, 37.4th percentile).",
+    "Spot XAUUSD 3609.95; the perpetual trades +0.16% from spot."
    ]
   },
   {
@@ -281,6 +281,6 @@
    ]
   }
  ],
- "runs": 4269,
+ "runs": 4270,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
