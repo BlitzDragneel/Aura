@@ -1,6 +1,6 @@
 # Day map
 
-Updated 2026-12-29 08:32 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-29 08:41 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
@@ -31,7 +31,7 @@ Updated 2026-12-29 08:32 UTC. Odds from 4,500 past days, not signals. Prices for
 
 ## NAS100
 
-**Open 28,211** · now 28,227 (above by 16) · a normal day moves 720 high to low, today 132 so far
+**Open 28,211** · now 28,230 (above by 19) · a normal day moves 720 high to low, today 132 so far
 
 - **Day type:** RANGE / no trend yet (trend-day odds 19%, normal is 24%)
 - **Closes above the open:** 55% of similar days did
@@ -40,9 +40,9 @@ Updated 2026-12-29 08:32 UTC. Odds from 4,500 past days, not signals. Prices for
 
 ## US30
 
-**Open 50,867** · now 50,779 (below by 88) · a normal day moves 795 high to low, today 115 so far
+**Open 50,867** · now 50,769 (below by 98) · a normal day moves 795 high to low, today 115 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 28%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 29%, normal is 24%)
 - **Closes below the open:** 64% of similar days did
 - **What changes it:** a 1-hour close back above 50,867. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 51,825 or a low near 49,794
