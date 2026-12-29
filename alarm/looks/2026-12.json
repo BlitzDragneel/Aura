@@ -19799,6 +19799,10 @@
     "15m": {
      "BTC": 0.15,
      "ETH": 0.35
+    },
+    "1h": {
+     "BTC": 0.25,
+     "ETH": 0.41
     }
    }
   }
@@ -19928,6 +19932,154 @@
      "ETH": -0.03
     }
    }
+  }
+ },
+ {
+  "id": "20261229T1721Z-OIL",
+  "utc": "2026-12-29T17:21:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL",
+   "WIF",
+   "NEAR"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.1,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T17:31:21.761374+00:00",
+   "minutes_after_alarm": 10.4,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "WIF": {
+     "m5": -0.44,
+     "m15": 1.26,
+     "h1": 1.91,
+     "h4": 2.09,
+     "h24": 4.09,
+     "volume_times_usual": 12.0
+    },
+    "NEAR": {
+     "m5": -0.61,
+     "m15": 0.84,
+     "h1": 1.37,
+     "h4": 2.14,
+     "h24": 7.83,
+     "volume_times_usual": 8.1
+    },
+    "BTC": {
+     "m5": -0.21,
+     "m15": 0.16,
+     "h1": 0.27,
+     "h4": -0.02,
+     "h24": -0.84,
+     "volume_times_usual": 1.4
+    },
+    "ETH": {
+     "m5": -0.23,
+     "m15": 0.13,
+     "h1": 0.19,
+     "h4": -0.2,
+     "h24": -0.05,
+     "volume_times_usual": 1.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.253,
+     "FIL": 0.228,
+     "TIA": 0.218,
+     "NEAR": 0.204,
+     "ETC": 0.196
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "WIF": 0.1121,
+    "NEAR": 2.286,
+    "BTC": 48196.7,
+    "ETH": 1544.11
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261229T1723Z-NEAR",
+  "utc": "2026-12-29T17:23:00+00:00",
+  "market": "NEAR",
+  "markets": [
+   "NEAR",
+   "WIF",
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T17:31:21.765000+00:00",
+   "minutes_after_alarm": 8.4,
+   "saw": {
+    "NEAR": {
+     "m5": -0.61,
+     "m15": 0.84,
+     "h1": 1.37,
+     "h4": 2.14,
+     "h24": 7.83,
+     "volume_times_usual": 8.1
+    },
+    "WIF": {
+     "m5": -0.44,
+     "m15": 1.26,
+     "h1": 1.91,
+     "h4": 2.09,
+     "h24": 4.09,
+     "volume_times_usual": 12.0
+    },
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": -0.21,
+     "m15": 0.16,
+     "h1": 0.27,
+     "h4": -0.02,
+     "h24": -0.84,
+     "volume_times_usual": 1.4
+    },
+    "ETH": {
+     "m5": -0.23,
+     "m15": 0.13,
+     "h1": 0.19,
+     "h4": -0.2,
+     "h24": -0.05,
+     "volume_times_usual": 1.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.253,
+     "FIL": 0.228,
+     "TIA": 0.218,
+     "NEAR": 0.204,
+     "ETC": 0.196
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "NEAR": 2.286,
+    "WIF": 0.1121,
+    "BTC": 48196.7,
+    "ETH": 1544.11
+   },
+   "after": {}
   }
  }
 ]

@@ -1,16 +1,18 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 1:15 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 1:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 167 alarms, 43 with a rule firing, 203 early paper trades, average +1.88% after fees on 17 finished.
+Last 30 days: 169 alarms, 43 with a rule firing, 203 early paper trades, average +1.88% after fees on 17 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 29 Dec 1:23 PM | NEAR, WIF, OIL: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
+| 29 Dec 1:21 PM | OIL, WIF, NEAR: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
 | 29 Dec 12:32 PM | EURUSD: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 29 Dec 12:19 PM | UNI: one market, cause unknown | alarm | 12 min later | looked, no rule fired |  |  |  |
-| 29 Dec 12:03 PM | EURUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
+| 29 Dec 12:03 PM | EURUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired | BTC +0.25% |  |  |
 | 29 Dec 11:55 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.01% |  |  |
 | 29 Dec 10:40 AM | FIL: one market, cause unknown | strong | 6 min later | looked, no rule fired | -2.32% |  |  |
 | 29 Dec 10:35 AM | FIL: one market, cause unknown | alarm | 11 min later | looked, no rule fired | -2.32% |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 167 alarms, 43 with a rule firing, 203 early paper trades, average
 | 28 Dec 7:49 PM | TIA, NEAR, AAVE: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | -1.44% | +1.22% |  |
 | 28 Dec 7:48 PM | NEAR, TIA: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | -1.04% | +2.13% |  |
 | 28 Dec 7:35 PM | ETH, AAVE, LINK, ETC and 4 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | -0.18% | +0.62% |  |
-| 28 Dec 7:33 PM | AAVE, ETH, LINK, ETC and 4 more: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | +0.52% | +3.35% |  |
-| 28 Dec 4:27 PM | ADA: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on HBAR, ETC, XRP | -0.08% | +0.00% |  |
