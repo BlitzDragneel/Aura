@@ -1,4 +1,4 @@
-Updated 2026-12-29 20:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-29 21:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-29 20:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-29T19:00:00+00:00",
+ "last_bar": "2026-12-29T20:00:00+00:00",
  "resting_orders": [],
  "open_positions": [
   {
@@ -84,53 +84,6 @@ Updated 2026-12-29 20:46 UTC - paper only, no keys, no real orders
    "entry_bar": "2026-12-01T23:00:00+00:00",
    "tf": "1h",
    "src_tf": "1h"
-  },
-  {
-   "id": "51bdb293936548e6",
-   "strategy": "panic15m_watch",
-   "sym": "SUIUSDT",
-   "side": "long",
-   "qty": 9.213475,
-   "entry": 0.54268344,
-   "entry_time": "2026-12-28T21:00:00+00:00",
-   "exit_due": "2026-12-29T21:00:00+00:00",
-   "stop_price": 0.27134172,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r96 -5.09% <= own q10 -5.04%; sigma 0.314%",
-   "entry_bar": "2026-12-28T20:45:00+00:00",
-   "tf": "15m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-28T19:16:17.145305+00:00",
-    "enters": "if it falls to 0.5427 before Dec 28, 6:15 PM",
-    "why": "fell 5.1% in 24 hours, among its own worst tenth of days (5.0% or more). Such falls often overshoot",
-    "out": "at 0.2713 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "103 won, 172 lost, -1.65% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-28T21:01:28.946226+00:00",
-   "entry_late_min": 1.5,
-   "entry_reach_price": 0.5436,
-   "entry_source": "okx-swap",
-   "entry_now_price": 0.545,
-   "entry_now_source": "okx-swap",
-   "order_written_at": "2026-12-28T19:16:17.145293+00:00",
-   "fill_until": "2026-12-28T21:00:00+00:00",
-   "order_written": "before"
   },
   {
    "id": "f1e3628ab15c4532",
@@ -362,38 +315,18 @@ Updated 2026-12-29 20:46 UTC - paper only, no keys, no real orders
    "order_written": "during"
   }
  ],
- "closed_trades": 951,
- "today_pnl_paper": 2.591674,
+ "closed_trades": 952,
+ "today_pnl_paper": 2.614124,
  "recent_log": [
   {
-   "t": "2026-12-29T20:01:46Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "HYPEUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-29T20:01:46Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "LITUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-29T20:01:46Z",
+   "t": "2026-12-29T21:01:42Z",
    "event": "ignored_busy",
    "rule": "panic_h1",
    "sym": "TRUSTUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2026-12-29T20:01:46Z",
+   "t": "2026-12-29T21:01:42Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -403,7 +336,7 @@ Updated 2026-12-29 20:46 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-29T20:01:46Z",
+   "t": "2026-12-29T21:01:42Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -413,14 +346,24 @@ Updated 2026-12-29 20:46 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-29T20:01:46Z",
+   "t": "2026-12-29T21:01:42Z",
    "event": "ignored_busy",
    "rule": "panic_h1",
    "sym": "SAHARAUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2026-12-29T20:01:46Z",
+   "t": "2026-12-29T21:01:42Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "HUMAUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-29T21:01:42Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -430,17 +373,7 @@ Updated 2026-12-29 20:46 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-29T20:01:46Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "OLUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-29T20:01:46Z",
+   "t": "2026-12-29T21:01:42Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -450,11 +383,31 @@ Updated 2026-12-29 20:46 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-29T20:01:46Z",
+   "t": "2026-12-29T21:01:42Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
    "sym": "COAIUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-29T21:01:42Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "OLUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-29T21:01:42Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "NEOUSDT",
    "reasons": [
     "3 positions/orders already open (max 3)"
    ]
