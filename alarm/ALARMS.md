@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 4:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 4:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -9,7 +9,7 @@ Last 30 days: 175 alarms, 43 with a rule firing, 203 early paper trades, average
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
 | 29 Dec 3:59 PM | WIF: one market, cause unknown | alarm | 3 min later | looked, no rule fired |  |  |  |
-| 29 Dec 2:50 PM | AAVE: one market, cause unknown | strong | 12 min later | looked, no rule fired |  |  |  |
+| 29 Dec 2:50 PM | AAVE: one market, cause unknown | strong | 12 min later | looked, no rule fired | -0.34% |  |  |
 | 29 Dec 2:45 PM | AAVE: a big day under way | strong | 1 min later | looked, no rule fired | +0.09% |  |  |
 | 29 Dec 2:24 PM | LINK: one market, cause unknown | alarm | 8 min later | looked, no rule fired | +0.04% |  |  |
 | 29 Dec 2:04 PM | SUI: one market, cause unknown | alarm | 12 min later | looked, no rule fired | +0.13% |  |  |
