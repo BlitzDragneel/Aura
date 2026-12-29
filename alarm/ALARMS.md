@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 2:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 2:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 171 alarms, 43 with a rule firing, 203 early paper trades, average +1.88% after fees on 17 finished.
+Last 30 days: 172 alarms, 43 with a rule firing, 203 early paper trades, average +2.04% after fees on 19 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 29 Dec 2:24 PM | LINK: one market, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
 | 29 Dec 2:04 PM | SUI: one market, cause unknown | alarm | 12 min later | looked, no rule fired |  |  |  |
 | 29 Dec 1:55 PM | ATOM, AAVE: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired |  |  |  |
 | 29 Dec 1:23 PM | NEAR, WIF, OIL: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 171 alarms, 43 with a rule firing, 203 early paper trades, average
 | 28 Dec 8:07 PM | XLM, DOT: several coins together, cause unknown | alarm | 9 min later | looked, no rule fired | +0.29% | +1.10% |  |
 | 28 Dec 7:55 PM | AAVE: one market, cause unknown | strong | 7 min later | looked, no rule fired | -0.91% | +1.28% |  |
 | 28 Dec 7:51 PM | AAVE, TIA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | -0.64% | +1.96% |  |
-| 28 Dec 7:49 PM | TIA, NEAR, AAVE: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | -1.44% | +1.22% |  |

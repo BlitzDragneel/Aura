@@ -15104,7 +15104,7 @@
      "good_until": "2026-12-28T18:15:00+00:00",
      "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null,
+     "result_pct": 6.03,
      "regular_id": "d6fffba01b734909",
      "regular_price": 0.41344006,
      "regular_acted_at": "2026-12-28T15:46:08.022726+00:00",
@@ -15126,7 +15126,7 @@
      "good_until": "2026-12-28T18:15:00+00:00",
      "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null,
+     "result_pct": 0.78,
      "regular_id": "600a12091b174711",
      "regular_price": 0.04469858,
      "regular_acted_at": "2026-12-28T16:01:39.407474+00:00",
@@ -15156,7 +15156,8 @@
      "ETH": 0.2
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T1629Z-LTC",
@@ -20174,7 +20175,14 @@
     "BTC": 48034.6,
     "ETH": 1533.01
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "ATOM": -0.7,
+     "AAVE": -0.59,
+     "BTC": -0.21,
+     "ETH": -0.09
+    }
+   }
   }
  },
  {
@@ -20235,6 +20243,68 @@
     "SUI": 0.5461,
     "BTC": 47932.9,
     "ETH": 1531.64
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261229T1824Z-LINK",
+  "utc": "2026-12-29T18:24:00+00:00",
+  "market": "LINK",
+  "markets": [
+   "LINK"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.6,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T18:31:27.034879+00:00",
+   "minutes_after_alarm": 7.5,
+   "saw": {
+    "LINK": {
+     "m5": -0.27,
+     "m15": -0.81,
+     "h1": -2.09,
+     "h4": -2.53,
+     "h24": -1.37,
+     "volume_times_usual": 10.4
+    },
+    "BTC": {
+     "m5": -0.15,
+     "m15": -0.2,
+     "h1": -0.75,
+     "h4": -1.09,
+     "h24": -1.53,
+     "volume_times_usual": 2.4
+    },
+    "ETH": {
+     "m5": -0.1,
+     "m15": -0.05,
+     "h1": -0.86,
+     "h4": -1.36,
+     "h24": -0.86,
+     "volume_times_usual": 1.2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.231,
+     "ETC": 0.226,
+     "FIL": 0.224,
+     "TIA": 0.217,
+     "WIF": 0.209
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "LINK": 7.357,
+    "BTC": 47834.7,
+    "ETH": 1530.8
    },
    "after": {}
   }
