@@ -25,6 +25,64 @@
    "lots": 0.01,
    "cell": "V1 against",
    "fill": 3611.9
+  },
+  {
+   "signal": {
+    "id": "XAGUSD-S1-1798510500000",
+    "symbol": "XAGUSD",
+    "setup": "S1",
+    "side": "sell",
+    "why": "downtrend, price closed back below its short average after a bounce",
+    "state": {
+     "trend": "down",
+     "vol": "high",
+     "shape": "normal",
+     "session": "Asia",
+     "with_trend": true
+    },
+    "logged_ms": 1798510500000,
+    "ref_price": 42.01,
+    "stop": 42.236,
+    "targets": [
+     41.92,
+     41.886,
+     41.842
+    ],
+    "R": 0.2257,
+    "basis": null
+   },
+   "placed_ms": 1798510568943,
+   "lots": 0.01,
+   "cell": "S1 with"
+  },
+  {
+   "signal": {
+    "id": "BTCUSD-S1-1798510500000",
+    "symbol": "BTCUSD",
+    "setup": "S1",
+    "side": "sell",
+    "why": "downtrend, price closed back below its short average after a bounce",
+    "state": {
+     "trend": "down",
+     "vol": "high",
+     "shape": "normal",
+     "session": "Asia",
+     "with_trend": true
+    },
+    "logged_ms": 1798510500000,
+    "ref_price": 48718.7,
+    "stop": 49090.84,
+    "targets": [
+     48569.85,
+     48405.73,
+     48013.13
+    ],
+    "R": 372.136,
+    "basis": null
+   },
+   "placed_ms": 1798510568943,
+   "lots": 0.02,
+   "cell": "S1 with"
   }
  ],
  "closed": [
@@ -1359,6 +1417,11 @@
    "id": "XAGUSD-S2-1798506900000",
    "ms": 1798506971305,
    "why": "benched: breakout against the trend keeps losing"
+  },
+  {
+   "id": "XAUUSD-S1-1798510500000",
+   "ms": 1798510568943,
+   "why": "already in a trade on this market"
   }
  ],
  "seen": [
@@ -1502,6 +1565,9 @@
   "XAGUSD-S4-1798505100000",
   "XAUUSD-S2-1798506900000",
   "XAGUSD-S2-1798506900000",
-  "XAGUSD-S3-1798506900000"
+  "XAGUSD-S3-1798506900000",
+  "XAUUSD-S1-1798510500000",
+  "XAGUSD-S1-1798510500000",
+  "BTCUSD-S1-1798510500000"
  ]
 }
