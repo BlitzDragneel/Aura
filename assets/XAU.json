@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-29T12:31:04.486361+00:00",
+ "asof": "2026-12-29T12:46:03.722809+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3598.1,
-  "bar": "2026-12-29T12:15:00+00:00",
+  "price": 3595.4,
+  "bar": "2026-12-29T12:30:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 3598.1,
-    "ma20": 3611.2,
-    "ma50": 3613.64,
-    "slope_atr": -1.04,
-    "bar": "2026-12-29T12:15:00+00:00"
+    "close": 3595.4,
+    "ma20": 3609.8599999999997,
+    "ma50": 3613.396,
+    "slope_atr": -1.09,
+    "bar": "2026-12-29T12:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.52,
   "spot": {
-   "price": 3590.6,
-   "bid": 3590.281,
-   "ask": 3590.919,
+   "price": 3589.43,
+   "bid": 3589.111,
+   "ask": 3589.749,
    "spread": 0.638,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.209
+   "perp_premium_pct": 0.166
   },
   "funding": {
-   "rate": 9.25830394113e-05,
+   "rate": 0.0001097595437955,
    "next_time": 1798560000000,
    "source": "okx-swap"
   },
@@ -271,8 +271,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3598.1; volatility regime normal (hourly ATR 0.348% of price, 57.2th percentile).",
-    "Spot XAUUSD 3590.60; the perpetual trades +0.21% from spot."
+    "Price 3595.4; volatility regime normal (hourly ATR 0.348% of price, 57.2th percentile).",
+    "Spot XAUUSD 3589.43; the perpetual trades +0.17% from spot."
    ]
   },
   {
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4310,
+ "runs": 4311,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
