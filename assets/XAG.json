@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-29T13:31:06.176644+00:00",
+ "asof": "2026-12-29T13:46:01.049022+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.34,
-  "bar": "2026-12-29T13:15:00+00:00",
+  "price": 42.38,
+  "bar": "2026-12-29T13:30:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 42.34,
-    "ma20": 42.5675,
-    "ma50": 42.515,
-    "slope_atr": -0.43,
-    "bar": "2026-12-29T13:15:00+00:00"
+    "close": 42.38,
+    "ma20": 42.539,
+    "ma50": 42.5146,
+    "slope_atr": -0.5,
+    "bar": "2026-12-29T13:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.94,
   "spot": {
-   "price": 42.428,
-   "bid": 42.4057,
-   "ask": 42.4503,
-   "spread": 0.0446,
+   "price": 42.30125,
+   "bid": 42.2807,
+   "ask": 42.3218,
+   "spread": 0.0411,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": -0.207
+   "perp_premium_pct": 0.186
   },
   "funding": {
-   "rate": 0.0001044262026964,
+   "rate": 0.0001079211377111,
    "next_time": 1798560000000,
    "source": "okx-swap"
   },
@@ -270,8 +270,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.34; volatility regime normal (hourly ATR 0.755% of price, 66.0th percentile).",
-    "Spot XAGUSD 42.43; the perpetual trades -0.21% from spot."
+    "Price 42.38; volatility regime normal (hourly ATR 0.755% of price, 66.0th percentile).",
+    "Spot XAGUSD 42.30; the perpetual trades +0.19% from spot."
    ]
   },
   {
@@ -281,6 +281,6 @@
    ]
   }
  ],
- "runs": 4314,
+ "runs": 4315,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

@@ -5194,3 +5194,6 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 
 ## 2026-12-29 12:01:11 UTC
 👀 Gold day: WATCH at 3,596.80. scout: top of its range, direction unknown; a big move in 4 h followed 12% of 1046 readings here
+
+## 2026-12-29 13:46:02 UTC
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 2.84) while price moved -0.47% in 4h → SELL near 3,599.00, stop 3,608.47, target 3,580.06, 4h max.
