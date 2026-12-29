@@ -20014,7 +20014,14 @@
     "BTC": 48196.7,
     "ETH": 1544.11
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "WIF": -0.18,
+     "NEAR": -0.7,
+     "BTC": -0.33,
+     "ETH": -0.51
+    }
+   }
   }
  },
  {
@@ -20087,6 +20094,85 @@
     "WIF": 0.1121,
     "BTC": 48196.7,
     "ETH": 1544.11
+   },
+   "after": {
+    "15m": {
+     "NEAR": -0.7,
+     "WIF": -0.18,
+     "BTC": -0.33,
+     "ETH": -0.51
+    }
+   }
+  }
+ },
+ {
+  "id": "20261229T1755Z-ATOM",
+  "utc": "2026-12-29T17:55:00+00:00",
+  "market": "ATOM",
+  "markets": [
+   "ATOM",
+   "AAVE"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T18:02:03.919533+00:00",
+   "minutes_after_alarm": 7.1,
+   "saw": {
+    "ATOM": {
+     "m5": -0.19,
+     "m15": 0.2,
+     "h1": 0.84,
+     "h4": 0.53,
+     "h24": 1.31,
+     "volume_times_usual": 5.9
+    },
+    "AAVE": {
+     "m5": -0.31,
+     "m15": -1.14,
+     "h1": -1.75,
+     "h4": -2.01,
+     "h24": 1.1,
+     "volume_times_usual": 7.0
+    },
+    "BTC": {
+     "m5": -0.04,
+     "m15": -0.01,
+     "h1": -0.32,
+     "h4": -0.43,
+     "h24": -1.14,
+     "volume_times_usual": 1.2
+    },
+    "ETH": {
+     "m5": -0.09,
+     "m15": -0.21,
+     "h1": -0.63,
+     "h4": -0.86,
+     "h24": -0.67,
+     "volume_times_usual": 2.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.231,
+     "ETC": 0.226,
+     "FIL": 0.224,
+     "TIA": 0.217,
+     "WIF": 0.209
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ATOM": 0.91,
+    "AAVE": 93.01,
+    "BTC": 48034.6,
+    "ETH": 1533.01
    },
    "after": {}
   }
