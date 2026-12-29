@@ -1734,3 +1734,13 @@ The run that made E253, E254 and the scout verdict could not push; all three wer
 - **S1 with (+0.18R) and S4 with (+0.16R) this week:** no re-test. Over all live signals they stand at -0.04R (235 moments) and -0.01R (136). S2 with and S4 against, last week's good ones, gave -0.03R and -0.28R this week: weekly winners do not last.
 - **Bitcoin liquidation bursts (+38 bp the hour after, 45 bursts):** the week before it was -1 bp on 52. The recorder now holds six weeks, so one locked test is queued in IDEAS.md.
 - **Candle memory over 54% on 500+ calls:** silver only (54.1% of 1,792). Gold 53.5, Bitcoin 52.4, NAS100 51.8, US30 47.8. Queued for silver alone.
+
+## E255 Oil in the hours after a big US stock-report surprise (29 Dec 2026; one version locked first): FAIL
+Follow the surprise from 5 minutes after the report (10:35 New York on Wednesdays, 11:05 on other days) to the 14:30 settlement. HistData minutes: WTI from Nov 2010 to Nov 2023, Brent after that to Apr 2025. 250 trades. Costs 5 cents (the median spread measured in 23 sample months of ticks) plus 2 bp. Net bp a trade (weekly t):
+| to 2019 | 2020 to Apr 2025 | all | before costs | Brent alone, all days | beats random days | opposite side, not judged |
+|---|---|---|---|---|---|---|
+| -27 (-2.3) | -22 (-1.2) | -25 (-2.5) | -16 | -26 (-2.7) | 3.5% | +6 (0.6) |
+The move is real and over in minutes: from the minute before the report to 5 minutes after it oil goes 30 bp with the surprise (t 8.4). After that it gives back about half by the settlement, before costs.
+Taking the other side earns 16 bp before costs and 6 after (t 0.6): not a trade, and seen only after the fact. About 30 bp was the smallest edge this many trades could show at t 3.
+With E254 this closes stock-report surprises in oil: too fast to follow, too small to fade. Checked before the plan: the loudest minute on report days is usually 10:30 on Wednesdays and 11:00 on other days, so the clock and report times hold.
+Prices end in Apr 2025 because the free forecast data does. HistData's yearly WTI files for 2024 and 2025 did not download from here.
