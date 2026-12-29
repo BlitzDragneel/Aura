@@ -1,4 +1,4 @@
-Updated 2026-12-29 14:31 UTC - paper only, no keys, no real orders
+Updated 2026-12-29 14:46 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -123,100 +123,6 @@ Updated 2026-12-29 14:31 UTC - paper only, no keys, no real orders
    "entry_bar": "2026-12-01T23:00:00+00:00",
    "tf": "1h",
    "src_tf": "1h"
-  },
-  {
-   "id": "d13d1e4ffa924af4",
-   "strategy": "panic15m_watch",
-   "sym": "XRPUSDT",
-   "side": "long",
-   "qty": 6.568999,
-   "entry": 0.76115107,
-   "entry_time": "2026-12-28T14:45:00+00:00",
-   "exit_due": "2026-12-29T14:45:00+00:00",
-   "stop_price": 0.38057554,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r96 -5.53% <= own q10 -4.99%; sigma 0.239%",
-   "entry_bar": "2026-12-28T14:30:00+00:00",
-   "tf": "15m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-28T12:01:43.584961+00:00",
-    "enters": "if it falls to 0.7612 before Dec 28, 11:00 AM",
-    "why": "fell 5.5% in 24 hours, among its own worst tenth of days (5.0% or more). Such falls often overshoot",
-    "out": "at 0.3806 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "103 won, 172 lost, -1.65% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-28T14:47:16.659870+00:00",
-   "entry_late_min": 2.3,
-   "entry_reach_price": 0.7647,
-   "entry_source": "okx-swap",
-   "entry_now_price": 0.7636,
-   "entry_now_source": "okx-swap",
-   "order_written_at": "2026-12-28T12:01:43.584951+00:00",
-   "fill_until": "2026-12-28T14:45:00+00:00",
-   "order_written": "before"
-  },
-  {
-   "id": "17d3748506124b60",
-   "strategy": "panic15m_watch",
-   "sym": "LINKUSDT",
-   "side": "long",
-   "qty": 0.672614,
-   "entry": 7.43369201,
-   "entry_time": "2026-12-28T14:45:00+00:00",
-   "exit_due": "2026-12-29T14:45:00+00:00",
-   "stop_price": 3.71684601,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r96 -4.56% <= own q10 -4.38%; sigma 0.284%",
-   "entry_bar": "2026-12-28T14:30:00+00:00",
-   "tf": "15m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-28T14:01:39.774664+00:00",
-    "enters": "if it falls to 7.434 before Dec 28, 1:00 PM",
-    "why": "fell 4.6% in 24 hours, among its own worst tenth of days (4.4% or more). Such falls often overshoot",
-    "out": "at 3.717 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "103 won, 172 lost, -1.65% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-28T14:47:16.869515+00:00",
-   "entry_late_min": 2.3,
-   "entry_reach_price": 7.478,
-   "entry_source": "okx-swap",
-   "entry_now_price": 7.465,
-   "entry_now_source": "okx-swap",
-   "order_written_at": "2026-12-28T14:01:39.774650+00:00",
-   "fill_until": "2026-12-28T14:45:00+00:00",
-   "order_written": "before"
   },
   {
    "id": "d6fffba01b734909",
@@ -724,27 +630,9 @@ Updated 2026-12-29 14:31 UTC - paper only, no keys, no real orders
    "order_written": "before"
   }
  ],
- "closed_trades": 943,
- "today_pnl_paper": 2.012153,
+ "closed_trades": 945,
+ "today_pnl_paper": 2.036393,
  "recent_log": [
-  {
-   "t": "2026-12-29T13:01:39Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "BANDUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-29T14:03:42Z",
-   "event": "expired",
-   "order": "7d54b437294744fc",
-   "sym": "TRUSTUSDT",
-   "strategy": "panic_h1",
-   "price": 0.08408778
-  },
   {
    "t": "2026-12-29T14:03:42Z",
    "event": "order",
@@ -827,6 +715,26 @@ Updated 2026-12-29 14:31 UTC - paper only, no keys, no real orders
    "price": 7.528,
    "reason": "time",
    "pnl_usdt": 0.053761
+  },
+  {
+   "t": "2026-12-29T14:46:26Z",
+   "event": "closed",
+   "mode": "paper",
+   "strategy": "panic15m_watch",
+   "sym": "XRPUSDT",
+   "price": 0.7541,
+   "reason": "time",
+   "pnl_usdt": -0.049818
+  },
+  {
+   "t": "2026-12-29T14:46:26Z",
+   "event": "closed",
+   "mode": "paper",
+   "strategy": "panic15m_watch",
+   "sym": "LINKUSDT",
+   "price": 7.549,
+   "reason": "time",
+   "pnl_usdt": 0.074058
   }
  ]
 }
