@@ -1,37 +1,37 @@
 # Day map
 
-Updated 2026-12-29 05:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-29 06:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,600.50** · now 3,613.60 (above by 13.10) · a normal day moves 80.56 high to low, today 24.50 so far
+**Open 3,600.50** · now 3,622.00 (above by 21.50) · a normal day moves 80.56 high to low, today 24.50 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## Silver
 
-**Open 41.95** · now 42.46 (above by 0.51) · a normal day moves 1.80 high to low, today 0.69 so far
+**Open 41.95** · now 42.58 (above by 0.63) · a normal day moves 1.80 high to low, today 0.71 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## Bitcoin
 
-**Open 48,991** · now 49,165 (above by 174) · a normal day moves 2,321 high to low, today 624 so far
+**Open 48,991** · now 49,020 (above by 29) · a normal day moves 2,321 high to low, today 624 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 22%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 19%, normal is 24%)
 - **Closes above the open:** 55% of similar days did
 - **What changes it:** a 1-hour close back below 48,991. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 51,810 or a low near 46,166
 
 ## NAS100
 
-**Open 28,211** · now 28,219 (above by 8) · a normal day moves 720 high to low, today 128 so far
+**Open 28,211** · now 28,212 (above by 2) · a normal day moves 720 high to low, today 128 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## US30
 
-**Open 50,867** · now 50,788 (below by 79) · a normal day moves 795 high to low, today 115 so far
+**Open 50,867** · now 50,792 (below by 75) · a normal day moves 795 high to low, today 115 so far
 
 Too early: the first reading comes at 03:00 New York.
 
