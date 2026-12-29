@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-29 07:46 UTC
+Updated 2026-12-29 08:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -72,7 +72,7 @@ Updated 2026-12-29 07:46 UTC
 | SOLUSD S3 | 37 | 0.039 | 0.29 | 0.703 | PROMISING |
 | SOLUSD S4 | 44 | 0.013 | 0.12 | 0.727 | PROMISING |
 | SOLUSD S5 | 27 | 0.011 | 0.07 | 0.704 | PROMISING |
-| SOLUSD S6 | 31 | -0.05 | -0.3 | 0.581 | PAPER |
+| SOLUSD S6 | 32 | -0.082 | -0.5 | 0.562 | PAPER |
 | SOLUSD S7 | 19 | 0.057 | 0.34 | 0.737 | PROMISING |
 | SUIUSD S1 | 43 | 0.149 | 1.21 | 0.744 | PROMISING |
 | SUIUSD S2 | 43 | 0.059 | 0.46 | 0.674 | PROMISING |
@@ -148,7 +148,7 @@ Updated 2026-12-29 07:46 UTC
 - 29 Dec 07:00 DOGEUSD sell S6 @ 0.04742 SL 0.047801 → open
 - 29 Dec 07:00 XRPUSD sell S6 @ 0.7668 SL 0.771907 → open
 - 29 Dec 07:00 BNBUSD buy S6 @ 462.64 SL 460.32 → closed SL -1.12R. Stopped out after 45 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.9R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 124 closed, avg -0.15R, 54% won.
-- 29 Dec 07:00 SOLUSD buy S6 @ 60.07 SL 59.616 → open
+- 29 Dec 07:00 SOLUSD buy S6 @ 60.07 SL 59.616 → closed SL -1.08R. Stopped out after 57 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 306 closed, avg +0.01R, 69% won.
 - 29 Dec 07:00 ETHUSD buy S6 @ 1571.19 SL 1559.08 → closed SL -1.08R. Stopped out after 42 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 305 closed, avg +0.01R, 69% won.
 - 29 Dec 07:00 BTCUSD buy S6 @ 48915.6 SL 48603.69 → closed SL -1.03R. Stopped out after 42 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 124 closed, avg -0.15R, 54% won.
 - 29 Dec 07:00 XAGUSD sell S6 @ 42.56 SL 42.784 → open
