@@ -1744,3 +1744,6 @@ The move is real and over in minutes: from the minute before the report to 5 min
 Taking the other side earns 16 bp before costs and 6 after (t 0.6): not a trade, and seen only after the fact. About 30 bp was the smallest edge this many trades could show at t 3.
 With E254 this closes stock-report surprises in oil: too fast to follow, too small to fade. Checked before the plan: the loudest minute on report days is usually 10:30 on Wednesdays and 11:00 on other days, so the clock and report times hold.
 Prices end in Apr 2025 because the free forecast data does. HistData's yearly WTI files for 2024 and 2025 did not download from here.
+
+## One share before a share merge that rounds up (reverse split arbitrage, 29 Dec 2026; plan locked first, 1 version): FAIL
+20 merges that one large broker's public tracker shows as rounded up, 29 Oct to 10 Dec 2026. Buy one old share at the last close, sell the one new share on day 10, 5% worse on both: +1.25 dollars a share, 20 of 20 above zero, halves 1.59 and 0.90 (mark was 1 dollar in each). About 25 dollars in six weeks, one share a holder at most. Of 268 merges on that tracker only 34 were rounded up. Not usable without a broker that passes it on. Closed.
