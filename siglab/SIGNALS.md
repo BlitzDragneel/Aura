@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-29 03:01 UTC
+Updated 2026-12-29 03:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-29 03:01 UTC
 
 ## Latest signals
 
+- 29 Dec 03:15 LINKUSD buy S2 @ 7.62 SL 7.543 → open
+- 29 Dec 03:15 ADAUSD buy S2 @ 0.1249 SL 0.123707 → open
 - 29 Dec 02:15 LINKUSD sell S1 @ 7.516 SL 7.5893 → closed SL -1.06R. Stopped out after 19 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 591 closed, avg +0.03R, 67% won.
 - 29 Dec 02:15 ETHUSD sell S1 @ 1566.0 SL 1579.49 → open
 - 29 Dec 02:15 BTCUSD sell S1 @ 48718.7 SL 49090.84 → closed SL -1.03R. Stopped out after 20 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 591 closed, avg +0.03R, 67% won.
@@ -170,5 +172,3 @@ Updated 2026-12-29 03:01 UTC
 - 28 Dec 07:15 DOGEUSD sell S2 @ 0.04713 SL 0.047617 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 336 closed, avg +0.11R, 75% won.
 - 28 Dec 07:15 XRPUSD buy S3 @ 0.7692 SL 0.762171 → closed SL -1.07R. Stopped out after 314 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 312 closed, avg -0.05R, 66% won.
 - 28 Dec 07:15 XRPUSD sell S2 @ 0.7692 SL 0.776229 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 333 closed, avg +0.11R, 74% won.
-- 28 Dec 07:15 BNBUSD buy S3 @ 453.9 SL 450.72 → closed TP3 +0.81R. TP3 after 366 min (best 1.7R, worst -0.8R). Lesson so far: stretch fade against the trend: 313 closed, avg -0.05R, 66% won.
-- 28 Dec 07:15 SOLUSD buy S3 @ 58.4 SL 57.829 → closed TP3 +0.72R. TP3 after 366 min (best 1.4R, worst -0.7R). Lesson so far: stretch fade against the trend: 313 closed, avg -0.05R, 66% won.
