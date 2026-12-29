@@ -1,10 +1,10 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-29 08:45 UTC
+Updated 2026-12-29 09:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
-| ADAUSD S1 | 43 | -0.009 | -0.07 | 0.674 | PAPER |
+| ADAUSD S1 | 44 | 0.004 | 0.03 | 0.682 | PROMISING |
 | ADAUSD S2 | 43 | -0.016 | -0.14 | 0.698 | PAPER |
 | ADAUSD S3 | 36 | 0.055 | 0.4 | 0.694 | PROMISING |
 | ADAUSD S4 | 45 | -0.179 | -1.61 | 0.622 | PAPER |
@@ -154,7 +154,7 @@ Updated 2026-12-29 08:45 UTC
 - 29 Dec 07:00 BTCUSD buy S6 @ 48915.6 SL 48603.69 → closed SL -1.03R. Stopped out after 42 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias against the trend: 124 closed, avg -0.15R, 54% won.
 - 29 Dec 07:00 XAGUSD sell S6 @ 42.56 SL 42.784 → closed SL -1.14R. Stopped out after 80 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: daily bias with the trend: 307 closed, avg +0.00R, 69% won.
 - 29 Dec 07:00 XAUUSD sell S6 @ 3620.8 SL 3630.27 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 307 closed, avg +0.00R, 69% won.
-- 29 Dec 06:00 ADAUSD sell S1 @ 0.1242 SL 0.12535 → open
+- 29 Dec 06:00 ADAUSD sell S1 @ 0.1242 SL 0.12535 → closed TP2+BE +0.54R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 598 closed, avg +0.02R, 66% won.
 - 29 Dec 05:15 ETHUSD buy S4 @ 1582.13 SL 1569.13 → closed SL -1.08R. Stopped out after 108 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 332 closed, avg +0.01R, 66% won.
 - 29 Dec 03:30 BTCUSD sell S4 @ 48967.5 SL 49350.34 → closed TP3 +0.96R. TP3 after 277 min (best 1.8R, worst -0.8R). Lesson so far: fib pullback with the trend: 333 closed, avg +0.00R, 66% won.
 - 29 Dec 03:15 LINKUSD buy S2 @ 7.62 SL 7.543 → closed TP3 +0.65R. TP3 after 26 min (best 1.1R, worst -0.0R). Lesson so far: breakout against the trend: 249 closed, avg -0.14R, 61% won.
