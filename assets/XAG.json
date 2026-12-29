@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-29T22:01:08.269349+00:00",
+ "asof": "2026-12-29T22:15:59.456471+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 41.28,
-  "bar": "2026-12-29T21:45:00+00:00",
+  "price": 41.3,
+  "bar": "2026-12-29T22:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 41.28,
-    "ma20": 41.262,
-    "ma50": 41.8458,
-    "slope_atr": -1.08,
-    "bar": "2026-12-29T21:45:00+00:00"
+    "close": 41.3,
+    "ma20": 41.2505,
+    "ma50": 41.8182,
+    "slope_atr": -0.95,
+    "bar": "2026-12-29T22:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -97,14 +97,13 @@
    "bid": 41.1737,
    "ask": 41.2333,
    "spread": 0.0596,
-   "age_s": 68,
-   "stale": false,
-   "note": null,
-   "source": "swissquote",
-   "perp_premium_pct": 0.186
+   "age_s": 959,
+   "stale": true,
+   "note": "market closed or feed paused",
+   "source": "swissquote"
   },
   "funding": {
-   "rate": 0.0002378653204402,
+   "rate": 0.0002439958134803,
    "next_time": 1798588800000,
    "source": "okx-swap"
   },
@@ -123,10 +122,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.147,
-     "n": 360,
+     "n": 361,
      "like": true,
      "all": 0.134,
-     "all_n": 1056
+     "all_n": 1057
     }
    },
    "swing": {
@@ -146,7 +145,7 @@
      "n": 338,
      "like": true,
      "all": 0.278,
-     "all_n": 1036
+     "all_n": 1037
     }
    }
   }
@@ -270,8 +269,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 41.28; volatility regime normal (hourly ATR 0.789% of price, 70.6th percentile).",
-    "Spot XAGUSD 41.20; the perpetual trades +0.19% from spot."
+    "Price 41.3; volatility regime normal (hourly ATR 0.789% of price, 70.6th percentile).",
+    "Spot XAGUSD 41.20 (stale: market closed)."
    ]
   },
   {
@@ -281,6 +280,6 @@
    ]
   }
  ],
- "runs": 4349,
+ "runs": 4350,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
