@@ -9476,9 +9476,15 @@
      "XAU": -0.52,
      "BTC": -1.77,
      "ETH": -1.13
+    },
+    "24h": {
+     "XAU": -0.84,
+     "BTC": -0.56,
+     "ETH": -0.46
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T0114Z-GBPUSD",
@@ -16492,6 +16498,12 @@
      "TIA": -0.93,
      "BTC": 0.03,
      "ETH": 0.05
+    },
+    "1h": {
+     "NEAR": -1.04,
+     "TIA": -1.44,
+     "BTC": -0.15,
+     "ETH": -0.33
     }
    }
   }
@@ -16582,6 +16594,13 @@
      "AAVE": -0.74,
      "BTC": 0.03,
      "ETH": 0.05
+    },
+    "1h": {
+     "TIA": -1.44,
+     "NEAR": -1.04,
+     "AAVE": -0.91,
+     "BTC": -0.15,
+     "ETH": -0.33
     }
    }
   }
@@ -16738,6 +16757,11 @@
      "AAVE": -0.74,
      "BTC": 0.03,
      "ETH": 0.05
+    },
+    "1h": {
+     "AAVE": -0.91,
+     "BTC": -0.15,
+     "ETH": -0.33
     }
    }
   }
@@ -16898,6 +16922,63 @@
      "ETH": -0.21
     }
    }
+  }
+ },
+ {
+  "id": "20261229T0110Z-OIL",
+  "utc": "2026-12-29T01:10:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.6,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T01:16:36.011031+00:00",
+   "minutes_after_alarm": 6.6,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": 0.48,
+     "m15": 0.39,
+     "h1": 0.2,
+     "h4": 0.98,
+     "h24": -0.09,
+     "volume_times_usual": 3.5
+    },
+    "ETH": {
+     "m5": 0.46,
+     "m15": 0.63,
+     "h1": 0.24,
+     "h4": 1.39,
+     "h24": 0.25,
+     "volume_times_usual": 3.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "LTC": 0.296,
+     "APT": 0.287,
+     "LINK": 0.277,
+     "FIL": 0.277,
+     "DOT": 0.274
+    },
+    "firing": [
+     "LTC",
+     "APT"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49107.0,
+    "ETH": 1578.25
+   },
+   "after": {}
   }
  }
 ]
