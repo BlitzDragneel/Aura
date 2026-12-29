@@ -1,50 +1,50 @@
 # Day map
 
-Updated 2026-12-29 15:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-29 16:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,600.50** · now 3,570.30 (below by 30.20) · a normal day moves 80.56 high to low, today 63.30 so far
+**Open 3,600.50** · now 3,569.80 (below by 30.70) · a normal day moves 80.56 high to low, today 64.10 so far
 
 - **Day type:** weak DOWN lean, more likely a range (trend-day odds 27%, normal is 24%)
 - **Closes below the open:** 84% of similar days did
 - **What changes it:** a 1-hour close back above 3,600.50. From this far away, 63% of days that did it closed on the new side.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 3,675.45 or a low near 3,521.25
+- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 3,674.65 or a low near 3,521.25
 
 ## Silver
 
-**Open 41.95** · now 41.87 (below by 0.08) · a normal day moves 1.80 high to low, today 1.22 so far
+**Open 41.95** · now 41.76 (below by 0.19) · a normal day moves 1.80 high to low, today 1.28 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 9%, normal is 24%)
-- **Closes below the open:** 59% of similar days did
+- **Day type:** RANGE / no trend yet (trend-day odds 11%, normal is 24%)
+- **Closes below the open:** 70% of similar days did
 - **What changes it:** a 1-hour close back above 41.95. Price is still near the open, so the side can flip easily.
 - **Already flipped today** from 0.3+ of a normal day on the other side. 63% of those days closed on the new side.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 44.24 or a low near 40.58
+- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 44.18 or a low near 40.58
 
 ## Bitcoin
 
-**Open 48,991** · now 48,167 (below by 824) · a normal day moves 2,321 high to low, today 1,442 so far
+**Open 48,991** · now 48,257 (below by 734) · a normal day moves 2,321 high to low, today 1,442 so far
 
-- **Day type:** weak DOWN lean, more likely a range (trend-day odds 29%, normal is 24%)
+- **Day type:** weak DOWN lean, more likely a range (trend-day odds 25%, normal is 24%)
 - **Closes below the open:** 84% of similar days did
 - **What changes it:** a 1-hour close back above 48,991. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 50,992 or a low near 46,166
 
 ## NAS100
 
-**Open 28,211** · now 28,178 (below by 33) · a normal day moves 720 high to low, today 198 so far
+**Open 28,211** · now 28,191 (below by 20) · a normal day moves 720 high to low, today 198 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 10%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 9%, normal is 24%)
 - **Closes below the open:** 59% of similar days did
 - **What changes it:** a 1-hour close back above 28,211. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 29,036 or a low near 27,291
 
 ## US30
 
-**Open 50,867** · now 50,805 (below by 62) · a normal day moves 795 high to low, today 238 so far
+**Open 50,867** · now 50,787 (below by 80) · a normal day moves 795 high to low, today 238 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 15%, normal is 24%)
-- **Closes below the open:** 59% of similar days did
+- **Day type:** RANGE / no trend yet (trend-day odds 17%, normal is 24%)
+- **Closes below the open:** 70% of similar days did
 - **What changes it:** a 1-hour close back above 50,867. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 51,778 or a low near 49,870
 
