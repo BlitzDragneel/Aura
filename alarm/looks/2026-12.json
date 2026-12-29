@@ -14203,7 +14203,8 @@
      "good_until": "2026-12-28T12:35:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|SUIUSDT|2026-12-28T12:15:00+00:00",
@@ -14221,7 +14222,8 @@
      "good_until": "2026-12-28T12:35:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|XRPUSDT|2026-12-28T12:15:00+00:00",
@@ -14239,7 +14241,8 @@
      "good_until": "2026-12-28T12:35:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|AAVEUSDT|2026-12-28T12:20:00+00:00",
@@ -14257,7 +14260,8 @@
      "good_until": "2026-12-28T12:40:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|FILUSDT|2026-12-28T12:20:00+00:00",
@@ -14275,7 +14279,8 @@
      "good_until": "2026-12-28T12:40:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|LINKUSDT|2026-12-28T12:20:00+00:00",
@@ -14293,7 +14298,8 @@
      "good_until": "2026-12-28T12:40:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|UNIUSDT|2026-12-28T12:20:00+00:00",
@@ -14311,7 +14317,8 @@
      "good_until": "2026-12-28T12:40:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|XLMUSDT|2026-12-28T12:25:00+00:00",
@@ -14349,6 +14356,10 @@
     "4h": {
      "BTC": 0.27,
      "ETH": 0.22
+    },
+    "24h": {
+     "BTC": 0.46,
+     "ETH": 1.26
     }
    }
   }
@@ -18615,6 +18626,11 @@
      "APT": 0.18,
      "BTC": 0.32,
      "ETH": 0.27
+    },
+    "4h": {
+     "APT": 0.58,
+     "BTC": -0.47,
+     "ETH": -0.51
     }
    }
   }
@@ -18678,6 +18694,10 @@
     "1h": {
      "BTC": 0.32,
      "ETH": 0.27
+    },
+    "4h": {
+     "BTC": -0.47,
+     "ETH": -0.51
     }
    }
   }
@@ -18741,6 +18761,10 @@
     "1h": {
      "BTC": 0.33,
      "ETH": 0.26
+    },
+    "4h": {
+     "BTC": -0.47,
+     "ETH": -0.52
     }
    }
   }
@@ -19044,6 +19068,11 @@
      "FIL": 0.51,
      "BTC": 0.18,
      "ETH": 0.16
+    },
+    "1h": {
+     "FIL": 0.55,
+     "BTC": 0.09,
+     "ETH": -0.04
     }
    }
   }
@@ -19236,6 +19265,68 @@
      "ETH": 0.02
     }
    }
+  }
+ },
+ {
+  "id": "20261229T1234Z-TIA",
+  "utc": "2026-12-29T12:34:00+00:00",
+  "market": "TIA",
+  "markets": [
+   "TIA"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T12:46:17.242351+00:00",
+   "minutes_after_alarm": 12.3,
+   "saw": {
+    "TIA": {
+     "m5": -0.54,
+     "m15": -0.17,
+     "h1": 0.25,
+     "h4": -0.21,
+     "h24": 2.94,
+     "volume_times_usual": 2.2
+    },
+    "BTC": {
+     "m5": -0.15,
+     "m15": -0.2,
+     "h1": -0.29,
+     "h4": -1.08,
+     "h24": -0.03,
+     "volume_times_usual": 0.8
+    },
+    "ETH": {
+     "m5": -0.21,
+     "m15": -0.24,
+     "h1": -0.44,
+     "h4": -1.19,
+     "h24": 0.82,
+     "volume_times_usual": 1.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.279,
+     "XLM": 0.219,
+     "ETC": 0.214,
+     "LTC": 0.206,
+     "APT": 0.194
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "TIA": 0.2377,
+    "BTC": 48280.0,
+    "ETH": 1546.0
+   },
+   "after": {}
   }
  }
 ]
