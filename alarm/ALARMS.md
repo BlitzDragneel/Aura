@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 7:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 7:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -8,7 +8,7 @@ Last 30 days: 178 alarms, 43 with a rule firing, 203 early paper trades, average
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 29 Dec 6:31 PM | WIF: a big day under way | strong | 0 min later | looked, no rule fired |  |  |  |
+| 29 Dec 6:31 PM | WIF: a big day under way | strong | 0 min later | looked, no rule fired | -0.84% |  |  |
 | 29 Dec 6:03 PM | GBPUSD, WIF: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | BTC -0.09% |  |  |
 | 29 Dec 6:01 PM | WIF, GBPUSD: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +2.31% |  |  |
 | 29 Dec 3:59 PM | WIF: one market, cause unknown | alarm | 3 min later | looked, no rule fired | +0.35% |  |  |
