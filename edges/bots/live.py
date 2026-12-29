@@ -606,6 +606,8 @@ class Runner:
             q = self.market.quote(sym)
             px = q["ask" if (side == "entry") == (way == "long") else "bid"]
             out[f"{side}_now_price"], out[f"{side}_now_source"] = (px if px > 0 else None), q["source"]
+            # Local receipt clock only, not the provider's market-event timestamp.
+            out[f"{side}_quote_received_at"] = iso(self.now_fn())
         except Exception as e:                                       # a missing quote never stops a paper trade
             out[f"{side}_now_price"] = None
             C.log("no_quote", sym=sym, error=f"{type(e).__name__}: {e}")

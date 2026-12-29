@@ -101,6 +101,15 @@ def bot_book(root):
                     target=p.get("target_price"), due=p.get("exit_due"), opened=p.get("entry_acted_at") or p.get("entry_time"),
                     closed=p.get("exit_acted_at") or p.get("exit_time"), result=res, why=p.get("exit_reason"), plan=p.get("plan"),
                     exit=p["exit"] / x1000 if p.get("exit") else None,
+                    # Original reported fill/bar and detection are independent clocks. Keep the
+                    # original display clock for historical summaries, not for fresh classification.
+                    fill_at=p.get("entry_time"), detected_at=p.get("entry_acted_at"),
+                    fill_bar=p.get("entry_bar"), fill_tf=p.get("tf"),
+                    fill_source=p.get("entry_source"), paper_record=(isinstance(p.get("exchange_ids"), dict) and p["exchange_ids"].get("paper") is True),
+                    # Do not use the legacy audit's fallback quote for timing eligibility.
+                    quote_price=(p["entry_now_price"] / x1000 if type(p.get("entry_now_price")) in (int, float) else None),
+                    quote_source=p.get("entry_now_source"), quote_received_at=p.get("entry_quote_received_at"),
+                    entry_kind=p.get("entry_kind"),
                     entry_late_min=p.get("entry_late_min"), exit_late_min=p.get("exit_late_min"),
                     entry_reach=p["entry_reach_price"] / x1000 if p.get("entry_reach_price") else None,
                     order=p.get("entry_kind") == "limit", order_at=p.get("order_written_at"), fill_until=p.get("fill_until"),
@@ -226,8 +235,8 @@ def offer(t, at):
     if t.get("order"):
         set_at = f" set {at(t['order_at'])}" if t.get("order_at") else ""
         done = f", filled some time before {at(t['fill_until'])}" if t.get("fill_until") else ", already filled"
-        return f"  That entry is a waiting order{set_at}{done}{on}. " + (f"Price when this was written: {gap}." if gap else "The price now may be different.") + "\n"
-    return f"  Price when this was written{on}: {gap}.\n" if gap else ""
+        return f"  That entry is a waiting order{set_at}{done}{on}. " + (f"Recorded comparison price (not live): {gap}." if gap else "The price now may be different.") + "\n"
+    return f"  Recorded comparison price{on} (not live): {gap}.\n" if gap else ""
 
 
 def name(rule):
@@ -238,6 +247,11 @@ def opened_line(t, now, short=False, lv=None, move=None):
     """Entry, levels and the plan as written before the entry; expose the age of the paper fill."""
     p, at = t.get("plan"), lambda x: clock(when(x), now)
     stamp = f"  Paper event: {at(t['opened'])} Trinidad"
+    if t.get("fill_at") and t.get("detected_at"):
+        try:
+            stamp = f"  Recorded paper fill: {at(t['fill_at'])}; discovered: {at(t['detected_at'])} Trinidad"
+        except (TypeError, ValueError, OverflowError):
+            pass
     late = t.get("entry_late_min")
     if isinstance(late, (int, float)) and late > 15:
         stamp += f"; recorded price was {late:.0f} min old"
@@ -383,6 +397,29 @@ def orders_text(rows, now):
 
 
 # ---------------------------------------------------------------- one run
+def paper_entry_timing(new, done):
+    """Retain each paper row's independent clocks, never invent missing evidence.
+    
+    Legacy receivers must always treat these new-format batches as history: they
+    only know the acted clock. V3 receivers inspect original clocks and the recorded quote receipt.
+    The metadata proves timing consistency of a paper record, not an executable fill.
+    """
+    if not new:
+        return {}
+    entries = [dict(id=t.get("id"), rule=t.get("rule"), instrument=t.get("sym"),
+                    source=t.get("fill_source"), paper=t.get("paper_record"),
+                    fill_at=t.get("fill_at"), detected_at=t.get("detected_at"),
+                    bar_at=t.get("fill_bar"), tf=t.get("fill_tf"),
+                    late_min=t.get("entry_late_min"), closed=bool(t.get("closed")),
+                    entry_kind=t.get("entry_kind"), order_written_at=t.get("order_at"),
+                    paper_price=t.get("entry"), quote_price=t.get("quote_price"),
+                    quote_source=t.get("quote_source"), quote_received_at=t.get("quote_received_at")) for t in new]
+    return dict(timing_version=3, entry_clocks=entries, has_close=bool(done),
+                first_open=min(when(t["opened"]) for t in new).isoformat(),
+                last_open=max(when(t["opened"]) for t in new).isoformat(),
+                recovered=True)  # old receiver is deliberately fail-closed
+
+
 def run(root, now=None, get=None):
     now = now or dt.datetime.now(UTC)
     f = Path(root) / "alerts" / "paper.json"
@@ -415,14 +452,9 @@ def run(root, now=None, get=None):
             lv = {}
         new, done = [t for t in new if not hushed(t)], [t for t in done if not hushed(t)]
         if new or done:
-            # A batch shares the oldest entry deadline. Keep close notifications audible.
-            timing = {}
-            if new:
-                timing = dict(first_open=min(when(t["opened"]) for t in new).isoformat(),
-                              last_open=max(when(t["opened"]) for t in new).isoformat(),
-                              has_close=bool(done), recovered=any(t.get("closed") or
-                                  t.get("entry_late_min") not in (None, 0) for t in new))
-            add("trades", trades_text(new, done, shut, now, lv), **timing)
+            # Every chunk shares all entry metadata, so a single stale entry makes
+            # the whole batch historical. Close notifications remain audible.
+            add("trades", trades_text(new, done, shut, now, lv), **paper_entry_timing(new, done))
         try:
             wait_o = waiting_orders(root)
             fresh_o = [o for o in wait_o if o["id"] not in m["orders"] and when(o["expires_at"]) > now] if "orders" in m else []

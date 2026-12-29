@@ -228,7 +228,7 @@ def test_a_waiting_orders_price_is_never_shown_as_one_you_can_get(tmp_path, monk
              order_written_at=(now - dt.timedelta(hours=3)).isoformat(), fill_until=now.isoformat())
     book(tmp_path, [a], [])
     t = new(P.run(tmp_path, now))[-1]
-    assert "That entry is a waiting order set" in t and "on OKX. Price when this was written: 0.8203 (+2.8%)." in t
+    assert "That entry is a waiting order set" in t and "on OKX. Recorded comparison price (not live): 0.8203 (+2.8%)." in t
 
 
 def test_a_closed_trade_and_its_rule_say_what_the_message_would_have_earned(tmp_path, monkeypatch):
