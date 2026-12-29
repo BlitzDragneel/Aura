@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 11:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 11:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 140 alarms, 42 with a rule firing, 202 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 141 alarms, 42 with a rule firing, 202 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 28 Dec 11:12 PM | ATOM: one market, cause unknown | alarm | 4 min later | looked, no rule fired |  |  |  |
 | 28 Dec 10:34 PM | HBAR, XLM, BCH, ETC and 1 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired |  |  |  |
 | 28 Dec 10:32 PM | XLM, BCH, ETC, TIA and 1 more: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
 | 28 Dec 9:18 PM | UNI: one market, cause unknown | strong | 0 min later | looked, no rule fired | -0.45% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 140 alarms, 42 with a rule firing, 202 early paper trades, average
 | 28 Dec 3:20 AM | DOT: one market, cause unknown | strong | 12 min later | panic5m_watch fired on LINK, TIA, XRP | -0.84% | -0.08% |  |
 | 28 Dec 3:15 AM | EURUSD, BTC, ETH, BNB and 25 more: most markets at once | strong | 1 min later | looked, no rule fired | BTC +0.02% | BTC +0.78% |  |
 | 28 Dec 3:14 AM | GBPUSD, FIL, SEI, BTC and 25 more: most markets at once | very strong | 2 min later | looked, no rule fired | BTC +0.02% | BTC +0.78% |  |
-| 28 Dec 3:13 AM | BTC, FIL, SEI, ETH and 25 more: most markets at once | strong | 1 min later | panic5m_watch fired on SEI | -0.48% | +0.18% |  |
