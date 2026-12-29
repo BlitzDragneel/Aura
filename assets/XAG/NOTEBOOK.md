@@ -15,28 +15,28 @@ Built automatically from the research findings, the approved rules and my own fo
 - BLS calendars returned 403, so CPI/NFP were skipped. FOMC dates are from federalreserve.gov.
 - | Plan | md5 | Var. | Discovery best | Luck (95th pct) | Validation | Final | Verdict |
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 1057 readings scored; big moves followed 13% of them, 8% after a WATCH (259 WATCH readings).
+- My own record: 1058 readings scored; big moves followed 13% of them, 8% after a WATCH (259 WATCH readings).
 
 ## Swing trades (1-20 days)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 1037 readings scored; big moves followed 28% of them, 20% after a WATCH (91 WATCH readings).
+- My own record: 1038 readings scored; big moves followed 28% of them, 20% after a WATCH (91 WATCH readings).
 
 ## Holding (weeks-months)
 
 - No rule has passed for this horizon, so I do not call trades here; I WAIT or WATCH.
-- My own record: 885 readings scored; big moves followed 22% of them - too few to judge yet.
+- My own record: 886 readings scored; big moves followed 22% of them - too few to judge yet.
 
 ## Habits I measure myself
 
-- Over the last 20 days the busiest session was New York (average hourly move 0.32%) and the quietest late US (0.21%).
+- Over the last 20 days the busiest session was New York (average hourly move 0.32%) and the quietest late US (0.20%).
 - At weekends, while spot is closed, the perpetual moves 18% as much per hour as on weekdays: weekend prices are thin and less reliable.
 - A typical day ranges 3.8% from low to high (last 60 days); 55% of those days closed higher.
 - Over the last 30 days the price moved -3.9% (a fact, not a forecast).
 
 ## Right now
 
-- Price 41.27; volatility regime normal (hourly ATR 0.789% of price, 70.6th percentile).
+- Price 41.28; volatility regime normal (hourly ATR 0.711% of price, 60.1th percentile).
 - Spot XAGUSD 41.20 (stale: market closed).
 
 ## My calls so far
