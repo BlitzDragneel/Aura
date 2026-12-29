@@ -55,6 +55,35 @@
    "lots": 0.02,
    "cell": "S4 with",
    "fill": 49009.3
+  },
+  {
+   "signal": {
+    "id": "XAGUSD-S6-1798527600000",
+    "symbol": "XAGUSD",
+    "setup": "S6",
+    "side": "sell",
+    "why": "with the 3-day drift",
+    "state": {
+     "trend": "down",
+     "vol": "high",
+     "shape": "normal",
+     "session": "Asia",
+     "with_trend": true
+    },
+    "logged_ms": 1798527600000,
+    "ref_price": 42.56,
+    "stop": 42.784,
+    "targets": [
+     42.47,
+     42.436,
+     42.38
+    ],
+    "R": 0.2236,
+    "basis": null
+   },
+   "placed_ms": 1798527679446,
+   "lots": 0.01,
+   "cell": "S6 with"
   }
  ],
  "closed": [
@@ -1432,6 +1461,16 @@
    "id": "XAUUSD-S1-1798510500000",
    "ms": 1798510568943,
    "why": "already in a trade on this market"
+  },
+  {
+   "id": "XAUUSD-S6-1798527600000",
+   "ms": 1798527679446,
+   "why": "already in a trade on this market"
+  },
+  {
+   "id": "BTCUSD-S6-1798527600000",
+   "ms": 1798527679446,
+   "why": "already in a trade on this market"
   }
  ],
  "seen": [
@@ -1579,6 +1618,9 @@
   "XAUUSD-S1-1798510500000",
   "XAGUSD-S1-1798510500000",
   "BTCUSD-S1-1798510500000",
-  "BTCUSD-S4-1798515000000"
+  "BTCUSD-S4-1798515000000",
+  "XAUUSD-S6-1798527600000",
+  "XAGUSD-S6-1798527600000",
+  "BTCUSD-S6-1798527600000"
  ]
 }
