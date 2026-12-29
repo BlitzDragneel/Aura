@@ -1,4 +1,4 @@
-Updated 2026-12-29 23:31 UTC - paper only, no keys, no real orders
+Updated 2026-12-29 23:46 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -29,7 +29,84 @@ Updated 2026-12-29 23:31 UTC - paper only, no keys, no real orders
   "btc_gold_invvol": "paper"
  },
  "last_bar": "2026-12-29T22:00:00+00:00",
- "resting_orders": [],
+ "resting_orders": [
+  {
+   "id": "36c9c0cbc0764f6c",
+   "strategy": "panic15m_watch",
+   "sym": "AAVEUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 0.055633,
+   "price": 89.87611638,
+   "placed_at": "2026-12-29T23:45:00+00:00",
+   "expires_at": "2026-12-30T02:45:00+00:00",
+   "hold_bars": 96,
+   "stop_price": 44.93805819,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-29T23:30:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r96 -5.59% <= own q10 -4.49%; sigma 0.445%",
+   "valid_for_bars": 12,
+   "ref_price": 90.68,
+   "tf": "15m",
+   "src_tf": "5m",
+   "written_at": "2026-12-29T23:46:12.123405+00:00",
+   "plan": {
+    "written": "2026-12-29T23:46:12.123421+00:00",
+    "enters": "if it falls to 89.88 before Dec 29, 10:45 PM",
+    "why": "fell 5.6% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
+    "out": "at 44.94 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "114 won, 176 lost, -1.48% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "6db05e1415d94b3c",
+   "strategy": "panic5m_watch",
+   "sym": "AAVEUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 0.055677,
+   "price": 89.80477966,
+   "placed_at": "2026-12-29T23:45:00+00:00",
+   "expires_at": "2026-12-30T00:00:00+00:00",
+   "hold_bars": 288,
+   "stop_price": 44.90238983,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-29T23:40:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r288 -5.59% <= own q10 -4.52%; sigma 0.242%",
+   "valid_for_bars": 3,
+   "ref_price": 90.68,
+   "tf": "5m",
+   "src_tf": "5m",
+   "written_at": "2026-12-29T23:46:12.213152+00:00",
+   "plan": {
+    "written": "2026-12-29T23:46:12.213165+00:00",
+    "enters": "if it falls to 89.80 before Dec 29, 8:00 PM",
+    "why": "fell 5.6% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
+    "out": "at 44.90 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "77 won, 152 lost, -2.01% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  }
+ ],
  "open_positions": [
   {
    "id": "51892f0bfac24d65",
@@ -323,23 +400,6 @@ Updated 2026-12-29 23:31 UTC - paper only, no keys, no real orders
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
-   "sym": "HUMAUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-29T23:01:58Z",
-   "event": "ignored_busy",
-   "rule": "panic_h1",
-   "sym": "SAHARAUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-29T23:01:58Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
    "sym": "ARIAUSDT",
    "reasons": [
     "3 positions/orders already open (max 3)"
@@ -411,6 +471,38 @@ Updated 2026-12-29 23:31 UTC - paper only, no keys, no real orders
    "reasons": [
     "3 positions/orders already open (max 3)"
    ]
+  },
+  {
+   "t": "2026-12-29T23:46:12Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic15m_watch",
+   "sym": "AAVEUSDT",
+   "kind": "limit",
+   "qty": 0.055633,
+   "price": 89.87611638,
+   "ref": 90.68,
+   "stop": 44.93805819,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-30T02:45:00+00:00",
+   "why": "r96 -5.59% <= own q10 -4.49%; sigma 0.445%"
+  },
+  {
+   "t": "2026-12-29T23:46:12Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic5m_watch",
+   "sym": "AAVEUSDT",
+   "kind": "limit",
+   "qty": 0.055677,
+   "price": 89.80477966,
+   "ref": 90.68,
+   "stop": 44.90238983,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-30T00:00:00+00:00",
+   "why": "r288 -5.59% <= own q10 -4.52%; sigma 0.242%"
   }
  ]
 }
