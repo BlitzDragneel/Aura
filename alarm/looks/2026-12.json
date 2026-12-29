@@ -20302,6 +20302,12 @@
      "AAVE": -1.52,
      "BTC": -0.18,
      "ETH": 0.0
+    },
+    "4h": {
+     "ATOM": -0.91,
+     "AAVE": -2.38,
+     "BTC": 0.17,
+     "ETH": 0.41
     }
    }
   }
@@ -20737,6 +20743,70 @@
     "WIF": 0.1168,
     "BTC": 48115.9,
     "ETH": 1539.37
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261229T2203Z-GBPUSD",
+  "utc": "2026-12-29T22:03:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD",
+   "WIF"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 19.6,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T22:16:10.215963+00:00",
+   "minutes_after_alarm": 13.2,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "WIF": {
+     "m5": -0.09,
+     "m15": 0.17,
+     "h1": 1.47,
+     "h4": 5.5,
+     "h24": 8.84,
+     "volume_times_usual": 17.8
+    },
+    "BTC": {
+     "m5": 0.17,
+     "m15": 0.12,
+     "h1": 0.32,
+     "h4": 0.5,
+     "h24": -1.03,
+     "volume_times_usual": 1.0
+    },
+    "ETH": {
+     "m5": 0.19,
+     "m15": 0.12,
+     "h1": 0.31,
+     "h4": 0.63,
+     "h24": -1.1,
+     "volume_times_usual": 0.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "WIF": 0.253,
+     "TRX": 0.223,
+     "DOGE": 0.203,
+     "FIL": 0.202,
+     "SEI": 0.196
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "WIF": 0.117,
+    "BTC": 48173.2,
+    "ETH": 1541.28
    },
    "after": {}
   }
