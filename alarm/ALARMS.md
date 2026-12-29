@@ -1,13 +1,15 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 8:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 28 Dec 8:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 134 alarms, 42 with a rule firing, 202 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 136 alarms, 42 with a rule firing, 202 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 28 Dec 8:08 PM | DOT, XLM: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
+| 28 Dec 8:07 PM | XLM, DOT: several coins together, cause unknown | alarm | 9 min later | looked, no rule fired |  |  |  |
 | 28 Dec 7:55 PM | AAVE: one market, cause unknown | strong | 7 min later | looked, no rule fired |  |  |  |
 | 28 Dec 7:51 PM | AAVE, TIA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 28 Dec 7:49 PM | TIA, NEAR, AAVE: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired |  |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 134 alarms, 42 with a rule firing, 202 early paper trades, average
 | 28 Dec 3:07 AM | LTC: one market, cause unknown | alarm | 9 min later | panic5m_watch fired on SEI, DOT; breadth15m_watch fired on APT, ARB, OP; panic15m_watch fired on DOT, SEI | +0.07% | +0.00% |  |
 | 28 Dec 2:59 AM | USDJPY: one market, cause unknown | alarm | 3 min later | panic5m_watch fired on OP, APT, ARB, INJ | BTC -0.81% | BTC -0.40% |  |
 | 28 Dec 2:35 AM | EURUSD: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on OP, APT, ARB, INJ; panic15m_watch fired on APT | BTC -1.04% | BTC -0.17% |  |
-| 28 Dec 2:15 AM | USDJPY: a slow big move | strong | 0 min later | panic15m_watch fired on ARB; panic5m_watch fired on ARB, INJ | BTC -0.88% | BTC -0.19% |  |
-| 28 Dec 1:45 AM | NEAR: one market, cause unknown | alarm | 1 min later | looked, no rule fired | -1.76% | -2.37% |  |
