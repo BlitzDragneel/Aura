@@ -1,5 +1,5 @@
 # Bitcoin 20-day breakout (paper only)
 
-- Last close 2026-12-27: 49,251. A close above 50,431 is a breakout; a close under 44,989 ends a trade.
+- Last close 2026-12-28: 48,968. A close above 50,431 is a breakout; a close under 44,989 ends a trade.
 - Rule state: flat. Paper trade: none
 - Closed: 0
