@@ -1,11 +1,11 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-29 04:46 UTC
+Updated 2026-12-29 05:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 43 | -0.009 | -0.07 | 0.674 | PAPER |
-| ADAUSD S2 | 42 | -0.018 | -0.16 | 0.69 | PAPER |
+| ADAUSD S2 | 43 | -0.016 | -0.14 | 0.698 | PAPER |
 | ADAUSD S3 | 36 | 0.055 | 0.4 | 0.694 | PROMISING |
 | ADAUSD S4 | 45 | -0.179 | -1.61 | 0.622 | PAPER |
 | ADAUSD S5 | 20 | 0.095 | 0.51 | 0.7 | PROMISING |
@@ -114,7 +114,7 @@ Updated 2026-12-29 04:46 UTC
 
 - 29 Dec 03:30 BTCUSD sell S4 @ 48967.5 SL 49350.34 → open
 - 29 Dec 03:15 LINKUSD buy S2 @ 7.62 SL 7.543 → closed TP3 +0.65R. TP3 after 26 min (best 1.1R, worst -0.0R). Lesson so far: breakout against the trend: 249 closed, avg -0.14R, 61% won.
-- 29 Dec 03:15 ADAUSD buy S2 @ 0.1249 SL 0.123707 → open
+- 29 Dec 03:15 ADAUSD buy S2 @ 0.1249 SL 0.123707 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 250 closed, avg -0.14R, 62% won.
 - 29 Dec 02:15 LINKUSD sell S1 @ 7.516 SL 7.5893 → closed SL -1.06R. Stopped out after 19 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 591 closed, avg +0.03R, 67% won.
 - 29 Dec 02:15 ETHUSD sell S1 @ 1566.0 SL 1579.49 → closed SL -1.07R. Stopped out after 63 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 594 closed, avg +0.02R, 66% won.
 - 29 Dec 02:15 BTCUSD sell S1 @ 48718.7 SL 49090.84 → closed SL -1.03R. Stopped out after 20 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 591 closed, avg +0.03R, 67% won.
