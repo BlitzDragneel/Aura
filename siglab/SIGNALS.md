@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-29 02:46 UTC
+Updated 2026-12-29 03:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Updated 2026-12-29 02:46 UTC
 | SOLUSD S1 | 43 | -0.06 | -0.47 | 0.628 | PAPER |
 | SOLUSD S2 | 43 | -0.072 | -0.6 | 0.651 | PAPER |
 | SOLUSD S3 | 37 | 0.039 | 0.29 | 0.703 | PROMISING |
-| SOLUSD S4 | 43 | 0.01 | 0.09 | 0.721 | PROMISING |
+| SOLUSD S4 | 44 | 0.013 | 0.12 | 0.727 | PROMISING |
 | SOLUSD S5 | 27 | 0.011 | 0.07 | 0.704 | PROMISING |
 | SOLUSD S6 | 31 | -0.05 | -0.3 | 0.581 | PAPER |
 | SOLUSD S7 | 19 | 0.057 | 0.34 | 0.737 | PROMISING |
@@ -119,7 +119,7 @@ Updated 2026-12-29 02:46 UTC
 - 29 Dec 02:15 XAUUSD sell S1 @ 3603.1 SL 3612.76 → closed SL -1.02R. Stopped out after 11 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 589 closed, avg +0.03R, 67% won.
 - 29 Dec 02:00 BNBUSD sell S1 @ 461.13 SL 463.84 → open
 - 29 Dec 01:15 SUIUSD buy S4 @ 0.5533 SL 0.54765 → closed TP2+BE +0.29R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 271 closed, avg -0.11R, 65% won.
-- 29 Dec 01:15 SOLUSD buy S4 @ 59.98 SL 59.476 → open
+- 29 Dec 01:15 SOLUSD buy S4 @ 59.98 SL 59.476 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 274 closed, avg -0.10R, 65% won.
 - 29 Dec 01:15 XAGUSD sell S3 @ 42.4 SL 42.606 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 232 closed, avg -0.01R, 64% won.
 - 29 Dec 01:15 XAGUSD buy S2 @ 42.4 SL 42.194 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 247 closed, avg -0.15R, 61% won.
 - 29 Dec 01:15 XAUUSD buy S2 @ 3615.7 SL 3606.49 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 247 closed, avg -0.15R, 61% won.
