@@ -1,32 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 983.56,
- "open": [
-  {
-   "signal": {
-    "id": "XAUUSD-V1-1798502400000",
-    "symbol": "XAUUSD",
-    "setup": "V1",
-    "side": "buy",
-    "why": "closed above an 8-hour range on 3.1x its normal volume",
-    "state": {
-     "with_trend": false
-    },
-    "logged_ms": 1798502400000,
-    "ref_price": 3609.2,
-    "stop": 3591.1,
-    "targets": [
-     3645.4
-    ],
-    "R": 18.1,
-    "basis": null
-   },
-   "placed_ms": 1798502494521,
-   "lots": 0.01,
-   "cell": "V1 against",
-   "fill": 3611.9
-  }
- ],
+ "balance": 962.56,
+ "open": [],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -958,6 +933,25 @@
    "R": -0.868,
    "why_in": "with the 3-day drift",
    "why_out": "Stopped out after 78 min. Volatility was high, so a 1R stop was easy to hit. Lesson so far: daily bias with the trend: 311 closed, avg +0.01R, 69% won."
+  },
+  {
+   "id": "XAUUSD-V1-1798502400000",
+   "symbol": "XAUUSD",
+   "side": "buy",
+   "setup": "V1",
+   "cell": "V1 against",
+   "lots": 0.01,
+   "placed_ms": 1798502494521,
+   "fill": 3611.9,
+   "stop": 3591.1,
+   "outcome": "SL",
+   "closed_ms": 1798549560000,
+   "pips": -210.0,
+   "usd": -21.0,
+   "balance": 962.56,
+   "R": -1.16,
+   "why_in": "closed above an 8-hour range on 3.1x its normal volume",
+   "why_out": "Stopped out after 784 min. Price never reached TP1 (best was 1.0R in favour, TP1 needed 2.0R). The signal was against the 15-minute trend."
   }
  ],
  "skipped": [

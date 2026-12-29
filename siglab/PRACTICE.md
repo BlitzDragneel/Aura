@@ -1,17 +1,17 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-29 13:01 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-29 13:16 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 983.56 USD** · today -16.97 USD from 5 closed trades · 1 open
-All trades: 49, 55% won, average +0.00R, t 0.01
+**Balance 962.56 USD** · today -37.97 USD from 6 closed trades · 0 open
+All trades: 50, 54% won, average -0.02R, t -0.2
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
-Gold volume-breakout test (E185): 2 of 100 trades closed, average +1.09R. Judged only at 100.
+Gold volume-breakout test (E185): 3 of 100 trades closed, average +0.39R. Judged only at 100.
 
 ## Open now
 
-- XAUUSD BUY 0.01 lot, volume breakout, placed 29 Dec 00:01, entry 3611.9, SL 3591.1, targets [3645.4]
+- none
 
 ## What it has learned
 
@@ -29,10 +29,12 @@ Gold volume-breakout test (E185): 2 of 100 trades closed, average +1.09R. Judged
 | daily bias, with the trend | 5 | 60% | -0.08 | normal |
 | big move, against the trend | 2 | 0% | -0.95 | normal |
 | big move, with the trend | 2 | 0% | -0.64 | normal |
+| volume breakout, against the trend | 1 | 0% | -1.16 | normal |
 | volume breakout, with the trend | 1 | 100% | +1.55 | normal |
 
 ## Closed trades, newest first
 
+- 29 Dec 13:06 XAUUSD BUY 0.01 lot: SL, -210 pips, -21.00 USD. In because: closed above an 8-hour range on 3.1x its normal volume. Stopped out after 784 min. Price never reached TP1 (best was 1.0R in favour, TP1 needed 2.0R). The signal was against the 15-minute trend.
 - 29 Dec 08:20 XAGUSD SELL 0.01 lot: SL, -19 pips, -9.70 USD. In because: with the 3-day drift. Stopped out after 78 min. Volatility was high, so a 1R stop was easy to hit. Lesson so far: daily bias with the trend: 311 closed, avg +0.01R, 69% won.
 - 29 Dec 08:07 BTCUSD SELL 0.02 lot: TP3, +409 pips, +8.19 USD. In because: bounced back half of a strong down-leg. TP3 after 275 min (best 2.0R, worst -0.7R). Lesson so far: fib pullback with the trend: 334 closed, avg +0.00R, 66% won.
 - 29 Dec 02:35 BTCUSD SELL 0.02 lot: SL, -349 pips, -6.99 USD. In because: downtrend, price closed back below its short average after a bounce. Stopped out after 18 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 594 closed, avg +0.02R, 66% won.
