@@ -137306,6 +137306,37 @@
    "closed_ms": 1798543200000,
    "source": "okx-perp-1m",
    "review": "Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 323 closed, avg -0.05R, 66% won."
+  },
+  {
+   "id": "LINKUSD-S7-1798569000000",
+   "symbol": "LINKUSD",
+   "setup": "S7",
+   "side": "sell",
+   "why": "moved -0.16 in the last hour, twice its normal hourly range",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "normal",
+    "session": "New York",
+    "with_trend": true
+   },
+   "logged_ms": 1798569000000,
+   "ref_price": 7.357,
+   "stop": 7.4315,
+   "targets": [
+    7.318,
+    7.2764,
+    7.2266
+   ],
+   "R": 0.0745,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-29",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -138211,7 +138242,7 @@
    "win": 0.666,
    "total_R": -39.43
   },
-  "open": 0
+  "open": 1
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -138763,6 +138794,15 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
+  "S7 against": {
+   "state": "muted",
+   "n": 45,
+   "avg_R": -0.181,
+   "t": -1.71,
+   "win": 0.511,
+   "total_R": -8.15,
+   "signals": 106
+  },
   "S4 against": {
    "state": "muted",
    "n": 113,
@@ -138780,15 +138820,6 @@
    "win": 0.492,
    "total_R": -30.6,
    "signals": 253
-  },
-  "S7 against": {
-   "state": "muted",
-   "n": 45,
-   "avg_R": -0.181,
-   "t": -1.71,
-   "win": 0.511,
-   "total_R": -8.15,
-   "signals": 106
   }
  },
  "adapt_log": [
