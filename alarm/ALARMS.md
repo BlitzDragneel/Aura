@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 3:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 3:30 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -11,7 +11,7 @@ Last 30 days: 174 alarms, 43 with a rule firing, 203 early paper trades, average
 | 29 Dec 2:50 PM | AAVE: one market, cause unknown | strong | 12 min later | looked, no rule fired |  |  |  |
 | 29 Dec 2:45 PM | AAVE: a big day under way | strong | 1 min later | looked, no rule fired |  |  |  |
 | 29 Dec 2:24 PM | LINK: one market, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
-| 29 Dec 2:04 PM | SUI: one market, cause unknown | alarm | 12 min later | looked, no rule fired |  |  |  |
+| 29 Dec 2:04 PM | SUI: one market, cause unknown | alarm | 12 min later | looked, no rule fired | +0.13% |  |  |
 | 29 Dec 1:55 PM | ATOM, AAVE: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired | -0.47% |  |  |
 | 29 Dec 1:23 PM | NEAR, WIF, OIL: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -1.18% |  |  |
 | 29 Dec 1:21 PM | OIL, WIF, NEAR: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | BTC -0.75% |  |  |
