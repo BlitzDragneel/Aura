@@ -5191,3 +5191,6 @@ Silver 42.41 | 1h trend flat | vol normal | typical day range 3.85% | a big move
 Calls come only from tested rules. WATCH = something to watch, direction unknown.
 
 👀 Silver day: WATCH at 42.41. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1045 readings here
+
+## 2026-12-29 12:01:11 UTC
+👀 Gold day: WATCH at 3,596.80. scout: top of its range, direction unknown; a big move in 4 h followed 12% of 1046 readings here
