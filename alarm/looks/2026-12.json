@@ -13246,7 +13246,8 @@
      "good_until": "2026-12-28T11:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|HBARUSDT|2026-12-28T10:40:00+00:00",
@@ -13264,7 +13265,8 @@
      "good_until": "2026-12-28T11:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|LTCUSDT|2026-12-28T10:40:00+00:00",
@@ -13282,7 +13284,8 @@
      "good_until": "2026-12-28T11:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|SUIUSDT|2026-12-28T10:40:00+00:00",
@@ -13300,7 +13303,8 @@
      "good_until": "2026-12-28T11:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|UNIUSDT|2026-12-28T10:40:00+00:00",
@@ -13318,7 +13322,8 @@
      "good_until": "2026-12-28T11:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -13546,7 +13551,8 @@
      "good_until": "2026-12-28T11:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|SUIUSDT|2026-12-28T10:40:00+00:00",
@@ -13564,7 +13570,8 @@
      "good_until": "2026-12-28T11:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -18755,7 +18762,13 @@
     "BTC": 48348.8,
     "ETH": 1551.42
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "XAU": 0.11,
+     "BTC": -0.1,
+     "ETH": -0.21
+    }
+   }
   }
  },
  {
@@ -18818,6 +18831,84 @@
     "XAU": 3597.2,
     "BTC": 48348.8,
     "ETH": 1551.42
+   },
+   "after": {
+    "15m": {
+     "XAU": 0.11,
+     "BTC": -0.1,
+     "ETH": -0.21
+    }
+   }
+  }
+ },
+ {
+  "id": "20261229T1104Z-DOGE",
+  "utc": "2026-12-29T11:04:00+00:00",
+  "market": "DOGE",
+  "markets": [
+   "DOGE",
+   "TRX"
+  ],
+  "cause": "forced_closes",
+  "size": "alarm",
+  "times_usual": 7.7,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T11:16:23.704168+00:00",
+   "minutes_after_alarm": 12.4,
+   "saw": {
+    "DOGE": {
+     "m5": -0.07,
+     "m15": -0.54,
+     "h1": -1.69,
+     "h4": -2.75,
+     "h24": -2.4,
+     "volume_times_usual": 8.5
+    },
+    "TRX": {
+     "m5": -0.05,
+     "m15": 0.19,
+     "h1": -0.13,
+     "h4": -0.06,
+     "h24": 0.56,
+     "volume_times_usual": 3.7
+    },
+    "BTC": {
+     "m5": -0.08,
+     "m15": -0.19,
+     "h1": -0.76,
+     "h4": -1.29,
+     "h24": -0.26,
+     "volume_times_usual": 1.3
+    },
+    "ETH": {
+     "m5": -0.03,
+     "m15": -0.14,
+     "h1": -0.66,
+     "h4": -1.46,
+     "h24": 0.48,
+     "volume_times_usual": 1.2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "LTC": 0.247,
+     "ETC": 0.242,
+     "TRX": 0.219,
+     "APT": 0.217,
+     "PEPE": 0.196
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "DOGE": 0.04605,
+    "TRX": 0.28604,
+    "BTC": 48207.1,
+    "ETH": 1545.99
    },
    "after": {}
   }

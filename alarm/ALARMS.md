@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 7:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 7:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 154 alarms, 43 with a rule firing, 203 early paper trades, average +2.25% after fees on 14 finished.
+Last 30 days: 155 alarms, 43 with a rule firing, 203 early paper trades, average +2.25% after fees on 14 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 29 Dec 7:04 AM | DOGE, TRX: traders being forced out | alarm | 12 min later | looked, no rule fired |  |  |  |
 | 29 Dec 6:37 AM | XAU, GBPUSD: most markets at once | alarm | 11 min later | looked, no rule fired |  |  |  |
 | 29 Dec 6:35 AM | GBPUSD, XAU: most markets at once | alarm | 13 min later | looked, no rule fired |  |  |  |
 | 29 Dec 4:33 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.33% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 154 alarms, 43 with a rule firing, 203 early paper trades, average
 | 28 Dec 9:51 AM | AAVE: one market, cause unknown | alarm | 11 min later | panic15m_watch fired on LINK; panic5m_watch fired on LINK | -1.06% | -0.63% |  |
 | 28 Dec 9:24 AM | BTC: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on HBAR, FIL, LINK, ETC, SUI, XLM, XRP | -0.23% | +0.18% |  |
 | 28 Dec 9:06 AM | USDJPY: one market, cause unknown | strong | 0 min later | panic5m_watch fired on HBAR, SUI, XRP | BTC +0.56% | BTC +0.57% |  |
-| 28 Dec 8:27 AM | GBPUSD: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on HBAR, SUI, XRP, AAVE, FIL, LINK, UNI, XLM | BTC +0.76% | BTC +0.27% |  |
