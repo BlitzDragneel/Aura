@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-29T07:01:03.248413+00:00",
+ "asof": "2026-12-29T07:15:59.069418+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 48915.6,
-  "bar": "2026-12-29T06:45:00+00:00",
+  "price": 48838.1,
+  "bar": "2026-12-29T07:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 48915.6,
-    "ma20": 49042.755,
-    "ma50": 48866.648,
+    "close": 48838.1,
+    "ma20": 49048.725,
+    "ma50": 48873.07199999999,
     "slope_atr": -0.05,
-    "bar": "2026-12-29T06:45:00+00:00"
+    "bar": "2026-12-29T07:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.54,
   "funding": {
-   "rate": 1.79482305435e-05,
+   "rate": 1.62947128692e-05,
    "next_time": 1798531200000,
    "source": "okx-swap"
   },
@@ -100,21 +100,21 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.171,
+    "p_big_move": 0.179,
     "flag": false,
     "detail": {
-     "p_up_move": 0.086,
-     "p_down_move": 0.085
+     "p_up_move": 0.09,
+     "p_down_move": 0.089
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.091,
-     "n": 439,
+     "rate": 0.086,
+     "n": 454,
      "like": true,
-     "all": 0.132,
-     "all_n": 1041
+     "all": 0.131,
+     "all_n": 1042
     }
    },
    "swing": {
@@ -130,11 +130,11 @@
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.288,
-     "n": 351,
+     "rate": 0.287,
+     "n": 352,
      "like": true,
      "all": 0.217,
-     "all_n": 1021
+     "all_n": 1022
     }
    }
   }
@@ -367,7 +367,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 48915.6; volatility regime quiet (hourly ATR 0.638% of price, 11.3th percentile).",
+    "Price 48838.1; volatility regime quiet (hourly ATR 0.638% of price, 11.3th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -378,6 +378,6 @@
    ]
   }
  ],
- "runs": 4287,
+ "runs": 4288,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-29T07:01:10.023845+00:00",
+ "asof": "2026-12-29T07:16:06.521627+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.56,
-  "bar": "2026-12-29T06:45:00+00:00",
+  "price": 42.72,
+  "bar": "2026-12-29T07:00:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 42.56,
-    "ma20": 42.4445,
-    "ma50": 42.1964,
-    "slope_atr": 0.42,
-    "bar": "2026-12-29T06:45:00+00:00"
+    "close": 42.72,
+    "ma20": 42.48,
+    "ma50": 42.2154,
+    "slope_atr": 0.56,
+    "bar": "2026-12-29T07:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,15 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.94,
   "spot": {
-   "price": 42.5625,
-   "bid": 42.5397,
-   "ask": 42.5853,
-   "spread": 0.0456,
-   "age_s": 0,
+   "price": 42.6395,
+   "bid": 42.6157,
+   "ask": 42.6633,
+   "spread": 0.0476,
+   "age_s": 1,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": -0.006
+   "perp_premium_pct": 0.189
   },
   "funding": {
    "rate": 0.0,
@@ -123,10 +123,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.137,
-     "n": 342,
+     "n": 343,
      "like": true,
-     "all": 0.133,
-     "all_n": 1041
+     "all": 0.132,
+     "all_n": 1042
     }
    },
    "swing": {
@@ -146,7 +146,7 @@
      "n": 262,
      "like": true,
      "all": 0.282,
-     "all_n": 1021
+     "all_n": 1022
     }
    }
   }
@@ -270,8 +270,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.56; volatility regime normal (hourly ATR 0.525% of price, 38.7th percentile).",
-    "Spot XAGUSD 42.56; the perpetual trades -0.01% from spot."
+    "Price 42.72; volatility regime normal (hourly ATR 0.525% of price, 38.7th percentile).",
+    "Spot XAGUSD 42.64; the perpetual trades +0.19% from spot."
    ]
   },
   {
@@ -281,6 +281,6 @@
    ]
   }
  ],
- "runs": 4287,
+ "runs": 4288,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
