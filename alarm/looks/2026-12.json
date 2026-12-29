@@ -15743,7 +15743,7 @@
      "good_until": "2026-12-28T22:15:00+00:00",
      "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null,
+     "result_pct": 0.42,
      "regular_id": "51bdb293936548e6",
      "regular_price": 0.54268344,
      "regular_acted_at": "2026-12-28T21:01:28.946226+00:00",
@@ -15816,7 +15816,8 @@
      "ETH": -0.68
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T1938Z-TRX",
@@ -20381,6 +20382,11 @@
      "SUI": 0.13,
      "BTC": -0.05,
      "ETH": -0.06
+    },
+    "4h": {
+     "SUI": 0.81,
+     "BTC": 0.5,
+     "ETH": 0.63
     }
    }
   }
@@ -20744,7 +20750,13 @@
     "BTC": 48115.9,
     "ETH": 1539.37
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "WIF": 0.17,
+     "BTC": 0.12,
+     "ETH": 0.12
+    }
+   }
   }
  },
  {
@@ -20807,6 +20819,71 @@
     "WIF": 0.117,
     "BTC": 48173.2,
     "ETH": 1541.28
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261229T2231Z-day-WIF",
+  "utc": "2026-12-29T22:31:00+00:00",
+  "market": "WIF",
+  "markets": [
+   "WIF"
+  ],
+  "cause": "big_day",
+  "size": "strong",
+  "times_usual": null,
+  "source": "candles",
+  "moves": {
+   "WIF": 8.49
+  },
+  "look": {
+   "looked_at": "2026-12-29T22:31:15.577995+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "WIF": {
+     "m5": -0.34,
+     "m15": 1.54,
+     "h1": 3.76,
+     "h4": 6.74,
+     "h24": 10.31,
+     "volume_times_usual": 36.3
+    },
+    "BTC": {
+     "m5": -0.08,
+     "m15": 0.03,
+     "h1": 0.4,
+     "h4": 0.74,
+     "h24": -0.79,
+     "volume_times_usual": 0.7
+    },
+    "ETH": {
+     "m5": -0.09,
+     "m15": 0.02,
+     "h1": 0.3,
+     "h4": 0.7,
+     "h24": -0.85,
+     "volume_times_usual": 0.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "WIF": 0.253,
+     "TRX": 0.223,
+     "DOGE": 0.203,
+     "FIL": 0.202,
+     "SEI": 0.196
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "WIF": 0.1188,
+    "BTC": 48187.0,
+    "ETH": 1541.52
    },
    "after": {}
   }
