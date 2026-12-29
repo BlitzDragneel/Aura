@@ -1,20 +1,21 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 12:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 12:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 164 alarms, 43 with a rule firing, 203 early paper trades, average +1.90% after fees on 16 finished.
+Last 30 days: 165 alarms, 43 with a rule firing, 203 early paper trades, average +1.90% after fees on 16 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 29 Dec 12:03 PM | EURUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
 | 29 Dec 11:55 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | looked, no rule fired |  |  |  |
 | 29 Dec 10:40 AM | FIL: one market, cause unknown | strong | 6 min later | looked, no rule fired | -2.32% |  |  |
 | 29 Dec 10:35 AM | FIL: one market, cause unknown | alarm | 11 min later | looked, no rule fired | -2.32% |  |  |
 | 29 Dec 10:19 AM | GBPUSD: one market, cause unknown | alarm | 13 min later | looked, no rule fired | BTC -0.31% |  |  |
 | 29 Dec 8:34 AM | TIA: one market, cause unknown | alarm | 12 min later | looked, no rule fired | -0.13% |  |  |
-| 29 Dec 7:59 AM | XAG: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -0.21% |  |  |
-| 29 Dec 7:56 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.17% |  |  |
+| 29 Dec 7:59 AM | XAG: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -0.21% | -1.65% |  |
+| 29 Dec 7:56 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.17% | BTC -0.01% |  |
 | 29 Dec 7:55 AM | GBPUSD, EURUSD: several coins together, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.15% | BTC -0.09% |  |
 | 29 Dec 7:27 AM | FIL: one market, cause unknown | alarm | 5 min later | looked, no rule fired | +0.55% | +1.68% |  |
 | 29 Dec 7:04 AM | DOGE, TRX: traders being forced out | alarm | 12 min later | looked, no rule fired | +0.35% | +0.00% |  |
@@ -47,4 +48,3 @@ Last 30 days: 164 alarms, 43 with a rule firing, 203 early paper trades, average
 | 28 Dec 4:27 PM | ADA: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on HBAR, ETC, XRP | -0.08% | +0.00% |  |
 | 28 Dec 4:07 PM | SOL: one market, cause unknown | alarm | 9 min later | panic5m_watch fired on HBAR, XRP, ETC | -0.17% | +0.87% |  |
 | 28 Dec 3:45 PM | TRX: one market, cause unknown | strong | 1 min later | looked, no rule fired | -0.12% | -0.02% |  |
-| 28 Dec 3:39 PM | FIL, TRX: several coins together, cause unknown | alarm | 7 min later | panic5m_watch fired on AVAX, HBAR, SUI, XRP, DOT, ETC, TIA, XLM | +0.39% | +2.42% |  |

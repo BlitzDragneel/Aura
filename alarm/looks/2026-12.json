@@ -19281,6 +19281,10 @@
     "1h": {
      "BTC": 0.17,
      "ETH": 0.09
+    },
+    "4h": {
+     "BTC": -0.01,
+     "ETH": -0.26
     }
    }
   }
@@ -19354,6 +19358,11 @@
      "XAG": -0.21,
      "BTC": 0.17,
      "ETH": 0.09
+    },
+    "4h": {
+     "XAG": -1.65,
+     "BTC": -0.01,
+     "ETH": -0.26
     }
    }
   }
@@ -19693,6 +19702,65 @@
    "start": {
     "BTC": 48240.8,
     "ETH": 1544.24
+   },
+   "after": {
+    "15m": {
+     "BTC": -0.3,
+     "ETH": -0.28
+    }
+   }
+  }
+ },
+ {
+  "id": "20261229T1603Z-EURUSD",
+  "utc": "2026-12-29T16:03:00+00:00",
+  "market": "EURUSD",
+  "markets": [
+   "EURUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T16:16:42.828560+00:00",
+   "minutes_after_alarm": 13.7,
+   "saw": {
+    "EURUSD": "no candles here for this market",
+    "BTC": {
+     "m5": -0.2,
+     "m15": -0.54,
+     "h1": -0.38,
+     "h4": -0.64,
+     "h24": -0.95,
+     "volume_times_usual": 2.0
+    },
+    "ETH": {
+     "m5": -0.26,
+     "m15": -0.53,
+     "h1": -0.52,
+     "h4": -0.8,
+     "h24": -0.19,
+     "volume_times_usual": 1.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.25,
+     "FIL": 0.223,
+     "XLM": 0.209,
+     "DOGE": 0.195,
+     "SEI": 0.195
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 47996.7,
+    "ETH": 1535.83
    },
    "after": {}
   }
