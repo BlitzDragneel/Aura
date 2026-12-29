@@ -1,12 +1,24 @@
+{"t": "2026-12-29T12:01:34Z", "event": "closed", "mode": "paper", "strategy": "panic15m_watch", "sym": "XLMUSDT", "price": 0.10924, "reason": "time", "pnl_usdt": -0.023499}
+{"t": "2026-12-29T12:01:35Z", "event": "closed", "mode": "paper", "strategy": "breadth15m_watch", "sym": "XLMUSDT", "price": 0.10924, "reason": "time", "pnl_usdt": -0.025966}
+{"t": "2026-12-29T12:01:35Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "TRUSTUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-29T12:01:35Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "ARXUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-29T12:01:35Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "SAHARAUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-29T12:01:35Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "NMRUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-29T12:01:35Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "UPUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-29T12:01:35Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "BANDUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
- "bar": "2026-12-29T10:00:00+00:00",
+ "bar": "2026-12-29T11:00:00+00:00",
  "evaluated": {
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
  },
  "placed": [],
- "open": 20,
+ "open": 18,
  "resting": 1
 }
-entry audit: trades looked at 0
