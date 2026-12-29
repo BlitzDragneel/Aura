@@ -1,4 +1,4 @@
-Updated 2026-12-29 09:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-29 10:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-29 09:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-29T08:00:00+00:00",
+ "last_bar": "2026-12-29T09:00:00+00:00",
  "resting_orders": [
   {
    "id": "2a9d742f5bbc472d",
@@ -995,42 +995,6 @@ Updated 2026-12-29 09:46 UTC - paper only, no keys, no real orders
  "today_pnl_paper": 2.190441,
  "recent_log": [
   {
-   "t": "2026-12-29T08:01:51Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "ZILUSDT",
-   "kind": "limit",
-   "qty": 5296.610169,
-   "price": 0.000944,
-   "ref": 0.0009812,
-   "stop": 0.000472,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-29T11:00:00+00:00",
-   "why": "r24 -10.3% <= own q10 -7.2%; sigma 1.93%"
-  },
-  {
-   "t": "2026-12-29T08:01:51Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "NMRUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-29T08:01:51Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "BANDUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
    "t": "2026-12-29T09:01:56Z",
    "event": "filled",
    "mode": "paper",
@@ -1084,6 +1048,33 @@ Updated 2026-12-29 09:46 UTC - paper only, no keys, no real orders
   },
   {
    "t": "2026-12-29T09:01:57Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "BANDUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-29T10:01:25Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "SAHARAUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-29T10:01:25Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "NMRUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-29T10:01:25Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
