@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 1:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 1:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -8,7 +8,7 @@ Last 30 days: 146 alarms, 43 with a rule firing, 203 early paper trades, average
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 29 Dec 12:06 AM | TRX: one market, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
+| 29 Dec 12:06 AM | TRX: one market, cause unknown | alarm | 10 min later | looked, no rule fired | +0.11% |  |  |
 | 28 Dec 11:50 PM | INJ: one market, cause unknown | strong | 12 min later | looked, no rule fired | +0.18% |  |  |
 | 28 Dec 11:46 PM | SUI, NEAR, INJ, DOGE and 4 more: several coins together, cause unknown | alarm | 16 min later | looked, no rule fired | +0.00% |  |  |
 | 28 Dec 11:45 PM | INJ, NEAR, DOGE, LINK and 4 more: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | -0.37% |  |  |
@@ -16,8 +16,8 @@ Last 30 days: 146 alarms, 43 with a rule firing, 203 early paper trades, average
 | 28 Dec 11:12 PM | ATOM: one market, cause unknown | alarm | 4 min later | looked, no rule fired | -0.10% |  |  |
 | 28 Dec 10:34 PM | HBAR, XLM, BCH, ETC and 1 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | +1.42% |  |  |
 | 28 Dec 10:32 PM | XLM, BCH, ETC, TIA and 1 more: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | +0.32% |  |  |
-| 28 Dec 9:18 PM | UNI: one market, cause unknown | strong | 0 min later | looked, no rule fired | -0.45% |  |  |
-| 28 Dec 9:10 PM | OIL: one market, cause unknown | alarm | 7 min later | looked, no rule fired | BTC -0.79% |  |  |
+| 28 Dec 9:18 PM | UNI: one market, cause unknown | strong | 0 min later | looked, no rule fired | -0.45% | +2.48% |  |
+| 28 Dec 9:10 PM | OIL: one market, cause unknown | alarm | 7 min later | looked, no rule fired | BTC -0.79% | BTC +0.13% |  |
 | 28 Dec 8:08 PM | DOT, XLM: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.54% | +1.32% |  |
 | 28 Dec 8:07 PM | XLM, DOT: several coins together, cause unknown | alarm | 9 min later | looked, no rule fired | +0.29% | +1.10% |  |
 | 28 Dec 7:55 PM | AAVE: one market, cause unknown | strong | 7 min later | looked, no rule fired | -0.91% | +1.28% |  |
