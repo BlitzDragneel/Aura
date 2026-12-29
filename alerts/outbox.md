@@ -5207,3 +5207,6 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 🧪 Gold watch-list paper trade closed (target): +0.49% after costs
 
 🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 5.56) while price moved -0.74% in 4h → SELL near 3,572.60, stop 3,582.99, target 3,551.81, 4h max.
+
+## 2026-12-29 15:46:03 UTC
+🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 2.17) while price moved -1.92% in 4h → SELL near 41.87, stop 42.19, target 41.23, 4h max.
