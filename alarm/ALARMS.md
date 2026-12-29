@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 11:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 11:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -10,12 +10,12 @@ Last 30 days: 163 alarms, 43 with a rule firing, 203 early paper trades, average
 |---|---|---|---|---|---|---|---|
 | 29 Dec 10:40 AM | FIL: one market, cause unknown | strong | 6 min later | looked, no rule fired |  |  |  |
 | 29 Dec 10:35 AM | FIL: one market, cause unknown | alarm | 11 min later | looked, no rule fired |  |  |  |
-| 29 Dec 10:19 AM | GBPUSD: one market, cause unknown | alarm | 13 min later | looked, no rule fired |  |  |  |
+| 29 Dec 10:19 AM | GBPUSD: one market, cause unknown | alarm | 13 min later | looked, no rule fired | BTC -0.31% |  |  |
 | 29 Dec 8:34 AM | TIA: one market, cause unknown | alarm | 12 min later | looked, no rule fired | -0.13% |  |  |
 | 29 Dec 7:59 AM | XAG: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -0.21% |  |  |
 | 29 Dec 7:56 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.17% |  |  |
 | 29 Dec 7:55 AM | GBPUSD, EURUSD: several coins together, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.15% |  |  |
-| 29 Dec 7:27 AM | FIL: one market, cause unknown | alarm | 5 min later | looked, no rule fired | +0.55% |  |  |
+| 29 Dec 7:27 AM | FIL: one market, cause unknown | alarm | 5 min later | looked, no rule fired | +0.55% | +1.68% |  |
 | 29 Dec 7:04 AM | DOGE, TRX: traders being forced out | alarm | 12 min later | looked, no rule fired | +0.35% | +0.00% |  |
 | 29 Dec 6:37 AM | XAU, GBPUSD: most markets at once | alarm | 11 min later | looked, no rule fired | +0.14% | -0.27% |  |
 | 29 Dec 6:35 AM | GBPUSD, XAU: most markets at once | alarm | 13 min later | looked, no rule fired | BTC +0.14% | BTC -0.11% |  |
