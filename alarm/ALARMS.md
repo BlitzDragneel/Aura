@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 12:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 12:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 145 alarms, 43 with a rule firing, 203 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 146 alarms, 43 with a rule firing, 203 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 29 Dec 12:06 AM | TRX: one market, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
 | 28 Dec 11:50 PM | INJ: one market, cause unknown | strong | 12 min later | looked, no rule fired |  |  |  |
 | 28 Dec 11:46 PM | SUI, NEAR, INJ, DOGE and 4 more: several coins together, cause unknown | alarm | 16 min later | looked, no rule fired |  |  |  |
 | 28 Dec 11:45 PM | INJ, NEAR, DOGE, LINK and 4 more: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
@@ -19,10 +20,10 @@ Last 30 days: 145 alarms, 43 with a rule firing, 203 early paper trades, average
 | 28 Dec 9:10 PM | OIL: one market, cause unknown | alarm | 7 min later | looked, no rule fired | BTC -0.79% |  |  |
 | 28 Dec 8:08 PM | DOT, XLM: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.54% |  |  |
 | 28 Dec 8:07 PM | XLM, DOT: several coins together, cause unknown | alarm | 9 min later | looked, no rule fired | +0.29% |  |  |
-| 28 Dec 7:55 PM | AAVE: one market, cause unknown | strong | 7 min later | looked, no rule fired | -0.91% |  |  |
+| 28 Dec 7:55 PM | AAVE: one market, cause unknown | strong | 7 min later | looked, no rule fired | -0.91% | +1.28% |  |
 | 28 Dec 7:51 PM | AAVE, TIA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | -0.64% | +1.96% |  |
-| 28 Dec 7:49 PM | TIA, NEAR, AAVE: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | -1.44% |  |  |
-| 28 Dec 7:48 PM | NEAR, TIA: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | -1.04% |  |  |
+| 28 Dec 7:49 PM | TIA, NEAR, AAVE: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | -1.44% | +1.22% |  |
+| 28 Dec 7:48 PM | NEAR, TIA: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | -1.04% | +2.13% |  |
 | 28 Dec 7:35 PM | ETH, AAVE, LINK, ETC and 4 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | -0.18% | +0.62% |  |
 | 28 Dec 7:33 PM | AAVE, ETH, LINK, ETC and 4 more: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | +0.52% | +3.35% |  |
 | 28 Dec 4:27 PM | ADA: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on HBAR, ETC, XRP | -0.08% | +0.00% |  |
@@ -47,4 +48,3 @@ Last 30 days: 145 alarms, 43 with a rule firing, 203 early paper trades, average
 | 28 Dec 5:33 AM | USDJPY: one market, cause unknown | alarm | 14 min later | panic5m_watch fired on FIL, HBAR, LINK, TIA, UNI, XLM, AVAX, DOT, SUI | BTC -0.30% | BTC +1.12% |  |
 | 28 Dec 5:24 AM | APT: one market, cause unknown | alarm | 7 min later | looked, no rule fired | -0.34% | -0.58% |  |
 | 28 Dec 5:17 AM | EURUSD: one market, cause unknown | alarm | 14 min later | panic5m_watch fired on HBAR, FIL, LINK, UNI, XLM, DOT, SUI | BTC -0.16% | BTC +0.39% |  |
-| 28 Dec 4:01 AM | OIL: one market, cause unknown | strong | 1 min later | panic5m_watch fired on ATOM, DOT, LINK, SUI, XRP, AAVE | BTC +0.45% | BTC +0.31% |  |

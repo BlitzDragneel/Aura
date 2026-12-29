@@ -16540,6 +16540,12 @@
      "TIA": -1.44,
      "BTC": -0.15,
      "ETH": -0.33
+    },
+    "4h": {
+     "NEAR": 2.13,
+     "TIA": 1.22,
+     "BTC": 0.28,
+     "ETH": 0.55
     }
    }
   }
@@ -16637,6 +16643,13 @@
      "AAVE": -0.91,
      "BTC": -0.15,
      "ETH": -0.33
+    },
+    "4h": {
+     "TIA": 1.22,
+     "NEAR": 2.13,
+     "AAVE": 1.28,
+     "BTC": 0.28,
+     "ETH": 0.55
     }
    }
   }
@@ -16804,6 +16817,11 @@
      "AAVE": -0.91,
      "BTC": -0.15,
      "ETH": -0.33
+    },
+    "4h": {
+     "AAVE": 1.28,
+     "BTC": 0.28,
+     "ETH": 0.55
     }
    }
   }
@@ -17496,7 +17514,7 @@
      "exit_due": "2026-12-30T07:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-29T07:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -17639,7 +17657,20 @@
     "BTC": 49176.1,
     "ETH": 1584.21
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "INJ": -0.62,
+     "NEAR": -0.4,
+     "DOGE": -0.21,
+     "LINK": 0.17,
+     "FIL": -0.14,
+     "APT": -0.21,
+     "ARB": -0.2,
+     "SUI": -0.39,
+     "BTC": -0.1,
+     "ETH": -0.12
+    }
+   }
   }
  },
  {
@@ -17835,6 +17866,68 @@
     "INJ": 5.103,
     "BTC": 49125.8,
     "ETH": 1582.28
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261229T0406Z-TRX",
+  "utc": "2026-12-29T04:06:00+00:00",
+  "market": "TRX",
+  "markets": [
+   "TRX"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T04:16:10.535793+00:00",
+   "minutes_after_alarm": 10.2,
+   "saw": {
+    "TRX": {
+     "m5": 0.12,
+     "m15": 0.43,
+     "h1": 0.39,
+     "h4": 0.44,
+     "h24": -0.06,
+     "volume_times_usual": 11.7
+    },
+    "BTC": {
+     "m5": 0.1,
+     "m15": 0.2,
+     "h1": 0.66,
+     "h4": 0.44,
+     "h24": 1.65,
+     "volume_times_usual": 0.8
+    },
+    "ETH": {
+     "m5": 0.05,
+     "m15": -0.03,
+     "h1": 0.29,
+     "h4": 0.47,
+     "h24": 1.41,
+     "volume_times_usual": 0.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "LTC": 0.259,
+     "TRX": 0.232,
+     "LINK": 0.218,
+     "SUI": 0.211,
+     "ADA": 0.21
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "TRX": 0.28567,
+    "BTC": 49225.0,
+    "ETH": 1581.76
    },
    "after": {}
   }
