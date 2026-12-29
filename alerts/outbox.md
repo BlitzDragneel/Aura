@@ -5123,3 +5123,8 @@ Earning trust: ADAUSD S3 (PROMISING, 36 closed, +0.06R), ADAUSD S5 (PROMISING, 2
 ⚡ Gold: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~3605.3
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.10R). Logged and scored anyway.
+
+## 2026-12-29 00:46:17 UTC
+⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~42.2
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.10R). Logged and scored anyway.

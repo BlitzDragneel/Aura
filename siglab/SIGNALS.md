@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-29 00:34 UTC
+Updated 2026-12-29 00:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-29 00:34 UTC
 
 ## Latest signals
 
+- 29 Dec 00:45 XAGUSD buy S4 @ 42.2 SL 41.997 → open
 - 29 Dec 00:30 DOGEUSD buy S4 @ 0.04725 SL 0.04688 → open
 - 29 Dec 00:30 XAUUSD buy S4 @ 3605.3 SL 3596.12 → open
 - 29 Dec 00:15 LTCUSD buy S4 @ 39.66 SL 39.206 → open
@@ -171,4 +172,3 @@ Updated 2026-12-29 00:34 UTC
 - 28 Dec 07:00 ETHUSD sell S6 @ 1548.77 SL 1563.68 → closed TP3 +0.86R. TP3 after 44 min (best 1.9R, worst -0.2R). Lesson so far: daily bias with the trend: 295 closed, avg -0.01R, 68% won.
 - 28 Dec 07:00 BTCUSD sell S6 @ 48370.8 SL 48804.36 → closed TP2+BE +0.36R. Reached TP2 then came back to the entry (best 1.7R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 301 closed, avg +0.01R, 69% won.
 - 28 Dec 07:00 XAGUSD sell S6 @ 42.06 SL 42.391 → closed TP3 +0.33R. TP3 after 11 min (best 0.8R, worst -0.1R). Lesson so far: daily bias with the trend: 291 closed, avg -0.02R, 68% won.
-- 28 Dec 07:00 XAUUSD sell S6 @ 3609.5 SL 3624.59 → closed TP3 +0.38R. TP3 after 39 min (best 0.6R, worst -0.1R). Lesson so far: daily bias with the trend: 295 closed, avg -0.01R, 68% won.
