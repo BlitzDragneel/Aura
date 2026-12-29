@@ -14077,7 +14077,8 @@
      "good_until": "2026-12-28T11:45:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|XLMUSDT|2026-12-28T11:25:00+00:00",
@@ -14095,7 +14096,8 @@
      "good_until": "2026-12-28T11:45:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -14136,7 +14138,8 @@
      "ETH": 0.92
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T1227Z-GBPUSD",
@@ -18457,6 +18460,10 @@
     "1h": {
      "BTC": 0.42,
      "ETH": 0.39
+    },
+    "4h": {
+     "BTC": -0.37,
+     "ETH": -0.36
     }
    }
   }
@@ -18530,6 +18537,11 @@
      "ATOM": 0.82,
      "BTC": 0.42,
      "ETH": 0.39
+    },
+    "4h": {
+     "ATOM": 0.44,
+     "BTC": -0.37,
+     "ETH": -0.36
     }
    }
   }
@@ -18799,6 +18811,11 @@
      "XAU": 0.11,
      "BTC": -0.1,
      "ETH": -0.21
+    },
+    "1h": {
+     "XAU": 0.14,
+     "BTC": 0.14,
+     "ETH": 0.09
     }
    }
   }
@@ -18869,6 +18886,11 @@
      "XAU": 0.11,
      "BTC": -0.1,
      "ETH": -0.21
+    },
+    "1h": {
+     "XAU": 0.14,
+     "BTC": 0.14,
+     "ETH": 0.09
     }
    }
   }
@@ -19010,6 +19032,186 @@
     "FIL": 0.4351,
     "BTC": 48333.6,
     "ETH": 1550.36
+   },
+   "after": {
+    "15m": {
+     "FIL": 0.51,
+     "BTC": 0.18,
+     "ETH": 0.16
+    }
+   }
+  }
+ },
+ {
+  "id": "20261229T1155Z-GBPUSD",
+  "utc": "2026-12-29T11:55:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD",
+   "EURUSD"
+  ],
+  "cause": "one_market",
+  "size": "very_strong",
+  "times_usual": 33.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T11:55:20.292737+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "EURUSD": "no candles here for this market",
+    "BTC": {
+     "m5": -0.06,
+     "m15": -0.06,
+     "h1": 0.05,
+     "h4": -0.68,
+     "h24": 0.31,
+     "volume_times_usual": 1.4
+    },
+    "ETH": {
+     "m5": -0.04,
+     "m15": -0.01,
+     "h1": 0.07,
+     "h4": -0.66,
+     "h24": 1.35,
+     "volume_times_usual": 1.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "LTC": 0.247,
+     "ETC": 0.241,
+     "TRX": 0.221,
+     "APT": 0.215,
+     "PEPE": 0.196
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48282.6,
+    "ETH": 1548.84
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261229T1156Z-EURUSD",
+  "utc": "2026-12-29T11:56:00+00:00",
+  "market": "EURUSD",
+  "markets": [
+   "EURUSD",
+   "GBPUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 9.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T12:01:48.937363+00:00",
+   "minutes_after_alarm": 5.8,
+   "saw": {
+    "EURUSD": "no candles here for this market",
+    "GBPUSD": "no candles here for this market",
+    "BTC": {
+     "m5": -0.04,
+     "m15": -0.32,
+     "h1": -0.08,
+     "h4": -0.46,
+     "h24": 0.28,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": -0.05,
+     "m15": -0.32,
+     "h1": -0.01,
+     "h4": -0.48,
+     "h24": 1.31,
+     "volume_times_usual": 1.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.279,
+     "XLM": 0.219,
+     "ETC": 0.214,
+     "LTC": 0.206,
+     "APT": 0.194
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48261.8,
+    "ETH": 1547.94
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261229T1159Z-XAG",
+  "utc": "2026-12-29T11:59:00+00:00",
+  "market": "XAG",
+  "markets": [
+   "XAG"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T12:01:48.938318+00:00",
+   "minutes_after_alarm": 2.8,
+   "saw": {
+    "XAG": {
+     "m5": -0.07,
+     "m15": -0.54,
+     "h1": 0.12,
+     "h4": -0.21,
+     "h24": 1.43,
+     "volume_times_usual": 5.5
+    },
+    "BTC": {
+     "m5": -0.04,
+     "m15": -0.32,
+     "h1": -0.08,
+     "h4": -0.46,
+     "h24": 0.28,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": -0.05,
+     "m15": -0.32,
+     "h1": -0.01,
+     "h4": -0.48,
+     "h24": 1.31,
+     "volume_times_usual": 1.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.279,
+     "XLM": 0.219,
+     "ETC": 0.214,
+     "LTC": 0.206,
+     "APT": 0.194
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "XAG": 42.46,
+    "BTC": 48261.8,
+    "ETH": 1547.94
    },
    "after": {}
   }
