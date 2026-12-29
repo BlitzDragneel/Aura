@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 5:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 5:42 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -8,9 +8,9 @@ Last 30 days: 152 alarms, 43 with a rule firing, 203 early paper trades, average
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 29 Dec 4:33 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | looked, no rule fired |  |  |  |
-| 29 Dec 4:13 AM | GBPUSD: one market, cause unknown | alarm | 18 min later | looked, no rule fired |  |  |  |
-| 29 Dec 4:03 AM | APT: one market, cause unknown | alarm | 28 min later | looked, no rule fired |  |  |  |
+| 29 Dec 4:33 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.33% |  |  |
+| 29 Dec 4:13 AM | GBPUSD: one market, cause unknown | alarm | 18 min later | looked, no rule fired | BTC +0.32% |  |  |
+| 29 Dec 4:03 AM | APT: one market, cause unknown | alarm | 28 min later | looked, no rule fired | +0.18% |  |  |
 | 29 Dec 3:45 AM | ATOM: one market, cause unknown | alarm | 1 min later | looked, no rule fired | +0.82% |  |  |
 | 29 Dec 3:40 AM | OIL: one market, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.42% |  |  |
 | 29 Dec 1:43 AM | USDJPY: one market, cause unknown | strong | 0 min later | looked, no rule fired | BTC -0.51% |  |  |
