@@ -15226,7 +15226,8 @@
      "good_until": "2026-12-28T16:35:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|FILUSDT|2026-12-28T16:20:00+00:00",
@@ -15244,7 +15245,8 @@
      "good_until": "2026-12-28T16:40:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|HBARUSDT|2026-12-28T16:20:00+00:00",
@@ -15262,7 +15264,8 @@
      "good_until": "2026-12-28T16:40:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|XLMUSDT|2026-12-28T16:20:00+00:00",
@@ -15280,7 +15283,8 @@
      "good_until": "2026-12-28T16:40:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|XRPUSDT|2026-12-28T16:20:00+00:00",
@@ -15298,7 +15302,8 @@
      "good_until": "2026-12-28T16:40:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -15322,9 +15327,15 @@
      "LTC": -1.69,
      "BTC": 0.85,
      "ETH": 1.39
+    },
+    "24h": {
+     "LTC": -0.25,
+     "BTC": -0.43,
+     "ETH": 0.35
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T1646Z-day-LTC",
@@ -19762,7 +19773,12 @@
     "BTC": 47996.7,
     "ETH": 1535.83
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "BTC": 0.15,
+     "ETH": 0.35
+    }
+   }
   }
  },
  {
@@ -19823,6 +19839,60 @@
     "UNI": 4.612,
     "BTC": 48069.3,
     "ETH": 1541.18
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261229T1632Z-EURUSD",
+  "utc": "2026-12-29T16:32:00+00:00",
+  "market": "EURUSD",
+  "markets": [
+   "EURUSD"
+  ],
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 14.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T16:32:17.147236+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "EURUSD": "no candles here for this market",
+    "BTC": {
+     "m5": -0.14,
+     "m15": 0.14,
+     "h1": -0.31,
+     "h4": -0.63,
+     "h24": -0.44,
+     "volume_times_usual": 1.4
+    },
+    "ETH": {
+     "m5": -0.02,
+     "m15": 0.34,
+     "h1": -0.3,
+     "h4": -0.56,
+     "h24": 0.47,
+     "volume_times_usual": 1.9
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.25,
+     "FIL": 0.219,
+     "XLM": 0.217,
+     "LTC": 0.197,
+     "ETC": 0.192
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48068.9,
+    "ETH": 1541.24
    },
    "after": {}
   }

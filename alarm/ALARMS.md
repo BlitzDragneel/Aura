@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 12:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 12:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 166 alarms, 43 with a rule firing, 203 early paper trades, average +1.90% after fees on 16 finished.
+Last 30 days: 167 alarms, 43 with a rule firing, 203 early paper trades, average +1.90% after fees on 16 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 29 Dec 12:32 PM | EURUSD: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 29 Dec 12:19 PM | UNI: one market, cause unknown | alarm | 12 min later | looked, no rule fired |  |  |  |
 | 29 Dec 12:03 PM | EURUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
 | 29 Dec 11:55 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | looked, no rule fired |  |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 166 alarms, 43 with a rule firing, 203 early paper trades, average
 | 28 Dec 7:35 PM | ETH, AAVE, LINK, ETC and 4 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | -0.18% | +0.62% |  |
 | 28 Dec 7:33 PM | AAVE, ETH, LINK, ETC and 4 more: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | +0.52% | +3.35% |  |
 | 28 Dec 4:27 PM | ADA: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on HBAR, ETC, XRP | -0.08% | +0.00% |  |
-| 28 Dec 4:07 PM | SOL: one market, cause unknown | alarm | 9 min later | panic5m_watch fired on HBAR, XRP, ETC | -0.17% | +0.87% |  |
