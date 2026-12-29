@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 1000.36,
+ "balance": 992.06,
  "open": [
   {
    "signal": {
@@ -25,36 +25,6 @@
    "lots": 0.01,
    "cell": "V1 against",
    "fill": 3611.9
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S1-1798510500000",
-    "symbol": "XAGUSD",
-    "setup": "S1",
-    "side": "sell",
-    "why": "downtrend, price closed back below its short average after a bounce",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798510500000,
-    "ref_price": 42.01,
-    "stop": 42.236,
-    "targets": [
-     41.92,
-     41.886,
-     41.842
-    ],
-    "R": 0.2257,
-    "basis": null
-   },
-   "placed_ms": 1798510568943,
-   "lots": 0.01,
-   "cell": "S1 with",
-   "fill": 42.1
   },
   {
    "signal": {
@@ -942,6 +912,25 @@
    "R": -0.015,
    "why_in": "stretched far above its 4-hour average",
    "why_out": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 233 closed, avg -0.01R, 64% won."
+  },
+  {
+   "id": "XAGUSD-S1-1798510500000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S1",
+   "cell": "S1 with",
+   "lots": 0.01,
+   "placed_ms": 1798510568943,
+   "fill": 42.1,
+   "stop": 42.236,
+   "outcome": "SL",
+   "closed_ms": 1798511220000,
+   "pips": -16.6,
+   "usd": -8.3,
+   "balance": 992.06,
+   "R": -0.735,
+   "why_in": "downtrend, price closed back below its short average after a bounce",
+   "why_out": "Stopped out after 10 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 591 closed, avg +0.03R, 67% won."
   }
  ],
  "skipped": [

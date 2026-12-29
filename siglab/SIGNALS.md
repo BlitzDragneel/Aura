@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-29 02:18 UTC
+Updated 2026-12-29 02:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -88,14 +88,14 @@ Updated 2026-12-29 02:18 UTC
 | US30 S5 | 14 | 0.414 | 1.36 | 0.714 | PAPER |
 | US30 S6 | 13 | 0.229 | 0.66 | 0.692 | PAPER |
 | US30 S7 | 14 | 0.254 | 0.54 | 0.429 | PAPER |
-| XAGUSD S1 | 43 | -0.003 | -0.03 | 0.605 | PAPER |
+| XAGUSD S1 | 44 | -0.029 | -0.25 | 0.591 | PAPER |
 | XAGUSD S2 | 44 | -0.255 | -2.39 | 0.523 | PAPER |
 | XAGUSD S3 | 42 | 0.038 | 0.38 | 0.643 | PROMISING |
 | XAGUSD S4 | 45 | -0.201 | -2.13 | 0.511 | PAPER |
 | XAGUSD S5 | 26 | -0.065 | -0.49 | 0.654 | PAPER |
 | XAGUSD S6 | 31 | -0.31 | -2.69 | 0.613 | PAPER |
 | XAGUSD S7 | 24 | -0.287 | -1.81 | 0.5 | PAPER |
-| XAUUSD S1 | 43 | 0.146 | 1.44 | 0.767 | PROMISING |
+| XAUUSD S1 | 44 | 0.12 | 1.17 | 0.75 | PROMISING |
 | XAUUSD S2 | 44 | -0.163 | -1.65 | 0.614 | PAPER |
 | XAUUSD S3 | 42 | -0.004 | -0.05 | 0.762 | PAPER |
 | XAUUSD S4 | 44 | 0.063 | 0.62 | 0.705 | PROMISING |
@@ -115,8 +115,8 @@ Updated 2026-12-29 02:18 UTC
 - 29 Dec 02:15 LINKUSD sell S1 @ 7.516 SL 7.5893 → open
 - 29 Dec 02:15 ETHUSD sell S1 @ 1566.0 SL 1579.49 → open
 - 29 Dec 02:15 BTCUSD sell S1 @ 48718.7 SL 49090.84 → open
-- 29 Dec 02:15 XAGUSD sell S1 @ 42.01 SL 42.236 → open
-- 29 Dec 02:15 XAUUSD sell S1 @ 3603.1 SL 3612.76 → open
+- 29 Dec 02:15 XAGUSD sell S1 @ 42.01 SL 42.236 → closed SL -1.13R. Stopped out after 12 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 589 closed, avg +0.03R, 67% won.
+- 29 Dec 02:15 XAUUSD sell S1 @ 3603.1 SL 3612.76 → closed SL -1.02R. Stopped out after 11 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 589 closed, avg +0.03R, 67% won.
 - 29 Dec 02:00 BNBUSD sell S1 @ 461.13 SL 463.84 → open
 - 29 Dec 01:15 SUIUSD buy S4 @ 0.5533 SL 0.54765 → closed TP2+BE +0.29R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 271 closed, avg -0.11R, 65% won.
 - 29 Dec 01:15 SOLUSD buy S4 @ 59.98 SL 59.476 → open
