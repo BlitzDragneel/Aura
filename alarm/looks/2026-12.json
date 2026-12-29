@@ -14801,7 +14801,8 @@
      "good_until": "2026-12-28T14:15:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -19387,6 +19388,60 @@
      "ETH": -0.17
     }
    }
+  }
+ },
+ {
+  "id": "20261229T1419Z-GBPUSD",
+  "utc": "2026-12-29T14:19:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 19.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T14:31:50.395979+00:00",
+   "minutes_after_alarm": 12.8,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "BTC": {
+     "m5": 0.17,
+     "m15": 0.17,
+     "h1": 0.33,
+     "h4": -0.41,
+     "h24": -0.09,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": 0.12,
+     "m15": 0.3,
+     "h1": 0.3,
+     "h4": -0.35,
+     "h24": 1.03,
+     "volume_times_usual": 1.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.265,
+     "XLM": 0.221,
+     "ETC": 0.216,
+     "SEI": 0.215,
+     "LTC": 0.214
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48362.8,
+    "ETH": 1551.91
+   },
+   "after": {}
   }
  }
 ]
