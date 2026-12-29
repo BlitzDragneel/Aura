@@ -1,0 +1,238 @@
+{
+  "paper_only": true,
+  "checked_at": "2026-12-29T07:19:00Z",
+  "tree": "9bdf257b0969cc9a82b50b7490f4b9d7bac2c970",
+  "home_blob": "ee65ea4031d2e3fdeb31e202a359efb5766e17ee",
+  "scope": "12 newly closed recorded paper rows after prior check; not an equity curve or independent test",
+  "distinct_symbols": 5,
+  "duplicate_symbols": 4,
+  "new": {
+    "n": 12,
+    "wins": 12,
+    "avg_net": 2.6749799999999997,
+    "proxy_n": 12,
+    "proxy_avg": 2.7517366666666665,
+    "proxy_wins": 12,
+    "entry_times": [
+      "2026-12-28T06:45:00+00:00",
+      "2026-12-28T07:10:00+00:00",
+      "2026-12-28T07:15:00+00:00"
+    ],
+    "exit_times": [
+      "2026-12-29T06:45:00+00:00",
+      "2026-12-29T07:10:00+00:00",
+      "2026-12-29T07:15:00+00:00"
+    ],
+    "same_declared_source": 12
+  },
+  "by_strategy": {
+    "panic15m_watch": {
+      "n": 4,
+      "wins": 4,
+      "avg_net": 2.36268,
+      "proxy_n": 4,
+      "proxy_avg": 2.515555,
+      "proxy_wins": 4,
+      "entry_times": [
+        "2026-12-28T06:45:00+00:00",
+        "2026-12-28T07:15:00+00:00"
+      ],
+      "exit_times": [
+        "2026-12-29T06:45:00+00:00",
+        "2026-12-29T07:15:00+00:00"
+      ],
+      "same_declared_source": 4
+    },
+    "panic5m_watch": {
+      "n": 5,
+      "wins": 5,
+      "avg_net": 2.916228,
+      "proxy_n": 5,
+      "proxy_avg": 2.9786080000000004,
+      "proxy_wins": 5,
+      "entry_times": [
+        "2026-12-28T07:10:00+00:00",
+        "2026-12-28T07:15:00+00:00"
+      ],
+      "exit_times": [
+        "2026-12-29T07:10:00+00:00",
+        "2026-12-29T07:15:00+00:00"
+      ],
+      "same_declared_source": 5
+    },
+    "breadth15m_watch": {
+      "n": 3,
+      "wins": 3,
+      "avg_net": 2.6893,
+      "proxy_n": 3,
+      "proxy_avg": 2.6885266666666667,
+      "proxy_wins": 3,
+      "entry_times": [
+        "2026-12-28T07:15:00+00:00"
+      ],
+      "exit_times": [
+        "2026-12-29T07:15:00+00:00"
+      ],
+      "same_declared_source": 3
+    }
+  },
+  "rows": [
+    {
+      "id": "84966f39b7cc4995",
+      "strategy": "panic15m_watch",
+      "entry_time": "2026-12-28T06:45:00+00:00",
+      "exit_time": "2026-12-29T06:45:00+00:00",
+      "entry_acted_at": "2026-12-28T06:46:35.325866+00:00",
+      "exit_acted_at": "2026-12-29T06:46:01.741409+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 1.97702,
+      "proxy_percent_notional": 1.25658,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    },
+    {
+      "id": "2e2cb3a4fdbe446e",
+      "strategy": "panic5m_watch",
+      "entry_time": "2026-12-28T07:10:00+00:00",
+      "exit_time": "2026-12-29T07:10:00+00:00",
+      "entry_acted_at": "2026-12-28T07:16:14.506923+00:00",
+      "exit_acted_at": "2026-12-29T07:16:07.126948+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 3.29364,
+      "proxy_percent_notional": 3.64664,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    },
+    {
+      "id": "db746bbf14784dbf",
+      "strategy": "panic5m_watch",
+      "entry_time": "2026-12-28T07:10:00+00:00",
+      "exit_time": "2026-12-29T07:10:00+00:00",
+      "entry_acted_at": "2026-12-28T07:16:14.703136+00:00",
+      "exit_acted_at": "2026-12-29T07:16:07.338181+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 1.4563000000000001,
+      "proxy_percent_notional": 1.90246,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    },
+    {
+      "id": "d46930fc3e204242",
+      "strategy": "panic15m_watch",
+      "entry_time": "2026-12-28T07:15:00+00:00",
+      "exit_time": "2026-12-29T07:15:00+00:00",
+      "entry_acted_at": "2026-12-28T07:16:14.962738+00:00",
+      "exit_acted_at": "2026-12-29T07:16:07.785799+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 3.1134399999999998,
+      "proxy_percent_notional": 3.2565399999999998,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    },
+    {
+      "id": "4caa840abc324d39",
+      "strategy": "panic15m_watch",
+      "entry_time": "2026-12-28T07:15:00+00:00",
+      "exit_time": "2026-12-29T07:15:00+00:00",
+      "entry_acted_at": "2026-12-28T07:16:15.174651+00:00",
+      "exit_acted_at": "2026-12-29T07:16:08.136005+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 3.07932,
+      "proxy_percent_notional": 3.64664,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    },
+    {
+      "id": "e3b07d09acbc475c",
+      "strategy": "panic15m_watch",
+      "entry_time": "2026-12-28T07:15:00+00:00",
+      "exit_time": "2026-12-29T07:15:00+00:00",
+      "entry_acted_at": "2026-12-28T07:16:15.366783+00:00",
+      "exit_acted_at": "2026-12-29T07:16:08.339296+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 1.2809400000000002,
+      "proxy_percent_notional": 1.90246,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    },
+    {
+      "id": "2174f047f8cf4ffb",
+      "strategy": "panic5m_watch",
+      "entry_time": "2026-12-28T07:15:00+00:00",
+      "exit_time": "2026-12-29T07:15:00+00:00",
+      "entry_acted_at": "2026-12-28T07:16:15.555608+00:00",
+      "exit_acted_at": "2026-12-29T07:16:08.720348+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 2.35474,
+      "proxy_percent_notional": 2.6495400000000005,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    },
+    {
+      "id": "e8bc6600c9d84ec5",
+      "strategy": "panic5m_watch",
+      "entry_time": "2026-12-28T07:15:00+00:00",
+      "exit_time": "2026-12-29T07:15:00+00:00",
+      "entry_acted_at": "2026-12-28T07:16:15.738324+00:00",
+      "exit_acted_at": "2026-12-29T07:16:09.081557+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 3.4497,
+      "proxy_percent_notional": 3.27768,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    },
+    {
+      "id": "1535d685e77f4416",
+      "strategy": "panic5m_watch",
+      "entry_time": "2026-12-28T07:15:00+00:00",
+      "exit_time": "2026-12-29T07:15:00+00:00",
+      "entry_acted_at": "2026-12-28T07:16:15.920767+00:00",
+      "exit_acted_at": "2026-12-29T07:16:09.294553+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 4.0267599999999995,
+      "proxy_percent_notional": 3.4167199999999993,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    },
+    {
+      "id": "d91f561e35d24077",
+      "strategy": "breadth15m_watch",
+      "entry_time": "2026-12-28T07:15:00+00:00",
+      "exit_time": "2026-12-29T07:15:00+00:00",
+      "entry_acted_at": "2026-12-28T07:16:16.159319+00:00",
+      "exit_acted_at": "2026-12-29T07:16:09.668683+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 1.7461600000000002,
+      "proxy_percent_notional": 1.87106,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    },
+    {
+      "id": "ac20ceaeca1b404f",
+      "strategy": "breadth15m_watch",
+      "entry_time": "2026-12-28T07:15:00+00:00",
+      "exit_time": "2026-12-29T07:15:00+00:00",
+      "entry_acted_at": "2026-12-28T07:16:16.351123+00:00",
+      "exit_acted_at": "2026-12-29T07:16:10.061702+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 2.7112000000000003,
+      "proxy_percent_notional": 2.61756,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    },
+    {
+      "id": "4e9d9c00762a4516",
+      "strategy": "breadth15m_watch",
+      "entry_time": "2026-12-28T07:15:00+00:00",
+      "exit_time": "2026-12-29T07:15:00+00:00",
+      "entry_acted_at": "2026-12-28T07:16:16.546317+00:00",
+      "exit_acted_at": "2026-12-29T07:16:10.433543+00:00",
+      "exit_reason": "time",
+      "net_percent_notional": 3.6105399999999994,
+      "proxy_percent_notional": 3.5769600000000006,
+      "same_source": true,
+      "source_declared": "okx-swap"
+    }
+  ],
+  "interpretation": "All 12 timeout rows were positive on stored notional and stored proxy. Five unique symbols, three entry timestamps within 30 minutes, same UTC day; duplicated exposure across strategies and shared market move, not 12 independent wins. Two detected over 300 seconds after recorded entry, source labels only, no actual receipts/fills or funding verification. No new prices, no signal or promotion."
+}
