@@ -10546,7 +10546,8 @@
      "good_until": "2026-12-28T07:30:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -11559,7 +11560,8 @@
      "good_until": "2026-12-28T07:35:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|TIAUSDT|2026-12-28T07:15:00+00:00",
@@ -11577,7 +11579,8 @@
      "good_until": "2026-12-28T07:35:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|XRPUSDT|2026-12-28T07:15:00+00:00",
@@ -11595,7 +11598,8 @@
      "good_until": "2026-12-28T07:35:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -11619,9 +11623,15 @@
      "DOT": -0.08,
      "BTC": 0.82,
      "ETH": 0.28
+    },
+    "24h": {
+     "DOT": 0.47,
+     "BTC": 1.95,
+     "ETH": 2.36
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T0745Z-OIL",
@@ -18208,6 +18218,122 @@
      "ETH": -0.71
     }
    }
+  }
+ },
+ {
+  "id": "20261229T0740Z-OIL",
+  "utc": "2026-12-29T07:40:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.2,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T07:46:11.317751+00:00",
+   "minutes_after_alarm": 6.2,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": -0.33,
+     "m15": -0.5,
+     "h1": -0.8,
+     "h4": -1.15,
+     "h24": 1.82,
+     "volume_times_usual": 3.6
+    },
+    "ETH": {
+     "m5": -0.39,
+     "m15": -0.6,
+     "h1": -0.94,
+     "h4": -1.6,
+     "h24": 2.34,
+     "volume_times_usual": 5.1
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.275,
+     "LTC": 0.228,
+     "DOT": 0.205,
+     "ETC": 0.194,
+     "SEI": 0.19
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48599.9,
+    "ETH": 1558.55
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261229T0745Z-ATOM",
+  "utc": "2026-12-29T07:45:00+00:00",
+  "market": "ATOM",
+  "markets": [
+   "ATOM"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.1,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T07:46:11.318784+00:00",
+   "minutes_after_alarm": 1.2,
+   "saw": {
+    "ATOM": {
+     "m5": -0.54,
+     "m15": -0.46,
+     "h1": -0.34,
+     "h4": -1.06,
+     "h24": 1.14,
+     "volume_times_usual": 3.4
+    },
+    "BTC": {
+     "m5": -0.33,
+     "m15": -0.5,
+     "h1": -0.8,
+     "h4": -1.15,
+     "h24": 1.82,
+     "volume_times_usual": 3.6
+    },
+    "ETH": {
+     "m5": -0.39,
+     "m15": -0.6,
+     "h1": -0.94,
+     "h4": -1.6,
+     "h24": 2.34,
+     "volume_times_usual": 5.1
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.275,
+     "LTC": 0.228,
+     "DOT": 0.205,
+     "ETC": 0.194,
+     "SEI": 0.19
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ATOM": 0.9045,
+    "BTC": 48599.9,
+    "ETH": 1558.55
+   },
+   "after": {}
   }
  }
 ]
