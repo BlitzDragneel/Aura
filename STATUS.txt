@@ -1,4 +1,4 @@
-Updated 2026-12-29 05:16 UTC - paper only, no keys, no real orders
+Updated 2026-12-29 05:31 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -1726,52 +1726,6 @@ Updated 2026-12-29 05:16 UTC - paper only, no keys, no real orders
  "today_pnl_paper": -0.076511,
  "recent_log": [
   {
-   "t": "2026-12-29T05:03:21Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "BEATUSDT",
-   "kind": "limit",
-   "qty": 116.70074,
-   "price": 0.04284463,
-   "ref": 0.0441,
-   "stop": 0.02142232,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-29T08:00:00+00:00",
-   "why": "r24 -11.8% <= own q10 -6.2%; sigma 1.44%"
-  },
-  {
-   "t": "2026-12-29T05:03:21Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "ZILUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-29T05:03:21Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "AIUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-29T05:03:21Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "NMRUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
    "t": "2026-12-29T05:03:24Z",
    "event": "ignored_busy",
    "rule": "panic15m_watch",
@@ -1808,6 +1762,34 @@ Updated 2026-12-29 05:16 UTC - paper only, no keys, no real orders
   },
   {
    "t": "2026-12-29T05:16:03Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "LTCUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-29T05:31:08Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "LTCUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-29T05:31:08Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "LTCUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-29T05:31:09Z",
+   "event": "ignored_busy",
+   "rule": "panic15m_watch",
+   "sym": "LTCUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-29T05:31:09Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "LTCUSDT",
