@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 1000.53,
+ "balance": 1000.36,
  "open": [
   {
    "signal": {
@@ -25,35 +25,6 @@
    "lots": 0.01,
    "cell": "V1 against",
    "fill": 3611.9
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S3-1798506900000",
-    "symbol": "XAGUSD",
-    "setup": "S3",
-    "side": "sell",
-    "why": "stretched far above its 4-hour average",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798506900000,
-    "ref_price": 42.4,
-    "stop": 42.606,
-    "targets": [
-     42.31,
-     42.279,
-     42.242
-    ],
-    "R": 0.2057,
-    "basis": null
-   },
-   "placed_ms": 1798506971305,
-   "lots": 0.01,
-   "cell": "S3 with"
   }
  ],
  "closed": [
@@ -892,6 +863,25 @@
    "R": 0.494,
    "why_in": "with the 3-day drift",
    "why_out": "Reached TP2 then came back to the entry (best 1.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 304 closed, avg +0.01R, 69% won."
+  },
+  {
+   "id": "XAGUSD-S3-1798506900000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S3",
+   "cell": "S3 with",
+   "lots": 0.01,
+   "placed_ms": 1798506971305,
+   "fill": 42.39,
+   "stop": 42.606,
+   "outcome": "TP1+BE",
+   "closed_ms": 1798507680000,
+   "pips": -0.3,
+   "usd": -0.17,
+   "balance": 1000.36,
+   "R": -0.015,
+   "why_in": "stretched far above its 4-hour average",
+   "why_out": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 233 closed, avg -0.01R, 64% won."
   }
  ],
  "skipped": [
