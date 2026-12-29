@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-29 10:01 UTC
+Updated 2026-12-29 10:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -16,7 +16,7 @@ Updated 2026-12-29 10:01 UTC
 | AVAXUSD S3 | 43 | 0.048 | 0.39 | 0.698 | PROMISING |
 | AVAXUSD S4 | 44 | 0.088 | 0.76 | 0.727 | PROMISING |
 | AVAXUSD S5 | 28 | -0.173 | -1.29 | 0.643 | PAPER |
-| AVAXUSD S6 | 31 | -0.051 | -0.32 | 0.613 | PAPER |
+| AVAXUSD S6 | 32 | -0.037 | -0.24 | 0.625 | PAPER |
 | AVAXUSD S7 | 20 | -0.053 | -0.28 | 0.65 | PAPER |
 | BNBUSD S1 | 44 | -0.121 | -0.86 | 0.568 | PAPER |
 | BNBUSD S2 | 44 | 0.173 | 1.63 | 0.818 | PROMISING |
@@ -144,7 +144,7 @@ Updated 2026-12-29 10:01 UTC
 - 29 Dec 07:00 SUIUSD sell S6 @ 0.5609 SL 0.566736 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 311 closed, avg +0.01R, 69% won.
 - 29 Dec 07:00 LTCUSD sell S6 @ 39.78 SL 40.129 → closed TP2+BE +0.45R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 311 closed, avg +0.01R, 69% won.
 - 29 Dec 07:00 LINKUSD sell S6 @ 7.65 SL 7.7289 → closed TP2+BE +0.31R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 311 closed, avg +0.01R, 69% won.
-- 29 Dec 07:00 AVAXUSD sell S6 @ 5.622 SL 5.6654 → open
+- 29 Dec 07:00 AVAXUSD sell S6 @ 5.622 SL 5.6654 → closed TP2+BE +0.41R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 314 closed, avg +0.01R, 69% won.
 - 29 Dec 07:00 ADAUSD sell S6 @ 0.1242 SL 0.125314 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 304 closed, avg +0.01R, 69% won.
 - 29 Dec 07:00 DOGEUSD sell S6 @ 0.04742 SL 0.047801 → closed TP3 +1.10R. TP3 after 67 min (best 2.4R, worst -0.1R). Lesson so far: daily bias with the trend: 307 closed, avg +0.00R, 69% won.
 - 29 Dec 07:00 XRPUSD sell S6 @ 0.7668 SL 0.771907 → closed TP3 +1.21R. TP3 after 67 min (best 2.1R, worst -0.0R). Lesson so far: daily bias with the trend: 307 closed, avg +0.00R, 69% won.
