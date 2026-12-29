@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-29 22:16 UTC
+Updated 2026-12-29 22:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -52,7 +52,7 @@ Updated 2026-12-29 22:16 UTC
 | LINKUSD S4 | 44 | 0.012 | 0.1 | 0.682 | PROMISING |
 | LINKUSD S5 | 28 | 0.129 | 0.8 | 0.714 | PROMISING |
 | LINKUSD S6 | 32 | -0.108 | -0.81 | 0.656 | PAPER |
-| LINKUSD S7 | 23 | 0.016 | 0.1 | 0.739 | PROMISING |
+| LINKUSD S7 | 24 | -0.029 | -0.19 | 0.708 | PAPER |
 | LTCUSD S1 | 45 | 0.092 | 0.74 | 0.711 | PROMISING |
 | LTCUSD S2 | 44 | -0.252 | -2.12 | 0.545 | PAPER |
 | LTCUSD S3 | 39 | -0.003 | -0.02 | 0.667 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-29 22:16 UTC
 
 ## Latest signals
 
-- 29 Dec 18:30 LINKUSD sell S7 @ 7.357 SL 7.4315 → open
+- 29 Dec 18:30 LINKUSD sell S7 @ 7.357 SL 7.4315 → closed SL -1.06R. Stopped out after 231 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 187 closed, avg +0.12R, 72% won.
 - 29 Dec 10:45 XAUUSD buy S3 @ 3597.2 SL 3586.54 → closed TP2+BE +0.20R. Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 323 closed, avg -0.05R, 66% won.
 - 29 Dec 08:45 SOLUSD buy S1 @ 60.0 SL 59.526 → closed SL -1.08R. Stopped out after 118 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: trend pullback with the trend: 599 closed, avg +0.02R, 66% won.
 - 29 Dec 07:45 SUIUSD sell S2 @ 0.5566 SL 0.562436 → closed TP2+BE +0.51R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 344 closed, avg +0.11R, 75% won.

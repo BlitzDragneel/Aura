@@ -137329,14 +137329,22 @@
     7.2266
    ],
    "R": 0.0745,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-29",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 7.356,
+   "outcome": "SL",
+   "R_ladder": -1.058,
+   "R_tp1": -1.058,
+   "pips": -108.6,
+   "closed_ms": 1798582860000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 231 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 187 closed, avg +0.12R, 72% won."
   }
  ],
  "sent_day": {},
@@ -137728,12 +137736,12 @@
     "grade": "PAPER"
    },
    "LINKUSD S7": {
-    "n": 23,
-    "avg_R": 0.016,
-    "t": 0.1,
-    "win": 0.739,
-    "total_R": 0.36,
-    "grade": "PROMISING"
+    "n": 24,
+    "avg_R": -0.029,
+    "t": -0.19,
+    "win": 0.708,
+    "total_R": -0.7,
+    "grade": "PAPER"
    },
    "LTCUSD S1": {
     "n": 45,
@@ -138228,21 +138236,21 @@
     "total_R": -16.8
    },
    "S7": {
-    "n": 293,
-    "avg_R": 0.022,
-    "t": 0.44,
-    "win": 0.679,
-    "total_R": 6.4
+    "n": 294,
+    "avg_R": 0.018,
+    "t": 0.37,
+    "win": 0.677,
+    "total_R": 5.34
    }
   },
   "all": {
-   "n": 3476,
-   "avg_R": -0.011,
-   "t": -0.83,
+   "n": 3477,
+   "avg_R": -0.012,
+   "t": -0.85,
    "win": 0.666,
-   "total_R": -39.43
+   "total_R": -40.49
   },
-  "open": 1
+  "open": 0
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -138722,11 +138730,11 @@
    "total_R": 2.87
   },
   "S7 | New York": {
-   "n": 154,
-   "avg_R": -0.099,
-   "t": -1.3,
-   "win": 0.591,
-   "total_R": -15.2
+   "n": 155,
+   "avg_R": -0.105,
+   "t": -1.39,
+   "win": 0.587,
+   "total_R": -16.25
   },
   "S7 | against trend": {
    "n": 106,
@@ -138757,18 +138765,18 @@
    "total_R": 5.37
   },
   "S7 | normal": {
-   "n": 176,
-   "avg_R": 0.027,
-   "t": 0.46,
-   "win": 0.688,
-   "total_R": 4.79
+   "n": 177,
+   "avg_R": 0.021,
+   "t": 0.35,
+   "win": 0.684,
+   "total_R": 3.73
   },
   "S7 | vol high": {
-   "n": 126,
-   "avg_R": 0.105,
-   "t": 1.3,
-   "win": 0.706,
-   "total_R": 13.23
+   "n": 127,
+   "avg_R": 0.096,
+   "t": 1.19,
+   "win": 0.701,
+   "total_R": 12.17
   },
   "S7 | vol low": {
    "n": 11,
@@ -138785,24 +138793,15 @@
    "total_R": -2.39
   },
   "S7 | with trend": {
-   "n": 187,
-   "avg_R": 0.123,
-   "t": 1.96,
-   "win": 0.722,
-   "total_R": 23.08
+   "n": 188,
+   "avg_R": 0.117,
+   "t": 1.86,
+   "win": 0.718,
+   "total_R": 22.02
   }
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S7 against": {
-   "state": "muted",
-   "n": 45,
-   "avg_R": -0.181,
-   "t": -1.71,
-   "win": 0.511,
-   "total_R": -8.15,
-   "signals": 106
-  },
   "S4 against": {
    "state": "muted",
    "n": 113,
@@ -138820,6 +138819,15 @@
    "win": 0.492,
    "total_R": -30.6,
    "signals": 253
+  },
+  "S7 against": {
+   "state": "muted",
+   "n": 45,
+   "avg_R": -0.181,
+   "t": -1.71,
+   "win": 0.511,
+   "total_R": -8.15,
+   "signals": 106
   }
  },
  "adapt_log": [
