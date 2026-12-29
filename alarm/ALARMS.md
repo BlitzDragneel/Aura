@@ -1,26 +1,30 @@
 # Alarms and what the paper bot did
-Updated 28 Dec 11:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 12:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 141 alarms, 42 with a rule firing, 202 early paper trades, average -2.22% after fees on 1 finished.
+Last 30 days: 145 alarms, 43 with a rule firing, 203 early paper trades, average -2.22% after fees on 1 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 28 Dec 11:50 PM | INJ: one market, cause unknown | strong | 12 min later | looked, no rule fired |  |  |  |
+| 28 Dec 11:46 PM | SUI, NEAR, INJ, DOGE and 4 more: several coins together, cause unknown | alarm | 16 min later | looked, no rule fired |  |  |  |
+| 28 Dec 11:45 PM | INJ, NEAR, DOGE, LINK and 4 more: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
+| 28 Dec 11:40 PM | UNI: one market, cause unknown | alarm | 22 min later | panic_h1 fired on INIT |  |  |  |
 | 28 Dec 11:12 PM | ATOM: one market, cause unknown | alarm | 4 min later | looked, no rule fired |  |  |  |
-| 28 Dec 10:34 PM | HBAR, XLM, BCH, ETC and 1 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired |  |  |  |
-| 28 Dec 10:32 PM | XLM, BCH, ETC, TIA and 1 more: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
+| 28 Dec 10:34 PM | HBAR, XLM, BCH, ETC and 1 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | +1.42% |  |  |
+| 28 Dec 10:32 PM | XLM, BCH, ETC, TIA and 1 more: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | +0.32% |  |  |
 | 28 Dec 9:18 PM | UNI: one market, cause unknown | strong | 0 min later | looked, no rule fired | -0.45% |  |  |
 | 28 Dec 9:10 PM | OIL: one market, cause unknown | alarm | 7 min later | looked, no rule fired | BTC -0.79% |  |  |
 | 28 Dec 8:08 PM | DOT, XLM: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.54% |  |  |
 | 28 Dec 8:07 PM | XLM, DOT: several coins together, cause unknown | alarm | 9 min later | looked, no rule fired | +0.29% |  |  |
 | 28 Dec 7:55 PM | AAVE: one market, cause unknown | strong | 7 min later | looked, no rule fired | -0.91% |  |  |
-| 28 Dec 7:51 PM | AAVE, TIA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | -0.64% |  |  |
+| 28 Dec 7:51 PM | AAVE, TIA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | -0.64% | +1.96% |  |
 | 28 Dec 7:49 PM | TIA, NEAR, AAVE: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | -1.44% |  |  |
 | 28 Dec 7:48 PM | NEAR, TIA: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | -1.04% |  |  |
-| 28 Dec 7:35 PM | ETH, AAVE, LINK, ETC and 4 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | -0.18% |  |  |
-| 28 Dec 7:33 PM | AAVE, ETH, LINK, ETC and 4 more: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | +0.52% |  |  |
+| 28 Dec 7:35 PM | ETH, AAVE, LINK, ETC and 4 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | -0.18% | +0.62% |  |
+| 28 Dec 7:33 PM | AAVE, ETH, LINK, ETC and 4 more: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | +0.52% | +3.35% |  |
 | 28 Dec 4:27 PM | ADA: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on HBAR, ETC, XRP | -0.08% | +0.00% |  |
 | 28 Dec 4:07 PM | SOL: one market, cause unknown | alarm | 9 min later | panic5m_watch fired on HBAR, XRP, ETC | -0.17% | +0.87% |  |
 | 28 Dec 3:45 PM | TRX: one market, cause unknown | strong | 1 min later | looked, no rule fired | -0.12% | -0.02% |  |
@@ -44,7 +48,3 @@ Last 30 days: 141 alarms, 42 with a rule firing, 202 early paper trades, average
 | 28 Dec 5:24 AM | APT: one market, cause unknown | alarm | 7 min later | looked, no rule fired | -0.34% | -0.58% |  |
 | 28 Dec 5:17 AM | EURUSD: one market, cause unknown | alarm | 14 min later | panic5m_watch fired on HBAR, FIL, LINK, UNI, XLM, DOT, SUI | BTC -0.16% | BTC +0.39% |  |
 | 28 Dec 4:01 AM | OIL: one market, cause unknown | strong | 1 min later | panic5m_watch fired on ATOM, DOT, LINK, SUI, XRP, AAVE | BTC +0.45% | BTC +0.31% |  |
-| 28 Dec 3:45 AM | OIL: one market, cause unknown | alarm | 1 min later | panic5m_watch fired on DOT, LINK, NEAR, SUI, XRP, AAVE, ADA, AVAX, BCH, BNB, DOGE, ETC, FIL, TIA, XLM; breadth15m_watch fired on INJ; panic15m_watch fired on AAVE, ADA, AVAX, BCH, BNB, DOGE, ETC, FIL, LINK, NEAR, SUI, TIA, XLM, XRP | BTC +0.92% | BTC +1.15% |  |
-| 28 Dec 3:20 AM | DOT: one market, cause unknown | strong | 12 min later | panic5m_watch fired on LINK, TIA, XRP | -0.84% | -0.08% |  |
-| 28 Dec 3:15 AM | EURUSD, BTC, ETH, BNB and 25 more: most markets at once | strong | 1 min later | looked, no rule fired | BTC +0.02% | BTC +0.78% |  |
-| 28 Dec 3:14 AM | GBPUSD, FIL, SEI, BTC and 25 more: most markets at once | very strong | 2 min later | looked, no rule fired | BTC +0.02% | BTC +0.78% |  |
