@@ -1,4 +1,4 @@
-Updated 2026-12-29 01:16 UTC - paper only, no keys, no real orders
+Updated 2026-12-29 01:31 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -1748,33 +1748,6 @@ Updated 2026-12-29 01:16 UTC - paper only, no keys, no real orders
    "event": "order",
    "mode": "paper",
    "rule": "upscout_watch",
-   "sym": "LTCUSDT",
-   "kind": "market",
-   "qty": 0.126136,
-   "price": null,
-   "ref": 39.64,
-   "stop": 19.82,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-29T02:00:00+00:00",
-   "why": "p_up_move 0.296 >= top-2% threshold 0.284"
-  },
-  {
-   "t": "2026-12-29T01:01:31Z",
-   "event": "filled",
-   "mode": "paper",
-   "strategy": "upscout_watch",
-   "sym": "LTCUSDT",
-   "qty": 0.126136,
-   "price": 39.64,
-   "exit_due": "2026-12-30T01:00:00+00:00",
-   "stop": 19.82
-  },
-  {
-   "t": "2026-12-29T01:01:31Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "upscout_watch",
    "sym": "APTUSDT",
    "kind": "market",
    "qty": 15.281174,
@@ -1834,6 +1807,20 @@ Updated 2026-12-29 01:16 UTC - paper only, no keys, no real orders
   },
   {
    "t": "2026-12-29T01:16:02Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "LTCUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-29T01:31:15Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "LTCUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-29T01:31:15Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "LTCUSDT",
