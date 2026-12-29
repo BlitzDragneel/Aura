@@ -1,4 +1,4 @@
-Updated 2026-12-29 19:31 UTC - paper only, no keys, no real orders
+Updated 2026-12-29 19:46 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -84,53 +84,6 @@ Updated 2026-12-29 19:31 UTC - paper only, no keys, no real orders
    "entry_bar": "2026-12-01T23:00:00+00:00",
    "tf": "1h",
    "src_tf": "1h"
-  },
-  {
-   "id": "47b230ab5fa24cc8",
-   "strategy": "panic5m_watch",
-   "sym": "FILUSDT",
-   "side": "long",
-   "qty": 12.195915,
-   "entry": 0.40997334,
-   "entry_time": "2026-12-28T19:40:00+00:00",
-   "exit_due": "2026-12-29T19:40:00+00:00",
-   "stop_price": 0.20498667,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "limit",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r288 -6.64% <= own q10 -5.83%; sigma 0.208%",
-   "entry_bar": "2026-12-28T19:35:00+00:00",
-   "tf": "5m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-28T19:31:13.479151+00:00",
-    "enters": "if it falls to 0.4100 before Dec 28, 3:40 PM",
-    "why": "fell 6.6% in 24 hours, among its own worst tenth of days (5.8% or more). Such falls often overshoot",
-    "out": "at 0.2050 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "70 won, 151 lost, -2.17% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-28T19:46:21.457249+00:00",
-   "entry_late_min": 6.4,
-   "entry_reach_price": 0.4096,
-   "entry_source": "okx-swap",
-   "entry_now_price": 0.4094,
-   "entry_now_source": "okx-swap",
-   "order_written_at": "2026-12-28T19:31:13.479138+00:00",
-   "fill_until": "2026-12-28T19:40:00+00:00",
-   "order_written": "before"
   },
   {
    "id": "51bdb293936548e6",
@@ -409,19 +362,9 @@ Updated 2026-12-29 19:31 UTC - paper only, no keys, no real orders
    "order_written": "during"
   }
  ],
- "closed_trades": 950,
- "today_pnl_paper": 2.394836,
+ "closed_trades": 951,
+ "today_pnl_paper": 2.591674,
  "recent_log": [
-  {
-   "t": "2026-12-29T19:01:45Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "HYPEUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
   {
    "t": "2026-12-29T19:01:45Z",
    "event": "refused",
@@ -505,6 +448,16 @@ Updated 2026-12-29 19:31 UTC - paper only, no keys, no real orders
    "reasons": [
     "3 positions/orders already open (max 3)"
    ]
+  },
+  {
+   "t": "2026-12-29T19:46:07Z",
+   "event": "closed",
+   "mode": "paper",
+   "strategy": "panic5m_watch",
+   "sym": "FILUSDT",
+   "price": 0.4264,
+   "reason": "time",
+   "pnl_usdt": 0.196838
   }
  ]
 }
