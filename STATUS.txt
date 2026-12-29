@@ -1,4 +1,4 @@
-Updated 2026-12-29 12:31 UTC - paper only, no keys, no real orders
+Updated 2026-12-29 12:46 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -123,50 +123,6 @@ Updated 2026-12-29 12:31 UTC - paper only, no keys, no real orders
    "entry_bar": "2026-12-01T23:00:00+00:00",
    "tf": "1h",
    "src_tf": "1h"
-  },
-  {
-   "id": "9f01201a90794d0f",
-   "strategy": "breadth15m_watch",
-   "sym": "LTCUSDT",
-   "side": "long",
-   "qty": 0.124441,
-   "entry": 40.18,
-   "entry_time": "2026-12-28T12:45:00+00:00",
-   "exit_due": "2026-12-29T12:45:00+00:00",
-   "stop_price": 20.09,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "market",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "r96 -6.22% <= own q5; breadth 40% of the 30 coins in their bottom 10%",
-   "entry_bar": "2026-12-28T12:30:00+00:00",
-   "tf": "15m",
-   "src_tf": "5m",
-   "plan": {
-    "written": "2026-12-28T12:46:23.455031+00:00",
-    "enters": "at once, near 40.18",
-    "why": "fell 6.2% in 24 hours while 40% of all coins were having one of their worst days. Panic across the market often bounces",
-    "out": "at 20.09 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "78 won, 122 lost, -1.51% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-28T12:46:23.455678+00:00",
-   "entry_late_min": 1.4,
-   "entry_reach_price": 40.18,
-   "entry_source": "okx-swap",
-   "entry_now_price": 40.19,
-   "entry_now_source": "okx-swap"
   },
   {
    "id": "a22778ffc2be4e1e",
@@ -815,19 +771,9 @@ Updated 2026-12-29 12:31 UTC - paper only, no keys, no real orders
    "order_written": "before"
   }
  ],
- "closed_trades": 941,
- "today_pnl_paper": 1.989525,
+ "closed_trades": 942,
+ "today_pnl_paper": 1.958392,
  "recent_log": [
-  {
-   "t": "2026-12-29T11:01:46Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "BANDUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
   {
    "t": "2026-12-29T12:01:34Z",
    "event": "closed",
@@ -911,6 +857,16 @@ Updated 2026-12-29 12:31 UTC - paper only, no keys, no real orders
    "price": 39.76,
    "reason": "time",
    "pnl_usdt": -0.05665
+  },
+  {
+   "t": "2026-12-29T12:46:13Z",
+   "event": "closed",
+   "mode": "paper",
+   "strategy": "breadth15m_watch",
+   "sym": "LTCUSDT",
+   "price": 39.97,
+   "reason": "time",
+   "pnl_usdt": -0.031133
   }
  ]
 }
