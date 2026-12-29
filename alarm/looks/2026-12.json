@@ -14897,7 +14897,8 @@
      "good_until": "2026-12-28T15:05:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|XLMUSDT|2026-12-28T14:45:00+00:00",
@@ -14915,7 +14916,8 @@
      "good_until": "2026-12-28T15:05:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|XRPUSDT|2026-12-28T14:45:00+00:00",
@@ -14933,7 +14935,8 @@
      "good_until": "2026-12-28T15:05:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -14953,9 +14956,14 @@
     "4h": {
      "BTC": -0.08,
      "ETH": 0.09
+    },
+    "24h": {
+     "BTC": -0.08,
+     "ETH": 0.98
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T1513Z-OIL",
@@ -19518,7 +19526,13 @@
     "BTC": 48294.2,
     "ETH": 1549.52
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "FIL": -0.73,
+     "BTC": 0.11,
+     "ETH": 0.08
+    }
+   }
   }
  },
  {
@@ -19583,7 +19597,13 @@
     "BTC": 48294.2,
     "ETH": 1549.52
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "FIL": -0.73,
+     "BTC": 0.11,
+     "ETH": 0.08
+    }
+   }
   }
  }
 ]
