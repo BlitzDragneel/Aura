@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 12:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 1:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -11,11 +11,11 @@ Last 30 days: 167 alarms, 43 with a rule firing, 203 early paper trades, average
 | 29 Dec 12:32 PM | EURUSD: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 29 Dec 12:19 PM | UNI: one market, cause unknown | alarm | 12 min later | looked, no rule fired |  |  |  |
 | 29 Dec 12:03 PM | EURUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
-| 29 Dec 11:55 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | looked, no rule fired |  |  |  |
+| 29 Dec 11:55 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.01% |  |  |
 | 29 Dec 10:40 AM | FIL: one market, cause unknown | strong | 6 min later | looked, no rule fired | -2.32% |  |  |
 | 29 Dec 10:35 AM | FIL: one market, cause unknown | alarm | 11 min later | looked, no rule fired | -2.32% |  |  |
 | 29 Dec 10:19 AM | GBPUSD: one market, cause unknown | alarm | 13 min later | looked, no rule fired | BTC -0.31% |  |  |
-| 29 Dec 8:34 AM | TIA: one market, cause unknown | alarm | 12 min later | looked, no rule fired | -0.13% |  |  |
+| 29 Dec 8:34 AM | TIA: one market, cause unknown | alarm | 12 min later | looked, no rule fired | -0.13% | -0.04% |  |
 | 29 Dec 7:59 AM | XAG: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -0.21% | -1.65% |  |
 | 29 Dec 7:56 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.17% | BTC -0.01% |  |
 | 29 Dec 7:55 AM | GBPUSD, EURUSD: several coins together, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.15% | BTC -0.09% |  |
