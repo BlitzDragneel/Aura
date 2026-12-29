@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-29 03:31 UTC
+Updated 2026-12-29 04:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -18,7 +18,7 @@ Updated 2026-12-29 03:31 UTC
 | AVAXUSD S5 | 27 | -0.194 | -1.4 | 0.63 | PAPER |
 | AVAXUSD S6 | 31 | -0.051 | -0.32 | 0.613 | PAPER |
 | AVAXUSD S7 | 20 | -0.053 | -0.28 | 0.65 | PAPER |
-| BNBUSD S1 | 43 | -0.098 | -0.69 | 0.581 | PAPER |
+| BNBUSD S1 | 44 | -0.121 | -0.86 | 0.568 | PAPER |
 | BNBUSD S2 | 43 | 0.17 | 1.57 | 0.814 | PROMISING |
 | BNBUSD S3 | 41 | -0.198 | -1.51 | 0.537 | PAPER |
 | BNBUSD S4 | 44 | -0.277 | -2.31 | 0.545 | PAPER |
@@ -47,7 +47,7 @@ Updated 2026-12-29 03:31 UTC
 | ETHUSD S6 | 31 | 0.056 | 0.35 | 0.677 | PROMISING |
 | ETHUSD S7 | 22 | 0.397 | 2.63 | 0.864 | PROMISING |
 | LINKUSD S1 | 43 | -0.263 | -2.04 | 0.512 | PAPER |
-| LINKUSD S2 | 43 | 0.192 | 1.75 | 0.814 | PROMISING |
+| LINKUSD S2 | 44 | 0.202 | 1.88 | 0.818 | PROMISING |
 | LINKUSD S3 | 38 | -0.24 | -1.76 | 0.526 | PAPER |
 | LINKUSD S4 | 44 | 0.012 | 0.1 | 0.682 | PROMISING |
 | LINKUSD S5 | 28 | 0.129 | 0.8 | 0.714 | PROMISING |
@@ -113,14 +113,14 @@ Updated 2026-12-29 03:31 UTC
 ## Latest signals
 
 - 29 Dec 03:30 BTCUSD sell S4 @ 48967.5 SL 49350.34 → open
-- 29 Dec 03:15 LINKUSD buy S2 @ 7.62 SL 7.543 → open
+- 29 Dec 03:15 LINKUSD buy S2 @ 7.62 SL 7.543 → closed TP3 +0.65R. TP3 after 26 min (best 1.1R, worst -0.0R). Lesson so far: breakout against the trend: 249 closed, avg -0.14R, 61% won.
 - 29 Dec 03:15 ADAUSD buy S2 @ 0.1249 SL 0.123707 → open
 - 29 Dec 02:15 LINKUSD sell S1 @ 7.516 SL 7.5893 → closed SL -1.06R. Stopped out after 19 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 591 closed, avg +0.03R, 67% won.
 - 29 Dec 02:15 ETHUSD sell S1 @ 1566.0 SL 1579.49 → closed SL -1.07R. Stopped out after 63 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 594 closed, avg +0.02R, 66% won.
 - 29 Dec 02:15 BTCUSD sell S1 @ 48718.7 SL 49090.84 → closed SL -1.03R. Stopped out after 20 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 591 closed, avg +0.03R, 67% won.
 - 29 Dec 02:15 XAGUSD sell S1 @ 42.01 SL 42.236 → closed SL -1.13R. Stopped out after 12 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 589 closed, avg +0.03R, 67% won.
 - 29 Dec 02:15 XAUUSD sell S1 @ 3603.1 SL 3612.76 → closed SL -1.02R. Stopped out after 11 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 589 closed, avg +0.03R, 67% won.
-- 29 Dec 02:00 BNBUSD sell S1 @ 461.13 SL 463.84 → open
+- 29 Dec 02:00 BNBUSD sell S1 @ 461.13 SL 463.84 → closed SL -1.10R. Stopped out after 93 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Lesson so far: trend pullback with the trend: 595 closed, avg +0.02R, 66% won.
 - 29 Dec 01:15 SUIUSD buy S4 @ 0.5533 SL 0.54765 → closed TP2+BE +0.29R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 271 closed, avg -0.11R, 65% won.
 - 29 Dec 01:15 SOLUSD buy S4 @ 59.98 SL 59.476 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 274 closed, avg -0.10R, 65% won.
 - 29 Dec 01:15 XAGUSD sell S3 @ 42.4 SL 42.606 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 232 closed, avg -0.01R, 64% won.
