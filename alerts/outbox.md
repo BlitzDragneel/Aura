@@ -5202,3 +5202,8 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 👀 Gold day: WATCH at 3,582.10. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1049 readings here
 
 👀 Gold swing: WATCH at 3,582.10. Direction unknown. A big move followed 32% of 262 readings like this, and 19% at other times. price is within 1 hourly ATR of its 30-day low: a break or a rejection is near
+
+## 2026-12-29 15:31:04 UTC
+🧪 Gold watch-list paper trade closed (target): +0.49% after costs
+
+🧪 Gold WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 5.56) while price moved -0.74% in 4h → SELL near 3,572.60, stop 3,582.99, target 3,551.81, 4h max.
