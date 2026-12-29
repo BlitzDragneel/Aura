@@ -1,12 +1,12 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-29 09:31 UTC
+Updated 2026-12-29 09:42 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 44 | 0.004 | 0.03 | 0.682 | PROMISING |
 | ADAUSD S2 | 43 | -0.016 | -0.14 | 0.698 | PAPER |
-| ADAUSD S3 | 36 | 0.055 | 0.4 | 0.694 | PROMISING |
+| ADAUSD S3 | 37 | 0.058 | 0.43 | 0.703 | PROMISING |
 | ADAUSD S4 | 45 | -0.179 | -1.61 | 0.622 | PAPER |
 | ADAUSD S5 | 21 | 0.116 | 0.65 | 0.714 | PROMISING |
 | ADAUSD S6 | 32 | -0.227 | -1.73 | 0.594 | PAPER |
@@ -116,7 +116,7 @@ Updated 2026-12-29 09:31 UTC
 - 29 Dec 07:45 SUIUSD sell S2 @ 0.5566 SL 0.562436 → open
 - 29 Dec 07:45 LTCUSD sell S2 @ 39.47 SL 39.819 → closed SL -1.07R. Stopped out after 57 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: breakout with the trend: 341 closed, avg +0.12R, 75% won.
 - 29 Dec 07:45 AVAXUSD buy S3 @ 5.584 SL 5.5406 → open
-- 29 Dec 07:45 ADAUSD buy S3 @ 0.1233 SL 0.122186 → open
+- 29 Dec 07:45 ADAUSD buy S3 @ 0.1233 SL 0.122186 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 321 closed, avg -0.05R, 66% won.
 - 29 Dec 07:45 DOGEUSD buy S3 @ 0.04705 SL 0.046669 → closed SL -1.07R. Stopped out after 22 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 319 closed, avg -0.05R, 66% won.
 - 29 Dec 07:45 BNBUSD sell S2 @ 460.57 SL 462.89 → closed TP2+BE +0.31R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 338 closed, avg +0.11R, 75% won.
 - 29 Dec 07:45 ETHUSD buy S3 @ 1558.55 SL 1546.44 → closed SL -1.08R. Stopped out after 22 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.8R). Lesson so far: stretch fade with the trend: 234 closed, avg -0.01R, 64% won.
