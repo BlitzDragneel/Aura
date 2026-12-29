@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 985.07,
+ "balance": 983.56,
  "open": [
   {
    "signal": {
@@ -25,66 +25,6 @@
    "lots": 0.01,
    "cell": "V1 against",
    "fill": 3611.9
-  },
-  {
-   "signal": {
-    "id": "BTCUSD-S4-1798515000000",
-    "symbol": "BTCUSD",
-    "setup": "S4",
-    "side": "sell",
-    "why": "bounced back half of a strong down-leg",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798515000000,
-    "ref_price": 48967.5,
-    "stop": 49350.34,
-    "targets": [
-     48825.09,
-     48666.59,
-     48278.01
-    ],
-    "R": 382.836,
-    "basis": null
-   },
-   "placed_ms": 1798515073536,
-   "lots": 0.02,
-   "cell": "S4 with",
-   "fill": 49009.3
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S6-1798527600000",
-    "symbol": "XAGUSD",
-    "setup": "S6",
-    "side": "sell",
-    "why": "with the 3-day drift",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "normal",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798527600000,
-    "ref_price": 42.56,
-    "stop": 42.784,
-    "targets": [
-     42.47,
-     42.436,
-     42.38
-    ],
-    "R": 0.2236,
-    "basis": null
-   },
-   "placed_ms": 1798527679446,
-   "lots": 0.01,
-   "cell": "S6 with",
-   "fill": 42.62
   }
  ],
  "closed": [
@@ -980,6 +920,44 @@
    "R": -0.939,
    "why_in": "downtrend, price closed back below its short average after a bounce",
    "why_out": "Stopped out after 18 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 594 closed, avg +0.02R, 66% won."
+  },
+  {
+   "id": "BTCUSD-S4-1798515000000",
+   "symbol": "BTCUSD",
+   "side": "sell",
+   "setup": "S4",
+   "cell": "S4 with",
+   "lots": 0.02,
+   "placed_ms": 1798515073536,
+   "fill": 49009.3,
+   "stop": 49350.34,
+   "outcome": "TP3",
+   "closed_ms": 1798531620000,
+   "pips": 409.4,
+   "usd": 8.19,
+   "balance": 993.26,
+   "R": 1.069,
+   "why_in": "bounced back half of a strong down-leg",
+   "why_out": "TP3 after 275 min (best 2.0R, worst -0.7R). Lesson so far: fib pullback with the trend: 334 closed, avg +0.00R, 66% won."
+  },
+  {
+   "id": "XAGUSD-S6-1798527600000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S6",
+   "cell": "S6 with",
+   "lots": 0.01,
+   "placed_ms": 1798527679446,
+   "fill": 42.62,
+   "stop": 42.784,
+   "outcome": "SL",
+   "closed_ms": 1798532400000,
+   "pips": -19.4,
+   "usd": -9.7,
+   "balance": 983.56,
+   "R": -0.868,
+   "why_in": "with the 3-day drift",
+   "why_out": "Stopped out after 78 min. Volatility was high, so a 1R stop was easy to hit. Lesson so far: daily bias with the trend: 311 closed, avg +0.01R, 69% won."
   }
  ],
  "skipped": [
