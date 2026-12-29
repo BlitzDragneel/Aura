@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-29T09:01:13.065287+00:00",
+ "asof": "2026-12-29T09:15:57.907248+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.83,
-  "bar": "2026-12-29T08:45:00+00:00",
+  "price": 42.8,
+  "bar": "2026-12-29T09:00:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 42.83,
-    "ma20": 42.613,
-    "ma50": 42.333999999999996,
-    "slope_atr": 0.53,
-    "bar": "2026-12-29T08:45:00+00:00"
+    "close": 42.8,
+    "ma20": 42.625,
+    "ma50": 42.351800000000004,
+    "slope_atr": 0.59,
+    "bar": "2026-12-29T09:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,15 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.94,
   "spot": {
-   "price": 42.785,
-   "bid": 42.7637,
-   "ask": 42.8063,
-   "spread": 0.0426,
+   "price": 42.713499999999996,
+   "bid": 42.6937,
+   "ask": 42.7333,
+   "spread": 0.0396,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.105
+   "perp_premium_pct": 0.203
   },
   "funding": {
    "rate": 0.0,
@@ -126,7 +126,7 @@
      "n": 181,
      "like": true,
      "all": 0.132,
-     "all_n": 1043
+     "all_n": 1044
     }
    },
    "swing": {
@@ -145,8 +145,8 @@
      "rate": 0.321,
      "n": 305,
      "like": true,
-     "all": 0.282,
-     "all_n": 1023
+     "all": 0.281,
+     "all_n": 1024
     }
    }
   }
@@ -270,8 +270,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.83; volatility regime normal (hourly ATR 0.594% of price, 45.9th percentile).",
-    "Spot XAGUSD 42.78; the perpetual trades +0.10% from spot."
+    "Price 42.8; volatility regime normal (hourly ATR 0.594% of price, 45.9th percentile).",
+    "Spot XAGUSD 42.71; the perpetual trades +0.20% from spot."
    ]
   },
   {
@@ -281,6 +281,6 @@
    ]
   }
  ],
- "runs": 4295,
+ "runs": 4296,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
