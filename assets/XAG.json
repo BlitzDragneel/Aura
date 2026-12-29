@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-29T12:01:10.723047+00:00",
+ "asof": "2026-12-29T12:15:56.344089+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.46,
-  "bar": "2026-12-29T11:45:00+00:00",
+  "price": 42.48,
+  "bar": "2026-12-29T12:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 42.46,
-    "ma20": 42.657,
-    "ma50": 42.4888,
-    "slope_atr": -0.09,
-    "bar": "2026-12-29T11:45:00+00:00"
+    "close": 42.48,
+    "ma20": 42.644999999999996,
+    "ma50": 42.494400000000006,
+    "slope_atr": -0.12,
+    "bar": "2026-12-29T12:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.94,
   "spot": {
-   "price": 42.38549999999999,
-   "bid": 42.3627,
-   "ask": 42.4083,
-   "spread": 0.0456,
+   "price": 42.37905,
+   "bid": 42.358,
+   "ask": 42.4001,
+   "spread": 0.0421,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.176
+   "perp_premium_pct": 0.238
   },
   "funding": {
-   "rate": 2.45857646062e-05,
+   "rate": 4.00241808257e-05,
    "next_time": 1798560000000,
    "source": "okx-swap"
   },
@@ -123,10 +123,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.132,
-     "n": 1046,
+     "n": 1047,
      "like": false,
      "all": 0.132,
-     "all_n": 1046
+     "all_n": 1047
     }
    },
    "swing": {
@@ -143,10 +143,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.289,
-     "n": 342,
+     "n": 343,
      "like": true,
-     "all": 0.281,
-     "all_n": 1026
+     "all": 0.28,
+     "all_n": 1027
     }
    }
   }
@@ -157,7 +157,7 @@
    "since": "2026-12-29T11:01:11.090399+00:00",
    "previous": "WATCH",
    "reasons": [
-    "scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1046 readings here",
+    "scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1047 readings here",
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
    "plain": "Big-move risk, direction unknown. Watch only: no tested rule is calling a trade.",
@@ -271,8 +271,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.46; volatility regime normal (hourly ATR 0.715% of price, 61.1th percentile).",
-    "Spot XAGUSD 42.39; the perpetual trades +0.18% from spot."
+    "Price 42.48; volatility regime normal (hourly ATR 0.715% of price, 61.1th percentile).",
+    "Spot XAGUSD 42.38; the perpetual trades +0.24% from spot."
    ]
   },
   {
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4308,
+ "runs": 4309,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
