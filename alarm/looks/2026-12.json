@@ -9232,9 +9232,14 @@
     "4h": {
      "BTC": -1.32,
      "ETH": -0.76
+    },
+    "24h": {
+     "BTC": -0.29,
+     "ETH": 0.01
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261227T2343Z-ADA",
@@ -9312,9 +9317,15 @@
      "ADA": -0.08,
      "BTC": -1.32,
      "ETH": -0.76
+    },
+    "24h": {
+     "ADA": 0.16,
+     "BTC": -0.29,
+     "ETH": 0.01
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T0019Z-EURUSD",
@@ -15749,6 +15760,12 @@
      "TRX": -0.12,
      "BTC": 0.19,
      "ETH": 0.34
+    },
+    "4h": {
+     "FIL": 2.42,
+     "TRX": -0.02,
+     "BTC": 1.04,
+     "ETH": 1.74
     }
    }
   }
@@ -15825,6 +15842,11 @@
      "TRX": -0.12,
      "BTC": 0.19,
      "ETH": 0.34
+    },
+    "4h": {
+     "TRX": -0.02,
+     "BTC": 1.04,
+     "ETH": 1.74
     }
    }
   }
@@ -16327,6 +16349,297 @@
     "UNI": 4.61,
     "TIA": 0.2351,
     "BTC": 49024.4
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261228T2348Z-NEAR",
+  "utc": "2026-12-28T23:48:00+00:00",
+  "market": "NEAR",
+  "markets": [
+   "NEAR",
+   "TIA"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T00:02:06.986345+00:00",
+   "minutes_after_alarm": 14.1,
+   "saw": {
+    "NEAR": {
+     "m5": 0.36,
+     "m15": 0.82,
+     "h1": 2.65,
+     "h4": 3.86,
+     "h24": 0.46,
+     "volume_times_usual": 5.7
+    },
+    "TIA": {
+     "m5": 0.0,
+     "m15": 0.77,
+     "h1": 2.78,
+     "h4": 4.36,
+     "h24": 0.42,
+     "volume_times_usual": 5.8
+    },
+    "BTC": {
+     "m5": -0.11,
+     "m15": -0.07,
+     "h1": 0.63,
+     "h4": 0.86,
+     "h24": -0.54,
+     "volume_times_usual": 1.5
+    },
+    "ETH": {
+     "m5": -0.03,
+     "m15": -0.03,
+     "h1": 0.95,
+     "h4": 1.58,
+     "h24": -0.28,
+     "volume_times_usual": 2.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.276,
+     "FIL": 0.273,
+     "LINK": 0.262,
+     "LTC": 0.258,
+     "APT": 0.249
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "NEAR": 2.207,
+    "TIA": 0.2369,
+    "BTC": 48991.0,
+    "ETH": 1573.62
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261228T2349Z-TIA",
+  "utc": "2026-12-28T23:49:00+00:00",
+  "market": "TIA",
+  "markets": [
+   "TIA",
+   "NEAR",
+   "AAVE"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.7,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-29T00:02:06.988523+00:00",
+   "minutes_after_alarm": 13.1,
+   "saw": {
+    "TIA": {
+     "m5": 0.0,
+     "m15": 0.77,
+     "h1": 2.78,
+     "h4": 4.36,
+     "h24": 0.42,
+     "volume_times_usual": 5.8
+    },
+    "NEAR": {
+     "m5": 0.36,
+     "m15": 0.82,
+     "h1": 2.65,
+     "h4": 3.86,
+     "h24": 0.46,
+     "volume_times_usual": 5.7
+    },
+    "AAVE": {
+     "m5": 0.31,
+     "m15": 1.27,
+     "h1": 4.44,
+     "h4": 5.41,
+     "h24": 3.06,
+     "volume_times_usual": 13.5
+    },
+    "BTC": {
+     "m5": -0.11,
+     "m15": -0.07,
+     "h1": 0.63,
+     "h4": 0.86,
+     "h24": -0.54,
+     "volume_times_usual": 1.5
+    },
+    "ETH": {
+     "m5": -0.03,
+     "m15": -0.03,
+     "h1": 0.95,
+     "h4": 1.58,
+     "h24": -0.28,
+     "volume_times_usual": 2.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.276,
+     "FIL": 0.273,
+     "LINK": 0.262,
+     "LTC": 0.258,
+     "APT": 0.249
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "TIA": 0.2369,
+    "NEAR": 2.207,
+    "AAVE": 97.11,
+    "BTC": 48991.0,
+    "ETH": 1573.62
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261228T2351Z-AAVE",
+  "utc": "2026-12-28T23:51:00+00:00",
+  "market": "AAVE",
+  "markets": [
+   "AAVE",
+   "TIA"
+  ],
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 11.2,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-28T23:51:20.307011+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "AAVE": {
+     "m5": 1.22,
+     "m15": 2.48,
+     "h1": 4.64,
+     "h4": 5.35,
+     "h24": 2.97,
+     "volume_times_usual": 12.3
+    },
+    "TIA": {
+     "m5": 0.64,
+     "m15": 1.15,
+     "h1": 2.65,
+     "h4": 4.09,
+     "h24": 0.25,
+     "volume_times_usual": 2.8
+    },
+    "BTC": {
+     "m5": 0.19,
+     "m15": 0.29,
+     "h1": 0.95,
+     "h4": 1.26,
+     "h24": -0.24,
+     "volume_times_usual": 1.3
+    },
+    "ETH": {
+     "m5": 0.11,
+     "m15": 0.29,
+     "h1": 1.17,
+     "h4": 1.87,
+     "h24": 0,
+     "volume_times_usual": 2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.245,
+     "APT": 0.236,
+     "LTC": 0.229,
+     "FIL": 0.212,
+     "DOT": 0.211
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "AAVE": 97.05,
+    "TIA": 0.2366,
+    "BTC": 49123.9,
+    "ETH": 1576.2
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261228T2355Z-own-AAVE",
+  "utc": "2026-12-28T23:55:00+00:00",
+  "market": "AAVE",
+  "markets": [
+   "AAVE"
+  ],
+  "source": "candles",
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 10.5,
+  "moves": {
+   "AAVE": 1.22
+  },
+  "look": {
+   "looked_at": "2026-12-29T00:02:06.990912+00:00",
+   "minutes_after_alarm": 7.1,
+   "saw": {
+    "AAVE": {
+     "m5": 0.31,
+     "m15": 1.27,
+     "h1": 4.44,
+     "h4": 5.41,
+     "h24": 3.06,
+     "volume_times_usual": 13.5
+    },
+    "BTC": {
+     "m5": -0.11,
+     "m15": -0.07,
+     "h1": 0.63,
+     "h4": 0.86,
+     "h24": -0.54,
+     "volume_times_usual": 1.5
+    },
+    "ETH": {
+     "m5": -0.03,
+     "m15": -0.03,
+     "h1": 0.95,
+     "h4": 1.58,
+     "h24": -0.28,
+     "volume_times_usual": 2.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.276,
+     "FIL": 0.273,
+     "LINK": 0.262,
+     "LTC": 0.258,
+     "APT": 0.249
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "AAVE": 97.11,
+    "BTC": 48991.0,
+    "ETH": 1573.62
    },
    "after": {}
   }
