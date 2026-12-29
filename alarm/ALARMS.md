@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 4:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 4:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -16,8 +16,8 @@ Last 30 days: 175 alarms, 43 with a rule firing, 203 early paper trades, average
 | 29 Dec 1:55 PM | ATOM, AAVE: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired | -0.47% |  |  |
 | 29 Dec 1:23 PM | NEAR, WIF, OIL: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -1.18% |  |  |
 | 29 Dec 1:21 PM | OIL, WIF, NEAR: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | BTC -0.75% |  |  |
-| 29 Dec 12:32 PM | EURUSD: one market, cause unknown | strong | 0 min later | looked, no rule fired | BTC +0.27% |  |  |
-| 29 Dec 12:19 PM | UNI: one market, cause unknown | alarm | 12 min later | looked, no rule fired | -0.22% |  |  |
+| 29 Dec 12:32 PM | EURUSD: one market, cause unknown | strong | 0 min later | looked, no rule fired | BTC +0.27% | BTC -0.32% |  |
+| 29 Dec 12:19 PM | UNI: one market, cause unknown | alarm | 12 min later | looked, no rule fired | -0.22% | -2.43% |  |
 | 29 Dec 12:03 PM | EURUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired | BTC +0.25% | BTC -0.22% |  |
 | 29 Dec 11:55 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.01% | BTC -0.90% |  |
 | 29 Dec 10:40 AM | FIL: one market, cause unknown | strong | 6 min later | looked, no rule fired | -2.32% | -4.27% |  |
