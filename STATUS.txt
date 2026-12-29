@@ -1,4 +1,4 @@
-Updated 2026-12-29 16:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-29 17:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,39 +28,39 @@ Updated 2026-12-29 16:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-29T15:00:00+00:00",
+ "last_bar": "2026-12-29T16:00:00+00:00",
  "resting_orders": [
   {
-   "id": "027b92db368c43fe",
+   "id": "ff6c32a3bad04d33",
    "strategy": "panic_h1",
-   "sym": "PIPPINUSDT",
+   "sym": "TRUSTUSDT",
    "side": "long",
    "kind": "limit",
-   "qty": 537.003286,
-   "price": 0.00931093,
-   "placed_at": "2026-12-29T14:00:00+00:00",
-   "expires_at": "2026-12-29T17:00:00+00:00",
+   "qty": 65.630889,
+   "price": 0.07618364,
+   "placed_at": "2026-12-29T17:00:00+00:00",
+   "expires_at": "2026-12-29T20:00:00+00:00",
    "hold_bars": 24,
-   "stop_price": 0.00465547,
+   "stop_price": 0.03809182,
    "target_price": null,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "signal_bar": "2026-12-29T13:00:00+00:00",
+   "signal_bar": "2026-12-29T16:00:00+00:00",
    "exchange_ids": {
     "paper": true
    },
    "status": "pending",
-   "note": "r24 -10.3% <= own q10 -8.1%; sigma 1.53%",
+   "note": "r24 -23.0% <= own q10 -9.3%; sigma 3.39%",
    "valid_for_bars": 3,
-   "ref_price": 0.0096,
+   "ref_price": 0.08153,
    "tf": "1h",
    "src_tf": "1h",
-   "written_at": "2026-12-29T14:03:42.556773+00:00",
+   "written_at": "2026-12-29T17:01:41.397770+00:00",
    "plan": {
-    "written": "2026-12-29T14:03:42.556780+00:00",
-    "enters": "if it falls to 0.009311 before Dec 29, 1:00 PM",
-    "why": "fell 10.3% in 24 hours, among its own worst tenth of days (8.1% or more). Such falls often overshoot",
-    "out": "at 0.004655 (-50%), an emergency stop",
+    "written": "2026-12-29T17:01:41.397784+00:00",
+    "enters": "if it falls to 0.07618 before Dec 29, 4:00 PM",
+    "why": "fell 23.0% in 24 hours, among its own worst tenth of days (9.3% or more). Such falls often overshoot",
+    "out": "at 0.03809 (-50%), an emergency stop",
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "40 won, 60 lost, -3.10% average",
@@ -449,83 +449,6 @@ Updated 2026-12-29 16:46 UTC - paper only, no keys, no real orders
  "today_pnl_paper": 2.408584,
  "recent_log": [
   {
-   "t": "2026-12-29T15:45:59Z",
-   "event": "closed",
-   "mode": "paper",
-   "strategy": "panic15m_watch",
-   "sym": "FILUSDT",
-   "price": 0.4388,
-   "reason": "time",
-   "pnl_usdt": 0.303194
-  },
-  {
-   "t": "2026-12-29T16:01:43Z",
-   "event": "closed",
-   "mode": "paper",
-   "strategy": "panic15m_watch",
-   "sym": "ETCUSDT",
-   "price": 4.634,
-   "reason": "time",
-   "pnl_usdt": -0.007656
-  },
-  {
-   "t": "2026-12-29T16:01:43Z",
-   "event": "closed",
-   "mode": "paper",
-   "strategy": "panic15m_watch",
-   "sym": "HBARUSDT",
-   "price": 0.04509,
-   "reason": "time",
-   "pnl_usdt": 0.040284
-  },
-  {
-   "t": "2026-12-29T16:01:43Z",
-   "event": "closed",
-   "mode": "paper",
-   "strategy": "breadth15m_watch",
-   "sym": "HBARUSDT",
-   "price": 0.04509,
-   "reason": "time",
-   "pnl_usdt": 0.036369
-  },
-  {
-   "t": "2026-12-29T16:01:44Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "TRUSTUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-29T16:01:44Z",
-   "event": "ignored_busy",
-   "rule": "panic_h1",
-   "sym": "SAHARAUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-29T16:01:44Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "UPUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-29T16:01:44Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "OLUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
    "t": "2026-12-29T16:01:44Z",
    "event": "refused",
    "mode": "paper",
@@ -537,6 +460,87 @@ Updated 2026-12-29 16:46 UTC - paper only, no keys, no real orders
   },
   {
    "t": "2026-12-29T16:01:44Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "COAIUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-29T17:01:40Z",
+   "event": "expired",
+   "order": "027b92db368c43fe",
+   "sym": "PIPPINUSDT",
+   "strategy": "panic_h1",
+   "price": 0.00931093
+  },
+  {
+   "t": "2026-12-29T17:01:41Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "TRUSTUSDT",
+   "kind": "limit",
+   "qty": 65.630889,
+   "price": 0.07618364,
+   "ref": 0.08153,
+   "stop": 0.03809182,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-29T20:00:00+00:00",
+   "why": "r24 -23.0% <= own q10 -9.3%; sigma 3.39%"
+  },
+  {
+   "t": "2026-12-29T17:01:41Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "HUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-29T17:01:41Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "SAHARAUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-29T17:01:41Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "UPUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-29T17:01:41Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "BANDUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-29T17:01:41Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "OLUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-29T17:01:41Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
