@@ -137345,6 +137345,194 @@
    "closed_ms": 1798582860000,
    "source": "okx-perp-1m",
    "review": "Stopped out after 231 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 187 closed, avg +0.12R, 72% won."
+  },
+  {
+   "id": "BTCUSD-S1-1798588800000",
+   "symbol": "BTCUSD",
+   "setup": "S1",
+   "side": "sell",
+   "why": "downtrend, price closed back below its short average after a bounce",
+   "state": {
+    "trend": "down",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "late",
+    "with_trend": true
+   },
+   "logged_ms": 1798588800000,
+   "ref_price": 48050.1,
+   "stop": 48369.94,
+   "targets": [
+    47880.27,
+    47731.86,
+    47376.53
+   ],
+   "R": 319.836,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "SOLUSD-S4-1798588800000",
+   "symbol": "SOLUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "late",
+    "with_trend": false
+   },
+   "logged_ms": 1798588800000,
+   "ref_price": 59.32,
+   "stop": 58.845,
+   "targets": [
+    59.634,
+    59.822,
+    60.0
+   ],
+   "R": 0.475,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XRPUSD-S4-1798588800000",
+   "symbol": "XRPUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "late",
+    "with_trend": false
+   },
+   "logged_ms": 1798588800000,
+   "ref_price": 0.7499,
+   "stop": 0.744643,
+   "targets": [
+    0.752702,
+    0.7545,
+    0.756498
+   ],
+   "R": 0.0052571,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "DOGEUSD-S4-1798588800000",
+   "symbol": "DOGEUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "down",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "late",
+    "with_trend": false
+   },
+   "logged_ms": 1798588800000,
+   "ref_price": 0.04623,
+   "stop": 0.04579,
+   "targets": [
+    0.04646,
+    0.04658,
+    0.04677
+   ],
+   "R": 0.00044,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "LINKUSD-S4-1798588800000",
+   "symbol": "LINKUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "late",
+    "with_trend": false
+   },
+   "logged_ms": 1798588800000,
+   "ref_price": 7.403,
+   "stop": 7.3365,
+   "targets": [
+    7.4394,
+    7.4616,
+    7.4918
+   ],
+   "R": 0.0665,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "SUIUSD-S4-1798588800000",
+   "symbol": "SUIUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "normal",
+    "session": "late",
+    "with_trend": false
+   },
+   "logged_ms": 1798588800000,
+   "ref_price": 0.5485,
+   "stop": 0.5427,
+   "targets": [
+    0.551499,
+    0.553099,
+    0.556301
+   ],
+   "R": 0.0058,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -138250,7 +138438,7 @@
    "win": 0.666,
    "total_R": -40.49
   },
-  "open": 0
+  "open": 6
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -138811,15 +138999,6 @@
    "total_R": -8.15,
    "signals": 106
   },
-  "S2 against": {
-   "state": "muted",
-   "n": 130,
-   "avg_R": -0.235,
-   "t": -3.79,
-   "win": 0.492,
-   "total_R": -30.6,
-   "signals": 253
-  },
   "S4 against": {
    "state": "muted",
    "n": 113,
@@ -138828,6 +139007,15 @@
    "win": 0.584,
    "total_R": -10.97,
    "signals": 276
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 130,
+   "avg_R": -0.235,
+   "t": -3.79,
+   "win": 0.492,
+   "total_R": -30.6,
+   "signals": 253
   }
  },
  "adapt_log": [

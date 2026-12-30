@@ -5237,3 +5237,8 @@ Earning trust: ADAUSD S1 (PROMISING, 44 closed, +0.00R), ADAUSD S3 (PROMISING, 3
 
 ## 2026-12-29 23:31:06 UTC
 🧪 Gold watch-list paper trade closed (time): +0.01% after costs
+
+## 2026-12-30 00:01:23 UTC
+⚡ Bitcoin: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~48050.1
+Market now: trend down, volatility low, late session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.

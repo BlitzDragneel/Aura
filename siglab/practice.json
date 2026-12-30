@@ -1,7 +1,37 @@
 {
  "started_ms": 1797936363758,
  "balance": 962.56,
- "open": [],
+ "open": [
+  {
+   "signal": {
+    "id": "BTCUSD-S1-1798588800000",
+    "symbol": "BTCUSD",
+    "setup": "S1",
+    "side": "sell",
+    "why": "downtrend, price closed back below its short average after a bounce",
+    "state": {
+     "trend": "down",
+     "vol": "low",
+     "shape": "compressed",
+     "session": "late",
+     "with_trend": true
+    },
+    "logged_ms": 1798588800000,
+    "ref_price": 48050.1,
+    "stop": 48369.94,
+    "targets": [
+     47880.27,
+     47731.86,
+     47376.53
+    ],
+    "R": 319.836,
+    "basis": null
+   },
+   "placed_ms": 1798588883248,
+   "lots": 0.03,
+   "cell": "S1 with"
+  }
+ ],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -1630,6 +1660,7 @@
   "BTCUSD-S5-1798529400000",
   "BTCUSD-S2-1798530300000",
   "BTCUSD-S3-1798530300000",
-  "XAUUSD-S3-1798541100000"
+  "XAUUSD-S3-1798541100000",
+  "BTCUSD-S1-1798588800000"
  ]
 }
