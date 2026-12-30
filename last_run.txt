@@ -1,12 +1,64 @@
+{"t": "2026-12-30T12:01:33Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "TAOUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T12:01:33Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "LITUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T12:01:33Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "TRUSTUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T12:01:33Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "AEVOUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-30T12:01:35Z", "event": "ignored_busy", "rule": "upscout_watch", "sym": "DOGEUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T12:01:35Z", "event": "ignored_busy", "rule": "upscout_watch", "sym": "LINKUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T12:01:35Z", "event": "ignored_busy", "rule": "upscout_watch", "sym": "ETCUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T12:01:35Z", "event": "order", "mode": "paper", "rule": "upscout_watch", "sym": "OPUSDT", "kind": "market", "qty": 76.429227, "price": null, "ref": 0.06542, "stop": 0.03271, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-30T13:00:00+00:00", "why": "p_up_move 0.307 >= top-2% threshold 0.284"}
+{"t": "2026-12-30T12:01:35Z", "event": "filled", "mode": "paper", "strategy": "upscout_watch", "sym": "OPUSDT", "qty": 76.429227, "price": 0.06542, "exit_due": "2026-12-31T12:00:00+00:00", "stop": 0.03271}
 {
- "bar": "2026-12-30T10:00:00+00:00",
+ "bar": "2026-12-30T11:00:00+00:00",
  "evaluated": {
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
  },
- "placed": [],
- "open": 9,
+ "placed": [
+  {
+   "id": "4808854281324d59",
+   "strategy": "upscout_watch",
+   "sym": "OPUSDT",
+   "side": "long",
+   "kind": "market",
+   "qty": 76.429227,
+   "price": null,
+   "placed_at": "2026-12-30T12:00:00+00:00",
+   "expires_at": "2026-12-30T13:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.03271,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-30T11:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "p_up_move 0.307 >= top-2% threshold 0.284",
+   "valid_for_bars": 1,
+   "ref_price": 0.06542,
+   "tf": "1h",
+   "src_tf": "1h",
+   "written_at": "2026-12-30T12:01:35.480756+00:00",
+   "plan": {
+    "written": "2026-12-30T12:01:35.480773+00:00",
+    "enters": "at once, near 0.06542",
+    "why": "UpScout ranks it in the top 2% of its readings for a big rise in 24 hours. Only 61 of its picks are scored so far, too few for a hit rate",
+    "out": "at 0.03271 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "65 won, 61 lost, +0.68% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  }
+ ],
+ "open": 10,
  "resting": 1
 }
-entry audit: trades looked at 0
