@@ -25291,6 +25291,11 @@
      "OP": -0.2,
      "BTC": -0.08,
      "ETH": -0.06
+    },
+    "1h": {
+     "OP": -0.59,
+     "BTC": -0.03,
+     "ETH": -0.12
     }
    }
   }
@@ -25364,6 +25369,11 @@
      "WIF": -0.25,
      "BTC": -0.08,
      "ETH": -0.07
+    },
+    "1h": {
+     "WIF": 0.08,
+     "BTC": -0.03,
+     "ETH": -0.12
     }
    }
   }
@@ -25496,6 +25506,169 @@
      "ETH": -0.13
     }
    }
+  }
+ },
+ {
+  "id": "20261230T1359Z-AAVE",
+  "utc": "2026-12-30T13:59:00+00:00",
+  "market": "AAVE",
+  "markets": [
+   "AAVE",
+   "FIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T14:03:05.203412+00:00",
+   "minutes_after_alarm": 4.1,
+   "saw": {
+    "AAVE": {
+     "m5": 0.35,
+     "m15": 0.78,
+     "h1": 1.21,
+     "h4": 1.82,
+     "h24": -0.38,
+     "volume_times_usual": 3.7
+    },
+    "FIL": {
+     "m5": 1.01,
+     "m15": 0.9,
+     "h1": 0.85,
+     "h4": 1.28,
+     "h24": 3.24,
+     "volume_times_usual": 2.2
+    },
+    "BTC": {
+     "m5": 0.16,
+     "m15": 0.22,
+     "h1": 0.27,
+     "h4": 0.33,
+     "h24": 1.13,
+     "volume_times_usual": 1.0
+    },
+    "ETH": {
+     "m5": 0.13,
+     "m15": 0.2,
+     "h1": 0.15,
+     "h4": 0.45,
+     "h24": 2.16,
+     "volume_times_usual": 1.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "DOGE": 0.258,
+     "ETC": 0.231,
+     "LINK": 0.226,
+     "APT": 0.209,
+     "OP": 0.209
+    },
+    "firing": []
+   },
+   "did": "panic_h1 fired on BANK",
+   "trades": [
+    {
+     "key": "panic_h1|BANKUSDT|2026-12-30T13:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "BANKUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.01542328,
+     "signal_bar": "2026-12-30T13:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-30T14:03:05.203412+00:00",
+     "price_then": 0.01637,
+     "exit_due": "2026-12-31T17:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-30T17:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 6,
+   "start": {
+    "AAVE": 94.56,
+    "FIL": 0.4495,
+    "BTC": 48789.3,
+    "ETH": 1579.94
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261230T1400Z-FIL",
+  "utc": "2026-12-30T14:00:00+00:00",
+  "market": "FIL",
+  "markets": [
+   "FIL",
+   "AAVE"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.7,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T14:03:06.056192+00:00",
+   "minutes_after_alarm": 3.1,
+   "saw": {
+    "FIL": {
+     "m5": 1.01,
+     "m15": 0.9,
+     "h1": 0.85,
+     "h4": 1.28,
+     "h24": 3.24,
+     "volume_times_usual": 2.2
+    },
+    "AAVE": {
+     "m5": 0.35,
+     "m15": 0.78,
+     "h1": 1.21,
+     "h4": 1.82,
+     "h24": -0.38,
+     "volume_times_usual": 3.7
+    },
+    "BTC": {
+     "m5": 0.16,
+     "m15": 0.22,
+     "h1": 0.27,
+     "h4": 0.33,
+     "h24": 1.13,
+     "volume_times_usual": 1.0
+    },
+    "ETH": {
+     "m5": 0.13,
+     "m15": 0.2,
+     "h1": 0.15,
+     "h4": 0.45,
+     "h24": 2.16,
+     "volume_times_usual": 1.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "DOGE": 0.258,
+     "ETC": 0.231,
+     "LINK": 0.226,
+     "APT": 0.209,
+     "OP": 0.209
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 6,
+   "start": {
+    "FIL": 0.4495,
+    "AAVE": 94.56,
+    "BTC": 48789.3,
+    "ETH": 1579.94
+   },
+   "after": {}
   }
  }
 ]
