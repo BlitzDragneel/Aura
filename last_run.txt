@@ -1,7 +1,57 @@
+{"t": "2026-12-30T03:16:08Z", "event": "expired", "order": "01356c2e66e64df1", "sym": "BCHUSDT", "strategy": "panic5m_watch", "price": 177.34284737}
+{"t": "2026-12-30T03:16:08Z", "event": "ignored_busy", "rule": "panic5m_watch", "sym": "AAVEUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T03:16:08Z", "event": "ignored_busy", "rule": "panic5m_watch", "sym": "AAVEUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T03:16:08Z", "event": "expired", "order": "31f6882061a445dc", "sym": "AAVEUSDT", "strategy": "panic5m_watch", "price": 89.81084059}
+{"t": "2026-12-30T03:16:08Z", "event": "ignored_busy", "rule": "panic15m_watch", "sym": "AAVEUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T03:16:09Z", "event": "order", "mode": "paper", "rule": "panic5m_watch", "sym": "AAVEUSDT", "kind": "limit", "qty": 0.055834, "price": 89.55136158, "ref": 90.45, "stop": 44.77568079, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-30T03:30:00+00:00", "why": "r288 -8.01% <= own q10 -4.53%; sigma 0.250%"}
 {
  "bar": "2026-12-30T02:00:00+00:00",
- "evaluated": {},
- "placed": [],
+ "evaluated": {
+  "panic5m_watch": 3,
+  "panic15m_watch": 1,
+  "breadth15m_watch": 1
+ },
+ "placed": [
+  {
+   "id": "2b329b0602944071",
+   "strategy": "panic5m_watch",
+   "sym": "AAVEUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 0.055834,
+   "price": 89.55136158,
+   "placed_at": "2026-12-30T03:15:00+00:00",
+   "expires_at": "2026-12-30T03:30:00+00:00",
+   "hold_bars": 288,
+   "stop_price": 44.77568079,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-30T03:10:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r288 -8.01% <= own q10 -4.53%; sigma 0.250%",
+   "valid_for_bars": 3,
+   "ref_price": 90.45,
+   "tf": "5m",
+   "src_tf": "5m",
+   "written_at": "2026-12-30T03:16:09.053373+00:00",
+   "plan": {
+    "written": "2026-12-30T03:16:09.053390+00:00",
+    "enters": "if it falls to 89.55 before Dec 29, 11:30 PM",
+    "why": "fell 8.0% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
+    "out": "at 44.78 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "77 won, 152 lost, -2.01% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  }
+ ],
  "open": 6,
- "resting": 4
+ "resting": 3
 }
+entry audit: trades looked at 0
