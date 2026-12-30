@@ -1,13 +1,16 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 3:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 3:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 235 alarms, 60 with a rule firing, 241 early paper trades, average +1.96% after fees on 20 finished.
+Last 30 days: 238 alarms, 60 with a rule firing, 241 early paper trades, average +1.96% after fees on 20 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 30 Dec 3:10 PM | APT: one market, cause unknown | strong | 7 min later | looked, no rule fired |  |  |  |
+| 30 Dec 3:07 PM | APT: scheduled news | strong | 0 min later | looked, no rule fired |  |  |  |
+| 30 Dec 3:04 PM | NEAR: scheduled news | alarm | 13 min later | looked, no rule fired |  |  |  |
 | 30 Dec 2:32 PM | ATOM: one market, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
 | 30 Dec 2:17 PM | AVAX, SUI, ARB: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired |  |  |  |
 | 30 Dec 2:16 PM | ARB, SUI, AVAX: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired |  |  |  |
@@ -45,6 +48,3 @@ Last 30 days: 235 alarms, 60 with a rule firing, 241 early paper trades, average
 | 30 Dec 3:39 AM | TIA, NEAR, APT, WIF and 3 more: several coins together, cause unknown | alarm | 7 min later | panic5m_watch fired on AAVE | +0.04% | +0.08% |  |
 | 30 Dec 1:25 AM | ADA: one market, cause unknown | strong | 6 min later | panic5m_watch fired on AAVE | -0.16% | +0.16% |  |
 | 30 Dec 1:21 AM | DOT, WIF, HBAR: several coins together, cause unknown | strong | 2 min later | looked, no rule fired | +0.04% | +1.49% |  |
-| 30 Dec 1:20 AM | WIF, BTC, ETH, SOL and 16 more: several coins together, cause unknown | strong | 3 min later | looked, no rule fired | +0.16% | -0.16% |  |
-| 30 Dec 1:18 AM | BTC, ETH, SOL, BNB and 15 more: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +0.59% | +0.60% |  |
-| 30 Dec 1:14 AM | BCH, FIL, LINK, APT and 3 more: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired | +0.17% | +0.35% |  |
