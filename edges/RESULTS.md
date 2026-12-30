@@ -1747,3 +1747,19 @@ Prices end in Apr 2025 because the free forecast data does. HistData's yearly WT
 
 ## One share before a share merge that rounds up (reverse split arbitrage, 29 Dec 2026; plan locked first, 1 version): FAIL
 20 merges that one large broker's public tracker shows as rounded up, 29 Oct to 10 Dec 2026. Buy one old share at the last close, sell the one new share on day 10, 5% worse on both: +1.25 dollars a share, 20 of 20 above zero, halves 1.59 and 0.90 (mark was 1 dollar in each). About 25 dollars in six weeks, one share a holder at most. Of 268 merges on that tracker only 34 were rounded up. Not usable without a broker that passes it on. Closed.
+
+## E256 Gold's break after a flat day on a second source (30 Dec 2026): FAIL
+Plan locked first (md5 b188bfec). The rule exactly as in gold_core.ts at 085fa8b. Two separate codes agree on every trade. bp of price after costs.
+| Source | Trades | Per trade | t | Won |
+|---|---|---|---|---|
+| PAXG token, Oct 2020 to Dec 2026 (judged) | 554 | -3.7 | -1.03 | 41% |
+| of which 2020-23 | 313 | -14.4 | -3.54 | 35% |
+| of which 2024-26 | 241 | +10.1 | 1.59 | 49% |
+| XAUUSDT perpetual, Jan to Dec 2026 (shown) | 65 | +29.7 | 1.91 | 60% |
+| GC futures hourly, Jan 2025 to Dec 2026 (shown) | 157 | +6.2 | 0.72 | 48% |
+Passed one of four marks: better than 99.9% of random break days on PAXG, so the flat day does carry something against other days. Failed: total, 2020-23, and 4 bp cost.
+Every flat/stop pair in the grid lost on PAXG (-1.0 to -6.4), so no other setting rescues it. One bar late: +1.9 on PAXG, +25.2 on the perpetual, +5.3 on GC.
+Possible reason, not proven: thin token trading in 2020-23 makes false touches; all breaks lost there too. Dates overlap the first study, so this checks the source, not new time.
+Without its best 5% of trades GC goes to -7.0. At this spread of results an edge of 10 bp needs roughly 390 trades, about five years, to reach t 2.
+Side replay of Astra's morning rule (results/E256_astra_morning_rule_replay.json): original loses, confirmed +6.5 bp, t 0.82, 90 trades on PAXG from 30 Dec 2024. Not proven.
+Code: lead/e256/ (fetch.py, then run.ts and judge.py; price files and gold_core.ts are not copied in).
