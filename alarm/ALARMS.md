@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 5:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 5:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -9,7 +9,7 @@ Last 30 days: 245 alarms, 61 with a rule firing, 242 early paper trades, average
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
 | 30 Dec 4:23 PM | US100: one market, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
-| 30 Dec 4:16 PM | OIL: one market, cause unknown | alarm | 0 min later | looked, no rule fired |  |  |  |
+| 30 Dec 4:16 PM | OIL: one market, cause unknown | alarm | 0 min later | looked, no rule fired | BTC +0.04% |  |  |
 | 30 Dec 3:55 PM | NEAR: one market, cause unknown | strong | 8 min later | panic_h1 fired on PIEVERSE | -0.24% |  |  |
 | 30 Dec 3:49 PM | NEAR, DOT, HBAR: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +2.18% |  |  |
 | 30 Dec 3:31 PM | GBPUSD: one market, cause unknown | alarm | 0 min later | looked, no rule fired | BTC +0.18% |  |  |
@@ -22,7 +22,7 @@ Last 30 days: 245 alarms, 61 with a rule firing, 242 early paper trades, average
 | 30 Dec 2:17 PM | AVAX, SUI, ARB: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired | -0.33% |  |  |
 | 30 Dec 2:16 PM | ARB, SUI, AVAX: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired | +0.04% |  |  |
 | 30 Dec 2:15 PM | SUI, ARB, AVAX: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | -0.85% |  |  |
-| 30 Dec 1:03 PM | XAU: one market, cause unknown | alarm | 14 min later | looked, no rule fired | -0.09% |  |  |
+| 30 Dec 1:03 PM | XAU: one market, cause unknown | alarm | 14 min later | looked, no rule fired | -0.09% | +0.01% |  |
 | 30 Dec 12:59 PM | TRX: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -0.02% | +0.13% |  |
 | 30 Dec 12:47 PM | NEAR: one market, cause unknown | alarm | 15 min later | panic_h1 fired on CORE | -0.78% | +3.65% |  |
 | 30 Dec 11:49 AM | ATOM: one market, cause unknown | alarm | 13 min later | looked, no rule fired | -1.19% | -2.23% |  |
