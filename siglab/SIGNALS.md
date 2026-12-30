@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 01:46 UTC
+Updated 2026-12-30 02:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-30 01:46 UTC
 
 ## Latest signals
 
+- 30 Dec 02:00 ADAUSD sell S1 @ 0.1224 SL 0.123514 → open
 - 30 Dec 01:45 LTCUSD sell S1 @ 39.48 SL 39.881 → open
 - 30 Dec 01:30 LTCUSD sell S4 @ 39.53 SL 39.931 → open
 - 30 Dec 01:30 BNBUSD sell S4 @ 457.38 SL 459.74 → open
@@ -171,4 +172,3 @@ Updated 2026-12-30 01:46 UTC
 - 29 Dec 07:00 AVAXUSD sell S6 @ 5.622 SL 5.6654 → closed TP2+BE +0.41R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 314 closed, avg +0.01R, 69% won.
 - 29 Dec 07:00 ADAUSD sell S6 @ 0.1242 SL 0.125314 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 304 closed, avg +0.01R, 69% won.
 - 29 Dec 07:00 DOGEUSD sell S6 @ 0.04742 SL 0.047801 → closed TP3 +1.10R. TP3 after 67 min (best 2.4R, worst -0.1R). Lesson so far: daily bias with the trend: 307 closed, avg +0.00R, 69% won.
-- 29 Dec 07:00 XRPUSD sell S6 @ 0.7668 SL 0.771907 → closed TP3 +1.21R. TP3 after 67 min (best 2.1R, worst -0.0R). Lesson so far: daily bias with the trend: 307 closed, avg +0.00R, 69% won.
