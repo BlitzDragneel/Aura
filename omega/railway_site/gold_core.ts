@@ -41,9 +41,27 @@ export function opening(B: Bar[]): { s: 1 | -1 | 0, stop: number, range: number,
 export type Open = { s: number, entry: number, stop: number, best: number, worst: number };
 /* follows an open paper trade through 1-minute candles. the stop counts first when a candle touches both */
 export function follow(o: Open, B: Bar[], until: number): { out: number, why: 'stop' | 'close', t: number } | null { for (const [t, op, h, l, c] of B) { if (t >= until) return { out: op, why: 'close', t }; if (o.s * (op - o.stop) <= 0) { return { out: op, why: 'stop', t }; } if (o.s > 0 ? l <= o.stop : h >= o.stop) return { out: o.stop, why: 'stop', t }; const b = o.s > 0 ? h - o.entry : o.entry - l, w = o.s > 0 ? o.entry - l : h - o.entry; if (b > o.best) o.best = b; if (w > o.worst) o.worst = w; if (t + M >= until) return { out: c, why: 'close', t: t + M }; } return null; }
-/* why a paper trade ended as it did, from what the price really did */
-export function reason(a: { s: number, usd: number, why: string, best: number, risk: number, mins: number, news?: string | null, end?: string }): string { const d = (x: number) => '$' + x.toFixed(0), way = a.s > 0 ? 'up' : 'down', back = a.s > 0 ? 'down' : 'up', n = a.news ? ' ' + a.news + ' came out while it was open, which can be the cause.' : '';
-  if (a.usd > 0) return a.why === 'close' ? 'The move carried on ' + way + ' until ' + (a.end || 'the close') + '.' + n : 'It ended ahead.' + n;
-  if (a.best < 0.2 * a.risk) return 'It went the wrong way almost at once (' + d(a.best) + ' at best), so the move was already over when the alert went out.' + n;
-  if (a.best >= a.risk) return 'It was ahead by ' + d(a.best) + ' and gave it all back, so holding until ' + (a.end || 'the close') + ' lost a trade that TP1 would have won.' + n;
-  return (a.why === 'stop' ? 'It ran ' + d(a.best) + ' the right way, then turned ' + back + ' to the stop.' : 'It ran ' + d(a.best) + ' the right way, then drifted ' + back + ' and was behind at ' + (a.end || 'the close') + '.') + n; }
+// Trade-price bars only. The watcher skips partial entry and ambiguous stop bars.
+export function excursion(o: Open, out: number, stopped: boolean) {
+  const gross = o.s * (out - o.entry);
+  const peak = Math.max(0, o.best, gross);
+  const fees = cost(o.entry, stopped);
+  return { peak, gross, fees, net: gross - fees, giveback: peak - gross };
+}
+export function summary(o: Open, out: number, stopped: boolean) {
+  const x = excursion(o, out, stopped);
+  const amount = (v: number) => (v < 0 ? '-$' : '$') + Math.abs(v).toFixed(2);
+  return [
+    'XAUUSDT paper estimate at 0.01 lot',
+    'Best observed gross gain ' + amount(x.peak) + ' (completed bars only)',
+    'Gross at exit ' + amount(x.gross) + ' | Estimated costs ' + amount(x.fees),
+    'Drop from peak to exit ' + amount(x.giveback) + ' before costs',
+    'The peak is a reference, not a guaranteed fill.'
+  ].join('\n');
+}
+export function reason(a: { s: number, usd: number, why: string, best: number, risk: number, mins: number, news?: string | null, end?: string }): string {
+  const news = a.news ? ' ' + a.news + ' came out while it was open.' : '';
+  const exit = a.why === 'stop' ? 'The paper stop was reached.' : 'The scheduled exit was reached.';
+  if (a.usd < 0 && a.best > 0) return exit + ' The trade was ahead, then gave it all back after costs.' + news;
+  return exit + news;
+}
