@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 1:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 1:45 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -18,11 +18,11 @@ Last 30 days: 200 alarms, 55 with a rule firing, 233 early paper trades, average
 | 30 Dec 1:10 AM | BTC, FIL: several coins together, cause unknown | alarm | 6 min later | panic5m_watch fired on AAVE |  |  |  |
 | 30 Dec 12:52 AM | USDJPY: a slow big move | strong | 3 min later | looked, no rule fired |  |  |  |
 | 30 Dec 12:50 AM | USDJPY: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on HBAR |  |  |  |
-| 30 Dec 12:23 AM | USDJPY: one market, cause unknown | alarm | 10 min later | panic5m_watch fired on AAVE, HBAR, LINK, UNI; panic15m_watch fired on HBAR |  |  |  |
+| 30 Dec 12:23 AM | USDJPY: one market, cause unknown | alarm | 10 min later | panic5m_watch fired on AAVE, HBAR, LINK, UNI; panic15m_watch fired on HBAR | BTC +1.50% |  |  |
 | 30 Dec 12:02 AM | WIF: one market, cause unknown | alarm | 14 min later | panic5m_watch fired on BCH, DOGE, LINK, UNI, AAVE, ARB | +2.21% |  |  |
 | 29 Dec 11:54 PM | NEAR: one market, cause unknown | alarm | 8 min later | panic5m_watch fired on BCH, LINK, HBAR, UNI, AAVE, ARB; panic15m_watch fired on LINK | +0.49% |  |  |
 | 29 Dec 10:37 PM | BTC: one market, cause unknown | alarm | 10 min later | panic5m_watch fired on BCH, AAVE; panic15m_watch fired on AAVE, BCH | +0.03% |  |  |
-| 29 Dec 9:23 PM | ATOM: one market, cause unknown | alarm | 8 min later | panic5m_watch fired on AAVE | -0.36% |  |  |
+| 29 Dec 9:23 PM | ATOM: one market, cause unknown | alarm | 8 min later | panic5m_watch fired on AAVE | -0.36% | +0.56% |  |
 | 29 Dec 9:08 PM | SEI: one market, cause unknown | alarm | 8 min later | looked, no rule fired | -0.14% | +0.66% |  |
 | 29 Dec 9:04 PM | OIL, WIF: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | BTC +0.34% | BTC +0.75% |  |
 | 29 Dec 9:02 PM | WIF, OIL: several coins together, cause unknown | alarm | 14 min later | panic5m_watch fired on AAVE | -0.43% | +4.07% |  |
