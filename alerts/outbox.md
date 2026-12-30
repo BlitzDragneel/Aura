@@ -5352,3 +5352,14 @@ Market now: trend up, volatility low, London session
 
 ## 2026-12-30 10:01:18 UTC
 👀 Gold day: WATCH at 3,556.20. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1068 readings here
+
+## 2026-12-30 11:01:10 UTC
+🌅 OMEGA morning read
+Bitcoin 48,811.00 | 1h trend flat | vol normal | typical day range 4.35% | a big move in 4 h followed 15% of 301 readings like this, 13% of all | day WAIT · swing WATCH · hold CONFIRMED
+Gold 3,551.90 | 1h trend down | vol normal | typical day range 2.07% | a big move in 4 h followed 13% of 1069 readings here | day WATCH · swing WATCH · hold WAIT
+Silver 41.11 | 1h trend down | vol normal | typical day range 3.85% | a big move in 4 h followed 13% of 1069 readings here | day WATCH · swing WAIT · hold WAIT
+Calls come only from tested rules. WATCH = something to watch, direction unknown.
+
+👀 Gold swing: WATCH at 3,551.90. Direction unknown. A big move followed 32% of 262 readings like this, and 21% at other times. price is within 1 hourly ATR of its 30-day low: a break or a rejection is near
+
+👀 Silver day: WATCH at 41.11. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1069 readings here
