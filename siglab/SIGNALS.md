@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 09:31 UTC
+Updated 2026-12-30 09:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -60,12 +60,12 @@ Updated 2026-12-30 09:31 UTC
 | LTCUSD S5 | 29 | -0.276 | -2.12 | 0.586 | PAPER |
 | LTCUSD S6 | 32 | -0.037 | -0.25 | 0.656 | PAPER |
 | LTCUSD S7 | 18 | 0.39 | 2.42 | 0.889 | PROMISING |
-| NAS100 S1 | 15 | 0.334 | 1.28 | 0.8 | PROMISING |
+| NAS100 S1 | 16 | 0.323 | 1.32 | 0.812 | PROMISING |
 | NAS100 S2 | 12 | 0.0 | 0.0 | 0.583 | PAPER |
 | NAS100 S3 | 14 | 0.44 | 1.18 | 0.714 | PAPER |
 | NAS100 S4 | 16 | -0.026 | -0.15 | 0.625 | PAPER |
 | NAS100 S5 | 14 | -0.073 | -0.29 | 0.571 | PAPER |
-| NAS100 S6 | 12 | 0.368 | 1.2 | 0.75 | PAPER |
+| NAS100 S6 | 13 | 0.354 | 1.25 | 0.769 | PAPER |
 | NAS100 S7 | 10 | -0.166 | -0.47 | 0.4 | PAPER |
 | SOLUSD S1 | 45 | -0.08 | -0.64 | 0.622 | PAPER |
 | SOLUSD S2 | 45 | -0.039 | -0.33 | 0.667 | PAPER |
@@ -119,12 +119,12 @@ Updated 2026-12-30 09:31 UTC
 - 30 Dec 07:30 ETHUSD sell S5 @ 1566.61 SL 1579.2 → closed SL -1.08R. Stopped out after 87 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: session drive with the trend: 211 closed, avg +0.08R, 70% won.
 - 30 Dec 07:15 US30 sell S2 @ 50446.66 SL 50547.55 → open
 - 30 Dec 07:15 NAS100 buy S4 @ 27828.9 SL 27761.49 → open
-- 30 Dec 07:15 NAS100 sell S1 @ 27828.9 SL 27896.31 → open
+- 30 Dec 07:15 NAS100 sell S1 @ 27828.9 SL 27896.31 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 613 closed, avg +0.01R, 67% won.
 - 30 Dec 07:30 BTCUSD sell S5 @ 48499.1 SL 48866.74 → closed SL -1.03R. Stopped out after 91 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: session drive with the trend: 212 closed, avg +0.07R, 70% won.
 - 30 Dec 07:30 XAGUSD sell S5 @ 41.48 SL 41.711 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 209 closed, avg +0.09R, 71% won.
 - 30 Dec 07:30 XAUUSD sell S5 @ 3566.7 SL 3576.04 → open
 - 30 Dec 07:00 US30 buy S6 @ 50470.66 SL 50369.72 → open
-- 30 Dec 07:00 NAS100 sell S6 @ 27848.64 SL 27916.05 → open
+- 30 Dec 07:00 NAS100 sell S6 @ 27848.64 SL 27916.05 → closed TP2+BE +0.19R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 326 closed, avg -0.01R, 68% won.
 - 30 Dec 07:00 SUIUSD sell S6 @ 0.5547 SL 0.560643 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 320 closed, avg +0.01R, 69% won.
 - 30 Dec 07:00 LTCUSD sell S6 @ 39.59 SL 40.001 → open
 - 30 Dec 07:00 LINKUSD sell S6 @ 7.455 SL 7.5278 → closed SL -1.06R. Stopped out after 101 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 316 closed, avg +0.01R, 69% won.
