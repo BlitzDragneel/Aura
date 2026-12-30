@@ -5265,3 +5265,8 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Silver: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~41.08
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2026-12-30 02:31:14 UTC
+⚡ Bitcoin: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~48408.0
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.24R). Logged and scored anyway.

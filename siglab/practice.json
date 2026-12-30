@@ -1,38 +1,7 @@
 {
  "started_ms": 1797936363758,
- "balance": 954.95,
- "open": [
-  {
-   "signal": {
-    "id": "BTCUSD-S1-1798588800000",
-    "symbol": "BTCUSD",
-    "setup": "S1",
-    "side": "sell",
-    "why": "downtrend, price closed back below its short average after a bounce",
-    "state": {
-     "trend": "down",
-     "vol": "low",
-     "shape": "compressed",
-     "session": "late",
-     "with_trend": true
-    },
-    "logged_ms": 1798588800000,
-    "ref_price": 48050.1,
-    "stop": 48369.94,
-    "targets": [
-     47880.27,
-     47731.86,
-     47376.53
-    ],
-    "R": 319.836,
-    "basis": null
-   },
-   "placed_ms": 1798588883248,
-   "lots": 0.03,
-   "cell": "S1 with",
-   "fill": 48104.6
-  }
- ],
+ "balance": 946.69,
+ "open": [],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -1059,6 +1028,25 @@
    "R": -0.667,
    "why_in": "bounced back half of a strong down-leg",
    "why_out": "Stopped out after 9 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 336 closed, avg -0.00R, 66% won."
+  },
+  {
+   "id": "BTCUSD-S1-1798588800000",
+   "symbol": "BTCUSD",
+   "side": "sell",
+   "setup": "S1",
+   "cell": "S1 with",
+   "lots": 0.03,
+   "placed_ms": 1798588883248,
+   "fill": 48104.6,
+   "stop": 48369.94,
+   "outcome": "SL",
+   "closed_ms": 1798597620000,
+   "pips": -275.3,
+   "usd": -8.26,
+   "balance": 946.69,
+   "R": -0.861,
+   "why_in": "downtrend, price closed back below its short average after a bounce",
+   "why_out": "Stopped out after 145 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 604 closed, avg +0.01R, 66% won."
   }
  ],
  "skipped": [
@@ -1586,6 +1574,11 @@
    "id": "XAUUSD-S2-1798592400000",
    "ms": 1798592471487,
    "why": "benched: breakout against the trend keeps losing"
+  },
+  {
+   "id": "BTCUSD-S2-1798597800000",
+   "ms": 1798597874899,
+   "why": "benched: breakout against the trend keeps losing"
   }
  ],
  "seen": [
@@ -1748,6 +1741,7 @@
   "XAUUSD-S1-1798593300000",
   "XAGUSD-S1-1798593300000",
   "XAUUSD-S4-1798594200000",
-  "XAGUSD-S4-1798594200000"
+  "XAGUSD-S4-1798594200000",
+  "BTCUSD-S2-1798597800000"
  ]
 }
