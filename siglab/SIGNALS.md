@@ -1,10 +1,10 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 04:31 UTC
+Updated 2026-12-30 04:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
-| ADAUSD S1 | 44 | 0.004 | 0.03 | 0.682 | PROMISING |
+| ADAUSD S1 | 45 | 0.008 | 0.06 | 0.689 | PROMISING |
 | ADAUSD S2 | 43 | -0.016 | -0.14 | 0.698 | PAPER |
 | ADAUSD S3 | 37 | 0.058 | 0.43 | 0.703 | PROMISING |
 | ADAUSD S4 | 45 | -0.179 | -1.61 | 0.622 | PAPER |
@@ -120,7 +120,7 @@ Updated 2026-12-30 04:31 UTC
 - 30 Dec 02:30 ETHUSD buy S2 @ 1547.97 SL 1537.07 → closed SL -1.09R. Stopped out after 18 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 255 closed, avg -0.14R, 62% won.
 - 30 Dec 02:30 BTCUSD buy S2 @ 48408.0 SL 48099.61 → closed SL -1.03R. Stopped out after 4 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 254 closed, avg -0.14R, 62% won.
 - 30 Dec 02:15 ETHUSD buy S4 @ 1540.77 SL 1529.87 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 278 closed, avg -0.10R, 66% won.
-- 30 Dec 02:00 ADAUSD sell S1 @ 0.1224 SL 0.123514 → open
+- 30 Dec 02:00 ADAUSD sell S1 @ 0.1224 SL 0.123514 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 612 closed, avg +0.01R, 66% won.
 - 30 Dec 01:45 LTCUSD sell S1 @ 39.48 SL 39.881 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 608 closed, avg +0.01R, 66% won.
 - 30 Dec 01:30 LTCUSD sell S4 @ 39.53 SL 39.931 → open
 - 30 Dec 01:30 BNBUSD sell S4 @ 457.38 SL 459.74 → open
