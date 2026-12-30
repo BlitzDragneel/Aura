@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 11:46 UTC
+Updated 2026-12-30 12:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -99,7 +99,7 @@ Updated 2026-12-30 11:46 UTC
 | XAUUSD S2 | 45 | -0.182 | -1.85 | 0.6 | PAPER |
 | XAUUSD S3 | 44 | 0.003 | 0.03 | 0.773 | PROMISING |
 | XAUUSD S4 | 45 | 0.039 | 0.38 | 0.689 | PROMISING |
-| XAUUSD S5 | 29 | -0.023 | -0.19 | 0.724 | PAPER |
+| XAUUSD S5 | 30 | 0.024 | 0.19 | 0.733 | PROMISING |
 | XAUUSD S6 | 33 | -0.014 | -0.11 | 0.697 | PAPER |
 | XAUUSD S7 | 25 | 0.02 | 0.16 | 0.76 | PROMISING |
 | XRPUSD S1 | 45 | 0.219 | 1.86 | 0.778 | PROMISING |
@@ -122,7 +122,7 @@ Updated 2026-12-30 11:46 UTC
 - 30 Dec 07:15 NAS100 sell S1 @ 27828.9 SL 27896.31 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 613 closed, avg +0.01R, 67% won.
 - 30 Dec 07:30 BTCUSD sell S5 @ 48499.1 SL 48866.74 → closed SL -1.03R. Stopped out after 91 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: session drive with the trend: 212 closed, avg +0.07R, 70% won.
 - 30 Dec 07:30 XAGUSD sell S5 @ 41.48 SL 41.711 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 209 closed, avg +0.09R, 71% won.
-- 30 Dec 07:30 XAUUSD sell S5 @ 3566.7 SL 3576.04 → open
+- 30 Dec 07:30 XAUUSD sell S5 @ 3566.7 SL 3576.04 → closed TP3 +1.38R. TP3 after 261 min (best 2.5R, worst -0.8R). Lesson so far: session drive with the trend: 213 closed, avg +0.07R, 70% won.
 - 30 Dec 07:00 US30 buy S6 @ 50470.66 SL 50369.72 → open
 - 30 Dec 07:00 NAS100 sell S6 @ 27848.64 SL 27916.05 → closed TP2+BE +0.19R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 326 closed, avg -0.01R, 68% won.
 - 30 Dec 07:00 SUIUSD sell S6 @ 0.5547 SL 0.560643 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 320 closed, avg +0.01R, 69% won.

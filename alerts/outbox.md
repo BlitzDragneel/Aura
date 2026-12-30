@@ -5366,3 +5366,6 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 
 ## 2026-12-30 11:31:04 UTC
 🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 2.01) while price moved -1.30% in 4h → SELL near 40.94, stop 41.10, target 40.62, 4h max.
+
+## 2026-12-30 12:01:14 UTC
+👀 Silver swing: WATCH at 40.86. Direction unknown. Only 91 readings like this scored, too few to say how often a big move follows. price is within 1 hourly ATR of its 30-day low: a break or a rejection is near
