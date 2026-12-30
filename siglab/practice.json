@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 939.1,
+ "balance": 940.07,
  "open": [
   {
    "signal": {
@@ -31,36 +31,6 @@
    "lots": 0.09,
    "cell": "S1 with",
    "fill": 50490.7484375
-  },
-  {
-   "signal": {
-    "id": "XAUUSD-S6-1798614000000",
-    "symbol": "XAUUSD",
-    "setup": "S6",
-    "side": "sell",
-    "why": "with the 3-day drift",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798614000000,
-    "ref_price": 3572.9,
-    "stop": 3582.24,
-    "targets": [
-     3568.7,
-     3560.48,
-     3550.32
-    ],
-    "R": 9.343,
-    "basis": null
-   },
-   "placed_ms": 1798614079254,
-   "lots": 0.01,
-   "cell": "S6 with",
-   "fill": 3572.2
   },
   {
    "signal": {
@@ -1195,6 +1165,25 @@
    "R": -0.069,
    "why_in": "stretched far above its 4-hour average",
    "why_out": "Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 237 closed, avg -0.01R, 64% won."
+  },
+  {
+   "id": "XAUUSD-S6-1798614000000",
+   "symbol": "XAUUSD",
+   "side": "sell",
+   "setup": "S6",
+   "cell": "S6 with",
+   "lots": 0.01,
+   "placed_ms": 1798614079254,
+   "fill": 3572.2,
+   "stop": 3582.24,
+   "outcome": "TP1+BE",
+   "closed_ms": 1798617600000,
+   "pips": 9.7,
+   "usd": 0.97,
+   "balance": 940.07,
+   "R": 0.104,
+   "why_in": "with the 3-day drift",
+   "why_out": "Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 315 closed, avg +0.01R, 69% won."
   }
  ],
  "skipped": [
