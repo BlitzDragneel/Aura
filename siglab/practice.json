@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 966.61,
+ "balance": 954.95,
  "open": [
   {
    "signal": {
@@ -31,64 +31,6 @@
    "lots": 0.03,
    "cell": "S1 with",
    "fill": 48104.6
-  },
-  {
-   "signal": {
-    "id": "XAUUSD-S4-1798594200000",
-    "symbol": "XAUUSD",
-    "setup": "S4",
-    "side": "sell",
-    "why": "bounced back half of a strong down-leg",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798594200000,
-    "ref_price": 3546.3,
-    "stop": 3556.26,
-    "targets": [
-     3543.7,
-     3536.34,
-     3523.22
-    ],
-    "R": 9.964,
-    "basis": null
-   },
-   "placed_ms": 1798594273067,
-   "lots": 0.01,
-   "cell": "S4 with"
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S4-1798594200000",
-    "symbol": "XAGUSD",
-    "setup": "S4",
-    "side": "sell",
-    "why": "bounced back half of a strong down-leg",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798594200000,
-    "ref_price": 41.08,
-    "stop": 41.35,
-    "targets": [
-     40.99,
-     40.914,
-     40.652
-    ],
-    "R": 0.27,
-    "basis": null
-   },
-   "placed_ms": 1798594273067,
-   "lots": 0.01,
-   "cell": "S4 with"
   }
  ],
  "closed": [
@@ -1079,6 +1021,44 @@
    "R": 0.222,
    "why_in": "downtrend, price closed back below its short average after a bounce",
    "why_out": "Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 602 closed, avg +0.02R, 66% won."
+  },
+  {
+   "id": "XAUUSD-S4-1798594200000",
+   "symbol": "XAUUSD",
+   "side": "sell",
+   "setup": "S4",
+   "cell": "S4 with",
+   "lots": 0.01,
+   "placed_ms": 1798594273067,
+   "fill": 3553.8,
+   "stop": 3556.26,
+   "outcome": "SL",
+   "closed_ms": 1798594440000,
+   "pips": -26.6,
+   "usd": -2.66,
+   "balance": 963.95,
+   "R": -0.267,
+   "why_in": "bounced back half of a strong down-leg",
+   "why_out": "Stopped out after 2 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 336 closed, avg -0.00R, 66% won."
+  },
+  {
+   "id": "XAGUSD-S4-1798594200000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S4",
+   "cell": "S4 with",
+   "lots": 0.01,
+   "placed_ms": 1798594273067,
+   "fill": 41.2,
+   "stop": 41.35,
+   "outcome": "SL",
+   "closed_ms": 1798594860000,
+   "pips": -18.0,
+   "usd": -9.0,
+   "balance": 954.95,
+   "R": -0.667,
+   "why_in": "bounced back half of a strong down-leg",
+   "why_out": "Stopped out after 9 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 336 closed, avg -0.00R, 66% won."
   }
  ],
  "skipped": [
