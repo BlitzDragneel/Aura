@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 8:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 9:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -10,8 +10,8 @@ Last 30 days: 214 alarms, 58 with a rule firing, 239 early paper trades, average
 |---|---|---|---|---|---|---|---|
 | 30 Dec 8:45 AM | WIF: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 30 Dec 8:40 AM | OP: one market, cause unknown | strong | 6 min later | looked, no rule fired |  |  |  |
-| 30 Dec 7:55 AM | OIL: a slow big move | strong | 0 min later | looked, no rule fired |  |  |  |
-| 30 Dec 7:46 AM | NEAR: a big day under way | strong | 0 min later | looked, no rule fired |  |  |  |
+| 30 Dec 7:55 AM | OIL: a slow big move | strong | 0 min later | looked, no rule fired | BTC -0.04% |  |  |
+| 30 Dec 7:46 AM | NEAR: a big day under way | strong | 0 min later | looked, no rule fired | +0.78% |  |  |
 | 30 Dec 7:31 AM | OP: a big day under way | strong | 0 min later | looked, no rule fired | -0.73% |  |  |
 | 30 Dec 7:28 AM | DOT: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -1.04% |  |  |
 | 30 Dec 6:59 AM | OP, NEAR: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +3.80% |  |  |
