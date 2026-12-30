@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 4:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 5:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -11,7 +11,7 @@ Last 30 days: 245 alarms, 61 with a rule firing, 242 early paper trades, average
 | 30 Dec 4:23 PM | US100: one market, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
 | 30 Dec 4:16 PM | OIL: one market, cause unknown | alarm | 0 min later | looked, no rule fired |  |  |  |
 | 30 Dec 3:55 PM | NEAR: one market, cause unknown | strong | 8 min later | panic_h1 fired on PIEVERSE |  |  |  |
-| 30 Dec 3:49 PM | NEAR, DOT, HBAR: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
+| 30 Dec 3:49 PM | NEAR, DOT, HBAR: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +2.18% |  |  |
 | 30 Dec 3:31 PM | GBPUSD: one market, cause unknown | alarm | 0 min later | looked, no rule fired | BTC +0.18% |  |  |
 | 30 Dec 3:27 PM | TRX: one market, cause unknown | alarm | 4 min later | looked, no rule fired | +0.09% |  |  |
 | 30 Dec 3:19 PM | USDJPY: one market, cause unknown | alarm | 12 min later | looked, no rule fired | BTC +0.18% |  |  |
