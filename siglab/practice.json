@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 940.07,
+ "balance": 948.87,
  "open": [
   {
    "signal": {
@@ -30,37 +30,7 @@
    "placed_ms": 1798610475009,
    "lots": 0.09,
    "cell": "S1 with",
-   "fill": 50490.7484375
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S6-1798614000000",
-    "symbol": "XAGUSD",
-    "setup": "S6",
-    "side": "sell",
-    "why": "with the 3-day drift",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798614000000,
-    "ref_price": 41.65,
-    "stop": 41.881,
-    "targets": [
-     41.56,
-     41.44,
-     41.242
-    ],
-    "R": 0.2307,
-    "basis": null
-   },
-   "placed_ms": 1798614079254,
-   "lots": 0.01,
-   "cell": "S6 with",
-   "fill": 41.62
+   "fill": 50490.6796875
   }
  ],
  "closed": [
@@ -1184,6 +1154,25 @@
    "R": 0.104,
    "why_in": "with the 3-day drift",
    "why_out": "Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 315 closed, avg +0.01R, 69% won."
+  },
+  {
+   "id": "XAGUSD-S6-1798614000000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S6",
+   "cell": "S6 with",
+   "lots": 0.01,
+   "placed_ms": 1798614079254,
+   "fill": 41.62,
+   "stop": 41.881,
+   "outcome": "TP3",
+   "closed_ms": 1798622280000,
+   "pips": 17.6,
+   "usd": 8.8,
+   "balance": 948.87,
+   "R": 0.763,
+   "why_in": "with the 3-day drift",
+   "why_out": "TP3 after 136 min (best 1.7R, worst -0.1R). Lesson so far: daily bias with the trend: 326 closed, avg -0.01R, 68% won."
   }
  ],
  "skipped": [
