@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 13:16 UTC
+Updated 2026-12-30 13:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -86,7 +86,7 @@ Updated 2026-12-30 13:16 UTC
 | US30 S3 | 15 | -0.109 | -0.86 | 0.733 | PAPER |
 | US30 S4 | 18 | 0.165 | 0.8 | 0.722 | PROMISING |
 | US30 S5 | 15 | 0.39 | 1.37 | 0.733 | PROMISING |
-| US30 S6 | 13 | 0.229 | 0.66 | 0.692 | PAPER |
+| US30 S6 | 14 | 0.226 | 0.71 | 0.714 | PAPER |
 | US30 S7 | 14 | 0.254 | 0.54 | 0.429 | PAPER |
 | XAGUSD S1 | 45 | -0.023 | -0.21 | 0.6 | PAPER |
 | XAGUSD S2 | 45 | -0.249 | -2.39 | 0.511 | PAPER |
@@ -124,7 +124,7 @@ Updated 2026-12-30 13:16 UTC
 - 30 Dec 07:30 BTCUSD sell S5 @ 48499.1 SL 48866.74 → closed SL -1.03R. Stopped out after 91 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: session drive with the trend: 212 closed, avg +0.07R, 70% won.
 - 30 Dec 07:30 XAGUSD sell S5 @ 41.48 SL 41.711 → closed TP1+BE -0.00R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 209 closed, avg +0.09R, 71% won.
 - 30 Dec 07:30 XAUUSD sell S5 @ 3566.7 SL 3576.04 → closed TP3 +1.38R. TP3 after 261 min (best 2.5R, worst -0.8R). Lesson so far: session drive with the trend: 213 closed, avg +0.07R, 70% won.
-- 30 Dec 07:00 US30 buy S6 @ 50470.66 SL 50369.72 → open
+- 30 Dec 07:00 US30 buy S6 @ 50470.66 SL 50369.72 → closed TP1+BE +0.19R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 328 closed, avg -0.01R, 68% won.
 - 30 Dec 07:00 NAS100 sell S6 @ 27848.64 SL 27916.05 → closed TP2+BE +0.19R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 326 closed, avg -0.01R, 68% won.
 - 30 Dec 07:00 SUIUSD sell S6 @ 0.5547 SL 0.560643 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 320 closed, avg +0.01R, 69% won.
 - 30 Dec 07:00 LTCUSD sell S6 @ 39.59 SL 40.001 → closed SL -1.06R. Stopped out after 261 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: daily bias with the trend: 327 closed, avg -0.01R, 68% won.

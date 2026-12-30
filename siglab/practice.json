@@ -1,38 +1,7 @@
 {
  "started_ms": 1797936363758,
  "balance": 948.87,
- "open": [
-  {
-   "signal": {
-    "id": "US30-S1-1798609500000",
-    "symbol": "US30",
-    "setup": "S1",
-    "side": "buy",
-    "why": "uptrend, price closed back above its short average after a dip",
-    "state": {
-     "trend": "up",
-     "vol": "low",
-     "shape": "compressed",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798609500000,
-    "ref_price": 50490.66,
-    "stop": 50389.68,
-    "targets": [
-     50530.65,
-     50547.61,
-     50595.48
-    ],
-    "R": 100.981,
-    "basis": 366.3
-   },
-   "placed_ms": 1798610475009,
-   "lots": 0.09,
-   "cell": "S1 with",
-   "fill": 50490.6796875
-  }
- ],
+ "open": [],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -1780,6 +1749,11 @@
    "id": "NAS100-S2-1798632000000",
    "ms": 1798632968894,
    "why": "benched: breakout against the trend keeps losing"
+  },
+  {
+   "id": "US30-S1-1798609500000",
+   "ms": 1798637471349,
+   "why": "too late: price had passed the stop or first target"
   }
  ],
  "seen": [
