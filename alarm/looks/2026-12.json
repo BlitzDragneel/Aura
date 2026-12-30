@@ -18767,9 +18767,14 @@
     "4h": {
      "BTC": -0.37,
      "ETH": -0.36
+    },
+    "24h": {
+     "BTC": 0.1,
+     "ETH": 1.09
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261229T0745Z-ATOM",
@@ -18845,9 +18850,15 @@
      "ATOM": 0.44,
      "BTC": -0.37,
      "ETH": -0.36
+    },
+    "24h": {
+     "ATOM": 0.81,
+     "BTC": 0.1,
+     "ETH": 1.09
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261229T0803Z-APT",
@@ -23896,7 +23907,7 @@
      "exit_due": "2026-12-31T07:50:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-30T07:50:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -24156,6 +24167,138 @@
     "HBAR": 0.04503,
     "BTC": 48650.4,
     "ETH": 1575.55
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261230T0748Z-GBPUSD",
+  "utc": "2026-12-30T07:48:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 22.3,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T08:01:50.823893+00:00",
+   "minutes_after_alarm": 13.8,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "BTC": {
+     "m5": 0.04,
+     "m15": -0.11,
+     "h1": -0.07,
+     "h4": 1.51,
+     "h24": 0.23,
+     "volume_times_usual": 0.8
+    },
+    "ETH": {
+     "m5": 0.05,
+     "m15": -0.1,
+     "h1": 0.2,
+     "h4": 2.32,
+     "h24": 1.2,
+     "volume_times_usual": 1.2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "DOGE": 0.329,
+     "ETC": 0.307,
+     "LINK": 0.296,
+     "LTC": 0.288,
+     "SEI": 0.283
+    },
+    "firing": [
+     "DOGE",
+     "LINK",
+     "LTC",
+     "ETC"
+    ]
+   },
+   "did": "upscout_watch fired on DOGE, LINK, LTC, ETC",
+   "trades": [
+    {
+     "key": "upscout_watch|DOGEUSDT|2026-12-30T07:00:00+00:00",
+     "rule": "upscout_watch",
+     "sym": "DOGEUSDT",
+     "side": "long",
+     "kind": "market",
+     "limit": null,
+     "signal_bar": "2026-12-30T07:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-30T08:01:50.823893+00:00",
+     "price_then": 0.0466,
+     "exit_due": "2026-12-31T08:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-30T09:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "upscout_watch|LINKUSDT|2026-12-30T07:00:00+00:00",
+     "rule": "upscout_watch",
+     "sym": "LINKUSDT",
+     "side": "long",
+     "kind": "market",
+     "limit": null,
+     "signal_bar": "2026-12-30T07:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-30T08:01:50.823893+00:00",
+     "price_then": 7.491,
+     "exit_due": "2026-12-31T08:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-30T09:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "upscout_watch|LTCUSDT|2026-12-30T07:00:00+00:00",
+     "rule": "upscout_watch",
+     "sym": "LTCUSDT",
+     "side": "long",
+     "kind": "market",
+     "limit": null,
+     "signal_bar": "2026-12-30T07:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-30T08:01:50.823893+00:00",
+     "price_then": 39.62,
+     "exit_due": "2026-12-31T08:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-30T09:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "upscout_watch|ETCUSDT|2026-12-30T07:00:00+00:00",
+     "rule": "upscout_watch",
+     "sym": "ETCUSDT",
+     "side": "long",
+     "kind": "market",
+     "limit": null,
+     "signal_bar": "2026-12-30T07:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-30T08:01:50.823893+00:00",
+     "price_then": 4.664,
+     "exit_due": "2026-12-31T08:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-30T09:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48596.5,
+    "ETH": 1574.0
    },
    "after": {}
   }
