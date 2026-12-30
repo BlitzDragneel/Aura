@@ -3,34 +3,94 @@
  "title": "Weak close",
  "markets": {
   "US500": {
-   "last": "2026-12-29",
+   "last": "2026-12-30",
    "open": null,
    "closed": [],
    "missed": [],
    "asked": "2026-12-30",
    "status": {
-    "day": "2026-12-29",
-    "close": 736.27001953125,
-    "share_of_range": 0.417
+    "day": "2026-12-30",
+    "close": 729.6099853515625,
+    "share_of_range": 0.267
    },
    "best": 1.0,
    "worst_fall_open": 0.0
   },
   "US30": {
-   "last": "2026-12-29",
-   "open": null,
+   "last": "2026-12-30",
+   "open": {
+    "plan": {
+     "written": "2026-12-30T21:16:09.289908+00:00",
+     "enters": "at the close, 49,962",
+     "why": "closed in the lowest 15% of its day (needs under 20%). Shares sold down into the close often recover within days",
+     "out": "no stop: sells after 10 trading days whatever the price",
+     "gain": "the first close above the day before's high, 50,499 to start with",
+     "risk": "the whole move of one pretend position, no size set",
+     "record": "no finished trades yet",
+     "holds": "it should close above 50,499",
+     "level": 50499.363526312765
+    },
+    "id": "weak-US30-2026-12-30",
+    "market": "US30",
+    "side": "long",
+    "day": "2026-12-30",
+    "opened": "2026-12-30T21:00:00+00:00",
+    "entry": 49962.5,
+    "fund_entry": 498.82,
+    "stop": null,
+    "target": null,
+    "due": null,
+    "low": 497.8599853515625,
+    "high": 504.17999267578125,
+    "share_of_range": 0.152,
+    "reach_entry": 499.22,
+    "reach_entry_from": "after the close",
+    "seen_min_after": 16,
+    "reach_entry_day": "2026-12-30"
+   },
    "closed": [],
    "missed": [],
    "asked": "2026-12-30",
    "status": {
-    "day": "2026-12-29",
-    "close": 503.79998779296875,
-    "share_of_range": 0.457
+    "day": "2026-12-30",
+    "close": 498.82000732421875,
+    "share_of_range": 0.152
    },
    "best": 1.0,
-   "worst_fall_open": 0.0
+   "worst_fall_open": -0.01
   }
  },
- "open": [],
+ "open": [
+  {
+   "plan": {
+    "written": "2026-12-30T21:16:09.289908+00:00",
+    "enters": "at the close, 49,962",
+    "why": "closed in the lowest 15% of its day (needs under 20%). Shares sold down into the close often recover within days",
+    "out": "no stop: sells after 10 trading days whatever the price",
+    "gain": "the first close above the day before's high, 50,499 to start with",
+    "risk": "the whole move of one pretend position, no size set",
+    "record": "no finished trades yet",
+    "holds": "it should close above 50,499",
+    "level": 50499.363526312765
+   },
+   "id": "weak-US30-2026-12-30",
+   "market": "US30",
+   "side": "long",
+   "day": "2026-12-30",
+   "opened": "2026-12-30T21:00:00+00:00",
+   "entry": 49962.5,
+   "fund_entry": 498.82,
+   "stop": null,
+   "target": null,
+   "due": null,
+   "low": 497.8599853515625,
+   "high": 504.17999267578125,
+   "share_of_range": 0.152,
+   "reach_entry": 499.22,
+   "reach_entry_from": "after the close",
+   "seen_min_after": 16,
+   "reach_entry_day": "2026-12-30"
+  }
+ ],
  "closed": []
 }

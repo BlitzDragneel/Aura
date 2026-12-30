@@ -12,7 +12,8 @@
 "e2e6d6eea3c64503",
 "ee40012ac5e0457f",
 "fifty_trend-BNB-202612250001-1",
-"fifty_trend-UNI-202612290002-1"
+"fifty_trend-UNI-202612290002-1",
+"weak-US30-2026-12-30"
 ],
 "closed": [
 "eb79e0b087d744dd",
@@ -1545,6 +1546,17 @@
 "quiet": false,
 "text": "📄 Paper trade stalled, still open\n• FIL long: no new best close for 6 hours.\n  Entry 0.4317, best price 0.4517 (+4.63%), now 0.4404 (+2.02%).\n  Stop loss: 0.2158. TP1 0.4453, TP2 0.4588, TP3 0.4724.\n  Rule: UpScout. It stays in until: at 0.2158 (-50%), an emergency stop; no target: sells after 24 hours.\n\nInformation only: in tests, getting out on a stall did not earn more, so no rule acts on it.\nNo real money.",
 "tries": 1
+},
+{
+"id": "trades-20261230T211611-0",
+"at": "2026-12-30T21:16:11.104892+00:00",
+"state": "new",
+"quiet": false,
+"text": "📄 Paper trade opened\n• US30 long\n  BUY, entry: 49,962\n  Stop loss: 48,960 (guide, the rule itself has no stop)\n  TP1: 50,141 (guide)\n  TP2: 50,320 (guide)\n  TP3: 50,499 (the rule's own target)\n  Time out: after 10 trading days at most\n  What really closes it: the first day closing above the day before's high (TP3 to start with, it moves each day), or the time out\n  Where in the move: about 65% of a usual rise had already run, late (guide)\n  Paper event: 5:00 PM Trinidad.\n  Rule: Weak close. Planned entry: at the close, 49,962.\n  Why: closed in the lowest 15% of its day (needs under 20%). Shares sold down into the close often recover within days.\n  At risk: the whole move of one pretend position, no size set.\n  Rule so far: no finished trades yet.\n\nLines marked guide are only a yardstick, not a signal: the rule does not trade by them.\nNo real money.",
+"first_open": "2026-12-30T21:00:00+00:00",
+"last_open": "2026-12-30T21:00:00+00:00",
+"has_close": false,
+"recovered": false
 }
 ],
 "evening": "2026-12-29",
