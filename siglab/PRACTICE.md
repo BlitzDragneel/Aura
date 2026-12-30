@@ -1,6 +1,6 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-30 07:01 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-30 07:16 UTC. Started 2026-12-22 with 1000 USD.
 
 **Balance 939.10 USD** · today -23.46 USD from 8 closed trades · 3 open
 All trades: 58, 52% won, average -0.06R, t -0.63
@@ -11,9 +11,9 @@ Gold volume-breakout test (E185): 3 of 100 trades closed, average +0.39R. Judged
 
 ## Open now
 
-- US30 BUY 0.09 lot, trend pullback, placed 30 Dec 06:01, entry 50490.6796875, SL 50389.68, targets [50530.65, 50547.61, 50595.48]
-- XAUUSD SELL 0.01 lot, daily bias, placed 30 Dec 07:01, entry filling, SL 3582.24, targets [3568.7, 3560.48, 3550.32]
-- XAGUSD SELL 0.01 lot, daily bias, placed 30 Dec 07:01, entry filling, SL 41.881, targets [41.56, 41.44, 41.242]
+- US30 BUY 0.09 lot, trend pullback, placed 30 Dec 06:01, entry 50490.7484375, SL 50389.68, targets [50530.65, 50547.61, 50595.48]
+- XAUUSD SELL 0.01 lot, daily bias, placed 30 Dec 07:01, entry 3572.2, SL 3582.24, targets [3568.7, 3560.48, 3550.32]
+- XAGUSD SELL 0.01 lot, daily bias, placed 30 Dec 07:01, entry 41.62, SL 41.881, targets [41.56, 41.44, 41.242]
 
 ## What it has learned
 
@@ -97,6 +97,8 @@ Gold volume-breakout test (E185): 3 of 100 trades closed, average +0.39R. Judged
 
 ## Not taken, newest first
 
+- 30 Dec 07:16 US30-S6: already in a trade on this market
+- 30 Dec 07:16 NAS100-S6: three trades already open
 - 30 Dec 07:01 BTCUSD-S6: three trades already open
 - 30 Dec 06:01 XAUUSD-V1: stop too wide for this account: 0.01 lot would risk 34.80 USD
 - 30 Dec 05:31 BTCUSD-S7: benched: big move against the trend keeps losing
@@ -125,5 +127,3 @@ Gold volume-breakout test (E185): 3 of 100 trades closed, average +0.39R. Judged
 - 28 Dec 01:46 XAUUSD-S1: too late: price had passed the stop or first target
 - 28 Dec 01:16 BTCUSD-S4: benched: fib pullback against the trend keeps losing
 - 28 Dec 01:07 XAUUSD-S4: too late: price had passed the stop or first target
-- 28 Dec 00:16 XAUUSD-S2: already in a trade on this market
-- 28 Dec 00:01 XAGUSD-S7: benched: big move against the trend keeps losing
