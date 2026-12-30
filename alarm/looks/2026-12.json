@@ -16964,9 +16964,16 @@
      "TIA": 1.22,
      "BTC": 0.28,
      "ETH": 0.55
+    },
+    "24h": {
+     "NEAR": 3.31,
+     "TIA": -0.3,
+     "BTC": -1.92,
+     "ETH": -2.33
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T2349Z-TIA",
@@ -17068,9 +17075,17 @@
      "AAVE": 1.28,
      "BTC": 0.28,
      "ETH": 0.55
+    },
+    "24h": {
+     "TIA": -0.3,
+     "NEAR": 3.31,
+     "AAVE": -6.69,
+     "BTC": -1.92,
+     "ETH": -2.33
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T2351Z-AAVE",
@@ -17247,9 +17262,15 @@
      "AAVE": 1.28,
      "BTC": 0.28,
      "ETH": 0.55
+    },
+    "24h": {
+     "AAVE": -6.69,
+     "BTC": -1.92,
+     "ETH": -2.33
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261229T0007Z-XLM",
@@ -20731,6 +20752,11 @@
      "WIF": 0.35,
      "BTC": 0.23,
      "ETH": 0.26
+    },
+    "4h": {
+     "WIF": 3.98,
+     "BTC": 0.46,
+     "ETH": 0.43
     }
    }
   }
@@ -21041,7 +21067,7 @@
      "exit_due": "2026-12-31T00:15:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-30T00:15:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -21052,6 +21078,149 @@
     "WIF": 0.1177,
     "BTC": 48050.1,
     "ETH": 1537.03
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261230T0008Z-TRX",
+  "utc": "2026-12-30T00:08:00+00:00",
+  "market": "TRX",
+  "markets": [
+   "TRX"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T00:16:17.690456+00:00",
+   "minutes_after_alarm": 8.3,
+   "saw": {
+    "TRX": {
+     "m5": -0.09,
+     "m15": -0.16,
+     "h1": -0.17,
+     "h4": -0.33,
+     "h24": 0.48,
+     "volume_times_usual": 7.9
+    },
+    "BTC": {
+     "m5": -0.22,
+     "m15": 0.05,
+     "h1": -0.12,
+     "h4": 0.38,
+     "h24": -1.91,
+     "volume_times_usual": 0.7
+    },
+    "ETH": {
+     "m5": -0.19,
+     "m15": 0.01,
+     "h1": -0.07,
+     "h4": 0.29,
+     "h24": -2.36,
+     "volume_times_usual": 0.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "WIF": 0.24,
+     "TRX": 0.218,
+     "FIL": 0.218,
+     "SEI": 0.197,
+     "DOGE": 0.183
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on AAVE",
+   "trades": [
+    {
+     "key": "panic5m_watch|AAVEUSDT|2026-12-30T00:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "AAVEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 89.85178822,
+     "signal_bar": "2026-12-30T00:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-30T00:16:17.690456+00:00",
+     "price_then": 90.73,
+     "exit_due": "2026-12-31T00:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-30T00:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "TRX": 0.28578,
+    "BTC": 48074.0,
+    "ETH": 1537.26
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261230T0013Z-XLM",
+  "utc": "2026-12-30T00:13:00+00:00",
+  "market": "XLM",
+  "markets": [
+   "XLM"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.3,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T00:16:17.693482+00:00",
+   "minutes_after_alarm": 3.3,
+   "saw": {
+    "XLM": {
+     "m5": 0.08,
+     "m15": 0.35,
+     "h1": 0.43,
+     "h4": 0.73,
+     "h24": -0.28,
+     "volume_times_usual": 7.9
+    },
+    "BTC": {
+     "m5": -0.22,
+     "m15": 0.05,
+     "h1": -0.12,
+     "h4": 0.38,
+     "h24": -1.91,
+     "volume_times_usual": 0.7
+    },
+    "ETH": {
+     "m5": -0.19,
+     "m15": 0.01,
+     "h1": -0.07,
+     "h4": 0.29,
+     "h24": -2.36,
+     "volume_times_usual": 0.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "WIF": 0.24,
+     "TRX": 0.218,
+     "FIL": 0.218,
+     "SEI": 0.197,
+     "DOGE": 0.183
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "XLM": 0.11033,
+    "BTC": 48074.0,
+    "ETH": 1537.26
    },
    "after": {}
   }
