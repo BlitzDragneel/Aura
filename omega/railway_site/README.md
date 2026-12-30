@@ -11,6 +11,7 @@ No secrets here: the owner's password and tokens are variables in Railway.
 | `range_core.ts`, `range_models.ts`, `range/` | the next hour's likely range (how far, never which way) and how it was learned |
 | `next_core.ts`, `next_site.ts`, `next_page.ts`, `calendar.ts` | what is due next in each market, page `/next` |
 | `why_it_moved.mjs`, `why_site.ts` | "Why it moved": what was on record at an unusual 5-minute move. The first is the research's own file, unchanged; the second gathers its inputs. A test |
+| `gold_core.ts`, `gold_site.ts` | the gold watcher: two tested readings checked after every 5-minute candle, sent as PAPER alerts, each followed and scored. `/watch/gold.json` |
 | `crash_core.ts`, `crash_site.ts` | when many coins fall sharply at once, saves each coin's real buying and selling prices (`/download/crash.csv`) |
 
 Change notes, 6.5.126 (24 December 2026)
@@ -74,3 +75,10 @@ Every 5 minutes, 2 minutes after the window ends, for bitcoin, gold, euro, pound
 - After changing the page: `python3 build_markets.py`, then `node tests/test_markets_page.cjs` (needs jsdom; JSDOM=path).
 - The site now serves the newer Prime page (pull request 16: display settings, stress test, CSV export). The app itself is still 6.5.128.
 - Way back: the site deployment of Dec 26, or loader COMMIT e0d1ab09 with HASH 1d041191.
+
+## 30 December 2026: the gold watcher (paper alerts, the app stays 6.5.128)
+- At the owner's request it says buy or sell, on paper only: entry, stop, TP1 to TP3 (guide), why, and the running total after costs. No order, no account.
+- Tested on 2006 to Oct 2026: 2,131 trades, about half won, wins 1.2 times losses, 17 of 21 years up. Promising, NOT proven: it falls short of the bar set for the number of ideas tried.
+- Live rules and research rules give the same 2,142 past signals. Three alerts a day at most; a setup older than 11 minutes is not sent; closed at 4:55 PM New York.
+- `index.tsx` was changed in place. Test: `bun tests/test_gold.ts`.
+- Way back: loader COMMIT b066082d8007021188647f1c44f286b25dae2b95 with HASH 69ad6257b930c1fdff5728c5e2eec4654f71eabbbc02aa847fe248c3c4034a7b.
