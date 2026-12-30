@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 23:31 UTC
+Updated 2026-12-30 23:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -55,7 +55,7 @@ Updated 2026-12-30 23:31 UTC
 | LINKUSD S7 | 25 | -0.071 | -0.46 | 0.68 | PAPER |
 | LTCUSD S1 | 46 | 0.094 | 0.77 | 0.717 | PROMISING |
 | LTCUSD S2 | 45 | -0.27 | -2.3 | 0.533 | PAPER |
-| LTCUSD S3 | 39 | -0.003 | -0.02 | 0.667 | PAPER |
+| LTCUSD S3 | 40 | 0.002 | 0.02 | 0.675 | PROMISING |
 | LTCUSD S4 | 46 | 0.012 | 0.1 | 0.674 | PROMISING |
 | LTCUSD S5 | 29 | -0.276 | -2.12 | 0.586 | PAPER |
 | LTCUSD S6 | 33 | -0.068 | -0.47 | 0.636 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-30 23:31 UTC
 
 ## Latest signals
 
-- 30 Dec 22:15 LTCUSD sell S3 @ 39.93 SL 40.255 → open
+- 30 Dec 22:15 LTCUSD sell S3 @ 39.93 SL 40.255 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 245 closed, avg -0.01R, 65% won.
 - 30 Dec 22:15 ADAUSD buy S7 @ 0.1255 SL 0.124243 → open
 - 30 Dec 21:45 BTCUSD sell S3 @ 48999.9 SL 49346.05 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 325 closed, avg -0.05R, 66% won.
 - 30 Dec 18:15 BNBUSD buy S3 @ 454.05 SL 451.23 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 324 closed, avg -0.05R, 66% won.
