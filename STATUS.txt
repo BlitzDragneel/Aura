@@ -1,4 +1,4 @@
-Updated 2026-12-30 22:56 UTC - paper only, no keys, no real orders
+Updated 2026-12-30 23:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,39 +28,39 @@ Updated 2026-12-30 22:56 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-30T21:00:00+00:00",
+ "last_bar": "2026-12-30T22:00:00+00:00",
  "resting_orders": [
   {
-   "id": "69168912b03c45e6",
+   "id": "3dcfff750bad4fde",
    "strategy": "panic_h1",
-   "sym": "PIEVERSEUSDT",
+   "sym": "HOMEUSDT",
    "side": "long",
    "kind": "limit",
-   "qty": 1.192942,
-   "price": 4.19132078,
-   "placed_at": "2026-12-30T20:00:00+00:00",
-   "expires_at": "2026-12-30T23:00:00+00:00",
+   "qty": 399.639046,
+   "price": 0.01251129,
+   "placed_at": "2026-12-30T23:00:00+00:00",
+   "expires_at": "2026-12-31T02:00:00+00:00",
    "hold_bars": 24,
-   "stop_price": 2.09566039,
+   "stop_price": 0.00625565,
    "target_price": null,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "signal_bar": "2026-12-30T19:00:00+00:00",
+   "signal_bar": "2026-12-30T22:00:00+00:00",
    "exchange_ids": {
     "paper": true
    },
    "status": "pending",
-   "note": "r24 -14.8% <= own q10 -11.2%; sigma 1.26%",
+   "note": "r24 -8.1% <= own q10 -6.9%; sigma 3.37%",
    "valid_for_bars": 3,
-   "ref_price": 4.298,
+   "ref_price": 0.013384,
    "tf": "1h",
    "src_tf": "1h",
-   "written_at": "2026-12-30T20:03:41.160554+00:00",
+   "written_at": "2026-12-30T23:01:36.848334+00:00",
    "plan": {
-    "written": "2026-12-30T20:03:41.160563+00:00",
-    "enters": "if it falls to 4.191 before Dec 30, 7:00 PM",
-    "why": "fell 14.8% in 24 hours, among its own worst tenth of days (11.2% or more). Such falls often overshoot",
-    "out": "at 2.096 (-50%), an emergency stop",
+    "written": "2026-12-30T23:01:36.848344+00:00",
+    "enters": "if it falls to 0.01251 before Dec 30, 10:00 PM",
+    "why": "fell 8.1% in 24 hours, among its own worst tenth of days (6.9% or more). Such falls often overshoot",
+    "out": "at 0.006256 (-50%), an emergency stop",
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "41 won, 62 lost, -3.04% average",
@@ -487,67 +487,6 @@ Updated 2026-12-30 22:56 UTC - paper only, no keys, no real orders
  "today_pnl_paper": -0.244513,
  "recent_log": [
   {
-   "t": "2026-12-30T21:01:50Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "TRUSTUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-30T21:01:50Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "COREUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-30T22:01:39Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "HOMEUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-30T22:01:39Z",
-   "event": "ignored_busy",
-   "rule": "panic_h1",
-   "sym": "TAOUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-30T22:01:39Z",
-   "event": "ignored_busy",
-   "rule": "panic_h1",
-   "sym": "PIEVERSEUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-30T22:01:39Z",
-   "event": "ignored_busy",
-   "rule": "panic_h1",
-   "sym": "BASEDUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-30T22:01:39Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "TRUSTUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
    "t": "2026-12-30T22:01:39Z",
    "event": "refused",
    "mode": "paper",
@@ -570,6 +509,74 @@ Updated 2026-12-30 22:56 UTC - paper only, no keys, no real orders
    "rule": "upscout_watch",
    "sym": "ETCUSDT",
    "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-30T23:01:36Z",
+   "event": "expired",
+   "order": "69168912b03c45e6",
+   "sym": "PIEVERSEUSDT",
+   "strategy": "panic_h1",
+   "price": 4.19132078
+  },
+  {
+   "t": "2026-12-30T23:01:36Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "HOMEUSDT",
+   "kind": "limit",
+   "qty": 399.639046,
+   "price": 0.01251129,
+   "ref": 0.013384,
+   "stop": 0.00625565,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-31T02:00:00+00:00",
+   "why": "r24 -8.1% <= own q10 -6.9%; sigma 3.37%"
+  },
+  {
+   "t": "2026-12-30T23:01:36Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "TAOUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-30T23:01:36Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "PIEVERSEUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-30T23:01:36Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "TRUSTUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-30T23:01:36Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "BASEDUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-30T23:01:36Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "COREUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
   }
  ]
 }
