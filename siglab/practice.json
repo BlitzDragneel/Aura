@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 962.56,
+ "balance": 966.61,
  "open": [
   {
    "signal": {
@@ -34,11 +34,11 @@
   },
   {
    "signal": {
-    "id": "XAUUSD-S1-1798593300000",
+    "id": "XAUUSD-S4-1798594200000",
     "symbol": "XAUUSD",
-    "setup": "S1",
+    "setup": "S4",
     "side": "sell",
-    "why": "downtrend, price closed back below its short average after a bounce",
+    "why": "bounced back half of a strong down-leg",
     "state": {
      "trend": "down",
      "vol": "normal",
@@ -46,28 +46,28 @@
      "session": "Asia",
      "with_trend": true
     },
-    "logged_ms": 1798593300000,
-    "ref_price": 3545.7,
-    "stop": 3555.66,
+    "logged_ms": 1798594200000,
+    "ref_price": 3546.3,
+    "stop": 3556.26,
     "targets": [
-     3543.16,
-     3535.8,
-     3522.62
+     3543.7,
+     3536.34,
+     3523.22
     ],
     "R": 9.964,
     "basis": null
    },
-   "placed_ms": 1798593364476,
+   "placed_ms": 1798594273067,
    "lots": 0.01,
-   "cell": "S1 with"
+   "cell": "S4 with"
   },
   {
    "signal": {
-    "id": "XAGUSD-S1-1798593300000",
+    "id": "XAGUSD-S4-1798594200000",
     "symbol": "XAGUSD",
-    "setup": "S1",
+    "setup": "S4",
     "side": "sell",
-    "why": "downtrend, price closed back below its short average after a bounce",
+    "why": "bounced back half of a strong down-leg",
     "state": {
      "trend": "down",
      "vol": "normal",
@@ -75,20 +75,20 @@
      "session": "Asia",
      "with_trend": true
     },
-    "logged_ms": 1798593300000,
-    "ref_price": 41.13,
-    "stop": 41.4,
+    "logged_ms": 1798594200000,
+    "ref_price": 41.08,
+    "stop": 41.35,
     "targets": [
-     41.04,
-     40.97,
-     40.702
+     40.99,
+     40.914,
+     40.652
     ],
     "R": 0.27,
     "basis": null
    },
-   "placed_ms": 1798593364476,
+   "placed_ms": 1798594273067,
    "lots": 0.01,
-   "cell": "S1 with"
+   "cell": "S4 with"
   }
  ],
  "closed": [
@@ -1041,6 +1041,44 @@
    "R": -1.16,
    "why_in": "closed above an 8-hour range on 3.1x its normal volume",
    "why_out": "Stopped out after 784 min. Price never reached TP1 (best was 1.0R in favour, TP1 needed 2.0R). The signal was against the 15-minute trend."
+  },
+  {
+   "id": "XAUUSD-S1-1798593300000",
+   "symbol": "XAUUSD",
+   "side": "sell",
+   "setup": "S1",
+   "cell": "S1 with",
+   "lots": 0.01,
+   "placed_ms": 1798593364476,
+   "fill": 3546.9,
+   "stop": 3555.66,
+   "outcome": "TP1+BE",
+   "closed_ms": 1798594200000,
+   "pips": 10.5,
+   "usd": 1.05,
+   "balance": 963.61,
+   "R": 0.105,
+   "why_in": "downtrend, price closed back below its short average after a bounce",
+   "why_out": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 602 closed, avg +0.02R, 66% won."
+  },
+  {
+   "id": "XAGUSD-S1-1798593300000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S1",
+   "cell": "S1 with",
+   "lots": 0.01,
+   "placed_ms": 1798593364476,
+   "fill": 41.14,
+   "stop": 41.4,
+   "outcome": "TP2+BE",
+   "closed_ms": 1798594200000,
+   "pips": 6.0,
+   "usd": 3.0,
+   "balance": 966.61,
+   "R": 0.222,
+   "why_in": "downtrend, price closed back below its short average after a bounce",
+   "why_out": "Reached TP2 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 602 closed, avg +0.02R, 66% won."
   }
  ],
  "skipped": [
@@ -1728,6 +1766,8 @@
   "BTCUSD-S1-1798588800000",
   "XAUUSD-S2-1798592400000",
   "XAUUSD-S1-1798593300000",
-  "XAGUSD-S1-1798593300000"
+  "XAGUSD-S1-1798593300000",
+  "XAUUSD-S4-1798594200000",
+  "XAGUSD-S4-1798594200000"
  ]
 }
