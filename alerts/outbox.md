@@ -5369,3 +5369,9 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 
 ## 2026-12-30 12:01:14 UTC
 👀 Silver swing: WATCH at 40.86. Direction unknown. Only 91 readings like this scored, too few to say how often a big move follows. price is within 1 hourly ATR of its 30-day low: a break or a rejection is near
+
+## 2026-12-30 12:16:08 UTC
+⚡ Nasdaq 100: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~27875.15
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.24R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
