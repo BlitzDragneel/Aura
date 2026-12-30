@@ -24660,6 +24660,10 @@
     "1h": {
      "BTC": 0.37,
      "ETH": 0.44
+    },
+    "4h": {
+     "BTC": 0.32,
+     "ETH": 0.45
     }
    }
   }
@@ -24727,6 +24731,10 @@
     "1h": {
      "BTC": 0.37,
      "ETH": 0.44
+    },
+    "4h": {
+     "BTC": 0.32,
+     "ETH": 0.45
     }
    }
   }
@@ -24809,7 +24817,7 @@
      "exit_due": "2026-12-31T14:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-30T14:00:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     }
@@ -25439,6 +25447,10 @@
     "15m": {
      "BTC": -0.06,
      "ETH": -0.13
+    },
+    "1h": {
+     "BTC": 0.36,
+     "ETH": 0.15
     }
    }
   }
@@ -25667,6 +25679,68 @@
     "AAVE": 94.56,
     "BTC": 48789.3,
     "ETH": 1579.94
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261230T1405Z-XAG",
+  "utc": "2026-12-30T14:05:00+00:00",
+  "market": "XAG",
+  "markets": [
+   "XAG"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T14:18:44.363258+00:00",
+   "minutes_after_alarm": 13.7,
+   "saw": {
+    "XAG": {
+     "m5": -0.34,
+     "m15": 0.29,
+     "h1": 1.2,
+     "h4": 0.39,
+     "h24": -2.32,
+     "volume_times_usual": 25.0
+    },
+    "BTC": {
+     "m5": 0.03,
+     "m15": 0.03,
+     "h1": 0.4,
+     "h4": 0.29,
+     "h24": 1.08,
+     "volume_times_usual": 0.7
+    },
+    "ETH": {
+     "m5": 0.04,
+     "m15": 0.04,
+     "h1": 0.3,
+     "h4": 0.35,
+     "h24": 2.14,
+     "volume_times_usual": 1.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "DOGE": 0.277,
+     "LINK": 0.227,
+     "ETC": 0.222,
+     "APT": 0.212,
+     "LTC": 0.205
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "XAG": 41.34,
+    "BTC": 48803.0,
+    "ETH": 1580.41
    },
    "after": {}
   }

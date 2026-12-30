@@ -1,17 +1,18 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 10:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 10:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 218 alarms, 59 with a rule firing, 240 early paper trades, average +1.96% after fees on 20 finished.
+Last 30 days: 219 alarms, 59 with a rule firing, 240 early paper trades, average +1.96% after fees on 20 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 30 Dec 10:05 AM | XAG: one market, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
 | 30 Dec 10:00 AM | FIL, AAVE: several coins together, cause unknown | alarm | 3 min later | looked, no rule fired |  |  |  |
 | 30 Dec 9:59 AM | AAVE, FIL: several coins together, cause unknown | alarm | 4 min later | panic_h1 fired on BANK |  |  |  |
 | 30 Dec 9:09 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
-| 30 Dec 9:07 AM | GBPUSD, EURUSD: several coins together, cause unknown | very strong | 0 min later | looked, no rule fired |  |  |  |
+| 30 Dec 9:07 AM | GBPUSD, EURUSD: several coins together, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.36% |  |  |
 | 30 Dec 8:45 AM | WIF: one market, cause unknown | strong | 0 min later | looked, no rule fired | +0.08% |  |  |
 | 30 Dec 8:40 AM | OP: one market, cause unknown | strong | 6 min later | looked, no rule fired | -0.59% |  |  |
 | 30 Dec 7:55 AM | OIL: a slow big move | strong | 0 min later | looked, no rule fired | BTC -0.04% |  |  |
@@ -20,8 +21,8 @@ Last 30 days: 218 alarms, 59 with a rule firing, 240 early paper trades, average
 | 30 Dec 7:28 AM | DOT: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -1.04% |  |  |
 | 30 Dec 6:59 AM | OP, NEAR: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +3.80% |  |  |
 | 30 Dec 6:58 AM | NEAR, OP: several coins together, cause unknown | alarm | 4 min later | panic_h1 fired on LIT | +0.70% |  |  |
-| 30 Dec 5:51 AM | GBPUSD: one market, cause unknown | alarm | 11 min later | looked, no rule fired | BTC +0.37% |  |  |
-| 30 Dec 5:48 AM | OIL: one market, cause unknown | alarm | 14 min later | looked, no rule fired | BTC +0.37% |  |  |
+| 30 Dec 5:51 AM | GBPUSD: one market, cause unknown | alarm | 11 min later | looked, no rule fired | BTC +0.37% | BTC +0.32% |  |
+| 30 Dec 5:48 AM | OIL: one market, cause unknown | alarm | 14 min later | looked, no rule fired | BTC +0.37% | BTC +0.32% |  |
 | 30 Dec 3:48 AM | GBPUSD: one market, cause unknown | alarm | 14 min later | upscout_watch fired on DOGE, LINK, LTC, ETC | BTC +0.44% | BTC +0.12% |  |
 | 30 Dec 3:41 AM | SEI, NEAR, TIA, APT and 3 more: several coins together, cause unknown | alarm | 5 min later | looked, no rule fired | +0.14% | +2.35% |  |
 | 30 Dec 3:40 AM | WIF, NEAR, TIA, APT and 3 more: several coins together, cause unknown | alarm | 6 min later | looked, no rule fired | +0.41% | -1.80% |  |
@@ -47,4 +48,3 @@ Last 30 days: 218 alarms, 59 with a rule firing, 240 early paper trades, average
 | 29 Dec 8:24 PM | NEAR: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on AAVE | +0.90% | -3.62% |  |
 | 29 Dec 8:13 PM | XLM: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -0.77% | -1.52% |  |
 | 29 Dec 8:08 PM | TRX: one market, cause unknown | alarm | 8 min later | panic5m_watch fired on AAVE | -0.21% | -0.04% |  |
-| 29 Dec 8:01 PM | AAVE, WIF: a big day under way | strong | 2 min later | panic5m_watch fired on AAVE | +0.99% | -1.07% |  |
