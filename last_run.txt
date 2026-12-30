@@ -1,12 +1,61 @@
+{"t": "2026-12-30T14:01:42Z", "event": "expired", "order": "08b3ec3fcb864e4b", "sym": "LITUSDT", "strategy": "panic_h1", "price": 2.18807467}
+{"t": "2026-12-30T14:01:43Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "TAOUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T14:01:43Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "LITUSDT", "kind": "limit", "qty": 2.306585, "price": 2.167707, "ref": 2.2233, "stop": 1.0838535, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-30T17:00:00+00:00", "why": "r24 -10.8% <= own q10 -8.8%; sigma 1.27%"}
+{"t": "2026-12-30T14:01:43Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "TRUSTUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T14:01:43Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "COREUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-30T14:01:43Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "FOGOUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
- "bar": "2026-12-30T12:00:00+00:00",
+ "bar": "2026-12-30T13:00:00+00:00",
  "evaluated": {
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
  },
- "placed": [],
+ "placed": [
+  {
+   "id": "028c2020a0d34204",
+   "strategy": "panic_h1",
+   "sym": "LITUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 2.306585,
+   "price": 2.167707,
+   "placed_at": "2026-12-30T14:00:00+00:00",
+   "expires_at": "2026-12-30T17:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 1.0838535,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-30T13:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -10.8% <= own q10 -8.8%; sigma 1.27%",
+   "valid_for_bars": 3,
+   "ref_price": 2.2233,
+   "tf": "1h",
+   "src_tf": "1h",
+   "written_at": "2026-12-30T14:01:43.451244+00:00",
+   "plan": {
+    "written": "2026-12-30T14:01:43.451258+00:00",
+    "enters": "if it falls to 2.168 before Dec 30, 1:00 PM",
+    "why": "fell 10.8% in 24 hours, among its own worst tenth of days (8.8% or more). Such falls often overshoot",
+    "out": "at 1.084 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "41 won, 61 lost, -2.89% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  }
+ ],
  "open": 10,
  "resting": 1
 }
-entry audit: trades looked at 0
