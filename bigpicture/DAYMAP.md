@@ -1,37 +1,37 @@
 # Day map
 
-Updated 2026-12-30 06:31 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-30 06:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,552.80** · now 3,577.00 (above by 24.20) · a normal day moves 76.96 high to low, today 40.90 so far
+**Open 3,552.80** · now 3,572.60 (above by 19.80) · a normal day moves 76.96 high to low, today 40.90 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## Silver
 
-**Open 41.27** · now 41.77 (above by 0.50) · a normal day moves 1.73 high to low, today 0.81 so far
+**Open 41.27** · now 41.66 (above by 0.39) · a normal day moves 1.73 high to low, today 0.81 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## Bitcoin
 
-**Open 48,050** · now 48,735 (above by 685) · a normal day moves 2,256 high to low, today 1,197 so far
+**Open 48,050** · now 48,609 (above by 559) · a normal day moves 2,256 high to low, today 1,197 so far
 
-- **Day type:** leaning UP, trend possible (trend-day odds 31%, normal is 24%)
-- **Closes above the open:** 74% of similar days did
-- **What changes it:** a 1-hour close back below 48,050. From this far away, 63% of days that did it closed on the new side.
+- **Day type:** RANGE / no trend yet (trend-day odds 28%, normal is 24%)
+- **Closes above the open:** 64% of similar days did
+- **What changes it:** a 1-hour close back below 48,050. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 50,706 or a low near 45,811
 
 ## NAS100
 
-**Open 28,002** · now 28,147 (above by 145) · a normal day moves 688 high to low, today 196 so far
+**Open 28,002** · now 28,151 (above by 149) · a normal day moves 688 high to low, today 196 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## US30
 
-**Open 50,789** · now 50,858 (above by 69) · a normal day moves 769 high to low, today 86 so far
+**Open 50,789** · now 50,853 (above by 64) · a normal day moves 769 high to low, today 86 so far
 
 Too early: the first reading comes at 03:00 New York.
 
