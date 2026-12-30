@@ -1,20 +1,23 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 3:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 3:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 238 alarms, 60 with a rule firing, 241 early paper trades, average +1.96% after fees on 20 finished.
+Last 30 days: 241 alarms, 60 with a rule firing, 241 early paper trades, average +1.96% after fees on 20 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 30 Dec 3:31 PM | GBPUSD: one market, cause unknown | alarm | 0 min later | looked, no rule fired |  |  |  |
+| 30 Dec 3:27 PM | TRX: one market, cause unknown | alarm | 4 min later | looked, no rule fired |  |  |  |
+| 30 Dec 3:19 PM | USDJPY: one market, cause unknown | alarm | 12 min later | looked, no rule fired |  |  |  |
 | 30 Dec 3:10 PM | APT: one market, cause unknown | strong | 7 min later | looked, no rule fired |  |  |  |
 | 30 Dec 3:07 PM | APT: scheduled news | strong | 0 min later | looked, no rule fired |  |  |  |
 | 30 Dec 3:04 PM | NEAR: scheduled news | alarm | 13 min later | looked, no rule fired |  |  |  |
 | 30 Dec 2:32 PM | ATOM: one market, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
 | 30 Dec 2:17 PM | AVAX, SUI, ARB: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired |  |  |  |
-| 30 Dec 2:16 PM | ARB, SUI, AVAX: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired |  |  |  |
-| 30 Dec 2:15 PM | SUI, ARB, AVAX: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired |  |  |  |
+| 30 Dec 2:16 PM | ARB, SUI, AVAX: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired | +0.04% |  |  |
+| 30 Dec 2:15 PM | SUI, ARB, AVAX: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | -0.85% |  |  |
 | 30 Dec 1:03 PM | XAU: one market, cause unknown | alarm | 14 min later | looked, no rule fired | -0.09% |  |  |
 | 30 Dec 12:59 PM | TRX: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -0.02% |  |  |
 | 30 Dec 12:47 PM | NEAR: one market, cause unknown | alarm | 15 min later | panic_h1 fired on CORE | -0.78% |  |  |
@@ -45,6 +48,3 @@ Last 30 days: 238 alarms, 60 with a rule firing, 241 early paper trades, average
 | 30 Dec 3:48 AM | GBPUSD: one market, cause unknown | alarm | 14 min later | upscout_watch fired on DOGE, LINK, LTC, ETC | BTC +0.44% | BTC +0.12% |  |
 | 30 Dec 3:41 AM | SEI, NEAR, TIA, APT and 3 more: several coins together, cause unknown | alarm | 5 min later | looked, no rule fired | +0.14% | +2.35% |  |
 | 30 Dec 3:40 AM | WIF, NEAR, TIA, APT and 3 more: several coins together, cause unknown | alarm | 6 min later | looked, no rule fired | +0.41% | -1.80% |  |
-| 30 Dec 3:39 AM | TIA, NEAR, APT, WIF and 3 more: several coins together, cause unknown | alarm | 7 min later | panic5m_watch fired on AAVE | +0.04% | +0.08% |  |
-| 30 Dec 1:25 AM | ADA: one market, cause unknown | strong | 6 min later | panic5m_watch fired on AAVE | -0.16% | +0.16% |  |
-| 30 Dec 1:21 AM | DOT, WIF, HBAR: several coins together, cause unknown | strong | 2 min later | looked, no rule fired | +0.04% | +1.49% |  |
