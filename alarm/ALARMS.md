@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 2:45 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 3:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -17,8 +17,8 @@ Last 30 days: 235 alarms, 60 with a rule firing, 241 early paper trades, average
 | 30 Dec 12:47 PM | NEAR: one market, cause unknown | alarm | 15 min later | panic_h1 fired on CORE | -0.78% |  |  |
 | 30 Dec 11:49 AM | ATOM: one market, cause unknown | alarm | 13 min later | looked, no rule fired | -1.19% |  |  |
 | 30 Dec 11:32 AM | GBPUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired | BTC +0.06% |  |  |
-| 30 Dec 10:46 AM | UNI: a big day under way | strong | 0 min later | looked, no rule fired | -0.77% |  |  |
-| 30 Dec 10:38 AM | USDJPY: one market, cause unknown | alarm | 8 min later | looked, no rule fired | BTC -0.41% |  |  |
+| 30 Dec 10:46 AM | UNI: a big day under way | strong | 0 min later | looked, no rule fired | -0.77% | -1.27% |  |
+| 30 Dec 10:38 AM | USDJPY: one market, cause unknown | alarm | 8 min later | looked, no rule fired | BTC -0.41% | BTC -0.93% |  |
 | 30 Dec 10:29 AM | NEAR: one market, cause unknown | alarm | 2 min later | looked, no rule fired | -1.61% | -2.18% |  |
 | 30 Dec 10:25 AM | UNI: one market, cause unknown | strong | 6 min later | looked, no rule fired | -0.23% | -1.46% |  |
 | 30 Dec 10:21 AM | BCH, UNI, ETH, HBAR: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | -0.63% | -2.58% |  |
