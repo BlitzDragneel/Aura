@@ -4,35 +4,6 @@
  "open": [
   {
    "signal": {
-    "id": "NAS100-S3-1798645500000",
-    "symbol": "NAS100",
-    "setup": "S3",
-    "side": "buy",
-    "why": "stretched far below its 4-hour average",
-    "state": {
-     "trend": "down",
-     "vol": "high",
-     "shape": "expanding",
-     "session": "New York",
-     "with_trend": false
-    },
-    "logged_ms": 1798645500000,
-    "ref_price": 27635.28,
-    "stop": 27567.2,
-    "targets": [
-     27684.01,
-     27722.41,
-     27747.8
-    ],
-    "R": 68.071,
-    "basis": 270.5
-   },
-   "placed_ms": 1798646479593,
-   "lots": 0.13,
-   "cell": "S3 against"
-  },
-  {
-   "signal": {
     "id": "US30-S3-1798645500000",
     "symbol": "US30",
     "setup": "S3",
@@ -58,7 +29,8 @@
    },
    "placed_ms": 1798646479593,
    "lots": 0.09,
-   "cell": "S3 against"
+   "cell": "S3 against",
+   "fill": 50223.5515625
   }
  ],
  "closed": [
@@ -1823,6 +1795,11 @@
    "id": "NAS100-S7-1798645500000",
    "ms": 1798646479593,
    "why": "already in a trade on this market"
+  },
+  {
+   "id": "NAS100-S3-1798645500000",
+   "ms": 1798647379659,
+   "why": "too late: price had passed the stop or first target"
   }
  ],
  "seen": [
