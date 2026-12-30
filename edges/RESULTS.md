@@ -1775,3 +1775,8 @@ In the study's own years (1990-2015) it did help: 5.9% against 3.8%, worst fall 
 
 ## Other people's tests of published gold rules, read 30 Dec 2026 (not rerun here)
 AlphaMinted: 1 of 124 passed, its rules withheld. FX Absolute: 20 setups popular on YouTube, all lost in 2021-24, none positive in both periods. RipBacktest: 12 opening-range versions over 22 years, none passed.
+
+## E260 Astra's confirmed 10:00 gold rule on older days (30 Dec 2026): FAIL on proof, 3 of 4 marks met
+Plan md5 73c5a088. PAXG 1 minute, Sep 2020 to 29 Dec 2024, parameters untouched: 110 trades, +6.7 bp each, t 1.03 (needed 2), 49% won. 2020-22 +6.2 (78), 2023-24 +8.1 (32), about +3.6 at 4 bp. The same entries without the confirmation: -4.2 (385); original 9:30: -4.5 (439).
+After the result: all 200 trades Sep 2020 to Dec 2026 give +6.6 bp, t 1.31; without the best 10 trades -2.9. 2022 carries it: 28 trades at +38.4, so the other 82 older trades lose about 4 bp each. The confirmation beats 99.7% of random picks from the delayed trades. At this spread t 2 needs about 465 trades, 32 a year.
+A lead to keep on paper, not an edge.
