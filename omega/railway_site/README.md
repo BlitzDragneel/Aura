@@ -80,6 +80,7 @@ Every 5 minutes, 2 minutes after the window ends, for bitcoin, gold, euro, pound
 - At the owner's request it says buy or sell, on paper only: entry, stop, TP1 to TP3 (guide), why, and the running total after costs. No order, no account.
 - Tested on 2006 to Oct 2026: 2,131 trades, about half won, wins 1.2 times losses, 17 of 21 years up. Promising, NOT proven: it falls short of the bar set for the number of ideas tried.
 - The 9:30 rule (trading-research/gold_open_momentum) runs beside it, on paper to be judged on new days: 9:00 to 9:29 AM Trinidad over 0.30%, same way at 9:30, stop at the other end, out at 4 PM. It has NOT passed (about +0.5 to 0.8 a trade at 0.01, t about 1; flat in US winter time).
+- The break after a flat day (trading-research/top_traders, R3) is heard trade by trade from the exchange stream (`tick`), so its alert leaves about a second after the level goes; the 5-minute look catches what the stream missed. The live code gives the same 737 and 1,642 past trades as the research. NOT proven: about zero in 2017 to 2021. A minute late costs about a quarter of it. Two readings of one move are named as one move.
 - Live rules and research rules give the same 2,142 past signals. Three alerts a day at most; a setup older than 11 minutes is not sent; closed at 4:55 PM New York.
 - `index.tsx` was changed in place. Test: `bun tests/test_gold.ts`.
 - Way back: loader COMMIT b066082d8007021188647f1c44f286b25dae2b95 with HASH 69ad6257b930c1fdff5728c5e2eec4654f71eabbbc02aa847fe248c3c4034a7b.

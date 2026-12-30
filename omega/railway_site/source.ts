@@ -73,6 +73,7 @@ function order(sym: string, q: any) {
 }
 function trade(sym: string, p: number, usd: number, T: number, sell: boolean, n: number, src: number) {
   if (!(p > 0) || !(usd > 0) || !(T > 0) || Math.abs(Date.now() - T) > DAY) return;
+  if (src === 1 && sym === 'XAUUSDT') goldWatch.tick(p, T);
   lastPx[sym] = p; const r = slot(sym, Math.floor(T / M), src); if (!r) return;
   if (r.o == null) r.o = r.h = r.l = p; if (p > r.h) r.h = p; if (p < r.l) r.l = p; r.c = p; r[sell ? 'sell' : 'buy'] += usd; r.n += n;
   const q = pend[sym]; if (q && q.T === T && q.sell === sell) { q.usd += usd; q.p = p; } else { if (q) order(sym, q); pend[sym] = { T, sell, usd, p, src }; }   // fills of one order share their moment
