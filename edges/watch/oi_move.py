@@ -116,10 +116,11 @@ def step(asset, root: Path, c):
         st["open"]["plan"] = plans.make(pd.Timestamp.now(tz="UTC").isoformat(), f"at the next 15-minute candle's first price, near {at:,.2f}",
                                         f"open bets jumped to {sg['z_oi']} times their usual change while price moved {sg['r4_pct']:+.2f}% in 4 hours. New money may keep pushing the same way", f"at {at - up * 1.5 * sg['atr']:,.2f}",
                                         f"at {at + up * 3 * sg['atr']:,.2f}, or after 4 hours", "half of what it hopes to gain, no size set", [x.get("net_pct") for x in st["closed"]], "price should go further the same way")
-        side = "BUY" if sg["dir"] == 1 else "SELL"
-        msgs.append(f"🧪 {name} WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z {sg['z_oi']}) while price moved "
-                    f"{sg['r4_pct']:+.2f}% in 4h → {side} near {sg['close']:,.2f}, stop {sg['close'] - sg['dir'] * 1.5 * sg['atr']:,.2f}, "
-                    f"target {sg['close'] + sg['dir'] * 3 * sg['atr']:,.2f}, 4h max.")
+        way = "up" if sg["dir"] == 1 else "down"
+        seen = pd.Timestamp(sg["bar"], unit="ms", tz="UTC").strftime("%d %b %H:%M UTC")
+        msgs.append(f"🧪 {name} research observation, not an entry; fill pending. Grade C, paper only, not a passed rule (it failed on other markets). "
+                    f"Open interest jumped (z {sg['z_oi']}) while price moved {sg['r4_pct']:+.2f}% in 4h; the rule leans {way}. "
+                    f"Last closed 15m candle: {seen}, close {sg['close']:,.2f}, source {src}. The paper fill is logged later at the next candle's first price.")
     if sg:
         st["last_bar"] = sg["bar"]
     cl = st["closed"]
