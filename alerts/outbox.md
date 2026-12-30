@@ -5270,3 +5270,6 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Bitcoin: BREAKOUT right now (closed above the last 4 hours' high on a wide bar), price ~48408.0
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.24R). Logged and scored anyway.
+
+## 2026-12-30 04:01:11 UTC
+👀 Gold swing: WATCH at 3,556.30. Direction unknown. A big move followed 32% of 262 readings like this, and 20% at other times. price is within 1 hourly ATR of its 30-day low: a break or a rejection is near
