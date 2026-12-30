@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 00:46 UTC
+Updated 2026-12-30 01:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-30 00:46 UTC
 
 ## Latest signals
 
+- 30 Dec 01:00 XAUUSD buy S2 @ 3555.5 SL 3545.54 → open
 - 30 Dec 00:00 SUIUSD buy S4 @ 0.5485 SL 0.5427 → open
 - 30 Dec 00:00 LINKUSD buy S4 @ 7.403 SL 7.3365 → open
 - 30 Dec 00:00 DOGEUSD buy S4 @ 0.04623 SL 0.04579 → open
@@ -171,4 +172,3 @@ Updated 2026-12-30 00:46 UTC
 - 29 Dec 02:15 ETHUSD sell S1 @ 1566.0 SL 1579.49 → closed SL -1.07R. Stopped out after 63 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 594 closed, avg +0.02R, 66% won.
 - 29 Dec 02:15 BTCUSD sell S1 @ 48718.7 SL 49090.84 → closed SL -1.03R. Stopped out after 20 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 591 closed, avg +0.03R, 67% won.
 - 29 Dec 02:15 XAGUSD sell S1 @ 42.01 SL 42.236 → closed SL -1.13R. Stopped out after 12 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 589 closed, avg +0.03R, 67% won.
-- 29 Dec 02:15 XAUUSD sell S1 @ 3603.1 SL 3612.76 → closed SL -1.02R. Stopped out after 11 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: trend pullback with the trend: 589 closed, avg +0.03R, 67% won.
