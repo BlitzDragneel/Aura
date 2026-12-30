@@ -1,6 +1,6 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-30 08:16 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-30 08:31 UTC. Started 2026-12-22 with 1000 USD.
 
 **Balance 940.07 USD** · today -22.49 USD from 9 closed trades · 2 open
 All trades: 59, 52% won, average -0.06R, t -0.61
@@ -11,7 +11,7 @@ Gold volume-breakout test (E185): 3 of 100 trades closed, average +0.39R. Judged
 
 ## Open now
 
-- US30 BUY 0.09 lot, trend pullback, placed 30 Dec 06:01, entry 50490.7484375, SL 50389.68, targets [50530.65, 50547.61, 50595.48]
+- US30 BUY 0.09 lot, trend pullback, placed 30 Dec 06:01, entry 50490.6796875, SL 50389.68, targets [50530.65, 50547.61, 50595.48]
 - XAGUSD SELL 0.01 lot, daily bias, placed 30 Dec 07:01, entry 41.62, SL 41.881, targets [41.56, 41.44, 41.242]
 
 ## What it has learned
@@ -97,6 +97,7 @@ Gold volume-breakout test (E185): 3 of 100 trades closed, average +0.39R. Judged
 
 ## Not taken, newest first
 
+- 30 Dec 08:31 US30-S4: benched: fib pullback against the trend keeps losing
 - 30 Dec 07:46 US30-S5: already in a trade on this market
 - 30 Dec 07:31 US30-S2: benched: breakout against the trend keeps losing
 - 30 Dec 07:31 NAS100-S4: benched: fib pullback against the trend keeps losing
@@ -126,4 +127,3 @@ Gold volume-breakout test (E185): 3 of 100 trades closed, average +0.39R. Judged
 - 29 Dec 00:46 XAGUSD-S4: benched: fib pullback against the trend keeps losing
 - 29 Dec 00:34 XAUUSD-S4: benched: fib pullback against the trend keeps losing
 - 28 Dec 10:31 BTCUSD-S1: already in a trade on this market
-- 28 Dec 07:46 BTCUSD-S3: already in a trade on this market

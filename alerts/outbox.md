@@ -5340,3 +5340,12 @@ Market now: trend up, volatility low, London session
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.09R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-30 08:31:07 UTC
+🧪 Silver watch-list paper trade closed (stop): -0.56% after costs
+
+## 2026-12-30 08:31:15 UTC
+⚡ Dow 30: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~50450.66
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.10R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
