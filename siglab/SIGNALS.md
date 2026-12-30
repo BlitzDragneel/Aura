@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 19:16 UTC
+Updated 2026-12-30 19:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -20,7 +20,7 @@ Updated 2026-12-30 19:16 UTC
 | AVAXUSD S7 | 21 | -0.007 | -0.04 | 0.667 | PAPER |
 | BNBUSD S1 | 45 | -0.116 | -0.85 | 0.578 | PAPER |
 | BNBUSD S2 | 45 | 0.179 | 1.73 | 0.822 | PROMISING |
-| BNBUSD S3 | 41 | -0.198 | -1.51 | 0.537 | PAPER |
+| BNBUSD S3 | 42 | -0.19 | -1.49 | 0.548 | PAPER |
 | BNBUSD S4 | 46 | -0.254 | -2.19 | 0.565 | PAPER |
 | BNBUSD S5 | 26 | 0.04 | 0.26 | 0.731 | PROMISING |
 | BNBUSD S6 | 33 | -0.011 | -0.07 | 0.667 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-30 19:16 UTC
 
 ## Latest signals
 
-- 30 Dec 18:15 BNBUSD buy S3 @ 454.05 SL 451.23 → open
+- 30 Dec 18:15 BNBUSD buy S3 @ 454.05 SL 451.23 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 324 closed, avg -0.05R, 66% won.
 - 30 Dec 15:45 US30 buy S3 @ 50197.6 SL 50097.21 → open
 - 30 Dec 15:45 NAS100 sell S7 @ 27635.28 SL 27703.35 → open
 - 30 Dec 15:45 NAS100 buy S3 @ 27635.28 SL 27567.2 → open
