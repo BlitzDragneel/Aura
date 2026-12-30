@@ -1,44 +1,5 @@
 {
- "orders": {
-  "a40e67e79f9d4b3f": {
-   "id": "a40e67e79f9d4b3f",
-   "strategy": "panic15m_watch",
-   "sym": "AAVEUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 0.05499,
-   "price": 90.92635845,
-   "placed_at": "2026-12-30T05:45:00+00:00",
-   "expires_at": "2026-12-30T08:45:00+00:00",
-   "hold_bars": 96,
-   "stop_price": 45.46317923,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-30T05:30:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r96 -6.00% <= own q10 -4.52%; sigma 0.451%",
-   "valid_for_bars": 12,
-   "ref_price": 91.75,
-   "tf": "15m",
-   "src_tf": "5m",
-   "written_at": "2026-12-30T05:46:01.293245+00:00",
-   "plan": {
-    "written": "2026-12-30T05:46:01.293261+00:00",
-    "enters": "if it falls to 90.93 before Dec 30, 4:45 AM",
-    "why": "fell 6.0% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
-    "out": "at 45.46 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "114 won, 176 lost, -1.48% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  }
- },
+ "orders": {},
  "positions": {
   "51892f0bfac24d65": {
    "id": "51892f0bfac24d65",
@@ -32487,9 +32448,9 @@
   "panic_h1": "2026-12-30T07:00:00+00:00",
   "panic_h3": "2026-12-30T07:00:00+00:00",
   "upscout_watch": "2026-12-30T07:00:00+00:00",
-  "breadth15m_watch": "2026-12-30T08:15:00+00:00",
-  "panic15m_watch": "2026-12-30T08:15:00+00:00",
-  "panic5m_watch": "2026-12-30T08:25:00+00:00",
+  "breadth15m_watch": "2026-12-30T08:30:00+00:00",
+  "panic15m_watch": "2026-12-30T08:30:00+00:00",
+  "panic5m_watch": "2026-12-30T08:40:00+00:00",
   "btc_gold_invvol": "2026-12-30T07:00:00+00:00"
  }
 }
