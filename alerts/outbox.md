@@ -5291,3 +5291,13 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Bitcoin: BIG MOVE under way right now (moved +717.40 in the last hour, twice its normal hourly range), price ~48693.0
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+
+## 2026-12-30 06:01:15 UTC
+⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~41.69
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
+
+⚡ Dow 30: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~50490.66
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.

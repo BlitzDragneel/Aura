@@ -138900,14 +138900,22 @@
     1550.81
    ],
    "R": 11.243,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-30",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 1575.65,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.065,
+   "R_tp1": 0.373,
+   "pips": 7.3,
+   "closed_ms": 1798610400000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 236 closed, avg -0.01R, 64% won."
   },
   {
    "id": "ETHUSD-S7-1798608600000",
@@ -139404,6 +139412,74 @@
    ],
    "day": "2026-12-30",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XAGUSD-S3-1798610400000",
+   "symbol": "XAGUSD",
+   "setup": "S3",
+   "side": "sell",
+   "why": "stretched far above its 4-hour average",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798610400000,
+   "ref_price": 41.69,
+   "stop": 41.936,
+   "targets": [
+    41.6,
+    41.484,
+    41.282
+   ],
+   "R": 0.2464,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "US30-S1-1798609500000",
+   "symbol": "US30",
+   "setup": "S1",
+   "side": "buy",
+   "why": "uptrend, price closed back above its short average after a dip",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798609500000,
+   "ref_price": 50490.66,
+   "stop": 50389.68,
+   "targets": [
+    50530.65,
+    50547.61,
+    50595.48
+   ],
+   "R": 100.981,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "seen_ms": 1798610468475,
+   "basis": 366.3,
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -139707,11 +139783,11 @@
     "grade": "PROMISING"
    },
    "ETHUSD S3": {
-    "n": 43,
-    "avg_R": 0.009,
-    "t": 0.06,
-    "win": 0.628,
-    "total_R": 0.4,
+    "n": 44,
+    "avg_R": 0.01,
+    "t": 0.08,
+    "win": 0.636,
+    "total_R": 0.46,
     "grade": "PROMISING"
    },
    "ETHUSD S4": {
@@ -140267,11 +140343,11 @@
     "total_R": 2.0
    },
    "S3": {
-    "n": 560,
+    "n": 561,
     "avg_R": -0.035,
     "t": -1.03,
-    "win": 0.65,
-    "total_R": -19.81
+    "win": 0.651,
+    "total_R": -19.74
    },
    "S4": {
     "n": 624,
@@ -140303,13 +140379,13 @@
    }
   },
   "all": {
-   "n": 3511,
+   "n": 3512,
    "avg_R": -0.014,
-   "t": -1.06,
+   "t": -1.05,
    "win": 0.665,
-   "total_R": -50.16
+   "total_R": -50.1
   },
-  "open": 23
+  "open": 24
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -140474,11 +140550,11 @@
    "total_R": 38.57
   },
   "S3 | Asia": {
-   "n": 257,
-   "avg_R": -0.176,
-   "t": -3.36,
-   "win": 0.568,
-   "total_R": -45.23
+   "n": 258,
+   "avg_R": -0.175,
+   "t": -3.35,
+   "win": 0.57,
+   "total_R": -45.17
   },
   "S3 | London": {
    "n": 107,
@@ -140509,11 +140585,11 @@
    "total_R": -23.69
   },
   "S3 | expanding": {
-   "n": 104,
-   "avg_R": 0.169,
-   "t": 2.23,
-   "win": 0.769,
-   "total_R": 17.59
+   "n": 105,
+   "avg_R": 0.168,
+   "t": 2.24,
+   "win": 0.771,
+   "total_R": 17.66
   },
   "S3 | late": {
    "n": 84,
@@ -140544,18 +140620,18 @@
    "total_R": -14.66
   },
   "S3 | vol normal": {
-   "n": 341,
+   "n": 342,
    "avg_R": -0.01,
-   "t": -0.22,
-   "win": 0.636,
-   "total_R": -3.52
+   "t": -0.21,
+   "win": 0.637,
+   "total_R": -3.45
   },
   "S3 | with trend": {
-   "n": 236,
+   "n": 237,
    "avg_R": -0.015,
-   "t": -0.28,
-   "win": 0.636,
-   "total_R": -3.64
+   "t": -0.27,
+   "win": 0.637,
+   "total_R": -3.57
   },
   "S4 | Asia": {
    "n": 479,
@@ -140861,6 +140937,15 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
+  "S2 against": {
+   "state": "muted",
+   "n": 133,
+   "avg_R": -0.242,
+   "t": -3.94,
+   "win": 0.489,
+   "total_R": -32.25,
+   "signals": 258
+  },
   "S4 against": {
    "state": "muted",
    "n": 115,
@@ -140878,15 +140963,6 @@
    "win": 0.511,
    "total_R": -8.15,
    "signals": 106
-  },
-  "S2 against": {
-   "state": "muted",
-   "n": 133,
-   "avg_R": -0.242,
-   "t": -3.94,
-   "win": 0.489,
-   "total_R": -32.25,
-   "signals": 258
   }
  },
  "adapt_log": [

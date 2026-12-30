@@ -1,8 +1,8 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-30 05:46 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-30 06:01 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 939.93 USD** · today -22.63 USD from 7 closed trades · 0 open
+**Balance 939.93 USD** · today -22.63 USD from 7 closed trades · 2 open
 All trades: 57, 53% won, average -0.06R, t -0.62
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
@@ -11,7 +11,8 @@ Gold volume-breakout test (E185): 3 of 100 trades closed, average +0.39R. Judged
 
 ## Open now
 
-- none
+- XAGUSD SELL 0.01 lot, stretch fade, placed 30 Dec 06:01, entry filling, SL 41.936, targets [41.6, 41.484, 41.282]
+- US30 BUY 0.09 lot, trend pullback, placed 30 Dec 06:01, entry filling, SL 50389.68, targets [50530.65, 50547.61, 50595.48]
 
 ## What it has learned
 
@@ -94,6 +95,7 @@ Gold volume-breakout test (E185): 3 of 100 trades closed, average +0.39R. Judged
 
 ## Not taken, newest first
 
+- 30 Dec 06:01 XAUUSD-V1: stop too wide for this account: 0.01 lot would risk 34.80 USD
 - 30 Dec 05:31 BTCUSD-S7: benched: big move against the trend keeps losing
 - 30 Dec 05:16 XAGUSD-S2: benched: breakout against the trend keeps losing
 - 30 Dec 02:31 BTCUSD-S2: benched: breakout against the trend keeps losing
@@ -123,4 +125,3 @@ Gold volume-breakout test (E185): 3 of 100 trades closed, average +0.39R. Judged
 - 28 Dec 00:16 XAUUSD-S2: already in a trade on this market
 - 28 Dec 00:01 XAGUSD-S7: benched: big move against the trend keeps losing
 - 28 Dec 00:01 XAUUSD-S7: benched: big move against the trend keeps losing
-- 27 Dec 23:46 US30-S7: no price data for the trade

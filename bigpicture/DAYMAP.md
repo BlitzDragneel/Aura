@@ -1,22 +1,22 @@
 # Day map
 
-Updated 2026-12-30 05:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-30 06:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,552.80** · now 3,571.00 (above by 18.20) · a normal day moves 76.96 high to low, today 37.20 so far
+**Open 3,552.80** · now 3,571.90 (above by 19.10) · a normal day moves 76.96 high to low, today 37.20 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## Silver
 
-**Open 41.27** · now 41.55 (above by 0.28) · a normal day moves 1.73 high to low, today 0.70 so far
+**Open 41.27** · now 41.69 (above by 0.42) · a normal day moves 1.73 high to low, today 0.75 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## Bitcoin
 
-**Open 48,050** · now 48,661 (above by 611) · a normal day moves 2,256 high to low, today 1,153 so far
+**Open 48,050** · now 48,653 (above by 603) · a normal day moves 2,256 high to low, today 1,153 so far
 
 - **Day type:** weak UP lean, more likely a range (trend-day odds 30%, normal is 24%)
 - **Closes above the open:** 74% of similar days did
@@ -25,13 +25,13 @@ Too early: the first reading comes at 03:00 New York.
 
 ## NAS100
 
-**Open 28,002** · now 28,151 (above by 149) · a normal day moves 688 high to low, today 179 so far
+**Open 28,002** · now 28,142 (above by 140) · a normal day moves 688 high to low, today 196 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## US30
 
-**Open 50,789** · now 50,833 (above by 44) · a normal day moves 769 high to low, today 86 so far
+**Open 50,789** · now 50,857 (above by 68) · a normal day moves 769 high to low, today 86 so far
 
 Too early: the first reading comes at 03:00 New York.
 
