@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 05:31 UTC
+Updated 2026-12-30 05:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@ Updated 2026-12-30 05:31 UTC
 | US30 S6 | 13 | 0.229 | 0.66 | 0.692 | PAPER |
 | US30 S7 | 14 | 0.254 | 0.54 | 0.429 | PAPER |
 | XAGUSD S1 | 45 | -0.023 | -0.21 | 0.6 | PAPER |
-| XAGUSD S2 | 44 | -0.255 | -2.39 | 0.523 | PAPER |
+| XAGUSD S2 | 45 | -0.249 | -2.39 | 0.511 | PAPER |
 | XAGUSD S3 | 42 | 0.038 | 0.38 | 0.643 | PROMISING |
 | XAGUSD S4 | 46 | -0.221 | -2.33 | 0.5 | PAPER |
 | XAGUSD S5 | 27 | -0.063 | -0.5 | 0.63 | PAPER |
@@ -136,7 +136,7 @@ Updated 2026-12-30 05:31 UTC
 - 30 Dec 05:15 XRPUSD buy S2 @ 0.7538 SL 0.748893 → closed TP3 +0.87R. TP3 after 8 min (best 1.3R, worst -0.0R). Lesson so far: breakout against the trend: 256 closed, avg -0.15R, 61% won.
 - 30 Dec 05:15 BNBUSD buy S2 @ 458.36 SL 455.8 → open
 - 30 Dec 05:15 SOLUSD buy S2 @ 59.73 SL 59.241 → open
-- 30 Dec 05:15 XAGUSD buy S2 @ 41.51 SL 41.269 → open
+- 30 Dec 05:15 XAGUSD buy S2 @ 41.51 SL 41.269 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 257 closed, avg -0.14R, 62% won.
 - 30 Dec 05:15 XAUUSD sell S3 @ 3570.7 SL 3581.05 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 235 closed, avg -0.02R, 63% won.
 - 30 Dec 04:30 AVAXUSD sell S4 @ 5.492 SL 5.5341 → closed SL -1.08R. Stopped out after 37 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 336 closed, avg -0.00R, 66% won.
 - 30 Dec 04:30 ADAUSD sell S4 @ 0.1222 SL 0.123343 → closed SL -1.06R. Stopped out after 41 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 336 closed, avg -0.00R, 66% won.
