@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 1:45 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 2:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -16,8 +16,8 @@ Last 30 days: 200 alarms, 55 with a rule firing, 233 early paper trades, average
 | 30 Dec 1:13 AM | TIA, FIL, LINK, APT and 3 more: several coins together, cause unknown | alarm | 3 min later | looked, no rule fired |  |  |  |
 | 30 Dec 1:12 AM | FIL, BTC, LINK, APT and 4 more: several coins together, cause unknown | alarm | 4 min later | looked, no rule fired |  |  |  |
 | 30 Dec 1:10 AM | BTC, FIL: several coins together, cause unknown | alarm | 6 min later | panic5m_watch fired on AAVE |  |  |  |
-| 30 Dec 12:52 AM | USDJPY: a slow big move | strong | 3 min later | looked, no rule fired |  |  |  |
-| 30 Dec 12:50 AM | USDJPY: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on HBAR |  |  |  |
+| 30 Dec 12:52 AM | USDJPY: a slow big move | strong | 3 min later | looked, no rule fired | BTC +1.50% |  |  |
+| 30 Dec 12:50 AM | USDJPY: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on HBAR | BTC +1.51% |  |  |
 | 30 Dec 12:23 AM | USDJPY: one market, cause unknown | alarm | 10 min later | panic5m_watch fired on AAVE, HBAR, LINK, UNI; panic15m_watch fired on HBAR | BTC +1.50% |  |  |
 | 30 Dec 12:02 AM | WIF: one market, cause unknown | alarm | 14 min later | panic5m_watch fired on BCH, DOGE, LINK, UNI, AAVE, ARB | +2.21% |  |  |
 | 29 Dec 11:54 PM | NEAR: one market, cause unknown | alarm | 8 min later | panic5m_watch fired on BCH, LINK, HBAR, UNI, AAVE, ARB; panic15m_watch fired on LINK | +0.49% |  |  |
