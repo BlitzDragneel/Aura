@@ -1,0 +1,7 @@
+# E259 Hold gold only while it is above its price of 24 months ago (30 Dec 2026)
+Why: the slow trend is the one gold idea that recurs. A published study (Bartsch and others, summarised by CXO Advisory and Quantpedia; 4,128 rules, data Dec 1979 to Dec 2015, luck-corrected) picked 24-month momentum. All of 2016-26 came after its data. One rule, taken as published, nothing chosen here. Written before computing any result. I do know gold's broad path in these years, so this is not blind.
+Prices: monthly averages, World Bank through github.com/datasets/gold-prices, to Nov 2026.
+Rule: after month m ends, if its average is above that of m-24, hold gold; if not, hold cash. The change is made at month m+1's average, so the first return earned is from m+1 to m+2. Cost 0.2% a switch, as in the study. Cash earns nothing here (this is against the rule).
+Judged: returns Jan 2016 to Nov 2026. PASS, all three against holding gold all the time: higher return for its swing (mean over standard deviation); smaller worst fall; the difference in that ratio above 95% of all circular shifts of the same in-and-out pattern.
+Shown: 1976-1989, 1990-2015, 12/18/30/36 months, how many switches, where it stands now. No borrowed money, no overnight fee: with a daily swap charge this does not carry over to a CFD account.
+Weak points known now: few switches in ten years, so luck is hard to rule out; monthly averages smooth the falls.
