@@ -1763,3 +1763,15 @@ Possible reason, not proven: thin token trading in 2020-23 makes false touches; 
 Without its best 5% of trades GC goes to -7.0. At this spread of results an edge of 10 bp needs roughly 390 trades, about five years, to reach t 2.
 Side replay of Astra's morning rule (results/E256_astra_morning_rule_replay.json): original loses, confirmed +6.5 bp, t 0.82, 90 trades on PAXG from 30 Dec 2024. Not proven.
 Code: lead/e256/ (fetch.py, then run.ts and judge.py; price files and gold_core.ts are not copied in).
+
+## E258 The 2025 forex champion's gold pullback, from his own webinar (30 Dec 2026): FAIL as coded
+Plan md5 236438b4. Buy 50% and 61.8% back in an uptrend with 5-minute RSI oversold, stop 78.6%, target the high; mirrored for sells.
+PAXG, June 2021 to Dec 2026: 127 pushes, -0.05 R each (t -0.38), 31% won against the 78% reported for him in 2025. 2021-23 -0.16 R, 2024-26 +0.03 R. Better than only 6% of random entries of the same shape. XAUUSDT 2026: 23 pushes, -0.10 R. Buys alone +0.09 R, t 0.47.
+Limit: the code misses some winners he shows (28 August and 30 September 2025), so this fails the mechanical version, not his judgement. Not tuned to match.
+
+## E259 Gold only while above its price of 24 months ago (30 Dec 2026): FAIL
+Plan md5 b991c015. Years after the published study, 2016 to Nov 2026: rule 8.4% a year, ratio 0.74, worst fall 24%; holding 12.3%, 0.99, 24%. Better than 18% of shifted patterns. 7 switches.
+In the study's own years (1990-2015) it did help: 5.9% against 3.8%, worst fall 24% against 39%. 12 to 36 months all trail holding since 2016. World Bank monthly averages, CC BY 4.0.
+
+## Other people's tests of published gold rules, read 30 Dec 2026 (not rerun here)
+AlphaMinted: 1 of 124 passed, its rules withheld. FX Absolute: 20 setups popular on YouTube, all lost in 2021-24, none positive in both periods. RipBacktest: 12 opening-range versions over 22 years, none passed.
