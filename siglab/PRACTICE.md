@@ -1,9 +1,9 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-30 22:01 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-30 22:16 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 948.87 USD** · today -13.69 USD from 10 closed trades · 2 open
-All trades: 60, 53% won, average -0.05R, t -0.48
+**Balance 949.75 USD** · today -12.81 USD from 11 closed trades · 1 open
+All trades: 61, 54% won, average -0.04R, t -0.46
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
@@ -12,7 +12,6 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 ## Open now
 
 - US30 BUY 0.09 lot, stretch fade, placed 30 Dec 16:01, entry 50223.5515625, SL 50097.21, targets [50234.85, 50252.62, 50296.99]
-- BTCUSD SELL 0.02 lot, stretch fade, placed 30 Dec 21:46, entry 48945.5, SL 49346.05, targets [48784.25, 48567.21, 48317.29]
 
 ## What it has learned
 
@@ -20,7 +19,7 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 |---|---|---|---|---|
 | trend pullback, with the trend | 12 | 67% | +0.04 | normal |
 | breakout, with the trend | 5 | 60% | +0.11 | normal |
-| stretch fade, against the trend | 3 | 67% | +0.18 | normal |
+| stretch fade, against the trend | 4 | 75% | +0.17 | normal |
 | stretch fade, with the trend | 6 | 67% | +0.35 | normal |
 | fib pullback, against the trend | 4 | 50% | +0.02 | normal |
 | fib pullback, with the trend | 10 | 50% | -0.11 | half |
@@ -35,6 +34,7 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 
 ## Closed trades, newest first
 
+- 30 Dec 22:04 BTCUSD SELL 0.02 lot: TP1+BE, +44 pips, +0.88 USD. In because: stretched far above its 4-hour average. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 326 closed, avg -0.05R, 66% won.
 - 30 Dec 09:18 XAGUSD SELL 0.01 lot: TP3, +18 pips, +8.80 USD. In because: with the 3-day drift. TP3 after 136 min (best 1.7R, worst -0.1R). Lesson so far: daily bias with the trend: 326 closed, avg -0.01R, 68% won.
 - 30 Dec 08:00 XAUUSD SELL 0.01 lot: TP1+BE, +10 pips, +0.97 USD. In because: with the 3-day drift. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 315 closed, avg +0.01R, 69% won.
 - 30 Dec 06:53 XAGUSD SELL 0.01 lot: TP1+BE, -2 pips, -0.83 USD. In because: stretched far above its 4-hour average. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 237 closed, avg -0.01R, 64% won.
@@ -94,7 +94,6 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 - 22 Dec 14:36 NAS100 SELL 0.11 lot: TP1+BE, +13 pips, +1.47 USD. In because: bounced back half of a strong down-leg. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 278 closed, avg -0.04R, 63% won.
 - 22 Dec 14:39 XAGUSD SELL 0.01 lot: SL, -46 pips, -22.75 USD. In because: New York open drive. Stopped out after 37 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won.
 - 22 Dec 13:33 NAS100 BUY 0.11 lot: TP1+BE, +0 pips, +0.01 USD. In because: stretched far below its 4-hour average. Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 280 closed, avg -0.06R, 66% won.
-- 22 Dec 13:04 US30 SELL 0.1 lot: TP3, +98 pips, +9.78 USD. In because: bounced back half of a strong down-leg. TP3 after 92 min (best 1.4R, worst -0.3R). Lesson so far: fib pullback against the trend: 237 closed, avg -0.10R, 65% won.
 
 ## Not taken, newest first
 
