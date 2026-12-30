@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-30T20:31:08.797746+00:00",
+ "asof": "2026-12-30T20:45:59.196842+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 40.55,
-  "bar": "2026-12-30T20:15:00+00:00",
+  "price": 40.65,
+  "bar": "2026-12-30T20:30:00+00:00",
   "trend": {
    "15m": {
-    "state": "down",
-    "close": 40.55,
-    "ma20": 40.5715,
-    "ma50": 40.903,
-    "slope_atr": -1.27,
-    "bar": "2026-12-30T20:15:00+00:00"
+    "state": "flat",
+    "close": 40.65,
+    "ma20": 40.557,
+    "ma50": 40.8884,
+    "slope_atr": -1.2,
+    "bar": "2026-12-30T20:30:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -2.25,
   "spot": {
-   "price": 40.4795,
-   "bid": 40.4587,
-   "ask": 40.5003,
+   "price": 40.5005,
+   "bid": 40.4797,
+   "ask": 40.5213,
    "spread": 0.0416,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.174
+   "perp_premium_pct": 0.369
   },
   "funding": {
-   "rate": 0.000172930949727,
+   "rate": 0.0001822874286556,
    "next_time": 1798675200000,
    "source": "okx-swap"
   },
@@ -271,8 +271,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 40.55; volatility regime normal (hourly ATR 0.801% of price, 74.9th percentile).",
-    "Spot XAGUSD 40.48; the perpetual trades +0.17% from spot."
+    "Price 40.65; volatility regime normal (hourly ATR 0.801% of price, 74.9th percentile).",
+    "Spot XAGUSD 40.50; the perpetual trades +0.37% from spot."
    ]
   },
   {
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4443,
+ "runs": 4444,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
