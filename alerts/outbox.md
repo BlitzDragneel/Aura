@@ -5395,3 +5395,7 @@ Market now: trend up, volatility high, New York session
 Market now: trend down, volatility high, New York session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-30 18:16:07 UTC
+⏰ US news in 44 min: FOMC Meeting Minutes at 19:00 UTC / 03:00 PM Trinidad.
+Gold usually moves about 45% more in the hour after high-impact US news; the direction could not be predicted in testing (E152). Wider stops or stand aside for the release.
