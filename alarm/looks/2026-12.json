@@ -22199,6 +22199,11 @@
      "NEAR": 0.49,
      "BTC": 0.07,
      "ETH": 0.3
+    },
+    "4h": {
+     "NEAR": 5.61,
+     "BTC": 1.51,
+     "ETH": 2.32
     }
    }
   }
@@ -23907,7 +23912,7 @@
      "exit_due": "2026-12-31T07:50:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-30T07:50:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     }
@@ -23924,7 +23929,19 @@
     "BTC": 48650.4,
     "ETH": 1575.55
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "TIA": 0.08,
+     "NEAR": 0.09,
+     "APT": -0.27,
+     "WIF": 0.66,
+     "ARB": -0.43,
+     "SEI": -0.17,
+     "HBAR": -0.56,
+     "BTC": -0.11,
+     "ETH": -0.1
+    }
+   }
   }
  },
  {
@@ -24046,7 +24063,19 @@
     "BTC": 48650.4,
     "ETH": 1575.55
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "WIF": 0.66,
+     "NEAR": 0.09,
+     "TIA": 0.08,
+     "APT": -0.27,
+     "ARB": -0.43,
+     "SEI": -0.17,
+     "HBAR": -0.56,
+     "BTC": -0.11,
+     "ETH": -0.1
+    }
+   }
   }
  },
  {
@@ -24168,7 +24197,19 @@
     "BTC": 48650.4,
     "ETH": 1575.55
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "SEI": -0.17,
+     "NEAR": 0.09,
+     "TIA": 0.08,
+     "APT": -0.27,
+     "WIF": 0.66,
+     "ARB": -0.43,
+     "HBAR": -0.56,
+     "BTC": -0.11,
+     "ETH": -0.1
+    }
+   }
   }
  },
  {
@@ -24236,9 +24277,13 @@
      "exit_due": "2026-12-31T08:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-30T09:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "e2e6d6eea3c64503",
+     "regular_price": 0.0466,
+     "regular_acted_at": "2026-12-30T08:01:40.286092+00:00",
+     "regular_price_then": 0.0466
     },
     {
      "key": "upscout_watch|LINKUSDT|2026-12-30T07:00:00+00:00",
@@ -24254,9 +24299,13 @@
      "exit_due": "2026-12-31T08:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-30T09:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "03c9cb0098624d87",
+     "regular_price": 7.491,
+     "regular_acted_at": "2026-12-30T08:01:40.556958+00:00",
+     "regular_price_then": 7.491
     },
     {
      "key": "upscout_watch|LTCUSDT|2026-12-30T07:00:00+00:00",
@@ -24272,9 +24321,13 @@
      "exit_due": "2026-12-31T08:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-30T09:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "46cf799d6e4c4239",
+     "regular_price": 39.62,
+     "regular_acted_at": "2026-12-30T08:01:40.826374+00:00",
+     "regular_price_then": 39.62
     },
     {
      "key": "upscout_watch|ETCUSDT|2026-12-30T07:00:00+00:00",
@@ -24290,9 +24343,13 @@
      "exit_due": "2026-12-31T08:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-30T09:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "e117c130bfcd4d99",
+     "regular_price": 4.664,
+     "regular_acted_at": "2026-12-30T08:01:41.095124+00:00",
+     "regular_price_then": 4.664
     }
    ],
    "candle_errors": 0,
