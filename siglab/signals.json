@@ -140901,7 +140901,7 @@
     50225.34
    ],
    "R": 100.625,
-   "status": "open",
+   "status": "void",
    "target_odds": [
     60,
     40,
@@ -140912,7 +140912,111 @@
    "basis": 364.6,
    "grade_at_issue": "PAPER",
    "sent": true,
+   "plan_sent": false,
+   "fill": 50216.4015625,
+   "source": "yahoo-YM=F-1m minus basis 364.4",
+   "review": "price had already passed the stop or the first target when the signal went out"
+  },
+  {
+   "id": "NAS100-S3-1798645500000",
+   "symbol": "NAS100",
+   "setup": "S3",
+   "side": "buy",
+   "why": "stretched far below its 4-hour average",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "New York",
+    "with_trend": false
+   },
+   "logged_ms": 1798645500000,
+   "ref_price": 27635.28,
+   "stop": 27567.2,
+   "targets": [
+    27684.01,
+    27722.41,
+    27747.8
+   ],
+   "R": 68.071,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "seen_ms": 1798646475860,
+   "basis": 270.5,
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "NAS100-S7-1798645500000",
+   "symbol": "NAS100",
+   "setup": "S7",
+   "side": "sell",
+   "why": "moved -182.25 in the last hour, twice its normal hourly range",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "New York",
+    "with_trend": true
+   },
+   "logged_ms": 1798645500000,
+   "ref_price": 27635.28,
+   "stop": 27703.35,
+   "targets": [
+    27599.27,
+    27579.12,
+    27520.1
+   ],
+   "R": 68.071,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "seen_ms": 1798646475860,
+   "basis": 270.5,
+   "grade_at_issue": "PAPER",
+   "sent": true,
    "plan_sent": false
+  },
+  {
+   "id": "US30-S3-1798645500000",
+   "symbol": "US30",
+   "setup": "S3",
+   "side": "buy",
+   "why": "stretched far below its 4-hour average",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "New York",
+    "with_trend": false
+   },
+   "logged_ms": 1798645500000,
+   "ref_price": 50197.6,
+   "stop": 50097.21,
+   "targets": [
+    50234.85,
+    50252.62,
+    50296.99
+   ],
+   "R": 100.395,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "seen_ms": 1798646475860,
+   "basis": 364.4,
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -141818,7 +141922,7 @@
    "win": 0.664,
    "total_R": -58.42
   },
-  "open": 1
+  "open": 3
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -142370,15 +142474,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S2 against": {
-   "state": "muted",
-   "n": 135,
-   "avg_R": -0.237,
-   "t": -3.91,
-   "win": 0.496,
-   "total_R": -32.03,
-   "signals": 266
-  },
   "S7 against": {
    "state": "muted",
    "n": 46,
@@ -142396,6 +142491,15 @@
    "win": 0.59,
    "total_R": -10.54,
    "signals": 284
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 135,
+   "avg_R": -0.237,
+   "t": -3.91,
+   "win": 0.496,
+   "total_R": -32.03,
+   "signals": 266
   }
  },
  "adapt_log": [

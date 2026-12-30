@@ -5384,3 +5384,14 @@ Market now: trend down, volatility normal, London session
 Market now: trend up, volatility high, New York session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-30 16:01:14 UTC
+👀 Gold swing: WATCH at 3,542.90. Direction unknown. A big move followed 31% of 264 readings like this, and 21% at other times. price is within 1 hourly ATR of its 30-day low: a break or a rejection is near
+
+👀 Silver swing: WATCH at 40.91. Direction unknown. Only 91 readings like this scored, too few to say how often a big move follows. price is within 1 hourly ATR of its 30-day low: a break or a rejection is near
+
+## 2026-12-30 16:01:19 UTC
+⚡ Nasdaq 100: BIG MOVE under way right now (moved -182.25 in the last hour, twice its normal hourly range), price ~27635.28
+Market now: trend down, volatility high, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.

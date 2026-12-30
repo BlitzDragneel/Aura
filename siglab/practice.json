@@ -1,7 +1,66 @@
 {
  "started_ms": 1797936363758,
  "balance": 948.87,
- "open": [],
+ "open": [
+  {
+   "signal": {
+    "id": "NAS100-S3-1798645500000",
+    "symbol": "NAS100",
+    "setup": "S3",
+    "side": "buy",
+    "why": "stretched far below its 4-hour average",
+    "state": {
+     "trend": "down",
+     "vol": "high",
+     "shape": "expanding",
+     "session": "New York",
+     "with_trend": false
+    },
+    "logged_ms": 1798645500000,
+    "ref_price": 27635.28,
+    "stop": 27567.2,
+    "targets": [
+     27684.01,
+     27722.41,
+     27747.8
+    ],
+    "R": 68.071,
+    "basis": 270.5
+   },
+   "placed_ms": 1798646479593,
+   "lots": 0.13,
+   "cell": "S3 against"
+  },
+  {
+   "signal": {
+    "id": "US30-S3-1798645500000",
+    "symbol": "US30",
+    "setup": "S3",
+    "side": "buy",
+    "why": "stretched far below its 4-hour average",
+    "state": {
+     "trend": "down",
+     "vol": "high",
+     "shape": "expanding",
+     "session": "New York",
+     "with_trend": false
+    },
+    "logged_ms": 1798645500000,
+    "ref_price": 50197.6,
+    "stop": 50097.21,
+    "targets": [
+     50234.85,
+     50252.62,
+     50296.99
+    ],
+    "R": 100.395,
+    "basis": 364.4
+   },
+   "placed_ms": 1798646479593,
+   "lots": 0.09,
+   "cell": "S3 against"
+  }
+ ],
  "closed": [
   {
    "id": "US30-S4-1797938100000",
@@ -1759,6 +1818,11 @@
    "id": "US30-S7-1798644600000",
    "ms": 1798645563486,
    "why": "benched: big move against the trend keeps losing"
+  },
+  {
+   "id": "NAS100-S7-1798645500000",
+   "ms": 1798646479593,
+   "why": "already in a trade on this market"
   }
  ],
  "seen": [
@@ -1944,6 +2008,9 @@
   "US30-S5-1798615800000",
   "US30-S4-1798618500000",
   "NAS100-S2-1798632000000",
-  "US30-S7-1798644600000"
+  "US30-S7-1798644600000",
+  "NAS100-S3-1798645500000",
+  "NAS100-S7-1798645500000",
+  "US30-S3-1798645500000"
  ]
 }
