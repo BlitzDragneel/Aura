@@ -1,55 +1,35 @@
 # Day map
 
-Updated 2026-12-30 22:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-30 23:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,552.80** · now 3,534.00 (below by 18.80) · a normal day moves 76.96 high to low, today 57.90 so far
-
-- **Day type:** RANGE / no trend yet (trend-day odds 9%, normal is 24%)
-- **Closes below the open:** 78% of similar days did
-- **What changes it:** a 1-hour close back above 3,552.80. Price is still near the open, so the side can flip easily.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 3,624.00 or a low near 3,474.10
+No session yet today.
 
 ## Silver
 
-**Open 41.27** · now 40.58 (below by 0.69) · a normal day moves 1.73 high to low, today 1.44 so far
-
-- **Day type:** weak DOWN lean, more likely a range (trend-day odds 17%, normal is 24%)
-- **Closes below the open:** 90% of similar days did
-- **What changes it:** a 1-hour close back above 41.27. From this far away, 63% of days that did it closed on the new side.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 42.67 or a low near 39.43
+No session yet today.
 
 ## Bitcoin
 
-**Open 48,050** · now 49,795 (above by 1,745) · a normal day moves 2,256 high to low, today 2,340 so far
+**Open 48,050** · now 49,624 (above by 1,574) · a normal day moves 2,256 high to low, today 2,340 so far
 
-- **Day type:** TREND UP likely (trend-day odds 59%, normal is 24%)
-- **Closes above the open:** 99% of similar days did
+- **Day type:** leaning UP, trend possible (trend-day odds 49%, normal is 24%)
+- **Closes above the open:** 96% of similar days did
 - **What changes it:** a 1-hour close back below 48,050. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 50,706 or a low near 46,954
 
 ## NAS100
 
-**Open 28,002** · now 27,799 (below by 203) · a normal day moves 688 high to low, today 565 so far
-
-- **Day type:** weak DOWN lean, more likely a range (trend-day odds 14%, normal is 24%)
-- **Closes below the open:** 90% of similar days did
-- **What changes it:** a 1-hour close back above 28,002. Price is still near the open, so the side can flip easily.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 28,560 or a low near 27,267
+No session yet today.
 
 ## US30
 
-**Open 50,789** · now 50,306 (below by 483) · a normal day moves 769 high to low, today 678 so far
-
-- **Day type:** TREND DOWN likely (trend-day odds 53%, normal is 24%)
-- **Closes below the open:** 96% of similar days did
-- **What changes it:** a 1-hour close back above 50,789. From this far away, 63% of days that did it closed on the new side.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 51,244 or a low near 49,844
+No session yet today.
 
 ## Live score
 
-- 92 calls scored: side said 72%, happened 75%; trend day said 25%, happened 13%
+- 108 calls scored: side said 72%, happened 70%; trend day said 25%, happened 15%
 - Paper rule F0 (follow the early side of the open): 8 closed, average -0.46R. It failed its confirmation test: do not trade it.
 
 Being above the open makes closing above it likely mostly because price is already there. That alone does not make a trade profitable.
