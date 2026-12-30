@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 7:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 7:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -10,8 +10,8 @@ Last 30 days: 208 alarms, 58 with a rule firing, 239 early paper trades, average
 |---|---|---|---|---|---|---|---|
 | 30 Dec 6:59 AM | OP, NEAR: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 30 Dec 6:58 AM | NEAR, OP: several coins together, cause unknown | alarm | 4 min later | panic_h1 fired on LIT |  |  |  |
-| 30 Dec 5:51 AM | GBPUSD: one market, cause unknown | alarm | 11 min later | looked, no rule fired |  |  |  |
-| 30 Dec 5:48 AM | OIL: one market, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
+| 30 Dec 5:51 AM | GBPUSD: one market, cause unknown | alarm | 11 min later | looked, no rule fired | BTC +0.37% |  |  |
+| 30 Dec 5:48 AM | OIL: one market, cause unknown | alarm | 14 min later | looked, no rule fired | BTC +0.37% |  |  |
 | 30 Dec 3:48 AM | GBPUSD: one market, cause unknown | alarm | 14 min later | upscout_watch fired on DOGE, LINK, LTC, ETC | BTC +0.44% |  |  |
 | 30 Dec 3:41 AM | SEI, NEAR, TIA, APT and 3 more: several coins together, cause unknown | alarm | 5 min later | looked, no rule fired | +0.14% |  |  |
 | 30 Dec 3:40 AM | WIF, NEAR, TIA, APT and 3 more: several coins together, cause unknown | alarm | 6 min later | looked, no rule fired | +0.41% |  |  |
