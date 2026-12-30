@@ -1,8 +1,111 @@
+{"t": "2026-12-30T03:01:47Z", "event": "expired", "order": "aec486cef7f74fbb", "sym": "BCHUSDT", "strategy": "panic5m_watch", "price": 177.78986315}
+{"t": "2026-12-30T03:01:47Z", "event": "ignored_busy", "rule": "panic5m_watch", "sym": "AAVEUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T03:01:47Z", "event": "order", "mode": "paper", "rule": "panic5m_watch", "sym": "BCHUSDT", "kind": "limit", "qty": 0.028194, "price": 177.34284737, "ref": 178.46, "stop": 88.67142369, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-30T03:05:00+00:00", "why": "r288 -4.51% <= own q10 -4.36%; sigma 0.157%"}
+{"t": "2026-12-30T03:01:47Z", "event": "ignored_busy", "rule": "panic5m_watch", "sym": "AAVEUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T03:01:47Z", "event": "expired", "order": "c5abcddd15d543de", "sym": "AAVEUSDT", "strategy": "panic5m_watch", "price": 89.17182803}
+{"t": "2026-12-30T03:01:47Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "HYPEUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-30T03:01:47Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "BTWUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-30T03:01:47Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "LITUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-30T03:01:47Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "ENAUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-30T03:01:47Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "AAVEUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-30T03:01:47Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "TRUSTUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T03:01:47Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "ZRXUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-30T03:01:47Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "COREUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-30T03:01:47Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "AEVOUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-30T03:01:47Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "SAHARAUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T03:01:47Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "COAIUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-30T03:01:50Z", "event": "ignored_busy", "rule": "panic15m_watch", "sym": "AAVEUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-30T03:01:50Z", "event": "order", "mode": "paper", "rule": "panic5m_watch", "sym": "AAVEUSDT", "kind": "limit", "qty": 0.055673, "price": 89.81084059, "ref": 90.71, "stop": 44.9054203, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-30T03:15:00+00:00", "why": "r288 -6.75% <= own q10 -4.53%; sigma 0.249%"}
 {
- "bar": "2026-12-30T01:00:00+00:00",
- "evaluated": {},
- "placed": [],
+ "bar": "2026-12-30T02:00:00+00:00",
+ "evaluated": {
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
+  "panic5m_watch": 3,
+  "panic15m_watch": 1,
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
+ },
+ "placed": [
+  {
+   "id": "01356c2e66e64df1",
+   "strategy": "panic5m_watch",
+   "sym": "BCHUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 0.028194,
+   "price": 177.34284737,
+   "placed_at": "2026-12-30T02:50:00+00:00",
+   "expires_at": "2026-12-30T03:05:00+00:00",
+   "hold_bars": 288,
+   "stop_price": 88.67142369,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-30T02:45:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r288 -4.51% <= own q10 -4.36%; sigma 0.157%",
+   "valid_for_bars": 3,
+   "ref_price": 178.46,
+   "tf": "5m",
+   "src_tf": "5m",
+   "written_at": "2026-12-30T03:01:47.344771+00:00",
+   "plan": {
+    "written": "2026-12-30T03:01:47.344786+00:00",
+    "enters": "if it falls to 177.34 before Dec 29, 11:05 PM",
+    "why": "fell 4.5% in 24 hours, among its own worst tenth of days (4.4% or more). Such falls often overshoot",
+    "out": "at 88.67 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "77 won, 152 lost, -2.01% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "31f6882061a445dc",
+   "strategy": "panic5m_watch",
+   "sym": "AAVEUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 0.055673,
+   "price": 89.81084059,
+   "placed_at": "2026-12-30T03:00:00+00:00",
+   "expires_at": "2026-12-30T03:15:00+00:00",
+   "hold_bars": 288,
+   "stop_price": 44.9054203,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-30T02:55:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r288 -6.75% <= own q10 -4.53%; sigma 0.249%",
+   "valid_for_bars": 3,
+   "ref_price": 90.71,
+   "tf": "5m",
+   "src_tf": "5m",
+   "written_at": "2026-12-30T03:01:50.259529+00:00",
+   "plan": {
+    "written": "2026-12-30T03:01:50.259546+00:00",
+    "enters": "if it falls to 89.81 before Dec 29, 11:15 PM",
+    "why": "fell 6.8% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
+    "out": "at 44.91 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "77 won, 152 lost, -2.01% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  }
+ ],
  "open": 6,
  "resting": 4
 }
-entry audit: trades looked at 0
