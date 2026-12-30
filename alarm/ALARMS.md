@@ -1,13 +1,15 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 7:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 7:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 208 alarms, 58 with a rule firing, 239 early paper trades, average +1.96% after fees on 20 finished.
+Last 30 days: 210 alarms, 58 with a rule firing, 239 early paper trades, average +1.96% after fees on 20 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 30 Dec 7:31 AM | OP: a big day under way | strong | 0 min later | looked, no rule fired |  |  |  |
+| 30 Dec 7:28 AM | DOT: one market, cause unknown | alarm | 3 min later | looked, no rule fired |  |  |  |
 | 30 Dec 6:59 AM | OP, NEAR: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 30 Dec 6:58 AM | NEAR, OP: several coins together, cause unknown | alarm | 4 min later | panic_h1 fired on LIT |  |  |  |
 | 30 Dec 5:51 AM | GBPUSD: one market, cause unknown | alarm | 11 min later | looked, no rule fired | BTC +0.37% |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 208 alarms, 58 with a rule firing, 239 early paper trades, average
 | 29 Dec 2:45 PM | AAVE: a big day under way | strong | 1 min later | looked, no rule fired | +0.09% | -0.58% |  |
 | 29 Dec 2:24 PM | LINK: one market, cause unknown | alarm | 8 min later | looked, no rule fired | +0.04% | +1.01% |  |
 | 29 Dec 2:04 PM | SUI: one market, cause unknown | alarm | 12 min later | looked, no rule fired | +0.13% | +0.81% |  |
-| 29 Dec 1:55 PM | ATOM, AAVE: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired | -0.47% | -0.91% |  |
-| 29 Dec 1:23 PM | NEAR, WIF, OIL: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -1.18% | -1.71% |  |
