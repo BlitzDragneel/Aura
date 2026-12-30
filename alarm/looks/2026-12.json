@@ -25530,6 +25530,10 @@
     "1h": {
      "BTC": 0.36,
      "ETH": 0.15
+    },
+    "4h": {
+     "BTC": -0.03,
+     "ETH": -0.66
     }
    }
   }
@@ -26578,6 +26582,11 @@
      "ATOM": -0.18,
      "BTC": -0.28,
      "ETH": -0.41
+    },
+    "1h": {
+     "ATOM": -1.19,
+     "BTC": -0.4,
+     "ETH": -0.41
     }
    }
   }
@@ -26652,7 +26661,7 @@
      "exit_due": "2026-12-31T20:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-30T20:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -26727,6 +26736,71 @@
     "TRX": 0.28607,
     "BTC": 48666.8,
     "ETH": 1570.31
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261230T1703Z-XAU",
+  "utc": "2026-12-30T17:03:00+00:00",
+  "market": "XAU",
+  "markets": [
+   "XAU"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T17:16:33.054818+00:00",
+   "minutes_after_alarm": 13.6,
+   "saw": {
+    "XAU": {
+     "m5": 0.01,
+     "m15": 0.06,
+     "h1": -0.13,
+     "h4": -0.09,
+     "h24": -1.01,
+     "volume_times_usual": 10.0
+    },
+    "BTC": {
+     "m5": 0.05,
+     "m15": 0.04,
+     "h1": -0.08,
+     "h4": 0.16,
+     "h24": 1.18,
+     "volume_times_usual": 1.2
+    },
+    "ETH": {
+     "m5": -0.04,
+     "m15": -0.1,
+     "h1": -0.1,
+     "h4": -0.44,
+     "h24": 1.73,
+     "volume_times_usual": 1.9
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "DOGE": 0.31,
+     "ETC": 0.294,
+     "LINK": 0.259,
+     "SUI": 0.253,
+     "APT": 0.246
+    },
+    "firing": [
+     "DOGE",
+     "ETC"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "XAU": 3529.0,
+    "BTC": 48686.0,
+    "ETH": 1568.75
    },
    "after": {}
   }
