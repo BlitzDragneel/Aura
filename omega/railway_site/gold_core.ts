@@ -5,6 +5,7 @@ export type Bar = [number, number, number, number, number];
 export type Day = { k: number, o: number, h: number, l: number, c: number };
 export type Ctx = { R: number, s10: number, c10: number, lo3: number, hi3: number };
 export type Sig = { t: number, s: 1 | -1, kind: 'day' | 'edge', p: number, open: number, hi: number, lo: number };
+export const OPEN = { from: 13 * 60, at: 13 * 60 + 30, out: 20 * 60, range: 0.30, tp: [1, 2, 3] };   /* the 9:30 rule, minutes of the day in UTC: 9:00, 9:30 and 4:00 PM in Trinidad, all year */
 export const RULE = { big: 0.85, near: 0.20, stop: 0.5, tp: [1, 1.5, 2.5], from: 180, to: 720, end: 1320, out: 1435 };
 const M = 60e3, NY = new Intl.DateTimeFormat('en-US', { timeZone: 'America/New_York', hourCycle: 'h23', year: 'numeric', month: 'numeric', day: 'numeric', hour: 'numeric', minute: 'numeric' }), OFF = new Map<number, number>();
 /* New York's distance from UTC, asked once an hour of data */
@@ -29,12 +30,14 @@ export function scan(B: Bar[], x: Ctx): Sig[] { const out: Sig[] = []; if (!B.le
     pH = H; pL = L; } return out; }
 /* costs of an Exness standard account, in 1/10,000 of the price: spread 0.6, slipping 0.15 on a market order, 0.7 on a stop */
 export const cost = (p: number, stop: boolean) => p * 1e-4 * (0.6 + 0.15 + (stop ? 0.7 : 0.15));
+/* the 9:30 AM rule (trading-research/gold_open_momentum): the 9:00 to 9:29 candles in, a side and a stop out. not passed: on paper to be judged on new days */
+export function opening(B: Bar[]): { s: 1 | -1 | 0, stop: number, range: number, o: number, c: number } | null { if (B.length < 28) return null; const o = B[0][1], c = B[B.length - 1][4], h = Math.max(...B.map(b => b[2])), l = Math.min(...B.map(b => b[3])), range = (h / l - 1) * 100, s = range > OPEN.range ? (c > o ? 1 : c < o ? -1 : 0) : 0; return { s, stop: s > 0 ? l : h, range, o, c }; }
 export type Open = { s: number, entry: number, stop: number, best: number, worst: number };
 /* follows an open paper trade through 1-minute candles. the stop counts first when a candle touches both */
 export function follow(o: Open, B: Bar[], until: number): { out: number, why: 'stop' | 'close', t: number } | null { for (const [t, op, h, l, c] of B) { if (t >= until) return { out: op, why: 'close', t }; if (o.s * (op - o.stop) <= 0) { return { out: op, why: 'stop', t }; } if (o.s > 0 ? l <= o.stop : h >= o.stop) return { out: o.stop, why: 'stop', t }; const b = o.s > 0 ? h - o.entry : o.entry - l, w = o.s > 0 ? o.entry - l : h - o.entry; if (b > o.best) o.best = b; if (w > o.worst) o.worst = w; if (t + M >= until) return { out: c, why: 'close', t: t + M }; } return null; }
 /* why a paper trade ended as it did, from what the price really did */
-export function reason(a: { s: number, usd: number, why: string, best: number, risk: number, mins: number, news?: string | null }): string { const d = (x: number) => '$' + x.toFixed(0), way = a.s > 0 ? 'up' : 'down', back = a.s > 0 ? 'down' : 'up', n = a.news ? ' ' + a.news + ' came out while it was open, which can be the cause.' : '';
-  if (a.usd > 0) return a.why === 'close' ? 'The move carried on ' + way + ' until the close.' + n : 'It ended ahead.' + n;
+export function reason(a: { s: number, usd: number, why: string, best: number, risk: number, mins: number, news?: string | null, end?: string }): string { const d = (x: number) => '$' + x.toFixed(0), way = a.s > 0 ? 'up' : 'down', back = a.s > 0 ? 'down' : 'up', n = a.news ? ' ' + a.news + ' came out while it was open, which can be the cause.' : '';
+  if (a.usd > 0) return a.why === 'close' ? 'The move carried on ' + way + ' until ' + (a.end || 'the close') + '.' + n : 'It ended ahead.' + n;
   if (a.best < 0.2 * a.risk) return 'It went the wrong way almost at once (' + d(a.best) + ' at best), so the move was already over when the alert went out.' + n;
-  if (a.best >= a.risk) return 'It was ahead by ' + d(a.best) + ' and gave it all back, so holding for the close lost a trade that TP1 would have won.' + n;
-  return (a.why === 'stop' ? 'It ran ' + d(a.best) + ' the right way, then turned ' + back + ' to the stop.' : 'It ran ' + d(a.best) + ' the right way, then drifted ' + back + ' and ended the day behind.') + n; }
+  if (a.best >= a.risk) return 'It was ahead by ' + d(a.best) + ' and gave it all back, so holding until ' + (a.end || 'the close') + ' lost a trade that TP1 would have won.' + n;
+  return (a.why === 'stop' ? 'It ran ' + d(a.best) + ' the right way, then turned ' + back + ' to the stop.' : 'It ran ' + d(a.best) + ' the right way, then drifted ' + back + ' and was behind at ' + (a.end || 'the close') + '.') + n; }
