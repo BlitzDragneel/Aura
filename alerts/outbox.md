@@ -5301,3 +5301,8 @@ Market now: trend down, volatility normal, Asia session
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-30 07:01:19 UTC
+⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~48632.7
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
