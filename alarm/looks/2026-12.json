@@ -22393,7 +22393,7 @@
      "exit_due": "2026-12-31T04:35:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-30T04:35:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -22411,7 +22411,7 @@
      "exit_due": "2026-12-31T04:35:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-30T04:35:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -22429,7 +22429,7 @@
      "exit_due": "2026-12-31T04:35:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-30T04:35:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -22447,7 +22447,7 @@
      "exit_due": "2026-12-31T04:35:00+00:00",
      "hold_bars": 288,
      "good_until": "2026-12-30T04:35:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -22474,6 +22474,138 @@
    "start": {
     "BTC": 47975.6,
     "ETH": 1541.57
+   },
+   "after": {
+    "15m": {
+     "BTC": -0.1,
+     "ETH": 0.06
+    }
+   }
+  }
+ },
+ {
+  "id": "20261230T0450Z-USDJPY",
+  "utc": "2026-12-30T04:50:00+00:00",
+  "market": "USDJPY",
+  "markets": [
+   "USDJPY"
+  ],
+  "cause": "one_market",
+  "size": "very_strong",
+  "times_usual": 32.9,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T04:50:13.677525+00:00",
+   "minutes_after_alarm": 0.2,
+   "saw": {
+    "USDJPY": "no candles here for this market",
+    "BTC": {
+     "m5": -0.11,
+     "m15": -0.07,
+     "h1": -0.37,
+     "h4": -0.45,
+     "h24": -2.7,
+     "volume_times_usual": 0.7
+    },
+    "ETH": {
+     "m5": -0.06,
+     "m15": 0.07,
+     "h1": -0.04,
+     "h4": 0.12,
+     "h24": -2.6,
+     "volume_times_usual": 0.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "FIL": 0.252,
+     "WIF": 0.21,
+     "PEPE": 0.207,
+     "TRX": 0.196,
+     "LINK": 0.191
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on HBAR",
+   "trades": [
+    {
+     "key": "panic5m_watch|HBARUSDT|2026-12-30T04:45:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "HBARUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.04413,
+     "signal_bar": "2026-12-30T04:45:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-30T04:50:13.677525+00:00",
+     "price_then": 0.04448,
+     "exit_due": "2026-12-31T05:05:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-30T05:05:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 47874.4,
+    "ETH": 1541.83
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261230T0452Z-USDJPY",
+  "utc": "2026-12-30T04:52:00+00:00",
+  "market": "USDJPY",
+  "markets": [
+   "USDJPY"
+  ],
+  "cause": "slow",
+  "size": "strong",
+  "times_usual": null,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T04:55:14.349565+00:00",
+   "minutes_after_alarm": 3.2,
+   "saw": {
+    "USDJPY": "no candles here for this market",
+    "BTC": {
+     "m5": 0.05,
+     "m15": -0.08,
+     "h1": 0.03,
+     "h4": -0.45,
+     "h24": -2.69,
+     "volume_times_usual": 0.6
+    },
+    "ETH": {
+     "m5": 0.05,
+     "m15": 0.01,
+     "h1": 0.28,
+     "h4": 0.1,
+     "h24": -2.52,
+     "volume_times_usual": 0.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "FIL": 0.252,
+     "WIF": 0.21,
+     "PEPE": 0.207,
+     "TRX": 0.196,
+     "LINK": 0.191
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 47899.3,
+    "ETH": 1542.65
    },
    "after": {}
   }
