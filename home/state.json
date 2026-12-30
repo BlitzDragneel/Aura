@@ -37,44 +37,6 @@
     "holds": "price should be higher when the time is up",
     "level": null
    }
-  },
-  "782ac2d44ee640f5": {
-   "id": "782ac2d44ee640f5",
-   "strategy": "panic_h1",
-   "sym": "BASEDUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 86.748868,
-   "price": 0.05763764,
-   "placed_at": "2026-12-30T18:00:00+00:00",
-   "expires_at": "2026-12-30T21:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 0.02881882,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-30T17:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r24 -8.2% <= own q10 -5.2%; sigma 1.26%",
-   "valid_for_bars": 3,
-   "ref_price": 0.05911,
-   "tf": "1h",
-   "src_tf": "1h",
-   "written_at": "2026-12-30T18:01:48.638955+00:00",
-   "plan": {
-    "written": "2026-12-30T18:01:48.638965+00:00",
-    "enters": "if it falls to 0.05764 before Dec 30, 5:00 PM",
-    "why": "fell 8.2% in 24 hours, among its own worst tenth of days (5.2% or more). Such falls often overshoot",
-    "out": "at 0.02882 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "41 won, 62 lost, -3.04% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
   }
  },
  "positions": {
@@ -442,6 +404,53 @@
    "entry_source": "okx-swap",
    "entry_now_price": 0.06526,
    "entry_now_source": "okx-swap"
+  },
+  "782ac2d44ee640f5": {
+   "id": "782ac2d44ee640f5",
+   "strategy": "panic_h1",
+   "sym": "BASEDUSDT",
+   "side": "long",
+   "qty": 86.748868,
+   "entry": 0.05763764,
+   "entry_time": "2026-12-30T19:00:00+00:00",
+   "exit_due": "2026-12-31T19:00:00+00:00",
+   "stop_price": 0.02881882,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "limit",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "open",
+   "exit": null,
+   "exit_time": null,
+   "exit_reason": "",
+   "pnl_usdt": null,
+   "note": "r24 -8.2% <= own q10 -5.2%; sigma 1.26%",
+   "entry_bar": "2026-12-30T18:00:00+00:00",
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-30T18:01:48.638965+00:00",
+    "enters": "if it falls to 0.05764 before Dec 30, 5:00 PM",
+    "why": "fell 8.2% in 24 hours, among its own worst tenth of days (5.2% or more). Such falls often overshoot",
+    "out": "at 0.02882 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "41 won, 62 lost, -3.04% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   },
+   "entry_acted_at": "2026-12-30T19:01:46.048570+00:00",
+   "entry_late_min": 1.8,
+   "entry_reach_price": 0.05658,
+   "entry_source": "okx-swap",
+   "entry_now_price": 0.05601,
+   "entry_now_source": "okx-swap",
+   "order_written_at": "2026-12-30T18:01:48.638955+00:00",
+   "fill_until": "2026-12-30T19:00:00+00:00",
+   "order_written": "during"
   }
  },
  "closed": [
@@ -27631,13 +27640,8 @@
    "pnl_now_usdt": -1.018366
   }
  ],
- "last_bar": "2026-12-30T17:00:00+00:00",
+ "last_bar": "2026-12-30T18:00:00+00:00",
  "seen": [
-  "panic15m_watch|WIFUSDT|2026-12-26T10:30:00+00:00",
-  "panic15m_watch|XLMUSDT|2026-12-26T10:30:00+00:00",
-  "panic5m_watch|AAVEUSDT|2026-12-26T10:40:00+00:00",
-  "panic5m_watch|ADAUSDT|2026-12-26T10:40:00+00:00",
-  "panic5m_watch|APTUSDT|2026-12-26T10:40:00+00:00",
   "panic5m_watch|AVAXUSDT|2026-12-26T10:40:00+00:00",
   "panic5m_watch|DOTUSDT|2026-12-26T10:40:00+00:00",
   "panic5m_watch|SUIUSDT|2026-12-26T10:40:00+00:00",
@@ -32632,17 +32636,22 @@
   "panic_h1|TRUSTUSDT|2026-12-30T17:00:00+00:00",
   "panic_h1|COREUSDT|2026-12-30T17:00:00+00:00",
   "upscout_watch|DOGEUSDT|2026-12-30T17:00:00+00:00",
-  "upscout_watch|ETCUSDT|2026-12-30T17:00:00+00:00"
+  "upscout_watch|ETCUSDT|2026-12-30T17:00:00+00:00",
+  "panic_h1|TAOUSDT|2026-12-30T18:00:00+00:00",
+  "panic_h1|BASEDUSDT|2026-12-30T18:00:00+00:00",
+  "panic_h1|TRUSTUSDT|2026-12-30T18:00:00+00:00",
+  "panic_h1|COREUSDT|2026-12-30T18:00:00+00:00",
+  "panic_h1|ONEUSDT|2026-12-30T18:00:00+00:00"
  ],
  "mode": "paper",
  "last_bars": {
-  "climax_a": "2026-12-30T17:00:00+00:00",
-  "panic_h1": "2026-12-30T17:00:00+00:00",
-  "panic_h3": "2026-12-30T17:00:00+00:00",
-  "upscout_watch": "2026-12-30T17:00:00+00:00",
-  "breadth15m_watch": "2026-12-30T18:30:00+00:00",
-  "panic15m_watch": "2026-12-30T18:30:00+00:00",
-  "panic5m_watch": "2026-12-30T18:40:00+00:00",
-  "btc_gold_invvol": "2026-12-30T17:00:00+00:00"
+  "climax_a": "2026-12-30T18:00:00+00:00",
+  "panic_h1": "2026-12-30T18:00:00+00:00",
+  "panic_h3": "2026-12-30T18:00:00+00:00",
+  "upscout_watch": "2026-12-30T18:00:00+00:00",
+  "breadth15m_watch": "2026-12-30T18:45:00+00:00",
+  "panic15m_watch": "2026-12-30T18:45:00+00:00",
+  "panic5m_watch": "2026-12-30T18:55:00+00:00",
+  "btc_gold_invvol": "2026-12-30T18:00:00+00:00"
  }
 }
