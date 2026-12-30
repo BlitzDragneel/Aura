@@ -27399,6 +27399,11 @@
      "NEAR": 0.65,
      "BTC": -0.06,
      "ETH": -0.22
+    },
+    "1h": {
+     "NEAR": 2.41,
+     "BTC": 0.19,
+     "ETH": 0.19
     }
    }
   }
@@ -27543,6 +27548,11 @@
      "APT": -0.06,
      "BTC": -0.06,
      "ETH": -0.22
+    },
+    "1h": {
+     "APT": 0.25,
+     "BTC": 0.19,
+     "ETH": 0.19
     }
    }
   }
@@ -27906,7 +27916,13 @@
     "BTC": 48393.6,
     "ETH": 1560.1
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "NEAR": -1.07,
+     "BTC": 0.01,
+     "ETH": 0.09
+    }
+   }
   }
  },
  {
@@ -27961,6 +27977,62 @@
    "start": {
     "BTC": 48398.9,
     "ETH": 1561.5
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261230T2023Z-US100",
+  "utc": "2026-12-30T20:23:00+00:00",
+  "market": "US100",
+  "markets": [
+   "US100"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T20:31:24.577257+00:00",
+   "minutes_after_alarm": 8.4,
+   "saw": {
+    "US100": "no candles here for this market",
+    "BTC": {
+     "m5": -0.05,
+     "m15": -0.07,
+     "h1": 0.18,
+     "h4": -0.93,
+     "h24": 0.94,
+     "volume_times_usual": 0.7
+    },
+    "ETH": {
+     "m5": -0.07,
+     "m15": 0.12,
+     "h1": 0.53,
+     "h4": -0.78,
+     "h24": 2.01,
+     "volume_times_usual": 1.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ETC": 0.307,
+     "DOGE": 0.283,
+     "LINK": 0.263,
+     "PEPE": 0.263,
+     "ADA": 0.232
+    },
+    "firing": [
+     "ETC"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48365.1,
+    "ETH": 1563.38
    },
    "after": {}
   }
