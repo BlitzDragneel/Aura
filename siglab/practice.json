@@ -1,36 +1,35 @@
 {
  "started_ms": 1797936363758,
- "balance": 946.69,
+ "balance": 938.73,
  "open": [
   {
    "signal": {
-    "id": "BTCUSD-S4-1798605000000",
-    "symbol": "BTCUSD",
-    "setup": "S4",
+    "id": "XAUUSD-S3-1798607700000",
+    "symbol": "XAUUSD",
+    "setup": "S3",
     "side": "sell",
-    "why": "bounced back half of a strong down-leg",
+    "why": "stretched far above its 4-hour average",
     "state": {
      "trend": "down",
      "vol": "normal",
-     "shape": "normal",
+     "shape": "compressed",
      "session": "Asia",
      "with_trend": true
     },
-    "logged_ms": 1798605000000,
-    "ref_price": 47975.6,
-    "stop": 48319.79,
+    "logged_ms": 1798607700000,
+    "ref_price": 3570.7,
+    "stop": 3581.05,
     "targets": [
-     47821.06,
-     47651.03,
-     47292.74
+     3566.5,
+     3557.8,
+     3547.62
     ],
-    "R": 344.186,
+    "R": 10.35,
     "basis": null
    },
-   "placed_ms": 1798605077925,
-   "lots": 0.02,
-   "cell": "S4 with",
-   "fill": 47931.8
+   "placed_ms": 1798607768799,
+   "lots": 0.01,
+   "cell": "S3 with"
   }
  ],
  "closed": [
@@ -1078,6 +1077,25 @@
    "R": -0.861,
    "why_in": "downtrend, price closed back below its short average after a bounce",
    "why_out": "Stopped out after 145 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 604 closed, avg +0.01R, 66% won."
+  },
+  {
+   "id": "BTCUSD-S4-1798605000000",
+   "symbol": "BTCUSD",
+   "side": "sell",
+   "setup": "S4",
+   "cell": "S4 with",
+   "lots": 0.02,
+   "placed_ms": 1798605077925,
+   "fill": 47931.8,
+   "stop": 48319.79,
+   "outcome": "SL",
+   "closed_ms": 1798607220000,
+   "pips": -398.0,
+   "usd": -7.96,
+   "balance": 938.73,
+   "R": -1.156,
+   "why_in": "bounced back half of a strong down-leg",
+   "why_out": "Stopped out after 35 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.4R). Lesson so far: fib pullback with the trend: 341 closed, avg -0.01R, 65% won."
   }
  ],
  "skipped": [
@@ -1610,6 +1628,11 @@
    "id": "BTCUSD-S2-1798597800000",
    "ms": 1798597874899,
    "why": "benched: breakout against the trend keeps losing"
+  },
+  {
+   "id": "XAGUSD-S2-1798607700000",
+   "ms": 1798607768799,
+   "why": "benched: breakout against the trend keeps losing"
   }
  ],
  "seen": [
@@ -1774,6 +1797,8 @@
   "XAUUSD-S4-1798594200000",
   "XAGUSD-S4-1798594200000",
   "BTCUSD-S2-1798597800000",
-  "BTCUSD-S4-1798605000000"
+  "BTCUSD-S4-1798605000000",
+  "XAUUSD-S3-1798607700000",
+  "XAGUSD-S2-1798607700000"
  ]
 }
