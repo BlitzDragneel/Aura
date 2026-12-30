@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 29 Dec 7:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 29 Dec 8:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 178 alarms, 43 with a rule firing, 203 early paper trades, average +1.96% after fees on 20 finished.
+Last 30 days: 179 alarms, 44 with a rule firing, 204 early paper trades, average +1.96% after fees on 20 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 29 Dec 8:01 PM | AAVE, WIF: a big day under way | strong | 2 min later | panic5m_watch fired on AAVE |  |  |  |
 | 29 Dec 6:31 PM | WIF: a big day under way | strong | 0 min later | looked, no rule fired | -0.84% |  |  |
 | 29 Dec 6:03 PM | GBPUSD, WIF: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | BTC -0.09% |  |  |
 | 29 Dec 6:01 PM | WIF, GBPUSD: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | +2.31% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 178 alarms, 43 with a rule firing, 203 early paper trades, average
 | 28 Dec 11:40 PM | UNI: one market, cause unknown | alarm | 22 min later | panic_h1 fired on INIT | -1.82% | -3.97% |  |
 | 28 Dec 11:12 PM | ATOM: one market, cause unknown | alarm | 4 min later | looked, no rule fired | -0.10% | -0.58% |  |
 | 28 Dec 10:34 PM | HBAR, XLM, BCH, ETC and 1 more: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | +1.42% | +1.35% |  |
-| 28 Dec 10:32 PM | XLM, BCH, ETC, TIA and 1 more: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | +0.32% | -0.08% |  |

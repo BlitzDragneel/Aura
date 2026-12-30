@@ -16692,9 +16692,21 @@
      "UNI": 5.05,
      "TIA": 2.17,
      "BTC": 0.29
+    },
+    "24h": {
+     "AAVE": -5.43,
+     "ETH": -2.37,
+     "LINK": -2.09,
+     "ETC": -1.57,
+     "APT": -1.36,
+     "ARB": -4.11,
+     "UNI": -1.87,
+     "TIA": 0.51,
+     "BTC": -1.97
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T2335Z-ETH",
@@ -16849,9 +16861,21 @@
      "UNI": 5.05,
      "TIA": 2.17,
      "BTC": 0.29
+    },
+    "24h": {
+     "ETH": -2.37,
+     "AAVE": -5.43,
+     "LINK": -2.09,
+     "ETC": -1.57,
+     "APT": -1.36,
+     "ARB": -4.11,
+     "UNI": -1.87,
+     "TIA": 0.51,
+     "BTC": -1.97
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T2348Z-NEAR",
@@ -17135,9 +17159,16 @@
      "TIA": 1.27,
      "BTC": -0.08,
      "ETH": 0.37
+    },
+    "24h": {
+     "AAVE": -6.74,
+     "TIA": -0.08,
+     "BTC": -2.12,
+     "ETH": -2.49
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261228T2355Z-own-AAVE",
@@ -20928,6 +20959,101 @@
      "ETH": -0.3
     }
    }
+  }
+ },
+ {
+  "id": "20261230T0001Z-day-AAVE",
+  "utc": "2026-12-30T00:01:00+00:00",
+  "market": "AAVE",
+  "markets": [
+   "AAVE",
+   "WIF"
+  ],
+  "cause": "big_day",
+  "size": "strong",
+  "times_usual": null,
+  "source": "candles",
+  "moves": {
+   "AAVE": -6.7,
+   "WIF": 7.49
+  },
+  "look": {
+   "looked_at": "2026-12-30T00:03:13.784353+00:00",
+   "minutes_after_alarm": 2.2,
+   "saw": {
+    "AAVE": {
+     "m5": 0.09,
+     "m15": -0.08,
+     "h1": 0.15,
+     "h4": -0.74,
+     "h24": -6.69,
+     "volume_times_usual": 1.6
+    },
+    "WIF": {
+     "m5": -0.17,
+     "m15": -0.25,
+     "h1": -1.51,
+     "h4": 3.98,
+     "h24": 7.59,
+     "volume_times_usual": 9.0
+    },
+    "BTC": {
+     "m5": 0.02,
+     "m15": -0.02,
+     "h1": -0.17,
+     "h4": 0.46,
+     "h24": -1.92,
+     "volume_times_usual": 0.4
+    },
+    "ETH": {
+     "m5": 0.02,
+     "m15": 0.01,
+     "h1": -0.06,
+     "h4": 0.43,
+     "h24": -2.33,
+     "volume_times_usual": 0.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "WIF": 0.24,
+     "TRX": 0.218,
+     "FIL": 0.218,
+     "SEI": 0.197,
+     "DOGE": 0.183
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on AAVE",
+   "trades": [
+    {
+     "key": "panic5m_watch|AAVEUSDT|2026-12-29T23:55:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "AAVEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 89.73549702,
+     "signal_bar": "2026-12-29T23:55:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-30T00:03:13.784353+00:00",
+     "price_then": 90.61,
+     "exit_due": "2026-12-31T00:15:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-30T00:15:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "AAVE": 90.61,
+    "WIF": 0.1177,
+    "BTC": 48050.1,
+    "ETH": 1537.03
+   },
+   "after": {}
   }
  }
 ]
