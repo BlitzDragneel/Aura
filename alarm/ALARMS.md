@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 5:30 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 5:45 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -12,7 +12,7 @@ Last 30 days: 204 alarms, 57 with a rule firing, 238 early paper trades, average
 | 30 Dec 3:41 AM | SEI, NEAR, TIA, APT and 3 more: several coins together, cause unknown | alarm | 5 min later | looked, no rule fired | +0.14% |  |  |
 | 30 Dec 3:40 AM | WIF, NEAR, TIA, APT and 3 more: several coins together, cause unknown | alarm | 6 min later | looked, no rule fired | +0.41% |  |  |
 | 30 Dec 3:39 AM | TIA, NEAR, APT, WIF and 3 more: several coins together, cause unknown | alarm | 7 min later | panic5m_watch fired on AAVE | +0.04% |  |  |
-| 30 Dec 1:25 AM | ADA: one market, cause unknown | strong | 6 min later | panic5m_watch fired on AAVE | -0.16% |  |  |
+| 30 Dec 1:25 AM | ADA: one market, cause unknown | strong | 6 min later | panic5m_watch fired on AAVE | -0.16% | +0.16% |  |
 | 30 Dec 1:21 AM | DOT, WIF, HBAR: several coins together, cause unknown | strong | 2 min later | looked, no rule fired | +0.04% | +1.49% |  |
 | 30 Dec 1:20 AM | WIF, BTC, ETH, SOL and 16 more: several coins together, cause unknown | strong | 3 min later | looked, no rule fired | +0.16% | -0.16% |  |
 | 30 Dec 1:18 AM | BTC, ETH, SOL, BNB and 15 more: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +0.59% | +0.60% |  |
