@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 7:20 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 7:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -9,13 +9,13 @@ Last 30 days: 255 alarms, 61 with a rule firing, 242 early paper trades, average
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
 | 30 Dec 6:20 PM | AAVE, ATOM, LINK, AVAX and 4 more: several coins together, cause unknown | strong | 11 min later | looked, no rule fired |  |  |  |
-| 30 Dec 6:17 PM | PEPE, LTC, TRX, ARB and 1 more: several coins together, cause unknown | strong | 2 min later | looked, no rule fired |  |  |  |
-| 30 Dec 6:15 PM | OP, BTC, ETH, SOL and 23 more: several coins together, cause unknown | strong | 2 min later | looked, no rule fired |  |  |  |
+| 30 Dec 6:17 PM | PEPE, LTC, TRX, ARB and 1 more: several coins together, cause unknown | strong | 2 min later | looked, no rule fired | +0.02% |  |  |
+| 30 Dec 6:15 PM | OP, BTC, ETH, SOL and 23 more: several coins together, cause unknown | strong | 2 min later | looked, no rule fired | -0.30% |  |  |
 | 30 Dec 6:14 PM | BTC, NEAR, ETH, SOL and 24 more: traders being forced out | strong | 0 min later | looked, no rule fired | +1.26% |  |  |
-| 30 Dec 6:12 PM | NEAR, BTC, ETH, SOL and 20 more: several coins together, cause unknown | alarm | 4 min later | looked, no rule fired |  |  |  |
-| 30 Dec 6:09 PM | ARB, OP, APT: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
-| 30 Dec 6:08 PM | OP, GBPUSD, APT, ARB: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
-| 30 Dec 6:06 PM | GBPUSD, OP: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
+| 30 Dec 6:12 PM | NEAR, BTC, ETH, SOL and 20 more: several coins together, cause unknown | alarm | 4 min later | looked, no rule fired | -0.27% |  |  |
+| 30 Dec 6:09 PM | ARB, OP, APT: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -1.18% |  |  |
+| 30 Dec 6:08 PM | OP, GBPUSD, APT, ARB: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.30% |  |  |
+| 30 Dec 6:06 PM | GBPUSD, OP: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | BTC +0.10% |  |  |
 | 30 Dec 5:39 PM | UNI: one market, cause unknown | strong | 0 min later | looked, no rule fired | +0.84% |  |  |
 | 30 Dec 5:36 PM | UNI: one market, cause unknown | alarm | 10 min later | looked, no rule fired | +0.37% |  |  |
 | 30 Dec 4:23 PM | US100: one market, cause unknown | alarm | 8 min later | looked, no rule fired | BTC +0.68% |  |  |
@@ -25,9 +25,9 @@ Last 30 days: 255 alarms, 61 with a rule firing, 242 early paper trades, average
 | 30 Dec 3:31 PM | GBPUSD: one market, cause unknown | alarm | 0 min later | looked, no rule fired | BTC +0.18% |  |  |
 | 30 Dec 3:27 PM | TRX: one market, cause unknown | alarm | 4 min later | looked, no rule fired | +0.09% |  |  |
 | 30 Dec 3:19 PM | USDJPY: one market, cause unknown | alarm | 12 min later | looked, no rule fired | BTC +0.18% |  |  |
-| 30 Dec 3:10 PM | APT: one market, cause unknown | strong | 7 min later | looked, no rule fired | +0.25% |  |  |
+| 30 Dec 3:10 PM | APT: one market, cause unknown | strong | 7 min later | looked, no rule fired | +0.25% | +2.92% |  |
 | 30 Dec 3:07 PM | APT: scheduled news | strong | 0 min later | looked, no rule fired | +0.98% | +3.38% |  |
-| 30 Dec 3:04 PM | NEAR: scheduled news | alarm | 13 min later | looked, no rule fired | +2.41% |  |  |
+| 30 Dec 3:04 PM | NEAR: scheduled news | alarm | 13 min later | looked, no rule fired | +2.41% | +4.45% |  |
 | 30 Dec 2:32 PM | ATOM: one market, cause unknown | alarm | 14 min later | looked, no rule fired | -0.11% | +1.41% |  |
 | 30 Dec 2:17 PM | AVAX, SUI, ARB: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired | -0.33% | +1.58% |  |
 | 30 Dec 2:16 PM | ARB, SUI, AVAX: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired | +0.04% | +3.97% |  |
