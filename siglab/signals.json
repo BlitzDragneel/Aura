@@ -140709,7 +140709,7 @@
     27986.78
    ],
    "R": 60.964,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -140720,7 +140720,15 @@
    "basis": 271.6,
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 27881.650390625,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.153,
+   "R_tp1": 0.502,
+   "pips": 10.3,
+   "closed_ms": 1798637100000,
+   "source": "yahoo-NQ=F-1m minus basis 271.6",
+   "review": "Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 264 closed, avg -0.13R, 62% won."
   }
  ],
  "sent_day": {},
@@ -141184,11 +141192,11 @@
     "grade": "PROMISING"
    },
    "NAS100 S2": {
-    "n": 12,
-    "avg_R": 0.0,
-    "t": 0.0,
-    "win": 0.583,
-    "total_R": 0.0,
+    "n": 13,
+    "avg_R": 0.012,
+    "t": 0.08,
+    "win": 0.615,
+    "total_R": 0.16,
     "grade": "PAPER"
    },
    "NAS100 S3": {
@@ -141577,11 +141585,11 @@
     "total_R": 8.98
    },
    "S2": {
-    "n": 611,
+    "n": 612,
     "avg_R": 0.006,
-    "t": 0.2,
-    "win": 0.692,
-    "total_R": 3.71
+    "t": 0.21,
+    "win": 0.693,
+    "total_R": 3.87
    },
    "S3": {
     "n": 569,
@@ -141620,13 +141628,13 @@
    }
   },
   "all": {
-   "n": 3558,
+   "n": 3559,
    "avg_R": -0.017,
    "t": -1.24,
    "win": 0.664,
-   "total_R": -59.3
+   "total_R": -59.15
   },
-  "open": 5
+  "open": 4
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -141714,11 +141722,11 @@
    "total_R": 13.02
   },
   "S2 | London": {
-   "n": 118,
-   "avg_R": -0.063,
-   "t": -0.88,
-   "win": 0.653,
-   "total_R": -7.38
+   "n": 119,
+   "avg_R": -0.061,
+   "t": -0.86,
+   "win": 0.655,
+   "total_R": -7.22
   },
   "S2 | New York": {
    "n": 36,
@@ -141728,11 +141736,11 @@
    "total_R": -6.74
   },
   "S2 | against trend": {
-   "n": 264,
-   "avg_R": -0.132,
-   "t": -2.92,
-   "win": 0.617,
-   "total_R": -34.85
+   "n": 265,
+   "avg_R": -0.131,
+   "t": -2.91,
+   "win": 0.619,
+   "total_R": -34.7
   },
   "S2 | compressed": {
    "n": 255,
@@ -141756,11 +141764,11 @@
    "total_R": 4.81
   },
   "S2 | normal": {
-   "n": 314,
+   "n": 315,
    "avg_R": 0.018,
-   "t": 0.43,
-   "win": 0.713,
-   "total_R": 5.63
+   "t": 0.44,
+   "win": 0.714,
+   "total_R": 5.78
   },
   "S2 | vol high": {
    "n": 95,
@@ -141777,11 +141785,11 @@
    "total_R": 0.47
   },
   "S2 | vol normal": {
-   "n": 387,
+   "n": 388,
    "avg_R": 0.03,
-   "t": 0.78,
-   "win": 0.703,
-   "total_R": 11.61
+   "t": 0.79,
+   "win": 0.704,
+   "total_R": 11.77
   },
   "S2 | with trend": {
    "n": 347,
@@ -142187,6 +142195,15 @@
    "total_R": -8.5,
    "signals": 115
   },
+  "S2 against": {
+   "state": "muted",
+   "n": 134,
+   "avg_R": -0.24,
+   "t": -3.93,
+   "win": 0.493,
+   "total_R": -32.2,
+   "signals": 265
+  },
   "S4 against": {
    "state": "muted",
    "n": 116,
@@ -142195,15 +142212,6 @@
    "win": 0.586,
    "total_R": -11.17,
    "signals": 283
-  },
-  "S2 against": {
-   "state": "muted",
-   "n": 133,
-   "avg_R": -0.243,
-   "t": -3.96,
-   "win": 0.489,
-   "total_R": -32.36,
-   "signals": 264
   }
  },
  "adapt_log": [

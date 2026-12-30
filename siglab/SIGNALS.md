@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 13:31 UTC
+Updated 2026-12-30 13:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -61,7 +61,7 @@ Updated 2026-12-30 13:31 UTC
 | LTCUSD S6 | 33 | -0.068 | -0.47 | 0.636 | PAPER |
 | LTCUSD S7 | 18 | 0.39 | 2.42 | 0.889 | PROMISING |
 | NAS100 S1 | 16 | 0.323 | 1.32 | 0.812 | PROMISING |
-| NAS100 S2 | 12 | 0.0 | 0.0 | 0.583 | PAPER |
+| NAS100 S2 | 13 | 0.012 | 0.08 | 0.615 | PAPER |
 | NAS100 S3 | 14 | 0.44 | 1.18 | 0.714 | PAPER |
 | NAS100 S4 | 16 | -0.026 | -0.15 | 0.625 | PAPER |
 | NAS100 S5 | 14 | -0.073 | -0.29 | 0.571 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-30 13:31 UTC
 
 ## Latest signals
 
-- 30 Dec 12:00 NAS100 buy S2 @ 27875.15 SL 27814.19 → open
+- 30 Dec 12:00 NAS100 buy S2 @ 27875.15 SL 27814.19 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 264 closed, avg -0.13R, 62% won.
 - 30 Dec 08:15 US30 sell S4 @ 50450.66 SL 50551.56 → closed TP1+BE +0.02R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 282 closed, avg -0.11R, 65% won.
 - 30 Dec 07:30 US30 sell S5 @ 50460.66 SL 50561.58 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 166 closed, avg -0.09R, 64% won.
 - 30 Dec 07:30 BNBUSD sell S5 @ 457.65 SL 460.36 → closed SL -1.10R. Stopped out after 51 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Lesson so far: session drive with the trend: 210 closed, avg +0.09R, 70% won.
