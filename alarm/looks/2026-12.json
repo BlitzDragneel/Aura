@@ -21099,6 +21099,12 @@
      "WIF": 0.93,
      "BTC": 0.05,
      "ETH": 0.01
+    },
+    "1h": {
+     "AAVE": 0.99,
+     "WIF": -0.25,
+     "BTC": 0.25,
+     "ETH": 0.22
     }
    }
   }
@@ -21343,6 +21349,221 @@
      "ETH": 0.14
     }
    }
+  }
+ },
+ {
+  "id": "20261230T0102Z-WIF",
+  "utc": "2026-12-30T01:02:00+00:00",
+  "market": "WIF",
+  "markets": [
+   "WIF",
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.7,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T01:16:04.824368+00:00",
+   "minutes_after_alarm": 14.1,
+   "saw": {
+    "WIF": {
+     "m5": 0.09,
+     "m15": -1.53,
+     "h1": -2.69,
+     "h4": 0.26,
+     "h24": 7.04,
+     "volume_times_usual": 31.3
+    },
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": 0.08,
+     "m15": -0.3,
+     "h1": -0.1,
+     "h4": 0.01,
+     "h24": -2.2,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": 0.1,
+     "m15": -0.32,
+     "h1": -0.12,
+     "h4": -0.07,
+     "h24": -2.71,
+     "volume_times_usual": 1.2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "FIL": 0.297,
+     "NEAR": 0.28,
+     "ETC": 0.273,
+     "DOGE": 0.265,
+     "SUI": 0.261
+    },
+    "firing": [
+     "FIL"
+    ]
+   },
+   "did": "panic5m_watch fired on AAVE",
+   "trades": [
+    {
+     "key": "panic5m_watch|AAVEUSDT|2026-12-30T01:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "AAVEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 90.35011246,
+     "signal_bar": "2026-12-30T01:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-30T01:16:04.824368+00:00",
+     "price_then": 91.23,
+     "exit_due": "2026-12-31T01:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-30T01:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "WIF": 0.1156,
+    "BTC": 48024.5,
+    "ETH": 1535.49
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261230T0104Z-OIL",
+  "utc": "2026-12-30T01:04:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL",
+   "WIF"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.3,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T01:16:04.825921+00:00",
+   "minutes_after_alarm": 12.1,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "WIF": {
+     "m5": 0.09,
+     "m15": -1.53,
+     "h1": -2.69,
+     "h4": 0.26,
+     "h24": 7.04,
+     "volume_times_usual": 31.3
+    },
+    "BTC": {
+     "m5": 0.08,
+     "m15": -0.3,
+     "h1": -0.1,
+     "h4": 0.01,
+     "h24": -2.2,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": 0.1,
+     "m15": -0.32,
+     "h1": -0.12,
+     "h4": -0.07,
+     "h24": -2.71,
+     "volume_times_usual": 1.2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "FIL": 0.297,
+     "NEAR": 0.28,
+     "ETC": 0.273,
+     "DOGE": 0.265,
+     "SUI": 0.261
+    },
+    "firing": [
+     "FIL"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "WIF": 0.1156,
+    "BTC": 48024.5,
+    "ETH": 1535.49
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261230T0108Z-SEI",
+  "utc": "2026-12-30T01:08:00+00:00",
+  "market": "SEI",
+  "markets": [
+   "SEI"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.3,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T01:16:04.827029+00:00",
+   "minutes_after_alarm": 8.1,
+   "saw": {
+    "SEI": {
+     "m5": 0.35,
+     "m15": -0.34,
+     "h1": -0.1,
+     "h4": -0.34,
+     "h24": -0.48,
+     "volume_times_usual": 2.1
+    },
+    "BTC": {
+     "m5": 0.08,
+     "m15": -0.3,
+     "h1": -0.1,
+     "h4": 0.01,
+     "h24": -2.2,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": 0.1,
+     "m15": -0.32,
+     "h1": -0.12,
+     "h4": -0.07,
+     "h24": -2.71,
+     "volume_times_usual": 1.2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "FIL": 0.297,
+     "NEAR": 0.28,
+     "ETC": 0.273,
+     "DOGE": 0.265,
+     "SUI": 0.261
+    },
+    "firing": [
+     "FIL"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "SEI": 0.02895,
+    "BTC": 48024.5,
+    "ETH": 1535.49
+   },
+   "after": {}
   }
  }
 ]
