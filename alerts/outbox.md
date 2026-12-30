@@ -5273,3 +5273,8 @@ Market now: trend down, volatility normal, Asia session
 
 ## 2026-12-30 04:01:11 UTC
 👀 Gold swing: WATCH at 3,556.30. Direction unknown. A big move followed 32% of 262 readings like this, and 20% at other times. price is within 1 hourly ATR of its 30-day low: a break or a rejection is near
+
+## 2026-12-30 04:31:17 UTC
+⚡ Bitcoin: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~47975.6
+Market now: trend down, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
