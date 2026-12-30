@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 15:31 UTC
+Updated 2026-12-30 15:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-30 15:31 UTC
 
 ## Latest signals
 
+- 30 Dec 15:30 US30 sell S7 @ 50312.38 SL 50413.0 → open
 - 30 Dec 14:00 LINKUSD buy S5 @ 7.535 SL 7.4623 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 167 closed, avg -0.09R, 65% won.
 - 30 Dec 14:00 AVAXUSD buy S5 @ 5.631 SL 5.5865 → closed TP2+BE +0.47R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 214 closed, avg +0.07R, 70% won.
 - 30 Dec 14:00 ADAUSD buy S5 @ 0.1253 SL 0.124179 → closed TP3 +1.12R. TP3 after 18 min (best 1.4R, worst -0.0R). Lesson so far: session drive with the trend: 214 closed, avg +0.07R, 70% won.
@@ -171,4 +172,3 @@ Updated 2026-12-30 15:31 UTC
 - 30 Dec 05:15 XAGUSD buy S2 @ 41.51 SL 41.269 → closed TP1+BE +0.00R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 257 closed, avg -0.14R, 62% won.
 - 30 Dec 05:15 XAUUSD sell S3 @ 3570.7 SL 3581.05 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 235 closed, avg -0.02R, 63% won.
 - 30 Dec 04:30 AVAXUSD sell S4 @ 5.492 SL 5.5341 → closed SL -1.08R. Stopped out after 37 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 336 closed, avg -0.00R, 66% won.
-- 30 Dec 04:30 ADAUSD sell S4 @ 0.1222 SL 0.123343 → closed SL -1.06R. Stopped out after 41 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: fib pullback with the trend: 336 closed, avg -0.00R, 66% won.

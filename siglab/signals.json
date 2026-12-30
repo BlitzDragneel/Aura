@@ -140878,6 +140878,41 @@
    "closed_ms": 1798641540000,
    "source": "okx-perp-1m",
    "review": "Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 167 closed, avg -0.09R, 65% won."
+  },
+  {
+   "id": "US30-S7-1798644600000",
+   "symbol": "US30",
+   "setup": "S7",
+   "side": "sell",
+   "why": "moved -119.00 in the last hour, twice its normal hourly range",
+   "state": {
+    "trend": "up",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "New York",
+    "with_trend": false
+   },
+   "logged_ms": 1798644600000,
+   "ref_price": 50312.38,
+   "stop": 50413.0,
+   "targets": [
+    50265.59,
+    50242.34,
+    50225.34
+   ],
+   "R": 100.625,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-30",
+   "seen_ms": 1798645559869,
+   "basis": 364.6,
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -141783,7 +141818,7 @@
    "win": 0.664,
    "total_R": -58.42
   },
-  "open": 0
+  "open": 1
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -142335,6 +142370,15 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
+  "S2 against": {
+   "state": "muted",
+   "n": 135,
+   "avg_R": -0.237,
+   "t": -3.91,
+   "win": 0.496,
+   "total_R": -32.03,
+   "signals": 266
+  },
   "S7 against": {
    "state": "muted",
    "n": 46,
@@ -142352,15 +142396,6 @@
    "win": 0.59,
    "total_R": -10.54,
    "signals": 284
-  },
-  "S2 against": {
-   "state": "muted",
-   "n": 135,
-   "avg_R": -0.237,
-   "t": -3.91,
-   "win": 0.496,
-   "total_R": -32.03,
-   "signals": 266
   }
  },
  "adapt_log": [

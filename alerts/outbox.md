@@ -5378,3 +5378,9 @@ Market now: trend down, volatility normal, London session
 
 ## 2026-12-30 14:01:16 UTC
 🧪 Silver watch-list paper trade closed (stop): -0.47% after costs
+
+## 2026-12-30 15:46:03 UTC
+⚡ Dow 30: BIG MOVE under way right now (moved -119.00 in the last hour, twice its normal hourly range), price ~50312.38
+Market now: trend up, volatility high, New York session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.18R). Logged and scored anyway.
+⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
