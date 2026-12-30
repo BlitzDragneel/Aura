@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-30T11:15:52.787093+00:00",
+ "asof": "2026-12-30T11:31:03.332503+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 40.96,
-  "bar": "2026-12-30T11:00:00+00:00",
+  "price": 40.94,
+  "bar": "2026-12-30T11:15:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 40.96,
-    "ma20": 41.3465,
-    "ma50": 41.3054,
-    "slope_atr": -1.12,
-    "bar": "2026-12-30T11:00:00+00:00"
+    "close": 40.94,
+    "ma20": 41.305,
+    "ma50": 41.29860000000001,
+    "slope_atr": -1.38,
+    "bar": "2026-12-30T11:15:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -2.25,
   "spot": {
-   "price": 40.883250000000004,
-   "bid": 40.8637,
-   "ask": 40.9028,
-   "spread": 0.0391,
-   "age_s": 1,
+   "price": 40.85135,
+   "bid": 40.8314,
+   "ask": 40.8713,
+   "spread": 0.0399,
+   "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.188
+   "perp_premium_pct": 0.217
   },
   "funding": {
-   "rate": 0.0002710164069737,
+   "rate": 0.0002887572128669,
    "next_time": 1798646400000,
    "source": "okx-swap"
   },
@@ -271,8 +271,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 40.96; volatility regime normal (hourly ATR 0.58% of price, 44.7th percentile).",
-    "Spot XAGUSD 40.88; the perpetual trades +0.19% from spot."
+    "Price 40.94; volatility regime normal (hourly ATR 0.58% of price, 44.7th percentile).",
+    "Spot XAGUSD 40.85; the perpetual trades +0.22% from spot."
    ]
   },
   {
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4405,
+ "runs": 4406,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

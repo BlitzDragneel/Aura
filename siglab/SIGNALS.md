@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 11:15 UTC
+Updated 2026-12-30 11:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -58,7 +58,7 @@ Updated 2026-12-30 11:15 UTC
 | LTCUSD S3 | 39 | -0.003 | -0.02 | 0.667 | PAPER |
 | LTCUSD S4 | 46 | 0.012 | 0.1 | 0.674 | PROMISING |
 | LTCUSD S5 | 29 | -0.276 | -2.12 | 0.586 | PAPER |
-| LTCUSD S6 | 32 | -0.037 | -0.25 | 0.656 | PAPER |
+| LTCUSD S6 | 33 | -0.068 | -0.47 | 0.636 | PAPER |
 | LTCUSD S7 | 18 | 0.39 | 2.42 | 0.889 | PROMISING |
 | NAS100 S1 | 16 | 0.323 | 1.32 | 0.812 | PROMISING |
 | NAS100 S2 | 12 | 0.0 | 0.0 | 0.583 | PAPER |
@@ -126,7 +126,7 @@ Updated 2026-12-30 11:15 UTC
 - 30 Dec 07:00 US30 buy S6 @ 50470.66 SL 50369.72 → open
 - 30 Dec 07:00 NAS100 sell S6 @ 27848.64 SL 27916.05 → closed TP2+BE +0.19R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 326 closed, avg -0.01R, 68% won.
 - 30 Dec 07:00 SUIUSD sell S6 @ 0.5547 SL 0.560643 → closed SL -1.05R. Stopped out after 120 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 320 closed, avg +0.01R, 69% won.
-- 30 Dec 07:00 LTCUSD sell S6 @ 39.59 SL 40.001 → open
+- 30 Dec 07:00 LTCUSD sell S6 @ 39.59 SL 40.001 → closed SL -1.06R. Stopped out after 261 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). Lesson so far: daily bias with the trend: 327 closed, avg -0.01R, 68% won.
 - 30 Dec 07:00 LINKUSD sell S6 @ 7.455 SL 7.5278 → closed SL -1.06R. Stopped out after 101 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Lesson so far: daily bias with the trend: 316 closed, avg +0.01R, 69% won.
 - 30 Dec 07:00 AVAXUSD sell S6 @ 5.553 SL 5.5972 → closed SL -1.07R. Stopped out after 102 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). Lesson so far: daily bias with the trend: 316 closed, avg +0.01R, 69% won.
 - 30 Dec 07:00 ADAUSD sell S6 @ 0.1239 SL 0.125093 → closed SL -1.06R. Stopped out after 121 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). Lesson so far: daily bias with the trend: 321 closed, avg +0.00R, 68% won.

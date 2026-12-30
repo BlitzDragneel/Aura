@@ -5363,3 +5363,6 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 👀 Gold swing: WATCH at 3,551.90. Direction unknown. A big move followed 32% of 262 readings like this, and 21% at other times. price is within 1 hourly ATR of its 30-day low: a break or a rejection is near
 
 👀 Silver day: WATCH at 41.11. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1069 readings here
+
+## 2026-12-30 11:31:04 UTC
+🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 2.01) while price moved -1.30% in 4h → SELL near 40.94, stop 41.10, target 40.62, 4h max.
