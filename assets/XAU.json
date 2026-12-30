@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-30T21:01:18.788593+00:00",
+ "asof": "2026-12-30T21:15:51.479303+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3528.7,
-  "bar": "2026-12-30T20:45:00+00:00",
+  "price": 3529.5,
+  "bar": "2026-12-30T21:00:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 3528.7,
-    "ma20": 3530.745,
-    "ma50": 3541.66,
-    "slope_atr": -0.81,
-    "bar": "2026-12-30T20:45:00+00:00"
+    "close": 3529.5,
+    "ma20": 3530.535,
+    "ma50": 3540.994,
+    "slope_atr": -0.58,
+    "bar": "2026-12-30T21:00:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -94,18 +94,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.68,
   "spot": {
-   "price": 3520.945,
-   "bid": 3520.626,
-   "ask": 3521.264,
+   "price": 3522.32,
+   "bid": 3522.001,
+   "ask": 3522.639,
    "spread": 0.638,
-   "age_s": 0,
+   "age_s": 4,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.22
+   "perp_premium_pct": 0.204
   },
   "funding": {
-   "rate": 0.0002950423695874,
+   "rate": 0.0003004828021641,
    "next_time": 1798675200000,
    "source": "okx-swap"
   },
@@ -126,8 +126,8 @@
      "rate": 0.103,
      "n": 388,
      "like": true,
-     "all": 0.132,
-     "all_n": 1079
+     "all": 0.131,
+     "all_n": 1080
     }
    },
    "swing": {
@@ -144,10 +144,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.236,
-     "n": 1059,
+     "n": 1060,
      "like": false,
      "all": 0.236,
-     "all_n": 1059
+     "all_n": 1060
     }
    }
   }
@@ -272,9 +272,9 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3528.7; volatility regime active (hourly ATR 0.399% of price, 76.5th percentile).",
+    "Price 3529.5; volatility regime active (hourly ATR 0.399% of price, 76.5th percentile).",
     "CME daily break (21-22 UTC): spot quotes pause.",
-    "Spot XAUUSD 3520.95; the perpetual trades +0.22% from spot."
+    "Spot XAUUSD 3522.32; the perpetual trades +0.20% from spot."
    ]
   },
   {
@@ -284,6 +284,6 @@
    ]
   }
  ],
- "runs": 4445,
+ "runs": 4446,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
