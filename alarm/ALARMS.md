@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 12:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 12:45 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -16,7 +16,7 @@ Last 30 days: 190 alarms, 52 with a rule firing, 230 early paper trades, average
 | 29 Dec 9:08 PM | SEI: one market, cause unknown | alarm | 8 min later | looked, no rule fired | -0.14% |  |  |
 | 29 Dec 9:04 PM | OIL, WIF: several coins together, cause unknown | alarm | 12 min later | looked, no rule fired | BTC +0.34% |  |  |
 | 29 Dec 9:02 PM | WIF, OIL: several coins together, cause unknown | alarm | 14 min later | panic5m_watch fired on AAVE | -0.43% |  |  |
-| 29 Dec 8:24 PM | NEAR: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on AAVE | +0.90% |  |  |
+| 29 Dec 8:24 PM | NEAR: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on AAVE | +0.90% | -3.62% |  |
 | 29 Dec 8:13 PM | XLM: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -0.77% | -1.52% |  |
 | 29 Dec 8:08 PM | TRX: one market, cause unknown | alarm | 8 min later | panic5m_watch fired on AAVE | -0.21% | -0.04% |  |
 | 29 Dec 8:01 PM | AAVE, WIF: a big day under way | strong | 2 min later | panic5m_watch fired on AAVE | +0.99% | -1.07% |  |
