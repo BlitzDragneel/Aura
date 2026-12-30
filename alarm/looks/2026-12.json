@@ -21018,6 +21018,11 @@
      "WIF": -0.84,
      "BTC": -0.18,
      "ETH": -0.3
+    },
+    "4h": {
+     "WIF": -3.2,
+     "BTC": 0.46,
+     "ETH": 0.42
     }
    }
   }
@@ -21720,8 +21725,141 @@
      "ATOM": -0.33,
      "BTC": 0.13,
      "ETH": 0.01
+    },
+    "1h": {
+     "ATOM": -0.36,
+     "BTC": 0.42,
+     "ETH": 0.33
     }
    }
+  }
+ },
+ {
+  "id": "20261230T0237Z-BTC",
+  "utc": "2026-12-30T02:37:00+00:00",
+  "market": "BTC",
+  "markets": [
+   "BTC"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T02:46:29.541365+00:00",
+   "minutes_after_alarm": 9.5,
+   "saw": {
+    "BTC": {
+     "m5": 0.15,
+     "m15": -0.6,
+     "h1": -0.32,
+     "h4": 0.08,
+     "h24": -1.78,
+     "volume_times_usual": 4.3
+    },
+    "ETH": {
+     "m5": 0.12,
+     "m15": -0.42,
+     "h1": -0.1,
+     "h4": 0.31,
+     "h24": -2.09,
+     "volume_times_usual": 1.7
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "FIL": 0.291,
+     "DOGE": 0.273,
+     "ETC": 0.253,
+     "PEPE": 0.238,
+     "LINK": 0.237
+    },
+    "firing": [
+     "FIL"
+    ]
+   },
+   "did": "panic5m_watch fired on BCH, AAVE; panic15m_watch fired on AAVE, BCH",
+   "trades": [
+    {
+     "key": "panic5m_watch|BCHUSDT|2026-12-30T02:30:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "BCHUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 177.78986315,
+     "signal_bar": "2026-12-30T02:30:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-30T02:46:29.541365+00:00",
+     "price_then": 178.9,
+     "exit_due": "2026-12-31T02:50:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-30T02:50:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic15m_watch|AAVEUSDT|2026-12-30T02:30:00+00:00",
+     "rule": "panic15m_watch",
+     "sym": "AAVEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 89.26865872,
+     "signal_bar": "2026-12-30T02:30:00+00:00",
+     "tf": "15m",
+     "seen_at": "2026-12-30T02:46:29.541365+00:00",
+     "price_then": 90.05,
+     "exit_due": "2026-12-31T05:45:00+00:00",
+     "hold_bars": 96,
+     "good_until": "2026-12-30T05:45:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic15m_watch|BCHUSDT|2026-12-30T02:30:00+00:00",
+     "rule": "panic15m_watch",
+     "sym": "BCHUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 177.96180698,
+     "signal_bar": "2026-12-30T02:30:00+00:00",
+     "tf": "15m",
+     "seen_at": "2026-12-30T02:46:29.541365+00:00",
+     "price_then": 178.9,
+     "exit_due": "2026-12-31T05:45:00+00:00",
+     "hold_bars": 96,
+     "good_until": "2026-12-30T05:45:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|AAVEUSDT|2026-12-30T02:40:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "AAVEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 89.17182803,
+     "signal_bar": "2026-12-30T02:40:00+00:00",
+     "tf": "5m",
+     "seen_at": "2026-12-30T02:46:29.541365+00:00",
+     "price_then": 90.05,
+     "exit_due": "2026-12-31T03:00:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2026-12-30T03:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48115.2,
+    "ETH": 1541.52
+   },
+   "after": {}
   }
  }
 ]
