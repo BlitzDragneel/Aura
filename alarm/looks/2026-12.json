@@ -21015,9 +21015,15 @@
      "WIF": 3.98,
      "BTC": 0.46,
      "ETH": 0.43
+    },
+    "24h": {
+     "WIF": 1.41,
+     "BTC": 1.18,
+     "ETH": 1.94
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261229T2201Z-WIF",
@@ -26697,6 +26703,11 @@
      "ATOM": -1.19,
      "BTC": -0.4,
      "ETH": -0.41
+    },
+    "4h": {
+     "ATOM": -2.23,
+     "BTC": -0.96,
+     "ETH": -1.06
     }
    }
   }
@@ -26771,7 +26782,7 @@
      "exit_due": "2026-12-31T20:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-30T20:00:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     }
@@ -27456,6 +27467,11 @@
      "APT": 0.0,
      "BTC": 0.07,
      "ETH": -0.1
+    },
+    "1h": {
+     "APT": 0.98,
+     "BTC": 0.23,
+     "ETH": 0.12
     }
    }
   }
@@ -27796,7 +27812,15 @@
     "BTC": 48365.9,
     "ETH": 1559.34
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "NEAR": 2.34,
+     "DOT": 0.63,
+     "HBAR": 0.25,
+     "BTC": 0.06,
+     "ETH": 0.05
+    }
+   }
   }
  },
  {
@@ -27871,7 +27895,7 @@
      "exit_due": "2026-12-31T23:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-30T23:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -27881,6 +27905,62 @@
     "NEAR": 2.535,
     "BTC": 48393.6,
     "ETH": 1560.1
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261230T2016Z-OIL",
+  "utc": "2026-12-30T20:16:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.2,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-30T20:16:15.020714+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": 0.03,
+     "m15": 0.01,
+     "h1": 0.19,
+     "h4": -0.67,
+     "h24": 1.06,
+     "volume_times_usual": 0.6
+    },
+    "ETH": {
+     "m5": 0.05,
+     "m15": 0.09,
+     "h1": 0.19,
+     "h4": -0.56,
+     "h24": 1.87,
+     "volume_times_usual": 0.9
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ETC": 0.307,
+     "DOGE": 0.283,
+     "LINK": 0.263,
+     "PEPE": 0.263,
+     "ADA": 0.232
+    },
+    "firing": [
+     "ETC"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48398.9,
+    "ETH": 1561.5
    },
    "after": {}
   }
