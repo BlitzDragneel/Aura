@@ -5349,3 +5349,6 @@ Market now: trend up, volatility low, London session
 Market now: trend up, volatility low, London session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.10R). Logged and scored anyway.
 ⏱ My index prices run 10+ minutes late. Check your chart: skip it if price is already past the stop or TP1.
+
+## 2026-12-30 10:01:18 UTC
+👀 Gold day: WATCH at 3,556.20. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1068 readings here
