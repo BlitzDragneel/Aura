@@ -1,63 +1,12 @@
-{"t": "2026-12-30T20:03:40Z", "event": "expired", "order": "44089b0d559f42d3", "sym": "COREUSDT", "strategy": "panic_h1", "price": 0.00680027}
-{"t": "2026-12-30T20:03:41Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "TAOUSDT", "note": "the rule already holds this coin (as in the research)"}
-{"t": "2026-12-30T20:03:41Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "PIEVERSEUSDT", "kind": "limit", "qty": 1.192942, "price": 4.19132078, "ref": 4.298, "stop": 2.09566039, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-30T23:00:00+00:00", "why": "r24 -14.8% <= own q10 -11.2%; sigma 1.26%"}
-{"t": "2026-12-30T20:03:41Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "BASEDUSDT", "note": "the rule already holds this coin (as in the research)"}
-{"t": "2026-12-30T20:03:41Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "TRUSTUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-30T20:03:41Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "COREUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-30T20:03:41Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "FARTCOINUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2026-12-30T20:03:42Z", "event": "ignored_busy", "rule": "upscout_watch", "sym": "ETCUSDT", "note": "the rule already holds this coin (as in the research)"}
 {
  "bar": "2026-12-30T19:00:00+00:00",
  "evaluated": {
-  "climax_a": 1,
-  "panic_h1": 1,
-  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1,
-  "upscout_watch": 1,
-  "btc_gold_invvol": 1
+  "breadth15m_watch": 1
  },
- "placed": [
-  {
-   "id": "69168912b03c45e6",
-   "strategy": "panic_h1",
-   "sym": "PIEVERSEUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 1.192942,
-   "price": 4.19132078,
-   "placed_at": "2026-12-30T20:00:00+00:00",
-   "expires_at": "2026-12-30T23:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 2.09566039,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-30T19:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r24 -14.8% <= own q10 -11.2%; sigma 1.26%",
-   "valid_for_bars": 3,
-   "ref_price": 4.298,
-   "tf": "1h",
-   "src_tf": "1h",
-   "written_at": "2026-12-30T20:03:41.160554+00:00",
-   "plan": {
-    "written": "2026-12-30T20:03:41.160563+00:00",
-    "enters": "if it falls to 4.191 before Dec 30, 7:00 PM",
-    "why": "fell 14.8% in 24 hours, among its own worst tenth of days (11.2% or more). Such falls often overshoot",
-    "out": "at 2.096 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "41 won, 62 lost, -3.04% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  }
- ],
+ "placed": [],
  "open": 10,
  "resting": 1
 }
+entry audit: trades looked at 0
