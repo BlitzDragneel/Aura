@@ -84,3 +84,5 @@ Every 5 minutes, 2 minutes after the window ends, for bitcoin, gold, euro, pound
 - Live rules and research rules give the same 2,142 past signals. Three alerts a day at most; a setup older than 11 minutes is not sent; closed at 4:55 PM New York.
 - `index.tsx` was changed in place. Test: `bun tests/test_gold.ts`.
 - Way back: loader COMMIT b066082d8007021188647f1c44f286b25dae2b95 with HASH 69ad6257b930c1fdff5728c5e2eec4654f71eabbbc02aa847fe248c3c4034a7b.
+- Later that day: the flat-day alert also says that the rule lost money on a second price source (E256). Words only, no rule or timing changed.
+- Way back: loader COMMIT 085fa8b61e8eb4e7b0f1a7fb1d36786fd6ff90ae with HASH 19b9dc52afabc803db19e1ad06a62111965e0ffa3255b081465d29d0ed9be411.
