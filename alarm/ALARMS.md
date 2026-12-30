@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 1:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 1:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -23,7 +23,7 @@ Last 30 days: 231 alarms, 60 with a rule firing, 241 early paper trades, average
 | 30 Dec 10:05 AM | XAG: one market, cause unknown | alarm | 14 min later | looked, no rule fired | -0.41% |  |  |
 | 30 Dec 10:00 AM | FIL, AAVE: several coins together, cause unknown | alarm | 3 min later | looked, no rule fired | -0.33% |  |  |
 | 30 Dec 9:59 AM | AAVE, FIL: several coins together, cause unknown | alarm | 4 min later | panic_h1 fired on BANK | +0.56% |  |  |
-| 30 Dec 9:09 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | BTC +0.40% |  |  |
+| 30 Dec 9:09 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | BTC +0.40% | BTC +0.16% |  |
 | 30 Dec 9:07 AM | GBPUSD, EURUSD: several coins together, cause unknown | very strong | 0 min later | looked, no rule fired | BTC +0.36% | BTC -0.03% |  |
 | 30 Dec 8:45 AM | WIF: one market, cause unknown | strong | 0 min later | looked, no rule fired | +0.08% | -3.32% |  |
 | 30 Dec 8:40 AM | OP: one market, cause unknown | strong | 6 min later | looked, no rule fired | -0.59% | -0.06% |  |
