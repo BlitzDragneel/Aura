@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 10:31 UTC
+Updated 2026-12-30 10:33 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -84,7 +84,7 @@ Updated 2026-12-30 10:31 UTC
 | US30 S1 | 13 | -0.259 | -0.99 | 0.462 | PAPER |
 | US30 S2 | 15 | -0.185 | -0.7 | 0.467 | PAPER |
 | US30 S3 | 15 | -0.109 | -0.86 | 0.733 | PAPER |
-| US30 S4 | 17 | 0.174 | 0.79 | 0.706 | PROMISING |
+| US30 S4 | 18 | 0.165 | 0.8 | 0.722 | PROMISING |
 | US30 S5 | 15 | 0.39 | 1.37 | 0.733 | PROMISING |
 | US30 S6 | 13 | 0.229 | 0.66 | 0.692 | PAPER |
 | US30 S7 | 14 | 0.254 | 0.54 | 0.429 | PAPER |
@@ -112,7 +112,7 @@ Updated 2026-12-30 10:31 UTC
 
 ## Latest signals
 
-- 30 Dec 08:15 US30 sell S4 @ 50450.66 SL 50551.56 → open
+- 30 Dec 08:15 US30 sell S4 @ 50450.66 SL 50551.56 → closed TP1+BE +0.02R. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 282 closed, avg -0.11R, 65% won.
 - 30 Dec 07:30 US30 sell S5 @ 50460.66 SL 50561.58 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.3R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 166 closed, avg -0.09R, 64% won.
 - 30 Dec 07:30 BNBUSD sell S5 @ 457.65 SL 460.36 → closed SL -1.10R. Stopped out after 51 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Lesson so far: session drive with the trend: 210 closed, avg +0.09R, 70% won.
 - 30 Dec 07:30 SOLUSD sell S5 @ 59.83 SL 60.355 → closed SL -1.07R. Stopped out after 60 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 165 closed, avg -0.08R, 65% won.
