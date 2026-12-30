@@ -35,7 +35,7 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 48159.9; volatility regime quiet (hourly ATR 0.64% of price, 11.9th percentile).
+- Price 48185.6; volatility regime quiet (hourly ATR 0.64% of price, 11.9th percentile).
 - Bitcoin trades 24/7.
 
 ## My calls so far
