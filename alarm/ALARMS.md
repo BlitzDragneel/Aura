@@ -1,13 +1,15 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 5:45 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 6:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 204 alarms, 57 with a rule firing, 238 early paper trades, average +1.96% after fees on 20 finished.
+Last 30 days: 206 alarms, 57 with a rule firing, 238 early paper trades, average +1.96% after fees on 20 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 30 Dec 5:51 AM | GBPUSD: one market, cause unknown | alarm | 11 min later | looked, no rule fired |  |  |  |
+| 30 Dec 5:48 AM | OIL: one market, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
 | 30 Dec 3:48 AM | GBPUSD: one market, cause unknown | alarm | 14 min later | upscout_watch fired on DOGE, LINK, LTC, ETC | BTC +0.44% |  |  |
 | 30 Dec 3:41 AM | SEI, NEAR, TIA, APT and 3 more: several coins together, cause unknown | alarm | 5 min later | looked, no rule fired | +0.14% |  |  |
 | 30 Dec 3:40 AM | WIF, NEAR, TIA, APT and 3 more: several coins together, cause unknown | alarm | 6 min later | looked, no rule fired | +0.41% |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 204 alarms, 57 with a rule firing, 238 early paper trades, average
 | 29 Dec 1:23 PM | NEAR, WIF, OIL: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -1.18% | -1.71% |  |
 | 29 Dec 1:21 PM | OIL, WIF, NEAR: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | BTC -0.75% | BTC -0.41% |  |
 | 29 Dec 12:32 PM | EURUSD: one market, cause unknown | strong | 0 min later | looked, no rule fired | BTC +0.27% | BTC -0.32% |  |
-| 29 Dec 12:19 PM | UNI: one market, cause unknown | alarm | 12 min later | looked, no rule fired | -0.22% | -2.43% |  |
-| 29 Dec 12:03 PM | EURUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired | BTC +0.25% | BTC -0.22% |  |
