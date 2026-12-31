@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 07:16 UTC
+Updated 2026-12-31 07:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,15 @@ Updated 2026-12-31 07:16 UTC
 
 ## Latest signals
 
+- 31 Dec 07:30 LINKUSD sell S5 @ 7.75 SL 7.8514 → open
+- 31 Dec 07:30 DOGEUSD buy S1 @ 0.04802 SL 0.047441 → open
+- 31 Dec 07:30 BNBUSD buy S5 @ 475.81 SL 471.41 → open
+- 31 Dec 07:30 BNBUSD buy S1 @ 475.81 SL 471.41 → open
+- 31 Dec 07:30 ETHUSD buy S5 @ 1645.2 SL 1625.97 → open
+- 31 Dec 07:30 ETHUSD buy S1 @ 1645.2 SL 1625.97 → open
+- 31 Dec 07:30 BTCUSD buy S5 @ 51094.9 SL 50505.01 → open
+- 31 Dec 07:30 BTCUSD buy S1 @ 51094.9 SL 50505.01 → open
+- 31 Dec 07:30 XAUUSD sell S5 @ 3569.5 SL 3584.04 → open
 - 31 Dec 07:00 SUIUSD buy S6 @ 0.5699 SL 0.560986 → open
 - 31 Dec 07:00 LTCUSD sell S6 @ 41.41 SL 41.849 → open
 - 31 Dec 07:00 LINKUSD buy S6 @ 7.774 SL 7.6726 → open
@@ -163,12 +172,3 @@ Updated 2026-12-31 07:16 UTC
 - 31 Dec 00:30 AVAXUSD sell S3 @ 5.705 SL 5.7615 → closed SL -1.06R. Stopped out after 21 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 328 closed, avg -0.06R, 66% won.
 - 31 Dec 00:30 AVAXUSD buy S2 @ 5.705 SL 5.6485 → closed TP3 +0.78R. TP3 after 24 min (best 1.3R, worst -0.0R). Lesson so far: breakout with the trend: 350 closed, avg +0.11R, 75% won.
 - 31 Dec 00:30 ADAUSD sell S3 @ 0.1279 SL 0.129386 → closed SL -1.05R. Stopped out after 25 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 328 closed, avg -0.06R, 66% won.
-- 31 Dec 00:30 DOGEUSD sell S3 @ 0.04746 SL 0.047971 → closed SL -1.06R. Stopped out after 30 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade with the trend: 247 closed, avg -0.01R, 65% won.
-- 31 Dec 00:30 DOGEUSD buy S2 @ 0.04746 SL 0.046949 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 268 closed, avg -0.12R, 62% won.
-- 31 Dec 00:30 XRPUSD buy S2 @ 0.7629 SL 0.756343 → closed TP2+BE +0.34R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 268 closed, avg -0.12R, 62% won.
-- 31 Dec 00:30 BNBUSD sell S3 @ 467.59 SL 470.7 → closed SL -1.09R. Stopped out after 26 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 328 closed, avg -0.06R, 66% won.
-- 31 Dec 00:30 BNBUSD buy S2 @ 467.59 SL 464.48 → closed TP2+BE +0.41R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 348 closed, avg +0.11R, 75% won.
-- 31 Dec 00:30 SOLUSD sell S3 @ 60.96 SL 61.567 → closed SL -1.06R. Stopped out after 30 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 328 closed, avg -0.06R, 66% won.
-- 31 Dec 00:30 SOLUSD buy S2 @ 60.96 SL 60.353 → closed TP3 +0.85R. TP3 after 30 min (best 1.9R, worst -0.1R). Lesson so far: breakout with the trend: 350 closed, avg +0.11R, 75% won.
-- 31 Dec 00:30 ETHUSD sell S3 @ 1614.87 SL 1632.3 → closed SL -1.06R. Stopped out after 6 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.4R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 326 closed, avg -0.05R, 66% won.
-- 31 Dec 00:30 ETHUSD buy S2 @ 1614.87 SL 1597.44 → closed TP3 +0.85R. TP3 after 26 min (best 1.3R, worst -0.1R). Lesson so far: breakout with the trend: 350 closed, avg +0.11R, 75% won.
