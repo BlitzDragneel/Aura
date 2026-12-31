@@ -22896,6 +22896,10 @@
     "4h": {
      "BTC": 1.78,
      "ETH": 2.26
+    },
+    "24h": {
+     "BTC": 7.07,
+     "ETH": 6.82
     }
    }
   }
@@ -22963,9 +22967,14 @@
     "4h": {
      "BTC": 1.81,
      "ETH": 2.25
+    },
+    "24h": {
+     "BTC": 7.26,
+     "ETH": 6.93
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T0510Z-BTC",
@@ -30732,6 +30741,12 @@
      "ADA": 0.47,
      "BTC": -0.28,
      "ETH": 0.65
+    },
+    "4h": {
+     "AAVE": -1.22,
+     "ADA": 0.31,
+     "BTC": 0.53,
+     "ETH": 1.25
     }
    }
   }
@@ -32374,6 +32389,151 @@
      "ETH": -0.27
     }
    }
+  }
+ },
+ {
+  "id": "20261231T0459Z-FIL",
+  "utc": "2026-12-31T04:59:00+00:00",
+  "market": "FIL",
+  "markets": [
+   "FIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T05:01:42.476148+00:00",
+   "minutes_after_alarm": 2.7,
+   "saw": {
+    "FIL": {
+     "m5": 0.35,
+     "m15": 0.7,
+     "h1": 0.55,
+     "h4": 0.7,
+     "h24": 6.53,
+     "volume_times_usual": 2.2
+    },
+    "BTC": {
+     "m5": -0.1,
+     "m15": 0.25,
+     "h1": 0.43,
+     "h4": 0.6,
+     "h24": 7.14,
+     "volume_times_usual": 2.2
+    },
+    "ETH": {
+     "m5": -0.11,
+     "m15": 0.18,
+     "h1": 0.2,
+     "h4": 0.72,
+     "h24": 6.79,
+     "volume_times_usual": 1.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.381,
+     "DOGE": 0.335,
+     "SUI": 0.333,
+     "ADA": 0.322,
+     "LTC": 0.313
+    },
+    "firing": [
+     "BNB",
+     "DOGE",
+     "ADA",
+     "LINK",
+     "LTC",
+     "ATOM",
+     "ETC",
+     "SUI",
+     "XLM"
+    ]
+   },
+   "did": "panic_h1 fired on HOME; upscout_watch fired on BNB, SUI, XLM",
+   "trades": [
+    {
+     "key": "panic_h1|HOMEUSDT|2026-12-31T04:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "HOMEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.01171536,
+     "signal_bar": "2026-12-31T04:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-31T05:01:42.476148+00:00",
+     "price_then": 0.012535,
+     "exit_due": "2027-01-01T08:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-31T08:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "upscout_watch|BNBUSDT|2026-12-31T04:00:00+00:00",
+     "rule": "upscout_watch",
+     "sym": "BNBUSDT",
+     "side": "long",
+     "kind": "market",
+     "limit": null,
+     "signal_bar": "2026-12-31T04:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-31T05:01:42.476148+00:00",
+     "price_then": 477.89,
+     "exit_due": "2027-01-01T05:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-31T06:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "upscout_watch|SUIUSDT|2026-12-31T04:00:00+00:00",
+     "rule": "upscout_watch",
+     "sym": "SUIUSDT",
+     "side": "long",
+     "kind": "market",
+     "limit": null,
+     "signal_bar": "2026-12-31T04:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-31T05:01:42.476148+00:00",
+     "price_then": 0.575,
+     "exit_due": "2027-01-01T05:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-31T06:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "upscout_watch|XLMUSDT|2026-12-31T04:00:00+00:00",
+     "rule": "upscout_watch",
+     "sym": "XLMUSDT",
+     "side": "long",
+     "kind": "market",
+     "limit": null,
+     "signal_bar": "2026-12-31T04:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-31T05:01:42.476148+00:00",
+     "price_then": 0.11064,
+     "exit_due": "2027-01-01T05:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-31T06:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "FIL": 0.4598,
+    "BTC": 51325.1,
+    "ETH": 1647.63
+   },
+   "after": {}
   }
  }
 ]
