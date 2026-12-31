@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 5:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 5:15 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 324 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
+Last 30 days: 325 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 31 Dec 5:03 PM | GBPUSD, ATOM: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired |  |  |  |
 | 31 Dec 4:58 PM | US100: one market, cause unknown | alarm | 6 min later | looked, no rule fired |  |  |  |
 | 31 Dec 4:11 PM | USDJPY: a slow big move | strong | 0 min later | looked, no rule fired |  |  |  |
 | 31 Dec 2:03 PM | AVAX, US500, OIL: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired | -0.56% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 324 alarms, 64 with a rule firing, 251 early paper trades, average
 | 31 Dec 2:37 AM | SEI: one market, cause unknown | strong | 0 min later | looked, no rule fired | -0.19% | -0.23% |  |
 | 31 Dec 2:25 AM | OIL: a slow big move | strong | 0 min later | looked, no rule fired | BTC -0.40% | BTC -0.71% |  |
 | 31 Dec 2:24 AM | SEI: one market, cause unknown | alarm | 7 min later | looked, no rule fired | +1.04% | +1.04% |  |
-| 31 Dec 1:45 AM | OP: one market, cause unknown | strong | 1 min later | looked, no rule fired | +0.14% | -0.94% |  |

@@ -36636,5 +36636,69 @@
    },
    "after": {}
   }
+ },
+ {
+  "id": "20261231T2103Z-GBPUSD",
+  "utc": "2026-12-31T21:03:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD",
+   "ATOM"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 21.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T21:16:06.163525+00:00",
+   "minutes_after_alarm": 13.1,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "ATOM": {
+     "m5": 0.03,
+     "m15": -0.36,
+     "h1": -0.47,
+     "h4": 0.23,
+     "h24": 5.81,
+     "volume_times_usual": 1.5
+    },
+    "BTC": {
+     "m5": 0.14,
+     "m15": -0.01,
+     "h1": 0.07,
+     "h4": 0.35,
+     "h24": 1.73,
+     "volume_times_usual": 0.4
+    },
+    "ETH": {
+     "m5": 0.11,
+     "m15": 0.08,
+     "h1": 0.07,
+     "h4": 0.38,
+     "h24": 1.78,
+     "volume_times_usual": 0.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.214,
+     "ATOM": 0.176,
+     "XLM": 0.172,
+     "FIL": 0.153,
+     "HBAR": 0.15
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ATOM": 0.9513,
+    "BTC": 49254.2,
+    "ETH": 1588.05
+   },
+   "after": {}
+  }
  }
 ]
