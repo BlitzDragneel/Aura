@@ -1,6 +1,6 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-31 11:16 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-31 11:31 UTC. Started 2026-12-22 with 1000 USD.
 
 **Balance 935.28 USD** · today -14.47 USD from 8 closed trades · 1 open
 All trades: 69, 55% won, average -0.04R, t -0.48
@@ -97,6 +97,7 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 
 ## Not taken, newest first
 
+- 31 Dec 11:31 XAGUSD-S1: stop too wide for this account: 0.01 lot would risk 19.30 USD
 - 31 Dec 07:31 BTCUSD-S5: already in a trade on this market
 - 31 Dec 07:31 BTCUSD-S1: already in a trade on this market
 - 31 Dec 07:31 XAUUSD-S5: already in a trade on this market
@@ -126,4 +127,3 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 - 30 Dec 07:16 NAS100-S6: three trades already open
 - 30 Dec 07:01 BTCUSD-S6: three trades already open
 - 30 Dec 06:01 XAUUSD-V1: stop too wide for this account: 0.01 lot would risk 34.80 USD
-- 30 Dec 05:31 BTCUSD-S7: benched: big move against the trend keeps losing

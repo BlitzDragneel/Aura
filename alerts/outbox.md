@@ -5519,3 +5519,8 @@ Bitcoin 50,883.90 | 1h trend up | vol active | typical day range 4.44% | a big m
 Gold 3,557.20 | 1h trend flat | vol active | typical day range 2.07% | a big move in 4 h followed 13% of 1093 readings here | day WATCH · swing WATCH · hold WAIT
 Silver 42.03 | 1h trend flat | vol active | typical day range 3.85% | a big move in 4 h followed 14% of 1093 readings here | day WATCH · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = something to watch, direction unknown.
+
+## 2026-12-31 11:31:11 UTC
+⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~42.19
+Market now: trend up, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
