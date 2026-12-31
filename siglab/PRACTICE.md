@@ -1,6 +1,6 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-31 09:01 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-31 09:16 UTC. Started 2026-12-22 with 1000 USD.
 
 **Balance 930.58 USD** · today -19.17 USD from 6 closed trades · 3 open
 All trades: 67, 54% won, average -0.05R, t -0.56

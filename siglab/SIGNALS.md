@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 09:01 UTC
+Updated 2026-12-31 09:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -100,7 +100,7 @@ Updated 2026-12-31 09:01 UTC
 | XAUUSD S3 | 45 | -0.02 | -0.23 | 0.756 | PAPER |
 | XAUUSD S4 | 46 | 0.043 | 0.43 | 0.696 | PROMISING |
 | XAUUSD S5 | 30 | 0.024 | 0.19 | 0.733 | PROMISING |
-| XAUUSD S6 | 33 | -0.014 | -0.11 | 0.697 | PAPER |
+| XAUUSD S6 | 34 | -0.007 | -0.06 | 0.706 | PAPER |
 | XAUUSD S7 | 26 | 0.023 | 0.19 | 0.769 | PROMISING |
 | XRPUSD S1 | 45 | 0.219 | 1.86 | 0.778 | PROMISING |
 | XRPUSD S2 | 46 | 0.115 | 1.02 | 0.761 | PROMISING |
@@ -137,7 +137,7 @@ Updated 2026-12-31 09:01 UTC
 - 31 Dec 07:00 ETHUSD buy S6 @ 1642.04 SL 1622.81 → open
 - 31 Dec 07:00 BTCUSD buy S6 @ 50954.8 SL 50364.91 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 332 closed, avg -0.01R, 68% won.
 - 31 Dec 07:00 XAGUSD buy S6 @ 42.31 SL 41.932 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 330 closed, avg -0.01R, 68% won.
-- 31 Dec 07:00 XAUUSD sell S6 @ 3575.0 SL 3589.54 → open
+- 31 Dec 07:00 XAUUSD sell S6 @ 3575.0 SL 3589.54 → closed TP1+BE +0.21R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 333 closed, avg -0.01R, 68% won.
 - 31 Dec 06:00 SUIUSD buy S1 @ 0.5705 SL 0.561464 → open
 - 31 Dec 05:45 XRPUSD buy S1 @ 0.7659 SL 0.75805 → open
 - 31 Dec 05:30 DOGEUSD buy S4 @ 0.04798 SL 0.047373 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 346 closed, avg -0.00R, 66% won.
