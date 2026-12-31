@@ -33078,6 +33078,11 @@
      "OP": -1.93,
      "BTC": -0.0,
      "ETH": 0.06
+    },
+    "4h": {
+     "OP": -3.24,
+     "BTC": -0.66,
+     "ETH": -0.93
     }
    }
   }
@@ -33979,6 +33984,11 @@
      "XAG": -0.24,
      "BTC": -0.15,
      "ETH": -0.22
+    },
+    "1h": {
+     "XAG": 0.0,
+     "BTC": -0.79,
+     "ETH": -0.8
     }
    }
   }
@@ -34247,6 +34257,63 @@
     "ETC": 4.811,
     "SUI": 0.5605,
     "BTC": 50730.0
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T0943Z-OIL",
+  "utc": "2026-12-31T09:43:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.9,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T09:46:15.880459+00:00",
+   "minutes_after_alarm": 3.3,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": -0.06,
+     "m15": 0.26,
+     "h1": -0.38,
+     "h4": -0.71,
+     "h24": 4.49,
+     "volume_times_usual": 2.2
+    },
+    "ETH": {
+     "m5": -0.01,
+     "m15": 0.3,
+     "h1": -0.28,
+     "h4": -0.86,
+     "h24": 3.68,
+     "volume_times_usual": 1.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.396,
+     "SEI": 0.293,
+     "ADA": 0.257,
+     "LTC": 0.234,
+     "DOGE": 0.229
+    },
+    "firing": [
+     "ATOM",
+     "SEI"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 50862.9,
+    "ETH": 1633.37
    },
    "after": {}
   }
