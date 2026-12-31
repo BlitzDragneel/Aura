@@ -1,17 +1,20 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 1:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 1:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 317 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
+Last 30 days: 320 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 31 Dec 1:39 PM | US500: a slow big move | strong | 4 min later | looked, no rule fired |  |  |  |
+| 31 Dec 1:38 PM | EURUSD: a slow big move | strong | 0 min later | looked, no rule fired |  |  |  |
+| 31 Dec 1:35 PM | HBAR: one market, cause unknown | alarm | 11 min later | looked, no rule fired |  |  |  |
 | 31 Dec 1:16 PM | HBAR: a big day under way | strong | 0 min later | looked, no rule fired |  |  |  |
 | 31 Dec 12:45 PM | GBPUSD: one market, cause unknown | alarm | 1 min later | looked, no rule fired |  |  |  |
 | 31 Dec 12:35 PM | XAG, XAU: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired |  |  |  |
-| 31 Dec 12:30 PM | OP, PEPE: a big day under way | strong | 1 min later | looked, no rule fired |  |  |  |
+| 31 Dec 12:30 PM | OP, PEPE: a big day under way | strong | 1 min later | looked, no rule fired | -0.95% |  |  |
 | 31 Dec 12:10 PM | DOT: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.65% |  |  |
 | 31 Dec 11:44 AM | AAVE, TIA: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired | -2.04% |  |  |
 | 31 Dec 11:43 AM | TIA, AAVE: several coins together, cause unknown | alarm | 3 min later | looked, no rule fired | -0.82% |  |  |
@@ -19,7 +22,7 @@ Last 30 days: 317 alarms, 64 with a rule firing, 251 early paper trades, average
 | 31 Dec 10:54 AM | SOL, LINK, ETC, SUI and 2 more: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -2.75% |  |  |
 | 31 Dec 10:19 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -1.11% |  |  |
 | 31 Dec 10:02 AM | TRX: one market, cause unknown | alarm | 14 min later | looked, no rule fired | -0.12% |  |  |
-| 31 Dec 9:16 AM | NEAR, GBPUSD, TIA: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired | -0.45% |  |  |
+| 31 Dec 9:16 AM | NEAR, GBPUSD, TIA: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired | -0.45% | -4.85% |  |
 | 31 Dec 9:14 AM | GBPUSD, NEAR, TIA: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired | BTC +0.04% | BTC -3.72% |  |
 | 31 Dec 9:03 AM | ATOM: one market, cause unknown | alarm | 13 min later | looked, no rule fired | +0.52% | -3.53% |  |
 | 31 Dec 8:00 AM | ATOM: one market, cause unknown | strong | 2 min later | looked, no rule fired | -1.15% | -2.99% |  |
@@ -45,6 +48,3 @@ Last 30 days: 317 alarms, 64 with a rule firing, 251 early paper trades, average
 | 31 Dec 1:36 AM | TRX: one market, cause unknown | alarm | 10 min later | looked, no rule fired | +0.03% | +0.05% |  |
 | 31 Dec 1:33 AM | XAG: one market, cause unknown | alarm | 13 min later | looked, no rule fired | +0.72% | +0.88% |  |
 | 31 Dec 12:59 AM | FIL: one market, cause unknown | alarm | 3 min later | panic_h1 fired on HOME; upscout_watch fired on BNB, SUI, XLM | +0.02% | -0.30% |  |
-| 31 Dec 12:08 AM | ATOM: one market, cause unknown | alarm | 8 min later | looked, no rule fired | +0.87% | +5.21% |  |
-| 31 Dec 12:03 AM | XAG: a slow big move | strong | 0 min later | looked, no rule fired | +0.74% | +0.91% |  |
-| 31 Dec 12:01 AM | ATOM: a big day under way | strong | 1 min later | looked, no rule fired | +0.32% | +3.83% |  |
