@@ -1,9 +1,9 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-31 00:45 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-31 01:01 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 953.13 USD** · today +3.38 USD from 1 closed trades · 2 open
-All trades: 62, 55% won, average -0.04R, t -0.39
+**Balance 960.62 USD** · today +10.87 USD from 2 closed trades · 2 open
+All trades: 63, 56% won, average -0.02R, t -0.25
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
@@ -12,7 +12,7 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 ## Open now
 
 - US30 BUY 0.09 lot, stretch fade, placed 30 Dec 16:01, entry 50223.5515625, SL 50097.21, targets [50234.85, 50252.62, 50296.99]
-- BTCUSD BUY 0.02 lot, big move, placed 31 Dec 00:45, entry filling, SL 50466.54, targets [51198.02, 51284.13, 51456.81]
+- XAUUSD SELL 0.01 lot, trend pullback, placed 31 Dec 01:01, entry filling, SL 3540.59, targets [3518.07, 3511.48, 3501.3]
 
 ## What it has learned
 
@@ -29,12 +29,13 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 | daily bias, against the trend | 2 | 50% | +0.15 | normal |
 | daily bias, with the trend | 7 | 71% | +0.07 | normal |
 | big move, against the trend | 2 | 0% | -0.95 | normal |
-| big move, with the trend | 2 | 0% | -0.64 | normal |
+| big move, with the trend | 3 | 33% | -0.16 | normal |
 | volume breakout, against the trend | 1 | 0% | -1.16 | normal |
 | volume breakout, with the trend | 1 | 100% | +1.55 | normal |
 
 ## Closed trades, newest first
 
+- 31 Dec 01:00 BTCUSD BUY 0.02 lot: TP3, +374 pips, +7.49 USD. In because: moved +1139.10 in the last hour, twice its normal hourly range. TP3 after 14 min (best 1.7R, worst -0.4R). Lesson so far: big move with the trend: 195 closed, avg +0.14R, 73% won.
 - 31 Dec 00:37 BTCUSD BUY 0.02 lot: TP2+BE, +169 pips, +3.38 USD. In because: closed above the last 4 hours' high on a wide bar. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 350 closed, avg +0.11R, 75% won.
 - 30 Dec 22:04 BTCUSD SELL 0.02 lot: TP1+BE, +44 pips, +0.88 USD. In because: stretched far above its 4-hour average. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 326 closed, avg -0.05R, 66% won.
 - 30 Dec 09:18 XAGUSD SELL 0.01 lot: TP3, +18 pips, +8.80 USD. In because: with the 3-day drift. TP3 after 136 min (best 1.7R, worst -0.1R). Lesson so far: daily bias with the trend: 326 closed, avg -0.01R, 68% won.
@@ -94,10 +95,10 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 - 23 Dec 01:04 XAUUSD BUY 0.01 lot: TP1+BE, +11 pips, +1.12 USD. In because: pulled back half of a strong up-leg. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 240 closed, avg -0.10R, 65% won.
 - 22 Dec 15:39 BTCUSD SELL 0.02 lot: SL, -346 pips, -6.91 USD. In because: New York open drive. Stopped out after 97 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: session drive with the trend: 167 closed, avg +0.04R, 67% won.
 - 22 Dec 14:36 NAS100 SELL 0.11 lot: TP1+BE, +13 pips, +1.47 USD. In because: bounced back half of a strong down-leg. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 278 closed, avg -0.04R, 63% won.
-- 22 Dec 14:39 XAGUSD SELL 0.01 lot: SL, -46 pips, -22.75 USD. In because: New York open drive. Stopped out after 37 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.3R). Volatility was high, so a 1R stop was easy to hit. The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 164 closed, avg +0.05R, 67% won.
 
 ## Not taken, newest first
 
+- 31 Dec 01:01 XAGUSD-S4: stop too wide for this account: 0.01 lot would risk 15.30 USD
 - 31 Dec 00:45 XAUUSD-S4: stop too wide for this account: 0.01 lot would risk 13.45 USD
 - 31 Dec 00:31 BTCUSD-S3: already in a trade on this market
 - 30 Dec 16:16 NAS100-S3: too late: price had passed the stop or first target
@@ -127,4 +128,3 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 - 29 Dec 07:31 BTCUSD-S5: already in a trade on this market
 - 29 Dec 07:31 XAGUSD-S5: already in a trade on this market
 - 29 Dec 07:31 XAUUSD-S5: already in a trade on this market
-- 29 Dec 07:01 BTCUSD-S6: already in a trade on this market

@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 953.13,
+ "balance": 960.62,
  "open": [
   {
    "signal": {
@@ -34,32 +34,32 @@
   },
   {
    "signal": {
-    "id": "BTCUSD-S7-1798677900000",
-    "symbol": "BTCUSD",
-    "setup": "S7",
-    "side": "buy",
-    "why": "moved +1139.10 in the last hour, twice its normal hourly range",
+    "id": "XAUUSD-S1-1798678800000",
+    "symbol": "XAUUSD",
+    "setup": "S1",
+    "side": "sell",
+    "why": "downtrend, price closed back below its short average after a bounce",
     "state": {
-     "trend": "up",
-     "vol": "high",
-     "shape": "expanding",
+     "trend": "down",
+     "vol": "low",
+     "shape": "compressed",
      "session": "Asia",
      "with_trend": true
     },
-    "logged_ms": 1798677900000,
-    "ref_price": 50929.5,
-    "stop": 50466.54,
+    "logged_ms": 1798678800000,
+    "ref_price": 3527.1,
+    "stop": 3540.59,
     "targets": [
-     51198.02,
-     51284.13,
-     51456.81
+     3518.07,
+     3511.48,
+     3501.3
     ],
-    "R": 462.957,
+    "R": 13.493,
     "basis": null
    },
-   "placed_ms": 1798677958951,
-   "lots": 0.02,
-   "cell": "S7 with"
+   "placed_ms": 1798678879271,
+   "lots": 0.01,
+   "cell": "S1 with"
   }
  ],
  "closed": [
@@ -1240,6 +1240,25 @@
    "R": 0.364,
    "why_in": "closed above the last 4 hours' high on a wide bar",
    "why_out": "Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 350 closed, avg +0.11R, 75% won."
+  },
+  {
+   "id": "BTCUSD-S7-1798677900000",
+   "symbol": "BTCUSD",
+   "side": "buy",
+   "setup": "S7",
+   "cell": "S7 with",
+   "lots": 0.02,
+   "placed_ms": 1798677958951,
+   "fill": 50928.5,
+   "stop": 50466.54,
+   "outcome": "TP3",
+   "closed_ms": 1798678800000,
+   "pips": 374.5,
+   "usd": 7.49,
+   "balance": 960.62,
+   "R": 0.809,
+   "why_in": "moved +1139.10 in the last hour, twice its normal hourly range",
+   "why_out": "TP3 after 14 min (best 1.7R, worst -0.4R). Lesson so far: big move with the trend: 195 closed, avg +0.14R, 73% won."
   }
  ],
  "skipped": [
@@ -1877,6 +1896,11 @@
    "id": "XAUUSD-S4-1798677900000",
    "ms": 1798677958951,
    "why": "stop too wide for this account: 0.01 lot would risk 13.45 USD"
+  },
+  {
+   "id": "XAGUSD-S4-1798678800000",
+   "ms": 1798678879271,
+   "why": "stop too wide for this account: 0.01 lot would risk 15.30 USD"
   }
  ],
  "seen": [
@@ -2070,6 +2094,8 @@
   "BTCUSD-S2-1798677000000",
   "BTCUSD-S3-1798677000000",
   "XAUUSD-S4-1798677900000",
-  "BTCUSD-S7-1798677900000"
+  "BTCUSD-S7-1798677900000",
+  "XAUUSD-S1-1798678800000",
+  "XAGUSD-S4-1798678800000"
  ]
 }

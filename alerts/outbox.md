@@ -5424,3 +5424,15 @@ Market now: trend down, volatility low, Asia session
 ⚡ Bitcoin: BIG MOVE under way right now (moved +1139.10 in the last hour, twice its normal hourly range), price ~50929.5
 Market now: trend up, volatility high, Asia session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-31 01:01:12 UTC
+👀 Silver day: WATCH at 40.47. scout: top of its range, direction unknown; a big move in 4 h followed 15% of 123 readings like this, 14% of all
+
+## 2026-12-31 01:01:19 UTC
+⚡ Gold: TREND resuming right now (downtrend, price closed back below its short average after a bounce), price ~3527.1
+Market now: trend down, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.15R). Logged and scored anyway.
+
+⚡ Silver: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~40.47
+Market now: trend down, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
