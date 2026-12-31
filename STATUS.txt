@@ -1,4 +1,4 @@
-Updated 2026-12-30 23:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-31 00:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-30 23:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-30T22:00:00+00:00",
+ "last_bar": "2026-12-30T23:00:00+00:00",
  "resting_orders": [
   {
    "id": "3dcfff750bad4fde",
@@ -484,73 +484,8 @@ Updated 2026-12-30 23:46 UTC - paper only, no keys, no real orders
   }
  ],
  "closed_trades": 957,
- "today_pnl_paper": -0.244513,
+ "today_pnl_paper": 0,
  "recent_log": [
-  {
-   "t": "2026-12-30T22:01:39Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "COREUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-30T22:01:41Z",
-   "event": "ignored_busy",
-   "rule": "upscout_watch",
-   "sym": "DOGEUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-30T22:01:41Z",
-   "event": "ignored_busy",
-   "rule": "upscout_watch",
-   "sym": "ETCUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-30T23:01:36Z",
-   "event": "expired",
-   "order": "69168912b03c45e6",
-   "sym": "PIEVERSEUSDT",
-   "strategy": "panic_h1",
-   "price": 4.19132078
-  },
-  {
-   "t": "2026-12-30T23:01:36Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "HOMEUSDT",
-   "kind": "limit",
-   "qty": 399.639046,
-   "price": 0.01251129,
-   "ref": 0.013384,
-   "stop": 0.00625565,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-31T02:00:00+00:00",
-   "why": "r24 -8.1% <= own q10 -6.9%; sigma 3.37%"
-  },
-  {
-   "t": "2026-12-30T23:01:36Z",
-   "event": "ignored_busy",
-   "rule": "panic_h1",
-   "sym": "TAOUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-30T23:01:36Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "PIEVERSEUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
   {
    "t": "2026-12-30T23:01:36Z",
    "event": "refused",
@@ -570,6 +505,67 @@ Updated 2026-12-30 23:46 UTC - paper only, no keys, no real orders
   },
   {
    "t": "2026-12-30T23:01:36Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "COREUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-31T00:01:40Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "HOMEUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-31T00:01:40Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "TAOUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-31T00:01:40Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "PIEVERSEUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-31T00:01:40Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "APRUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-31T00:01:40Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "TRUSTUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-31T00:01:40Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "BASEDUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-31T00:01:40Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
