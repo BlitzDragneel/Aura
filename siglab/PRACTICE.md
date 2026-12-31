@@ -1,9 +1,9 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-31 01:16 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-31 01:31 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 960.62 USD** · today +10.87 USD from 2 closed trades · 3 open
-All trades: 63, 56% won, average -0.02R, t -0.25
+**Balance 950.23 USD** · today +0.48 USD from 3 closed trades · 2 open
+All trades: 64, 55% won, average -0.04R, t -0.38
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
@@ -12,15 +12,14 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 ## Open now
 
 - US30 BUY 0.09 lot, stretch fade, placed 30 Dec 16:01, entry 50223.5515625, SL 50097.21, targets [50234.85, 50252.62, 50296.99]
-- XAUUSD SELL 0.01 lot, breakout, placed 31 Dec 01:16, entry filling, SL 3535.79, targets [3513.39, 3506.84, 3496.5]
-- XAGUSD SELL 0.01 lot, breakout, placed 31 Dec 01:16, entry filling, SL 40.676, targets [40.19, 40.08, 39.832]
+- XAGUSD SELL 0.01 lot, breakout, placed 31 Dec 01:16, entry 40.39, SL 40.676, targets [40.19, 40.08, 39.832]
 
 ## What it has learned
 
 | setup | trades | won | avg R | size now |
 |---|---|---|---|---|
 | trend pullback, with the trend | 12 | 67% | +0.04 | normal |
-| breakout, with the trend | 6 | 67% | +0.15 | normal |
+| breakout, with the trend | 7 | 57% | +0.02 | normal |
 | stretch fade, against the trend | 4 | 75% | +0.17 | normal |
 | stretch fade, with the trend | 6 | 67% | +0.35 | normal |
 | fib pullback, against the trend | 4 | 50% | +0.02 | normal |
@@ -36,6 +35,7 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 
 ## Closed trades, newest first
 
+- 31 Dec 01:30 XAUUSD SELL 0.01 lot: SL, -104 pips, -10.39 USD. In because: closed below the last 4 hours' low on a wide bar. Stopped out after 13 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: breakout with the trend: 354 closed, avg +0.12R, 75% won.
 - 31 Dec 01:00 BTCUSD BUY 0.02 lot: TP3, +374 pips, +7.49 USD. In because: moved +1139.10 in the last hour, twice its normal hourly range. TP3 after 14 min (best 1.7R, worst -0.4R). Lesson so far: big move with the trend: 195 closed, avg +0.14R, 73% won.
 - 31 Dec 00:37 BTCUSD BUY 0.02 lot: TP2+BE, +169 pips, +3.38 USD. In because: closed above the last 4 hours' high on a wide bar. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 350 closed, avg +0.11R, 75% won.
 - 30 Dec 22:04 BTCUSD SELL 0.02 lot: TP1+BE, +44 pips, +0.88 USD. In because: stretched far above its 4-hour average. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 326 closed, avg -0.05R, 66% won.
@@ -95,7 +95,6 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 - 23 Dec 01:04 XAGUSD BUY 0.01 lot: TP1+BE, -0 pips, -0.00 USD. In because: pulled back half of a strong up-leg. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 240 closed, avg -0.10R, 65% won.
 - 23 Dec 01:04 XAUUSD BUY 0.01 lot: TP1+BE, +11 pips, +1.12 USD. In because: pulled back half of a strong up-leg. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 240 closed, avg -0.10R, 65% won.
 - 22 Dec 15:39 BTCUSD SELL 0.02 lot: SL, -346 pips, -6.91 USD. In because: New York open drive. Stopped out after 97 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: session drive with the trend: 167 closed, avg +0.04R, 67% won.
-- 22 Dec 14:36 NAS100 SELL 0.11 lot: TP1+BE, +13 pips, +1.47 USD. In because: bounced back half of a strong down-leg. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 278 closed, avg -0.04R, 63% won.
 
 ## Not taken, newest first
 
