@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 8:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 8:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -16,8 +16,8 @@ Last 30 days: 303 alarms, 64 with a rule firing, 251 early paper trades, average
 | 31 Dec 4:54 AM | BCH: one market, cause unknown | alarm | 8 min later | looked, no rule fired | -0.05% |  |  |
 | 31 Dec 4:48 AM | ATOM: one market, cause unknown | strong | 0 min later | looked, no rule fired | +0.43% |  |  |
 | 31 Dec 4:25 AM | XAG: one market, cause unknown | alarm | 6 min later | looked, no rule fired | +0.00% |  |  |
-| 31 Dec 4:10 AM | APT: one market, cause unknown | alarm | 6 min later | looked, no rule fired | +0.90% |  |  |
-| 31 Dec 4:06 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | BTC +0.07% |  |  |
+| 31 Dec 4:10 AM | APT: one market, cause unknown | alarm | 6 min later | looked, no rule fired | +0.90% | +0.72% |  |
+| 31 Dec 4:06 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | BTC +0.07% | BTC -0.12% |  |
 | 31 Dec 4:04 AM | GBPUSD, EURUSD: several coins together, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.53% | BTC -0.40% |  |
 | 31 Dec 3:20 AM | ADA: one market, cause unknown | alarm | 11 min later | looked, no rule fired | -0.08% | -1.00% |  |
 | 31 Dec 2:54 AM | LINK, ADA: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.10% | -1.43% |  |
