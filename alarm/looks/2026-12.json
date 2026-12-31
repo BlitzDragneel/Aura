@@ -27190,7 +27190,8 @@
      "good_until": "2026-12-30T20:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -27221,7 +27222,8 @@
      "ETH": 1.04
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T1659Z-TRX",
@@ -28522,6 +28524,11 @@
      "NEAR": 0.55,
      "BTC": 3.27,
      "ETH": 2.27
+    },
+    "24h": {
+     "NEAR": -1.26,
+     "BTC": 1.91,
+     "ETH": 1.99
     }
    }
   }
@@ -36484,6 +36491,60 @@
      "ETH": -0.18
     }
    }
+  }
+ },
+ {
+  "id": "20261231T2011Z-USDJPY",
+  "utc": "2026-12-31T20:11:00+00:00",
+  "market": "USDJPY",
+  "markets": [
+   "USDJPY"
+  ],
+  "cause": "slow",
+  "size": "strong",
+  "times_usual": null,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T20:11:14.475015+00:00",
+   "minutes_after_alarm": 0.2,
+   "saw": {
+    "USDJPY": "no candles here for this market",
+    "BTC": {
+     "m5": -0.03,
+     "m15": -0.18,
+     "h1": 0.12,
+     "h4": -0.5,
+     "h24": 1.75,
+     "volume_times_usual": 0.8
+    },
+    "ETH": {
+     "m5": 0,
+     "m15": -0.14,
+     "h1": 0.33,
+     "h4": -0.98,
+     "h24": 1.72,
+     "volume_times_usual": 0.9
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.217,
+     "XLM": 0.176,
+     "ATOM": 0.174,
+     "XRP": 0.172,
+     "HBAR": 0.16
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49237.4,
+    "ETH": 1587.43
+   },
+   "after": {}
   }
  }
 ]
