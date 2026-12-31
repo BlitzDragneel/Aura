@@ -36079,7 +36079,13 @@
     "BTC": 49203.3,
     "ETH": 1583.53
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "HBAR": 0.68,
+     "BTC": -0.16,
+     "ETH": -0.09
+    }
+   }
   }
  },
  {
@@ -36191,6 +36197,143 @@
    "start": {
     "BTC": 49222.8,
     "ETH": 1584.32
+   },
+   "after": {
+    "15m": {
+     "BTC": -0.38,
+     "ETH": -0.3
+    }
+   }
+  }
+ },
+ {
+  "id": "20261231T1802Z-OIL",
+  "utc": "2026-12-31T18:02:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL",
+   "US500",
+   "AVAX"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T18:17:37.635927+00:00",
+   "minutes_after_alarm": 15.6,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "US500": "no candles here for this market",
+    "AVAX": {
+     "m5": 0.31,
+     "m15": 0.88,
+     "h1": 1.49,
+     "h4": -3.17,
+     "h24": 0.93,
+     "volume_times_usual": 6.8
+    },
+    "BTC": {
+     "m5": -0.03,
+     "m15": -0.01,
+     "h1": 0.07,
+     "h4": -3.7,
+     "h24": 1.9,
+     "volume_times_usual": 0.9
+    },
+    "ETH": {
+     "m5": 0.06,
+     "m15": 0.05,
+     "h1": 0.06,
+     "h4": -3.74,
+     "h24": 2.08,
+     "volume_times_usual": 0.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.201,
+     "ATOM": 0.149,
+     "LTC": 0.14,
+     "XRP": 0.132,
+     "XLM": 0.131
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "AVAX": 5.529,
+    "BTC": 49116.8,
+    "ETH": 1583.0
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T1803Z-AVAX",
+  "utc": "2026-12-31T18:03:00+00:00",
+  "market": "AVAX",
+  "markets": [
+   "AVAX",
+   "US500",
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T18:17:37.637936+00:00",
+   "minutes_after_alarm": 14.6,
+   "saw": {
+    "AVAX": {
+     "m5": 0.31,
+     "m15": 0.88,
+     "h1": 1.49,
+     "h4": -3.17,
+     "h24": 0.93,
+     "volume_times_usual": 6.8
+    },
+    "US500": "no candles here for this market",
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": -0.03,
+     "m15": -0.01,
+     "h1": 0.07,
+     "h4": -3.7,
+     "h24": 1.9,
+     "volume_times_usual": 0.9
+    },
+    "ETH": {
+     "m5": 0.06,
+     "m15": 0.05,
+     "h1": 0.06,
+     "h4": -3.74,
+     "h24": 2.08,
+     "volume_times_usual": 0.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.201,
+     "ATOM": 0.149,
+     "LTC": 0.14,
+     "XRP": 0.132,
+     "XLM": 0.131
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "AVAX": 5.529,
+    "BTC": 49116.8,
+    "ETH": 1583.0
    },
    "after": {}
   }
