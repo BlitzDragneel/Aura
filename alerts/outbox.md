@@ -5473,3 +5473,6 @@ Market now: trend down, volatility high, Asia session
 ⚡ Silver: BIG MOVE under way right now (moved +1.24 in the last hour, twice its normal hourly range), price ~41.76
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.16R). Logged and scored anyway.
+
+## 2026-12-31 03:16:10 UTC
+🔁 Learning: fib pullback against the trend is now back to normal.
