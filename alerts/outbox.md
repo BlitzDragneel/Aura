@@ -5482,3 +5482,6 @@ Market now: trend down, volatility high, Asia session
 
 ## 2026-12-31 05:01:17 UTC
 🔁 Learning: big move against the trend is now back to normal.
+
+## 2026-12-31 06:01:12 UTC
+👀 Silver day: WATCH at 42.11. Direction unknown. A big move followed 9% of 262 readings like this, and 15% at other times. hourly volatility is high (90th percentile of the last 3 weeks)

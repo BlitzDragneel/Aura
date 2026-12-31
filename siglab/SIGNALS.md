@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 05:45 UTC
+Updated 2026-12-31 06:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-31 05:45 UTC
 
 ## Latest signals
 
+- 31 Dec 06:00 SUIUSD buy S1 @ 0.5705 SL 0.561464 → open
 - 31 Dec 05:45 XRPUSD buy S1 @ 0.7659 SL 0.75805 → open
 - 31 Dec 05:30 DOGEUSD buy S4 @ 0.04798 SL 0.047373 → open
 - 31 Dec 05:15 SUIUSD buy S4 @ 0.5712 SL 0.562093 → open
@@ -171,4 +172,3 @@ Updated 2026-12-31 05:45 UTC
 - 30 Dec 15:45 US30 buy S3 @ 50197.6 SL 50097.21 → open
 - 30 Dec 15:45 NAS100 sell S7 @ 27635.28 SL 27703.35 → open
 - 30 Dec 15:45 NAS100 buy S3 @ 27635.28 SL 27567.2 → open
-- 30 Dec 15:30 US30 sell S7 @ 50312.38 SL 50413.0 → void
