@@ -1,37 +1,37 @@
 # Day map
 
-Updated 2026-12-31 06:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-31 06:16 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,535.40** · now 3,574.40 (above by 39.00) · a normal day moves 69.60 high to low, today 68.40 so far
+**Open 3,535.40** · now 3,571.80 (above by 36.40) · a normal day moves 69.60 high to low, today 68.40 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## Silver
 
-**Open 40.61** · now 42.11 (above by 1.50) · a normal day moves 1.55 high to low, today 2.04 so far
+**Open 40.61** · now 42.08 (above by 1.47) · a normal day moves 1.55 high to low, today 2.04 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## Bitcoin
 
-**Open 49,976** · now 51,385 (above by 1,409) · a normal day moves 2,239 high to low, today 1,808 so far
+**Open 49,976** · now 51,304 (above by 1,329) · a normal day moves 2,239 high to low, today 1,808 so far
 
-- **Day type:** leaning UP, trend possible (trend-day odds 46%, normal is 24%)
+- **Day type:** leaning UP, trend possible (trend-day odds 44%, normal is 24%)
 - **Closes above the open:** 84% of similar days did
 - **What changes it:** a 1-hour close back below 49,976. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 52,939 or a low near 48,702
 
 ## NAS100
 
-**Open 27,810** · now 27,824 (above by 13) · a normal day moves 699 high to low, today 120 so far
+**Open 27,810** · now 27,783 (below by 27) · a normal day moves 699 high to low, today 120 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## US30
 
-**Open 50,304** · now 50,165 (below by 139) · a normal day moves 781 high to low, today 163 so far
+**Open 50,304** · now 50,154 (below by 150) · a normal day moves 781 high to low, today 177 so far
 
 Too early: the first reading comes at 03:00 New York.
 
