@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 12:16 UTC
+Updated 2026-12-31 12:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -50,7 +50,7 @@ Updated 2026-12-31 12:16 UTC
 | LINKUSD S2 | 46 | 0.218 | 2.1 | 0.826 | CONFIDENT |
 | LINKUSD S3 | 40 | -0.251 | -1.91 | 0.525 | PAPER |
 | LINKUSD S4 | 45 | -0.012 | -0.1 | 0.667 | PAPER |
-| LINKUSD S5 | 29 | 0.138 | 0.89 | 0.724 | PROMISING |
+| LINKUSD S5 | 30 | 0.145 | 0.97 | 0.733 | PROMISING |
 | LINKUSD S6 | 34 | -0.164 | -1.25 | 0.618 | PAPER |
 | LINKUSD S7 | 26 | -0.039 | -0.26 | 0.692 | PAPER |
 | LTCUSD S1 | 46 | 0.094 | 0.77 | 0.717 | PROMISING |
@@ -120,7 +120,7 @@ Updated 2026-12-31 12:16 UTC
 - 31 Dec 08:00 BNBUSD sell S4 @ 476.09 SL 480.46 → open
 - 31 Dec 07:45 AVAXUSD buy S1 @ 5.753 SL 5.6869 → closed SL -1.05R. Stopped out after 94 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 617 closed, avg +0.01R, 67% won.
 - 31 Dec 07:45 SOLUSD buy S1 @ 61.27 SL 60.57 → closed SL -1.05R. Stopped out after 94 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 617 closed, avg +0.01R, 67% won.
-- 31 Dec 07:30 LINKUSD sell S5 @ 7.75 SL 7.8514 → open
+- 31 Dec 07:30 LINKUSD sell S5 @ 7.75 SL 7.8514 → closed TP2+BE +0.35R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 168 closed, avg -0.09R, 65% won.
 - 31 Dec 07:30 DOGEUSD buy S1 @ 0.04802 SL 0.047441 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 616 closed, avg +0.01R, 67% won.
 - 31 Dec 07:30 BNBUSD buy S5 @ 475.81 SL 471.41 → open
 - 31 Dec 07:30 BNBUSD buy S1 @ 475.81 SL 471.41 → open
