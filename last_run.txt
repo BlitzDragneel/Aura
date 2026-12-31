@@ -1,10 +1,66 @@
+{"t": "2026-12-31T19:01:28Z", "event": "closed", "mode": "paper", "strategy": "panic_h1", "sym": "BASEDUSDT", "price": 0.05596, "reason": "time", "pnl_usdt": -0.149033}
+{"t": "2026-12-31T19:01:29Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "HOMEUSDT", "note": "the rule already holds this coin (as in the research)"}
+{"t": "2026-12-31T19:01:29Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "WLDUSDT", "kind": "limit", "qty": 22.768819, "price": 0.21959857, "ref": 0.2241, "stop": 0.10979929, "leverage": 1, "margin_usdt": 5.0, "expires": "2026-12-31T22:00:00+00:00", "why": "r24 -9.6% <= own q10 -6.2%; sigma 1.01%"}
+{"t": "2026-12-31T19:01:29Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "RIVERUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-31T19:01:29Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "USELESSUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-31T19:01:29Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "BEATUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-31T19:01:29Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "FARTCOINUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-31T19:01:29Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "KGENUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-31T19:01:29Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "AVNTUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-31T19:01:29Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "AIUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2026-12-31T19:01:29Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "IRYSUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
- "bar": "2026-12-31T17:00:00+00:00",
+ "bar": "2026-12-31T18:00:00+00:00",
  "evaluated": {
-  "panic5m_watch": 2
+  "climax_a": 1,
+  "panic_h1": 1,
+  "panic_h3": 1,
+  "panic5m_watch": 1,
+  "panic15m_watch": 1,
+  "breadth15m_watch": 1,
+  "upscout_watch": 1,
+  "btc_gold_invvol": 1
  },
- "placed": [],
- "open": 14,
- "resting": 0
+ "placed": [
+  {
+   "id": "527f7b5949a84661",
+   "strategy": "panic_h1",
+   "sym": "WLDUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 22.768819,
+   "price": 0.21959857,
+   "placed_at": "2026-12-31T19:00:00+00:00",
+   "expires_at": "2026-12-31T22:00:00+00:00",
+   "hold_bars": 24,
+   "stop_price": 0.10979929,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2026-12-31T18:00:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r24 -9.6% <= own q10 -6.2%; sigma 1.01%",
+   "valid_for_bars": 3,
+   "ref_price": 0.2241,
+   "tf": "1h",
+   "src_tf": "1h",
+   "written_at": "2026-12-31T19:01:29.350866+00:00",
+   "plan": {
+    "written": "2026-12-31T19:01:29.350881+00:00",
+    "enters": "if it falls to 0.2196 before Dec 31, 6:00 PM",
+    "why": "fell 9.6% in 24 hours, among its own worst tenth of days (6.2% or more). Such falls often overshoot",
+    "out": "at 0.1098 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "41 won, 64 lost, -3.05% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  }
+ ],
+ "open": 13,
+ "resting": 1
 }
-entry audit: trades looked at 0
