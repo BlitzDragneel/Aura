@@ -141165,6 +141165,130 @@
    "closed_ms": 1798673820000,
    "source": "okx-perp-1m",
    "review": "Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 245 closed, avg -0.01R, 65% won."
+  },
+  {
+   "id": "ADAUSD-S2-1798675200000",
+   "symbol": "ADAUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "late",
+    "with_trend": true
+   },
+   "logged_ms": 1798675200000,
+   "ref_price": 0.1264,
+   "stop": 0.124914,
+   "targets": [
+    0.127199,
+    0.127499,
+    0.1281
+   ],
+   "R": 0.0014857,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-31",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "LINKUSD-S2-1798675200000",
+   "symbol": "LINKUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "late",
+    "with_trend": false
+   },
+   "logged_ms": 1798675200000,
+   "ref_price": 7.631,
+   "stop": 7.5413,
+   "targets": [
+    7.672,
+    7.695,
+    7.737
+   ],
+   "R": 0.08971,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-31",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "LINKUSD-S3-1798675200000",
+   "symbol": "LINKUSD",
+   "setup": "S3",
+   "side": "sell",
+   "why": "stretched far above its 4-hour average",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "late",
+    "with_trend": true
+   },
+   "logged_ms": 1798675200000,
+   "ref_price": 7.631,
+   "stop": 7.7207,
+   "targets": [
+    7.579,
+    7.545,
+    7.4912
+   ],
+   "R": 0.08971,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-31",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "SUIUSD-S2-1798675200000",
+   "symbol": "SUIUSD",
+   "setup": "S2",
+   "side": "buy",
+   "why": "closed above the last 4 hours' high on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "late",
+    "with_trend": false
+   },
+   "logged_ms": 1798675200000,
+   "ref_price": 0.5554,
+   "stop": 0.547757,
+   "targets": [
+    0.5589,
+    0.56046,
+    0.563356
+   ],
+   "R": 0.0076429,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-31",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -142070,7 +142194,7 @@
    "win": 0.664,
    "total_R": -57.93
   },
-  "open": 4
+  "open": 8
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -142622,14 +142746,14 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S4 against": {
+  "S7 against": {
    "state": "muted",
-   "n": 117,
-   "avg_R": -0.09,
-   "t": -1.51,
-   "win": 0.59,
-   "total_R": -10.54,
-   "signals": 284
+   "n": 46,
+   "avg_R": -0.185,
+   "t": -1.79,
+   "win": 0.5,
+   "total_R": -8.5,
+   "signals": 115
   },
   "S2 against": {
    "state": "muted",
@@ -142640,14 +142764,14 @@
    "total_R": -32.03,
    "signals": 266
   },
-  "S7 against": {
+  "S4 against": {
    "state": "muted",
-   "n": 46,
-   "avg_R": -0.185,
-   "t": -1.79,
-   "win": 0.5,
-   "total_R": -8.5,
-   "signals": 115
+   "n": 117,
+   "avg_R": -0.09,
+   "t": -1.51,
+   "win": 0.59,
+   "total_R": -10.54,
+   "signals": 284
   }
  },
  "adapt_log": [

@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-30 23:45 UTC
+Updated 2026-12-31 00:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,10 @@ Updated 2026-12-30 23:45 UTC
 
 ## Latest signals
 
+- 31 Dec 00:00 SUIUSD buy S2 @ 0.5554 SL 0.547757 → open
+- 31 Dec 00:00 LINKUSD sell S3 @ 7.631 SL 7.7207 → open
+- 31 Dec 00:00 LINKUSD buy S2 @ 7.631 SL 7.5413 → open
+- 31 Dec 00:00 ADAUSD buy S2 @ 0.1264 SL 0.124914 → open
 - 30 Dec 22:15 LTCUSD sell S3 @ 39.93 SL 40.255 → closed TP1+BE +0.20R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 245 closed, avg -0.01R, 65% won.
 - 30 Dec 22:15 ADAUSD buy S7 @ 0.1255 SL 0.124243 → open
 - 30 Dec 21:45 BTCUSD sell S3 @ 48999.9 SL 49346.05 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 325 closed, avg -0.05R, 66% won.
@@ -168,7 +172,3 @@ Updated 2026-12-30 23:45 UTC
 - 30 Dec 05:30 SOLUSD buy S7 @ 60.19 SL 59.701 → closed TP3 +0.98R. TP3 after 211 min (best 1.5R, worst -0.8R). Lesson so far: big move against the trend: 111 closed, avg -0.20R, 58% won.
 - 30 Dec 05:30 SOLUSD sell S3 @ 60.19 SL 60.679 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 240 closed, avg -0.01R, 64% won.
 - 30 Dec 05:30 ETHUSD buy S7 @ 1575.66 SL 1564.42 → closed SL -1.09R. Stopped out after 122 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 110 closed, avg -0.19R, 58% won.
-- 30 Dec 05:30 ETHUSD sell S3 @ 1575.66 SL 1586.9 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 236 closed, avg -0.01R, 64% won.
-- 30 Dec 05:30 BTCUSD buy S7 @ 48693.0 SL 48353.56 → closed TP1+BE +0.23R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 111 closed, avg -0.20R, 58% won.
-- 30 Dec 05:15 SUIUSD buy S2 @ 0.5544 SL 0.549107 → closed TP2+BE +0.44R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 258 closed, avg -0.14R, 61% won.
-- 30 Dec 05:15 LINKUSD buy S2 @ 7.44 SL 7.3743 → closed TP2+BE +0.41R. Reached TP2 then came back to the entry (best 1.3R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 262 closed, avg -0.14R, 62% won.
