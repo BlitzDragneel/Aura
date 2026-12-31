@@ -1,30 +1,30 @@
 # Day map
 
-Updated 2026-12-31 19:31 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2026-12-31 19:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,535.40** · now 3,583.40 (above by 48.00) · a normal day moves 69.60 high to low, today 83.30 so far
+**Open 3,535.40** · now 3,581.60 (above by 46.20) · a normal day moves 69.60 high to low, today 83.30 so far
 
-- **Day type:** leaning UP, trend possible (trend-day odds 39%, normal is 24%)
+- **Day type:** leaning UP, trend possible (trend-day odds 35%, normal is 24%)
 - **Closes above the open:** 96% of similar days did
 - **What changes it:** a 1-hour close back below 3,535.40. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 3,610.16 or a low near 3,505.54
 
 ## Silver
 
-**Open 40.61** · now 42.46 (above by 1.85) · a normal day moves 1.55 high to low, today 3.05 so far
+**Open 40.61** · now 42.44 (above by 1.83) · a normal day moves 1.55 high to low, today 3.05 so far
 
-- **Day type:** TREND UP likely (trend-day odds 63%, normal is 24%)
+- **Day type:** TREND UP likely (trend-day odds 62%, normal is 24%)
 - **Closes above the open:** 99% of similar days did
 - **What changes it:** a 1-hour close back below 40.61. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** already a 2.0x day. Only 2 in 10 days go past 1.4x, so this one is stretched, but that alone does not mean it turns
 
 ## Bitcoin
 
-**Open 49,976** · now 49,206 (below by 770) · a normal day moves 2,239 high to low, today 2,912 so far
+**Open 49,976** · now 49,296 (below by 680) · a normal day moves 2,239 high to low, today 2,912 so far
 
-- **Day type:** weak DOWN lean, more likely a range (trend-day odds 7%, normal is 24%)
+- **Day type:** weak DOWN lean, more likely a range (trend-day odds 6%, normal is 24%)
 - **Closes below the open:** 90% of similar days did
 - **What changes it:** a 1-hour close back above 49,976. From this far away, 63% of days that did it closed on the new side.
 - **Already flipped today** from 0.3+ of a normal day on the other side. 63% of those days closed on the new side.
