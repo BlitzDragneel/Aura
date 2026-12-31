@@ -5506,3 +5506,6 @@ Market now: trend up, volatility normal, London session
 ⚡ Bitcoin: SESSION DRIVE right now (London open drive), price ~51094.9
 Market now: trend up, volatility normal, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2026-12-31 09:01:10 UTC
+👀 Silver day: WATCH at 42.20. Direction unknown. A big move followed 9% of 263 readings like this, and 15% at other times. hourly volatility is high (90th percentile of the last 3 weeks)
