@@ -61,6 +61,35 @@
    "lots": 0.01,
    "cell": "S4 with",
    "fill": 50925.4
+  },
+  {
+   "signal": {
+    "id": "XAUUSD-S3-1798685100000",
+    "symbol": "XAUUSD",
+    "setup": "S3",
+    "side": "sell",
+    "why": "stretched far above its 4-hour average",
+    "state": {
+     "trend": "down",
+     "vol": "normal",
+     "shape": "normal",
+     "session": "Asia",
+     "with_trend": true
+    },
+    "logged_ms": 1798685100000,
+    "ref_price": 3551.9,
+    "stop": 3566.37,
+    "targets": [
+     3542.7,
+     3536.44,
+     3526.47
+    ],
+    "R": 14.471,
+    "basis": null
+   },
+   "placed_ms": 1798685163353,
+   "lots": 0.01,
+   "cell": "S3 with"
   }
  ],
  "closed": [
@@ -1945,6 +1974,11 @@
    "id": "XAUUSD-S1-1798678800000",
    "ms": 1798679776666,
    "why": "too late: price had passed the stop or first target"
+  },
+  {
+   "id": "XAGUSD-S3-1798685100000",
+   "ms": 1798685163353,
+   "why": "three trades already open"
   }
  ],
  "seen": [
@@ -2143,6 +2177,8 @@
   "XAGUSD-S4-1798678800000",
   "XAUUSD-S2-1798679700000",
   "XAGUSD-S2-1798679700000",
-  "BTCUSD-S4-1798683300000"
+  "BTCUSD-S4-1798683300000",
+  "XAUUSD-S3-1798685100000",
+  "XAGUSD-S3-1798685100000"
  ]
 }

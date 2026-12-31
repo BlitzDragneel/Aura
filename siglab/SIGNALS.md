@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 02:31 UTC
+Updated 2026-12-31 02:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-31 02:31 UTC
 
 ## Latest signals
 
+- 31 Dec 02:45 XAGUSD sell S3 @ 40.93 SL 41.24 → open
+- 31 Dec 02:45 XAUUSD sell S3 @ 3551.9 SL 3566.37 → open
 - 31 Dec 02:15 BTCUSD buy S4 @ 50883.6 SL 50300.71 → open
 - 31 Dec 02:00 XRPUSD buy S4 @ 0.7662 SL 0.758443 → open
 - 31 Dec 01:45 SOLUSD buy S4 @ 61.0 SL 60.326 → open
@@ -170,5 +172,3 @@ Updated 2026-12-31 02:31 UTC
 - 30 Dec 07:30 BNBUSD sell S5 @ 457.65 SL 460.36 → closed SL -1.10R. Stopped out after 51 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Lesson so far: session drive with the trend: 210 closed, avg +0.09R, 70% won.
 - 30 Dec 07:30 SOLUSD sell S5 @ 59.83 SL 60.355 → closed SL -1.07R. Stopped out after 60 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Lesson so far: session drive against the trend: 165 closed, avg -0.08R, 65% won.
 - 30 Dec 07:30 ETHUSD sell S5 @ 1566.61 SL 1579.2 → closed SL -1.08R. Stopped out after 87 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: session drive with the trend: 211 closed, avg +0.08R, 70% won.
-- 30 Dec 07:15 US30 sell S2 @ 50446.66 SL 50547.55 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 265 closed, avg -0.13R, 62% won.
-- 30 Dec 07:15 NAS100 buy S4 @ 27828.9 SL 27761.49 → closed TP2+BE +0.63R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 283 closed, avg -0.11R, 65% won.
