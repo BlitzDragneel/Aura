@@ -25175,7 +25175,8 @@
      "good_until": "2026-12-30T14:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -25211,7 +25212,8 @@
      "ETH": 3.37
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T1059Z-OP",
@@ -26093,6 +26095,12 @@
      "FIL": -2.29,
      "BTC": -0.81,
      "ETH": -1.4
+    },
+    "24h": {
+     "AAVE": 2.59,
+     "FIL": 1.74,
+     "BTC": 4.41,
+     "ETH": 3.82
     }
    }
   }
@@ -26184,9 +26192,16 @@
      "AAVE": -2.26,
      "BTC": -0.81,
      "ETH": -1.4
+    },
+    "24h": {
+     "FIL": 1.74,
+     "AAVE": 2.59,
+     "BTC": 4.41,
+     "ETH": 3.82
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T1405Z-XAG",
@@ -34975,6 +34990,70 @@
      "ETH": 0.08
     }
    }
+  }
+ },
+ {
+  "id": "20261231T1402Z-TRX",
+  "utc": "2026-12-31T14:02:00+00:00",
+  "market": "TRX",
+  "markets": [
+   "TRX"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.3,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T14:16:14.595980+00:00",
+   "minutes_after_alarm": 14.2,
+   "saw": {
+    "TRX": {
+     "m5": -0.01,
+     "m15": 0.07,
+     "h1": 0.21,
+     "h4": 0.23,
+     "h24": 0.33,
+     "volume_times_usual": 2.1
+    },
+    "BTC": {
+     "m5": 0.07,
+     "m15": 0.12,
+     "h1": 0.04,
+     "h4": 0.1,
+     "h24": 4.5,
+     "volume_times_usual": 1.0
+    },
+    "ETH": {
+     "m5": 0.03,
+     "m15": 0.25,
+     "h1": 0.43,
+     "h4": 0.53,
+     "h24": 4.05,
+     "volume_times_usual": 2.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.337,
+     "SOL": 0.273,
+     "TRX": 0.254,
+     "ADA": 0.247,
+     "LTC": 0.244
+    },
+    "firing": [
+     "ATOM"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "TRX": 0.2868,
+    "BTC": 51001.5,
+    "ETH": 1644.49
+   },
+   "after": {}
   }
  }
 ]

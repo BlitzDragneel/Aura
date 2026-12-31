@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 10:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 10:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 306 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
+Last 30 days: 307 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 31 Dec 10:02 AM | TRX: one market, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
 | 31 Dec 9:16 AM | NEAR, GBPUSD, TIA: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired |  |  |  |
 | 31 Dec 9:14 AM | GBPUSD, NEAR, TIA: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired |  |  |  |
 | 31 Dec 9:03 AM | ATOM: one market, cause unknown | alarm | 13 min later | looked, no rule fired |  |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 306 alarms, 64 with a rule firing, 251 early paper trades, average
 | 30 Dec 9:10 PM | DOT, BTC, LTC: several coins together, cause unknown | strong | 6 min later | looked, no rule fired | -1.08% | -0.31% |  |
 | 30 Dec 9:07 PM | BTC, TRX: traders being forced out | strong | 1 min later | looked, no rule fired | -1.72% | -0.60% |  |
 | 30 Dec 9:06 PM | TRX, BTC: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | -0.11% | -0.40% |  |
-| 30 Dec 9:03 PM | ETH, SOL, BNB, XRP and 16 more: traders being forced out | strong | 5 min later | looked, no rule fired | -0.76% | -0.14% |  |
