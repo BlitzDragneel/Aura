@@ -33047,5 +33047,125 @@
     }
    }
   }
+ },
+ {
+  "id": "20261231T0624Z-SEI",
+  "utc": "2026-12-31T06:24:00+00:00",
+  "market": "SEI",
+  "markets": [
+   "SEI"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 9.6,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T06:31:21.680496+00:00",
+   "minutes_after_alarm": 7.4,
+   "saw": {
+    "SEI": {
+     "m5": 0.69,
+     "m15": 1.66,
+     "h1": 1.76,
+     "h4": 0.29,
+     "h24": 4.82,
+     "volume_times_usual": 14.0
+    },
+    "BTC": {
+     "m5": -0.02,
+     "m15": -0.25,
+     "h1": 0.03,
+     "h4": 0.34,
+     "h24": 5.0,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": -0.04,
+     "m15": -0.22,
+     "h1": 0.29,
+     "h4": 0.18,
+     "h24": 4.44,
+     "volume_times_usual": 1.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.303,
+     "BNB": 0.279,
+     "LTC": 0.276,
+     "DOGE": 0.249,
+     "ADA": 0.248
+    },
+    "firing": [
+     "ATOM"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "SEI": 0.03067,
+    "BTC": 51173.8,
+    "ETH": 1648.85
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T0625Z-OIL",
+  "utc": "2026-12-31T06:25:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "slow",
+  "size": "strong",
+  "times_usual": null,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T06:25:13.048919+00:00",
+   "minutes_after_alarm": 0.2,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": 0.1,
+     "m15": -0.25,
+     "h1": -0.03,
+     "h4": 0.54,
+     "h24": 4.98,
+     "volume_times_usual": 1.5
+    },
+    "ETH": {
+     "m5": 0.12,
+     "m15": -0.17,
+     "h1": 0.33,
+     "h4": 0.31,
+     "h24": 4.49,
+     "volume_times_usual": 1
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.3,
+     "LTC": 0.279,
+     "BNB": 0.25,
+     "DOGE": 0.243,
+     "ETC": 0.242
+    },
+    "firing": [
+     "ATOM"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 51189.2,
+    "ETH": 1649.5
+   },
+   "after": {}
+  }
  }
 ]

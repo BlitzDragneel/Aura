@@ -1,13 +1,15 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 2:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 2:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 285 alarms, 64 with a rule firing, 251 early paper trades, average +1.96% after fees on 20 finished.
+Last 30 days: 287 alarms, 64 with a rule firing, 251 early paper trades, average +1.96% after fees on 20 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 31 Dec 2:25 AM | OIL: a slow big move | strong | 0 min later | looked, no rule fired |  |  |  |
+| 31 Dec 2:24 AM | SEI: one market, cause unknown | alarm | 7 min later | looked, no rule fired |  |  |  |
 | 31 Dec 1:45 AM | OP: one market, cause unknown | strong | 1 min later | looked, no rule fired |  |  |  |
 | 31 Dec 1:39 AM | OP: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 31 Dec 1:36 AM | TRX: one market, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 285 alarms, 64 with a rule firing, 251 early paper trades, average
 | 30 Dec 6:09 PM | ARB, OP, APT: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -1.18% | +2.47% |  |
 | 30 Dec 6:08 PM | OP, GBPUSD, APT, ARB: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.30% | +1.11% |  |
 | 30 Dec 6:06 PM | GBPUSD, OP: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | BTC +0.10% | BTC +2.31% |  |
-| 30 Dec 5:39 PM | UNI: one market, cause unknown | strong | 0 min later | looked, no rule fired | +0.84% | +3.21% |  |
-| 30 Dec 5:36 PM | UNI: one market, cause unknown | alarm | 10 min later | looked, no rule fired | +0.37% | +2.09% |  |
