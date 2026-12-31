@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 10:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 10:45 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -24,7 +24,7 @@ Last 30 days: 271 alarms, 62 with a rule firing, 246 early paper trades, average
 | 30 Dec 8:20 PM | PEPE, NEAR: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired | -0.17% |  |  |
 | 30 Dec 8:01 PM | NEAR, OP, UNI, AAVE: a big day under way | strong | 1 min later | looked, no rule fired | +1.10% |  |  |
 | 30 Dec 7:45 PM | AAVE: a big day under way | strong | 1 min later | looked, no rule fired | +2.60% |  |  |
-| 30 Dec 6:20 PM | AAVE, ATOM, LINK, AVAX and 4 more: several coins together, cause unknown | strong | 11 min later | looked, no rule fired | +0.43% |  |  |
+| 30 Dec 6:20 PM | AAVE, ATOM, LINK, AVAX and 4 more: several coins together, cause unknown | strong | 11 min later | looked, no rule fired | +0.43% | +2.90% |  |
 | 30 Dec 6:17 PM | PEPE, LTC, TRX, ARB and 1 more: several coins together, cause unknown | strong | 2 min later | looked, no rule fired | +0.02% | +2.82% |  |
 | 30 Dec 6:15 PM | OP, BTC, ETH, SOL and 23 more: several coins together, cause unknown | strong | 2 min later | looked, no rule fired | -0.30% | +1.11% |  |
 | 30 Dec 6:14 PM | BTC, NEAR, ETH, SOL and 24 more: traders being forced out | strong | 0 min later | looked, no rule fired | +1.26% | +3.47% |  |
