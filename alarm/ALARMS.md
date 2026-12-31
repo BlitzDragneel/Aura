@@ -1,15 +1,16 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 6:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 7:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 301 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
+Last 30 days: 302 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 31 Dec 6:54 AM | EURUSD, ATOM: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 31 Dec 6:13 AM | GBPUSD: one market, cause unknown | alarm | 3 min later | looked, no rule fired |  |  |  |
-| 31 Dec 5:43 AM | OIL: one market, cause unknown | alarm | 3 min later | looked, no rule fired |  |  |  |
+| 31 Dec 5:43 AM | OIL: one market, cause unknown | alarm | 3 min later | looked, no rule fired | BTC +0.21% |  |  |
 | 31 Dec 5:23 AM | ETH, SOL, XRP, ADA and 4 more: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | +0.21% |  |  |
 | 31 Dec 4:54 AM | BCH: one market, cause unknown | alarm | 8 min later | looked, no rule fired | -0.05% |  |  |
 | 31 Dec 4:48 AM | ATOM: one market, cause unknown | strong | 0 min later | looked, no rule fired | +0.43% |  |  |
@@ -19,8 +20,8 @@ Last 30 days: 301 alarms, 64 with a rule firing, 251 early paper trades, average
 | 31 Dec 4:04 AM | GBPUSD, EURUSD: several coins together, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.53% |  |  |
 | 31 Dec 3:20 AM | ADA: one market, cause unknown | alarm | 11 min later | looked, no rule fired | -0.08% |  |  |
 | 31 Dec 2:54 AM | LINK, ADA: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.10% |  |  |
-| 31 Dec 2:40 AM | SEI: one market, cause unknown | strong | 6 min later | looked, no rule fired | -0.26% |  |  |
-| 31 Dec 2:40 AM | ATOM: one market, cause unknown | alarm | 6 min later | looked, no rule fired | +1.02% |  |  |
+| 31 Dec 2:40 AM | SEI: one market, cause unknown | strong | 6 min later | looked, no rule fired | -0.26% | +0.23% |  |
+| 31 Dec 2:40 AM | ATOM: one market, cause unknown | alarm | 6 min later | looked, no rule fired | +1.02% | +1.60% |  |
 | 31 Dec 2:37 AM | SEI: one market, cause unknown | strong | 0 min later | looked, no rule fired | -0.19% | -0.23% |  |
 | 31 Dec 2:25 AM | OIL: a slow big move | strong | 0 min later | looked, no rule fired | BTC -0.40% | BTC -0.71% |  |
 | 31 Dec 2:24 AM | SEI: one market, cause unknown | alarm | 7 min later | looked, no rule fired | +1.04% | +1.04% |  |
@@ -47,4 +48,3 @@ Last 30 days: 301 alarms, 64 with a rule firing, 251 early paper trades, average
 | 30 Dec 8:59 PM | ETH, BCH, LTC, ETC: a slow big move | strong | 3 min later | upscout_watch fired on ADA, AVAX, BCH, PEPE | +0.29% | +0.72% |  |
 | 30 Dec 8:58 PM | BCH, ETH, LTC, ETC: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +0.45% | +0.97% |  |
 | 30 Dec 8:35 PM | AAVE, ADA: several coins together, cause unknown | strong | 11 min later | looked, no rule fired | -0.78% | -1.22% |  |
-| 30 Dec 8:32 PM | AAVE: one market, cause unknown | strong | 4 min later | looked, no rule fired | -0.42% | -1.21% |  |
