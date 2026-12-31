@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-31T05:30:54.749820+00:00",
+ "asof": "2026-12-31T05:45:52.170541+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3568.2,
-  "bar": "2026-12-31T05:15:00+00:00",
+  "price": 3569.2,
+  "bar": "2026-12-31T05:30:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 3568.2,
-    "ma20": 3558.085,
-    "ma50": 3541.74,
-    "slope_atr": 1.45,
-    "bar": "2026-12-31T05:15:00+00:00"
+    "close": 3569.2,
+    "ma20": 3559.9449999999997,
+    "ma50": 3542.5440000000003,
+    "slope_atr": 1.36,
+    "bar": "2026-12-31T05:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.57,
   "spot": {
-   "price": 3559.065,
-   "bid": 3558.746,
-   "ask": 3559.384,
+   "price": 3567.955,
+   "bid": 3567.636,
+   "ask": 3568.274,
    "spread": 0.638,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.257
+   "perp_premium_pct": 0.035
   },
   "funding": {
-   "rate": 5.85283734752e-05,
+   "rate": 3.6420053748e-05,
    "next_time": 1798704000000,
    "source": "okx-swap"
   },
@@ -272,8 +272,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3568.2; volatility regime active (hourly ATR 0.428% of price, 82.3th percentile).",
-    "Spot XAUUSD 3559.07; the perpetual trades +0.26% from spot."
+    "Price 3569.2; volatility regime active (hourly ATR 0.428% of price, 82.3th percentile).",
+    "Spot XAUUSD 3567.95; the perpetual trades +0.04% from spot."
    ]
   },
   {
@@ -283,6 +283,6 @@
    ]
   }
  ],
- "runs": 4481,
+ "runs": 4482,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
