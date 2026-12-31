@@ -29720,6 +29720,11 @@
      "AAVE": 2.6,
      "BTC": 2.29,
      "ETH": 2.33
+    },
+    "4h": {
+     "AAVE": 1.97,
+     "BTC": 2.5,
+     "ETH": 3.54
     }
    }
   }
@@ -31677,6 +31682,12 @@
      "XAU": 0.62,
      "BTC": 0.17,
      "ETH": 0.19
+    },
+    "1h": {
+     "XAG": 2.17,
+     "XAU": 0.62,
+     "BTC": 0.25,
+     "ETH": -0.11
     }
    }
   }
@@ -31885,6 +31896,215 @@
      "ETH": 0.05
     }
    }
+  }
+ },
+ {
+  "id": "20261231T0351Z-OIL",
+  "utc": "2026-12-31T03:51:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T04:02:04.377114+00:00",
+   "minutes_after_alarm": 11.1,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": 0.05,
+     "m15": 0.14,
+     "h1": 0.22,
+     "h4": 2.26,
+     "h24": 6.75,
+     "volume_times_usual": 1.3
+    },
+    "ETH": {
+     "m5": -0.03,
+     "m15": 0.05,
+     "h1": -0.25,
+     "h4": 3.07,
+     "h24": 6.9,
+     "volume_times_usual": 0.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.33,
+     "PEPE": 0.288,
+     "ADA": 0.283,
+     "BNB": 0.262,
+     "DOGE": 0.26
+    },
+    "firing": [
+     "ATOM",
+     "PEPE"
+    ]
+   },
+   "did": "upscout_watch fired on ATOM",
+   "trades": [
+    {
+     "key": "upscout_watch|ATOMUSDT|2026-12-31T03:00:00+00:00",
+     "rule": "upscout_watch",
+     "sym": "ATOMUSDT",
+     "side": "long",
+     "kind": "market",
+     "limit": null,
+     "signal_bar": "2026-12-31T03:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-31T04:02:04.377114+00:00",
+     "price_then": 0.9589,
+     "exit_due": "2027-01-01T04:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2026-12-31T05:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 51105.8,
+    "ETH": 1644.39
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T0356Z-NEAR",
+  "utc": "2026-12-31T03:56:00+00:00",
+  "market": "NEAR",
+  "markets": [
+   "NEAR"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T04:02:04.378375+00:00",
+   "minutes_after_alarm": 6.1,
+   "saw": {
+    "NEAR": {
+     "m5": -0.08,
+     "m15": -0.79,
+     "h1": 0.42,
+     "h4": 4.0,
+     "h24": 18.99,
+     "volume_times_usual": 3.0
+    },
+    "BTC": {
+     "m5": 0.05,
+     "m15": 0.14,
+     "h1": 0.22,
+     "h4": 2.26,
+     "h24": 6.75,
+     "volume_times_usual": 1.3
+    },
+    "ETH": {
+     "m5": -0.03,
+     "m15": 0.05,
+     "h1": -0.25,
+     "h4": 3.07,
+     "h24": 6.9,
+     "volume_times_usual": 0.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.33,
+     "PEPE": 0.288,
+     "ADA": 0.283,
+     "BNB": 0.262,
+     "DOGE": 0.26
+    },
+    "firing": [
+     "ATOM",
+     "PEPE"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "NEAR": 2.651,
+    "BTC": 51105.8,
+    "ETH": 1644.39
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T0401Z-day-ATOM",
+  "utc": "2026-12-31T04:01:00+00:00",
+  "market": "ATOM",
+  "markets": [
+   "ATOM"
+  ],
+  "cause": "big_day",
+  "size": "strong",
+  "times_usual": null,
+  "source": "candles",
+  "moves": {
+   "ATOM": 4.57
+  },
+  "look": {
+   "looked_at": "2026-12-31T04:02:04.379543+00:00",
+   "minutes_after_alarm": 1.1,
+   "saw": {
+    "ATOM": {
+     "m5": 0.4,
+     "m15": 0.53,
+     "h1": 1.66,
+     "h4": 4.58,
+     "h24": 6.88,
+     "volume_times_usual": 8.1
+    },
+    "BTC": {
+     "m5": 0.05,
+     "m15": 0.14,
+     "h1": 0.22,
+     "h4": 2.26,
+     "h24": 6.75,
+     "volume_times_usual": 1.3
+    },
+    "ETH": {
+     "m5": -0.03,
+     "m15": 0.05,
+     "h1": -0.25,
+     "h4": 3.07,
+     "h24": 6.9,
+     "volume_times_usual": 0.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.33,
+     "PEPE": 0.288,
+     "ADA": 0.283,
+     "BNB": 0.262,
+     "DOGE": 0.26
+    },
+    "firing": [
+     "ATOM",
+     "PEPE"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ATOM": 0.9589,
+    "BTC": 51105.8,
+    "ETH": 1644.39
+   },
+   "after": {}
   }
  }
 ]
