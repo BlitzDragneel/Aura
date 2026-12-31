@@ -1,4 +1,4 @@
-Updated 2026-12-31 06:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-31 07:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-31 06:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-31T05:00:00+00:00",
+ "last_bar": "2026-12-31T06:00:00+00:00",
  "resting_orders": [
   {
    "id": "09715dfdfeca4835",
@@ -795,89 +795,28 @@ Updated 2026-12-31 06:46 UTC - paper only, no keys, no real orders
  "today_pnl_paper": 0.283395,
  "recent_log": [
   {
-   "t": "2026-12-31T05:01:41Z",
+   "t": "2026-12-31T06:01:37Z",
    "event": "ignored_busy",
    "rule": "upscout_watch",
    "sym": "ATOMUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2026-12-31T05:01:41Z",
-   "event": "ignored_busy",
-   "rule": "upscout_watch",
-   "sym": "ETCUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-31T05:01:41Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "upscout_watch",
-   "sym": "SUIUSDT",
-   "kind": "market",
-   "qty": 8.695653,
-   "price": null,
-   "ref": 0.575,
-   "stop": 0.2875,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-31T06:00:00+00:00",
-   "why": "p_up_move 0.333 >= top-2% threshold 0.284"
-  },
-  {
-   "t": "2026-12-31T05:01:41Z",
-   "event": "filled",
-   "mode": "paper",
-   "strategy": "upscout_watch",
-   "sym": "SUIUSDT",
-   "qty": 8.695653,
-   "price": 0.575,
-   "exit_due": "2027-01-01T05:00:00+00:00",
-   "stop": 0.2875
-  },
-  {
-   "t": "2026-12-31T05:01:41Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "upscout_watch",
-   "sym": "XLMUSDT",
-   "kind": "market",
-   "qty": 45.191613,
-   "price": null,
-   "ref": 0.11064,
-   "stop": 0.05532,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2026-12-31T06:00:00+00:00",
-   "why": "p_up_move 0.299 >= top-2% threshold 0.284"
-  },
-  {
-   "t": "2026-12-31T05:01:41Z",
-   "event": "filled",
-   "mode": "paper",
-   "strategy": "upscout_watch",
-   "sym": "XLMUSDT",
-   "qty": 45.191613,
-   "price": 0.11064,
-   "exit_due": "2027-01-01T05:00:00+00:00",
-   "stop": 0.05532
-  },
-  {
-   "t": "2026-12-31T06:01:35Z",
+   "t": "2026-12-31T07:01:20Z",
    "event": "ignored_busy",
    "rule": "panic_h1",
    "sym": "HOMEUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2026-12-31T06:01:35Z",
+   "t": "2026-12-31T07:01:20Z",
    "event": "ignored_busy",
    "rule": "panic_h1",
    "sym": "TAOUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2026-12-31T06:01:35Z",
+   "t": "2026-12-31T07:01:20Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -887,7 +826,51 @@ Updated 2026-12-31 06:46 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-31T06:01:37Z",
+   "t": "2026-12-31T07:01:20Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "TRUSTUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-31T07:01:20Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "BASEDUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-31T07:01:20Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "AVNTUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-31T07:01:20Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "METISUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-31T07:01:22Z",
+   "event": "ignored_busy",
+   "rule": "upscout_watch",
+   "sym": "LTCUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-31T07:01:22Z",
    "event": "ignored_busy",
    "rule": "upscout_watch",
    "sym": "ATOMUSDT",
