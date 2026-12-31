@@ -1,18 +1,19 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 5:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 5:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 298 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
+Last 30 days: 299 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 31 Dec 5:23 AM | ETH, SOL, XRP, ADA and 4 more: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
 | 31 Dec 4:54 AM | BCH: one market, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
 | 31 Dec 4:48 AM | ATOM: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 31 Dec 4:25 AM | XAG: one market, cause unknown | alarm | 6 min later | looked, no rule fired |  |  |  |
-| 31 Dec 4:10 AM | APT: one market, cause unknown | alarm | 6 min later | looked, no rule fired |  |  |  |
-| 31 Dec 4:06 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
+| 31 Dec 4:10 AM | APT: one market, cause unknown | alarm | 6 min later | looked, no rule fired | +0.90% |  |  |
+| 31 Dec 4:06 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | BTC +0.07% |  |  |
 | 31 Dec 4:04 AM | GBPUSD, EURUSD: several coins together, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.53% |  |  |
 | 31 Dec 3:20 AM | ADA: one market, cause unknown | alarm | 11 min later | looked, no rule fired | -0.08% |  |  |
 | 31 Dec 2:54 AM | LINK, ADA: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.10% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 298 alarms, 64 with a rule firing, 251 early paper trades, average
 | 30 Dec 8:32 PM | AAVE: one market, cause unknown | strong | 4 min later | looked, no rule fired | -0.42% | -1.21% |  |
 | 30 Dec 8:29 PM | BTC, HBAR, DOGE, ADA and 11 more: a slow big move | strong | 2 min later | looked, no rule fired | +1.53% | +0.80% |  |
 | 30 Dec 8:28 PM | BTC, AVAX, DOGE, ADA and 12 more: traders being forced out | strong | 3 min later | looked, no rule fired | +1.53% | +0.80% |  |
-| 30 Dec 8:26 PM | AVAX, BTC, DOGE, ADA and 5 more: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +2.89% | +1.16% |  |
