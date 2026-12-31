@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 04:15 UTC
+Updated 2026-12-31 04:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -56,7 +56,7 @@ Updated 2026-12-31 04:15 UTC
 | LTCUSD S1 | 46 | 0.094 | 0.77 | 0.717 | PROMISING |
 | LTCUSD S2 | 46 | -0.246 | -2.1 | 0.543 | PAPER |
 | LTCUSD S3 | 41 | -0.024 | -0.18 | 0.659 | PAPER |
-| LTCUSD S4 | 46 | 0.012 | 0.1 | 0.674 | PROMISING |
+| LTCUSD S4 | 47 | 0.028 | 0.24 | 0.681 | PROMISING |
 | LTCUSD S5 | 29 | -0.276 | -2.12 | 0.586 | PAPER |
 | LTCUSD S6 | 33 | -0.068 | -0.47 | 0.636 | PAPER |
 | LTCUSD S7 | 19 | 0.412 | 2.67 | 0.895 | PROMISING |
@@ -114,7 +114,7 @@ Updated 2026-12-31 04:15 UTC
 
 - 31 Dec 04:00 ADAUSD sell S4 @ 0.1297 SL 0.131586 → open
 - 31 Dec 03:45 ETHUSD buy S4 @ 1643.57 SL 1622.43 → open
-- 31 Dec 03:15 LTCUSD buy S4 @ 40.59 SL 40.169 → open
+- 31 Dec 03:15 LTCUSD buy S4 @ 40.59 SL 40.169 → closed TP3 +0.79R. TP3 after 66 min (best 1.2R, worst -0.1R). Lesson so far: fib pullback with the trend: 343 closed, avg -0.01R, 65% won.
 - 31 Dec 03:15 AVAXUSD buy S4 @ 5.719 SL 5.6477 → open
 - 31 Dec 03:00 XAGUSD buy S7 @ 41.76 SL 41.372 → open
 - 31 Dec 03:00 XAUUSD buy S7 @ 3573.9 SL 3557.54 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 118 closed, avg -0.16R, 60% won.

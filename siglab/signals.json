@@ -142982,14 +142982,22 @@
     41.08
    ],
    "R": 0.4207,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-31",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 40.59,
+   "outcome": "TP3",
+   "R_ladder": 0.789,
+   "R_tp1": 0.536,
+   "pips": 81.9,
+   "closed_ms": 1798690860000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 66 min (best 1.2R, worst -0.1R). Lesson so far: fib pullback with the trend: 343 closed, avg -0.01R, 65% won."
   },
   {
    "id": "ETHUSD-S4-1798688700000",
@@ -143475,11 +143483,11 @@
     "grade": "PAPER"
    },
    "LTCUSD S4": {
-    "n": 46,
-    "avg_R": 0.012,
-    "t": 0.1,
-    "win": 0.674,
-    "total_R": 0.55,
+    "n": 47,
+    "avg_R": 0.028,
+    "t": 0.24,
+    "win": 0.681,
+    "total_R": 1.34,
     "grade": "PROMISING"
    },
    "LTCUSD S5": {
@@ -143922,11 +143930,11 @@
     "total_R": -30.79
    },
    "S4": {
-    "n": 629,
-    "avg_R": -0.052,
-    "t": -1.7,
-    "win": 0.653,
-    "total_R": -32.59
+    "n": 630,
+    "avg_R": -0.05,
+    "t": -1.66,
+    "win": 0.654,
+    "total_R": -31.8
    },
    "S5": {
     "n": 384,
@@ -143951,13 +143959,13 @@
    }
   },
   "all": {
-   "n": 3612,
+   "n": 3613,
    "avg_R": -0.017,
-   "t": -1.28,
+   "t": -1.27,
    "win": 0.664,
-   "total_R": -61.83
+   "total_R": -61.04
   },
-  "open": 10
+  "open": 9
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -144206,11 +144214,11 @@
    "total_R": -8.56
   },
   "S4 | Asia": {
-   "n": 482,
-   "avg_R": -0.089,
-   "t": -2.54,
-   "win": 0.635,
-   "total_R": -42.76
+   "n": 483,
+   "avg_R": -0.087,
+   "t": -2.49,
+   "win": 0.636,
+   "total_R": -41.97
   },
   "S4 | London": {
    "n": 49,
@@ -144255,18 +144263,18 @@
    "total_R": 3.04
   },
   "S4 | normal": {
-   "n": 338,
-   "avg_R": -0.052,
-   "t": -1.24,
-   "win": 0.654,
-   "total_R": -17.74
+   "n": 339,
+   "avg_R": -0.05,
+   "t": -1.18,
+   "win": 0.655,
+   "total_R": -16.95
   },
   "S4 | vol high": {
-   "n": 134,
-   "avg_R": 0.21,
-   "t": 4.11,
-   "win": 0.851,
-   "total_R": 28.1
+   "n": 135,
+   "avg_R": 0.214,
+   "t": 4.21,
+   "win": 0.852,
+   "total_R": 28.89
   },
   "S4 | vol low": {
    "n": 119,
@@ -144283,11 +144291,11 @@
    "total_R": -41.23
   },
   "S4 | with trend": {
-   "n": 343,
-   "avg_R": -0.008,
-   "t": -0.18,
-   "win": 0.653,
-   "total_R": -2.6
+   "n": 344,
+   "avg_R": -0.005,
+   "t": -0.12,
+   "win": 0.654,
+   "total_R": -1.81
   },
   "S5 | London": {
    "n": 284,
@@ -144509,15 +144517,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S2 against": {
-   "state": "muted",
-   "n": 136,
-   "avg_R": -0.232,
-   "t": -3.83,
-   "win": 0.5,
-   "total_R": -31.5,
-   "signals": 271
-  },
   "S7 against": {
    "state": "muted",
    "n": 49,
@@ -144526,6 +144525,15 @@
    "win": 0.531,
    "total_R": -7.52,
    "signals": 119
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 136,
+   "avg_R": -0.232,
+   "t": -3.83,
+   "win": 0.5,
+   "total_R": -31.5,
+   "signals": 271
   }
  },
  "adapt_log": [
