@@ -583,6 +583,50 @@
    "entry_source": "okx-swap",
    "entry_now_price": 0.0040858,
    "entry_now_source": "okx-swap"
+  },
+  "0e4bc4c67d7741ec": {
+   "id": "0e4bc4c67d7741ec",
+   "strategy": "upscout_watch",
+   "sym": "ATOMUSDT",
+   "side": "long",
+   "qty": 5.214309,
+   "entry": 0.9589,
+   "entry_time": "2026-12-31T04:00:00+00:00",
+   "exit_due": "2027-01-01T04:00:00+00:00",
+   "stop_price": 0.47945,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "market",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "open",
+   "exit": null,
+   "exit_time": null,
+   "exit_reason": "",
+   "pnl_usdt": null,
+   "note": "p_up_move 0.330 >= top-2% threshold 0.284",
+   "entry_bar": "2026-12-31T03:00:00+00:00",
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-31T04:01:32.813568+00:00",
+    "enters": "at once, near 0.9589",
+    "why": "UpScout ranks it in the top 2% of its readings for a big rise in 24 hours. Only 63 of its picks are scored so far, too few for a hit rate",
+    "out": "at 0.4794 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "66 won, 61 lost, +0.72% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   },
+   "entry_acted_at": "2026-12-31T04:01:32.832605+00:00",
+   "entry_late_min": 1.5,
+   "entry_reach_price": 0.9589,
+   "entry_source": "okx-swap",
+   "entry_now_price": 0.9625,
+   "entry_now_source": "okx-swap"
   }
  },
  "closed": [
@@ -27824,14 +27868,8 @@
    "pnl_now_usdt": 0.339868
   }
  ],
- "last_bar": "2026-12-31T02:00:00+00:00",
+ "last_bar": "2026-12-31T03:00:00+00:00",
  "seen": [
-  "panic5m_watch|AAVEUSDT|2026-12-26T11:35:00+00:00",
-  "panic5m_watch|AVAXUSDT|2026-12-26T11:35:00+00:00",
-  "panic5m_watch|DOTUSDT|2026-12-26T11:35:00+00:00",
-  "panic15m_watch|AAVEUSDT|2026-12-26T11:30:00+00:00",
-  "panic15m_watch|ADAUSDT|2026-12-26T11:30:00+00:00",
-  "panic15m_watch|AVAXUSDT|2026-12-26T11:30:00+00:00",
   "panic15m_watch|DOTUSDT|2026-12-26T11:30:00+00:00",
   "panic5m_watch|AAVEUSDT|2026-12-26T11:40:00+00:00",
   "panic5m_watch|ADAUSDT|2026-12-26T11:40:00+00:00",
@@ -32825,17 +32863,23 @@
   "upscout_watch|LTCUSDT|2026-12-31T01:00:00+00:00",
   "panic_h1|HOMEUSDT|2026-12-31T02:00:00+00:00",
   "panic_h1|TAOUSDT|2026-12-31T02:00:00+00:00",
-  "panic_h1|TRUSTUSDT|2026-12-31T02:00:00+00:00"
+  "panic_h1|TRUSTUSDT|2026-12-31T02:00:00+00:00",
+  "panic_h1|HOMEUSDT|2026-12-31T03:00:00+00:00",
+  "panic_h1|TAOUSDT|2026-12-31T03:00:00+00:00",
+  "panic_h1|TRUSTUSDT|2026-12-31T03:00:00+00:00",
+  "panic_h1|BASEDUSDT|2026-12-31T03:00:00+00:00",
+  "upscout_watch|ATOMUSDT|2026-12-31T03:00:00+00:00",
+  "upscout_watch|1000PEPEUSDT|2026-12-31T03:00:00+00:00"
  ],
  "mode": "paper",
  "last_bars": {
-  "climax_a": "2026-12-31T02:00:00+00:00",
-  "panic_h1": "2026-12-31T02:00:00+00:00",
-  "panic_h3": "2026-12-31T02:00:00+00:00",
-  "upscout_watch": "2026-12-31T02:00:00+00:00",
-  "breadth15m_watch": "2026-12-31T03:30:00+00:00",
-  "panic15m_watch": "2026-12-31T03:30:00+00:00",
-  "panic5m_watch": "2026-12-31T03:40:00+00:00",
-  "btc_gold_invvol": "2026-12-31T02:00:00+00:00"
+  "climax_a": "2026-12-31T03:00:00+00:00",
+  "panic_h1": "2026-12-31T03:00:00+00:00",
+  "panic_h3": "2026-12-31T03:00:00+00:00",
+  "upscout_watch": "2026-12-31T03:00:00+00:00",
+  "breadth15m_watch": "2026-12-31T03:45:00+00:00",
+  "panic15m_watch": "2026-12-31T03:45:00+00:00",
+  "panic5m_watch": "2026-12-31T03:55:00+00:00",
+  "btc_gold_invvol": "2026-12-31T03:00:00+00:00"
  }
 }
