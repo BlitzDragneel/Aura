@@ -142877,7 +142877,7 @@
     3589.55
    ],
    "R": 16.357,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -142886,7 +142886,15 @@
    "day": "2026-12-31",
    "grade_at_issue": "PROMISING",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 3574.0,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.089,
+   "R_tp1": 0.292,
+   "pips": 14.7,
+   "closed_ms": 1798688640000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 118 closed, avg -0.16R, 60% won."
   },
   {
    "id": "XAGUSD-S7-1798686000000",
@@ -142982,6 +142990,37 @@
    ],
    "day": "2026-12-31",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "ETHUSD-S4-1798688700000",
+   "symbol": "ETHUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "up",
+    "vol": "high",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798688700000,
+   "ref_price": 1643.57,
+   "stop": 1622.43,
+   "targets": [
+    1654.52,
+    1659.64,
+    1668.52
+   ],
+   "R": 21.144,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-31",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -143765,11 +143804,11 @@
     "grade": "PAPER"
    },
    "XAUUSD S7": {
-    "n": 25,
-    "avg_R": 0.02,
-    "t": 0.16,
-    "win": 0.76,
-    "total_R": 0.51,
+    "n": 26,
+    "avg_R": 0.023,
+    "t": 0.19,
+    "win": 0.769,
+    "total_R": 0.59,
     "grade": "PROMISING"
    },
    "XRPUSD S1": {
@@ -143873,19 +143912,19 @@
     "total_R": -25.16
    },
    "S7": {
-    "n": 315,
+    "n": 316,
     "avg_R": 0.021,
-    "t": 0.44,
-    "win": 0.676,
-    "total_R": 6.67
+    "t": 0.45,
+    "win": 0.677,
+    "total_R": 6.76
    }
   },
   "all": {
-   "n": 3611,
+   "n": 3612,
    "avg_R": -0.017,
    "t": -1.28,
    "win": 0.664,
-   "total_R": -61.92
+   "total_R": -61.83
   },
   "open": 9
  },
@@ -144353,11 +144392,11 @@
    "total_R": -4.62
   },
   "S7 | Asia": {
-   "n": 90,
-   "avg_R": 0.154,
-   "t": 2.13,
-   "win": 0.789,
-   "total_R": 13.82
+   "n": 91,
+   "avg_R": 0.153,
+   "t": 2.15,
+   "win": 0.791,
+   "total_R": 13.91
   },
   "S7 | London": {
    "n": 33,
@@ -144374,11 +144413,11 @@
    "total_R": -16.25
   },
   "S7 | against trend": {
-   "n": 118,
-   "avg_R": -0.16,
-   "t": -2.17,
-   "win": 0.602,
-   "total_R": -18.85
+   "n": 119,
+   "avg_R": -0.158,
+   "t": -2.16,
+   "win": 0.605,
+   "total_R": -18.76
   },
   "S7 | compressed": {
    "n": 15,
@@ -144388,11 +144427,11 @@
    "total_R": -4.42
   },
   "S7 | expanding": {
-   "n": 119,
+   "n": 120,
    "avg_R": 0.071,
-   "t": 0.85,
-   "win": 0.697,
-   "total_R": 8.46
+   "t": 0.86,
+   "win": 0.7,
+   "total_R": 8.55
   },
   "S7 | late": {
    "n": 37,
@@ -144409,11 +144448,11 @@
    "total_R": 2.63
   },
   "S7 | vol high": {
-   "n": 141,
+   "n": 142,
    "avg_R": 0.112,
-   "t": 1.48,
-   "win": 0.709,
-   "total_R": 15.78
+   "t": 1.49,
+   "win": 0.711,
+   "total_R": 15.87
   },
   "S7 | vol low": {
    "n": 11,
@@ -144439,15 +144478,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S7 against": {
-   "state": "muted",
-   "n": 48,
-   "avg_R": -0.159,
-   "t": -1.57,
-   "win": 0.521,
-   "total_R": -7.61,
-   "signals": 118
-  },
   "S2 against": {
    "state": "muted",
    "n": 136,
@@ -144456,6 +144486,15 @@
    "win": 0.5,
    "total_R": -31.5,
    "signals": 271
+  },
+  "S7 against": {
+   "state": "muted",
+   "n": 49,
+   "avg_R": -0.154,
+   "t": -1.55,
+   "win": 0.531,
+   "total_R": -7.52,
+   "signals": 119
   }
  },
  "adapt_log": [
