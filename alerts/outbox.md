@@ -5524,3 +5524,11 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 ⚡ Silver: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~42.19
 Market now: trend up, volatility normal, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.26R). Logged and scored anyway.
+
+## 2026-12-31 14:01:14 UTC
+👀 Gold day: WATCH at 3,574.80. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1096 readings here
+
+## 2026-12-31 14:01:27 UTC
+⚡ Silver: SESSION DRIVE right now (New York open drive), price ~42.51
+Market now: trend up, volatility normal, New York session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
