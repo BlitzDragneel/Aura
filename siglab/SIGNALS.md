@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 03:48 UTC
+Updated 2026-12-31 04:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2026-12-31 03:48 UTC
 
 ## Latest signals
 
+- 31 Dec 04:00 ADAUSD sell S4 @ 0.1297 SL 0.131586 → open
 - 31 Dec 03:45 ETHUSD buy S4 @ 1643.57 SL 1622.43 → open
 - 31 Dec 03:15 LTCUSD buy S4 @ 40.59 SL 40.169 → open
 - 31 Dec 03:15 AVAXUSD buy S4 @ 5.719 SL 5.6477 → open
@@ -171,4 +172,3 @@ Updated 2026-12-31 03:48 UTC
 - 30 Dec 14:00 LINKUSD buy S5 @ 7.535 SL 7.4623 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 167 closed, avg -0.09R, 65% won.
 - 30 Dec 14:00 AVAXUSD buy S5 @ 5.631 SL 5.5865 → closed TP2+BE +0.47R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 214 closed, avg +0.07R, 70% won.
 - 30 Dec 14:00 ADAUSD buy S5 @ 0.1253 SL 0.124179 → closed TP3 +1.12R. TP3 after 18 min (best 1.4R, worst -0.0R). Lesson so far: session drive with the trend: 214 closed, avg +0.07R, 70% won.
-- 30 Dec 12:00 NAS100 buy S2 @ 27875.15 SL 27814.19 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 264 closed, avg -0.13R, 62% won.
