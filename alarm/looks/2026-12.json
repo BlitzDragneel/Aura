@@ -25978,9 +25978,14 @@
     "4h": {
      "BTC": 0.16,
      "ETH": -0.44
+    },
+    "24h": {
+     "BTC": 4.88,
+     "ETH": 3.92
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T1359Z-AAVE",
@@ -34857,6 +34862,82 @@
     "TIA": 0.2563,
     "BTC": 50980.0,
     "ETH": 1637.5
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T1316Z-NEAR",
+  "utc": "2026-12-31T13:16:00+00:00",
+  "market": "NEAR",
+  "markets": [
+   "NEAR",
+   "GBPUSD",
+   "TIA"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T13:31:08.870706+00:00",
+   "minutes_after_alarm": 15.1,
+   "saw": {
+    "NEAR": {
+     "m5": 0.23,
+     "m15": -0.11,
+     "h1": 0.3,
+     "h4": 1.61,
+     "h24": 8.8,
+     "volume_times_usual": 3.1
+    },
+    "GBPUSD": "no candles here for this market",
+    "TIA": {
+     "m5": 0.27,
+     "m15": -0.27,
+     "h1": -0.2,
+     "h4": 1.47,
+     "h24": 2.9,
+     "volume_times_usual": 2.0
+    },
+    "BTC": {
+     "m5": -0.04,
+     "m15": -0.2,
+     "h1": 0.0,
+     "h4": 0.3,
+     "h24": 4.74,
+     "volume_times_usual": 0.7
+    },
+    "ETH": {
+     "m5": 0.04,
+     "m15": -0.15,
+     "h1": 0.0,
+     "h4": 0.4,
+     "h24": 3.9,
+     "volume_times_usual": 0.7
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.3,
+     "SOL": 0.27,
+     "LTC": 0.265,
+     "SEI": 0.254,
+     "TRX": 0.253
+    },
+    "firing": [
+     "ATOM"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "NEAR": 2.658,
+    "TIA": 0.2556,
+    "BTC": 50879.9,
+    "ETH": 1635.06
    },
    "after": {}
   }
