@@ -25568,9 +25568,15 @@
      "NEAR": -1.1,
      "BTC": -0.29,
      "ETH": -0.85
+    },
+    "24h": {
+     "NEAR": 8.17,
+     "BTC": 4.59,
+     "ETH": 3.59
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T1155Z-OIL",
@@ -25635,9 +25641,14 @@
     "4h": {
      "BTC": 0.32,
      "ETH": -0.27
+    },
+    "24h": {
+     "BTC": 4.84,
+     "ETH": 3.8
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T1240Z-own-OP",
@@ -34578,8 +34589,80 @@
      "ATOM": -1.75,
      "BTC": -0.17,
      "ETH": -0.12
+    },
+    "1h": {
+     "ATOM": -0.8,
+     "BTC": 0.15,
+     "ETH": 0.38
     }
    }
+  }
+ },
+ {
+  "id": "20261231T1200Z-own-ATOM",
+  "utc": "2026-12-31T12:00:00+00:00",
+  "market": "ATOM",
+  "markets": [
+   "ATOM"
+  ],
+  "source": "candles",
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 14.8,
+  "moves": {
+   "ATOM": 1.61
+  },
+  "look": {
+   "looked_at": "2026-12-31T12:01:56.020490+00:00",
+   "minutes_after_alarm": 1.9,
+   "saw": {
+    "ATOM": {
+     "m5": -0.37,
+     "m15": 1.14,
+     "h1": 1.75,
+     "h4": -0.04,
+     "h24": 8.98,
+     "volume_times_usual": 7.1
+    },
+    "BTC": {
+     "m5": 0.0,
+     "m15": -0.05,
+     "h1": 0.32,
+     "h4": -0.37,
+     "h24": 4.91,
+     "volume_times_usual": 0.5
+    },
+    "ETH": {
+     "m5": 0.03,
+     "m15": 0.02,
+     "h1": 0.54,
+     "h4": -0.22,
+     "h24": 3.97,
+     "volume_times_usual": 0.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.322,
+     "TRX": 0.264,
+     "SEI": 0.244,
+     "LTC": 0.232,
+     "NEAR": 0.225
+    },
+    "firing": [
+     "ATOM"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ATOM": 0.9952,
+    "BTC": 51048.4,
+    "ETH": 1641.45
+   },
+   "after": {}
   }
  }
 ]
