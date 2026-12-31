@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 14:31 UTC
+Updated 2026-12-31 14:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -71,7 +71,7 @@ Updated 2026-12-31 14:31 UTC
 | SOLUSD S2 | 46 | -0.02 | -0.17 | 0.674 | PAPER |
 | SOLUSD S3 | 39 | 0.012 | 0.09 | 0.692 | PROMISING |
 | SOLUSD S4 | 46 | 0.025 | 0.24 | 0.739 | PROMISING |
-| SOLUSD S5 | 29 | -0.015 | -0.11 | 0.69 | PAPER |
+| SOLUSD S5 | 30 | -0.01 | -0.07 | 0.7 | PAPER |
 | SOLUSD S6 | 34 | -0.081 | -0.51 | 0.559 | PAPER |
 | SOLUSD S7 | 21 | 0.048 | 0.29 | 0.714 | PROMISING |
 | SUIUSD S1 | 46 | 0.124 | 1.05 | 0.739 | PROMISING |
@@ -115,7 +115,7 @@ Updated 2026-12-31 14:31 UTC
 - 31 Dec 14:00 AVAXUSD buy S5 @ 5.715 SL 5.657 → closed SL -1.06R. Stopped out after 29 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 218 closed, avg +0.09R, 70% won.
 - 31 Dec 14:00 ADAUSD buy S5 @ 0.1306 SL 0.129086 → open
 - 31 Dec 14:00 XRPUSD buy S5 @ 0.7601 SL 0.75315 → open
-- 31 Dec 14:00 SOLUSD buy S5 @ 62.67 SL 61.979 → open
+- 31 Dec 14:00 SOLUSD buy S5 @ 62.67 SL 61.979 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 219 closed, avg +0.08R, 70% won.
 - 31 Dec 14:00 XAGUSD buy S5 @ 42.51 SL 42.066 → closed TP3 +0.68R. TP3 after 10 min (best 1.1R, worst -0.1R). Lesson so far: session drive with the trend: 217 closed, avg +0.08R, 70% won.
 - 31 Dec 11:45 LINKUSD buy S1 @ 7.714 SL 7.6136 → open
 - 31 Dec 11:30 XAGUSD buy S1 @ 42.19 SL 41.804 → closed TP3 +0.74R. TP3 after 151 min (best 1.3R, worst -0.8R). Lesson so far: trend pullback with the trend: 621 closed, avg +0.01R, 66% won.
