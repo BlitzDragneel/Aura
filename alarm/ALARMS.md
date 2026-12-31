@@ -1,13 +1,18 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 9:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 9:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 266 alarms, 62 with a rule firing, 246 early paper trades, average +1.96% after fees on 20 finished.
+Last 30 days: 271 alarms, 62 with a rule firing, 246 early paper trades, average +1.96% after fees on 20 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 30 Dec 9:13 PM | OIL: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
+| 30 Dec 9:10 PM | DOT, BTC, LTC: several coins together, cause unknown | strong | 6 min later | looked, no rule fired |  |  |  |
+| 30 Dec 9:07 PM | BTC, TRX: traders being forced out | strong | 1 min later | looked, no rule fired |  |  |  |
+| 30 Dec 9:06 PM | TRX, BTC: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
+| 30 Dec 9:03 PM | ETH, SOL, BNB, XRP and 16 more: traders being forced out | strong | 5 min later | looked, no rule fired |  |  |  |
 | 30 Dec 9:00 PM | ETC, BCH, ETH, LTC: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired |  |  |  |
 | 30 Dec 8:59 PM | ETH, BCH, LTC, ETC: a slow big move | strong | 3 min later | upscout_watch fired on ADA, AVAX, BCH, PEPE |  |  |  |
 | 30 Dec 8:58 PM | BCH, ETH, LTC, ETC: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
@@ -17,7 +22,7 @@ Last 30 days: 266 alarms, 62 with a rule firing, 246 early paper trades, average
 | 30 Dec 8:28 PM | BTC, AVAX, DOGE, ADA and 12 more: traders being forced out | strong | 3 min later | looked, no rule fired |  |  |  |
 | 30 Dec 8:26 PM | AVAX, BTC, DOGE, ADA and 5 more: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 30 Dec 8:20 PM | PEPE, NEAR: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired |  |  |  |
-| 30 Dec 8:01 PM | NEAR, OP, UNI, AAVE: a big day under way | strong | 1 min later | looked, no rule fired |  |  |  |
+| 30 Dec 8:01 PM | NEAR, OP, UNI, AAVE: a big day under way | strong | 1 min later | looked, no rule fired | +1.10% |  |  |
 | 30 Dec 7:45 PM | AAVE: a big day under way | strong | 1 min later | looked, no rule fired | +2.60% |  |  |
 | 30 Dec 6:20 PM | AAVE, ATOM, LINK, AVAX and 4 more: several coins together, cause unknown | strong | 11 min later | looked, no rule fired | +0.43% |  |  |
 | 30 Dec 6:17 PM | PEPE, LTC, TRX, ARB and 1 more: several coins together, cause unknown | strong | 2 min later | looked, no rule fired | +0.02% |  |  |
@@ -43,8 +48,3 @@ Last 30 days: 266 alarms, 62 with a rule firing, 246 early paper trades, average
 | 30 Dec 2:17 PM | AVAX, SUI, ARB: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired | -0.33% | +1.58% |  |
 | 30 Dec 2:16 PM | ARB, SUI, AVAX: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired | +0.04% | +3.97% |  |
 | 30 Dec 2:15 PM | SUI, ARB, AVAX: several coins together, cause unknown | alarm | 1 min later | looked, no rule fired | -0.85% | +1.81% |  |
-| 30 Dec 1:03 PM | XAU: one market, cause unknown | alarm | 14 min later | looked, no rule fired | -0.09% | +0.01% |  |
-| 30 Dec 12:59 PM | TRX: one market, cause unknown | alarm | 3 min later | looked, no rule fired | -0.02% | +0.13% |  |
-| 30 Dec 12:47 PM | NEAR: one market, cause unknown | alarm | 15 min later | panic_h1 fired on CORE | -0.78% | +3.65% |  |
-| 30 Dec 11:49 AM | ATOM: one market, cause unknown | alarm | 13 min later | looked, no rule fired | -1.19% | -2.23% |  |
-| 30 Dec 11:32 AM | GBPUSD: one market, cause unknown | alarm | 14 min later | looked, no rule fired | BTC +0.06% | BTC -0.66% |  |
