@@ -5485,3 +5485,11 @@ Market now: trend down, volatility high, Asia session
 
 ## 2026-12-31 06:01:12 UTC
 👀 Silver day: WATCH at 42.11. Direction unknown. A big move followed 9% of 262 readings like this, and 15% at other times. hourly volatility is high (90th percentile of the last 3 weeks)
+
+## 2026-12-31 07:01:07 UTC
+👀 Gold day: WATCH at 3,575.00. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1089 readings here
+
+## 2026-12-31 07:01:15 UTC
+⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~50954.8
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
