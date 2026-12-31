@@ -28755,9 +28755,15 @@
      "UNI": 2.09,
      "BTC": 3.65,
      "ETH": 3.8
+    },
+    "24h": {
+     "UNI": -1.64,
+     "BTC": 0.86,
+     "ETH": 1.41
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T2139Z-UNI",
@@ -36251,6 +36257,11 @@
      "HBAR": 0.51,
      "BTC": -0.19,
      "ETH": -0.14
+    },
+    "4h": {
+     "HBAR": 1.12,
+     "BTC": 0.45,
+     "ETH": 0.87
     }
    }
   }
@@ -36381,6 +36392,10 @@
     "1h": {
      "BTC": -0.26,
      "ETH": -0.22
+    },
+    "4h": {
+     "BTC": 0.3,
+     "ETH": 0.69
     }
    }
   }
@@ -36789,6 +36804,85 @@
     "UNI": 4.815,
     "BTC": 49425.0,
     "ETH": 1596.39
+   },
+   "after": {
+    "15m": {
+     "UNI": -0.08,
+     "BTC": -0.0,
+     "ETH": 0.05
+    }
+   }
+  }
+ },
+ {
+  "id": "20261231T2201Z-OIL",
+  "utc": "2026-12-31T22:01:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 19.7,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T22:01:54.093350+00:00",
+   "minutes_after_alarm": 0.9,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": -0.03,
+     "m15": -0.06,
+     "h1": 0.27,
+     "h4": 0.55,
+     "h24": 1.13,
+     "volume_times_usual": 0.5
+    },
+    "ETH": {
+     "m5": 0.0,
+     "m15": -0.11,
+     "h1": 0.55,
+     "h4": 0.84,
+     "h24": 1.73,
+     "volume_times_usual": 0.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.217,
+     "XLM": 0.181,
+     "XRP": 0.177,
+     "FIL": 0.171,
+     "ETH": 0.167
+    },
+    "firing": []
+   },
+   "did": "panic_h1 fired on WLD",
+   "trades": [
+    {
+     "key": "panic_h1|WLDUSDT|2026-12-31T21:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "WLDUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.22206501,
+     "signal_bar": "2026-12-31T21:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2026-12-31T22:01:54.093350+00:00",
+     "price_then": 0.2266,
+     "exit_due": "2027-01-02T01:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2027-01-01T01:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49394.9,
+    "ETH": 1595.51
    },
    "after": {}
   }
