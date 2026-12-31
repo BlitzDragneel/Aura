@@ -24844,7 +24844,7 @@
      "good_until": "2026-12-30T09:00:00+00:00",
      "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null,
+     "result_pct": 3.27,
      "regular_id": "e2e6d6eea3c64503",
      "regular_price": 0.0466,
      "regular_acted_at": "2026-12-30T08:01:40.286092+00:00",
@@ -24866,7 +24866,7 @@
      "good_until": "2026-12-30T09:00:00+00:00",
      "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null,
+     "result_pct": 3.57,
      "regular_id": "03c9cb0098624d87",
      "regular_price": 7.491,
      "regular_acted_at": "2026-12-30T08:01:40.556958+00:00",
@@ -24888,7 +24888,7 @@
      "good_until": "2026-12-30T09:00:00+00:00",
      "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null,
+     "result_pct": 4.7,
      "regular_id": "46cf799d6e4c4239",
      "regular_price": 39.62,
      "regular_acted_at": "2026-12-30T08:01:40.826374+00:00",
@@ -24910,7 +24910,7 @@
      "good_until": "2026-12-30T09:00:00+00:00",
      "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null,
+     "result_pct": 3.59,
      "regular_id": "e117c130bfcd4d99",
      "regular_price": 4.664,
      "regular_acted_at": "2026-12-30T08:01:41.095124+00:00",
@@ -24934,9 +24934,14 @@
     "4h": {
      "BTC": 0.12,
      "ETH": 0.3
+    },
+    "24h": {
+     "BTC": 5.44,
+     "ETH": 4.51
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T0948Z-OIL",
@@ -32316,6 +32321,10 @@
     "1h": {
      "BTC": 0.43,
      "ETH": 0.2
+    },
+    "4h": {
+     "BTC": 0.26,
+     "ETH": 0.04
     }
    }
   }
@@ -32392,6 +32401,11 @@
      "NEAR": -0.91,
      "BTC": 0.43,
      "ETH": 0.2
+    },
+    "4h": {
+     "NEAR": -0.87,
+     "BTC": 0.26,
+     "ETH": 0.04
     }
    }
   }
@@ -32471,6 +32485,11 @@
      "ATOM": 0.32,
      "BTC": 0.43,
      "ETH": 0.2
+    },
+    "4h": {
+     "ATOM": 3.83,
+     "BTC": 0.26,
+     "ETH": 0.04
     }
    }
   }
@@ -32546,6 +32565,11 @@
      "XAG": 0.74,
      "BTC": 0.42,
      "ETH": 0.19
+    },
+    "4h": {
+     "XAG": 0.91,
+     "BTC": 0.25,
+     "ETH": 0.03
     }
    }
   }
@@ -32703,9 +32727,13 @@
      "exit_due": "2027-01-01T08:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-31T08:00:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "09715dfdfeca4835",
+     "regular_price": 0.01171536,
+     "regular_acted_at": "2026-12-31T08:01:26.722064+00:00",
+     "regular_price_then": 0.011522
     },
     {
      "key": "upscout_watch|BNBUSDT|2026-12-31T04:00:00+00:00",
@@ -33576,6 +33604,12 @@
      "ADA": -0.08,
      "BTC": -0.16,
      "ETH": -0.16
+    },
+    "1h": {
+     "LINK": -0.1,
+     "ADA": 0.08,
+     "BTC": 0.56,
+     "ETH": 0.18
     }
    }
   }
@@ -33649,6 +33683,189 @@
      "ETH": 0.21
     }
    }
+  }
+ },
+ {
+  "id": "20261231T0804Z-GBPUSD",
+  "utc": "2026-12-31T08:04:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD",
+   "EURUSD"
+  ],
+  "cause": "one_market",
+  "size": "very_strong",
+  "times_usual": 52.6,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T08:04:19.599866+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "EURUSD": "no candles here for this market",
+    "BTC": {
+     "m5": -0.01,
+     "m15": -0.09,
+     "h1": 0.56,
+     "h4": 0.28,
+     "h24": 5.45,
+     "volume_times_usual": 1.8
+    },
+    "ETH": {
+     "m5": -0.1,
+     "m15": -0.22,
+     "h1": 0.19,
+     "h4": 0.04,
+     "h24": 4.49,
+     "volume_times_usual": 1.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.369,
+     "SEI": 0.303,
+     "LTC": 0.277,
+     "BCH": 0.26,
+     "DOGE": 0.247
+    },
+    "firing": [
+     "ATOM",
+     "SEI"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 51252.5,
+    "ETH": 1645.14
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T0806Z-EURUSD",
+  "utc": "2026-12-31T08:06:00+00:00",
+  "market": "EURUSD",
+  "markets": [
+   "EURUSD",
+   "GBPUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.1,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T08:16:08.968784+00:00",
+   "minutes_after_alarm": 10.1,
+   "saw": {
+    "EURUSD": "no candles here for this market",
+    "GBPUSD": "no candles here for this market",
+    "BTC": {
+     "m5": -0.05,
+     "m15": -0.36,
+     "h1": 0.36,
+     "h4": -0.32,
+     "h24": 5.11,
+     "volume_times_usual": 1.4
+    },
+    "ETH": {
+     "m5": -0.14,
+     "m15": -0.44,
+     "h1": -0.1,
+     "h4": -0.56,
+     "h24": 4.12,
+     "volume_times_usual": 1.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.389,
+     "SEI": 0.291,
+     "LTC": 0.273,
+     "BNB": 0.262,
+     "BCH": 0.262
+    },
+    "firing": [
+     "ATOM",
+     "SEI"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 51053.2,
+    "ETH": 1637.74
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T0810Z-APT",
+  "utc": "2026-12-31T08:10:00+00:00",
+  "market": "APT",
+  "markets": [
+   "APT"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T08:16:08.969794+00:00",
+   "minutes_after_alarm": 6.1,
+   "saw": {
+    "APT": {
+     "m5": 0.09,
+     "m15": -0.57,
+     "h1": -0.36,
+     "h4": -1.68,
+     "h24": -0.03,
+     "volume_times_usual": 3.5
+    },
+    "BTC": {
+     "m5": -0.05,
+     "m15": -0.36,
+     "h1": 0.36,
+     "h4": -0.32,
+     "h24": 5.11,
+     "volume_times_usual": 1.4
+    },
+    "ETH": {
+     "m5": -0.14,
+     "m15": -0.44,
+     "h1": -0.1,
+     "h4": -0.56,
+     "h24": 4.12,
+     "volume_times_usual": 1.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.389,
+     "SEI": 0.291,
+     "LTC": 0.273,
+     "BNB": 0.262,
+     "BCH": 0.262
+    },
+    "firing": [
+     "ATOM",
+     "SEI"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "APT": 0.3326,
+    "BTC": 51053.2,
+    "ETH": 1637.74
+   },
+   "after": {}
   }
  }
 ]
