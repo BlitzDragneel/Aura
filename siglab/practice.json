@@ -31,6 +31,35 @@
    "lots": 0.09,
    "cell": "S3 against",
    "fill": 50223.5515625
+  },
+  {
+   "signal": {
+    "id": "BTCUSD-S2-1798677000000",
+    "symbol": "BTCUSD",
+    "setup": "S2",
+    "side": "buy",
+    "why": "closed above the last 4 hours' high on a wide bar",
+    "state": {
+     "trend": "up",
+     "vol": "high",
+     "shape": "expanding",
+     "session": "Asia",
+     "with_trend": true
+    },
+    "logged_ms": 1798677000000,
+    "ref_price": 50675.9,
+    "stop": 50212.94,
+    "targets": [
+     50944.42,
+     51026.82,
+     51198.12
+    ],
+    "R": 462.957,
+    "basis": null
+   },
+   "placed_ms": 1798677069084,
+   "lots": 0.02,
+   "cell": "S2 with"
   }
  ],
  "closed": [
@@ -1819,6 +1848,11 @@
    "id": "NAS100-S3-1798645500000",
    "ms": 1798647379659,
    "why": "too late: price had passed the stop or first target"
+  },
+  {
+   "id": "BTCUSD-S3-1798677000000",
+   "ms": 1798677069084,
+   "why": "already in a trade on this market"
   }
  ],
  "seen": [
@@ -2008,6 +2042,8 @@
   "NAS100-S3-1798645500000",
   "NAS100-S7-1798645500000",
   "US30-S3-1798645500000",
-  "BTCUSD-S3-1798667100000"
+  "BTCUSD-S3-1798667100000",
+  "BTCUSD-S2-1798677000000",
+  "BTCUSD-S3-1798677000000"
  ]
 }

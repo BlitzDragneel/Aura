@@ -1,8 +1,8 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2026-12-31 00:16 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2026-12-31 00:31 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 949.75 USD** · today +0.00 USD from 0 closed trades · 1 open
+**Balance 949.75 USD** · today +0.00 USD from 0 closed trades · 2 open
 All trades: 61, 54% won, average -0.04R, t -0.46
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
@@ -12,6 +12,7 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 ## Open now
 
 - US30 BUY 0.09 lot, stretch fade, placed 30 Dec 16:01, entry 50223.5515625, SL 50097.21, targets [50234.85, 50252.62, 50296.99]
+- BTCUSD BUY 0.02 lot, breakout, placed 31 Dec 00:31, entry filling, SL 50212.94, targets [50944.42, 51026.82, 51198.12]
 
 ## What it has learned
 
@@ -97,6 +98,7 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 
 ## Not taken, newest first
 
+- 31 Dec 00:31 BTCUSD-S3: already in a trade on this market
 - 30 Dec 16:16 NAS100-S3: too late: price had passed the stop or first target
 - 30 Dec 16:01 NAS100-S7: already in a trade on this market
 - 30 Dec 15:46 US30-S7: benched: big move against the trend keeps losing
@@ -126,4 +128,3 @@ Gold volume-breakout test (E185): 4 of 100 trades closed, average +0.04R. Judged
 - 29 Dec 07:31 XAUUSD-S5: already in a trade on this market
 - 29 Dec 07:01 BTCUSD-S6: already in a trade on this market
 - 29 Dec 07:01 XAUUSD-S6: already in a trade on this market
-- 29 Dec 02:16 XAUUSD-S1: already in a trade on this market

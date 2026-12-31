@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-31T00:16:05.546570+00:00",
+ "asof": "2026-12-31T00:31:02.603047+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3526.0,
-  "bar": "2026-12-31T00:00:00+00:00",
+  "price": 3527.1,
+  "bar": "2026-12-31T00:15:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 3526.0,
-    "ma20": 3531.6099999999997,
-    "ma50": 3535.4640000000004,
-    "slope_atr": -0.31,
-    "bar": "2026-12-31T00:00:00+00:00"
+    "close": 3527.1,
+    "ma20": 3531.1649999999995,
+    "ma50": 3535.18,
+    "slope_atr": -0.57,
+    "bar": "2026-12-31T00:15:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.57,
   "spot": {
-   "price": 3518.21,
-   "bid": 3517.891,
-   "ask": 3518.529,
+   "price": 3520.61,
+   "bid": 3520.291,
+   "ask": 3520.929,
    "spread": 0.638,
-   "age_s": 0,
+   "age_s": 1,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.221
+   "perp_premium_pct": 0.184
   },
   "funding": {
-   "rate": 0.0003364935718408,
+   "rate": 0.0003435086718124,
    "next_time": 1798704000000,
    "source": "okx-swap"
   },
@@ -271,8 +271,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3526.0; volatility regime normal (hourly ATR 0.381% of price, 71.6th percentile).",
-    "Spot XAUUSD 3518.21; the perpetual trades +0.22% from spot."
+    "Price 3527.1; volatility regime normal (hourly ATR 0.381% of price, 71.6th percentile).",
+    "Spot XAUUSD 3520.61; the perpetual trades +0.18% from spot."
    ]
   },
   {
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4459,
+ "runs": 4460,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
