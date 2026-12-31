@@ -1,4 +1,4 @@
-Updated 2026-12-31 07:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-31 08:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,47 +28,8 @@ Updated 2026-12-31 07:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-31T06:00:00+00:00",
- "resting_orders": [
-  {
-   "id": "09715dfdfeca4835",
-   "strategy": "panic_h1",
-   "sym": "HOMEUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 426.790129,
-   "price": 0.01171536,
-   "placed_at": "2026-12-31T05:00:00+00:00",
-   "expires_at": "2026-12-31T08:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 0.00585768,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2026-12-31T04:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r24 -26.8% <= own q10 -7.1%; sigma 3.38%",
-   "valid_for_bars": 3,
-   "ref_price": 0.012535,
-   "tf": "1h",
-   "src_tf": "1h",
-   "written_at": "2026-12-31T05:01:39.029863+00:00",
-   "plan": {
-    "written": "2026-12-31T05:01:39.029872+00:00",
-    "enters": "if it falls to 0.01172 before Dec 31, 4:00 AM",
-    "why": "fell 26.8% in 24 hours, among its own worst tenth of days (7.1% or more). Such falls often overshoot",
-    "out": "at 0.005858 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "41 won, 62 lost, -3.04% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  }
- ],
+ "last_bar": "2026-12-31T07:00:00+00:00",
+ "resting_orders": [],
  "open_positions": [
   {
    "id": "51892f0bfac24d65",
@@ -123,182 +84,6 @@ Updated 2026-12-31 07:46 UTC - paper only, no keys, no real orders
    "entry_bar": "2026-12-01T23:00:00+00:00",
    "tf": "1h",
    "src_tf": "1h"
-  },
-  {
-   "id": "e2e6d6eea3c64503",
-   "strategy": "upscout_watch",
-   "sym": "DOGEUSDT",
-   "side": "long",
-   "qty": 107.296138,
-   "entry": 0.0466,
-   "entry_time": "2026-12-30T08:00:00+00:00",
-   "exit_due": "2026-12-31T08:00:00+00:00",
-   "stop_price": 0.0233,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "market",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "p_up_move 0.329 >= top-2% threshold 0.284",
-   "entry_bar": "2026-12-30T07:00:00+00:00",
-   "tf": "1h",
-   "src_tf": "1h",
-   "plan": {
-    "written": "2026-12-30T08:01:40.258853+00:00",
-    "enters": "at once, near 0.04660",
-    "why": "UpScout ranks it in the top 2% of its readings for a big rise in 24 hours. Only 58 of its picks are scored so far, too few for a hit rate",
-    "out": "at 0.02330 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "65 won, 61 lost, +0.68% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-30T08:01:40.286092+00:00",
-   "entry_late_min": 1.7,
-   "entry_reach_price": 0.0466,
-   "entry_source": "okx-swap",
-   "entry_now_price": 0.04663,
-   "entry_now_source": "okx-swap"
-  },
-  {
-   "id": "03c9cb0098624d87",
-   "strategy": "upscout_watch",
-   "sym": "LINKUSDT",
-   "side": "long",
-   "qty": 0.667468,
-   "entry": 7.491,
-   "entry_time": "2026-12-30T08:00:00+00:00",
-   "exit_due": "2026-12-31T08:00:00+00:00",
-   "stop_price": 3.7455,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "market",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "p_up_move 0.296 >= top-2% threshold 0.284",
-   "entry_bar": "2026-12-30T07:00:00+00:00",
-   "tf": "1h",
-   "src_tf": "1h",
-   "plan": {
-    "written": "2026-12-30T08:01:40.524115+00:00",
-    "enters": "at once, near 7.491",
-    "why": "UpScout ranks it in the top 2% of its readings for a big rise in 24 hours. Only 58 of its picks are scored so far, too few for a hit rate",
-    "out": "at 3.745 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "65 won, 61 lost, +0.68% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-30T08:01:40.556958+00:00",
-   "entry_late_min": 1.7,
-   "entry_reach_price": 7.491,
-   "entry_source": "okx-swap",
-   "entry_now_price": 7.496,
-   "entry_now_source": "okx-swap"
-  },
-  {
-   "id": "46cf799d6e4c4239",
-   "strategy": "upscout_watch",
-   "sym": "LTCUSDT",
-   "side": "long",
-   "qty": 0.126199,
-   "entry": 39.62,
-   "entry_time": "2026-12-30T08:00:00+00:00",
-   "exit_due": "2026-12-31T08:00:00+00:00",
-   "stop_price": 19.81,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "market",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "p_up_move 0.288 >= top-2% threshold 0.284",
-   "entry_bar": "2026-12-30T07:00:00+00:00",
-   "tf": "1h",
-   "src_tf": "1h",
-   "plan": {
-    "written": "2026-12-30T08:01:40.800701+00:00",
-    "enters": "at once, near 39.62",
-    "why": "UpScout ranks it in the top 2% of its readings for a big rise in 24 hours. Only 58 of its picks are scored so far, too few for a hit rate",
-    "out": "at 19.81 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "65 won, 61 lost, +0.68% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-30T08:01:40.826374+00:00",
-   "entry_late_min": 1.7,
-   "entry_reach_price": 39.62,
-   "entry_source": "okx-swap",
-   "entry_now_price": 39.66,
-   "entry_now_source": "okx-swap"
-  },
-  {
-   "id": "e117c130bfcd4d99",
-   "strategy": "upscout_watch",
-   "sym": "ETCUSDT",
-   "side": "long",
-   "qty": 1.072042,
-   "entry": 4.664,
-   "entry_time": "2026-12-30T08:00:00+00:00",
-   "exit_due": "2026-12-31T08:00:00+00:00",
-   "stop_price": 2.332,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "market",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "p_up_move 0.307 >= top-2% threshold 0.284",
-   "entry_bar": "2026-12-30T07:00:00+00:00",
-   "tf": "1h",
-   "src_tf": "1h",
-   "plan": {
-    "written": "2026-12-30T08:01:41.069788+00:00",
-    "enters": "at once, near 4.664",
-    "why": "UpScout ranks it in the top 2% of its readings for a big rise in 24 hours. Only 58 of its picks are scored so far, too few for a hit rate",
-    "out": "at 2.332 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "65 won, 61 lost, +0.68% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   },
-   "entry_acted_at": "2026-12-30T08:01:41.095124+00:00",
-   "entry_late_min": 1.7,
-   "entry_reach_price": 4.664,
-   "entry_source": "okx-swap",
-   "entry_now_price": 4.667,
-   "entry_now_source": "okx-swap"
   },
   {
    "id": "04166cb985024cbc",
@@ -789,34 +574,141 @@ Updated 2026-12-31 07:46 UTC - paper only, no keys, no real orders
    "entry_source": "okx-swap",
    "entry_now_price": 0.11063,
    "entry_now_source": "okx-swap"
-  }
- ],
- "closed_trades": 958,
- "today_pnl_paper": 0.283395,
- "recent_log": [
-  {
-   "t": "2026-12-31T06:01:37Z",
-   "event": "ignored_busy",
-   "rule": "upscout_watch",
-   "sym": "ATOMUSDT",
-   "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2026-12-31T07:01:20Z",
+   "id": "09715dfdfeca4835",
+   "strategy": "panic_h1",
+   "sym": "HOMEUSDT",
+   "side": "long",
+   "qty": 426.790129,
+   "entry": 0.01171536,
+   "entry_time": "2026-12-31T08:00:00+00:00",
+   "exit_due": "2027-01-01T08:00:00+00:00",
+   "stop_price": 0.00585768,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "limit",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "open",
+   "exit": null,
+   "exit_time": null,
+   "exit_reason": "",
+   "pnl_usdt": null,
+   "note": "r24 -26.8% <= own q10 -7.1%; sigma 3.38%",
+   "entry_bar": "2026-12-31T07:00:00+00:00",
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-31T05:01:39.029872+00:00",
+    "enters": "if it falls to 0.01172 before Dec 31, 4:00 AM",
+    "why": "fell 26.8% in 24 hours, among its own worst tenth of days (7.1% or more). Such falls often overshoot",
+    "out": "at 0.005858 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "41 won, 62 lost, -3.04% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   },
+   "entry_acted_at": "2026-12-31T08:01:26.722064+00:00",
+   "entry_late_min": 1.4,
+   "entry_reach_price": 0.011522,
+   "entry_source": "okx-swap",
+   "entry_now_price": 0.011428,
+   "entry_now_source": "okx-swap",
+   "order_written_at": "2026-12-31T05:01:39.029863+00:00",
+   "fill_until": "2026-12-31T08:00:00+00:00",
+   "order_written": "before"
+  },
+  {
+   "id": "7272547297a845cb",
+   "strategy": "upscout_watch",
+   "sym": "SEIUSDT",
+   "side": "long",
+   "qty": 160.92694,
+   "entry": 0.03107,
+   "entry_time": "2026-12-31T08:00:00+00:00",
+   "exit_due": "2027-01-01T08:00:00+00:00",
+   "stop_price": 0.015535,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "market",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "open",
+   "exit": null,
+   "exit_time": null,
+   "exit_reason": "",
+   "pnl_usdt": null,
+   "note": "p_up_move 0.291 >= top-2% threshold 0.284",
+   "entry_bar": "2026-12-31T07:00:00+00:00",
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2026-12-31T08:01:29.652811+00:00",
+    "enters": "at once, near 0.03107",
+    "why": "UpScout ranks it in the top 2% of its readings for a big rise in 24 hours. Only 66 of its picks are scored so far, too few for a hit rate",
+    "out": "at 0.01554 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "70 won, 61 lost, +0.81% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   },
+   "entry_acted_at": "2026-12-31T08:01:29.676540+00:00",
+   "entry_late_min": 1.5,
+   "entry_reach_price": 0.03107,
+   "entry_source": "okx-swap",
+   "entry_now_price": 0.03127,
+   "entry_now_source": "okx-swap"
+  }
+ ],
+ "closed_trades": 962,
+ "today_pnl_paper": 1.0395729999999999,
+ "recent_log": [
+  {
+   "t": "2026-12-31T08:01:27Z",
+   "event": "closed",
+   "mode": "paper",
+   "strategy": "upscout_watch",
+   "sym": "LTCUSDT",
+   "price": 41.52,
+   "reason": "time",
+   "pnl_usdt": 0.234778
+  },
+  {
+   "t": "2026-12-31T08:01:27Z",
+   "event": "closed",
+   "mode": "paper",
+   "strategy": "upscout_watch",
+   "sym": "ETCUSDT",
+   "price": 4.836,
+   "reason": "time",
+   "pnl_usdt": 0.179391
+  },
+  {
+   "t": "2026-12-31T08:01:27Z",
    "event": "ignored_busy",
    "rule": "panic_h1",
    "sym": "HOMEUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2026-12-31T07:01:20Z",
-   "event": "ignored_busy",
+   "t": "2026-12-31T08:01:27Z",
+   "event": "refused",
+   "mode": "paper",
    "rule": "panic_h1",
-   "sym": "TAOUSDT",
-   "note": "the rule already holds this coin (as in the research)"
+   "sym": "PIEVERSEUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
   },
   {
-   "t": "2026-12-31T07:01:20Z",
+   "t": "2026-12-31T08:01:27Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -826,7 +718,7 @@ Updated 2026-12-31 07:46 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-31T07:01:20Z",
+   "t": "2026-12-31T08:01:27Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -836,45 +728,45 @@ Updated 2026-12-31 07:46 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2026-12-31T07:01:20Z",
+   "t": "2026-12-31T08:01:27Z",
    "event": "ignored_busy",
    "rule": "panic_h1",
    "sym": "BASEDUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2026-12-31T07:01:20Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "AVNTUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-31T07:01:20Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "METISUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2026-12-31T07:01:22Z",
-   "event": "ignored_busy",
-   "rule": "upscout_watch",
-   "sym": "LTCUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-31T07:01:22Z",
+   "t": "2026-12-31T08:01:29Z",
    "event": "ignored_busy",
    "rule": "upscout_watch",
    "sym": "ATOMUSDT",
    "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-31T08:01:29Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "upscout_watch",
+   "sym": "SEIUSDT",
+   "kind": "market",
+   "qty": 160.92694,
+   "price": null,
+   "ref": 0.03107,
+   "stop": 0.015535,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2026-12-31T09:00:00+00:00",
+   "why": "p_up_move 0.291 >= top-2% threshold 0.284"
+  },
+  {
+   "t": "2026-12-31T08:01:29Z",
+   "event": "filled",
+   "mode": "paper",
+   "strategy": "upscout_watch",
+   "sym": "SEIUSDT",
+   "qty": 160.92694,
+   "price": 0.03107,
+   "exit_due": "2027-01-01T08:00:00+00:00",
+   "stop": 0.015535
   }
  ]
 }
