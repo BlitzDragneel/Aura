@@ -1,13 +1,13 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 06:30 UTC
+Updated 2026-12-31 06:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 45 | 0.008 | 0.06 | 0.689 | PROMISING |
 | ADAUSD S2 | 45 | -0.024 | -0.22 | 0.689 | PAPER |
 | ADAUSD S3 | 39 | 0.032 | 0.25 | 0.692 | PROMISING |
-| ADAUSD S4 | 46 | -0.198 | -1.8 | 0.609 | PAPER |
+| ADAUSD S4 | 47 | -0.191 | -1.78 | 0.617 | PAPER |
 | ADAUSD S5 | 22 | 0.161 | 0.92 | 0.727 | PROMISING |
 | ADAUSD S6 | 33 | -0.252 | -1.95 | 0.576 | PAPER |
 | ADAUSD S7 | 19 | 0.145 | 0.78 | 0.737 | PROMISING |
@@ -116,7 +116,7 @@ Updated 2026-12-31 06:30 UTC
 - 31 Dec 05:45 XRPUSD buy S1 @ 0.7659 SL 0.75805 → open
 - 31 Dec 05:30 DOGEUSD buy S4 @ 0.04798 SL 0.047373 → open
 - 31 Dec 05:15 SUIUSD buy S4 @ 0.5712 SL 0.562093 → open
-- 31 Dec 04:00 ADAUSD sell S4 @ 0.1297 SL 0.131586 → open
+- 31 Dec 04:00 ADAUSD sell S4 @ 0.1297 SL 0.131586 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 285 closed, avg -0.10R, 66% won.
 - 31 Dec 03:45 ETHUSD buy S4 @ 1643.57 SL 1622.43 → open
 - 31 Dec 03:15 LTCUSD buy S4 @ 40.59 SL 40.169 → closed TP3 +0.79R. TP3 after 66 min (best 1.2R, worst -0.1R). Lesson so far: fib pullback with the trend: 343 closed, avg -0.01R, 65% won.
 - 31 Dec 03:15 AVAXUSD buy S4 @ 5.719 SL 5.6477 → open
