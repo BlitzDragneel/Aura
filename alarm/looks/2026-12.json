@@ -24211,7 +24211,8 @@
      "good_until": "2026-12-30T05:35:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -24235,9 +24236,15 @@
      "ADA": 0.16,
      "BTC": 0.04,
      "ETH": -0.06
+    },
+    "24h": {
+     "ADA": 3.7,
+     "BTC": 5.07,
+     "ETH": 4.34
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T0739Z-TIA",
@@ -32715,6 +32722,298 @@
      "ETH": -0.07
     }
    }
+  }
+ },
+ {
+  "id": "20261231T0533Z-XAG",
+  "utc": "2026-12-31T05:33:00+00:00",
+  "market": "XAG",
+  "markets": [
+   "XAG"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T05:46:09.215083+00:00",
+   "minutes_after_alarm": 13.2,
+   "saw": {
+    "XAG": {
+     "m5": 0.07,
+     "m15": 0.19,
+     "h1": -0.52,
+     "h4": 3.53,
+     "h24": 0.94,
+     "volume_times_usual": 28.2
+    },
+    "BTC": {
+     "m5": -0.03,
+     "m15": 0.13,
+     "h1": 0.05,
+     "h4": 0.86,
+     "h24": 5.27,
+     "volume_times_usual": 0.9
+    },
+    "ETH": {
+     "m5": -0.07,
+     "m15": 0.22,
+     "h1": 0.18,
+     "h4": 0.78,
+     "h24": 4.75,
+     "volume_times_usual": 1.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.381,
+     "DOGE": 0.335,
+     "SUI": 0.333,
+     "ADA": 0.322,
+     "LTC": 0.313
+    },
+    "firing": [
+     "BNB",
+     "DOGE",
+     "ADA",
+     "LINK",
+     "LTC",
+     "ATOM",
+     "ETC",
+     "SUI",
+     "XLM"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "XAG": 41.94,
+    "BTC": 51224.9,
+    "ETH": 1647.56
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T0536Z-TRX",
+  "utc": "2026-12-31T05:36:00+00:00",
+  "market": "TRX",
+  "markets": [
+   "TRX"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.2,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T05:46:09.216638+00:00",
+   "minutes_after_alarm": 10.2,
+   "saw": {
+    "TRX": {
+     "m5": 0.01,
+     "m15": 0.01,
+     "h1": -0.1,
+     "h4": -0.16,
+     "h24": 0.07,
+     "volume_times_usual": 1.5
+    },
+    "BTC": {
+     "m5": -0.03,
+     "m15": 0.13,
+     "h1": 0.05,
+     "h4": 0.86,
+     "h24": 5.27,
+     "volume_times_usual": 0.9
+    },
+    "ETH": {
+     "m5": -0.07,
+     "m15": 0.22,
+     "h1": 0.18,
+     "h4": 0.78,
+     "h24": 4.75,
+     "volume_times_usual": 1.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.381,
+     "DOGE": 0.335,
+     "SUI": 0.333,
+     "ADA": 0.322,
+     "LTC": 0.313
+    },
+    "firing": [
+     "BNB",
+     "DOGE",
+     "ADA",
+     "LINK",
+     "LTC",
+     "ATOM",
+     "ETC",
+     "SUI",
+     "XLM"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "TRX": 0.28615,
+    "BTC": 51224.9,
+    "ETH": 1647.56
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T0539Z-OP",
+  "utc": "2026-12-31T05:39:00+00:00",
+  "market": "OP",
+  "markets": [
+   "OP"
+  ],
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 15.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T05:39:15.744234+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "OP": {
+     "m5": 0.25,
+     "m15": 0.07,
+     "h1": 0.57,
+     "h4": 0.06,
+     "h24": 8.92,
+     "volume_times_usual": 0.7
+    },
+    "BTC": {
+     "m5": 0.06,
+     "m15": -0.16,
+     "h1": 0.01,
+     "h4": 0.28,
+     "h24": 5.42,
+     "volume_times_usual": 1.3
+    },
+    "ETH": {
+     "m5": 0.23,
+     "m15": 0.15,
+     "h1": 0.25,
+     "h4": 0.55,
+     "h24": 5.02,
+     "volume_times_usual": 1.1
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.373,
+     "LINK": 0.326,
+     "DOGE": 0.322,
+     "ADA": 0.32,
+     "LTC": 0.318
+    },
+    "firing": [
+     "BNB",
+     "DOGE",
+     "ADA",
+     "AVAX",
+     "LINK",
+     "LTC",
+     "ATOM",
+     "ETC",
+     "SUI",
+     "XLM"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "OP": 0.06731,
+    "BTC": 51196.1,
+    "ETH": 1647.96
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T0545Z-own-OP",
+  "utc": "2026-12-31T05:45:00+00:00",
+  "market": "OP",
+  "markets": [
+   "OP"
+  ],
+  "source": "candles",
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 17.9,
+  "moves": {
+   "OP": -2.21
+  },
+  "look": {
+   "looked_at": "2026-12-31T05:46:09.217905+00:00",
+   "minutes_after_alarm": 1.2,
+   "saw": {
+    "OP": {
+     "m5": 0.11,
+     "m15": -1.86,
+     "h1": -1.58,
+     "h4": -1.66,
+     "h24": 6.24,
+     "volume_times_usual": 15.5
+    },
+    "BTC": {
+     "m5": -0.03,
+     "m15": 0.13,
+     "h1": 0.05,
+     "h4": 0.86,
+     "h24": 5.27,
+     "volume_times_usual": 0.9
+    },
+    "ETH": {
+     "m5": -0.07,
+     "m15": 0.22,
+     "h1": 0.18,
+     "h4": 0.78,
+     "h24": 4.75,
+     "volume_times_usual": 1.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.381,
+     "DOGE": 0.335,
+     "SUI": 0.333,
+     "ADA": 0.322,
+     "LTC": 0.313
+    },
+    "firing": [
+     "BNB",
+     "DOGE",
+     "ADA",
+     "LINK",
+     "LTC",
+     "ATOM",
+     "ETC",
+     "SUI",
+     "XLM"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "OP": 0.06588,
+    "BTC": 51224.9,
+    "ETH": 1647.56
+   },
+   "after": {}
   }
  }
 ]
