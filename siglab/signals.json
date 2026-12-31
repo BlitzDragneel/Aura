@@ -142528,14 +142528,22 @@
     62.49
    ],
    "R": 0.6736,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-31",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 61.73,
+   "outcome": "SL",
+   "R_ladder": -1.054,
+   "R_tp1": -1.054,
+   "pips": -116.8,
+   "closed_ms": 1798681320000,
+   "source": "binance-perp-1m",
+   "review": "Stopped out after 27 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 195 closed, avg +0.14R, 73% won."
   },
   {
    "id": "XRPUSD-S7-1798679700000",
@@ -142559,14 +142567,22 @@
     0.781043
    ],
    "R": 0.0071786,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-31",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 0.7739,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.089,
+   "R_tp1": 0.395,
+   "pips": 8.2,
+   "closed_ms": 1798680660000,
+   "source": "binance-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 117 closed, avg -0.16R, 60% won."
   },
   {
    "id": "DOGEUSD-S7-1798679700000",
@@ -142590,14 +142606,22 @@
     0.04866
    ],
    "R": 0.0005607,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2026-12-31",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 0.04815,
+   "outcome": "SL",
+   "R_ladder": -1.049,
+   "R_tp1": -1.049,
+   "pips": -128.7,
+   "closed_ms": 1798681440000,
+   "source": "binance-perp-1m",
+   "review": "Stopped out after 29 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 195 closed, avg +0.14R, 73% won."
   },
   {
    "id": "SUIUSD-S7-1798679700000",
@@ -142637,6 +142661,37 @@
    "closed_ms": 1798680060000,
    "source": "okx-perp-1m",
    "review": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 116 closed, avg -0.16R, 60% won."
+  },
+  {
+   "id": "SOLUSD-S4-1798681500000",
+   "symbol": "SOLUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "up",
+    "vol": "high",
+    "shape": "expanding",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798681500000,
+   "ref_price": 61.0,
+   "stop": 60.326,
+   "targets": [
+    61.37,
+    61.57,
+    61.788
+   ],
+   "R": 0.6736,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-31",
+   "grade_at_issue": "PROMISING"
   }
  ],
  "sent_day": {},
@@ -142916,11 +142971,11 @@
     "grade": "PROMISING"
    },
    "DOGEUSD S7": {
-    "n": 24,
-    "avg_R": -0.137,
-    "t": -0.94,
-    "win": 0.667,
-    "total_R": -3.29,
+    "n": 25,
+    "avg_R": -0.174,
+    "t": -1.2,
+    "win": 0.64,
+    "total_R": -4.34,
     "grade": "PAPER"
    },
    "ETHUSD S1": {
@@ -143196,11 +143251,11 @@
     "grade": "PAPER"
    },
    "SOLUSD S7": {
-    "n": 20,
-    "avg_R": 0.103,
-    "t": 0.62,
-    "win": 0.75,
-    "total_R": 2.06,
+    "n": 21,
+    "avg_R": 0.048,
+    "t": 0.29,
+    "win": 0.714,
+    "total_R": 1.01,
     "grade": "PROMISING"
    },
    "SUIUSD S1": {
@@ -143476,11 +143531,11 @@
     "grade": "PAPER"
    },
    "XRPUSD S7": {
-    "n": 19,
-    "avg_R": -0.07,
-    "t": -0.4,
-    "win": 0.684,
-    "total_R": -1.33,
+    "n": 20,
+    "avg_R": -0.062,
+    "t": -0.37,
+    "win": 0.7,
+    "total_R": -1.24,
     "grade": "PAPER"
    }
   },
@@ -143528,21 +143583,21 @@
     "total_R": -25.16
    },
    "S7": {
-    "n": 312,
-    "avg_R": 0.028,
-    "t": 0.58,
-    "win": 0.679,
-    "total_R": 8.69
+    "n": 315,
+    "avg_R": 0.021,
+    "t": 0.44,
+    "win": 0.676,
+    "total_R": 6.67
    }
   },
   "all": {
-   "n": 3604,
+   "n": 3607,
    "avg_R": -0.016,
-   "t": -1.18,
+   "t": -1.22,
    "win": 0.664,
-   "total_R": -56.98
+   "total_R": -58.99
   },
-  "open": 7
+  "open": 5
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -144008,11 +144063,11 @@
    "total_R": -4.62
   },
   "S7 | Asia": {
-   "n": 87,
-   "avg_R": 0.182,
-   "t": 2.54,
-   "win": 0.805,
-   "total_R": 15.83
+   "n": 90,
+   "avg_R": 0.154,
+   "t": 2.13,
+   "win": 0.789,
+   "total_R": 13.82
   },
   "S7 | London": {
    "n": 33,
@@ -144029,11 +144084,11 @@
    "total_R": -16.25
   },
   "S7 | against trend": {
-   "n": 117,
-   "avg_R": -0.162,
-   "t": -2.18,
-   "win": 0.598,
-   "total_R": -18.94
+   "n": 118,
+   "avg_R": -0.16,
+   "t": -2.17,
+   "win": 0.602,
+   "total_R": -18.85
   },
   "S7 | compressed": {
    "n": 15,
@@ -144043,11 +144098,11 @@
    "total_R": -4.42
   },
   "S7 | expanding": {
-   "n": 116,
-   "avg_R": 0.09,
-   "t": 1.07,
-   "win": 0.707,
-   "total_R": 10.48
+   "n": 119,
+   "avg_R": 0.071,
+   "t": 0.85,
+   "win": 0.697,
+   "total_R": 8.46
   },
   "S7 | late": {
    "n": 37,
@@ -144064,11 +144119,11 @@
    "total_R": 2.63
   },
   "S7 | vol high": {
-   "n": 138,
-   "avg_R": 0.129,
-   "t": 1.69,
-   "win": 0.717,
-   "total_R": 17.79
+   "n": 141,
+   "avg_R": 0.112,
+   "t": 1.48,
+   "win": 0.709,
+   "total_R": 15.78
   },
   "S7 | vol low": {
    "n": 11,
@@ -144085,15 +144140,24 @@
    "total_R": -4.66
   },
   "S7 | with trend": {
-   "n": 195,
-   "avg_R": 0.142,
-   "t": 2.3,
-   "win": 0.728,
-   "total_R": 27.63
+   "n": 197,
+   "avg_R": 0.13,
+   "t": 2.11,
+   "win": 0.721,
+   "total_R": 25.52
   }
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
+  "S4 against": {
+   "state": "muted",
+   "n": 117,
+   "avg_R": -0.09,
+   "t": -1.51,
+   "win": 0.59,
+   "total_R": -10.54,
+   "signals": 284
+  },
   "S7 against": {
    "state": "muted",
    "n": 48,
@@ -144101,7 +144165,7 @@
    "t": -1.57,
    "win": 0.521,
    "total_R": -7.61,
-   "signals": 117
+   "signals": 118
   },
   "S2 against": {
    "state": "muted",
@@ -144111,15 +144175,6 @@
    "win": 0.5,
    "total_R": -31.5,
    "signals": 271
-  },
-  "S4 against": {
-   "state": "muted",
-   "n": 117,
-   "avg_R": -0.09,
-   "t": -1.51,
-   "win": 0.59,
-   "total_R": -10.54,
-   "signals": 284
   }
  },
  "adapt_log": [
