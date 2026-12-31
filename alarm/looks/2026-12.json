@@ -36018,6 +36018,12 @@
      "XAU": -0.05,
      "BTC": 0.03,
      "ETH": -0.12
+    },
+    "4h": {
+     "XAG": 0.02,
+     "XAU": -0.06,
+     "BTC": 0.1,
+     "ETH": -0.01
     }
    }
   }
@@ -36081,6 +36087,10 @@
     "1h": {
      "BTC": 0.03,
      "ETH": -0.12
+    },
+    "4h": {
+     "BTC": 0.1,
+     "ETH": -0.01
     }
    }
   }
@@ -36571,6 +36581,60 @@
      "ETH": 0.0
     }
    }
+  }
+ },
+ {
+  "id": "20261231T2058Z-US100",
+  "utc": "2026-12-31T20:58:00+00:00",
+  "market": "US100",
+  "markets": [
+   "US100"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T21:04:07.364487+00:00",
+   "minutes_after_alarm": 6.1,
+   "saw": {
+    "US100": "no candles here for this market",
+    "BTC": {
+     "m5": 0.12,
+     "m15": 0.06,
+     "h1": -0.11,
+     "h4": 0.24,
+     "h24": 2.07,
+     "volume_times_usual": 1.0
+    },
+    "ETH": {
+     "m5": 0.15,
+     "m15": 0.08,
+     "h1": -0.28,
+     "h4": 0.0,
+     "h24": 1.86,
+     "volume_times_usual": 1.1
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.214,
+     "ATOM": 0.176,
+     "XLM": 0.172,
+     "FIL": 0.153,
+     "HBAR": 0.15
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49259.8,
+    "ETH": 1586.71
+   },
+   "after": {}
   }
  }
 ]
