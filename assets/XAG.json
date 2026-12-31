@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2026-12-31T13:01:20.898406+00:00",
+ "asof": "2026-12-31T13:15:54.743577+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.09,
-  "bar": "2026-12-31T12:45:00+00:00",
+  "price": 42.07,
+  "bar": "2026-12-31T13:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 42.09,
-    "ma20": 42.17700000000001,
-    "ma50": 41.8438,
-    "slope_atr": -0.47,
-    "bar": "2026-12-31T12:45:00+00:00"
+    "close": 42.07,
+    "ma20": 42.171,
+    "ma50": 41.87440000000001,
+    "slope_atr": -0.45,
+    "bar": "2026-12-31T13:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -93,18 +93,18 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.68,
   "spot": {
-   "price": 41.97815,
-   "bid": 41.9577,
-   "ask": 41.9986,
-   "spread": 0.0409,
+   "price": 41.9929,
+   "bid": 41.9707,
+   "ask": 42.0151,
+   "spread": 0.0444,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.266
+   "perp_premium_pct": 0.184
   },
   "funding": {
-   "rate": 0.0001317266608603,
+   "rate": 0.0001240858723099,
    "next_time": 1798732800000,
    "source": "okx-swap"
   },
@@ -126,7 +126,7 @@
      "n": 119,
      "like": true,
      "all": 0.138,
-     "all_n": 1095
+     "all_n": 1096
     }
    },
    "swing": {
@@ -142,11 +142,11 @@
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.55/0.47 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.202,
-     "n": 198,
+     "rate": 0.206,
+     "n": 199,
      "like": true,
      "all": 0.283,
-     "all_n": 1075
+     "all_n": 1076
     }
    }
   }
@@ -271,8 +271,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.09; volatility regime extreme (hourly ATR 0.974% of price, 95.9th percentile).",
-    "Spot XAGUSD 41.98; the perpetual trades +0.27% from spot."
+    "Price 42.07; volatility regime extreme (hourly ATR 0.974% of price, 95.9th percentile).",
+    "Spot XAGUSD 41.99; the perpetual trades +0.18% from spot."
    ]
   },
   {
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4512,
+ "runs": 4513,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
