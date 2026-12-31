@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 9:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 9:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -17,11 +17,11 @@ Last 30 days: 271 alarms, 62 with a rule firing, 246 early paper trades, average
 | 30 Dec 8:59 PM | ETH, BCH, LTC, ETC: a slow big move | strong | 3 min later | upscout_watch fired on ADA, AVAX, BCH, PEPE |  |  |  |
 | 30 Dec 8:58 PM | BCH, ETH, LTC, ETC: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 30 Dec 8:35 PM | AAVE, ADA: several coins together, cause unknown | strong | 11 min later | looked, no rule fired |  |  |  |
-| 30 Dec 8:32 PM | AAVE: one market, cause unknown | strong | 4 min later | looked, no rule fired |  |  |  |
-| 30 Dec 8:29 PM | BTC, HBAR, DOGE, ADA and 11 more: a slow big move | strong | 2 min later | looked, no rule fired |  |  |  |
-| 30 Dec 8:28 PM | BTC, AVAX, DOGE, ADA and 12 more: traders being forced out | strong | 3 min later | looked, no rule fired |  |  |  |
-| 30 Dec 8:26 PM | AVAX, BTC, DOGE, ADA and 5 more: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
-| 30 Dec 8:20 PM | PEPE, NEAR: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired |  |  |  |
+| 30 Dec 8:32 PM | AAVE: one market, cause unknown | strong | 4 min later | looked, no rule fired | -0.42% |  |  |
+| 30 Dec 8:29 PM | BTC, HBAR, DOGE, ADA and 11 more: a slow big move | strong | 2 min later | looked, no rule fired | +1.53% |  |  |
+| 30 Dec 8:28 PM | BTC, AVAX, DOGE, ADA and 12 more: traders being forced out | strong | 3 min later | looked, no rule fired | +1.53% |  |  |
+| 30 Dec 8:26 PM | AVAX, BTC, DOGE, ADA and 5 more: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +2.89% |  |  |
+| 30 Dec 8:20 PM | PEPE, NEAR: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired | -0.17% |  |  |
 | 30 Dec 8:01 PM | NEAR, OP, UNI, AAVE: a big day under way | strong | 1 min later | looked, no rule fired | +1.10% |  |  |
 | 30 Dec 7:45 PM | AAVE: a big day under way | strong | 1 min later | looked, no rule fired | +2.60% |  |  |
 | 30 Dec 6:20 PM | AAVE, ATOM, LINK, AVAX and 4 more: several coins together, cause unknown | strong | 11 min later | looked, no rule fired | +0.43% |  |  |
@@ -32,7 +32,7 @@ Last 30 days: 271 alarms, 62 with a rule firing, 246 early paper trades, average
 | 30 Dec 6:09 PM | ARB, OP, APT: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -1.18% |  |  |
 | 30 Dec 6:08 PM | OP, GBPUSD, APT, ARB: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.30% |  |  |
 | 30 Dec 6:06 PM | GBPUSD, OP: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | BTC +0.10% |  |  |
-| 30 Dec 5:39 PM | UNI: one market, cause unknown | strong | 0 min later | looked, no rule fired | +0.84% |  |  |
+| 30 Dec 5:39 PM | UNI: one market, cause unknown | strong | 0 min later | looked, no rule fired | +0.84% | +3.21% |  |
 | 30 Dec 5:36 PM | UNI: one market, cause unknown | alarm | 10 min later | looked, no rule fired | +0.37% |  |  |
 | 30 Dec 4:23 PM | US100: one market, cause unknown | alarm | 8 min later | looked, no rule fired | BTC +0.68% | BTC +4.78% |  |
 | 30 Dec 4:16 PM | OIL: one market, cause unknown | alarm | 0 min later | looked, no rule fired | BTC +0.04% | BTC +3.19% |  |
