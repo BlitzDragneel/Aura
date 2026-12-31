@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 14:01 UTC
+Updated 2026-12-31 14:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -88,11 +88,11 @@ Updated 2026-12-31 14:01 UTC
 | US30 S5 | 15 | 0.39 | 1.37 | 0.733 | PROMISING |
 | US30 S6 | 14 | 0.226 | 0.71 | 0.714 | PAPER |
 | US30 S7 | 14 | 0.254 | 0.54 | 0.429 | PAPER |
-| XAGUSD S1 | 45 | -0.023 | -0.21 | 0.6 | PAPER |
+| XAGUSD S1 | 46 | -0.007 | -0.06 | 0.609 | PAPER |
 | XAGUSD S2 | 46 | -0.267 | -2.58 | 0.5 | PAPER |
 | XAGUSD S3 | 44 | 0.03 | 0.3 | 0.636 | PROMISING |
 | XAGUSD S4 | 47 | -0.214 | -2.31 | 0.511 | PAPER |
-| XAGUSD S5 | 28 | -0.061 | -0.5 | 0.607 | PAPER |
+| XAGUSD S5 | 29 | -0.035 | -0.29 | 0.621 | PAPER |
 | XAGUSD S6 | 34 | -0.289 | -2.53 | 0.618 | PAPER |
 | XAGUSD S7 | 25 | -0.251 | -1.61 | 0.52 | PAPER |
 | XAUUSD S1 | 46 | 0.121 | 1.23 | 0.761 | PROMISING |
@@ -116,9 +116,9 @@ Updated 2026-12-31 14:01 UTC
 - 31 Dec 14:00 ADAUSD buy S5 @ 0.1306 SL 0.129086 → open
 - 31 Dec 14:00 XRPUSD buy S5 @ 0.7601 SL 0.75315 → open
 - 31 Dec 14:00 SOLUSD buy S5 @ 62.67 SL 61.979 → open
-- 31 Dec 14:00 XAGUSD buy S5 @ 42.51 SL 42.066 → open
+- 31 Dec 14:00 XAGUSD buy S5 @ 42.51 SL 42.066 → closed TP3 +0.68R. TP3 after 10 min (best 1.1R, worst -0.1R). Lesson so far: session drive with the trend: 217 closed, avg +0.08R, 70% won.
 - 31 Dec 11:45 LINKUSD buy S1 @ 7.714 SL 7.6136 → open
-- 31 Dec 11:30 XAGUSD buy S1 @ 42.19 SL 41.804 → open
+- 31 Dec 11:30 XAGUSD buy S1 @ 42.19 SL 41.804 → closed TP3 +0.74R. TP3 after 151 min (best 1.3R, worst -0.8R). Lesson so far: trend pullback with the trend: 621 closed, avg +0.01R, 66% won.
 - 31 Dec 10:00 LTCUSD buy S1 @ 41.44 SL 41.009 → open
 - 31 Dec 10:00 ADAUSD buy S1 @ 0.1294 SL 0.127693 → open
 - 31 Dec 08:00 LINKUSD sell S4 @ 7.766 SL 7.8671 → closed TP2+BE +0.34R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 286 closed, avg -0.10R, 66% won.
