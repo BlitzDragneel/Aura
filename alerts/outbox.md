@@ -5509,3 +5509,6 @@ Market now: trend up, volatility normal, London session
 
 ## 2026-12-31 09:01:10 UTC
 👀 Silver day: WATCH at 42.20. Direction unknown. A big move followed 9% of 263 readings like this, and 15% at other times. hourly volatility is high (90th percentile of the last 3 weeks)
+
+## 2026-12-31 10:01:06 UTC
+👀 Gold day: WATCH at 3,572.00. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1092 readings here
