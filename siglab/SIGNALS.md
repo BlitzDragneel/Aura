@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 07:01 UTC
+Updated 2026-12-31 07:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -14,7 +14,7 @@ Updated 2026-12-31 07:01 UTC
 | AVAXUSD S1 | 45 | 0.026 | 0.2 | 0.667 | PROMISING |
 | AVAXUSD S2 | 46 | 0.149 | 1.28 | 0.761 | PROMISING |
 | AVAXUSD S3 | 46 | 0.028 | 0.24 | 0.696 | PROMISING |
-| AVAXUSD S4 | 45 | 0.062 | 0.53 | 0.711 | PROMISING |
+| AVAXUSD S4 | 46 | 0.063 | 0.55 | 0.717 | PROMISING |
 | AVAXUSD S5 | 29 | -0.151 | -1.14 | 0.655 | PAPER |
 | AVAXUSD S6 | 33 | -0.068 | -0.44 | 0.606 | PAPER |
 | AVAXUSD S7 | 22 | 0.029 | 0.16 | 0.682 | PROMISING |
@@ -28,14 +28,14 @@ Updated 2026-12-31 07:01 UTC
 | BTCUSD S1 | 45 | -0.081 | -0.65 | 0.6 | PAPER |
 | BTCUSD S2 | 46 | 0.079 | 0.82 | 0.783 | PROMISING |
 | BTCUSD S3 | 42 | -0.195 | -1.55 | 0.548 | PAPER |
-| BTCUSD S4 | 46 | 0.118 | 0.97 | 0.717 | PROMISING |
+| BTCUSD S4 | 47 | 0.123 | 1.04 | 0.723 | PROMISING |
 | BTCUSD S5 | 27 | 0.028 | 0.17 | 0.667 | PROMISING |
 | BTCUSD S6 | 33 | 0.089 | 0.62 | 0.697 | PROMISING |
 | BTCUSD S7 | 22 | 0.015 | 0.09 | 0.682 | PROMISING |
 | DOGEUSD S1 | 45 | 0.206 | 1.77 | 0.778 | PROMISING |
 | DOGEUSD S2 | 46 | 0.086 | 0.77 | 0.739 | PROMISING |
 | DOGEUSD S3 | 45 | 0.016 | 0.13 | 0.667 | PROMISING |
-| DOGEUSD S4 | 45 | -0.097 | -0.81 | 0.622 | PAPER |
+| DOGEUSD S4 | 46 | -0.093 | -0.79 | 0.63 | PAPER |
 | DOGEUSD S5 | 25 | -0.081 | -0.46 | 0.6 | PAPER |
 | DOGEUSD S6 | 33 | 0.021 | 0.15 | 0.697 | PROMISING |
 | DOGEUSD S7 | 25 | -0.174 | -1.2 | 0.64 | PAPER |
@@ -93,7 +93,7 @@ Updated 2026-12-31 07:01 UTC
 | XAGUSD S3 | 44 | 0.03 | 0.3 | 0.636 | PROMISING |
 | XAGUSD S4 | 47 | -0.214 | -2.31 | 0.511 | PAPER |
 | XAGUSD S5 | 28 | -0.061 | -0.5 | 0.607 | PAPER |
-| XAGUSD S6 | 33 | -0.299 | -2.55 | 0.606 | PAPER |
+| XAGUSD S6 | 34 | -0.289 | -2.53 | 0.618 | PAPER |
 | XAGUSD S7 | 25 | -0.251 | -1.61 | 0.52 | PAPER |
 | XAUUSD S1 | 46 | 0.121 | 1.23 | 0.761 | PROMISING |
 | XAUUSD S2 | 46 | -0.2 | -2.04 | 0.587 | PAPER |
@@ -123,21 +123,21 @@ Updated 2026-12-31 07:01 UTC
 - 31 Dec 07:00 SOLUSD buy S6 @ 61.04 SL 60.34 → open
 - 31 Dec 07:00 ETHUSD buy S6 @ 1642.04 SL 1622.81 → open
 - 31 Dec 07:00 BTCUSD buy S6 @ 50954.8 SL 50364.91 → open
-- 31 Dec 07:00 XAGUSD buy S6 @ 42.31 SL 41.932 → open
+- 31 Dec 07:00 XAGUSD buy S6 @ 42.31 SL 41.932 → closed TP1+BE +0.05R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 330 closed, avg -0.01R, 68% won.
 - 31 Dec 07:00 XAUUSD sell S6 @ 3575.0 SL 3589.54 → open
 - 31 Dec 06:00 SUIUSD buy S1 @ 0.5705 SL 0.561464 → open
 - 31 Dec 05:45 XRPUSD buy S1 @ 0.7659 SL 0.75805 → open
-- 31 Dec 05:30 DOGEUSD buy S4 @ 0.04798 SL 0.047373 → open
+- 31 Dec 05:30 DOGEUSD buy S4 @ 0.04798 SL 0.047373 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 346 closed, avg -0.00R, 66% won.
 - 31 Dec 05:15 SUIUSD buy S4 @ 0.5712 SL 0.562093 → open
 - 31 Dec 04:00 ADAUSD sell S4 @ 0.1297 SL 0.131586 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 285 closed, avg -0.10R, 66% won.
 - 31 Dec 03:45 ETHUSD buy S4 @ 1643.57 SL 1622.43 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 344 closed, avg -0.01R, 65% won.
 - 31 Dec 03:15 LTCUSD buy S4 @ 40.59 SL 40.169 → closed TP3 +0.79R. TP3 after 66 min (best 1.2R, worst -0.1R). Lesson so far: fib pullback with the trend: 343 closed, avg -0.01R, 65% won.
-- 31 Dec 03:15 AVAXUSD buy S4 @ 5.719 SL 5.6477 → open
+- 31 Dec 03:15 AVAXUSD buy S4 @ 5.719 SL 5.6477 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 346 closed, avg -0.00R, 66% won.
 - 31 Dec 03:00 XAGUSD buy S7 @ 41.76 SL 41.372 → closed TP3 +0.60R. TP3 after 107 min (best 1.1R, worst -0.7R). Lesson so far: big move against the trend: 119 closed, avg -0.16R, 60% won.
 - 31 Dec 03:00 XAUUSD buy S7 @ 3573.9 SL 3557.54 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 118 closed, avg -0.16R, 60% won.
 - 31 Dec 02:45 XAGUSD sell S3 @ 40.93 SL 41.24 → closed SL -1.10R. Stopped out after 1 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 251 closed, avg -0.03R, 64% won.
 - 31 Dec 02:45 XAUUSD sell S3 @ 3551.9 SL 3566.37 → closed SL -1.01R. Stopped out after 6 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). Lesson so far: stretch fade with the trend: 251 closed, avg -0.03R, 64% won.
-- 31 Dec 02:15 BTCUSD buy S4 @ 50883.6 SL 50300.71 → open
+- 31 Dec 02:15 BTCUSD buy S4 @ 50883.6 SL 50300.71 → closed TP2+BE +0.36R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 346 closed, avg -0.00R, 66% won.
 - 31 Dec 02:00 XRPUSD buy S4 @ 0.7662 SL 0.758443 → closed TP2+BE +0.29R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 284 closed, avg -0.10R, 66% won.
 - 31 Dec 01:45 SOLUSD buy S4 @ 61.0 SL 60.326 → closed TP2+BE +0.43R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 344 closed, avg -0.01R, 65% won.
 - 31 Dec 01:15 SUIUSD buy S7 @ 0.5727 SL 0.564229 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 116 closed, avg -0.16R, 60% won.
