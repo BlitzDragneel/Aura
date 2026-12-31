@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 11:31 UTC
+Updated 2026-12-31 11:40 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -58,7 +58,7 @@ Updated 2026-12-31 11:31 UTC
 | LTCUSD S3 | 41 | -0.024 | -0.18 | 0.659 | PAPER |
 | LTCUSD S4 | 47 | 0.028 | 0.24 | 0.681 | PROMISING |
 | LTCUSD S5 | 29 | -0.276 | -2.12 | 0.586 | PAPER |
-| LTCUSD S6 | 33 | -0.068 | -0.47 | 0.636 | PAPER |
+| LTCUSD S6 | 34 | -0.061 | -0.43 | 0.647 | PAPER |
 | LTCUSD S7 | 19 | 0.412 | 2.67 | 0.895 | PROMISING |
 | NAS100 S1 | 16 | 0.323 | 1.32 | 0.812 | PROMISING |
 | NAS100 S2 | 13 | 0.012 | 0.08 | 0.615 | PAPER |
@@ -129,7 +129,7 @@ Updated 2026-12-31 11:31 UTC
 - 31 Dec 07:30 BTCUSD buy S1 @ 51094.9 SL 50505.01 → open
 - 31 Dec 07:30 XAUUSD sell S5 @ 3569.5 SL 3584.04 → open
 - 31 Dec 07:00 SUIUSD buy S6 @ 0.5699 SL 0.560986 → closed SL -1.04R. Stopped out after 146 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 334 closed, avg -0.01R, 68% won.
-- 31 Dec 07:00 LTCUSD sell S6 @ 41.41 SL 41.849 → open
+- 31 Dec 07:00 LTCUSD sell S6 @ 41.41 SL 41.849 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 127 closed, avg -0.15R, 54% won.
 - 31 Dec 07:00 LINKUSD buy S6 @ 7.774 SL 7.6726 → closed SL -1.05R. Stopped out after 145 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 334 closed, avg -0.01R, 68% won.
 - 31 Dec 07:00 AVAXUSD buy S6 @ 5.736 SL 5.6699 → closed SL -1.05R. Stopped out after 145 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 334 closed, avg -0.01R, 68% won.
 - 31 Dec 07:00 ADAUSD buy S6 @ 0.1294 SL 0.127664 → open
