@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 07:31 UTC
+Updated 2026-12-31 07:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2026-12-31 07:31 UTC
 
 ## Latest signals
 
+- 31 Dec 07:45 AVAXUSD buy S1 @ 5.753 SL 5.6869 → open
+- 31 Dec 07:45 SOLUSD buy S1 @ 61.27 SL 60.57 → open
 - 31 Dec 07:30 LINKUSD sell S5 @ 7.75 SL 7.8514 → open
 - 31 Dec 07:30 DOGEUSD buy S1 @ 0.04802 SL 0.047441 → open
 - 31 Dec 07:30 BNBUSD buy S5 @ 475.81 SL 471.41 → open
@@ -170,5 +172,3 @@ Updated 2026-12-31 07:31 UTC
 - 31 Dec 00:30 LTCUSD buy S2 @ 40.45 SL 40.091 → closed TP3 +0.80R. TP3 after 30 min (best 2.0R, worst -0.5R). Lesson so far: breakout against the trend: 270 closed, avg -0.12R, 63% won.
 - 31 Dec 00:30 LINKUSD buy S7 @ 7.722 SL 7.6323 → closed TP3 +0.76R. TP3 after 25 min (best 1.3R, worst -0.0R). Lesson so far: big move with the trend: 189 closed, avg +0.12R, 72% won.
 - 31 Dec 00:30 AVAXUSD sell S3 @ 5.705 SL 5.7615 → closed SL -1.06R. Stopped out after 21 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 328 closed, avg -0.06R, 66% won.
-- 31 Dec 00:30 AVAXUSD buy S2 @ 5.705 SL 5.6485 → closed TP3 +0.78R. TP3 after 24 min (best 1.3R, worst -0.0R). Lesson so far: breakout with the trend: 350 closed, avg +0.11R, 75% won.
-- 31 Dec 00:30 ADAUSD sell S3 @ 0.1279 SL 0.129386 → closed SL -1.05R. Stopped out after 25 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 328 closed, avg -0.06R, 66% won.
