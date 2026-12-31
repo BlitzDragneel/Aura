@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 30 Dec 10:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 30 Dec 10:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -10,12 +10,12 @@ Last 30 days: 271 alarms, 62 with a rule firing, 246 early paper trades, average
 |---|---|---|---|---|---|---|---|
 | 30 Dec 9:13 PM | OIL: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 30 Dec 9:10 PM | DOT, BTC, LTC: several coins together, cause unknown | strong | 6 min later | looked, no rule fired |  |  |  |
-| 30 Dec 9:07 PM | BTC, TRX: traders being forced out | strong | 1 min later | looked, no rule fired |  |  |  |
+| 30 Dec 9:07 PM | BTC, TRX: traders being forced out | strong | 1 min later | looked, no rule fired | -1.72% |  |  |
 | 30 Dec 9:06 PM | TRX, BTC: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
-| 30 Dec 9:03 PM | ETH, SOL, BNB, XRP and 16 more: traders being forced out | strong | 5 min later | looked, no rule fired |  |  |  |
-| 30 Dec 9:00 PM | ETC, BCH, ETH, LTC: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired |  |  |  |
-| 30 Dec 8:59 PM | ETH, BCH, LTC, ETC: a slow big move | strong | 3 min later | upscout_watch fired on ADA, AVAX, BCH, PEPE |  |  |  |
-| 30 Dec 8:58 PM | BCH, ETH, LTC, ETC: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
+| 30 Dec 9:03 PM | ETH, SOL, BNB, XRP and 16 more: traders being forced out | strong | 5 min later | looked, no rule fired | -0.76% |  |  |
+| 30 Dec 9:00 PM | ETC, BCH, ETH, LTC: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired | -0.56% |  |  |
+| 30 Dec 8:59 PM | ETH, BCH, LTC, ETC: a slow big move | strong | 3 min later | upscout_watch fired on ADA, AVAX, BCH, PEPE | +0.29% |  |  |
+| 30 Dec 8:58 PM | BCH, ETH, LTC, ETC: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +0.45% |  |  |
 | 30 Dec 8:35 PM | AAVE, ADA: several coins together, cause unknown | strong | 11 min later | looked, no rule fired | -0.78% |  |  |
 | 30 Dec 8:32 PM | AAVE: one market, cause unknown | strong | 4 min later | looked, no rule fired | -0.42% |  |  |
 | 30 Dec 8:29 PM | BTC, HBAR, DOGE, ADA and 11 more: a slow big move | strong | 2 min later | looked, no rule fired | +1.53% |  |  |
