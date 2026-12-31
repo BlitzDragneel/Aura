@@ -36,9 +36,9 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Right now
 
-- Price 42.35; volatility regime active (hourly ATR 0.929% of price, 92.6th percentile).
+- Price 42.39; volatility regime active (hourly ATR 0.929% of price, 92.6th percentile).
 - CME daily break (21-22 UTC): spot quotes pause.
-- Spot XAGUSD 42.27; the perpetual trades +0.19% from spot.
+- Spot XAGUSD 42.27 (stale: market closed).
 
 ## My calls so far
 
