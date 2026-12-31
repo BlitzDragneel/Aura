@@ -32646,6 +32646,11 @@
      "ATOM": 0.87,
      "BTC": 0.12,
      "ETH": -0.03
+    },
+    "4h": {
+     "ATOM": 5.21,
+     "BTC": -0.32,
+     "ETH": -0.56
     }
    }
   }
@@ -33741,7 +33746,12 @@
     "BTC": 51252.5,
     "ETH": 1645.14
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "BTC": -0.39,
+     "ETH": -0.45
+    }
+   }
   }
  },
  {
@@ -33864,6 +33874,71 @@
     "APT": 0.3326,
     "BTC": 51053.2,
     "ETH": 1637.74
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T0825Z-XAG",
+  "utc": "2026-12-31T08:25:00+00:00",
+  "market": "XAG",
+  "markets": [
+   "XAG"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.2,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T08:31:19.816356+00:00",
+   "minutes_after_alarm": 6.3,
+   "saw": {
+    "XAG": {
+     "m5": 0.07,
+     "m15": 0.45,
+     "h1": 0.05,
+     "h4": 0.67,
+     "h24": 2.54,
+     "volume_times_usual": 4.0
+    },
+    "BTC": {
+     "m5": -0.13,
+     "m15": 0.16,
+     "h1": 0.08,
+     "h4": 0.11,
+     "h24": 5.05,
+     "volume_times_usual": 1.4
+    },
+    "ETH": {
+     "m5": -0.05,
+     "m15": 0.23,
+     "h1": -0.22,
+     "h4": -0.05,
+     "h24": 4.29,
+     "volume_times_usual": 1.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.389,
+     "SEI": 0.291,
+     "LTC": 0.273,
+     "BNB": 0.262,
+     "BCH": 0.262
+    },
+    "firing": [
+     "ATOM",
+     "SEI"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "XAG": 42.38,
+    "BTC": 51134.8,
+    "ETH": 1641.58
    },
    "after": {}
   }
