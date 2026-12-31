@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 930.58,
+ "balance": 935.28,
  "open": [
   {
    "signal": {
@@ -31,66 +31,6 @@
    "lots": 0.09,
    "cell": "S3 against",
    "fill": 50223.5515625
-  },
-  {
-   "signal": {
-    "id": "XAUUSD-S6-1798700400000",
-    "symbol": "XAUUSD",
-    "setup": "S6",
-    "side": "sell",
-    "why": "with the 3-day drift",
-    "state": {
-     "trend": "down",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798700400000,
-    "ref_price": 3575.0,
-    "stop": 3589.54,
-    "targets": [
-     3565.3,
-     3559.8,
-     3551.71
-    ],
-    "R": 14.536,
-    "basis": null
-   },
-   "placed_ms": 1798700475917,
-   "lots": 0.01,
-   "cell": "S6 with",
-   "fill": 3576.6
-  },
-  {
-   "signal": {
-    "id": "BTCUSD-S6-1798700400000",
-    "symbol": "BTCUSD",
-    "setup": "S6",
-    "side": "buy",
-    "why": "with the 3-day drift",
-    "state": {
-     "trend": "up",
-     "vol": "normal",
-     "shape": "compressed",
-     "session": "Asia",
-     "with_trend": true
-    },
-    "logged_ms": 1798700400000,
-    "ref_price": 50954.8,
-    "stop": 50364.91,
-    "targets": [
-     51260.95,
-     51378.34,
-     51597.78
-    ],
-    "R": 589.886,
-    "basis": null
-   },
-   "placed_ms": 1798700475917,
-   "lots": 0.01,
-   "cell": "S6 with",
-   "fill": 50890.6
   }
  ],
  "closed": [
@@ -1366,6 +1306,44 @@
    "R": 0.313,
    "why_in": "pulled back half of a strong up-leg",
    "why_out": "Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 346 closed, avg -0.00R, 66% won."
+  },
+  {
+   "id": "XAUUSD-S6-1798700400000",
+   "symbol": "XAUUSD",
+   "side": "sell",
+   "setup": "S6",
+   "cell": "S6 with",
+   "lots": 0.01,
+   "placed_ms": 1798700475917,
+   "fill": 3576.6,
+   "stop": 3589.54,
+   "outcome": "TP1+BE",
+   "closed_ms": 1798709100000,
+   "pips": 35.7,
+   "usd": 3.57,
+   "balance": 934.15,
+   "R": 0.246,
+   "why_in": "with the 3-day drift",
+   "why_out": "Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 338 closed, avg -0.03R, 67% won."
+  },
+  {
+   "id": "BTCUSD-S6-1798700400000",
+   "symbol": "BTCUSD",
+   "side": "buy",
+   "setup": "S6",
+   "cell": "S6 with",
+   "lots": 0.01,
+   "placed_ms": 1798700475917,
+   "fill": 50890.6,
+   "stop": 50364.91,
+   "outcome": "TP1+BE",
+   "closed_ms": 1798708740000,
+   "pips": 113.4,
+   "usd": 1.13,
+   "balance": 935.28,
+   "R": 0.192,
+   "why_in": "with the 3-day drift",
+   "why_out": "Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 338 closed, avg -0.03R, 67% won."
   }
  ],
  "skipped": [
