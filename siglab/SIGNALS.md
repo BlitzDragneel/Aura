@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 02:01 UTC
+Updated 2026-12-31 02:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -89,7 +89,7 @@ Updated 2026-12-31 02:01 UTC
 | US30 S6 | 14 | 0.226 | 0.71 | 0.714 | PAPER |
 | US30 S7 | 14 | 0.254 | 0.54 | 0.429 | PAPER |
 | XAGUSD S1 | 45 | -0.023 | -0.21 | 0.6 | PAPER |
-| XAGUSD S2 | 45 | -0.249 | -2.39 | 0.511 | PAPER |
+| XAGUSD S2 | 46 | -0.267 | -2.58 | 0.5 | PAPER |
 | XAGUSD S3 | 43 | 0.057 | 0.57 | 0.651 | PROMISING |
 | XAGUSD S4 | 47 | -0.214 | -2.31 | 0.511 | PAPER |
 | XAGUSD S5 | 28 | -0.061 | -0.5 | 0.607 | PAPER |
@@ -112,13 +112,14 @@ Updated 2026-12-31 02:01 UTC
 
 ## Latest signals
 
+- 31 Dec 02:15 BTCUSD buy S4 @ 50883.6 SL 50300.71 → open
 - 31 Dec 02:00 XRPUSD buy S4 @ 0.7662 SL 0.758443 → open
 - 31 Dec 01:45 SOLUSD buy S4 @ 61.0 SL 60.326 → open
 - 31 Dec 01:15 SUIUSD buy S7 @ 0.5727 SL 0.564229 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 116 closed, avg -0.16R, 60% won.
 - 31 Dec 01:15 DOGEUSD buy S7 @ 0.04812 SL 0.047559 → closed SL -1.05R. Stopped out after 29 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 195 closed, avg +0.14R, 73% won.
 - 31 Dec 01:15 XRPUSD buy S7 @ 0.7739 SL 0.766721 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 117 closed, avg -0.16R, 60% won.
 - 31 Dec 01:15 SOLUSD buy S7 @ 61.72 SL 61.046 → closed SL -1.05R. Stopped out after 27 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 195 closed, avg +0.14R, 73% won.
-- 31 Dec 01:15 XAGUSD sell S2 @ 40.37 SL 40.676 → open
+- 31 Dec 01:15 XAGUSD sell S2 @ 40.37 SL 40.676 → closed SL -1.10R. Stopped out after 50 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 354 closed, avg +0.12R, 75% won.
 - 31 Dec 01:15 XAUUSD sell S2 @ 3522.3 SL 3535.79 → closed SL -1.01R. Stopped out after 15 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: breakout with the trend: 353 closed, avg +0.12R, 75% won.
 - 31 Dec 01:00 XAGUSD sell S4 @ 40.47 SL 40.776 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 341 closed, avg -0.01R, 65% won.
 - 31 Dec 01:00 XAUUSD sell S1 @ 3527.1 SL 3540.59 → closed TP1+BE +0.21R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 615 closed, avg +0.01R, 66% won.
@@ -171,4 +172,3 @@ Updated 2026-12-31 02:01 UTC
 - 30 Dec 07:30 ETHUSD sell S5 @ 1566.61 SL 1579.2 → closed SL -1.08R. Stopped out after 87 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). Lesson so far: session drive with the trend: 211 closed, avg +0.08R, 70% won.
 - 30 Dec 07:15 US30 sell S2 @ 50446.66 SL 50547.55 → closed TP1+BE +0.18R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 265 closed, avg -0.13R, 62% won.
 - 30 Dec 07:15 NAS100 buy S4 @ 27828.9 SL 27761.49 → closed TP2+BE +0.63R. Reached TP2 then came back to the entry (best 1.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 283 closed, avg -0.11R, 65% won.
-- 30 Dec 07:15 NAS100 sell S1 @ 27828.9 SL 27896.31 → closed TP1+BE +0.17R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 613 closed, avg +0.01R, 67% won.

@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 950.23,
+ "balance": 934.43,
  "open": [
   {
    "signal": {
@@ -34,33 +34,32 @@
   },
   {
    "signal": {
-    "id": "XAGUSD-S2-1798679700000",
-    "symbol": "XAGUSD",
-    "setup": "S2",
-    "side": "sell",
-    "why": "closed below the last 4 hours' low on a wide bar",
+    "id": "BTCUSD-S4-1798683300000",
+    "symbol": "BTCUSD",
+    "setup": "S4",
+    "side": "buy",
+    "why": "pulled back half of a strong up-leg",
     "state": {
-     "trend": "down",
-     "vol": "low",
-     "shape": "compressed",
+     "trend": "up",
+     "vol": "high",
+     "shape": "normal",
      "session": "Asia",
      "with_trend": true
     },
-    "logged_ms": 1798679700000,
-    "ref_price": 40.37,
-    "stop": 40.676,
+    "logged_ms": 1798683300000,
+    "ref_price": 50883.6,
+    "stop": 50300.71,
     "targets": [
-     40.19,
-     40.08,
-     39.832
+     51169.8,
+     51258.4,
+     51469.99
     ],
-    "R": 0.3057,
+    "R": 582.893,
     "basis": null
    },
-   "placed_ms": 1798679776666,
+   "placed_ms": 1798683360645,
    "lots": 0.01,
-   "cell": "S2 with",
-   "fill": 40.39
+   "cell": "S4 with"
   }
  ],
  "closed": [
@@ -1279,6 +1278,25 @@
    "R": -0.77,
    "why_in": "closed below the last 4 hours' low on a wide bar",
    "why_out": "Stopped out after 13 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: breakout with the trend: 354 closed, avg +0.12R, 75% won."
+  },
+  {
+   "id": "XAGUSD-S2-1798679700000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S2",
+   "cell": "S2 with",
+   "lots": 0.01,
+   "placed_ms": 1798679776666,
+   "fill": 40.39,
+   "stop": 40.676,
+   "outcome": "SL",
+   "closed_ms": 1798682700000,
+   "pips": -31.6,
+   "usd": -15.8,
+   "balance": 934.43,
+   "R": -1.034,
+   "why_in": "closed below the last 4 hours' low on a wide bar",
+   "why_out": "Stopped out after 48 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 355 closed, avg +0.11R, 75% won."
   }
  ],
  "skipped": [
@@ -2123,6 +2141,7 @@
   "XAUUSD-S1-1798678800000",
   "XAGUSD-S4-1798678800000",
   "XAUUSD-S2-1798679700000",
-  "XAGUSD-S2-1798679700000"
+  "XAGUSD-S2-1798679700000",
+  "BTCUSD-S4-1798683300000"
  ]
 }

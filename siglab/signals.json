@@ -142495,7 +142495,7 @@
     39.832
    ],
    "R": 0.3057,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
@@ -142504,7 +142504,15 @@
    "day": "2026-12-31",
    "grade_at_issue": "PAPER",
    "sent": true,
-   "plan_sent": false
+   "plan_sent": false,
+   "fill": 40.37,
+   "outcome": "SL",
+   "R_ladder": -1.098,
+   "R_tp1": -1.098,
+   "pips": -33.6,
+   "closed_ms": 1798682700000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 50 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 354 closed, avg +0.12R, 75% won."
   },
   {
    "id": "SOLUSD-S7-1798679700000",
@@ -142723,6 +142731,39 @@
    ],
    "day": "2026-12-31",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "BTCUSD-S4-1798683300000",
+   "symbol": "BTCUSD",
+   "setup": "S4",
+   "side": "buy",
+   "why": "pulled back half of a strong up-leg",
+   "state": {
+    "trend": "up",
+    "vol": "high",
+    "shape": "normal",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798683300000,
+   "ref_price": 50883.6,
+   "stop": 50300.71,
+   "targets": [
+    51169.8,
+    51258.4,
+    51469.99
+   ],
+   "R": 582.893,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2026-12-31",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -143410,11 +143451,11 @@
     "grade": "PAPER"
    },
    "XAGUSD S2": {
-    "n": 45,
-    "avg_R": -0.249,
-    "t": -2.39,
-    "win": 0.511,
-    "total_R": -11.2,
+    "n": 46,
+    "avg_R": -0.267,
+    "t": -2.58,
+    "win": 0.5,
+    "total_R": -12.3,
     "grade": "PAPER"
    },
    "XAGUSD S3": {
@@ -143579,11 +143620,11 @@
     "total_R": 8.17
    },
    "S2": {
-    "n": 625,
-    "avg_R": 0.015,
-    "t": 0.51,
-    "win": 0.698,
-    "total_R": 9.61
+    "n": 626,
+    "avg_R": 0.014,
+    "t": 0.45,
+    "win": 0.696,
+    "total_R": 8.52
    },
    "S3": {
     "n": 583,
@@ -143622,11 +143663,11 @@
    }
   },
   "all": {
-   "n": 3607,
-   "avg_R": -0.016,
-   "t": -1.22,
+   "n": 3608,
+   "avg_R": -0.017,
+   "t": -1.25,
    "win": 0.664,
-   "total_R": -58.99
+   "total_R": -60.09
   },
   "open": 6
  },
@@ -143709,11 +143750,11 @@
    "total_R": 8.17
   },
   "S2 | Asia": {
-   "n": 442,
-   "avg_R": 0.037,
-   "t": 1.06,
-   "win": 0.715,
-   "total_R": 16.56
+   "n": 443,
+   "avg_R": 0.035,
+   "t": 0.98,
+   "win": 0.713,
+   "total_R": 15.46
   },
   "S2 | London": {
    "n": 120,
@@ -143737,11 +143778,11 @@
    "total_R": -31.88
   },
   "S2 | compressed": {
-   "n": 256,
-   "avg_R": -0.003,
-   "t": -0.07,
-   "win": 0.68,
-   "total_R": -0.87
+   "n": 257,
+   "avg_R": -0.008,
+   "t": -0.16,
+   "win": 0.677,
+   "total_R": -1.97
   },
   "S2 | expanding": {
    "n": 53,
@@ -143772,11 +143813,11 @@
    "total_R": -1.78
   },
   "S2 | vol low": {
-   "n": 130,
-   "avg_R": 0.005,
-   "t": 0.08,
-   "win": 0.677,
-   "total_R": 0.64
+   "n": 131,
+   "avg_R": -0.003,
+   "t": -0.05,
+   "win": 0.672,
+   "total_R": -0.45
   },
   "S2 | vol normal": {
    "n": 389,
@@ -143786,11 +143827,11 @@
    "total_R": 10.75
   },
   "S2 | with trend": {
-   "n": 354,
-   "avg_R": 0.117,
-   "t": 2.93,
-   "win": 0.751,
-   "total_R": 41.5
+   "n": 355,
+   "avg_R": 0.114,
+   "t": 2.85,
+   "win": 0.749,
+   "total_R": 40.4
   },
   "S3 | Asia": {
    "n": 276,
@@ -144180,15 +144221,6 @@
  },
  "scout_last": "2026-11-16T19:00:00+00:00",
  "adapt": {
-  "S2 against": {
-   "state": "muted",
-   "n": 136,
-   "avg_R": -0.232,
-   "t": -3.83,
-   "win": 0.5,
-   "total_R": -31.5,
-   "signals": 271
-  },
   "S4 against": {
    "state": "muted",
    "n": 117,
@@ -144206,6 +144238,15 @@
    "win": 0.521,
    "total_R": -7.61,
    "signals": 118
+  },
+  "S2 against": {
+   "state": "muted",
+   "n": 136,
+   "avg_R": -0.232,
+   "t": -3.83,
+   "win": 0.5,
+   "total_R": -31.5,
+   "signals": 271
   }
  },
  "adapt_log": [
