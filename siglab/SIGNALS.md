@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 13:31 UTC
+Updated 2026-12-31 13:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -99,7 +99,7 @@ Updated 2026-12-31 13:31 UTC
 | XAUUSD S2 | 46 | -0.2 | -2.04 | 0.587 | PAPER |
 | XAUUSD S3 | 45 | -0.02 | -0.23 | 0.756 | PAPER |
 | XAUUSD S4 | 46 | 0.043 | 0.43 | 0.696 | PROMISING |
-| XAUUSD S5 | 30 | 0.024 | 0.19 | 0.733 | PROMISING |
+| XAUUSD S5 | 31 | 0.03 | 0.24 | 0.742 | PROMISING |
 | XAUUSD S6 | 34 | -0.007 | -0.06 | 0.706 | PAPER |
 | XAUUSD S7 | 26 | 0.023 | 0.19 | 0.769 | PROMISING |
 | XRPUSD S1 | 46 | 0.191 | 1.61 | 0.761 | PROMISING |
@@ -128,7 +128,7 @@ Updated 2026-12-31 13:31 UTC
 - 31 Dec 07:30 ETHUSD buy S1 @ 1645.2 SL 1625.97 → open
 - 31 Dec 07:30 BTCUSD buy S5 @ 51094.9 SL 50505.01 → open
 - 31 Dec 07:30 BTCUSD buy S1 @ 51094.9 SL 50505.01 → open
-- 31 Dec 07:30 XAUUSD sell S5 @ 3569.5 SL 3584.04 → open
+- 31 Dec 07:30 XAUUSD sell S5 @ 3569.5 SL 3584.04 → closed TP1+BE +0.21R. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: session drive with the trend: 216 closed, avg +0.08R, 70% won.
 - 31 Dec 07:00 SUIUSD buy S6 @ 0.5699 SL 0.560986 → closed SL -1.04R. Stopped out after 146 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 334 closed, avg -0.01R, 68% won.
 - 31 Dec 07:00 LTCUSD sell S6 @ 41.41 SL 41.849 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 127 closed, avg -0.15R, 54% won.
 - 31 Dec 07:00 LINKUSD buy S6 @ 7.774 SL 7.6726 → closed SL -1.05R. Stopped out after 145 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 334 closed, avg -0.01R, 68% won.
