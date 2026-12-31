@@ -1,13 +1,15 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 4:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 5:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 296 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
+Last 30 days: 298 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 31 Dec 4:54 AM | BCH: one market, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
+| 31 Dec 4:48 AM | ATOM: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 31 Dec 4:25 AM | XAG: one market, cause unknown | alarm | 6 min later | looked, no rule fired |  |  |  |
 | 31 Dec 4:10 AM | APT: one market, cause unknown | alarm | 6 min later | looked, no rule fired |  |  |  |
 | 31 Dec 4:06 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 296 alarms, 64 with a rule firing, 251 early paper trades, average
 | 30 Dec 8:29 PM | BTC, HBAR, DOGE, ADA and 11 more: a slow big move | strong | 2 min later | looked, no rule fired | +1.53% | +0.80% |  |
 | 30 Dec 8:28 PM | BTC, AVAX, DOGE, ADA and 12 more: traders being forced out | strong | 3 min later | looked, no rule fired | +1.53% | +0.80% |  |
 | 30 Dec 8:26 PM | AVAX, BTC, DOGE, ADA and 5 more: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +2.89% | +1.16% |  |
-| 30 Dec 8:20 PM | PEPE, NEAR: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired | -0.17% | -1.99% |  |
-| 30 Dec 8:01 PM | NEAR, OP, UNI, AAVE: a big day under way | strong | 1 min later | looked, no rule fired | +1.10% | +4.00% |  |
