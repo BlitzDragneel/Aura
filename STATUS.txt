@@ -1,4 +1,4 @@
-Updated 2026-12-31 05:46 UTC - paper only, no keys, no real orders
+Updated 2026-12-31 06:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2026-12-31 05:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2026-12-31T04:00:00+00:00",
+ "last_bar": "2026-12-31T05:00:00+00:00",
  "resting_orders": [
   {
    "id": "09715dfdfeca4835",
@@ -798,34 +798,6 @@ Updated 2026-12-31 05:46 UTC - paper only, no keys, no real orders
    "t": "2026-12-31T05:01:41Z",
    "event": "ignored_busy",
    "rule": "upscout_watch",
-   "sym": "DOGEUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-31T05:01:41Z",
-   "event": "ignored_busy",
-   "rule": "upscout_watch",
-   "sym": "ADAUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-31T05:01:41Z",
-   "event": "ignored_busy",
-   "rule": "upscout_watch",
-   "sym": "LINKUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-31T05:01:41Z",
-   "event": "ignored_busy",
-   "rule": "upscout_watch",
-   "sym": "LTCUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2026-12-31T05:01:41Z",
-   "event": "ignored_busy",
-   "rule": "upscout_watch",
    "sym": "ATOMUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
@@ -889,6 +861,37 @@ Updated 2026-12-31 05:46 UTC - paper only, no keys, no real orders
    "price": 0.11064,
    "exit_due": "2027-01-01T05:00:00+00:00",
    "stop": 0.05532
+  },
+  {
+   "t": "2026-12-31T06:01:35Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "HOMEUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-31T06:01:35Z",
+   "event": "ignored_busy",
+   "rule": "panic_h1",
+   "sym": "TAOUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2026-12-31T06:01:35Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "YBUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2026-12-31T06:01:37Z",
+   "event": "ignored_busy",
+   "rule": "upscout_watch",
+   "sym": "ATOMUSDT",
+   "note": "the rule already holds this coin (as in the research)"
   }
  ]
 }
