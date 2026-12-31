@@ -1,13 +1,15 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 12:30 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 12:45 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 314 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
+Last 30 days: 316 alarms, 64 with a rule firing, 251 early paper trades, average +2.26% after fees on 24 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 31 Dec 12:45 PM | GBPUSD: one market, cause unknown | alarm | 1 min later | looked, no rule fired |  |  |  |
+| 31 Dec 12:35 PM | XAG, XAU: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired |  |  |  |
 | 31 Dec 12:30 PM | OP, PEPE: a big day under way | strong | 1 min later | looked, no rule fired |  |  |  |
 | 31 Dec 12:10 PM | DOT: one market, cause unknown | alarm | 6 min later | looked, no rule fired |  |  |  |
 | 31 Dec 11:44 AM | AAVE, TIA: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired |  |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 314 alarms, 64 with a rule firing, 251 early paper trades, average
 | 31 Dec 12:03 AM | XAG: a slow big move | strong | 0 min later | looked, no rule fired | +0.74% | +0.91% |  |
 | 31 Dec 12:01 AM | ATOM: a big day under way | strong | 1 min later | looked, no rule fired | +0.32% | +3.83% |  |
 | 30 Dec 11:56 PM | NEAR: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.91% | -0.87% |  |
-| 30 Dec 11:51 PM | OIL: one market, cause unknown | alarm | 11 min later | upscout_watch fired on ATOM | BTC +0.43% | BTC +0.26% |  |
-| 30 Dec 11:16 PM | PEPE: one market, cause unknown | alarm | 0 min later | looked, no rule fired | +0.68% | -1.38% |  |
