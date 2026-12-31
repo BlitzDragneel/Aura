@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2026-12-31T11:01:07.659629+00:00",
+ "asof": "2026-12-31T11:16:00.926994+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3557.2,
-  "bar": "2026-12-31T10:45:00+00:00",
+  "price": 3561.0,
+  "bar": "2026-12-31T11:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 3557.2,
-    "ma20": 3568.7650000000003,
-    "ma50": 3558.4119999999994,
-    "slope_atr": -0.45,
-    "bar": "2026-12-31T10:45:00+00:00"
+    "close": 3561.0,
+    "ma20": 3568.225,
+    "ma50": 3558.9040000000005,
+    "slope_atr": -0.46,
+    "bar": "2026-12-31T11:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -93,15 +93,15 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.57,
   "spot": {
-   "price": 3551.6955,
-   "bid": 3551.378,
-   "ask": 3552.013,
-   "spread": 0.635,
+   "price": 3553.02,
+   "bid": 3552.701,
+   "ask": 3553.339,
+   "spread": 0.638,
    "age_s": 0,
    "stale": false,
    "note": null,
    "source": "swissquote",
-   "perp_premium_pct": 0.155
+   "perp_premium_pct": 0.225
   },
   "funding": {
    "rate": 0.0,
@@ -122,11 +122,11 @@
     "label": "own scout on PAXG/USDT spot hourly (24/7 gold-backed token, a proxy); validation AUC 0.67/0.71 (up/down); UNTESTED as a trading signal",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.134,
-     "n": 1093,
+     "rate": 0.133,
+     "n": 1094,
      "like": false,
-     "all": 0.134,
-     "all_n": 1093
+     "all": 0.133,
+     "all_n": 1094
     }
    },
    "swing": {
@@ -143,10 +143,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.233,
-     "n": 1073,
+     "n": 1074,
      "like": false,
      "all": 0.233,
-     "all_n": 1073
+     "all_n": 1074
     }
    }
   }
@@ -157,7 +157,7 @@
    "since": "2026-12-31T10:01:03.478575+00:00",
    "previous": "WATCH",
    "reasons": [
-    "scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1093 readings here",
+    "scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1094 readings here",
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
    "plain": "Big-move risk, direction unknown. Watch only: no tested rule is calling a trade.",
@@ -169,7 +169,7 @@
    "since": "2026-12-31T03:01:00.766665+00:00",
    "previous": "WATCH",
    "reasons": [
-    "scout: top of its range, direction unknown; a big move in 24 h followed 23% of 1073 readings here",
+    "scout: top of its range, direction unknown; a big move in 24 h followed 23% of 1074 readings here",
     "no rule for this asset and horizon has passed its test yet, so the bot calls no trades"
    ],
    "plain": "Big-move risk, direction unknown. Watch only: no tested rule is calling a trade.",
@@ -272,8 +272,8 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3557.2; volatility regime active (hourly ATR 0.422% of price, 82.5th percentile).",
-    "Spot XAUUSD 3551.70; the perpetual trades +0.15% from spot."
+    "Price 3561.0; volatility regime active (hourly ATR 0.422% of price, 82.5th percentile).",
+    "Spot XAUUSD 3553.02; the perpetual trades +0.23% from spot."
    ]
   },
   {
@@ -283,6 +283,6 @@
    ]
   }
  ],
- "runs": 4503,
+ "runs": 4504,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
