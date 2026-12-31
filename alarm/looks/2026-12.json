@@ -26277,9 +26277,15 @@
      "XAG": -2.2,
      "BTC": -1.23,
      "ETH": -1.88
+    },
+    "24h": {
+     "XAG": 3.77,
+     "BTC": 4.5,
+     "ETH": 4.05
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T1419Z-UNI",
@@ -26382,9 +26388,17 @@
      "BCH": -2.6,
      "HBAR": -2.61,
      "BTC": -1.24
+    },
+    "24h": {
+     "UNI": 5.49,
+     "ETH": 4.05,
+     "BCH": 1.88,
+     "HBAR": -0.42,
+     "BTC": 4.5
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T1420Z-ETH",
@@ -34597,6 +34611,10 @@
     "1h": {
      "BTC": 0.25,
      "ETH": 0.13
+    },
+    "4h": {
+     "BTC": 0.1,
+     "ETH": 0.53
     }
    }
   }
@@ -34822,6 +34840,11 @@
      "ATOM": 1.04,
      "BTC": -0.2,
      "ETH": -0.15
+    },
+    "1h": {
+     "ATOM": 0.52,
+     "BTC": 0.04,
+     "ETH": 0.43
     }
    }
   }
@@ -34905,6 +34928,12 @@
      "TIA": -0.23,
      "BTC": -0.2,
      "ETH": -0.15
+    },
+    "1h": {
+     "NEAR": -0.9,
+     "TIA": -0.51,
+     "BTC": 0.04,
+     "ETH": 0.43
     }
    }
   }
@@ -35051,6 +35080,62 @@
    "start": {
     "TRX": 0.2868,
     "BTC": 51001.5,
+    "ETH": 1644.49
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20261231T1419Z-GBPUSD",
+  "utc": "2026-12-31T14:19:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD"
+  ],
+  "cause": "one_market",
+  "size": "very_strong",
+  "times_usual": 27.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T14:19:16.473648+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "BTC": {
+     "m5": 0.06,
+     "m15": 0.11,
+     "h1": 0.04,
+     "h4": 0.1,
+     "h24": 4.5,
+     "volume_times_usual": 1
+    },
+    "ETH": {
+     "m5": 0.03,
+     "m15": 0.25,
+     "h1": 0.42,
+     "h4": 0.53,
+     "h24": 4.05,
+     "volume_times_usual": 1.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.337,
+     "TRX": 0.273,
+     "SOL": 0.27,
+     "ETC": 0.26,
+     "ADA": 0.249
+    },
+    "firing": [
+     "ATOM"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 51003.7,
     "ETH": 1644.49
    },
    "after": {}
