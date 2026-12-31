@@ -5476,3 +5476,9 @@ Market now: trend down, volatility high, Asia session
 
 ## 2026-12-31 03:16:10 UTC
 🔁 Learning: fib pullback against the trend is now back to normal.
+
+## 2026-12-31 05:01:12 UTC
+👀 Gold day: WATCH at 3,582.60. scout: top of its range, direction unknown; a big move in 4 h followed 13% of 1087 readings here
+
+## 2026-12-31 05:01:17 UTC
+🔁 Learning: big move against the trend is now back to normal.
