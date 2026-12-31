@@ -34,11 +34,40 @@
   },
   {
    "signal": {
-    "id": "XAUUSD-S1-1798678800000",
+    "id": "XAUUSD-S2-1798679700000",
     "symbol": "XAUUSD",
-    "setup": "S1",
+    "setup": "S2",
     "side": "sell",
-    "why": "downtrend, price closed back below its short average after a bounce",
+    "why": "closed below the last 4 hours' low on a wide bar",
+    "state": {
+     "trend": "down",
+     "vol": "normal",
+     "shape": "normal",
+     "session": "Asia",
+     "with_trend": true
+    },
+    "logged_ms": 1798679700000,
+    "ref_price": 3522.3,
+    "stop": 3535.79,
+    "targets": [
+     3513.39,
+     3506.84,
+     3496.5
+    ],
+    "R": 13.493,
+    "basis": null
+   },
+   "placed_ms": 1798679776666,
+   "lots": 0.01,
+   "cell": "S2 with"
+  },
+  {
+   "signal": {
+    "id": "XAGUSD-S2-1798679700000",
+    "symbol": "XAGUSD",
+    "setup": "S2",
+    "side": "sell",
+    "why": "closed below the last 4 hours' low on a wide bar",
     "state": {
      "trend": "down",
      "vol": "low",
@@ -46,20 +75,20 @@
      "session": "Asia",
      "with_trend": true
     },
-    "logged_ms": 1798678800000,
-    "ref_price": 3527.1,
-    "stop": 3540.59,
+    "logged_ms": 1798679700000,
+    "ref_price": 40.37,
+    "stop": 40.676,
     "targets": [
-     3518.07,
-     3511.48,
-     3501.3
+     40.19,
+     40.08,
+     39.832
     ],
-    "R": 13.493,
+    "R": 0.3057,
     "basis": null
    },
-   "placed_ms": 1798678879271,
+   "placed_ms": 1798679776666,
    "lots": 0.01,
-   "cell": "S1 with"
+   "cell": "S2 with"
   }
  ],
  "closed": [
@@ -1901,6 +1930,11 @@
    "id": "XAGUSD-S4-1798678800000",
    "ms": 1798678879271,
    "why": "stop too wide for this account: 0.01 lot would risk 15.30 USD"
+  },
+  {
+   "id": "XAUUSD-S1-1798678800000",
+   "ms": 1798679776666,
+   "why": "too late: price had passed the stop or first target"
   }
  ],
  "seen": [
@@ -2096,6 +2130,8 @@
   "XAUUSD-S4-1798677900000",
   "BTCUSD-S7-1798677900000",
   "XAUUSD-S1-1798678800000",
-  "XAGUSD-S4-1798678800000"
+  "XAGUSD-S4-1798678800000",
+  "XAUUSD-S2-1798679700000",
+  "XAGUSD-S2-1798679700000"
  ]
 }
