@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 3:15 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 3:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -8,8 +8,8 @@ Last 30 days: 322 alarms, 64 with a rule firing, 251 early paper trades, average
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 31 Dec 2:03 PM | AVAX, US500, OIL: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired |  |  |  |
-| 31 Dec 2:02 PM | OIL, US500, AVAX: several coins together, cause unknown | alarm | 16 min later | looked, no rule fired |  |  |  |
+| 31 Dec 2:03 PM | AVAX, US500, OIL: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired | -0.56% |  |  |
+| 31 Dec 2:02 PM | OIL, US500, AVAX: several coins together, cause unknown | alarm | 16 min later | looked, no rule fired | BTC +0.03% |  |  |
 | 31 Dec 1:39 PM | US500: a slow big move | strong | 4 min later | looked, no rule fired | BTC -0.26% |  |  |
 | 31 Dec 1:38 PM | EURUSD: a slow big move | strong | 0 min later | looked, no rule fired | BTC -0.10% |  |  |
 | 31 Dec 1:35 PM | HBAR: one market, cause unknown | alarm | 11 min later | looked, no rule fired | +0.51% |  |  |
