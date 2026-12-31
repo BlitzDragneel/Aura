@@ -22876,7 +22876,8 @@
      "good_until": "2026-12-30T05:05:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -22902,7 +22903,8 @@
      "ETH": 6.82
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T0452Z-USDJPY",
@@ -30845,6 +30847,13 @@
      "LTC": 1.31,
      "ETC": 0.12,
      "BTC": -0.06
+    },
+    "4h": {
+     "BCH": 0.97,
+     "ETH": 1.16,
+     "LTC": 1.53,
+     "ETC": 0.48,
+     "BTC": 0.89
     }
    }
   }
@@ -31042,6 +31051,13 @@
      "LTC": 0.64,
      "ETC": -0.56,
      "BTC": -0.35
+    },
+    "4h": {
+     "ETH": 0.72,
+     "BCH": -0.1,
+     "LTC": 1.03,
+     "ETC": -0.02,
+     "BTC": 0.6
     }
    }
   }
@@ -31150,6 +31166,13 @@
      "ETH": 0.29,
      "LTC": 0.64,
      "BTC": -0.35
+    },
+    "4h": {
+     "ETC": -0.02,
+     "BCH": -0.1,
+     "ETH": 0.72,
+     "LTC": 1.03,
+     "BTC": 0.6
     }
    }
   }
@@ -31363,6 +31386,21 @@
      "FIL": -0.56,
      "ARB": -2.01,
      "BTC": -1.72
+    },
+    "4h": {
+     "ETH": -0.14,
+     "SOL": -1.08,
+     "BNB": 0.49,
+     "XRP": -0.84,
+     "DOGE": -0.19,
+     "LINK": -1.22,
+     "LTC": 0.1,
+     "DOT": -0.52,
+     "ATOM": 3.36,
+     "ETC": -0.82,
+     "FIL": -0.07,
+     "ARB": -0.13,
+     "BTC": -0.6
     }
    }
   }
@@ -31532,6 +31570,11 @@
      "BTC": -1.72,
      "TRX": -0.09,
      "ETH": -0.76
+    },
+    "4h": {
+     "BTC": -0.6,
+     "TRX": -0.39,
+     "ETH": -0.14
     }
    }
   }
@@ -32101,6 +32144,10 @@
     "15m": {
      "BTC": 0.22,
      "ETH": 0.16
+    },
+    "1h": {
+     "BTC": 0.43,
+     "ETH": 0.2
     }
    }
   }
@@ -32172,6 +32219,11 @@
      "NEAR": -0.38,
      "BTC": 0.22,
      "ETH": 0.16
+    },
+    "1h": {
+     "NEAR": -0.91,
+     "BTC": 0.43,
+     "ETH": 0.2
     }
    }
   }
@@ -32246,6 +32298,11 @@
      "ATOM": -0.92,
      "BTC": 0.22,
      "ETH": 0.16
+    },
+    "1h": {
+     "ATOM": 0.32,
+     "BTC": 0.43,
+     "ETH": 0.2
     }
    }
   }
@@ -32316,6 +32373,11 @@
      "XAG": 0.5,
      "BTC": 0.21,
      "ETH": 0.16
+    },
+    "1h": {
+     "XAG": 0.74,
+     "BTC": 0.42,
+     "ETH": 0.19
     }
    }
   }
@@ -32468,7 +32530,7 @@
      "exit_due": "2027-01-01T08:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-31T08:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -32486,9 +32548,13 @@
      "exit_due": "2027-01-01T05:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-31T06:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "ed40d9f8718c42ac",
+     "regular_price": 477.89,
+     "regular_acted_at": "2026-12-31T05:01:41.113258+00:00",
+     "regular_price_then": 477.89
     },
     {
      "key": "upscout_watch|SUIUSDT|2026-12-31T04:00:00+00:00",
@@ -32504,9 +32570,13 @@
      "exit_due": "2027-01-01T05:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-31T06:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "c56e2d34b5a8456b",
+     "regular_price": 0.575,
+     "regular_acted_at": "2026-12-31T05:01:41.274629+00:00",
+     "regular_price_then": 0.575
     },
     {
      "key": "upscout_watch|XLMUSDT|2026-12-31T04:00:00+00:00",
@@ -32522,9 +32592,13 @@
      "exit_due": "2027-01-01T05:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2026-12-31T06:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "f6540cf476484082",
+     "regular_price": 0.11064,
+     "regular_acted_at": "2026-12-31T05:01:41.552255+00:00",
+     "regular_price_then": 0.11064
     }
    ],
    "candle_errors": 0,
