@@ -25010,9 +25010,14 @@
     "4h": {
      "BTC": 0.32,
      "ETH": 0.45
+    },
+    "24h": {
+     "BTC": 4.61,
+     "ETH": 3.89
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T0951Z-GBPUSD",
@@ -25081,9 +25086,14 @@
     "4h": {
      "BTC": 0.32,
      "ETH": 0.45
+    },
+    "24h": {
+     "BTC": 4.61,
+     "ETH": 3.89
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T1058Z-NEAR",
@@ -34151,6 +34161,11 @@
      "BCH": 0.16,
      "BTC": 0.22,
      "ETH": 0.23
+    },
+    "1h": {
+     "BCH": -0.05,
+     "BTC": -0.2,
+     "ETH": -0.12
     }
    }
   }
@@ -34346,6 +34361,67 @@
    "start": {
     "BTC": 50862.9,
     "ETH": 1633.37
+   },
+   "after": {
+    "15m": {
+     "BTC": 0.02,
+     "ETH": 0.03
+    }
+   }
+  }
+ },
+ {
+  "id": "20261231T1013Z-GBPUSD",
+  "utc": "2026-12-31T10:13:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 21.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2026-12-31T10:16:08.713798+00:00",
+   "minutes_after_alarm": 3.1,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "BTC": {
+     "m5": 0.12,
+     "m15": 0.15,
+     "h1": -0.26,
+     "h4": -0.69,
+     "h24": 4.71,
+     "volume_times_usual": 0.9
+    },
+    "ETH": {
+     "m5": 0.17,
+     "m15": 0.12,
+     "h1": -0.23,
+     "h4": -1.01,
+     "h24": 3.86,
+     "volume_times_usual": 1.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ATOM": 0.387,
+     "LTC": 0.254,
+     "SEI": 0.247,
+     "DOGE": 0.244,
+     "NEAR": 0.239
+    },
+    "firing": [
+     "ATOM"
+    ]
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 50952.7,
+    "ETH": 1635.75
    },
    "after": {}
   }
