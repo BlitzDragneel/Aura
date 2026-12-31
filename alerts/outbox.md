@@ -5459,3 +5459,17 @@ Market now: trend down, volatility normal, Asia session
 ⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~40.93
 Market now: trend down, volatility normal, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
+
+## 2026-12-31 03:01:03 UTC
+👀 Gold day: WATCH at 3,573.90. Direction unknown. A big move followed 8% of 278 readings like this, and 15% at other times. hourly volatility is high (91th percentile of the last 3 weeks)
+
+👀 Gold swing: WATCH at 3,573.90. scout: top of its range, direction unknown; a big move in 24 h followed 24% of 1065 readings here
+
+## 2026-12-31 03:01:08 UTC
+⚡ Gold: BIG MOVE under way right now (moved +35.60 in the last hour, twice its normal hourly range), price ~3573.9
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.16R). Logged and scored anyway.
+
+⚡ Silver: BIG MOVE under way right now (moved +1.24 in the last hour, twice its normal hourly range), price ~41.76
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.16R). Logged and scored anyway.
