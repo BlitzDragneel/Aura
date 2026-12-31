@@ -26067,7 +26067,8 @@
      "good_until": "2026-12-30T17:00:00+00:00",
      "regular": "only the alarm saw it",
      "counted": true,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 6,
@@ -26103,7 +26104,8 @@
      "ETH": 3.82
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T1400Z-FIL",
@@ -27212,6 +27214,11 @@
      "NEAR": 3.65,
      "BTC": -0.84,
      "ETH": -0.8
+    },
+    "24h": {
+     "NEAR": 2.66,
+     "BTC": 0.98,
+     "ETH": 1.04
     }
    }
   }
@@ -27293,9 +27300,15 @@
      "TRX": 0.13,
      "BTC": -0.84,
      "ETH": -0.8
+    },
+    "24h": {
+     "TRX": 0.04,
+     "BTC": 0.98,
+     "ETH": 1.04
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20261230T1703Z-XAU",
@@ -35823,7 +35836,14 @@
     "BTC": 49183.4,
     "ETH": 1585.48
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "XAG": 0.24,
+     "XAU": 0.05,
+     "BTC": -0.08,
+     "ETH": 0.08
+    }
+   }
   }
  },
  {
@@ -35876,6 +35896,76 @@
    "start": {
     "BTC": 49183.4,
     "ETH": 1585.48
+   },
+   "after": {
+    "15m": {
+     "BTC": -0.08,
+     "ETH": 0.08
+    }
+   }
+  }
+ },
+ {
+  "id": "20261231T1716Z-day-HBAR",
+  "utc": "2026-12-31T17:16:00+00:00",
+  "market": "HBAR",
+  "markets": [
+   "HBAR"
+  ],
+  "cause": "big_day",
+  "size": "strong",
+  "times_usual": null,
+  "source": "candles",
+  "moves": {
+   "HBAR": -5.18
+  },
+  "look": {
+   "looked_at": "2026-12-31T17:16:19.304409+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "HBAR": {
+     "m5": -0.63,
+     "m15": -0.58,
+     "h1": -1.34,
+     "h4": -5.37,
+     "h24": -3.73,
+     "volume_times_usual": 4.0
+    },
+    "BTC": {
+     "m5": 0.01,
+     "m15": -0.13,
+     "h1": -0.92,
+     "h4": -3.72,
+     "h24": 0.81,
+     "volume_times_usual": 1.9
+    },
+    "ETH": {
+     "m5": -0.11,
+     "m15": -0.29,
+     "h1": -1.28,
+     "h4": -3.39,
+     "h24": 0.84,
+     "volume_times_usual": 2.0
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.223,
+     "ATOM": 0.173,
+     "XLM": 0.171,
+     "LTC": 0.165,
+     "XRP": 0.162
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "HBAR": 0.04283,
+    "BTC": 49081.8,
+    "ETH": 1582.0
    },
    "after": {}
   }
