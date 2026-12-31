@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2026-12-31T08:01:03.583788+00:00",
+ "asof": "2026-12-31T08:15:54.829188+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 51238.6,
-  "bar": "2026-12-31T07:45:00+00:00",
+  "price": 51053.2,
+  "bar": "2026-12-31T08:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 51238.6,
-    "ma20": 51134.235,
-    "ma50": 50332.901999999995,
-    "slope_atr": 0.22,
-    "bar": "2026-12-31T07:45:00+00:00"
+    "close": 51053.2,
+    "ma20": 51149.29,
+    "ma50": 50386.524000000005,
+    "slope_atr": 0.26,
+    "bar": "2026-12-31T08:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 4.01,
   "funding": {
-   "rate": 1.7471872937e-05,
+   "rate": 1.76415907648e-05,
    "next_time": 1798732800000,
    "source": "okx-swap"
   },
@@ -103,18 +103,18 @@
     "p_big_move": 0.192,
     "flag": false,
     "detail": {
-     "p_up_move": 0.123,
-     "p_down_move": 0.069
+     "p_up_move": 0.127,
+     "p_down_move": 0.066
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.088,
-     "n": 478,
+     "n": 479,
      "like": true,
      "all": 0.133,
-     "all_n": 1090
+     "all_n": 1091
     }
    },
    "swing": {
@@ -133,8 +133,8 @@
      "rate": 0.34,
      "n": 203,
      "like": true,
-     "all": 0.216,
-     "all_n": 1070
+     "all": 0.217,
+     "all_n": 1071
     }
    }
   }
@@ -366,7 +366,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 51238.6; volatility regime active (hourly ATR 1.162% of price, 79.2th percentile).",
+    "Price 51053.2; volatility regime active (hourly ATR 1.162% of price, 79.2th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -377,6 +377,6 @@
    ]
   }
  ],
- "runs": 4491,
+ "runs": 4492,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
