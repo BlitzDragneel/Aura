@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 3:15 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 3:30 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -13,7 +13,7 @@ Last 30 days: 364 alarms, 78 with a rule firing, 326 early paper trades, average
 | 01 Jan 1:10 PM | TRX: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.07% |  |  |
 | 01 Jan 12:22 PM | AAVE: one market, cause unknown | alarm | 9 min later | looked, no rule fired | -0.56% |  |  |
 | 01 Jan 12:15 PM | WIF: one market, cause unknown | alarm | 1 min later | looked, no rule fired | +0.17% |  |  |
-| 01 Jan 11:10 AM | TRX: one market, cause unknown | strong | 6 min later | looked, no rule fired | +0.74% |  |  |
+| 01 Jan 11:10 AM | TRX: one market, cause unknown | strong | 6 min later | looked, no rule fired | +0.74% | +0.85% |  |
 | 01 Jan 11:07 AM | TRX: one market, cause unknown | very strong | 1 min later | looked, no rule fired | -0.05% | -0.07% |  |
 | 01 Jan 10:52 AM | TRX: one market, cause unknown | alarm | 10 min later | looked, no rule fired | -0.37% | -0.42% |  |
 | 01 Jan 10:40 AM | PEPE: one market, cause unknown | strong | 6 min later | looked, no rule fired | -0.13% | -0.12% |  |
