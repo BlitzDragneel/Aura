@@ -4068,6 +4068,11 @@
      "AAVE": -0.56,
      "BTC": 0.23,
      "ETH": 0.36
+    },
+    "4h": {
+     "AAVE": -2.83,
+     "BTC": -0.53,
+     "ETH": -0.78
     }
    }
   }
@@ -4269,6 +4274,60 @@
      "ETH": -0.44
     }
    }
+  }
+ },
+ {
+  "id": "20270101T2034Z-OIL",
+  "utc": "2027-01-01T20:34:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 15.2,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T20:34:17.637815+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": -0.07,
+     "m15": -0.3,
+     "h1": -0.38,
+     "h4": -0.53,
+     "h24": -0.82,
+     "volume_times_usual": 0.8
+    },
+    "ETH": {
+     "m5": -0.06,
+     "m15": -0.29,
+     "h1": -0.34,
+     "h4": -0.76,
+     "h24": 1.12,
+     "volume_times_usual": 1.2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.162,
+     "ETH": 0.144,
+     "AAVE": 0.137,
+     "NEAR": 0.127,
+     "SOL": 0.126
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 48894.7,
+    "ETH": 1605.88
+   },
+   "after": {}
   }
  }
 ]

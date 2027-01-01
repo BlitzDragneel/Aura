@@ -1,17 +1,18 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 4:30 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 4:45 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 364 alarms, 78 with a rule firing, 326 early paper trades, average +0.07% after fees on 33 finished.
+Last 30 days: 365 alarms, 78 with a rule firing, 326 early paper trades, average +0.07% after fees on 33 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 01 Jan 4:34 PM | OIL: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 01 Jan 2:01 PM | OIL: one market, cause unknown | strong | 1 min later | looked, no rule fired | BTC -0.40% |  |  |
 | 01 Jan 1:57 PM | OIL: one market, cause unknown | alarm | 5 min later | looked, no rule fired | BTC -0.40% |  |  |
 | 01 Jan 1:10 PM | TRX: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.07% |  |  |
-| 01 Jan 12:22 PM | AAVE: one market, cause unknown | alarm | 9 min later | looked, no rule fired | -0.56% |  |  |
+| 01 Jan 12:22 PM | AAVE: one market, cause unknown | alarm | 9 min later | looked, no rule fired | -0.56% | -2.83% |  |
 | 01 Jan 12:15 PM | WIF: one market, cause unknown | alarm | 1 min later | looked, no rule fired | +0.17% | -2.07% |  |
 | 01 Jan 11:10 AM | TRX: one market, cause unknown | strong | 6 min later | looked, no rule fired | +0.74% | +0.85% |  |
 | 01 Jan 11:07 AM | TRX: one market, cause unknown | very strong | 1 min later | looked, no rule fired | -0.05% | -0.07% |  |
@@ -47,4 +48,3 @@ Last 30 days: 364 alarms, 78 with a rule firing, 326 early paper trades, average
 | 31 Dec 8:01 PM | PEPE, OP: a big day under way | strong | 1 min later | panic5m_watch fired on PEPE, HBAR, OP; panic15m_watch fired on HBAR | +0.30% | +0.31% |  |
 | 31 Dec 6:01 PM | OIL: one market, cause unknown | alarm | 1 min later | panic_h1 fired on WLD | BTC +0.37% | BTC -0.49% |  |
 | 31 Dec 5:24 PM | UNI: one market, cause unknown | alarm | 7 min later | looked, no rule fired | +0.52% | -0.64% |  |
-| 31 Dec 5:03 PM | GBPUSD, ATOM: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | BTC +0.65% | BTC -0.04% |  |
