@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 05:01 UTC
+Updated 2027-01-01 05:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2027-01-01 05:01 UTC
 
 ## Latest signals
 
+- 01 Jan 05:15 XAGUSD sell S3 @ 42.4 SL 42.599 → open
 - 01 Jan 04:45 LTCUSD buy S3 @ 39.47 SL 39.084 → open
 - 01 Jan 04:45 XAGUSD buy S1 @ 42.39 SL 42.139 → open
 - 01 Jan 04:15 LTCUSD sell S2 @ 39.57 SL 39.956 → open
@@ -171,4 +172,3 @@ Updated 2027-01-01 05:01 UTC
 - 31 Dec 07:00 AVAXUSD buy S6 @ 5.736 SL 5.6699 → closed SL -1.05R. Stopped out after 145 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 334 closed, avg -0.01R, 68% won.
 - 31 Dec 07:00 ADAUSD buy S6 @ 0.1294 SL 0.127664 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 338 closed, avg -0.03R, 67% won.
 - 31 Dec 07:00 DOGEUSD buy S6 @ 0.0481 SL 0.047521 → closed SL -1.05R. Stopped out after 470 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 338 closed, avg -0.03R, 67% won.
-- 31 Dec 07:00 XRPUSD sell S6 @ 0.7651 SL 0.772621 → closed TP3 +0.84R. TP3 after 232 min (best 1.4R, worst -0.5R). Lesson so far: daily bias against the trend: 126 closed, avg -0.16R, 53% won.
