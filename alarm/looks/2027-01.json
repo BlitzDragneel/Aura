@@ -3864,6 +3864,11 @@
      "TRX": -0.13,
      "BTC": -0.21,
      "ETH": -0.08
+    },
+    "1h": {
+     "TRX": 0.74,
+     "BTC": 0.27,
+     "ETH": 0.42
     }
    }
   }
@@ -3926,6 +3931,68 @@
     "WIF": 0.1209,
     "BTC": 49138.9,
     "ETH": 1620.03
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T1622Z-AAVE",
+  "utc": "2027-01-01T16:22:00+00:00",
+  "market": "AAVE",
+  "markets": [
+   "AAVE"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T16:31:06.727007+00:00",
+   "minutes_after_alarm": 9.1,
+   "saw": {
+    "AAVE": {
+     "m5": -0.02,
+     "m15": 1.62,
+     "h1": 2.55,
+     "h4": 2.32,
+     "h24": 5.9,
+     "volume_times_usual": 9.5
+    },
+    "BTC": {
+     "m5": -0.0,
+     "m15": 0.03,
+     "h1": 0.51,
+     "h4": -0.48,
+     "h24": -0.13,
+     "volume_times_usual": 1.4
+    },
+    "ETH": {
+     "m5": -0.08,
+     "m15": -0.11,
+     "h1": 0.38,
+     "h4": 0.3,
+     "h24": 1.99,
+     "volume_times_usual": 1.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.198,
+     "ETH": 0.174,
+     "TIA": 0.155,
+     "FIL": 0.153,
+     "AAVE": 0.147
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "AAVE": 98.36,
+    "BTC": 49155.9,
+    "ETH": 1618.18
    },
    "after": {}
   }

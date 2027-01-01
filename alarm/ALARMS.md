@@ -1,15 +1,16 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 12:15 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 12:30 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 360 alarms, 78 with a rule firing, 326 early paper trades, average +0.07% after fees on 33 finished.
+Last 30 days: 361 alarms, 78 with a rule firing, 326 early paper trades, average +0.07% after fees on 33 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 01 Jan 12:22 PM | AAVE: one market, cause unknown | alarm | 9 min later | looked, no rule fired |  |  |  |
 | 01 Jan 12:15 PM | WIF: one market, cause unknown | alarm | 1 min later | looked, no rule fired |  |  |  |
-| 01 Jan 11:10 AM | TRX: one market, cause unknown | strong | 6 min later | looked, no rule fired |  |  |  |
+| 01 Jan 11:10 AM | TRX: one market, cause unknown | strong | 6 min later | looked, no rule fired | +0.74% |  |  |
 | 01 Jan 11:07 AM | TRX: one market, cause unknown | very strong | 1 min later | looked, no rule fired | -0.05% |  |  |
 | 01 Jan 10:52 AM | TRX: one market, cause unknown | alarm | 10 min later | looked, no rule fired | -0.37% |  |  |
 | 01 Jan 10:40 AM | PEPE: one market, cause unknown | strong | 6 min later | looked, no rule fired | -0.13% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 360 alarms, 78 with a rule firing, 326 early paper trades, average
 | 31 Dec 4:58 PM | US100: one market, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.27% | BTC -0.02% |  |
 | 31 Dec 4:11 PM | USDJPY: a slow big move | strong | 0 min later | looked, no rule fired | BTC -0.10% | BTC +0.34% |  |
 | 31 Dec 2:03 PM | AVAX, US500, OIL: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired | -0.56% | +0.42% |  |
-| 31 Dec 2:02 PM | OIL, US500, AVAX: several coins together, cause unknown | alarm | 16 min later | looked, no rule fired | BTC +0.03% | BTC +0.93% |  |
