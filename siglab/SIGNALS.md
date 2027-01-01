@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 15:30 UTC
+Updated 2027-01-01 15:38 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
