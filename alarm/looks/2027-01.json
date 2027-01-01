@@ -2089,5 +2089,86 @@
     }
    }
   }
+ },
+ {
+  "id": "20270101T0930Z-TRX",
+  "utc": "2027-01-01T09:30:00+00:00",
+  "market": "TRX",
+  "markets": [
+   "TRX"
+  ],
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 11.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T09:30:19.029971+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "TRX": {
+     "m5": 0.29,
+     "m15": 0.32,
+     "h1": 0.6,
+     "h4": 0.6,
+     "h24": 0.62,
+     "volume_times_usual": 4.9
+    },
+    "BTC": {
+     "m5": 0.09,
+     "m15": 0.07,
+     "h1": 0.24,
+     "h4": 0.77,
+     "h24": -2.4,
+     "volume_times_usual": 0.5
+    },
+    "ETH": {
+     "m5": 0.22,
+     "m15": 0.18,
+     "h1": 0.4,
+     "h4": 1.04,
+     "h24": -1.23,
+     "volume_times_usual": 1
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.222,
+     "NEAR": 0.179,
+     "ATOM": 0.174,
+     "FIL": 0.166,
+     "TIA": 0.161
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on ATOM",
+   "trades": [
+    {
+     "key": "panic5m_watch|ATOMUSDT|2027-01-01T09:25:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "ATOMUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.946,
+     "signal_bar": "2027-01-01T09:25:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T09:30:19.029971+00:00",
+     "price_then": 0.954,
+     "exit_due": "2027-01-02T09:45:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T09:45:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "TRX": 0.28784,
+    "BTC": 49509.5,
+    "ETH": 1608.25
+   },
+   "after": {}
+  }
  }
 ]
