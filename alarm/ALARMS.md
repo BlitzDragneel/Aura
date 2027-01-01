@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 9:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 9:30 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -11,12 +11,12 @@ Last 30 days: 333 alarms, 69 with a rule firing, 282 early paper trades, average
 | 31 Dec 9:06 PM | SEI: one market, cause unknown | alarm | 11 min later | panic5m_watch fired on PEPE, BCH, DOGE, DOT, OP, XLM, AVAX, AAVE, ADA, APT, ARB, HBAR, INJ, LINK; breadth15m_watch fired on AVAX, LINK; panic15m_watch fired on PEPE, BCH, DOT, OP, XLM |  |  |  |
 | 31 Dec 8:30 PM | ATOM: one market, cause unknown | alarm | 1 min later | looked, no rule fired |  |  |  |
 | 31 Dec 8:24 PM | FIL: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on PEPE, OP, HBAR |  |  |  |
-| 31 Dec 8:13 PM | OIL: one market, cause unknown | alarm | 2 min later | looked, no rule fired |  |  |  |
-| 31 Dec 8:03 PM | EURUSD: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on PEPE, OP |  |  |  |
+| 31 Dec 8:13 PM | OIL: one market, cause unknown | alarm | 2 min later | looked, no rule fired | BTC -0.34% |  |  |
+| 31 Dec 8:03 PM | EURUSD: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on PEPE, OP | BTC -0.34% |  |  |
 | 31 Dec 8:01 PM | PEPE, OP: a big day under way | strong | 1 min later | panic5m_watch fired on PEPE, HBAR, OP; panic15m_watch fired on HBAR | +0.30% |  |  |
 | 31 Dec 6:01 PM | OIL: one market, cause unknown | alarm | 1 min later | panic_h1 fired on WLD | BTC +0.37% |  |  |
 | 31 Dec 5:24 PM | UNI: one market, cause unknown | alarm | 7 min later | looked, no rule fired | +0.52% |  |  |
-| 31 Dec 5:03 PM | GBPUSD, ATOM: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | BTC +0.65% |  |  |
+| 31 Dec 5:03 PM | GBPUSD, ATOM: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | BTC +0.65% | BTC -0.04% |  |
 | 31 Dec 4:58 PM | US100: one market, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.27% | BTC -0.02% |  |
 | 31 Dec 4:11 PM | USDJPY: a slow big move | strong | 0 min later | looked, no rule fired | BTC -0.10% | BTC +0.34% |  |
 | 31 Dec 2:03 PM | AVAX, US500, OIL: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired | -0.56% | +0.42% |  |
