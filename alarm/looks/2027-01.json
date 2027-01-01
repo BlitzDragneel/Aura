@@ -4214,6 +4214,10 @@
     "1h": {
      "BTC": -0.4,
      "ETH": -0.44
+    },
+    "4h": {
+     "BTC": -2.8,
+     "ETH": -2.98
     }
    }
   }
@@ -4277,6 +4281,10 @@
     "1h": {
      "BTC": -0.4,
      "ETH": -0.44
+    },
+    "4h": {
+     "BTC": -2.8,
+     "ETH": -2.98
     }
    }
   }
@@ -4583,6 +4591,20 @@
      "FIL": -1.69,
      "OP": -1.52,
      "AAVE": -1.49
+    },
+    "1h": {
+     "ETH": -1.02,
+     "BTC": -1.2,
+     "SOL": -0.74,
+     "BNB": -1.34,
+     "DOGE": -1.05,
+     "AVAX": -1.06,
+     "LINK": -0.72,
+     "DOT": -1.01,
+     "ETC": -1.27,
+     "FIL": -0.75,
+     "OP": -0.94,
+     "AAVE": -0.81
     }
    }
   }
@@ -5999,6 +6021,120 @@
     "TRX": 0.28594,
     "BTC": 47624.5,
     "ETH": 1566.11
+   },
+   "after": {
+    "15m": {
+     "TRX": 0.02,
+     "BTC": 0.38,
+     "ETH": 0.33
+    }
+   }
+  }
+ },
+ {
+  "id": "20270101T2202Z-US100",
+  "utc": "2027-01-01T22:02:00+00:00",
+  "market": "US100",
+  "markets": [
+   "US100"
+  ],
+  "cause": "one_market",
+  "size": "very_strong",
+  "times_usual": 36.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T22:02:15.251588+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "US100": "no candles here for this market",
+    "BTC": {
+     "m5": 0.15,
+     "m15": 0.38,
+     "h1": -2.09,
+     "h4": -2.78,
+     "h24": -3.21,
+     "volume_times_usual": 3
+    },
+    "ETH": {
+     "m5": 0.18,
+     "m15": 0.32,
+     "h1": -2.1,
+     "h4": -2.98,
+     "h24": -1.53,
+     "volume_times_usual": 2.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.186,
+     "NEAR": 0.179,
+     "ARB": 0.125,
+     "TIA": 0.124,
+     "SOL": 0.115
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 47815.7,
+    "ETH": 1571.2
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T2211Z-USDJPY",
+  "utc": "2027-01-01T22:11:00+00:00",
+  "market": "USDJPY",
+  "markets": [
+   "USDJPY"
+  ],
+  "cause": "one_market",
+  "size": "very_strong",
+  "times_usual": 21.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T22:11:11.801898+00:00",
+   "minutes_after_alarm": 0.2,
+   "saw": {
+    "USDJPY": "no candles here for this market",
+    "BTC": {
+     "m5": 0.12,
+     "m15": 0.09,
+     "h1": -1.19,
+     "h4": -2.79,
+     "h24": -3.58,
+     "volume_times_usual": 2.1
+    },
+    "ETH": {
+     "m5": 0.08,
+     "m15": 0.11,
+     "h1": -1.03,
+     "h4": -3.02,
+     "h24": -2.08,
+     "volume_times_usual": 1.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.186,
+     "NEAR": 0.179,
+     "ARB": 0.125,
+     "TIA": 0.124,
+     "SOL": 0.115
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 47788.1,
+    "ETH": 1570.01
    },
    "after": {}
   }
