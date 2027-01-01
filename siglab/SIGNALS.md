@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 22:31 UTC
+Updated 2027-01-01 22:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -59,7 +59,7 @@ Updated 2027-01-01 22:31 UTC
 | LTCUSD S4 | 48 | 0.006 | 0.05 | 0.667 | PROMISING |
 | LTCUSD S5 | 30 | -0.303 | -2.36 | 0.567 | PAPER |
 | LTCUSD S6 | 35 | -0.055 | -0.41 | 0.657 | PAPER |
-| LTCUSD S7 | 19 | 0.412 | 2.67 | 0.895 | PROMISING |
+| LTCUSD S7 | 20 | 0.437 | 2.94 | 0.9 | PROMISING |
 | NAS100 S1 | 16 | 0.323 | 1.32 | 0.812 | PROMISING |
 | NAS100 S2 | 13 | 0.012 | 0.08 | 0.615 | PAPER |
 | NAS100 S3 | 14 | 0.44 | 1.18 | 0.714 | PAPER |
@@ -112,7 +112,7 @@ Updated 2027-01-01 22:31 UTC
 
 ## Latest signals
 
-- 01 Jan 21:45 LTCUSD sell S7 @ 39.73 SL 40.037 → open
+- 01 Jan 21:45 LTCUSD sell S7 @ 39.73 SL 40.037 → closed TP3 +0.91R. TP3 after 57 min (best 1.9R, worst -0.4R). Lesson so far: big move against the trend: 125 closed, avg -0.14R, 62% won.
 - 01 Jan 21:30 SUIUSD sell S7 @ 0.5438 SL 0.54915 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 123 closed, avg -0.14R, 61% won.
 - 01 Jan 21:30 LINKUSD sell S7 @ 7.321 SL 7.3879 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 200 closed, avg +0.13R, 72% won.
 - 01 Jan 21:30 BNBUSD sell S7 @ 454.44 SL 456.61 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 201 closed, avg +0.13R, 72% won.
