@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 08:31 UTC
+Updated 2027-01-01 08:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2027-01-01 08:31 UTC
 
 ## Latest signals
 
+- 01 Jan 08:45 SOLUSD buy S2 @ 60.29 SL 59.876 → open
+- 01 Jan 08:45 XAGUSD sell S2 @ 42.34 SL 42.52 → open
 - 01 Jan 07:30 SUIUSD sell S5 @ 0.5516 SL 0.556621 → open
 - 01 Jan 07:30 LTCUSD sell S5 @ 39.68 SL 39.966 → open
 - 01 Jan 07:30 LINKUSD sell S5 @ 7.421 SL 7.4825 → open
@@ -170,5 +172,3 @@ Updated 2027-01-01 08:31 UTC
 - 01 Jan 00:15 BTCUSD buy S1 @ 49412.1 SL 48977.48 → open
 - 01 Jan 00:15 SUIUSD sell S4 @ 0.5535 SL 0.561214 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 352 closed, avg -0.00R, 66% won.
 - 01 Jan 00:00 LTCUSD buy S4 @ 39.96 SL 39.562 → closed SL -1.06R. Stopped out after 251 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 290 closed, avg -0.10R, 66% won.
-- 01 Jan 00:00 ADAUSD buy S4 @ 0.1245 SL 0.122864 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 288 closed, avg -0.10R, 66% won.
-- 01 Jan 00:00 DOGEUSD buy S4 @ 0.0461 SL 0.045637 → open

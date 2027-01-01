@@ -5600,3 +5600,8 @@ Market now: trend up, volatility low, London session
 ⚡ Bitcoin: SESSION DRIVE right now (London open drive), price ~49294.6
 Market now: trend down, volatility low, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2027-01-01 08:46:19 UTC
+⚡ Silver: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~42.34
+Market now: trend up, volatility low, London session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.23R). Logged and scored anyway.
