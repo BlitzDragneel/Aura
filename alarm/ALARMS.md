@@ -1,16 +1,18 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 7:01 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 7:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 379 alarms, 79 with a rule firing, 328 early paper trades, average +0.07% after fees on 33 finished.
+Last 30 days: 381 alarms, 79 with a rule firing, 328 early paper trades, average +0.07% after fees on 33 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 01 Jan 7:16 PM | ATOM, DOGE: a big day under way | strong | 0 min later | looked, no rule fired |  |  |  |
+| 01 Jan 7:10 PM | OIL: one market, cause unknown | very strong | 0 min later | looked, no rule fired |  |  |  |
 | 01 Jan 6:45 PM | XRP, SOL: traders being forced out | strong | 0 min later | panic15m_watch fired on ATOM; panic5m_watch fired on ATOM |  |  |  |
 | 01 Jan 6:11 PM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired |  |  |  |
-| 01 Jan 6:02 PM | US100: one market, cause unknown | very strong | 0 min later | looked, no rule fired |  |  |  |
+| 01 Jan 6:02 PM | US100: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.55% |  |  |
 | 01 Jan 5:45 PM | TRX: one market, cause unknown | alarm | 1 min later | looked, no rule fired | -0.15% |  |  |
 | 01 Jan 5:25 PM | ADA, BNB, APT, INJ and 12 more: most markets at once | strong | 6 min later | looked, no rule fired | -0.10% |  |  |
 | 01 Jan 5:22 PM | UNI, ATOM, BTC, ETH and 19 more: most markets at once | strong | 3 min later | looked, no rule fired | +0.90% |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 379 alarms, 79 with a rule firing, 328 early paper trades, average
 | 01 Jan 6:40 AM | ADA: one market, cause unknown | strong | 6 min later | looked, no rule fired | +0.47% | +1.25% |  |
 | 01 Jan 6:35 AM | ADA: one market, cause unknown | alarm | 11 min later | looked, no rule fired | +0.47% | +1.25% |  |
 | 01 Jan 5:52 AM | SOL: one market, cause unknown | alarm | 10 min later | looked, no rule fired | +0.48% | +0.56% |  |
-| 01 Jan 5:48 AM | NEAR: one market, cause unknown | alarm | 14 min later | panic_h1 fired on WLD; panic5m_watch fired on ATOM | +1.83% | +2.36% |  |
-| 01 Jan 5:40 AM | TRX: one market, cause unknown | strong | 6 min later | panic5m_watch fired on ATOM | -0.10% | +0.06% |  |
