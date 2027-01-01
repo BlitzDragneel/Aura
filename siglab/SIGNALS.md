@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 15:45 UTC
+Updated 2027-01-01 16:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -92,7 +92,7 @@ Updated 2027-01-01 15:45 UTC
 | XAGUSD S2 | 46 | -0.267 | -2.58 | 0.5 | PAPER |
 | XAGUSD S3 | 44 | 0.03 | 0.3 | 0.636 | PROMISING |
 | XAGUSD S4 | 47 | -0.214 | -2.31 | 0.511 | PAPER |
-| XAGUSD S5 | 29 | -0.035 | -0.29 | 0.621 | PAPER |
+| XAGUSD S5 | 30 | -0.033 | -0.29 | 0.633 | PAPER |
 | XAGUSD S6 | 34 | -0.289 | -2.53 | 0.618 | PAPER |
 | XAGUSD S7 | 25 | -0.251 | -1.61 | 0.52 | PAPER |
 | XAUUSD S1 | 46 | 0.121 | 1.23 | 0.761 | PROMISING |
@@ -117,7 +117,7 @@ Updated 2027-01-01 15:45 UTC
 - 01 Jan 14:45 BTCUSD sell S7 @ 48956.4 SL 49163.14 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 197 closed, avg +0.13R, 72% won.
 - 01 Jan 14:30 BTCUSD buy S3 @ 49154.9 SL 48948.16 → closed SL -1.05R. Stopped out after 3 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 1.0R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade against the trend: 334 closed, avg -0.06R, 65% won.
 - 01 Jan 14:00 ADAUSD buy S5 @ 0.1305 SL 0.129229 → closed SL -1.06R. Stopped out after 29 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 234 closed, avg +0.01R, 66% won.
-- 01 Jan 14:00 XAGUSD sell S5 @ 42.39 SL 42.57 → open
+- 01 Jan 14:00 XAGUSD sell S5 @ 42.39 SL 42.57 → closed TP1+BE +0.02R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 169 closed, avg -0.08R, 65% won.
 - 01 Jan 13:30 AVAXUSD buy S7 @ 5.684 SL 5.6509 → closed SL -1.10R. Stopped out after 61 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 121 closed, avg -0.14R, 61% won.
 - 01 Jan 11:00 ADAUSD buy S7 @ 0.1288 SL 0.127571 → closed TP3 +1.28R. TP3 after 180 min (best 1.8R, worst -0.6R). Lesson so far: big move against the trend: 120 closed, avg -0.15R, 61% won.
 - 01 Jan 10:15 ETHUSD sell S3 @ 1614.91 SL 1625.14 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 333 closed, avg -0.06R, 65% won.

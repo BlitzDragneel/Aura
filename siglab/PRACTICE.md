@@ -1,9 +1,9 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2027-01-01 15:46 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2027-01-01 16:01 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 936.09 USD** · today +0.81 USD from 1 closed trades · 3 open
-All trades: 70, 56% won, average -0.04R, t -0.45
+**Balance 936.26 USD** · today +0.98 USD from 2 closed trades · 2 open
+All trades: 71, 56% won, average -0.04R, t -0.45
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
@@ -13,7 +13,6 @@ Gold volume-breakout test (E185): 5 of 100 trades closed, average +0.07R. Judged
 
 - US30 BUY 0.09 lot, stretch fade, placed 30 Dec 16:01, entry 50223.5515625, SL 50097.21, targets [50234.85, 50252.62, 50296.99]
 - XAUUSD BUY 0.01 lot, stretch fade, placed 01 Jan 02:01, entry 3583.0, SL 3572.45, targets [3588.0, 3592.3, 3600.05]
-- XAGUSD SELL 0.01 lot, session drive, placed 01 Jan 14:01, entry 42.4, SL 42.57, targets [42.3, 42.114, 41.711]
 
 ## What it has learned
 
@@ -25,7 +24,7 @@ Gold volume-breakout test (E185): 5 of 100 trades closed, average +0.07R. Judged
 | stretch fade, with the trend | 7 | 57% | +0.24 | normal |
 | fib pullback, against the trend | 4 | 50% | +0.02 | normal |
 | fib pullback, with the trend | 12 | 58% | -0.05 | half |
-| session drive, against the trend | 2 | 0% | -0.76 | normal |
+| session drive, against the trend | 3 | 33% | -0.50 | normal |
 | session drive, with the trend | 3 | 33% | -0.63 | normal |
 | daily bias, against the trend | 2 | 50% | +0.15 | normal |
 | daily bias, with the trend | 9 | 78% | +0.10 | normal |
@@ -36,6 +35,7 @@ Gold volume-breakout test (E185): 5 of 100 trades closed, average +0.07R. Judged
 
 ## Closed trades, newest first
 
+- 01 Jan 15:59 XAGUSD SELL 0.01 lot: TP1+BE, +0 pips, +0.17 USD. In because: New York open drive. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 170 closed, avg -0.08R, 65% won.
 - 01 Jan 12:47 BTCUSD BUY 0.01 lot: TP1+BE, +81 pips, +0.81 USD. In because: pulled back half of a strong up-leg. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 355 closed, avg -0.01R, 66% won.
 - 31 Dec 09:19 BTCUSD BUY 0.01 lot: TP1+BE, +113 pips, +1.13 USD. In because: with the 3-day drift. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 338 closed, avg -0.03R, 67% won.
 - 31 Dec 09:25 XAUUSD SELL 0.01 lot: TP1+BE, +36 pips, +3.57 USD. In because: with the 3-day drift. Reached TP1 then came back to the entry (best 1.0R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 338 closed, avg -0.03R, 67% won.
@@ -95,7 +95,6 @@ Gold volume-breakout test (E185): 5 of 100 trades closed, average +0.07R. Judged
 - 23 Dec 07:24 XAGUSD SELL 0.01 lot: TP2+BE, +9 pips, +4.67 USD. In because: closed below the last 4 hours' low on a wide bar. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 291 closed, avg +0.08R, 73% won.
 - 23 Dec 05:53 XAUUSD BUY 0.01 lot: TP3, +66 pips, +6.65 USD. In because: stretched far below its 4-hour average. TP3 after 51 min (best 1.2R, worst -0.1R). Lesson so far: stretch fade against the trend: 284 closed, avg -0.05R, 66% won.
 - 23 Dec 03:25 BTCUSD BUY 0.01 lot: TP2+BE, +126 pips, +1.26 USD. In because: stretched far below its 4-hour average. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 197 closed, avg +0.03R, 65% won.
-- 23 Dec 02:00 NAS100 SELL 0.08 lot: TP2+BE, +17 pips, +1.38 USD. In because: downtrend, price closed back below its short average after a bounce. Reached TP2 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 511 closed, avg +0.02R, 66% won.
 
 ## Not taken, newest first
 
