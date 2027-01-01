@@ -29,13 +29,13 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Habits I measure myself
 
-- Over the last 20 days the busiest session was late US (average hourly move 0.54%) and the quietest London (0.36%).
+- Over the last 20 days the busiest session was late US (average hourly move 0.54%) and the quietest London (0.37%).
 - A typical day ranges 4.6% from low to high (last 60 days); 43% of those days closed higher.
 - Over the last 30 days the price moved -17.3% (a fact, not a forecast).
 
 ## Right now
 
-- Price 49309.3; volatility regime normal (hourly ATR 0.875% of price, 50.8th percentile).
+- Price 49291.6; volatility regime normal (hourly ATR 0.868% of price, 48.1th percentile).
 - Bitcoin trades 24/7.
 
 ## My calls so far
