@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2027-01-01T22:01:04.050677+00:00",
+ "asof": "2027-01-01T22:15:57.247336+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.28,
-  "bar": "2027-01-01T21:45:00+00:00",
+  "price": 42.26,
+  "bar": "2027-01-01T22:00:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 42.28,
-    "ma20": 42.345,
-    "ma50": 42.369,
-    "slope_atr": -0.83,
-    "bar": "2027-01-01T21:45:00+00:00"
+    "close": 42.26,
+    "ma20": 42.338,
+    "ma50": 42.366600000000005,
+    "slope_atr": -0.82,
+    "bar": "2027-01-01T22:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -94,15 +94,14 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 4.59,
   "spot": {
-   "price": 42.2705,
-   "bid": 42.2412,
-   "ask": 42.2998,
-   "spread": 0.0586,
-   "age_s": 64,
-   "stale": false,
-   "note": null,
-   "source": "swissquote",
-   "perp_premium_pct": 0.022
+   "price": 42.27055,
+   "bid": 42.2415,
+   "ask": 42.2996,
+   "spread": 0.0581,
+   "age_s": 957,
+   "stale": true,
+   "note": "market closed or feed paused",
+   "source": "swissquote"
   },
   "funding": {
    "rate": 0.0,
@@ -123,11 +122,11 @@
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.57/0.61 (up/down); UNTESTED as a trading signal",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.111,
-     "n": 352,
+     "rate": 0.11,
+     "n": 353,
      "like": true,
      "all": 0.135,
-     "all_n": 1128
+     "all_n": 1129
     }
    },
    "swing": {
@@ -147,7 +146,7 @@
      "n": 297,
      "like": true,
      "all": 0.287,
-     "all_n": 1108
+     "all_n": 1109
     }
    }
   }
@@ -271,9 +270,9 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.28; volatility regime quiet (hourly ATR 0.112% of price, 22.6th percentile).",
+    "Price 42.26; volatility regime quiet (hourly ATR 0.112% of price, 22.6th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
-    "Spot XAGUSD 42.27; the perpetual trades +0.02% from spot."
+    "Spot XAGUSD 42.27 (stale: market closed)."
    ]
   },
   {
@@ -283,6 +282,6 @@
    ]
   }
  ],
- "runs": 4649,
+ "runs": 4650,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
