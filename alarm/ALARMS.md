@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 9:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 9:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 351 alarms, 78 with a rule firing, 326 early paper trades, average +0.07% after fees on 33 finished.
+Last 30 days: 352 alarms, 78 with a rule firing, 326 early paper trades, average +0.07% after fees on 33 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 01 Jan 9:08 AM | AVAX: one market, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
 | 01 Jan 8:50 AM | ADA: one market, cause unknown | alarm | 12 min later | panic_h1 fired on WLD |  |  |  |
 | 01 Jan 7:25 AM | NEAR: one market, cause unknown | strong | 0 min later | looked, no rule fired | +1.12% |  |  |
 | 01 Jan 7:15 AM | NEAR: a big day under way | strong | 1 min later | looked, no rule fired | -0.11% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 351 alarms, 78 with a rule firing, 326 early paper trades, average
 | 31 Dec 12:35 PM | XAG, XAU: several coins together, cause unknown | alarm | 11 min later | looked, no rule fired | -0.07% | +0.02% |  |
 | 31 Dec 12:30 PM | OP, PEPE: a big day under way | strong | 1 min later | looked, no rule fired | -0.95% | -0.06% |  |
 | 31 Dec 12:10 PM | DOT: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.65% | -0.33% |  |
-| 31 Dec 11:44 AM | AAVE, TIA: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired | -2.04% | -1.46% |  |

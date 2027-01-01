@@ -2354,7 +2354,7 @@
      "exit_due": "2027-01-02T13:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2027-01-01T13:00:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -3154,7 +3154,7 @@
      "exit_due": "2027-01-02T16:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2027-01-01T16:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -3164,6 +3164,68 @@
     "ADA": 0.1285,
     "BTC": 49363.9,
     "ETH": 1614.78
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T1308Z-AVAX",
+  "utc": "2027-01-01T13:08:00+00:00",
+  "market": "AVAX",
+  "markets": [
+   "AVAX"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T13:16:11.394358+00:00",
+   "minutes_after_alarm": 8.2,
+   "saw": {
+    "AVAX": {
+     "m5": -0.05,
+     "m15": 0.84,
+     "h1": 0.87,
+     "h4": 2.11,
+     "h24": -0.39,
+     "volume_times_usual": 6.0
+    },
+    "BTC": {
+     "m5": 0.01,
+     "m15": 0.28,
+     "h1": 0.08,
+     "h4": 0.05,
+     "h24": -2.9,
+     "volume_times_usual": 1.0
+    },
+    "ETH": {
+     "m5": -0.05,
+     "m15": 0.22,
+     "h1": 0.23,
+     "h4": 0.81,
+     "h24": -1.17,
+     "volume_times_usual": 1.4
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.227,
+     "TIA": 0.197,
+     "NEAR": 0.175,
+     "ATOM": 0.17,
+     "FIL": 0.167
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "AVAX": 5.674,
+    "BTC": 49500.0,
+    "ETH": 1618.39
    },
    "after": {}
   }
