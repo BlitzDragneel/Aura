@@ -1,13 +1,15 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 8:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 8:30 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 330 alarms, 67 with a rule firing, 258 early paper trades, average +2.26% after fees on 24 finished.
+Last 30 days: 332 alarms, 68 with a rule firing, 261 early paper trades, average +2.26% after fees on 24 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 31 Dec 8:30 PM | ATOM: one market, cause unknown | alarm | 1 min later | looked, no rule fired |  |  |  |
+| 31 Dec 8:24 PM | FIL: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on PEPE, OP, HBAR |  |  |  |
 | 31 Dec 8:13 PM | OIL: one market, cause unknown | alarm | 2 min later | looked, no rule fired |  |  |  |
 | 31 Dec 8:03 PM | EURUSD: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on PEPE, OP |  |  |  |
 | 31 Dec 8:01 PM | PEPE, OP: a big day under way | strong | 1 min later | panic5m_watch fired on PEPE, HBAR, OP; panic15m_watch fired on HBAR |  |  |  |
@@ -46,5 +48,3 @@ Last 30 days: 330 alarms, 67 with a rule firing, 258 early paper trades, average
 | 31 Dec 4:10 AM | APT: one market, cause unknown | alarm | 6 min later | looked, no rule fired | +0.90% | +0.72% |  |
 | 31 Dec 4:06 AM | EURUSD, GBPUSD: several coins together, cause unknown | alarm | 10 min later | looked, no rule fired | BTC +0.07% | BTC -0.12% |  |
 | 31 Dec 4:04 AM | GBPUSD, EURUSD: several coins together, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.53% | BTC -0.40% |  |
-| 31 Dec 3:20 AM | ADA: one market, cause unknown | alarm | 11 min later | looked, no rule fired | -0.08% | -1.00% |  |
-| 31 Dec 2:54 AM | LINK, ADA: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | -0.10% | -1.43% |  |
