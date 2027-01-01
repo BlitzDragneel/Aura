@@ -145040,14 +145040,22 @@
     0.045242
    ],
    "R": 0.0004629,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2027-01-01",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 0.04614,
+   "outcome": "TP1+BE",
+   "R_ladder": 0.152,
+   "R_tp1": 0.575,
+   "pips": 15.2,
+   "closed_ms": 1798769160000,
+   "source": "okx-perp-1m",
+   "review": "Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 628 closed, avg +0.00R, 66% won."
   },
   {
    "id": "SOLUSD-S1-1798764300000",
@@ -145327,6 +145335,39 @@
    ],
    "day": "2027-01-01",
    "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "XAUUSD-S2-1798769700000",
+   "symbol": "XAUUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1798769700000,
+   "ref_price": 3582.9,
+   "stop": 3593.55,
+   "targets": [
+    3574.76,
+    3568.5,
+    3561.48
+   ],
+   "R": 10.65,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2027-01-01",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
   }
  ],
  "sent_day": {},
@@ -145558,11 +145599,11 @@
     "grade": "PROMISING"
    },
    "DOGEUSD S1": {
-    "n": 46,
-    "avg_R": 0.204,
-    "t": 1.79,
-    "win": 0.783,
-    "total_R": 9.37,
+    "n": 47,
+    "avg_R": 0.203,
+    "t": 1.82,
+    "win": 0.787,
+    "total_R": 9.52,
     "grade": "PROMISING"
    },
    "DOGEUSD S2": {
@@ -146176,11 +146217,11 @@
   },
   "by_setup": {
    "S1": {
-    "n": 628,
+    "n": 629,
     "avg_R": 0.004,
-    "t": 0.13,
+    "t": 0.14,
     "win": 0.661,
-    "total_R": 2.66
+    "total_R": 2.81
    },
    "S2": {
     "n": 626,
@@ -146226,21 +146267,21 @@
    }
   },
   "all": {
-   "n": 3658,
+   "n": 3659,
    "avg_R": -0.02,
-   "t": -1.54,
+   "t": -1.53,
    "win": 0.662,
-   "total_R": -74.53
+   "total_R": -74.38
   },
   "open": 25
  },
  "record_by_context": {
   "S1 | Asia": {
-   "n": 472,
+   "n": 473,
    "avg_R": 0.013,
-   "t": 0.33,
-   "win": 0.657,
-   "total_R": 6.02
+   "t": 0.34,
+   "win": 0.658,
+   "total_R": 6.17
   },
   "S1 | London": {
    "n": 91,
@@ -146257,11 +146298,11 @@
    "total_R": -1.59
   },
   "S1 | compressed": {
-   "n": 378,
+   "n": 379,
    "avg_R": 0.008,
-   "t": 0.19,
-   "win": 0.672,
-   "total_R": 2.97
+   "t": 0.2,
+   "win": 0.673,
+   "total_R": 3.13
   },
   "S1 | expanding": {
    "n": 21,
@@ -146299,18 +146340,18 @@
    "total_R": -8.63
   },
   "S1 | vol normal": {
-   "n": 402,
+   "n": 403,
    "avg_R": 0.043,
-   "t": 1.02,
-   "win": 0.679,
-   "total_R": 17.26
+   "t": 1.03,
+   "win": 0.68,
+   "total_R": 17.41
   },
   "S1 | with trend": {
-   "n": 628,
+   "n": 629,
    "avg_R": 0.004,
-   "t": 0.13,
+   "t": 0.14,
    "win": 0.661,
-   "total_R": 2.66
+   "total_R": 2.81
   },
   "S2 | Asia": {
    "n": 443,

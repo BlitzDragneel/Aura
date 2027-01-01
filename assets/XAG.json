@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2027-01-01T02:01:08.459987+00:00",
+ "asof": "2027-01-01T02:15:57.472093+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.33,
-  "bar": "2027-01-01T01:45:00+00:00",
+  "price": 42.34,
+  "bar": "2027-01-01T02:00:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 42.33,
-    "ma20": 42.3865,
-    "ma50": 42.485,
-    "slope_atr": -0.71,
-    "bar": "2027-01-01T01:45:00+00:00"
+    "close": 42.34,
+    "ma20": 42.384,
+    "ma50": 42.4834,
+    "slope_atr": -0.57,
+    "bar": "2027-01-01T02:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -97,7 +97,7 @@
    "bid": 42.2412,
    "ask": 42.2998,
    "spread": 0.0586,
-   "age_s": 14468,
+   "age_s": 15357,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -125,7 +125,7 @@
      "n": 400,
      "like": true,
      "all": 0.137,
-     "all_n": 1108
+     "all_n": 1109
     }
    },
    "swing": {
@@ -141,11 +141,11 @@
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.55/0.47 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.291,
-     "n": 1088,
+     "rate": 0.292,
+     "n": 1089,
      "like": false,
-     "all": 0.291,
-     "all_n": 1088
+     "all": 0.292,
+     "all_n": 1089
     }
    }
   }
@@ -269,7 +269,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.33; volatility regime normal (hourly ATR 0.746% of price, 68.7th percentile).",
+    "Price 42.34; volatility regime normal (hourly ATR 0.746% of price, 68.7th percentile).",
     "Spot XAGUSD 42.27 (stale: market closed)."
    ]
   },
@@ -280,6 +280,6 @@
    ]
   }
  ],
- "runs": 4566,
+ "runs": 4567,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

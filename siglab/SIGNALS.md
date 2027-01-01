@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 02:01 UTC
+Updated 2027-01-01 02:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Updated 2027-01-01 02:01 UTC
 | BTCUSD S5 | 28 | -0.009 | -0.06 | 0.643 | PAPER |
 | BTCUSD S6 | 34 | 0.091 | 0.65 | 0.706 | PROMISING |
 | BTCUSD S7 | 22 | 0.015 | 0.09 | 0.682 | PROMISING |
-| DOGEUSD S1 | 46 | 0.204 | 1.79 | 0.783 | PROMISING |
+| DOGEUSD S1 | 47 | 0.203 | 1.82 | 0.787 | PROMISING |
 | DOGEUSD S2 | 46 | 0.086 | 0.77 | 0.739 | PROMISING |
 | DOGEUSD S3 | 45 | 0.016 | 0.13 | 0.667 | PROMISING |
 | DOGEUSD S4 | 46 | -0.093 | -0.79 | 0.63 | PAPER |
@@ -112,6 +112,7 @@ Updated 2027-01-01 02:01 UTC
 
 ## Latest signals
 
+- 01 Jan 02:15 XAUUSD sell S2 @ 3582.9 SL 3593.55 → open
 - 01 Jan 02:00 XAUUSD buy S3 @ 3583.1 SL 3572.45 → open
 - 01 Jan 01:30 LINKUSD sell S2 @ 7.369 SL 7.4594 → open
 - 01 Jan 01:30 AVAXUSD sell S2 @ 5.484 SL 5.5424 → open
@@ -121,7 +122,7 @@ Updated 2027-01-01 02:01 UTC
 - 01 Jan 00:45 ADAUSD sell S1 @ 0.1239 SL 0.125536 → open
 - 01 Jan 00:45 XRPUSD sell S1 @ 0.74 SL 0.746836 → open
 - 01 Jan 00:45 SOLUSD sell S1 @ 59.83 SL 60.619 → open
-- 01 Jan 00:30 DOGEUSD sell S1 @ 0.04614 SL 0.046603 → open
+- 01 Jan 00:30 DOGEUSD sell S1 @ 0.04614 SL 0.046603 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 628 closed, avg +0.00R, 66% won.
 - 01 Jan 00:30 XRPUSD sell S4 @ 0.7414 SL 0.748236 → open
 - 01 Jan 00:30 SOLUSD sell S4 @ 59.92 SL 60.709 → open
 - 01 Jan 00:15 AVAXUSD buy S4 @ 5.523 SL 5.4645 → open
@@ -171,4 +172,3 @@ Updated 2027-01-01 02:01 UTC
 - 31 Dec 07:00 XAUUSD sell S6 @ 3575.0 SL 3589.54 → closed TP1+BE +0.21R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 333 closed, avg -0.01R, 68% won.
 - 31 Dec 06:00 SUIUSD buy S1 @ 0.5705 SL 0.561464 → closed SL -1.04R. Stopped out after 205 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.4R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 617 closed, avg +0.01R, 67% won.
 - 31 Dec 05:45 XRPUSD buy S1 @ 0.7659 SL 0.75805 → closed SL -1.06R. Stopped out after 220 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 617 closed, avg +0.01R, 67% won.
-- 31 Dec 05:30 DOGEUSD buy S4 @ 0.04798 SL 0.047373 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 346 closed, avg -0.00R, 66% won.
