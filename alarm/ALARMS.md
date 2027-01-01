@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 7:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 7:30 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 349 alarms, 77 with a rule firing, 325 early paper trades, average +0.07% after fees on 33 finished.
+Last 30 days: 350 alarms, 77 with a rule firing, 325 early paper trades, average +0.07% after fees on 33 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 01 Jan 7:25 AM | NEAR: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 01 Jan 7:15 AM | NEAR: a big day under way | strong | 1 min later | looked, no rule fired |  |  |  |
 | 01 Jan 7:03 AM | DOT, APT: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired |  |  |  |
 | 01 Jan 7:02 AM | APT, DOT: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 349 alarms, 77 with a rule firing, 325 early paper trades, average
 | 31 Dec 12:10 PM | DOT: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.65% | -0.33% |  |
 | 31 Dec 11:44 AM | AAVE, TIA: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired | -2.04% | -1.46% |  |
 | 31 Dec 11:43 AM | TIA, AAVE: several coins together, cause unknown | alarm | 3 min later | looked, no rule fired | -0.82% | -1.35% |  |
-| 31 Dec 11:34 AM | ATOM: one market, cause unknown | alarm | 12 min later | looked, no rule fired | -1.10% | -1.53% |  |
