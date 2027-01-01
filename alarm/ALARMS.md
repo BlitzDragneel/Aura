@@ -1,20 +1,21 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 12:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 12:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 334 alarms, 70 with a rule firing, 290 early paper trades, average +1.15% after fees on 28 finished.
+Last 30 days: 335 alarms, 71 with a rule firing, 302 early paper trades, average +1.09% after fees on 29 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 01 Jan 12:05 AM | HBAR: one market, cause unknown | alarm | 11 min later | panic5m_watch fired on PEPE, ADA, APT, AVAX, DOGE, OP, ARB, HBAR, INJ, LINK; panic15m_watch fired on PEPE, OP |  |  |  |
 | 31 Dec 10:09 PM | USDJPY: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on PEPE, OP, AVAX, ADA, ARB, HBAR, INJ, LINK | BTC +0.18% |  |  |
 | 31 Dec 9:06 PM | SEI: one market, cause unknown | alarm | 11 min later | panic5m_watch fired on PEPE, BCH, DOGE, DOT, OP, XLM, AVAX, AAVE, ADA, APT, ARB, HBAR, INJ, LINK; breadth15m_watch fired on AVAX, LINK; panic15m_watch fired on PEPE, BCH, DOT, OP, XLM | +0.70% |  |  |
 | 31 Dec 8:30 PM | ATOM: one market, cause unknown | alarm | 1 min later | looked, no rule fired | +0.44% |  |  |
 | 31 Dec 8:24 PM | FIL: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on PEPE, OP, HBAR | -0.22% |  |  |
 | 31 Dec 8:13 PM | OIL: one market, cause unknown | alarm | 2 min later | looked, no rule fired | BTC -0.34% |  |  |
 | 31 Dec 8:03 PM | EURUSD: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on PEPE, OP | BTC -0.34% |  |  |
-| 31 Dec 8:01 PM | PEPE, OP: a big day under way | strong | 1 min later | panic5m_watch fired on PEPE, HBAR, OP; panic15m_watch fired on HBAR | +0.30% |  |  |
+| 31 Dec 8:01 PM | PEPE, OP: a big day under way | strong | 1 min later | panic5m_watch fired on PEPE, HBAR, OP; panic15m_watch fired on HBAR | +0.30% | +0.31% |  |
 | 31 Dec 6:01 PM | OIL: one market, cause unknown | alarm | 1 min later | panic_h1 fired on WLD | BTC +0.37% | BTC -0.49% |  |
 | 31 Dec 5:24 PM | UNI: one market, cause unknown | alarm | 7 min later | looked, no rule fired | +0.52% | -0.64% |  |
 | 31 Dec 5:03 PM | GBPUSD, ATOM: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | BTC +0.65% | BTC -0.04% |  |
@@ -47,4 +48,3 @@ Last 30 days: 334 alarms, 70 with a rule firing, 290 early paper trades, average
 | 31 Dec 4:54 AM | BCH: one market, cause unknown | alarm | 8 min later | looked, no rule fired | -0.05% | -0.38% |  |
 | 31 Dec 4:48 AM | ATOM: one market, cause unknown | strong | 0 min later | looked, no rule fired | +0.43% | -2.63% |  |
 | 31 Dec 4:25 AM | XAG: one market, cause unknown | alarm | 6 min later | looked, no rule fired | +0.00% | -0.90% |  |
-| 31 Dec 4:10 AM | APT: one market, cause unknown | alarm | 6 min later | looked, no rule fired | +0.90% | +0.72% |  |
