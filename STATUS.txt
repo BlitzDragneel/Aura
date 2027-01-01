@@ -1,4 +1,4 @@
-Updated 2027-01-01 18:46 UTC - paper only, no keys, no real orders
+Updated 2027-01-01 19:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2027-01-01 18:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2027-01-01T17:00:00+00:00",
+ "last_bar": "2027-01-01T18:00:00+00:00",
  "resting_orders": [
   {
    "id": "fd1eb0aaf3d048e6",
@@ -678,31 +678,84 @@ Updated 2027-01-01 18:46 UTC - paper only, no keys, no real orders
  "today_pnl_paper": -2.319268,
  "recent_log": [
   {
-   "t": "2027-01-01T17:01:25Z",
-   "event": "expired",
-   "order": "a20dd6214a774f9f",
-   "sym": "RIVERUSDT",
-   "strategy": "panic_h1",
-   "price": 1.07791922
+   "t": "2027-01-01T17:01:26Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "ENJUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
   },
   {
    "t": "2027-01-01T17:01:26Z",
-   "event": "order",
+   "event": "refused",
    "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "CAPUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2027-01-01T17:01:26Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "BASEDUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2027-01-01T18:01:18Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "TRIAUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2027-01-01T18:01:18Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "ENJUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2027-01-01T18:01:18Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "CAPUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2027-01-01T18:01:18Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "BASEDUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2027-01-01T19:01:47Z",
+   "event": "ignored_busy",
    "rule": "panic_h1",
    "sym": "HOMEUSDT",
-   "kind": "limit",
-   "qty": 609.522695,
-   "price": 0.00820314,
-   "ref": 0.008833,
-   "stop": 0.00410157,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2027-01-01T20:00:00+00:00",
-   "why": "r24 -11.9% <= own q10 -11.2%; sigma 3.70%"
+   "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-01T17:01:26Z",
+   "t": "2027-01-01T19:01:47Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
@@ -712,71 +765,11 @@ Updated 2027-01-01 18:46 UTC - paper only, no keys, no real orders
    ]
   },
   {
-   "t": "2027-01-01T17:01:26Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "ENJUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T17:01:26Z",
+   "t": "2027-01-01T19:01:47Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
    "sym": "CAPUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T17:01:26Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "BASEDUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T18:01:18Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "TRIAUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T18:01:18Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "ENJUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T18:01:18Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "CAPUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T18:01:18Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "BASEDUSDT",
    "reasons": [
     "3 positions/orders already open (max 3)"
    ]
