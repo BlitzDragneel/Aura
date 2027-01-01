@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 21:50 UTC
+Updated 2027-01-01 22:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -52,7 +52,7 @@ Updated 2027-01-01 21:50 UTC
 | LINKUSD S4 | 47 | -0.027 | -0.23 | 0.66 | PAPER |
 | LINKUSD S5 | 31 | 0.106 | 0.7 | 0.71 | PROMISING |
 | LINKUSD S6 | 35 | -0.19 | -1.46 | 0.6 | PAPER |
-| LINKUSD S7 | 26 | -0.039 | -0.26 | 0.692 | PAPER |
+| LINKUSD S7 | 27 | -0.034 | -0.23 | 0.704 | PAPER |
 | LTCUSD S1 | 48 | 0.103 | 0.88 | 0.729 | PROMISING |
 | LTCUSD S2 | 47 | -0.264 | -2.27 | 0.532 | PAPER |
 | LTCUSD S3 | 42 | -0.003 | -0.02 | 0.667 | PAPER |
@@ -73,14 +73,14 @@ Updated 2027-01-01 21:50 UTC
 | SOLUSD S4 | 47 | 0.026 | 0.25 | 0.745 | PROMISING |
 | SOLUSD S5 | 31 | -0.045 | -0.33 | 0.677 | PAPER |
 | SOLUSD S6 | 35 | -0.042 | -0.26 | 0.571 | PAPER |
-| SOLUSD S7 | 21 | 0.048 | 0.29 | 0.714 | PROMISING |
+| SOLUSD S7 | 22 | 0.059 | 0.37 | 0.727 | PROMISING |
 | SUIUSD S1 | 47 | 0.124 | 1.07 | 0.745 | PROMISING |
 | SUIUSD S2 | 47 | 0.111 | 0.92 | 0.702 | PROMISING |
 | SUIUSD S3 | 46 | -0.097 | -0.86 | 0.652 | PAPER |
 | SUIUSD S4 | 47 | -0.074 | -0.66 | 0.66 | PAPER |
 | SUIUSD S5 | 27 | 0.052 | 0.34 | 0.704 | PROMISING |
 | SUIUSD S6 | 35 | -0.205 | -1.38 | 0.514 | PAPER |
-| SUIUSD S7 | 21 | -0.002 | -0.01 | 0.667 | PAPER |
+| SUIUSD S7 | 22 | 0.001 | 0.01 | 0.682 | PROMISING |
 | US30 S1 | 14 | -0.314 | -1.27 | 0.429 | PAPER |
 | US30 S2 | 16 | -0.163 | -0.66 | 0.5 | PAPER |
 | US30 S3 | 15 | -0.109 | -0.86 | 0.733 | PAPER |
@@ -113,10 +113,10 @@ Updated 2027-01-01 21:50 UTC
 ## Latest signals
 
 - 01 Jan 21:45 LTCUSD sell S7 @ 39.73 SL 40.037 → open
-- 01 Jan 21:30 SUIUSD sell S7 @ 0.5438 SL 0.54915 → open
-- 01 Jan 21:30 LINKUSD sell S7 @ 7.321 SL 7.3879 → open
+- 01 Jan 21:30 SUIUSD sell S7 @ 0.5438 SL 0.54915 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 123 closed, avg -0.14R, 61% won.
+- 01 Jan 21:30 LINKUSD sell S7 @ 7.321 SL 7.3879 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 200 closed, avg +0.13R, 72% won.
 - 01 Jan 21:30 BNBUSD sell S7 @ 454.44 SL 456.61 → open
-- 01 Jan 21:30 SOLUSD sell S7 @ 59.29 SL 59.789 → open
+- 01 Jan 21:30 SOLUSD sell S7 @ 59.29 SL 59.789 → closed TP2+BE +0.28R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 123 closed, avg -0.14R, 61% won.
 - 01 Jan 21:30 XAGUSD sell S7 @ 42.26 SL 42.44 → open
 - 01 Jan 21:30 XAUUSD sell S7 @ 3579.5 SL 3586.66 → open
 - 01 Jan 21:15 DOGEUSD sell S7 @ 0.04491 SL 0.045276 → closed TP3 +0.92R. TP3 after 3 min (best 1.9R, worst -0.0R). Lesson so far: big move with the trend: 199 closed, avg +0.12R, 72% won.

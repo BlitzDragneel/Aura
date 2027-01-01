@@ -1,31 +1,31 @@
 # Day map
 
-Updated 2027-01-01 21:51 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2027-01-01 22:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,585.80** · now 3,579.00 (below by 6.80) · a normal day moves 68.48 high to low, today 8.90 so far
+**Open 3,585.80** · now 3,580.20 (below by 5.60) · a normal day moves 68.48 high to low, today 8.90 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 23%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 18%, normal is 24%)
 - **Closes below the open:** 61% of similar days did
 - **What changes it:** a 1-hour close back above 3,585.80. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 3,670.25 or a low near 3,494.25
 
 ## Silver
 
-**Open 42.45** · now 42.24 (below by 0.21) · a normal day moves 1.63 high to low, today 0.28 so far
+**Open 42.45** · now 42.28 (below by 0.17) · a normal day moves 1.63 high to low, today 0.28 so far
 
-- **Day type:** RANGE / no trend yet (trend-day odds 25%, normal is 24%)
+- **Day type:** RANGE / no trend yet (trend-day odds 18%, normal is 24%)
 - **Closes below the open:** 78% of similar days did
 - **What changes it:** a 1-hour close back above 42.45. Price is still near the open, so the side can flip easily.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 44.39 or a low near 40.29
 
 ## Bitcoin
 
-**Open 49,353** · now 47,624 (below by 1,729) · a normal day moves 2,258 high to low, today 2,276 so far
+**Open 49,353** · now 47,807 (below by 1,546) · a normal day moves 2,258 high to low, today 2,276 so far
 
-- **Day type:** TREND DOWN likely (trend-day odds 57%, normal is 24%)
-- **Closes below the open:** 99% of similar days did
+- **Day type:** leaning DOWN, trend possible (trend-day odds 46%, normal is 24%)
+- **Closes below the open:** 96% of similar days did
 - **What changes it:** a 1-hour close back above 49,353. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 50,416 or a low near 46,595
 
