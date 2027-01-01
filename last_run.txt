@@ -1,58 +1,12 @@
-{"t": "2027-01-01T20:01:39Z", "event": "expired", "order": "fd1eb0aaf3d048e6", "sym": "HOMEUSDT", "strategy": "panic_h1", "price": 0.00820314}
-{"t": "2027-01-01T20:01:40Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "TRIAUSDT", "kind": "limit", "qty": 1825.463759, "price": 0.00273903, "ref": 0.002909, "stop": 0.00136952, "leverage": 1, "margin_usdt": 5.0, "expires": "2027-01-01T23:00:00+00:00", "why": "r24 -12.1% <= own q10 -7.8%; sigma 3.01%"}
-{"t": "2027-01-01T20:01:40Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "CAPUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
  "bar": "2027-01-01T19:00:00+00:00",
  "evaluated": {
-  "climax_a": 1,
-  "panic_h1": 1,
-  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1,
-  "upscout_watch": 1,
-  "btc_gold_invvol": 1
+  "breadth15m_watch": 1
  },
- "placed": [
-  {
-   "id": "097e4ed7db554710",
-   "strategy": "panic_h1",
-   "sym": "TRIAUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 1825.463759,
-   "price": 0.00273903,
-   "placed_at": "2027-01-01T20:00:00+00:00",
-   "expires_at": "2027-01-01T23:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 0.00136952,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2027-01-01T19:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r24 -12.1% <= own q10 -7.8%; sigma 3.01%",
-   "valid_for_bars": 3,
-   "ref_price": 0.002909,
-   "tf": "1h",
-   "src_tf": "1h",
-   "written_at": "2027-01-01T20:01:40.389505+00:00",
-   "plan": {
-    "written": "2027-01-01T20:01:40.389516+00:00",
-    "enters": "if it falls to 0.002739 before Jan 1, 7:00 PM",
-    "why": "fell 12.1% in 24 hours, among its own worst tenth of days (7.8% or more). Such falls often overshoot",
-    "out": "at 0.001370 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "42 won, 65 lost, -3.07% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  }
- ],
+ "placed": [],
  "open": 14,
  "resting": 1
 }
+entry audit: trades looked at 0
