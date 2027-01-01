@@ -145878,14 +145878,22 @@
     0.126601
    ],
    "R": 0.0012357,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2027-01-01",
-   "grade_at_issue": "PAPER"
+   "grade_at_issue": "PAPER",
+   "fill": 0.1247,
+   "outcome": "TP3",
+   "R_ladder": 0.992,
+   "R_tp1": 0.587,
+   "pips": 98.3,
+   "closed_ms": 1798798200000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 220 min (best 1.6R, worst -0.0R). Lesson so far: breakout against the trend: 272 closed, avg -0.12R, 63% won."
   },
   {
    "id": "AVAXUSD-S3-1798785000000",
@@ -146284,14 +146292,22 @@
     0.1236
    ],
    "R": 0.0012143,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2027-01-01",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 0.1255,
+   "outcome": "SL",
+   "R_ladder": -1.068,
+   "R_tp1": -1.068,
+   "pips": -94.8,
+   "closed_ms": 1798798200000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 190 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 254 closed, avg -0.04R, 63% won."
   },
   {
    "id": "ADAUSD-S6-1798786800000",
@@ -147124,6 +147140,37 @@
    ],
    "day": "2027-01-01",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "ETHUSD-S3-1798798500000",
+   "symbol": "ETHUSD",
+   "setup": "S3",
+   "side": "sell",
+   "why": "stretched far above its 4-hour average",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "London",
+    "with_trend": false
+   },
+   "logged_ms": 1798798500000,
+   "ref_price": 1614.91,
+   "stop": 1625.14,
+   "targets": [
+    1609.9,
+    1606.47,
+    1599.34
+   ],
+   "R": 10.234,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2027-01-01",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -147139,19 +147186,19 @@
     "grade": "PROMISING"
    },
    "ADAUSD S2": {
-    "n": 45,
-    "avg_R": -0.024,
-    "t": -0.22,
-    "win": 0.689,
-    "total_R": -1.09,
+    "n": 46,
+    "avg_R": -0.002,
+    "t": -0.02,
+    "win": 0.696,
+    "total_R": -0.09,
     "grade": "PAPER"
    },
    "ADAUSD S3": {
-    "n": 39,
-    "avg_R": 0.032,
-    "t": 0.25,
-    "win": 0.692,
-    "total_R": 1.26,
+    "n": 40,
+    "avg_R": 0.005,
+    "t": 0.04,
+    "win": 0.675,
+    "total_R": 0.19,
     "grade": "PROMISING"
    },
    "ADAUSD S4": {
@@ -147980,18 +148027,18 @@
     "total_R": 0.72
    },
    "S2": {
-    "n": 629,
-    "avg_R": 0.01,
-    "t": 0.34,
+    "n": 630,
+    "avg_R": 0.012,
+    "t": 0.4,
     "win": 0.695,
-    "total_R": 6.5
+    "total_R": 7.49
    },
    "S3": {
-    "n": 586,
-    "avg_R": -0.054,
-    "t": -1.62,
-    "win": 0.642,
-    "total_R": -31.87
+    "n": 587,
+    "avg_R": -0.056,
+    "t": -1.67,
+    "win": 0.641,
+    "total_R": -32.94
    },
    "S4": {
     "n": 646,
@@ -148023,13 +148070,13 @@
    }
   },
   "all": {
-   "n": 3690,
+   "n": 3692,
    "avg_R": -0.025,
    "t": -1.88,
    "win": 0.66,
-   "total_R": -91.55
+   "total_R": -91.63
   },
-  "open": 42
+  "open": 41
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -148110,11 +148157,11 @@
    "total_R": 0.72
   },
   "S2 | Asia": {
-   "n": 446,
-   "avg_R": 0.03,
-   "t": 0.85,
+   "n": 447,
+   "avg_R": 0.032,
+   "t": 0.91,
    "win": 0.711,
-   "total_R": 13.44
+   "total_R": 14.44
   },
   "S2 | London": {
    "n": 120,
@@ -148131,18 +148178,18 @@
    "total_R": -6.74
   },
   "S2 | against trend": {
-   "n": 272,
-   "avg_R": -0.117,
-   "t": -2.64,
-   "win": 0.629,
-   "total_R": -31.79
+   "n": 273,
+   "avg_R": -0.113,
+   "t": -2.55,
+   "win": 0.63,
+   "total_R": -30.8
   },
   "S2 | compressed": {
-   "n": 260,
-   "avg_R": -0.015,
-   "t": -0.33,
-   "win": 0.673,
-   "total_R": -3.99
+   "n": 261,
+   "avg_R": -0.011,
+   "t": -0.25,
+   "win": 0.674,
+   "total_R": -3.0
   },
   "S2 | expanding": {
    "n": 53,
@@ -148173,11 +148220,11 @@
    "total_R": -1.78
   },
   "S2 | vol low": {
-   "n": 132,
-   "avg_R": -0.003,
-   "t": -0.04,
-   "win": 0.674,
-   "total_R": -0.36
+   "n": 133,
+   "avg_R": 0.005,
+   "t": 0.07,
+   "win": 0.677,
+   "total_R": 0.63
   },
   "S2 | vol normal": {
    "n": 391,
@@ -148194,11 +148241,11 @@
    "total_R": 38.29
   },
   "S3 | Asia": {
-   "n": 279,
-   "avg_R": -0.203,
-   "t": -4.08,
-   "win": 0.556,
-   "total_R": -56.73
+   "n": 280,
+   "avg_R": -0.206,
+   "t": -4.15,
+   "win": 0.554,
+   "total_R": -57.8
   },
   "S3 | London": {
    "n": 107,
@@ -148222,11 +148269,11 @@
    "total_R": -22.23
   },
   "S3 | compressed": {
-   "n": 113,
-   "avg_R": -0.212,
-   "t": -3.16,
-   "win": 0.575,
-   "total_R": -23.93
+   "n": 114,
+   "avg_R": -0.219,
+   "t": -3.28,
+   "win": 0.57,
+   "total_R": -25.0
   },
   "S3 | expanding": {
    "n": 121,
@@ -148264,18 +148311,18 @@
    "total_R": -15.74
   },
   "S3 | vol normal": {
-   "n": 355,
-   "avg_R": -0.008,
-   "t": -0.17,
-   "win": 0.645,
-   "total_R": -2.87
+   "n": 356,
+   "avg_R": -0.011,
+   "t": -0.24,
+   "win": 0.643,
+   "total_R": -3.94
   },
   "S3 | with trend": {
-   "n": 254,
-   "avg_R": -0.038,
-   "t": -0.71,
-   "win": 0.63,
-   "total_R": -9.64
+   "n": 255,
+   "avg_R": -0.042,
+   "t": -0.79,
+   "win": 0.627,
+   "total_R": -10.71
   },
   "S4 | Asia": {
    "n": 494,
@@ -148584,11 +148631,11 @@
   "S2 against": {
    "state": "muted",
    "n": 137,
-   "avg_R": -0.229,
-   "t": -3.81,
+   "avg_R": -0.226,
+   "t": -3.74,
    "win": 0.504,
-   "total_R": -31.41,
-   "signals": 272
+   "total_R": -30.96,
+   "signals": 273
   }
  },
  "adapt_log": [
