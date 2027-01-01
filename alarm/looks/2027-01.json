@@ -2157,7 +2157,7 @@
      "exit_due": "2027-01-02T09:45:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-01T09:45:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     }
@@ -2168,7 +2168,13 @@
     "BTC": 49509.5,
     "ETH": 1608.25
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "TRX": -0.25,
+     "BTC": -0.03,
+     "ETH": 0.01
+    }
+   }
   }
  },
  {
@@ -2241,7 +2247,7 @@
      "exit_due": "2027-01-02T10:00:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-01T10:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -2251,6 +2257,167 @@
     "TRX": 0.28712,
     "BTC": 49492.9,
     "ETH": 1608.42
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T0948Z-NEAR",
+  "utc": "2027-01-01T09:48:00+00:00",
+  "market": "NEAR",
+  "markets": [
+   "NEAR"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 8.3,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T10:01:45.530816+00:00",
+   "minutes_after_alarm": 13.8,
+   "saw": {
+    "NEAR": {
+     "m5": 0.11,
+     "m15": 0.65,
+     "h1": 1.51,
+     "h4": 3.59,
+     "h24": -0.3,
+     "volume_times_usual": 4.5
+    },
+    "BTC": {
+     "m5": -0.0,
+     "m15": -0.03,
+     "h1": 0.23,
+     "h4": 0.68,
+     "h24": -2.74,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": -0.05,
+     "m15": 0.17,
+     "h1": 0.66,
+     "h4": 1.19,
+     "h24": -1.39,
+     "volume_times_usual": 2.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.205,
+     "NEAR": 0.183,
+     "TIA": 0.179,
+     "ETH": 0.178,
+     "FIL": 0.167
+    },
+    "firing": []
+   },
+   "did": "panic_h1 fired on WLD; panic5m_watch fired on ATOM",
+   "trades": [
+    {
+     "key": "panic_h1|WLDUSDT|2027-01-01T09:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "WLDUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.23179274,
+     "signal_bar": "2027-01-01T09:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2027-01-01T10:01:45.530816+00:00",
+     "price_then": 0.2366,
+     "exit_due": "2027-01-02T13:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2027-01-01T13:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|ATOMUSDT|2027-01-01T09:55:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "ATOMUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.94648518,
+     "signal_bar": "2027-01-01T09:55:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T10:01:45.530816+00:00",
+     "price_then": 0.9526,
+     "exit_due": "2027-01-02T10:15:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T10:15:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "NEAR": 2.628,
+    "BTC": 49480.0,
+    "ETH": 1611.08
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T0952Z-SOL",
+  "utc": "2027-01-01T09:52:00+00:00",
+  "market": "SOL",
+  "markets": [
+   "SOL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.2,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T10:01:45.679661+00:00",
+   "minutes_after_alarm": 9.8,
+   "saw": {
+    "SOL": {
+     "m5": 0.07,
+     "m15": 0.36,
+     "h1": 0.65,
+     "h4": 1.32,
+     "h24": -0.05,
+     "volume_times_usual": 3.3
+    },
+    "BTC": {
+     "m5": -0.0,
+     "m15": -0.03,
+     "h1": 0.23,
+     "h4": 0.68,
+     "h24": -2.74,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": -0.05,
+     "m15": 0.17,
+     "h1": 0.66,
+     "h4": 1.19,
+     "h24": -1.39,
+     "volume_times_usual": 2.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.205,
+     "NEAR": 0.183,
+     "TIA": 0.179,
+     "ETH": 0.178,
+     "FIL": 0.167
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "SOL": 60.63,
+    "BTC": 49480.0,
+    "ETH": 1611.08
    },
    "after": {}
   }
