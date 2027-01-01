@@ -3194,9 +3194,13 @@
      "exit_due": "2027-01-02T16:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2027-01-01T16:00:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "48a4431499a4424c",
+     "regular_price": 0.23098298,
+     "regular_acted_at": "2027-01-01T15:01:19.840145+00:00",
+     "regular_price_then": 0.2329
     }
    ],
    "candle_errors": 0,
@@ -3430,7 +3434,15 @@
     "BTC": 48956.4,
     "ETH": 1608.78
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "PEPE": 0.09,
+     "NEAR": -0.41,
+     "INJ": -0.04,
+     "BTC": -0.04,
+     "ETH": -0.13
+    }
+   }
   }
  },
  {
@@ -3512,7 +3524,15 @@
     "BTC": 48956.4,
     "ETH": 1608.78
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "INJ": -0.04,
+     "NEAR": -0.41,
+     "PEPE": 0.09,
+     "BTC": -0.04,
+     "ETH": -0.13
+    }
+   }
   }
  },
  {
@@ -3577,7 +3597,13 @@
     "BTC": 48956.4,
     "ETH": 1608.78
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "PEPE": 0.09,
+     "BTC": -0.04,
+     "ETH": -0.13
+    }
+   }
   }
  },
  {
@@ -3638,6 +3664,133 @@
     "TRX": 0.28798,
     "BTC": 48934.8,
     "ETH": 1606.62
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T1507Z-TRX",
+  "utc": "2027-01-01T15:07:00+00:00",
+  "market": "TRX",
+  "markets": [
+   "TRX"
+  ],
+  "cause": "one_market",
+  "size": "very_strong",
+  "times_usual": 27.1,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T15:07:46.891921+00:00",
+   "minutes_after_alarm": 0.8,
+   "saw": {
+    "TRX": {
+     "m5": -0.38,
+     "m15": -0.47,
+     "h1": -0.07,
+     "h4": -0.18,
+     "h24": 0.05,
+     "volume_times_usual": 6.8
+    },
+    "BTC": {
+     "m5": 0.21,
+     "m15": 0.36,
+     "h1": -0.9,
+     "h4": -1.18,
+     "h24": -3.2,
+     "volume_times_usual": 2
+    },
+    "ETH": {
+     "m5": 0.33,
+     "m15": 0.37,
+     "h1": -0.49,
+     "h4": -0.4,
+     "h24": -1.3,
+     "volume_times_usual": 3.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.212,
+     "TIA": 0.166,
+     "NEAR": 0.162,
+     "UNI": 0.147,
+     "WIF": 0.146
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "TRX": 0.28686,
+    "BTC": 49034,
+    "ETH": 1612.01
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T1510Z-own-TRX",
+  "utc": "2027-01-01T15:10:00+00:00",
+  "market": "TRX",
+  "markets": [
+   "TRX"
+  ],
+  "source": "candles",
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 11.7,
+  "moves": {
+   "TRX": -0.38
+  },
+  "look": {
+   "looked_at": "2027-01-01T15:16:05.782976+00:00",
+   "minutes_after_alarm": 6.1,
+   "saw": {
+    "TRX": {
+     "m5": -0.06,
+     "m15": -1.17,
+     "h1": -0.85,
+     "h4": -0.95,
+     "h24": -0.65,
+     "volume_times_usual": 44.4
+    },
+    "BTC": {
+     "m5": -0.05,
+     "m15": 0.15,
+     "h1": -0.75,
+     "h4": -1.23,
+     "h24": -2.83,
+     "volume_times_usual": 2.7
+    },
+    "ETH": {
+     "m5": 0.02,
+     "m15": 0.42,
+     "h1": -0.23,
+     "h4": -0.34,
+     "h24": -0.87,
+     "volume_times_usual": 3.6
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.211,
+     "TIA": 0.166,
+     "NEAR": 0.159,
+     "UNI": 0.148,
+     "WIF": 0.143
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "TRX": 0.28462,
+    "BTC": 49007.4,
+    "ETH": 1613.31
    },
    "after": {}
   }
