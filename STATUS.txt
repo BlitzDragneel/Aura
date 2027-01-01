@@ -1,4 +1,4 @@
-Updated 2027-01-01 08:01 UTC - paper only, no keys, no real orders
+Updated 2027-01-01 08:15 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -297,44 +297,6 @@ Updated 2027-01-01 08:01 UTC - paper only, no keys, no real orders
    }
   },
   {
-   "id": "1c7394fe15724d28",
-   "strategy": "panic5m_watch",
-   "sym": "INJUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 1.006244,
-   "price": 4.96897823,
-   "placed_at": "2027-01-01T07:55:00+00:00",
-   "expires_at": "2027-01-01T08:10:00+00:00",
-   "hold_bars": 288,
-   "stop_price": 2.48448912,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2027-01-01T07:50:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r288 -5.39% <= own q10 -4.96%; sigma 0.171%",
-   "valid_for_bars": 3,
-   "ref_price": 5.003,
-   "tf": "5m",
-   "src_tf": "5m",
-   "written_at": "2027-01-01T08:01:35.262079+00:00",
-   "plan": {
-    "written": "2027-01-01T08:01:35.262093+00:00",
-    "enters": "if it falls to 4.969 before Jan 1, 4:10 AM",
-    "why": "fell 5.4% in 24 hours, among its own worst tenth of days (5.0% or more). Such falls often overshoot",
-    "out": "at 2.484 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "77 won, 152 lost, -2.01% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  },
-  {
    "id": "d764f35eb162487d",
    "strategy": "panic_h1",
    "sym": "HOMEUSDT",
@@ -373,74 +335,36 @@ Updated 2027-01-01 08:01 UTC - paper only, no keys, no real orders
    }
   },
   {
-   "id": "f26716dde2024378",
-   "strategy": "panic5m_watch",
-   "sym": "BCHUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 0.027304,
-   "price": 183.12436487,
-   "placed_at": "2027-01-01T08:00:00+00:00",
-   "expires_at": "2027-01-01T08:15:00+00:00",
-   "hold_bars": 288,
-   "stop_price": 91.56218244,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2027-01-01T07:55:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r288 -4.55% <= own q10 -4.40%; sigma 0.118%",
-   "valid_for_bars": 3,
-   "ref_price": 183.99,
-   "tf": "5m",
-   "src_tf": "5m",
-   "written_at": "2027-01-01T08:01:38.011107+00:00",
-   "plan": {
-    "written": "2027-01-01T08:01:38.011122+00:00",
-    "enters": "if it falls to 183.12 before Jan 1, 4:15 AM",
-    "why": "fell 4.5% in 24 hours, among its own worst tenth of days (4.4% or more). Such falls often overshoot",
-    "out": "at 91.56 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "77 won, 152 lost, -2.01% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  },
-  {
-   "id": "4922d031a07c4bc2",
+   "id": "7fccbb4c4ca74450",
    "strategy": "panic5m_watch",
    "sym": "HBARUSDT",
    "side": "long",
    "kind": "limit",
-   "qty": 116.112328,
-   "price": 0.04306175,
-   "placed_at": "2027-01-01T08:00:00+00:00",
-   "expires_at": "2027-01-01T08:15:00+00:00",
+   "qty": 116.158589,
+   "price": 0.0430446,
+   "placed_at": "2027-01-01T08:15:00+00:00",
+   "expires_at": "2027-01-01T08:30:00+00:00",
    "hold_bars": 288,
-   "stop_price": 0.02153088,
+   "stop_price": 0.0215223,
    "target_price": null,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "signal_bar": "2027-01-01T07:55:00+00:00",
+   "signal_bar": "2027-01-01T08:10:00+00:00",
    "exchange_ids": {
     "paper": true
    },
    "status": "pending",
-   "note": "r288 -5.74% <= own q10 -4.46%; sigma 0.161%",
+   "note": "r288 -5.15% <= own q10 -4.46%; sigma 0.159%",
    "valid_for_bars": 3,
-   "ref_price": 0.04334,
+   "ref_price": 0.04332,
    "tf": "5m",
    "src_tf": "5m",
-   "written_at": "2027-01-01T08:01:38.011867+00:00",
+   "written_at": "2027-01-01T08:15:57.169942+00:00",
    "plan": {
-    "written": "2027-01-01T08:01:38.011890+00:00",
-    "enters": "if it falls to 0.04306 before Jan 1, 4:15 AM",
-    "why": "fell 5.7% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
-    "out": "at 0.02153 (-50%), an emergency stop",
+    "written": "2027-01-01T08:15:57.169956+00:00",
+    "enters": "if it falls to 0.04304 before Jan 1, 4:30 AM",
+    "why": "fell 5.2% in 24 hours, among its own worst tenth of days (4.5% or more). Such falls often overshoot",
+    "out": "at 0.02152 (-50%), an emergency stop",
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "77 won, 152 lost, -2.01% average",
@@ -449,36 +373,36 @@ Updated 2027-01-01 08:01 UTC - paper only, no keys, no real orders
    }
   },
   {
-   "id": "b655cb67ebda4ce1",
+   "id": "027eb1882d904460",
    "strategy": "panic5m_watch",
-   "sym": "LTCUSDT",
+   "sym": "INJUSDT",
    "side": "long",
    "kind": "limit",
-   "qty": 0.126832,
-   "price": 39.42253071,
-   "placed_at": "2027-01-01T08:00:00+00:00",
-   "expires_at": "2027-01-01T08:15:00+00:00",
+   "qty": 1.007323,
+   "price": 4.96365233,
+   "placed_at": "2027-01-01T08:15:00+00:00",
+   "expires_at": "2027-01-01T08:30:00+00:00",
    "hold_bars": 288,
-   "stop_price": 19.71126536,
+   "stop_price": 2.48182617,
    "target_price": null,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "signal_bar": "2027-01-01T07:55:00+00:00",
+   "signal_bar": "2027-01-01T08:10:00+00:00",
    "exchange_ids": {
     "paper": true
    },
    "status": "pending",
-   "note": "r288 -4.68% <= own q10 -4.64%; sigma 0.125%",
+   "note": "r288 -5.02% <= own q10 -4.96%; sigma 0.167%",
    "valid_for_bars": 3,
-   "ref_price": 39.62,
+   "ref_price": 4.997,
    "tf": "5m",
    "src_tf": "5m",
-   "written_at": "2027-01-01T08:01:38.012481+00:00",
+   "written_at": "2027-01-01T08:15:57.171698+00:00",
    "plan": {
-    "written": "2027-01-01T08:01:38.012489+00:00",
-    "enters": "if it falls to 39.42 before Jan 1, 4:15 AM",
-    "why": "fell 4.7% in 24 hours, among its own worst tenth of days (4.6% or more). Such falls often overshoot",
-    "out": "at 19.71 (-50%), an emergency stop",
+    "written": "2027-01-01T08:15:57.171708+00:00",
+    "enters": "if it falls to 4.964 before Jan 1, 4:30 AM",
+    "why": "fell 5.0% in 24 hours, among its own worst tenth of days (5.0% or more). Such falls often overshoot",
+    "out": "at 2.482 (-50%), an emergency stop",
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "77 won, 152 lost, -2.01% average",
@@ -861,107 +785,96 @@ Updated 2027-01-01 08:01 UTC - paper only, no keys, no real orders
  "today_pnl_paper": -2.753275,
  "recent_log": [
   {
-   "t": "2027-01-01T08:01:36Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "CTUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T08:01:36Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "SPXUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T08:01:37Z",
+   "t": "2027-01-01T08:15:56Z",
    "event": "ignored_busy",
-   "rule": "panic15m_watch",
-   "sym": "BCHUSDT",
+   "rule": "panic5m_watch",
+   "sym": "LTCUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-01T08:01:37Z",
+   "t": "2027-01-01T08:15:56Z",
+   "event": "expired",
+   "order": "1c7394fe15724d28",
+   "sym": "INJUSDT",
+   "strategy": "panic5m_watch",
+   "price": 4.96897823
+  },
+  {
+   "t": "2027-01-01T08:15:56Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "HBARUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2027-01-01T08:15:56Z",
+   "event": "expired",
+   "order": "f26716dde2024378",
+   "sym": "BCHUSDT",
+   "strategy": "panic5m_watch",
+   "price": 183.12436487
+  },
+  {
+   "t": "2027-01-01T08:15:56Z",
+   "event": "expired",
+   "order": "4922d031a07c4bc2",
+   "sym": "HBARUSDT",
+   "strategy": "panic5m_watch",
+   "price": 0.04306175
+  },
+  {
+   "t": "2027-01-01T08:15:56Z",
+   "event": "expired",
+   "order": "b655cb67ebda4ce1",
+   "sym": "LTCUSDT",
+   "strategy": "panic5m_watch",
+   "price": 39.42253071
+  },
+  {
+   "t": "2027-01-01T08:15:57Z",
    "event": "ignored_busy",
    "rule": "panic15m_watch",
    "sym": "HBARUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-01T08:01:37Z",
+   "t": "2027-01-01T08:15:57Z",
    "event": "ignored_busy",
    "rule": "panic15m_watch",
    "sym": "INJUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-01T08:01:37Z",
-   "event": "ignored_busy",
-   "rule": "panic15m_watch",
-   "sym": "LTCUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2027-01-01T08:01:38Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic5m_watch",
-   "sym": "BCHUSDT",
-   "kind": "limit",
-   "qty": 0.027304,
-   "price": 183.12436487,
-   "ref": 183.99,
-   "stop": 91.56218244,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2027-01-01T08:15:00+00:00",
-   "why": "r288 -4.55% <= own q10 -4.40%; sigma 0.118%"
-  },
-  {
-   "t": "2027-01-01T08:01:38Z",
+   "t": "2027-01-01T08:15:57Z",
    "event": "order",
    "mode": "paper",
    "rule": "panic5m_watch",
    "sym": "HBARUSDT",
    "kind": "limit",
-   "qty": 116.112328,
-   "price": 0.04306175,
-   "ref": 0.04334,
-   "stop": 0.02153088,
+   "qty": 116.158589,
+   "price": 0.0430446,
+   "ref": 0.04332,
+   "stop": 0.0215223,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "expires": "2027-01-01T08:15:00+00:00",
-   "why": "r288 -5.74% <= own q10 -4.46%; sigma 0.161%"
+   "expires": "2027-01-01T08:30:00+00:00",
+   "why": "r288 -5.15% <= own q10 -4.46%; sigma 0.159%"
   },
   {
-   "t": "2027-01-01T08:01:38Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "INJUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2027-01-01T08:01:38Z",
+   "t": "2027-01-01T08:15:57Z",
    "event": "order",
    "mode": "paper",
    "rule": "panic5m_watch",
-   "sym": "LTCUSDT",
+   "sym": "INJUSDT",
    "kind": "limit",
-   "qty": 0.126832,
-   "price": 39.42253071,
-   "ref": 39.62,
-   "stop": 19.71126536,
+   "qty": 1.007323,
+   "price": 4.96365233,
+   "ref": 4.997,
+   "stop": 2.48182617,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "expires": "2027-01-01T08:15:00+00:00",
-   "why": "r288 -4.68% <= own q10 -4.64%; sigma 0.125%"
+   "expires": "2027-01-01T08:30:00+00:00",
+   "why": "r288 -5.02% <= own q10 -4.96%; sigma 0.167%"
   }
  ]
 }
