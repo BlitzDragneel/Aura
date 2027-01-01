@@ -147386,14 +147386,22 @@
     0.13088
    ],
    "R": 0.0012286,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2027-01-01",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 0.1287,
+   "outcome": "TP3",
+   "R_ladder": 1.284,
+   "R_tp1": 0.818,
+   "pips": 112.6,
+   "closed_ms": 1798812000000,
+   "source": "okx-perp-1m",
+   "review": "TP3 after 180 min (best 1.8R, worst -0.6R). Lesson so far: big move against the trend: 120 closed, avg -0.15R, 61% won."
   },
   {
    "id": "AVAXUSD-S7-1798810200000",
@@ -147417,6 +147425,70 @@
     5.7578
    ],
    "R": 0.03314,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2027-01-01",
+   "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XAGUSD-S5-1798812000000",
+   "symbol": "XAGUSD",
+   "setup": "S5",
+   "side": "sell",
+   "why": "New York open drive",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "New York",
+    "with_trend": false
+   },
+   "logged_ms": 1798812000000,
+   "ref_price": 42.39,
+   "stop": 42.57,
+   "targets": [
+    42.3,
+    42.114,
+    41.711
+   ],
+   "R": 0.18,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2027-01-01",
+   "grade_at_issue": "PAPER",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "ADAUSD-S5-1798812000000",
+   "symbol": "ADAUSD",
+   "setup": "S5",
+   "side": "buy",
+   "why": "New York open drive",
+   "state": {
+    "trend": "up",
+    "vol": "high",
+    "shape": "normal",
+    "session": "New York",
+    "with_trend": true
+   },
+   "logged_ms": 1798812000000,
+   "ref_price": 0.1305,
+   "stop": 0.129229,
+   "targets": [
+    0.1314,
+    0.132,
+    0.1328
+   ],
+   "R": 0.0012714,
    "status": "open",
    "target_odds": [
     60,
@@ -147480,11 +147552,11 @@
     "grade": "PAPER"
    },
    "ADAUSD S7": {
-    "n": 19,
-    "avg_R": 0.145,
-    "t": 0.78,
-    "win": 0.737,
-    "total_R": 2.75,
+    "n": 20,
+    "avg_R": 0.202,
+    "t": 1.09,
+    "win": 0.75,
+    "total_R": 4.04,
     "grade": "PROMISING"
    },
    "AVAXUSD S1": {
@@ -148316,21 +148388,21 @@
     "total_R": -31.0
    },
    "S7": {
-    "n": 317,
-    "avg_R": 0.023,
-    "t": 0.49,
-    "win": 0.678,
-    "total_R": 7.36
+    "n": 318,
+    "avg_R": 0.027,
+    "t": 0.57,
+    "win": 0.679,
+    "total_R": 8.64
    }
   },
   "all": {
-   "n": 3716,
+   "n": 3717,
    "avg_R": -0.024,
-   "t": -1.85,
+   "t": -1.83,
    "win": 0.66,
-   "total_R": -90.69
+   "total_R": -89.41
   },
-  "open": 19
+  "open": 20
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -148803,11 +148875,11 @@
    "total_R": 14.51
   },
   "S7 | London": {
-   "n": 33,
-   "avg_R": 0.087,
-   "t": 0.58,
-   "win": 0.697,
-   "total_R": 2.87
+   "n": 34,
+   "avg_R": 0.122,
+   "t": 0.81,
+   "win": 0.706,
+   "total_R": 4.16
   },
   "S7 | New York": {
    "n": 155,
@@ -148817,11 +148889,11 @@
    "total_R": -16.25
   },
   "S7 | against trend": {
-   "n": 120,
-   "avg_R": -0.151,
-   "t": -2.08,
-   "win": 0.608,
-   "total_R": -18.16
+   "n": 121,
+   "avg_R": -0.14,
+   "t": -1.91,
+   "win": 0.612,
+   "total_R": -16.88
   },
   "S7 | compressed": {
    "n": 15,
@@ -148845,11 +148917,11 @@
    "total_R": 6.24
   },
   "S7 | normal": {
-   "n": 181,
-   "avg_R": 0.015,
-   "t": 0.25,
-   "win": 0.68,
-   "total_R": 2.63
+   "n": 182,
+   "avg_R": 0.022,
+   "t": 0.36,
+   "win": 0.681,
+   "total_R": 3.91
   },
   "S7 | vol high": {
    "n": 143,
@@ -148866,11 +148938,11 @@
    "total_R": -4.44
   },
   "S7 | vol normal": {
-   "n": 163,
-   "avg_R": -0.029,
-   "t": -0.45,
-   "win": 0.663,
-   "total_R": -4.66
+   "n": 164,
+   "avg_R": -0.021,
+   "t": -0.33,
+   "win": 0.665,
+   "total_R": -3.38
   },
   "S7 | with trend": {
    "n": 197,
