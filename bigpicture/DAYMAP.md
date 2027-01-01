@@ -1,28 +1,22 @@
 # Day map
 
-Updated 2026-12-31 23:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2027-01-01 00:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,585.80** · now 3,586.00 (above by 0.20) · a normal day moves 68.48 high to low, today 2.10 so far
+**Open 3,585.80** · now 3,586.10 (above by 0.30) · a normal day moves 68.48 high to low, today 2.10 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## Silver
 
-**Open 42.45** · now 42.37 (below by 0.08) · a normal day moves 1.63 high to low, today 0.12 so far
+**Open 42.45** · now 42.36 (below by 0.09) · a normal day moves 1.63 high to low, today 0.12 so far
 
 Too early: the first reading comes at 03:00 New York.
 
 ## Bitcoin
 
-**Open 49,976** · now 49,292 (below by 684) · a normal day moves 2,239 high to low, today 2,912 so far
-
-- **Day type:** weak DOWN lean, more likely a range (trend-day odds 6%, normal is 24%)
-- **Closes below the open:** 90% of similar days did
-- **What changes it:** a 1-hour close back above 49,976. From this far away, 63% of days that did it closed on the new side.
-- **Already flipped today** from 0.3+ of a normal day on the other side. 63% of those days closed on the new side.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 51,835 or a low near 48,702
+No session yet today.
 
 ## NAS100
 
@@ -34,7 +28,7 @@ No session yet today.
 
 ## Live score
 
-- 128 calls scored: side said 73%, happened 74%; trend day said 27%, happened 19%
-- Paper rule F0 (follow the early side of the open): 10 closed, average -0.30R. It failed its confirmation test: do not trade it.
+- 132 calls scored: side said 74%, happened 73%; trend day said 27%, happened 18%
+- Paper rule F0 (follow the early side of the open): 11 closed, average -0.36R. It failed its confirmation test: do not trade it.
 
 Being above the open makes closing above it likely mostly because price is already there. That alone does not make a trade profitable.

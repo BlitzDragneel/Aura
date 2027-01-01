@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2026-12-31 23:46 UTC
+Updated 2027-01-01 00:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,13 @@ Updated 2026-12-31 23:46 UTC
 
 ## Latest signals
 
+- 01 Jan 00:00 LTCUSD buy S4 @ 39.96 SL 39.562 → open
+- 01 Jan 00:00 ADAUSD buy S4 @ 0.1245 SL 0.122864 → open
+- 01 Jan 00:00 DOGEUSD buy S4 @ 0.0461 SL 0.045637 → open
+- 01 Jan 00:00 BNBUSD buy S4 @ 463.3 SL 459.98 → open
+- 01 Jan 00:00 ETHUSD buy S4 @ 1598.8 SL 1583.73 → open
+- 01 Jan 00:00 ETHUSD buy S1 @ 1598.8 SL 1583.73 → open
+- 01 Jan 00:00 BTCUSD buy S4 @ 49353.5 SL 48918.88 → open
 - 31 Dec 14:00 AVAXUSD buy S5 @ 5.715 SL 5.657 → closed SL -1.06R. Stopped out after 29 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 218 closed, avg +0.09R, 70% won.
 - 31 Dec 14:00 ADAUSD buy S5 @ 0.1306 SL 0.129086 → closed SL -1.05R. Stopped out after 50 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 220 closed, avg +0.08R, 70% won.
 - 31 Dec 14:00 XRPUSD buy S5 @ 0.7601 SL 0.75315 → closed SL -1.07R. Stopped out after 49 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 220 closed, avg +0.08R, 70% won.
@@ -165,10 +172,3 @@ Updated 2026-12-31 23:46 UTC
 - 31 Dec 01:15 SUIUSD buy S7 @ 0.5727 SL 0.564229 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 116 closed, avg -0.16R, 60% won.
 - 31 Dec 01:15 DOGEUSD buy S7 @ 0.04812 SL 0.047559 → closed SL -1.05R. Stopped out after 29 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 195 closed, avg +0.14R, 73% won.
 - 31 Dec 01:15 XRPUSD buy S7 @ 0.7739 SL 0.766721 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 117 closed, avg -0.16R, 60% won.
-- 31 Dec 01:15 SOLUSD buy S7 @ 61.72 SL 61.046 → closed SL -1.05R. Stopped out after 27 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 195 closed, avg +0.14R, 73% won.
-- 31 Dec 01:15 XAGUSD sell S2 @ 40.37 SL 40.676 → closed SL -1.10R. Stopped out after 50 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 354 closed, avg +0.12R, 75% won.
-- 31 Dec 01:15 XAUUSD sell S2 @ 3522.3 SL 3535.79 → closed SL -1.01R. Stopped out after 15 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). Lesson so far: breakout with the trend: 353 closed, avg +0.12R, 75% won.
-- 31 Dec 01:00 XAGUSD sell S4 @ 40.47 SL 40.776 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 341 closed, avg -0.01R, 65% won.
-- 31 Dec 01:00 XAUUSD sell S1 @ 3527.1 SL 3540.59 → closed TP1+BE +0.21R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 615 closed, avg +0.01R, 66% won.
-- 31 Dec 00:45 AVAXUSD buy S7 @ 5.732 SL 5.6755 → closed TP3 +0.78R. TP3 after 15 min (best 1.9R, worst -0.3R). Lesson so far: big move with the trend: 189 closed, avg +0.12R, 72% won.
-- 31 Dec 00:45 ADAUSD buy S7 @ 0.1289 SL 0.127414 → closed TP3 +0.79R. TP3 after 15 min (best 1.6R, worst -0.3R). Lesson so far: big move with the trend: 189 closed, avg +0.12R, 72% won.
