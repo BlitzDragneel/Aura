@@ -1,19 +1,22 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 6:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 6:45 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 342 alarms, 77 with a rule firing, 325 early paper trades, average +0.07% after fees on 33 finished.
+Last 30 days: 345 alarms, 77 with a rule firing, 325 early paper trades, average +0.07% after fees on 33 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 01 Jan 6:45 AM | TIA: a big day under way | strong | 1 min later | looked, no rule fired |  |  |  |
+| 01 Jan 6:40 AM | ADA: one market, cause unknown | strong | 6 min later | looked, no rule fired |  |  |  |
+| 01 Jan 6:35 AM | ADA: one market, cause unknown | alarm | 11 min later | looked, no rule fired |  |  |  |
 | 01 Jan 5:52 AM | SOL: one market, cause unknown | alarm | 10 min later | looked, no rule fired |  |  |  |
 | 01 Jan 5:48 AM | NEAR: one market, cause unknown | alarm | 14 min later | panic_h1 fired on WLD; panic5m_watch fired on ATOM |  |  |  |
 | 01 Jan 5:40 AM | TRX: one market, cause unknown | strong | 6 min later | panic5m_watch fired on ATOM |  |  |  |
-| 01 Jan 5:30 AM | TRX: one market, cause unknown | strong | 0 min later | panic5m_watch fired on ATOM |  |  |  |
+| 01 Jan 5:30 AM | TRX: one market, cause unknown | strong | 0 min later | panic5m_watch fired on ATOM | -0.43% |  |  |
 | 01 Jan 3:36 AM | TIA: one market, cause unknown | alarm | 10 min later | panic5m_watch fired on PEPE, INJ, LTC, ARB, BCH, HBAR, LINK | -0.47% |  |  |
-| 01 Jan 2:37 AM | NEAR: one market, cause unknown | strong | 0 min later | panic5m_watch fired on PEPE | -1.54% |  |  |
+| 01 Jan 2:37 AM | NEAR: one market, cause unknown | strong | 0 min later | panic5m_watch fired on PEPE | -1.54% | +1.61% |  |
 | 01 Jan 12:42 AM | AAVE: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on PEPE, ADA, APT, AVAX, DOGE, OP, INJ, ARB, HBAR, LINK; panic15m_watch fired on DOGE | +0.19% | +0.90% |  |
 | 01 Jan 12:05 AM | HBAR: one market, cause unknown | alarm | 11 min later | panic5m_watch fired on PEPE, ADA, APT, AVAX, DOGE, OP, ARB, HBAR, INJ, LINK; panic15m_watch fired on PEPE, OP | -0.62% | +0.12% |  |
 | 31 Dec 10:09 PM | USDJPY: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on PEPE, OP, AVAX, ADA, ARB, HBAR, INJ, LINK | BTC +0.18% | BTC -0.10% |  |
@@ -45,6 +48,3 @@ Last 30 days: 342 alarms, 77 with a rule firing, 325 early paper trades, average
 | 31 Dec 10:19 AM | GBPUSD: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -1.11% | BTC -3.70% |  |
 | 31 Dec 10:02 AM | TRX: one market, cause unknown | alarm | 14 min later | looked, no rule fired | -0.12% | -0.10% |  |
 | 31 Dec 9:16 AM | NEAR, GBPUSD, TIA: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired | -0.45% | -4.85% |  |
-| 31 Dec 9:14 AM | GBPUSD, NEAR, TIA: several coins together, cause unknown | alarm | 2 min later | looked, no rule fired | BTC +0.04% | BTC -3.72% |  |
-| 31 Dec 9:03 AM | ATOM: one market, cause unknown | alarm | 13 min later | looked, no rule fired | +0.52% | -3.53% |  |
-| 31 Dec 8:00 AM | ATOM: one market, cause unknown | strong | 2 min later | looked, no rule fired | -1.15% | -2.99% |  |

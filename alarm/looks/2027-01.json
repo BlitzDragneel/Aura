@@ -1886,6 +1886,11 @@
      "NEAR": -1.54,
      "BTC": -0.14,
      "ETH": -0.3
+    },
+    "4h": {
+     "NEAR": 1.61,
+     "BTC": 0.1,
+     "ETH": 0.63
     }
    }
   }
@@ -2173,6 +2178,11 @@
      "TRX": -0.25,
      "BTC": -0.03,
      "ETH": 0.01
+    },
+    "1h": {
+     "TRX": -0.43,
+     "BTC": -0.18,
+     "ETH": 0.24
     }
    }
   }
@@ -2438,6 +2448,198 @@
      "ETH": 0.24
     }
    }
+  }
+ },
+ {
+  "id": "20270101T1035Z-ADA",
+  "utc": "2027-01-01T10:35:00+00:00",
+  "market": "ADA",
+  "markets": [
+   "ADA"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 9.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T10:46:07.398743+00:00",
+   "minutes_after_alarm": 11.1,
+   "saw": {
+    "ADA": {
+     "m5": -0.08,
+     "m15": 0.87,
+     "h1": 1.43,
+     "h4": 2.08,
+     "h24": -1.31,
+     "volume_times_usual": 5.5
+    },
+    "BTC": {
+     "m5": 0.01,
+     "m15": 0.15,
+     "h1": 0.0,
+     "h4": 0.28,
+     "h24": -2.89,
+     "volume_times_usual": 0.4
+    },
+    "ETH": {
+     "m5": 0.06,
+     "m15": 0.18,
+     "h1": 0.41,
+     "h4": 0.85,
+     "h24": -1.15,
+     "volume_times_usual": 0.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.205,
+     "NEAR": 0.183,
+     "TIA": 0.179,
+     "ETH": 0.178,
+     "FIL": 0.167
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ADA": 0.1276,
+    "BTC": 49495.3,
+    "ETH": 1615.0
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T1040Z-own-ADA",
+  "utc": "2027-01-01T10:40:00+00:00",
+  "market": "ADA",
+  "markets": [
+   "ADA"
+  ],
+  "source": "candles",
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 11.5,
+  "moves": {
+   "ADA": 0.95
+  },
+  "look": {
+   "looked_at": "2027-01-01T10:46:07.401486+00:00",
+   "minutes_after_alarm": 6.1,
+   "saw": {
+    "ADA": {
+     "m5": -0.08,
+     "m15": 0.87,
+     "h1": 1.43,
+     "h4": 2.08,
+     "h24": -1.31,
+     "volume_times_usual": 5.5
+    },
+    "BTC": {
+     "m5": 0.01,
+     "m15": 0.15,
+     "h1": 0.0,
+     "h4": 0.28,
+     "h24": -2.89,
+     "volume_times_usual": 0.4
+    },
+    "ETH": {
+     "m5": 0.06,
+     "m15": 0.18,
+     "h1": 0.41,
+     "h4": 0.85,
+     "h24": -1.15,
+     "volume_times_usual": 0.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.205,
+     "NEAR": 0.183,
+     "TIA": 0.179,
+     "ETH": 0.178,
+     "FIL": 0.167
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "ADA": 0.1276,
+    "BTC": 49495.3,
+    "ETH": 1615.0
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T1045Z-day-TIA",
+  "utc": "2027-01-01T10:45:00+00:00",
+  "market": "TIA",
+  "markets": [
+   "TIA"
+  ],
+  "cause": "big_day",
+  "size": "strong",
+  "times_usual": null,
+  "source": "candles",
+  "moves": {
+   "TIA": 8.09
+  },
+  "look": {
+   "looked_at": "2027-01-01T10:46:07.403972+00:00",
+   "minutes_after_alarm": 1.1,
+   "saw": {
+    "TIA": {
+     "m5": 1.16,
+     "m15": 1.71,
+     "h1": 2.83,
+     "h4": 3.23,
+     "h24": 2.79,
+     "volume_times_usual": 8.5
+    },
+    "BTC": {
+     "m5": 0.01,
+     "m15": 0.15,
+     "h1": 0.0,
+     "h4": 0.28,
+     "h24": -2.89,
+     "volume_times_usual": 0.4
+    },
+    "ETH": {
+     "m5": 0.06,
+     "m15": 0.18,
+     "h1": 0.41,
+     "h4": 0.85,
+     "h24": -1.15,
+     "volume_times_usual": 0.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.205,
+     "NEAR": 0.183,
+     "TIA": 0.179,
+     "ETH": 0.178,
+     "FIL": 0.167
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "TIA": 0.262,
+    "BTC": 49495.3,
+    "ETH": 1615.0
+   },
+   "after": {}
   }
  }
 ]
