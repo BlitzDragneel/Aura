@@ -6049,6 +6049,21 @@
      "BTC": -0.56,
      "BCH": -0.13,
      "ETH": -0.24
+    },
+    "1h": {
+     "ADA": 0.0,
+     "BNB": -0.15,
+     "APT": 0.38,
+     "INJ": 0.35,
+     "ATOM": -1.01,
+     "SUI": 0.4,
+     "DOT": 0.44,
+     "OP": -0.3,
+     "TIA": 0.37,
+     "AVAX": -0.44,
+     "BTC": -0.1,
+     "BCH": 0.29,
+     "ETH": 0.21
     }
    }
   }
@@ -6230,6 +6245,120 @@
    "start": {
     "BTC": 47788.1,
     "ETH": 1570.01
+   },
+   "after": {
+    "15m": {
+     "BTC": 0.23,
+     "ETH": 0.33
+    }
+   }
+  }
+ },
+ {
+  "id": "20270101T2245Z-XRP",
+  "utc": "2027-01-01T22:45:00+00:00",
+  "market": "XRP",
+  "markets": [
+   "XRP",
+   "SOL"
+  ],
+  "cause": "forced_closes",
+  "size": "strong",
+  "times_usual": 13.2,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T22:45:16.281760+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "XRP": {
+     "m5": -0.82,
+     "m15": -0.98,
+     "h1": -0.79,
+     "h4": -2.77,
+     "h24": -1.75,
+     "volume_times_usual": 8
+    },
+    "SOL": {
+     "m5": -0.61,
+     "m15": -0.66,
+     "h1": -0.25,
+     "h4": -2.72,
+     "h24": -2.06,
+     "volume_times_usual": 4.2
+    },
+    "BTC": {
+     "m5": -0.65,
+     "m15": -0.74,
+     "h1": -0.29,
+     "h4": -3.15,
+     "h24": -4.3,
+     "volume_times_usual": 5.6
+    },
+    "ETH": {
+     "m5": -0.41,
+     "m15": -0.62,
+     "h1": -0.19,
+     "h4": -3.22,
+     "h24": -2.81,
+     "volume_times_usual": 5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.186,
+     "NEAR": 0.179,
+     "ARB": 0.125,
+     "TIA": 0.124,
+     "SOL": 0.115
+    },
+    "firing": []
+   },
+   "did": "panic15m_watch fired on ATOM; panic5m_watch fired on ATOM",
+   "trades": [
+    {
+     "key": "panic15m_watch|ATOMUSDT|2027-01-01T22:30:00+00:00",
+     "rule": "panic15m_watch",
+     "sym": "ATOMUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.9,
+     "signal_bar": "2027-01-01T22:30:00+00:00",
+     "tf": "15m",
+     "seen_at": "2027-01-01T22:45:16.281760+00:00",
+     "price_then": 0.909,
+     "exit_due": "2027-01-03T01:45:00+00:00",
+     "hold_bars": 96,
+     "good_until": "2027-01-02T01:45:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|ATOMUSDT|2027-01-01T22:40:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "ATOMUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.899,
+     "signal_bar": "2027-01-01T22:40:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T22:45:16.281760+00:00",
+     "price_then": 0.909,
+     "exit_due": "2027-01-02T23:00:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T23:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "XRP": 0.7299,
+    "SOL": 59.03,
+    "BTC": 47496.4,
+    "ETH": 1563.24
    },
    "after": {}
   }
