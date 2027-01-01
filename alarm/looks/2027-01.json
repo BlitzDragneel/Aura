@@ -79,7 +79,7 @@
      "exit_due": "2027-01-02T00:05:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-01T00:05:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -97,7 +97,7 @@
      "exit_due": "2027-01-02T00:05:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-01T00:05:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -115,7 +115,7 @@
      "exit_due": "2027-01-02T00:05:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-01T00:05:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -133,7 +133,7 @@
      "exit_due": "2027-01-02T03:00:00+00:00",
      "hold_bars": 96,
      "good_until": "2027-01-01T03:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -144,6 +144,151 @@
     "OP": 0.06204,
     "BTC": 49353.5,
     "ETH": 1598.8
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T0003Z-EURUSD",
+  "utc": "2027-01-01T00:03:00+00:00",
+  "market": "EURUSD",
+  "markets": [
+   "EURUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.1,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T00:15:00.266345+00:00",
+   "minutes_after_alarm": 12.0,
+   "saw": {
+    "EURUSD": "no candles here for this market",
+    "BTC": {
+     "m5": 0.06,
+     "m15": 0.05,
+     "h1": 0.2,
+     "h4": 0.34,
+     "h24": -1.24,
+     "volume_times_usual": 0.4
+    },
+    "ETH": {
+     "m5": 0.16,
+     "m15": 0.25,
+     "h1": 0.3,
+     "h4": 0.97,
+     "h24": 0.27,
+     "volume_times_usual": 0.9
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.222,
+     "FIL": 0.181,
+     "ETH": 0.172,
+     "XLM": 0.169,
+     "ATOM": 0.161
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on PEPE, OP",
+   "trades": [
+    {
+     "key": "panic5m_watch|1000PEPEUSDT|2027-01-01T00:00:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "1000PEPEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.00369042,
+     "signal_bar": "2027-01-01T00:00:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T00:15:00.266345+00:00",
+     "price_then": 0.0037278000000000003,
+     "exit_due": "2027-01-02T00:20:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T00:20:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|OPUSDT|2027-01-01T00:00:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "OPUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.06148105,
+     "signal_bar": "2027-01-01T00:00:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T00:15:00.266345+00:00",
+     "price_then": 0.06214,
+     "exit_due": "2027-01-02T00:20:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T00:20:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49402.7,
+    "ETH": 1602.62
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T0013Z-OIL",
+  "utc": "2027-01-01T00:13:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 12.6,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T00:15:00.267598+00:00",
+   "minutes_after_alarm": 2.0,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": 0.06,
+     "m15": 0.05,
+     "h1": 0.2,
+     "h4": 0.34,
+     "h24": -1.24,
+     "volume_times_usual": 0.4
+    },
+    "ETH": {
+     "m5": 0.16,
+     "m15": 0.25,
+     "h1": 0.3,
+     "h4": 0.97,
+     "h24": 0.27,
+     "volume_times_usual": 0.9
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.222,
+     "FIL": 0.181,
+     "ETH": 0.172,
+     "XLM": 0.169,
+     "ATOM": 0.161
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49402.7,
+    "ETH": 1602.62
    },
    "after": {}
   }
