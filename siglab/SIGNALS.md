@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 21:01 UTC
+Updated 2027-01-01 21:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2027-01-01 21:01 UTC
 
 ## Latest signals
 
+- 01 Jan 21:15 DOGEUSD sell S7 @ 0.04491 SL 0.045276 → open
+- 01 Jan 21:15 BNBUSD buy S3 @ 459.28 SL 457.11 → open
+- 01 Jan 21:15 ETHUSD sell S7 @ 1587.18 SL 1598.64 → open
 - 01 Jan 14:45 XRPUSD sell S7 @ 0.7443 SL 0.74765 → closed SL -1.13R. Stopped out after 35 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Lesson so far: big move with the trend: 198 closed, avg +0.13R, 72% won.
 - 01 Jan 14:45 BNBUSD sell S2 @ 461.81 SL 463.69 → closed SL -1.15R. Stopped out after 85 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Lesson so far: breakout with the trend: 358 closed, avg +0.10R, 74% won.
 - 01 Jan 14:45 BTCUSD sell S7 @ 48956.4 SL 49163.14 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 197 closed, avg +0.13R, 72% won.
@@ -169,6 +172,3 @@ Updated 2027-01-01 21:01 UTC
 - 01 Jan 03:45 LINKUSD sell S1 @ 7.387 SL 7.4746 → closed SL -1.05R. Stopped out after 339 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 634 closed, avg +0.00R, 66% won.
 - 01 Jan 03:45 XAUUSD buy S1 @ 3583.8 SL 3573.56 → open
 - 01 Jan 02:30 LINKUSD sell S4 @ 7.382 SL 7.4717 → closed SL -1.05R. Stopped out after 413 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback with the trend: 353 closed, avg -0.00R, 66% won.
-- 01 Jan 02:15 XAUUSD sell S2 @ 3582.9 SL 3593.55 → open
-- 01 Jan 02:00 XAUUSD buy S3 @ 3583.1 SL 3572.45 → open
-- 01 Jan 01:30 LINKUSD sell S2 @ 7.369 SL 7.4594 → closed SL -1.05R. Stopped out after 459 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout with the trend: 356 closed, avg +0.11R, 75% won.
