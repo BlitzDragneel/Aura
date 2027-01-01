@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 10:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 10:30 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -9,7 +9,7 @@ Last 30 days: 353 alarms, 78 with a rule firing, 326 early paper trades, average
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
 | 01 Jan 10:09 AM | GBPUSD: one market, cause unknown | alarm | 7 min later | looked, no rule fired |  |  |  |
-| 01 Jan 9:08 AM | AVAX: one market, cause unknown | alarm | 8 min later | looked, no rule fired |  |  |  |
+| 01 Jan 9:08 AM | AVAX: one market, cause unknown | alarm | 8 min later | looked, no rule fired | +0.12% |  |  |
 | 01 Jan 8:50 AM | ADA: one market, cause unknown | alarm | 12 min later | panic_h1 fired on WLD | +1.56% |  |  |
 | 01 Jan 7:25 AM | NEAR: one market, cause unknown | strong | 0 min later | looked, no rule fired | +1.12% |  |  |
 | 01 Jan 7:15 AM | NEAR: a big day under way | strong | 1 min later | looked, no rule fired | -0.11% |  |  |
