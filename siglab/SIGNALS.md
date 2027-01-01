@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 13:01 UTC
+Updated 2027-01-01 13:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -75,7 +75,7 @@ Updated 2027-01-01 13:01 UTC
 | SOLUSD S6 | 34 | -0.081 | -0.51 | 0.559 | PAPER |
 | SOLUSD S7 | 21 | 0.048 | 0.29 | 0.714 | PROMISING |
 | SUIUSD S1 | 47 | 0.124 | 1.07 | 0.745 | PROMISING |
-| SUIUSD S2 | 46 | 0.09 | 0.74 | 0.696 | PROMISING |
+| SUIUSD S2 | 47 | 0.111 | 0.92 | 0.702 | PROMISING |
 | SUIUSD S3 | 46 | -0.097 | -0.86 | 0.652 | PAPER |
 | SUIUSD S4 | 47 | -0.074 | -0.66 | 0.66 | PAPER |
 | SUIUSD S5 | 27 | 0.052 | 0.34 | 0.704 | PROMISING |
@@ -133,7 +133,7 @@ Updated 2027-01-01 13:01 UTC
 - 01 Jan 07:30 XAUUSD sell S5 @ 3585.5 SL 3592.67 → open
 - 01 Jan 07:00 SUIUSD sell S6 @ 0.5536 SL 0.558621 → closed SL -1.07R. Stopped out after 198 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 346 closed, avg -0.04R, 66% won.
 - 01 Jan 07:00 SUIUSD sell S3 @ 0.5536 SL 0.558621 → closed SL -1.07R. Stopped out after 198 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 255 closed, avg -0.04R, 63% won.
-- 01 Jan 07:00 SUIUSD buy S2 @ 0.5536 SL 0.548579 → open
+- 01 Jan 07:00 SUIUSD buy S2 @ 0.5536 SL 0.548579 → closed TP3 +1.08R. TP3 after 373 min (best 1.8R, worst -0.5R). Lesson so far: breakout against the trend: 274 closed, avg -0.11R, 63% won.
 - 01 Jan 07:00 LTCUSD sell S6 @ 39.81 SL 40.096 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 341 closed, avg -0.03R, 67% won.
 - 01 Jan 07:00 LINKUSD sell S6 @ 7.439 SL 7.5005 → closed SL -1.07R. Stopped out after 165 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 343 closed, avg -0.03R, 67% won.
 - 01 Jan 07:00 AVAXUSD sell S6 @ 5.541 SL 5.5797 → closed SL -1.09R. Stopped out after 167 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 345 closed, avg -0.04R, 67% won.
