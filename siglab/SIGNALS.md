@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 16:01 UTC
+Updated 2027-01-01 16:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -19,7 +19,7 @@ Updated 2027-01-01 16:01 UTC
 | AVAXUSD S6 | 35 | -0.126 | -0.83 | 0.571 | PAPER |
 | AVAXUSD S7 | 23 | -0.02 | -0.11 | 0.652 | PAPER |
 | BNBUSD S1 | 47 | -0.157 | -1.18 | 0.553 | PAPER |
-| BNBUSD S2 | 46 | 0.185 | 1.82 | 0.826 | PROMISING |
+| BNBUSD S2 | 47 | 0.156 | 1.51 | 0.809 | PROMISING |
 | BNBUSD S3 | 43 | -0.211 | -1.67 | 0.535 | PAPER |
 | BNBUSD S4 | 48 | -0.238 | -2.13 | 0.583 | PAPER |
 | BNBUSD S5 | 28 | -0.041 | -0.27 | 0.679 | PAPER |
@@ -113,7 +113,7 @@ Updated 2027-01-01 16:01 UTC
 ## Latest signals
 
 - 01 Jan 14:45 XRPUSD sell S7 @ 0.7443 SL 0.74765 → closed SL -1.13R. Stopped out after 35 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Lesson so far: big move with the trend: 198 closed, avg +0.13R, 72% won.
-- 01 Jan 14:45 BNBUSD sell S2 @ 461.81 SL 463.69 → open
+- 01 Jan 14:45 BNBUSD sell S2 @ 461.81 SL 463.69 → closed SL -1.15R. Stopped out after 85 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Lesson so far: breakout with the trend: 358 closed, avg +0.10R, 74% won.
 - 01 Jan 14:45 BTCUSD sell S7 @ 48956.4 SL 49163.14 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 197 closed, avg +0.13R, 72% won.
 - 01 Jan 14:30 BTCUSD buy S3 @ 49154.9 SL 48948.16 → closed SL -1.05R. Stopped out after 3 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 1.0R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade against the trend: 334 closed, avg -0.06R, 65% won.
 - 01 Jan 14:00 ADAUSD buy S5 @ 0.1305 SL 0.129229 → closed SL -1.06R. Stopped out after 29 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 234 closed, avg +0.01R, 66% won.
