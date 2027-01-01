@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 8:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 8:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -8,10 +8,10 @@ Last 30 days: 350 alarms, 77 with a rule firing, 325 early paper trades, average
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 01 Jan 7:25 AM | NEAR: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
-| 01 Jan 7:15 AM | NEAR: a big day under way | strong | 1 min later | looked, no rule fired |  |  |  |
-| 01 Jan 7:03 AM | DOT, APT: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired |  |  |  |
-| 01 Jan 7:02 AM | APT, DOT: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
+| 01 Jan 7:25 AM | NEAR: one market, cause unknown | strong | 0 min later | looked, no rule fired | +1.12% |  |  |
+| 01 Jan 7:15 AM | NEAR: a big day under way | strong | 1 min later | looked, no rule fired | -0.11% |  |  |
+| 01 Jan 7:03 AM | DOT, APT: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | -0.24% |  |  |
+| 01 Jan 7:02 AM | APT, DOT: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | +0.61% |  |  |
 | 01 Jan 6:46 AM | TIA: one market, cause unknown | strong | 0 min later | looked, no rule fired | +0.53% |  |  |
 | 01 Jan 6:45 AM | TIA: a big day under way | strong | 1 min later | looked, no rule fired | +0.50% |  |  |
 | 01 Jan 6:40 AM | ADA: one market, cause unknown | strong | 6 min later | looked, no rule fired | +0.47% |  |  |
