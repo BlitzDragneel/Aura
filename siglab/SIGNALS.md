@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 14:46 UTC
+Updated 2027-01-01 15:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -31,7 +31,7 @@ Updated 2027-01-01 14:46 UTC
 | BTCUSD S4 | 48 | 0.124 | 1.07 | 0.729 | PROMISING |
 | BTCUSD S5 | 29 | -0.045 | -0.29 | 0.621 | PAPER |
 | BTCUSD S6 | 35 | 0.095 | 0.7 | 0.714 | PROMISING |
-| BTCUSD S7 | 22 | 0.015 | 0.09 | 0.682 | PROMISING |
+| BTCUSD S7 | 23 | 0.019 | 0.12 | 0.696 | PROMISING |
 | DOGEUSD S1 | 47 | 0.203 | 1.82 | 0.787 | PROMISING |
 | DOGEUSD S2 | 47 | 0.086 | 0.79 | 0.745 | PROMISING |
 | DOGEUSD S3 | 46 | -0.007 | -0.06 | 0.652 | PAPER |
@@ -114,7 +114,7 @@ Updated 2027-01-01 14:46 UTC
 
 - 01 Jan 14:45 XRPUSD sell S7 @ 0.7443 SL 0.74765 → open
 - 01 Jan 14:45 BNBUSD sell S2 @ 461.81 SL 463.69 → open
-- 01 Jan 14:45 BTCUSD sell S7 @ 48956.4 SL 49163.14 → open
+- 01 Jan 14:45 BTCUSD sell S7 @ 48956.4 SL 49163.14 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 197 closed, avg +0.13R, 72% won.
 - 01 Jan 14:30 BTCUSD buy S3 @ 49154.9 SL 48948.16 → closed SL -1.05R. Stopped out after 3 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 1.0R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade against the trend: 334 closed, avg -0.06R, 65% won.
 - 01 Jan 14:00 ADAUSD buy S5 @ 0.1305 SL 0.129229 → closed SL -1.06R. Stopped out after 29 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 234 closed, avg +0.01R, 66% won.
 - 01 Jan 14:00 XAGUSD sell S5 @ 42.39 SL 42.57 → open
