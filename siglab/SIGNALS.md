@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 00:45 UTC
+Updated 2027-01-01 01:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2027-01-01 00:45 UTC
 
 ## Latest signals
 
+- 01 Jan 01:00 SUIUSD sell S1 @ 0.5498 SL 0.557686 → open
 - 01 Jan 00:45 AVAXUSD sell S1 @ 5.515 SL 5.5735 → open
 - 01 Jan 00:45 ADAUSD sell S1 @ 0.1239 SL 0.125536 → open
 - 01 Jan 00:45 XRPUSD sell S1 @ 0.74 SL 0.746836 → open
@@ -171,4 +172,3 @@ Updated 2027-01-01 00:45 UTC
 - 31 Dec 04:00 ADAUSD sell S4 @ 0.1297 SL 0.131586 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 285 closed, avg -0.10R, 66% won.
 - 31 Dec 03:45 ETHUSD buy S4 @ 1643.57 SL 1622.43 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 344 closed, avg -0.01R, 65% won.
 - 31 Dec 03:15 LTCUSD buy S4 @ 40.59 SL 40.169 → closed TP3 +0.79R. TP3 after 66 min (best 1.2R, worst -0.1R). Lesson so far: fib pullback with the trend: 343 closed, avg -0.01R, 65% won.
-- 31 Dec 03:15 AVAXUSD buy S4 @ 5.719 SL 5.6477 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 346 closed, avg -0.00R, 66% won.
