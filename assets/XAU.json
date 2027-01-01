@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2027-01-01T07:00:59.923753+00:00",
+ "asof": "2027-01-01T07:15:53.358554+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3585.8,
-  "bar": "2027-01-01T06:45:00+00:00",
+  "price": 3585.4,
+  "bar": "2027-01-01T07:00:00+00:00",
   "trend": {
    "15m": {
     "state": "up",
-    "close": 3585.8,
-    "ma20": 3584.725,
-    "ma50": 3584.322,
-    "slope_atr": 1.71,
-    "bar": "2027-01-01T06:45:00+00:00"
+    "close": 3585.4,
+    "ma20": 3584.85,
+    "ma50": 3584.3340000000003,
+    "slope_atr": 1.88,
+    "bar": "2027-01-01T07:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -97,7 +97,7 @@
    "bid": 3575.391,
    "ask": 3576.029,
    "spread": 0.638,
-   "age_s": 32460,
+   "age_s": 33353,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -121,11 +121,11 @@
     "label": "own scout on PAXG/USDT spot hourly (24/7 gold-backed token, a proxy); validation AUC 0.67/0.71 (up/down); UNTESTED as a trading signal",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.105,
-     "n": 401,
+     "rate": 0.104,
+     "n": 402,
      "like": true,
      "all": 0.131,
-     "all_n": 1113
+     "all_n": 1114
     }
    },
    "swing": {
@@ -145,7 +145,7 @@
      "n": 626,
      "like": true,
      "all": 0.232,
-     "all_n": 1093
+     "all_n": 1094
     }
    }
   }
@@ -269,7 +269,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3585.8; volatility regime normal (hourly ATR 0.126% of price, 31.1th percentile).",
+    "Price 3585.4; volatility regime normal (hourly ATR 0.126% of price, 31.1th percentile).",
     "Spot XAUUSD 3575.71 (stale: market closed)."
    ]
   },
@@ -280,6 +280,6 @@
    ]
   }
  ],
- "runs": 4587,
+ "runs": 4588,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
