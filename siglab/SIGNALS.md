@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 00:01 UTC
+Updated 2027-01-01 00:14 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2027-01-01 00:01 UTC
 
 ## Latest signals
 
+- 01 Jan 00:15 SUIUSD sell S4 @ 0.5535 SL 0.561214 → open
 - 01 Jan 00:00 LTCUSD buy S4 @ 39.96 SL 39.562 → open
 - 01 Jan 00:00 ADAUSD buy S4 @ 0.1245 SL 0.122864 → open
 - 01 Jan 00:00 DOGEUSD buy S4 @ 0.0461 SL 0.045637 → open
@@ -171,4 +172,3 @@ Updated 2027-01-01 00:01 UTC
 - 31 Dec 01:45 SOLUSD buy S4 @ 61.0 SL 60.326 → closed TP2+BE +0.43R. Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 344 closed, avg -0.01R, 65% won.
 - 31 Dec 01:15 SUIUSD buy S7 @ 0.5727 SL 0.564229 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 116 closed, avg -0.16R, 60% won.
 - 31 Dec 01:15 DOGEUSD buy S7 @ 0.04812 SL 0.047559 → closed SL -1.05R. Stopped out after 29 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: big move with the trend: 195 closed, avg +0.14R, 73% won.
-- 31 Dec 01:15 XRPUSD buy S7 @ 0.7739 SL 0.766721 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 117 closed, avg -0.16R, 60% won.

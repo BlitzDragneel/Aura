@@ -3,7 +3,7 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2027-01-01T00:01:15.416926+00:00",
+ "asof": "2027-01-01T00:14:56.846073+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
@@ -97,13 +97,13 @@
    "bid": 42.2412,
    "ask": 42.2998,
    "spread": 0.0586,
-   "age_s": 7275,
+   "age_s": 8097,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
   },
   "funding": {
-   "rate": 9.4425924314e-06,
+   "rate": 0.0,
    "next_time": 1798790400000,
    "source": "okx-swap"
   },
@@ -125,7 +125,7 @@
      "n": 439,
      "like": true,
      "all": 0.137,
-     "all_n": 1106
+     "all_n": 1107
     }
    },
    "swing": {
@@ -141,11 +141,11 @@
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.55/0.47 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.29,
-     "n": 1086,
+     "rate": 0.291,
+     "n": 1087,
      "like": false,
-     "all": 0.29,
-     "all_n": 1086
+     "all": 0.291,
+     "all_n": 1087
     }
    }
   }
@@ -280,6 +280,6 @@
    ]
   }
  ],
- "runs": 4557,
+ "runs": 4558,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
