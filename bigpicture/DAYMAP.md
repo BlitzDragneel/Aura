@@ -1,6 +1,6 @@
 # Day map
 
-Updated 2027-01-01 20:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2027-01-01 20:16 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
@@ -22,7 +22,7 @@ Updated 2027-01-01 20:01 UTC. Odds from 4,500 past days, not signals. Prices for
 
 ## Bitcoin
 
-**Open 49,353** · now 49,071 (below by 282) · a normal day moves 2,258 high to low, today 1,096 so far
+**Open 49,353** · now 49,044 (below by 309) · a normal day moves 2,258 high to low, today 1,096 so far
 
 - **Day type:** RANGE / no trend yet (trend-day odds 8%, normal is 24%)
 - **Closes below the open:** 78% of similar days did
