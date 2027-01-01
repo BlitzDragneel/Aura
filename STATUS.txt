@@ -1,4 +1,4 @@
-Updated 2027-01-01 19:46 UTC - paper only, no keys, no real orders
+Updated 2027-01-01 20:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,39 +28,39 @@ Updated 2027-01-01 19:46 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2027-01-01T18:00:00+00:00",
+ "last_bar": "2027-01-01T19:00:00+00:00",
  "resting_orders": [
   {
-   "id": "fd1eb0aaf3d048e6",
+   "id": "097e4ed7db554710",
    "strategy": "panic_h1",
-   "sym": "HOMEUSDT",
+   "sym": "TRIAUSDT",
    "side": "long",
    "kind": "limit",
-   "qty": 609.522695,
-   "price": 0.00820314,
-   "placed_at": "2027-01-01T17:00:00+00:00",
-   "expires_at": "2027-01-01T20:00:00+00:00",
+   "qty": 1825.463759,
+   "price": 0.00273903,
+   "placed_at": "2027-01-01T20:00:00+00:00",
+   "expires_at": "2027-01-01T23:00:00+00:00",
    "hold_bars": 24,
-   "stop_price": 0.00410157,
+   "stop_price": 0.00136952,
    "target_price": null,
    "leverage": 1,
    "margin_usdt": 5.0,
-   "signal_bar": "2027-01-01T16:00:00+00:00",
+   "signal_bar": "2027-01-01T19:00:00+00:00",
    "exchange_ids": {
     "paper": true
    },
    "status": "pending",
-   "note": "r24 -11.9% <= own q10 -11.2%; sigma 3.70%",
+   "note": "r24 -12.1% <= own q10 -7.8%; sigma 3.01%",
    "valid_for_bars": 3,
-   "ref_price": 0.008833,
+   "ref_price": 0.002909,
    "tf": "1h",
    "src_tf": "1h",
-   "written_at": "2027-01-01T17:01:26.343220+00:00",
+   "written_at": "2027-01-01T20:01:40.389505+00:00",
    "plan": {
-    "written": "2027-01-01T17:01:26.343230+00:00",
-    "enters": "if it falls to 0.008203 before Jan 1, 4:00 PM",
-    "why": "fell 11.9% in 24 hours, among its own worst tenth of days (11.2% or more). Such falls often overshoot",
-    "out": "at 0.004102 (-50%), an emergency stop",
+    "written": "2027-01-01T20:01:40.389516+00:00",
+    "enters": "if it falls to 0.002739 before Jan 1, 7:00 PM",
+    "why": "fell 12.1% in 24 hours, among its own worst tenth of days (7.8% or more). Such falls often overshoot",
+    "out": "at 0.001370 (-50%), an emergency stop",
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "42 won, 65 lost, -3.07% average",
@@ -678,36 +678,6 @@ Updated 2027-01-01 19:46 UTC - paper only, no keys, no real orders
  "today_pnl_paper": -2.319268,
  "recent_log": [
   {
-   "t": "2027-01-01T17:01:26Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "ENJUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T17:01:26Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "CAPUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T17:01:26Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "BASEDUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
    "t": "2027-01-01T18:01:18Z",
    "event": "refused",
    "mode": "paper",
@@ -766,6 +736,40 @@ Updated 2027-01-01 19:46 UTC - paper only, no keys, no real orders
   },
   {
    "t": "2027-01-01T19:01:47Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "CAPUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2027-01-01T20:01:39Z",
+   "event": "expired",
+   "order": "fd1eb0aaf3d048e6",
+   "sym": "HOMEUSDT",
+   "strategy": "panic_h1",
+   "price": 0.00820314
+  },
+  {
+   "t": "2027-01-01T20:01:40Z",
+   "event": "order",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "TRIAUSDT",
+   "kind": "limit",
+   "qty": 1825.463759,
+   "price": 0.00273903,
+   "ref": 0.002909,
+   "stop": 0.00136952,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "expires": "2027-01-01T23:00:00+00:00",
+   "why": "r24 -12.1% <= own q10 -7.8%; sigma 3.01%"
+  },
+  {
+   "t": "2027-01-01T20:01:40Z",
    "event": "refused",
    "mode": "paper",
    "rule": "panic_h1",
