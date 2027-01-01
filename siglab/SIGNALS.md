@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 06:01 UTC
+Updated 2027-01-01 06:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Updated 2027-01-01 06:01 UTC
 | ADAUSD S5 | 23 | 0.109 | 0.62 | 0.696 | PROMISING |
 | ADAUSD S6 | 34 | -0.233 | -1.84 | 0.588 | PAPER |
 | ADAUSD S7 | 19 | 0.145 | 0.78 | 0.737 | PROMISING |
-| AVAXUSD S1 | 46 | 0.003 | 0.02 | 0.652 | PROMISING |
+| AVAXUSD S1 | 47 | 0.011 | 0.08 | 0.66 | PROMISING |
 | AVAXUSD S2 | 46 | 0.149 | 1.28 | 0.761 | PROMISING |
 | AVAXUSD S3 | 46 | 0.028 | 0.24 | 0.696 | PROMISING |
 | AVAXUSD S4 | 46 | 0.063 | 0.55 | 0.717 | PROMISING |
@@ -128,7 +128,7 @@ Updated 2027-01-01 06:01 UTC
 - 01 Jan 01:30 AVAXUSD sell S2 @ 5.484 SL 5.5424 → open
 - 01 Jan 01:30 BNBUSD sell S1 @ 462.07 SL 465.34 → closed SL -1.10R. Stopped out after 89 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: trend pullback with the trend: 632 closed, avg +0.01R, 66% won.
 - 01 Jan 01:00 SUIUSD sell S1 @ 0.5498 SL 0.557686 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 629 closed, avg +0.00R, 66% won.
-- 01 Jan 00:45 AVAXUSD sell S1 @ 5.515 SL 5.5735 → open
+- 01 Jan 00:45 AVAXUSD sell S1 @ 5.515 SL 5.5735 → closed TP2+BE +0.37R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 633 closed, avg +0.00R, 66% won.
 - 01 Jan 00:45 ADAUSD sell S1 @ 0.1239 SL 0.125536 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 629 closed, avg +0.00R, 66% won.
 - 01 Jan 00:45 XRPUSD sell S1 @ 0.74 SL 0.746836 → open
 - 01 Jan 00:45 SOLUSD sell S1 @ 59.83 SL 60.619 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 629 closed, avg +0.00R, 66% won.
