@@ -1,10 +1,10 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 02:31 UTC
+Updated 2027-01-01 02:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
-| ADAUSD S1 | 46 | 0.016 | 0.14 | 0.696 | PROMISING |
+| ADAUSD S1 | 47 | 0.018 | 0.15 | 0.702 | PROMISING |
 | ADAUSD S2 | 45 | -0.024 | -0.22 | 0.689 | PAPER |
 | ADAUSD S3 | 39 | 0.032 | 0.25 | 0.692 | PROMISING |
 | ADAUSD S4 | 47 | -0.191 | -1.78 | 0.617 | PAPER |
@@ -67,14 +67,14 @@ Updated 2027-01-01 02:31 UTC
 | NAS100 S5 | 14 | -0.073 | -0.29 | 0.571 | PAPER |
 | NAS100 S6 | 13 | 0.354 | 1.25 | 0.769 | PAPER |
 | NAS100 S7 | 10 | -0.166 | -0.47 | 0.4 | PAPER |
-| SOLUSD S1 | 46 | -0.101 | -0.82 | 0.609 | PAPER |
+| SOLUSD S1 | 47 | -0.097 | -0.8 | 0.617 | PAPER |
 | SOLUSD S2 | 46 | -0.02 | -0.17 | 0.674 | PAPER |
 | SOLUSD S3 | 39 | 0.012 | 0.09 | 0.692 | PROMISING |
-| SOLUSD S4 | 46 | 0.025 | 0.24 | 0.739 | PROMISING |
+| SOLUSD S4 | 47 | 0.026 | 0.25 | 0.745 | PROMISING |
 | SOLUSD S5 | 30 | -0.01 | -0.07 | 0.7 | PAPER |
 | SOLUSD S6 | 34 | -0.081 | -0.51 | 0.559 | PAPER |
 | SOLUSD S7 | 21 | 0.048 | 0.29 | 0.714 | PROMISING |
-| SUIUSD S1 | 46 | 0.124 | 1.05 | 0.739 | PROMISING |
+| SUIUSD S1 | 47 | 0.124 | 1.07 | 0.745 | PROMISING |
 | SUIUSD S2 | 46 | 0.09 | 0.74 | 0.696 | PROMISING |
 | SUIUSD S3 | 45 | -0.076 | -0.67 | 0.667 | PAPER |
 | SUIUSD S4 | 46 | -0.084 | -0.74 | 0.652 | PAPER |
@@ -105,7 +105,7 @@ Updated 2027-01-01 02:31 UTC
 | XRPUSD S1 | 46 | 0.191 | 1.61 | 0.761 | PROMISING |
 | XRPUSD S2 | 46 | 0.115 | 1.02 | 0.761 | PROMISING |
 | XRPUSD S3 | 42 | -0.171 | -1.37 | 0.595 | PAPER |
-| XRPUSD S4 | 46 | -0.082 | -0.71 | 0.652 | PAPER |
+| XRPUSD S4 | 47 | -0.077 | -0.69 | 0.66 | PAPER |
 | XRPUSD S5 | 28 | -0.016 | -0.11 | 0.679 | PAPER |
 | XRPUSD S6 | 34 | -0.014 | -0.09 | 0.618 | PAPER |
 | XRPUSD S7 | 20 | -0.062 | -0.37 | 0.7 | PAPER |
@@ -118,14 +118,14 @@ Updated 2027-01-01 02:31 UTC
 - 01 Jan 01:30 LINKUSD sell S2 @ 7.369 SL 7.4594 → open
 - 01 Jan 01:30 AVAXUSD sell S2 @ 5.484 SL 5.5424 → open
 - 01 Jan 01:30 BNBUSD sell S1 @ 462.07 SL 465.34 → open
-- 01 Jan 01:00 SUIUSD sell S1 @ 0.5498 SL 0.557686 → open
+- 01 Jan 01:00 SUIUSD sell S1 @ 0.5498 SL 0.557686 → closed TP1+BE +0.12R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 629 closed, avg +0.00R, 66% won.
 - 01 Jan 00:45 AVAXUSD sell S1 @ 5.515 SL 5.5735 → open
-- 01 Jan 00:45 ADAUSD sell S1 @ 0.1239 SL 0.125536 → open
+- 01 Jan 00:45 ADAUSD sell S1 @ 0.1239 SL 0.125536 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 629 closed, avg +0.00R, 66% won.
 - 01 Jan 00:45 XRPUSD sell S1 @ 0.74 SL 0.746836 → open
-- 01 Jan 00:45 SOLUSD sell S1 @ 59.83 SL 60.619 → open
+- 01 Jan 00:45 SOLUSD sell S1 @ 59.83 SL 60.619 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 629 closed, avg +0.00R, 66% won.
 - 01 Jan 00:30 DOGEUSD sell S1 @ 0.04614 SL 0.046603 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 628 closed, avg +0.00R, 66% won.
-- 01 Jan 00:30 XRPUSD sell S4 @ 0.7414 SL 0.748236 → open
-- 01 Jan 00:30 SOLUSD sell S4 @ 59.92 SL 60.709 → open
+- 01 Jan 00:30 XRPUSD sell S4 @ 0.7414 SL 0.748236 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 350 closed, avg -0.01R, 66% won.
+- 01 Jan 00:30 SOLUSD sell S4 @ 59.92 SL 60.709 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 350 closed, avg -0.01R, 66% won.
 - 01 Jan 00:15 AVAXUSD buy S4 @ 5.523 SL 5.4645 → open
 - 01 Jan 00:15 BTCUSD buy S1 @ 49412.1 SL 48977.48 → open
 - 01 Jan 00:15 SUIUSD sell S4 @ 0.5535 SL 0.561214 → open
