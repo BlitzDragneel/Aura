@@ -1,30 +1,20 @@
 # Day map
 
-Updated 2027-01-01 22:46 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
+Updated 2027-01-01 23:01 UTC. Odds from 4,500 past days, not signals. Prices for NAS100 and US30 are futures: use the distances, not the exact level.
 
 ## Gold
 
-**Open 3,585.80** · now 3,580.20 (below by 5.60) · a normal day moves 68.48 high to low, today 8.90 so far
-
-- **Day type:** RANGE / no trend yet (trend-day odds 18%, normal is 24%)
-- **Closes below the open:** 61% of similar days did
-- **What changes it:** a 1-hour close back above 3,585.80. Price is still near the open, so the side can flip easily.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 3,670.25 or a low near 3,494.25
+No session yet today.
 
 ## Silver
 
-**Open 42.45** · now 42.28 (below by 0.17) · a normal day moves 1.63 high to low, today 0.28 so far
-
-- **Day type:** RANGE / no trend yet (trend-day odds 18%, normal is 24%)
-- **Closes below the open:** 78% of similar days did
-- **What changes it:** a 1-hour close back above 42.45. Price is still near the open, so the side can flip easily.
-- **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 44.39 or a low near 40.29
+No session yet today.
 
 ## Bitcoin
 
-**Open 49,353** · now 47,494 (below by 1,859) · a normal day moves 2,258 high to low, today 2,550 so far
+**Open 49,353** · now 47,552 (below by 1,801) · a normal day moves 2,258 high to low, today 2,550 so far
 
-- **Day type:** TREND DOWN likely (trend-day odds 58%, normal is 24%)
+- **Day type:** TREND DOWN likely (trend-day odds 54%, normal is 24%)
 - **Closes below the open:** 99% of similar days did
 - **What changes it:** a 1-hour close back above 49,353. From this far away, 63% of days that did it closed on the new side.
 - **Room left:** 8 in 10 days end within 1.4x a normal range. For today that caps a high near 50,142 or a low near 46,595
@@ -39,7 +29,7 @@ No session yet today.
 
 ## Live score
 
-- 132 calls scored: side said 74%, happened 73%; trend day said 27%, happened 18%
+- 140 calls scored: side said 73%, happened 74%; trend day said 27%, happened 17%
 - Paper rule F0 (follow the early side of the open): 11 closed, average -0.36R. It failed its confirmation test: do not trade it.
 
 Being above the open makes closing above it likely mostly because price is already there. That alone does not make a trade profitable.

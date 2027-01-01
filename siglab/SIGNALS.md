@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 22:46 UTC
+Updated 2027-01-01 23:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -101,7 +101,7 @@ Updated 2027-01-01 22:46 UTC
 | XAUUSD S4 | 46 | 0.043 | 0.43 | 0.696 | PROMISING |
 | XAUUSD S5 | 31 | 0.03 | 0.24 | 0.742 | PROMISING |
 | XAUUSD S6 | 34 | -0.007 | -0.06 | 0.706 | PAPER |
-| XAUUSD S7 | 26 | 0.023 | 0.19 | 0.769 | PROMISING |
+| XAUUSD S7 | 27 | 0.025 | 0.21 | 0.778 | PROMISING |
 | XRPUSD S1 | 47 | 0.164 | 1.38 | 0.745 | PROMISING |
 | XRPUSD S2 | 47 | 0.133 | 1.19 | 0.766 | PROMISING |
 | XRPUSD S3 | 43 | -0.193 | -1.56 | 0.581 | PAPER |
@@ -118,7 +118,7 @@ Updated 2027-01-01 22:46 UTC
 - 01 Jan 21:30 BNBUSD sell S7 @ 454.44 SL 456.61 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 201 closed, avg +0.13R, 72% won.
 - 01 Jan 21:30 SOLUSD sell S7 @ 59.29 SL 59.789 → closed TP2+BE +0.28R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 123 closed, avg -0.14R, 61% won.
 - 01 Jan 21:30 XAGUSD sell S7 @ 42.26 SL 42.44 → open
-- 01 Jan 21:30 XAUUSD sell S7 @ 3579.5 SL 3586.66 → open
+- 01 Jan 21:30 XAUUSD sell S7 @ 3579.5 SL 3586.66 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 126 closed, avg -0.13R, 62% won.
 - 01 Jan 21:15 DOGEUSD sell S7 @ 0.04491 SL 0.045276 → closed TP3 +0.92R. TP3 after 3 min (best 1.9R, worst -0.0R). Lesson so far: big move with the trend: 199 closed, avg +0.12R, 72% won.
 - 01 Jan 21:15 BNBUSD buy S3 @ 459.28 SL 457.11 → closed SL -1.13R. Stopped out after 2 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Lesson so far: stretch fade against the trend: 335 closed, avg -0.07R, 65% won.
 - 01 Jan 21:15 ETHUSD sell S7 @ 1587.18 SL 1598.64 → closed TP3 +0.67R. TP3 after 3 min (best 1.8R, worst -0.1R). Lesson so far: big move against the trend: 122 closed, avg -0.15R, 61% won.
