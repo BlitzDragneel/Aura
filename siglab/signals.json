@@ -144868,14 +144868,22 @@
     40.49
    ],
    "R": 0.3979,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2027-01-01",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 39.95,
+   "outcome": "SL",
+   "R_ladder": -1.062,
+   "R_tp1": -1.062,
+   "pips": -103.1,
+   "closed_ms": 1798776660000,
+   "source": "okx-perp-1m",
+   "review": "Stopped out after 251 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 290 closed, avg -0.10R, 66% won."
   },
   {
    "id": "SUIUSD-S4-1798762500000",
@@ -145558,6 +145566,70 @@
    ],
    "day": "2027-01-01",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "XAUUSD-S4-1798776900000",
+   "symbol": "XAUUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "up",
+    "vol": "low",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": false
+   },
+   "logged_ms": 1798776900000,
+   "ref_price": 3584.6,
+   "stop": 3593.39,
+   "targets": [
+    3578.36,
+    3571.7,
+    3564.22
+   ],
+   "R": 8.793,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2027-01-01",
+   "grade_at_issue": "PROMISING",
+   "sent": true,
+   "plan_sent": false
+  },
+  {
+   "id": "LTCUSD-S2-1798776900000",
+   "symbol": "LTCUSD",
+   "setup": "S2",
+   "side": "sell",
+   "why": "closed below the last 4 hours' low on a wide bar",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798776900000,
+   "ref_price": 39.57,
+   "stop": 39.956,
+   "targets": [
+    39.34,
+    39.24,
+    39.1
+   ],
+   "R": 0.3864,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2027-01-01",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -145981,11 +146053,11 @@
     "grade": "PAPER"
    },
    "LTCUSD S4": {
-    "n": 47,
-    "avg_R": 0.028,
-    "t": 0.24,
-    "win": 0.681,
-    "total_R": 1.34,
+    "n": 48,
+    "avg_R": 0.006,
+    "t": 0.05,
+    "win": 0.667,
+    "total_R": 0.28,
     "grade": "PROMISING"
    },
    "LTCUSD S5": {
@@ -146428,11 +146500,11 @@
     "total_R": -30.79
    },
    "S4": {
-    "n": 643,
-    "avg_R": -0.048,
-    "t": -1.6,
-    "win": 0.659,
-    "total_R": -30.71
+    "n": 644,
+    "avg_R": -0.049,
+    "t": -1.65,
+    "win": 0.658,
+    "total_R": -31.78
    },
    "S5": {
     "n": 394,
@@ -146457,13 +146529,13 @@
    }
   },
   "all": {
-   "n": 3667,
-   "avg_R": -0.02,
-   "t": -1.54,
+   "n": 3668,
+   "avg_R": -0.021,
+   "t": -1.57,
    "win": 0.663,
-   "total_R": -74.83
+   "total_R": -75.9
   },
-  "open": 21
+  "open": 22
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -146733,18 +146805,18 @@
    "total_R": 3.61
   },
   "S4 | against trend": {
-   "n": 290,
-   "avg_R": -0.097,
-   "t": -2.32,
-   "win": 0.662,
-   "total_R": -28.2
+   "n": 291,
+   "avg_R": -0.101,
+   "t": -2.4,
+   "win": 0.66,
+   "total_R": -29.26
   },
   "S4 | compressed": {
-   "n": 252,
-   "avg_R": -0.073,
-   "t": -1.58,
-   "win": 0.651,
-   "total_R": -18.45
+   "n": 253,
+   "avg_R": -0.077,
+   "t": -1.66,
+   "win": 0.648,
+   "total_R": -19.51
   },
   "S4 | expanding": {
    "n": 47,
@@ -146754,11 +146826,11 @@
    "total_R": 5.02
   },
   "S4 | late": {
-   "n": 85,
-   "avg_R": 0.037,
-   "t": 0.46,
-   "win": 0.694,
-   "total_R": 3.16
+   "n": 86,
+   "avg_R": 0.024,
+   "t": 0.3,
+   "win": 0.686,
+   "total_R": 2.1
   },
   "S4 | normal": {
    "n": 343,
@@ -146782,11 +146854,11 @@
    "total_R": -18.45
   },
   "S4 | vol normal": {
-   "n": 383,
-   "avg_R": -0.108,
-   "t": -2.67,
-   "win": 0.621,
-   "total_R": -41.26
+   "n": 384,
+   "avg_R": -0.11,
+   "t": -2.73,
+   "win": 0.62,
+   "total_R": -42.32
   },
   "S4 | with trend": {
    "n": 352,

@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2027-01-01T04:01:06.690745+00:00",
+ "asof": "2027-01-01T04:15:57.180822+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
   "price": 42.33,
-  "bar": "2027-01-01T03:45:00+00:00",
+  "bar": "2027-01-01T04:00:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
     "close": 42.33,
-    "ma20": 42.352999999999994,
-    "ma50": 42.40559999999999,
-    "slope_atr": -1.35,
-    "bar": "2027-01-01T03:45:00+00:00"
+    "ma20": 42.3485,
+    "ma50": 42.3978,
+    "slope_atr": -1.53,
+    "bar": "2027-01-01T04:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -97,7 +97,7 @@
    "bid": 42.2412,
    "ask": 42.2998,
    "spread": 0.0586,
-   "age_s": 21666,
+   "age_s": 22557,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -122,10 +122,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.114,
-     "n": 446,
+     "n": 447,
      "like": true,
      "all": 0.137,
-     "all_n": 1110
+     "all_n": 1111
     }
    },
    "swing": {
@@ -141,11 +141,11 @@
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.55/0.47 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.292,
-     "n": 1090,
+     "rate": 0.291,
+     "n": 1091,
      "like": false,
-     "all": 0.292,
-     "all_n": 1090
+     "all": 0.291,
+     "all_n": 1091
     }
    }
   }
@@ -280,6 +280,6 @@
    ]
   }
  ],
- "runs": 4574,
+ "runs": 4575,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
