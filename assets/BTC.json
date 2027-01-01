@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2027-01-01T15:38:42.899252+00:00",
+ "asof": "2027-01-01T15:45:48.627625+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 48906.0,
-  "bar": "2027-01-01T15:15:00+00:00",
+  "price": 48985.7,
+  "bar": "2027-01-01T15:30:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 48906.0,
-    "ma20": 49359.33500000001,
-    "ma50": 49328.96399999999,
-    "slope_atr": -0.69,
-    "bar": "2027-01-01T15:15:00+00:00"
+    "close": 48985.7,
+    "ma20": 49333.854999999996,
+    "ma50": 49322.543999999994,
+    "slope_atr": -0.7,
+    "bar": "2027-01-01T15:30:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -1.24,
   "funding": {
-   "rate": 1.97306042354e-05,
+   "rate": 2.08880285537e-05,
    "next_time": 1798819200000,
    "source": "okx-swap"
   },
@@ -100,18 +100,18 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.233,
+    "p_big_move": 0.22,
     "flag": false,
     "detail": {
-     "p_up_move": 0.118,
-     "p_down_move": 0.115
+     "p_up_move": 0.113,
+     "p_down_move": 0.107
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.106,
-     "n": 436,
+     "rate": 0.093,
+     "n": 462,
      "like": true,
      "all": 0.134,
      "all_n": 1122
@@ -367,7 +367,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 48906.0; volatility regime quiet (hourly ATR 0.526% of price, 3.1th percentile).",
+    "Price 48985.7; volatility regime quiet (hourly ATR 0.526% of price, 3.1th percentile).",
     "Bitcoin trades 24/7."
    ]
   },
@@ -378,6 +378,6 @@
    ]
   }
  ],
- "runs": 4622,
+ "runs": 4623,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
