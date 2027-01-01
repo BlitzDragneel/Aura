@@ -1,4 +1,4 @@
-Updated 2027-01-01 21:16 UTC - paper only, no keys, no real orders
+Updated 2027-01-01 21:30 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -678,41 +678,6 @@ Updated 2027-01-01 21:16 UTC - paper only, no keys, no real orders
  "today_pnl_paper": -2.319268,
  "recent_log": [
   {
-   "t": "2027-01-01T19:01:47Z",
-   "event": "ignored_busy",
-   "rule": "panic_h1",
-   "sym": "HOMEUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2027-01-01T19:01:47Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "TRIAUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T19:01:47Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "CAPUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T20:01:39Z",
-   "event": "expired",
-   "order": "fd1eb0aaf3d048e6",
-   "sym": "HOMEUSDT",
-   "strategy": "panic_h1",
-   "price": 0.00820314
-  },
-  {
    "t": "2027-01-01T20:01:40Z",
    "event": "order",
    "mode": "paper",
@@ -774,6 +739,34 @@ Updated 2027-01-01 21:16 UTC - paper only, no keys, no real orders
    "reasons": [
     "3 positions/orders already open (max 3)"
    ]
+  },
+  {
+   "t": "2027-01-01T21:30:52Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "1000PEPEUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2027-01-01T21:30:53Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "1000PEPEUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2027-01-01T21:30:53Z",
+   "event": "ignored_busy",
+   "rule": "panic15m_watch",
+   "sym": "1000PEPEUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2027-01-01T21:30:53Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "1000PEPEUSDT",
+   "note": "the rule already holds this coin (as in the research)"
   }
  ]
 }
