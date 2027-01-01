@@ -2403,6 +2403,11 @@
      "NEAR": 1.83,
      "BTC": 0.16,
      "ETH": 0.47
+    },
+    "4h": {
+     "NEAR": 2.36,
+     "BTC": 0.06,
+     "ETH": 0.62
     }
    }
   }
@@ -2476,6 +2481,11 @@
      "SOL": 0.48,
      "BTC": 0.16,
      "ETH": 0.47
+    },
+    "4h": {
+     "SOL": 0.56,
+     "BTC": 0.06,
+     "ETH": 0.62
     }
    }
   }
@@ -3180,6 +3190,11 @@
      "ADA": 0.62,
      "BTC": 0.28,
      "ETH": 0.22
+    },
+    "1h": {
+     "ADA": 1.56,
+     "BTC": 0.29,
+     "ETH": 0.39
     }
    }
   }
@@ -3250,6 +3265,60 @@
      "ETH": 0.27
     }
    }
+  }
+ },
+ {
+  "id": "20270101T1409Z-GBPUSD",
+  "utc": "2027-01-01T14:09:00+00:00",
+  "market": "GBPUSD",
+  "markets": [
+   "GBPUSD"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 18.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T14:16:18.024627+00:00",
+   "minutes_after_alarm": 7.3,
+   "saw": {
+    "GBPUSD": "no candles here for this market",
+    "BTC": {
+     "m5": -0.03,
+     "m15": -0.26,
+     "h1": -0.24,
+     "h4": -0.3,
+     "h24": -3.18,
+     "volume_times_usual": 1.1
+    },
+    "ETH": {
+     "m5": -0.03,
+     "m15": -0.24,
+     "h1": -0.08,
+     "h4": 0.14,
+     "h24": -1.66,
+     "volume_times_usual": 1.2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.211,
+     "TIA": 0.204,
+     "ADA": 0.185,
+     "NEAR": 0.18,
+     "SEI": 0.17
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49379.1,
+    "ETH": 1617.11
+   },
+   "after": {}
   }
  }
 ]
