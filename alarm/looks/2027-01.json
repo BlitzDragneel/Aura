@@ -377,7 +377,7 @@
      "exit_due": "2027-01-02T00:35:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-01T00:35:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -395,7 +395,7 @@
      "exit_due": "2027-01-02T00:35:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-01T00:35:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -413,7 +413,7 @@
      "exit_due": "2027-01-02T00:45:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-01T00:45:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     }
@@ -424,7 +424,13 @@
     "BTC": 49423.3,
     "ETH": 1600.73
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "FIL": -0.02,
+     "BTC": -0.44,
+     "ETH": -0.27
+    }
+   }
   }
  },
  {
@@ -486,7 +492,13 @@
     "BTC": 49423.3,
     "ETH": 1600.73
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "ATOM": -0.03,
+     "BTC": -0.44,
+     "ETH": -0.27
+    }
+   }
   }
  }
 ]
