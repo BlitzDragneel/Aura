@@ -111171,3 +111171,7 @@
 {"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "CAPUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "KGENUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "SUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
+{"t": "2027-01-01T11:45:57Z", "event": "order", "mode": "paper", "rule": "panic5m_watch", "sym": "1000PEPEUSDT", "kind": "limit", "qty": 1350.107064, "price": 0.00370341, "ref": 0.0037234, "stop": 0.00185171, "leverage": 1, "margin_usdt": 5.0, "expires": "2027-01-01T11:55:00+00:00", "why": "r288 -4.45% <= own q10 -4.25%; sigma 0.135%"}
+{"t": "2027-01-01T11:45:57Z", "event": "expired", "order": "448db848dc4946f2", "sym": "ATOMUSDT", "strategy": "panic15m_watch", "price": 0.95056342}
+{"t": "2027-01-01T11:45:57Z", "event": "order", "mode": "paper", "rule": "panic15m_watch", "sym": "1000PEPEUSDT", "kind": "limit", "qty": 1351.829972, "price": 0.00369869, "ref": 0.0037304, "stop": 0.00184935, "leverage": 1, "margin_usdt": 5.0, "expires": "2027-01-01T14:45:00+00:00", "why": "r96 -4.33% <= own q10 -4.22%; sigma 0.427%"}
+{"t": "2027-01-01T11:45:57Z", "event": "ignored_busy", "rule": "panic5m_watch", "sym": "1000PEPEUSDT", "note": "the rule already holds this coin (as in the research)"}
