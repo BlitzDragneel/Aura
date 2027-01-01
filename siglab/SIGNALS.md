@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 15:15 UTC
+Updated 2027-01-01 15:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -108,11 +108,11 @@ Updated 2027-01-01 15:15 UTC
 | XRPUSD S4 | 47 | -0.077 | -0.69 | 0.66 | PAPER |
 | XRPUSD S5 | 29 | -0.054 | -0.36 | 0.655 | PAPER |
 | XRPUSD S6 | 35 | -0.046 | -0.3 | 0.6 | PAPER |
-| XRPUSD S7 | 20 | -0.062 | -0.37 | 0.7 | PAPER |
+| XRPUSD S7 | 21 | -0.113 | -0.68 | 0.667 | PAPER |
 
 ## Latest signals
 
-- 01 Jan 14:45 XRPUSD sell S7 @ 0.7443 SL 0.74765 → open
+- 01 Jan 14:45 XRPUSD sell S7 @ 0.7443 SL 0.74765 → closed SL -1.13R. Stopped out after 35 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). Lesson so far: big move with the trend: 198 closed, avg +0.13R, 72% won.
 - 01 Jan 14:45 BNBUSD sell S2 @ 461.81 SL 463.69 → open
 - 01 Jan 14:45 BTCUSD sell S7 @ 48956.4 SL 49163.14 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 197 closed, avg +0.13R, 72% won.
 - 01 Jan 14:30 BTCUSD buy S3 @ 49154.9 SL 48948.16 → closed SL -1.05R. Stopped out after 3 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 1.0R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade against the trend: 334 closed, avg -0.06R, 65% won.
