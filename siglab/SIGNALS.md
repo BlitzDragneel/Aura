@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 21:31 UTC
+Updated 2027-01-01 21:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2027-01-01 21:31 UTC
 
 ## Latest signals
 
+- 01 Jan 21:45 LTCUSD sell S7 @ 39.73 SL 40.037 → open
 - 01 Jan 21:30 SUIUSD sell S7 @ 0.5438 SL 0.54915 → open
 - 01 Jan 21:30 LINKUSD sell S7 @ 7.321 SL 7.3879 → open
 - 01 Jan 21:30 BNBUSD sell S7 @ 454.44 SL 456.61 → open
@@ -171,4 +172,3 @@ Updated 2027-01-01 21:31 UTC
 - 01 Jan 05:45 XAGUSD buy S4 @ 42.36 SL 42.161 → open
 - 01 Jan 05:15 XAGUSD sell S3 @ 42.4 SL 42.599 → open
 - 01 Jan 04:45 LTCUSD buy S3 @ 39.47 SL 39.084 → closed TP3 +0.87R. TP3 after 372 min (best 1.5R, worst -0.1R). Lesson so far: stretch fade against the trend: 332 closed, avg -0.07R, 65% won.
-- 01 Jan 04:45 XAGUSD buy S1 @ 42.39 SL 42.139 → open
