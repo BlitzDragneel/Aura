@@ -1,69 +1,12 @@
-{"t": "2027-01-01T11:01:23Z", "event": "ignored_busy", "rule": "panic5m_watch", "sym": "INJUSDT", "note": "the rule already holds this coin (as in the research)"}
-{"t": "2027-01-01T11:01:23Z", "event": "ignored_busy", "rule": "panic5m_watch", "sym": "INJUSDT", "note": "the rule already holds this coin (as in the research)"}
-{"t": "2027-01-01T11:01:23Z", "event": "expired", "order": "d764f35eb162487d", "sym": "HOMEUSDT", "strategy": "panic_h1", "price": 0.00904834}
-{"t": "2027-01-01T11:01:24Z", "event": "ignored_busy", "rule": "panic_h1", "sym": "WLDUSDT", "note": "the rule already holds this coin (as in the research)"}
-{"t": "2027-01-01T11:01:24Z", "event": "order", "mode": "paper", "rule": "panic_h1", "sym": "RIVERUSDT", "kind": "limit", "qty": 4.677581, "price": 1.06892863, "ref": 1.1146, "stop": 0.53446432, "leverage": 1, "margin_usdt": 5.0, "expires": "2027-01-01T14:00:00+00:00", "why": "r24 -28.3% <= own q10 -17.5%; sigma 2.09%"}
-{"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "TURBOUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "MINAUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "ENJUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "USELESSUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "PROVEUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "AEROUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "CAPUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "KGENUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
-{"t": "2027-01-01T11:01:24Z", "event": "refused", "mode": "paper", "rule": "panic_h1", "sym": "SUSDT", "reasons": ["3 positions/orders already open (max 3)"]}
 {
  "bar": "2027-01-01T10:00:00+00:00",
  "evaluated": {
-  "climax_a": 1,
-  "panic_h1": 1,
-  "panic_h3": 1,
   "panic5m_watch": 3,
   "panic15m_watch": 1,
-  "breadth15m_watch": 1,
-  "upscout_watch": 1,
-  "btc_gold_invvol": 1
+  "breadth15m_watch": 1
  },
- "placed": [
-  {
-   "id": "1252fb38c4634207",
-   "strategy": "panic_h1",
-   "sym": "RIVERUSDT",
-   "side": "long",
-   "kind": "limit",
-   "qty": 4.677581,
-   "price": 1.06892863,
-   "placed_at": "2027-01-01T11:00:00+00:00",
-   "expires_at": "2027-01-01T14:00:00+00:00",
-   "hold_bars": 24,
-   "stop_price": 0.53446432,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "signal_bar": "2027-01-01T10:00:00+00:00",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "pending",
-   "note": "r24 -28.3% <= own q10 -17.5%; sigma 2.09%",
-   "valid_for_bars": 3,
-   "ref_price": 1.1146,
-   "tf": "1h",
-   "src_tf": "1h",
-   "written_at": "2027-01-01T11:01:24.303994+00:00",
-   "plan": {
-    "written": "2027-01-01T11:01:24.304007+00:00",
-    "enters": "if it falls to 1.069 before Jan 1, 10:00 AM",
-    "why": "fell 28.3% in 24 hours, among its own worst tenth of days (17.5% or more). Such falls often overshoot",
-    "out": "at 0.5345 (-50%), an emergency stop",
-    "gain": "no target: sells after 24 hours",
-    "risk": "5.00 dollars of pretend money in it",
-    "record": "41 won, 65 lost, -3.18% average",
-    "holds": "price should be higher when the time is up",
-    "level": null
-   }
-  }
- ],
+ "placed": [],
  "open": 11,
  "resting": 4
 }
+entry audit: trades looked at 0
