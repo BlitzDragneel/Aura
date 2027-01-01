@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 5:30 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 5:45 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 375 alarms, 78 with a rule firing, 326 early paper trades, average +0.07% after fees on 33 finished.
+Last 30 days: 376 alarms, 78 with a rule firing, 326 early paper trades, average +0.07% after fees on 33 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 01 Jan 5:45 PM | TRX: one market, cause unknown | alarm | 1 min later | looked, no rule fired |  |  |  |
 | 01 Jan 5:25 PM | ADA, BNB, APT, INJ and 12 more: most markets at once | strong | 6 min later | looked, no rule fired |  |  |  |
 | 01 Jan 5:22 PM | UNI, ATOM, BTC, ETH and 19 more: most markets at once | strong | 3 min later | looked, no rule fired |  |  |  |
 | 01 Jan 5:21 PM | BTC, ATOM, ETH, BNB and 19 more: most markets at once | strong | 4 min later | looked, no rule fired |  |  |  |
@@ -18,7 +19,7 @@ Last 30 days: 375 alarms, 78 with a rule firing, 326 early paper trades, average
 | 01 Jan 5:11 PM | INJ, BTC, ETH, SOL and 20 more: several coins together, cause unknown | alarm | 5 min later | looked, no rule fired |  |  |  |
 | 01 Jan 5:10 PM | ETH, BTC, SOL, BNB and 19 more: traders being forced out | strong | 0 min later | looked, no rule fired |  |  |  |
 | 01 Jan 4:55 PM | OIL: one market, cause unknown | very strong | 0 min later | looked, no rule fired |  |  |  |
-| 01 Jan 4:34 PM | OIL: one market, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
+| 01 Jan 4:34 PM | OIL: one market, cause unknown | strong | 0 min later | looked, no rule fired | BTC -2.05% |  |  |
 | 01 Jan 2:01 PM | OIL: one market, cause unknown | strong | 1 min later | looked, no rule fired | BTC -0.40% |  |  |
 | 01 Jan 1:57 PM | OIL: one market, cause unknown | alarm | 5 min later | looked, no rule fired | BTC -0.40% |  |  |
 | 01 Jan 1:10 PM | TRX: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.07% | -0.09% |  |
@@ -47,4 +48,3 @@ Last 30 days: 375 alarms, 78 with a rule firing, 326 early paper trades, average
 | 01 Jan 5:30 AM | TRX: one market, cause unknown | strong | 0 min later | panic5m_watch fired on ATOM | -0.43% | -0.07% |  |
 | 01 Jan 3:36 AM | TIA: one market, cause unknown | alarm | 10 min later | panic5m_watch fired on PEPE, INJ, LTC, ARB, BCH, HBAR, LINK | -0.47% | +3.30% |  |
 | 01 Jan 2:37 AM | NEAR: one market, cause unknown | strong | 0 min later | panic5m_watch fired on PEPE | -1.54% | +1.61% |  |
-| 01 Jan 12:42 AM | AAVE: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on PEPE, ADA, APT, AVAX, DOGE, OP, INJ, ARB, HBAR, LINK; panic15m_watch fired on DOGE | +0.19% | +0.90% |  |
