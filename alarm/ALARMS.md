@@ -1,10 +1,10 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 4:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 4:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 338 alarms, 74 with a rule firing, 321 early paper trades, average +0.60% after fees on 32 finished.
+Last 30 days: 338 alarms, 74 with a rule firing, 321 early paper trades, average +0.07% after fees on 33 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
