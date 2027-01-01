@@ -979,5 +979,204 @@
     }
    }
   }
+ },
+ {
+  "id": "20270101T0209Z-USDJPY",
+  "utc": "2027-01-01T02:09:00+00:00",
+  "market": "USDJPY",
+  "markets": [
+   "USDJPY"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T02:16:06.400131+00:00",
+   "minutes_after_alarm": 7.1,
+   "saw": {
+    "USDJPY": "no candles here for this market",
+    "BTC": {
+     "m5": 0.04,
+     "m15": 0.13,
+     "h1": -0.04,
+     "h4": -0.72,
+     "h24": -3.28,
+     "volume_times_usual": 1.4
+    },
+    "ETH": {
+     "m5": 0.1,
+     "m15": 0.17,
+     "h1": -0.26,
+     "h4": -0.85,
+     "h24": -3.23,
+     "volume_times_usual": 1.2
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.182,
+     "FIL": 0.155,
+     "UNI": 0.155,
+     "NEAR": 0.148,
+     "ETH": 0.12
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on PEPE, OP, AVAX, ADA, ARB, HBAR, INJ, LINK",
+   "trades": [
+    {
+     "key": "panic5m_watch|1000PEPEUSDT|2027-01-01T02:00:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "1000PEPEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.00369354,
+     "signal_bar": "2027-01-01T02:00:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T02:16:06.400131+00:00",
+     "price_then": 0.0037270000000000003,
+     "exit_due": "2027-01-02T02:20:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T02:20:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|OPUSDT|2027-01-01T02:00:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "OPUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.06154819,
+     "signal_bar": "2027-01-01T02:00:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T02:16:06.400131+00:00",
+     "price_then": 0.0622,
+     "exit_due": "2027-01-02T02:20:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T02:20:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|AVAXUSDT|2027-01-01T02:05:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "AVAXUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 5.45092967,
+     "signal_bar": "2027-01-01T02:05:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T02:16:06.400131+00:00",
+     "price_then": 5.497,
+     "exit_due": "2027-01-02T02:25:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T02:25:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|ADAUSDT|2027-01-01T02:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "ADAUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.12256656,
+     "signal_bar": "2027-01-01T02:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T02:16:06.400131+00:00",
+     "price_then": 0.1236,
+     "exit_due": "2027-01-02T02:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T02:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|ARBUSDT|2027-01-01T02:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "ARBUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.09305576,
+     "signal_bar": "2027-01-01T02:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T02:16:06.400131+00:00",
+     "price_then": 0.09401,
+     "exit_due": "2027-01-02T02:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T02:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|HBARUSDT|2027-01-01T02:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "HBARUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.04280258,
+     "signal_bar": "2027-01-01T02:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T02:16:06.400131+00:00",
+     "price_then": 0.04318,
+     "exit_due": "2027-01-02T02:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T02:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|INJUSDT|2027-01-01T02:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "INJUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 4.92708205,
+     "signal_bar": "2027-01-01T02:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T02:16:06.400131+00:00",
+     "price_then": 4.972,
+     "exit_due": "2027-01-02T02:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T02:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|LINKUSDT|2027-01-01T02:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "LINKUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 7.32372998,
+     "signal_bar": "2027-01-01T02:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T02:16:06.400131+00:00",
+     "price_then": 7.38,
+     "exit_due": "2027-01-02T02:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T02:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 49217.0,
+    "ETH": 1590.21
+   },
+   "after": {}
+  }
  }
 ]
