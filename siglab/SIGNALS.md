@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 06:45 UTC
+Updated 2027-01-01 06:56 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -77,7 +77,7 @@ Updated 2027-01-01 06:45 UTC
 | SUIUSD S1 | 47 | 0.124 | 1.07 | 0.745 | PROMISING |
 | SUIUSD S2 | 46 | 0.09 | 0.74 | 0.696 | PROMISING |
 | SUIUSD S3 | 45 | -0.076 | -0.67 | 0.667 | PAPER |
-| SUIUSD S4 | 46 | -0.084 | -0.74 | 0.652 | PAPER |
+| SUIUSD S4 | 47 | -0.074 | -0.66 | 0.66 | PAPER |
 | SUIUSD S5 | 26 | 0.095 | 0.63 | 0.731 | PROMISING |
 | SUIUSD S6 | 34 | -0.18 | -1.19 | 0.529 | PAPER |
 | SUIUSD S7 | 21 | -0.002 | -0.01 | 0.667 | PAPER |
@@ -141,7 +141,7 @@ Updated 2027-01-01 06:45 UTC
 - 01 Jan 00:30 SOLUSD sell S4 @ 59.92 SL 60.709 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 350 closed, avg -0.01R, 66% won.
 - 01 Jan 00:15 AVAXUSD buy S4 @ 5.523 SL 5.4645 → open
 - 01 Jan 00:15 BTCUSD buy S1 @ 49412.1 SL 48977.48 → open
-- 01 Jan 00:15 SUIUSD sell S4 @ 0.5535 SL 0.561214 → open
+- 01 Jan 00:15 SUIUSD sell S4 @ 0.5535 SL 0.561214 → closed TP2+BE +0.39R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 352 closed, avg -0.00R, 66% won.
 - 01 Jan 00:00 LTCUSD buy S4 @ 39.96 SL 39.562 → closed SL -1.06R. Stopped out after 251 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: fib pullback against the trend: 290 closed, avg -0.10R, 66% won.
 - 01 Jan 00:00 ADAUSD buy S4 @ 0.1245 SL 0.122864 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 288 closed, avg -0.10R, 66% won.
 - 01 Jan 00:00 DOGEUSD buy S4 @ 0.0461 SL 0.045637 → open
