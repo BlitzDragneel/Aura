@@ -5548,3 +5548,8 @@ Earning trust: ADAUSD S1 (PROMISING, 46 closed, +0.02R), ADAUSD S3 (PROMISING, 3
 ⚡ Bitcoin: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~49353.5
 Market now: trend up, volatility normal, late session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2027-01-01 00:17:03 UTC
+⚡ Bitcoin: TREND resuming right now (uptrend, price closed back above its short average after a dip), price ~49412.1
+Market now: trend up, volatility normal, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.06R). Logged and scored anyway.
