@@ -1,0 +1,151 @@
+[
+ {
+  "id": "20270101T0001Z-day-PEPE",
+  "utc": "2027-01-01T00:01:00+00:00",
+  "market": "PEPE",
+  "markets": [
+   "PEPE",
+   "OP"
+  ],
+  "cause": "big_day",
+  "size": "strong",
+  "times_usual": null,
+  "source": "candles",
+  "moves": {
+   "PEPE": -6.52,
+   "OP": -6.71
+  },
+  "look": {
+   "looked_at": "2027-01-01T00:02:02.127621+00:00",
+   "minutes_after_alarm": 1.0,
+   "saw": {
+    "PEPE": {
+     "m5": -0.05,
+     "m15": 0.01,
+     "h1": -0.42,
+     "h4": -0.32,
+     "h24": -6.51,
+     "volume_times_usual": 0.8
+    },
+    "OP": {
+     "m5": -0.03,
+     "m15": 0.15,
+     "h1": -0.48,
+     "h4": 0.18,
+     "h24": -6.72,
+     "volume_times_usual": 0.7
+    },
+    "BTC": {
+     "m5": -0.05,
+     "m15": 0.12,
+     "h1": -0.46,
+     "h4": 0.08,
+     "h24": -1.24,
+     "volume_times_usual": 0.7
+    },
+    "ETH": {
+     "m5": 0.01,
+     "m15": 0.17,
+     "h1": -0.51,
+     "h4": 0.48,
+     "h24": 0.21,
+     "volume_times_usual": 0.7
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.222,
+     "FIL": 0.181,
+     "ETH": 0.172,
+     "XLM": 0.169,
+     "ATOM": 0.161
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on PEPE, HBAR, OP; panic15m_watch fired on HBAR",
+   "trades": [
+    {
+     "key": "panic5m_watch|1000PEPEUSDT|2026-12-31T23:45:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "1000PEPEUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.0036912,
+     "signal_bar": "2026-12-31T23:45:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T00:02:02.127621+00:00",
+     "price_then": 0.0037189000000000002,
+     "exit_due": "2027-01-02T00:05:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T00:05:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|HBARUSDT|2026-12-31T23:45:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "HBARUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.04273464,
+     "signal_bar": "2026-12-31T23:45:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T00:02:02.127621+00:00",
+     "price_then": 0.04308,
+     "exit_due": "2027-01-02T00:05:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T00:05:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|OPUSDT|2026-12-31T23:45:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "OPUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.06153861,
+     "signal_bar": "2026-12-31T23:45:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-01T00:02:02.127621+00:00",
+     "price_then": 0.06204,
+     "exit_due": "2027-01-02T00:05:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-01T00:05:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic15m_watch|HBARUSDT|2026-12-31T23:45:00+00:00",
+     "rule": "panic15m_watch",
+     "sym": "HBARUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.04269071,
+     "signal_bar": "2026-12-31T23:45:00+00:00",
+     "tf": "15m",
+     "seen_at": "2027-01-01T00:02:02.127621+00:00",
+     "price_then": 0.04308,
+     "exit_due": "2027-01-02T03:00:00+00:00",
+     "hold_bars": 96,
+     "good_until": "2027-01-01T03:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "PEPE": 0.0037189000000000002,
+    "OP": 0.06204,
+    "BTC": 49353.5,
+    "ETH": 1598.8
+   },
+   "after": {}
+  }
+ }
+]
