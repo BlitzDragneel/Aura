@@ -3086,5 +3086,86 @@
     }
    }
   }
+ },
+ {
+  "id": "20270101T1250Z-ADA",
+  "utc": "2027-01-01T12:50:00+00:00",
+  "market": "ADA",
+  "markets": [
+   "ADA"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 7.4,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T13:01:38.192612+00:00",
+   "minutes_after_alarm": 11.6,
+   "saw": {
+    "ADA": {
+     "m5": 0.0,
+     "m15": -0.46,
+     "h1": 0.31,
+     "h4": 2.47,
+     "h24": -1.38,
+     "volume_times_usual": 2.6
+    },
+    "BTC": {
+     "m5": 0.11,
+     "m15": -0.14,
+     "h1": -0.16,
+     "h4": -0.0,
+     "h24": -3.19,
+     "volume_times_usual": 2.0
+    },
+    "ETH": {
+     "m5": 0.09,
+     "m15": -0.11,
+     "h1": 0.1,
+     "h4": 0.89,
+     "h24": -1.47,
+     "volume_times_usual": 1.9
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.227,
+     "TIA": 0.197,
+     "NEAR": 0.175,
+     "ATOM": 0.17,
+     "FIL": 0.167
+    },
+    "firing": []
+   },
+   "did": "panic_h1 fired on WLD",
+   "trades": [
+    {
+     "key": "panic_h1|WLDUSDT|2027-01-01T12:00:00+00:00",
+     "rule": "panic_h1",
+     "sym": "WLDUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.23098298,
+     "signal_bar": "2027-01-01T12:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2027-01-01T13:01:38.192612+00:00",
+     "price_then": 0.2358,
+     "exit_due": "2027-01-02T16:00:00+00:00",
+     "hold_bars": 24,
+     "good_until": "2027-01-01T16:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "ADA": 0.1285,
+    "BTC": 49363.9,
+    "ETH": 1614.78
+   },
+   "after": {}
+  }
  }
 ]
