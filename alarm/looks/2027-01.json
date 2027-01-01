@@ -3323,6 +3323,240 @@
     "BTC": 49379.1,
     "ETH": 1617.11
    },
+   "after": {
+    "15m": {
+     "BTC": -0.45,
+     "ETH": -0.24
+    }
+   }
+  }
+ },
+ {
+  "id": "20270101T1437Z-PEPE",
+  "utc": "2027-01-01T14:37:00+00:00",
+  "market": "PEPE",
+  "markets": [
+   "PEPE",
+   "NEAR",
+   "INJ"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 9.0,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T14:46:21.407894+00:00",
+   "minutes_after_alarm": 9.4,
+   "saw": {
+    "PEPE": {
+     "m5": -0.02,
+     "m15": -1.17,
+     "h1": -1.83,
+     "h4": -2.56,
+     "h24": -5.5,
+     "volume_times_usual": 17.6
+    },
+    "NEAR": {
+     "m5": 0.34,
+     "m15": -0.93,
+     "h1": -1.0,
+     "h4": 1.13,
+     "h24": 1.36,
+     "volume_times_usual": 8.1
+    },
+    "INJ": {
+     "m5": 0.22,
+     "m15": -0.89,
+     "h1": -2.27,
+     "h4": 0.68,
+     "h24": -3.44,
+     "volume_times_usual": 5.5
+    },
+    "BTC": {
+     "m5": 0.25,
+     "m15": -0.4,
+     "h1": -1.19,
+     "h4": -1.09,
+     "h24": -3.87,
+     "volume_times_usual": 10.3
+    },
+    "ETH": {
+     "m5": 0.24,
+     "m15": -0.27,
+     "h1": -0.92,
+     "h4": -0.39,
+     "h24": -1.99,
+     "volume_times_usual": 11.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.211,
+     "TIA": 0.204,
+     "ADA": 0.185,
+     "NEAR": 0.18,
+     "SEI": 0.17
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "PEPE": 0.0036666000000000003,
+    "NEAR": 2.676,
+    "INJ": 5.029,
+    "BTC": 48956.4,
+    "ETH": 1608.78
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T1438Z-INJ",
+  "utc": "2027-01-01T14:38:00+00:00",
+  "market": "INJ",
+  "markets": [
+   "INJ",
+   "NEAR",
+   "PEPE"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 6.1,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-01T14:46:21.409836+00:00",
+   "minutes_after_alarm": 8.4,
+   "saw": {
+    "INJ": {
+     "m5": 0.22,
+     "m15": -0.89,
+     "h1": -2.27,
+     "h4": 0.68,
+     "h24": -3.44,
+     "volume_times_usual": 5.5
+    },
+    "NEAR": {
+     "m5": 0.34,
+     "m15": -0.93,
+     "h1": -1.0,
+     "h4": 1.13,
+     "h24": 1.36,
+     "volume_times_usual": 8.1
+    },
+    "PEPE": {
+     "m5": -0.02,
+     "m15": -1.17,
+     "h1": -1.83,
+     "h4": -2.56,
+     "h24": -5.5,
+     "volume_times_usual": 17.6
+    },
+    "BTC": {
+     "m5": 0.25,
+     "m15": -0.4,
+     "h1": -1.19,
+     "h4": -1.09,
+     "h24": -3.87,
+     "volume_times_usual": 10.3
+    },
+    "ETH": {
+     "m5": 0.24,
+     "m15": -0.27,
+     "h1": -0.92,
+     "h4": -0.39,
+     "h24": -1.99,
+     "volume_times_usual": 11.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.211,
+     "TIA": 0.204,
+     "ADA": 0.185,
+     "NEAR": 0.18,
+     "SEI": 0.17
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "INJ": 5.029,
+    "NEAR": 2.676,
+    "PEPE": 0.0036666000000000003,
+    "BTC": 48956.4,
+    "ETH": 1608.78
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270101T1440Z-own-PEPE",
+  "utc": "2027-01-01T14:40:00+00:00",
+  "market": "PEPE",
+  "markets": [
+   "PEPE"
+  ],
+  "source": "candles",
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 11.8,
+  "moves": {
+   "PEPE": -2.03
+  },
+  "look": {
+   "looked_at": "2027-01-01T14:46:21.411513+00:00",
+   "minutes_after_alarm": 6.4,
+   "saw": {
+    "PEPE": {
+     "m5": -0.02,
+     "m15": -1.17,
+     "h1": -1.83,
+     "h4": -2.56,
+     "h24": -5.5,
+     "volume_times_usual": 17.6
+    },
+    "BTC": {
+     "m5": 0.25,
+     "m15": -0.4,
+     "h1": -1.19,
+     "h4": -1.09,
+     "h24": -3.87,
+     "volume_times_usual": 10.3
+    },
+    "ETH": {
+     "m5": 0.24,
+     "m15": -0.27,
+     "h1": -0.92,
+     "h4": -0.39,
+     "h24": -1.99,
+     "volume_times_usual": 11.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.211,
+     "TIA": 0.204,
+     "ADA": 0.185,
+     "NEAR": 0.18,
+     "SEI": 0.17
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "PEPE": 0.0036666000000000003,
+    "BTC": 48956.4,
+    "ETH": 1608.78
+   },
    "after": {}
   }
  }
