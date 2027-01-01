@@ -5583,3 +5583,11 @@ Market now: trend up, volatility low, Asia session
 ⚡ Silver: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~42.36
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.03R). Logged and scored anyway.
+
+## 2027-01-01 07:01:02 UTC
+👀 Bitcoin day: WATCH at 49,366.00. Direction unknown. A big move followed 16% of 201 readings like this, and 13% at other times. hourly volatility is unusually compressed (1th percentile): squeezes often end in a burst (untested here)
+
+## 2027-01-01 07:01:14 UTC
+⚡ Bitcoin: daily bias right now (with the 3-day drift), price ~49366.0
+Market now: trend down, volatility low, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
