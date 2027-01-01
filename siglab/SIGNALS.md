@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 10:15 UTC
+Updated 2027-01-01 10:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -35,7 +35,7 @@ Updated 2027-01-01 10:15 UTC
 | DOGEUSD S1 | 47 | 0.203 | 1.82 | 0.787 | PROMISING |
 | DOGEUSD S2 | 47 | 0.086 | 0.79 | 0.745 | PROMISING |
 | DOGEUSD S3 | 45 | 0.016 | 0.13 | 0.667 | PROMISING |
-| DOGEUSD S4 | 46 | -0.093 | -0.79 | 0.63 | PAPER |
+| DOGEUSD S4 | 47 | -0.074 | -0.63 | 0.638 | PAPER |
 | DOGEUSD S5 | 25 | -0.081 | -0.46 | 0.6 | PAPER |
 | DOGEUSD S6 | 34 | -0.01 | -0.07 | 0.676 | PAPER |
 | DOGEUSD S7 | 25 | -0.174 | -1.2 | 0.64 | PAPER |
@@ -76,10 +76,10 @@ Updated 2027-01-01 10:15 UTC
 | SOLUSD S7 | 21 | 0.048 | 0.29 | 0.714 | PROMISING |
 | SUIUSD S1 | 47 | 0.124 | 1.07 | 0.745 | PROMISING |
 | SUIUSD S2 | 46 | 0.09 | 0.74 | 0.696 | PROMISING |
-| SUIUSD S3 | 45 | -0.076 | -0.67 | 0.667 | PAPER |
+| SUIUSD S3 | 46 | -0.097 | -0.86 | 0.652 | PAPER |
 | SUIUSD S4 | 47 | -0.074 | -0.66 | 0.66 | PAPER |
 | SUIUSD S5 | 27 | 0.052 | 0.34 | 0.704 | PROMISING |
-| SUIUSD S6 | 34 | -0.18 | -1.19 | 0.529 | PAPER |
+| SUIUSD S6 | 35 | -0.205 | -1.38 | 0.514 | PAPER |
 | SUIUSD S7 | 21 | -0.002 | -0.01 | 0.667 | PAPER |
 | US30 S1 | 14 | -0.314 | -1.27 | 0.429 | PAPER |
 | US30 S2 | 16 | -0.163 | -0.66 | 0.5 | PAPER |
@@ -130,8 +130,8 @@ Updated 2027-01-01 10:15 UTC
 - 01 Jan 07:30 ETHUSD sell S5 @ 1597.63 SL 1607.97 → closed SL -1.10R. Stopped out after 99 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 225 closed, avg +0.06R, 68% won.
 - 01 Jan 07:30 BTCUSD sell S5 @ 49294.6 SL 49551.21 → closed SL -1.04R. Stopped out after 99 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 225 closed, avg +0.06R, 68% won.
 - 01 Jan 07:30 XAUUSD sell S5 @ 3585.5 SL 3592.67 → open
-- 01 Jan 07:00 SUIUSD sell S6 @ 0.5536 SL 0.558621 → open
-- 01 Jan 07:00 SUIUSD sell S3 @ 0.5536 SL 0.558621 → open
+- 01 Jan 07:00 SUIUSD sell S6 @ 0.5536 SL 0.558621 → closed SL -1.07R. Stopped out after 198 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 346 closed, avg -0.04R, 66% won.
+- 01 Jan 07:00 SUIUSD sell S3 @ 0.5536 SL 0.558621 → closed SL -1.07R. Stopped out after 198 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 255 closed, avg -0.04R, 63% won.
 - 01 Jan 07:00 SUIUSD buy S2 @ 0.5536 SL 0.548579 → open
 - 01 Jan 07:00 LTCUSD sell S6 @ 39.81 SL 40.096 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 341 closed, avg -0.03R, 67% won.
 - 01 Jan 07:00 LINKUSD sell S6 @ 7.439 SL 7.5005 → closed SL -1.07R. Stopped out after 165 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 343 closed, avg -0.03R, 67% won.
