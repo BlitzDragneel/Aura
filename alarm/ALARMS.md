@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 9:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 10:00 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -20,7 +20,7 @@ Last 30 days: 352 alarms, 78 with a rule firing, 326 early paper trades, average
 | 01 Jan 6:35 AM | ADA: one market, cause unknown | alarm | 11 min later | looked, no rule fired | +0.47% |  |  |
 | 01 Jan 5:52 AM | SOL: one market, cause unknown | alarm | 10 min later | looked, no rule fired | +0.48% |  |  |
 | 01 Jan 5:48 AM | NEAR: one market, cause unknown | alarm | 14 min later | panic_h1 fired on WLD; panic5m_watch fired on ATOM | +1.83% |  |  |
-| 01 Jan 5:40 AM | TRX: one market, cause unknown | strong | 6 min later | panic5m_watch fired on ATOM | -0.10% |  |  |
+| 01 Jan 5:40 AM | TRX: one market, cause unknown | strong | 6 min later | panic5m_watch fired on ATOM | -0.10% | +0.06% |  |
 | 01 Jan 5:30 AM | TRX: one market, cause unknown | strong | 0 min later | panic5m_watch fired on ATOM | -0.43% | -0.07% |  |
 | 01 Jan 3:36 AM | TIA: one market, cause unknown | alarm | 10 min later | panic5m_watch fired on PEPE, INJ, LTC, ARB, BCH, HBAR, LINK | -0.47% | +3.30% |  |
 | 01 Jan 2:37 AM | NEAR: one market, cause unknown | strong | 0 min later | panic5m_watch fired on PEPE | -1.54% | +1.61% |  |
