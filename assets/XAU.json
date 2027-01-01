@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2027-01-01T08:01:02.499969+00:00",
+ "asof": "2027-01-01T08:15:49.686633+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
   "price": 3584.8,
-  "bar": "2027-01-01T07:45:00+00:00",
+  "bar": "2027-01-01T08:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
     "close": 3584.8,
-    "ma20": 3585.21,
-    "ma50": 3584.37,
-    "slope_atr": 2.8,
-    "bar": "2027-01-01T07:45:00+00:00"
+    "ma20": 3585.275,
+    "ma50": 3584.4339999999997,
+    "slope_atr": 2.66,
+    "bar": "2027-01-01T08:00:00+00:00"
    },
    "1h": {
     "state": "up",
@@ -93,11 +93,11 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": 1.64,
   "spot": {
-   "price": 3575.7105,
-   "bid": 3575.393,
-   "ask": 3576.028,
-   "spread": 0.635,
-   "age_s": 36062,
+   "price": 3575.71,
+   "bid": 3575.391,
+   "ask": 3576.029,
+   "spread": 0.638,
+   "age_s": 36949,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -122,10 +122,10 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.104,
-     "n": 412,
+     "n": 413,
      "like": true,
      "all": 0.131,
-     "all_n": 1114
+     "all_n": 1115
     }
    },
    "swing": {
@@ -145,7 +145,7 @@
      "n": 618,
      "like": true,
      "all": 0.232,
-     "all_n": 1094
+     "all_n": 1095
     }
    }
   }
@@ -280,6 +280,6 @@
    ]
   }
  ],
- "runs": 4591,
+ "runs": 4592,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
