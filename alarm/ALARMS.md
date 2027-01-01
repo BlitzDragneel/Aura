@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 2:15 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 2:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -10,7 +10,7 @@ Last 30 days: 364 alarms, 78 with a rule firing, 326 early paper trades, average
 |---|---|---|---|---|---|---|---|
 | 01 Jan 2:01 PM | OIL: one market, cause unknown | strong | 1 min later | looked, no rule fired |  |  |  |
 | 01 Jan 1:57 PM | OIL: one market, cause unknown | alarm | 5 min later | looked, no rule fired |  |  |  |
-| 01 Jan 1:10 PM | TRX: one market, cause unknown | alarm | 6 min later | looked, no rule fired |  |  |  |
+| 01 Jan 1:10 PM | TRX: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.07% |  |  |
 | 01 Jan 12:22 PM | AAVE: one market, cause unknown | alarm | 9 min later | looked, no rule fired | -0.56% |  |  |
 | 01 Jan 12:15 PM | WIF: one market, cause unknown | alarm | 1 min later | looked, no rule fired | +0.17% |  |  |
 | 01 Jan 11:10 AM | TRX: one market, cause unknown | strong | 6 min later | looked, no rule fired | +0.74% |  |  |
@@ -19,7 +19,7 @@ Last 30 days: 364 alarms, 78 with a rule firing, 326 early paper trades, average
 | 01 Jan 10:40 AM | PEPE: one market, cause unknown | strong | 6 min later | looked, no rule fired | -0.13% |  |  |
 | 01 Jan 10:38 AM | INJ, NEAR, PEPE: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | +0.42% |  |  |
 | 01 Jan 10:37 AM | PEPE, NEAR, INJ: several coins together, cause unknown | alarm | 9 min later | looked, no rule fired | -0.13% |  |  |
-| 01 Jan 10:09 AM | GBPUSD: one market, cause unknown | alarm | 7 min later | looked, no rule fired | BTC -0.75% |  |  |
+| 01 Jan 10:09 AM | GBPUSD: one market, cause unknown | alarm | 7 min later | looked, no rule fired | BTC -0.75% | BTC -0.69% |  |
 | 01 Jan 9:08 AM | AVAX: one market, cause unknown | alarm | 8 min later | looked, no rule fired | +0.12% | +0.48% |  |
 | 01 Jan 8:50 AM | ADA: one market, cause unknown | alarm | 12 min later | panic_h1 fired on WLD | +1.56% | +0.54% |  |
 | 01 Jan 7:25 AM | NEAR: one market, cause unknown | strong | 0 min later | looked, no rule fired | +1.12% | +0.67% |  |
