@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 31 Dec 8:14 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 31 Dec 8:16 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -15,7 +15,7 @@ Last 30 days: 330 alarms, 67 with a rule firing, 258 early paper trades, average
 | 31 Dec 5:24 PM | UNI: one market, cause unknown | alarm | 7 min later | looked, no rule fired | +0.52% |  |  |
 | 31 Dec 5:03 PM | GBPUSD, ATOM: several coins together, cause unknown | alarm | 13 min later | looked, no rule fired | BTC +0.65% |  |  |
 | 31 Dec 4:58 PM | US100: one market, cause unknown | alarm | 6 min later | looked, no rule fired | BTC +0.27% |  |  |
-| 31 Dec 4:11 PM | USDJPY: a slow big move | strong | 0 min later | looked, no rule fired | BTC -0.10% |  |  |
+| 31 Dec 4:11 PM | USDJPY: a slow big move | strong | 0 min later | looked, no rule fired | BTC -0.10% | BTC +0.34% |  |
 | 31 Dec 2:03 PM | AVAX, US500, OIL: several coins together, cause unknown | alarm | 15 min later | looked, no rule fired | -0.56% | +0.42% |  |
 | 31 Dec 2:02 PM | OIL, US500, AVAX: several coins together, cause unknown | alarm | 16 min later | looked, no rule fired | BTC +0.03% | BTC +0.93% |  |
 | 31 Dec 1:39 PM | US500: a slow big move | strong | 4 min later | looked, no rule fired | BTC -0.26% | BTC +0.30% |  |
