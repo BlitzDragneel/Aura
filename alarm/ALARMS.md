@@ -1,14 +1,15 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 3:30 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 3:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 337 alarms, 73 with a rule firing, 314 early paper trades, average +0.60% after fees on 32 finished.
+Last 30 days: 338 alarms, 74 with a rule firing, 321 early paper trades, average +0.60% after fees on 32 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
-| 01 Jan 2:37 AM | NEAR: one market, cause unknown | strong | 0 min later | panic5m_watch fired on PEPE |  |  |  |
+| 01 Jan 3:36 AM | TIA: one market, cause unknown | alarm | 10 min later | panic5m_watch fired on PEPE, INJ, LTC, ARB, BCH, HBAR, LINK |  |  |  |
+| 01 Jan 2:37 AM | NEAR: one market, cause unknown | strong | 0 min later | panic5m_watch fired on PEPE | -1.54% |  |  |
 | 01 Jan 12:42 AM | AAVE: one market, cause unknown | alarm | 4 min later | panic5m_watch fired on PEPE, ADA, APT, AVAX, DOGE, OP, INJ, ARB, HBAR, LINK; panic15m_watch fired on DOGE | +0.19% |  |  |
 | 01 Jan 12:05 AM | HBAR: one market, cause unknown | alarm | 11 min later | panic5m_watch fired on PEPE, ADA, APT, AVAX, DOGE, OP, ARB, HBAR, INJ, LINK; panic15m_watch fired on PEPE, OP | -0.62% |  |  |
 | 31 Dec 10:09 PM | USDJPY: one market, cause unknown | alarm | 7 min later | panic5m_watch fired on PEPE, OP, AVAX, ADA, ARB, HBAR, INJ, LINK | BTC +0.18% | BTC -0.10% |  |
@@ -47,4 +48,3 @@ Last 30 days: 337 alarms, 73 with a rule firing, 314 early paper trades, average
 | 31 Dec 6:13 AM | GBPUSD: one market, cause unknown | alarm | 3 min later | looked, no rule fired | BTC +0.25% | BTC +0.10% |  |
 | 31 Dec 5:43 AM | OIL: one market, cause unknown | alarm | 3 min later | looked, no rule fired | BTC +0.21% | BTC -0.01% |  |
 | 31 Dec 5:23 AM | ETH, SOL, XRP, ADA and 4 more: several coins together, cause unknown | alarm | 8 min later | looked, no rule fired | +0.21% | +0.40% |  |
-| 31 Dec 4:54 AM | BCH: one market, cause unknown | alarm | 8 min later | looked, no rule fired | -0.05% | -0.38% |  |
