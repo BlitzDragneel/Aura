@@ -1,4 +1,4 @@
-Updated 2027-01-01 21:30 UTC - paper only, no keys, no real orders
+Updated 2027-01-01 21:46 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -678,42 +678,6 @@ Updated 2027-01-01 21:30 UTC - paper only, no keys, no real orders
  "today_pnl_paper": -2.319268,
  "recent_log": [
   {
-   "t": "2027-01-01T20:01:40Z",
-   "event": "order",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "TRIAUSDT",
-   "kind": "limit",
-   "qty": 1825.463759,
-   "price": 0.00273903,
-   "ref": 0.002909,
-   "stop": 0.00136952,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "expires": "2027-01-01T23:00:00+00:00",
-   "why": "r24 -12.1% <= own q10 -7.8%; sigma 3.01%"
-  },
-  {
-   "t": "2027-01-01T20:01:40Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "CAPUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
-   "t": "2027-01-01T21:01:36Z",
-   "event": "refused",
-   "mode": "paper",
-   "rule": "panic_h1",
-   "sym": "HOMEUSDT",
-   "reasons": [
-    "3 positions/orders already open (max 3)"
-   ]
-  },
-  {
    "t": "2027-01-01T21:01:36Z",
    "event": "ignored_busy",
    "rule": "panic_h1",
@@ -763,6 +727,27 @@ Updated 2027-01-01 21:30 UTC - paper only, no keys, no real orders
   },
   {
    "t": "2027-01-01T21:30:53Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "1000PEPEUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2027-01-01T21:46:03Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "1000PEPEUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2027-01-01T21:46:04Z",
+   "event": "ignored_busy",
+   "rule": "panic15m_watch",
+   "sym": "1000PEPEUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2027-01-01T21:46:04Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "1000PEPEUSDT",
