@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-01 22:15 UTC
+Updated 2027-01-01 22:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -24,7 +24,7 @@ Updated 2027-01-01 22:15 UTC
 | BNBUSD S4 | 48 | -0.238 | -2.13 | 0.583 | PAPER |
 | BNBUSD S5 | 28 | -0.041 | -0.27 | 0.679 | PAPER |
 | BNBUSD S6 | 35 | -0.004 | -0.03 | 0.686 | PAPER |
-| BNBUSD S7 | 23 | -0.142 | -0.79 | 0.609 | PAPER |
+| BNBUSD S7 | 24 | -0.116 | -0.67 | 0.625 | PAPER |
 | BTCUSD S1 | 47 | -0.121 | -0.98 | 0.574 | PAPER |
 | BTCUSD S2 | 47 | 0.055 | 0.57 | 0.766 | PROMISING |
 | BTCUSD S3 | 43 | -0.215 | -1.72 | 0.535 | PAPER |
@@ -115,7 +115,7 @@ Updated 2027-01-01 22:15 UTC
 - 01 Jan 21:45 LTCUSD sell S7 @ 39.73 SL 40.037 → open
 - 01 Jan 21:30 SUIUSD sell S7 @ 0.5438 SL 0.54915 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 123 closed, avg -0.14R, 61% won.
 - 01 Jan 21:30 LINKUSD sell S7 @ 7.321 SL 7.3879 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 200 closed, avg +0.13R, 72% won.
-- 01 Jan 21:30 BNBUSD sell S7 @ 454.44 SL 456.61 → open
+- 01 Jan 21:30 BNBUSD sell S7 @ 454.44 SL 456.61 → closed TP2+BE +0.48R. Reached TP2 then came back to the entry (best 1.5R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 201 closed, avg +0.13R, 72% won.
 - 01 Jan 21:30 SOLUSD sell S7 @ 59.29 SL 59.789 → closed TP2+BE +0.28R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 123 closed, avg -0.14R, 61% won.
 - 01 Jan 21:30 XAGUSD sell S7 @ 42.26 SL 42.44 → open
 - 01 Jan 21:30 XAUUSD sell S7 @ 3579.5 SL 3586.66 → open
