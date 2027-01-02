@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2027-01-02T01:30:56.243716+00:00",
+ "asof": "2027-01-02T01:45:47.186940+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 47110.0,
-  "bar": "2027-01-02T01:15:00+00:00",
+  "price": 47193.7,
+  "bar": "2027-01-02T01:30:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 47110.0,
-    "ma20": 47511.7,
-    "ma50": 48491.152,
-    "slope_atr": -1.51,
-    "bar": "2027-01-02T01:15:00+00:00"
+    "close": 47193.7,
+    "ma20": 47425.905,
+    "ma50": 48445.026,
+    "slope_atr": -1.4,
+    "bar": "2027-01-02T01:30:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -4.05,
   "funding": {
-   "rate": -6.83991192992e-05,
+   "rate": -7.05072178121e-05,
    "next_time": 1798876800000,
    "source": "okx-swap"
   },
@@ -100,10 +100,10 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.161,
+    "p_big_move": 0.159,
     "flag": false,
     "detail": {
-     "p_up_move": 0.087,
+     "p_up_move": 0.086,
      "p_down_move": 0.074
     },
     "trained_to": "2026-11-03",
@@ -111,7 +111,7 @@
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.094,
-     "n": 458,
+     "n": 449,
      "like": true,
      "all": 0.136,
      "all_n": 1132
@@ -445,7 +445,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 47110.0; volatility regime active (hourly ATR 1.137% of price, 77.4th percentile).",
+    "Price 47193.7; volatility regime active (hourly ATR 1.137% of price, 77.4th percentile).",
     "Bitcoin trades 24/7; weekend liquidity is thinner."
    ]
   },
@@ -456,6 +456,6 @@
    ]
   }
  ],
- "runs": 4663,
+ "runs": 4664,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
