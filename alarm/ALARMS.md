@@ -1,21 +1,22 @@
 # Alarms and what the paper bot did
-Updated 02 Jan 5:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 02 Jan 5:29 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 426 alarms, 108 with a rule firing, 515 early paper trades, average -0.12% after fees on 35 finished.
+Last 30 days: 427 alarms, 109 with a rule firing, 524 early paper trades, average -0.12% after fees on 35 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 02 Jan 5:29 AM | AAVE: one market, cause unknown | alarm | 0 min later | panic5m_watch fired on ARB, LINK, OP, SEI, SUI, TIA, ADA, ETH, WIF |  |  |  |
 | 02 Jan 5:03 AM | ATOM: one market, cause unknown | alarm | 13 min later | panic5m_watch fired on ARB, BCH, LINK, OP, SEI, SUI, TIA, ADA, ETH, WIF, AVAX, DOT, HBAR, INJ |  |  |  |
 | 02 Jan 4:59 AM | OIL: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on ARB, OP, SEI, SOL, SUI, TIA, ADA, WIF |  |  |  |
 | 02 Jan 4:26 AM | BCH: one market, cause unknown | alarm | 5 min later | looked, no rule fired |  |  |  |
 | 02 Jan 4:20 AM | AVAX: one market, cause unknown | strong | 11 min later | looked, no rule fired |  |  |  |
 | 02 Jan 4:17 AM | AVAX, NEAR: several coins together, cause unknown | alarm | 14 min later | panic5m_watch fired on ARB, BCH, ETC, LINK, OP, SEI, SUI, TIA, ADA, ETH, WIF, AVAX, DOT, HBAR; panic15m_watch fired on DOT, ETH, OP, TIA |  |  |  |
-| 02 Jan 4:16 AM | NEAR, AVAX: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired |  |  |  |
-| 02 Jan 4:11 AM | DOT: one market, cause unknown | alarm | 5 min later | looked, no rule fired |  |  |  |
-| 02 Jan 4:05 AM | ADA, TRX: several coins together, cause unknown | alarm | 11 min later | panic5m_watch fired on ARB, BCH, ETC, LINK, OP, SEI, SUI, TIA, ADA, ETH, WIF, AVAX, DOT, HBAR, SOL; breadth15m_watch fired on ADA; panic15m_watch fired on AVAX |  |  |  |
+| 02 Jan 4:16 AM | NEAR, AVAX: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired | +0.12% |  |  |
+| 02 Jan 4:11 AM | DOT: one market, cause unknown | alarm | 5 min later | looked, no rule fired | +0.75% |  |  |
+| 02 Jan 4:05 AM | ADA, TRX: several coins together, cause unknown | alarm | 11 min later | panic5m_watch fired on ARB, BCH, ETC, LINK, OP, SEI, SUI, TIA, ADA, ETH, WIF, AVAX, DOT, HBAR, SOL; breadth15m_watch fired on ADA; panic15m_watch fired on AVAX | +0.43% |  |  |
 | 02 Jan 4:04 AM | TRX, ADA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | -0.04% |  |  |
 | 02 Jan 4:01 AM | UNI: one market, cause unknown | alarm | 1 min later | looked, no rule fired | +0.70% |  |  |
 | 02 Jan 4:00 AM | INJ: one market, cause unknown | strong | 2 min later | looked, no rule fired | +1.46% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 426 alarms, 108 with a rule firing, 515 early paper trades, averag
 | 01 Jan 8:28 PM | TIA: one market, cause unknown | strong | 0 min later | panic5m_watch fired on SUI, WIF | -1.27% | -0.72% |  |
 | 01 Jan 8:16 PM | BTC, ETH, BNB, DOGE and 18 more: traders being forced out | strong | 1 min later | looked, no rule fired | +0.14% | +0.49% |  |
 | 01 Jan 8:10 PM | ATOM: one market, cause unknown | strong | 6 min later | panic5m_watch fired on FIL, APT, ARB, BNB; breadth15m_watch fired on ATOM; panic15m_watch fired on APT, BNB | +0.28% | -0.25% |  |
-| 01 Jan 8:08 PM | US500, ATOM, US100: several coins together, cause unknown | very strong | 4 min later | looked, no rule fired | BTC -0.41% | BTC -0.02% |  |
