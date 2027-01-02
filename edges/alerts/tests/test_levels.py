@@ -26,7 +26,7 @@ def test_a_coin_trade_of_a_day_gets_half_its_normal_move_as_a_step():
     step = .5 * .01 * 24 ** .5 * 100
     assert L["stop"] == pytest.approx(100 - step) and L["tp"] == pytest.approx([100 + step * k for k in (1, 2, 3)]) and L["emergency"] == 50 and not L["goal_own"]
     x = V.lines(trade(), L, CLOCK)
-    assert "BUY, entry: 100.00" in x and "Stop loss: 50.00 (the rule's own, for emergencies only). Guide stop: 97.55" in x and "TP1: 102.45 (guide)" in x and "TP3: 107.35 (guide)" in x and "Time out: 15:00" in x
+    assert "Paper long, entry: 100.00" in x and "Stop loss: 50.00 (the rule's own, for emergencies only). Guide stop: 97.55" in x and "TP1: 102.45 (guide)" in x and "TP3: 107.35 (guide)" in x and "Time out: 15:00" in x
 
 
 def test_only_prices_from_before_the_entry_are_used():
@@ -40,7 +40,7 @@ def test_a_sale_is_the_mirror_and_own_stop_and_target_stay_as_they_are():
     L = V.measure(t, lambda *a: 1 / 0)                                               # needs no prices at all
     assert (L["stop"], L["tp"]) == (103., [98., 96., 94.]) and L["stop_own"] and L["goal_own"]
     x = V.lines(t, L, CLOCK)
-    assert x.count("(the rule's own") == 2 and "SELL, entry" in x and "the stop loss, TP3 or the time out" in x
+    assert x.count("(the rule's own") == 2 and "Paper short, entry" in x and "the stop loss, TP3 or the time out" in x
 
 
 def days(c, spread=.02):
@@ -82,7 +82,7 @@ def test_the_first_touch_is_kept_and_a_bar_with_both_counts_the_stop_first():
     i = pd.date_range("2026-12-25 09:55", periods=4, freq="5min", tz="UTC")
     b = pd.DataFrame(dict(h=[110, 101, 104.5, 101], l=[90, 99, 100, 97], c=100.), index=i)
     r = V.walk(row(), b, NOW)                                                         # the bar before the entry touched everything and counts for nothing
-    assert r["order"] == ["tp1", "tp2", "stop"] and (r["best"], r["worst"]) == (2.25, -1.5) and V.reached(r) == "On the way it touched TP1 first, then TP2, the stop loss."
+    assert r["order"] == ["tp1", "tp2", "stop"] and (r["best"], r["worst"]) == (2.25, -1.5) and V.reached(r) == "On the way it touched guide TP1 first, then guide TP2, the stop loss."
     again = V.walk(json.loads(json.dumps(r)), b, NOW)
     assert again == r                                                                 # the same bars twice change nothing
     r = V.walk(row(), pd.DataFrame(dict(h=[103.], l=[97.], c=100.), index=i[1:2]), NOW)

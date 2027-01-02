@@ -15,7 +15,7 @@ KEYS = ("written", "enters", "why", "out", "gain", "risk", "record", "holds", "l
 
 
 def px(p):
-    if p is None:
+    if not isinstance(p, (int, float)) or isinstance(p, bool) or not math.isfinite(p) or p < 0:
         return "?"
     if p >= 1000:
         return f"{p:,.0f}"
@@ -100,8 +100,9 @@ def for_order(o, closed, now, clock):
     hours = o["hold_bars"] * step / 60
     stop = o.get("stop_price")
     res = [100 * c["pnl_usdt"] / (c["qty"] * c["entry"]) for c in closed if c["strategy"] == o["strategy"] and c.get("pnl_usdt") is not None and c.get("qty") and c.get("entry")]
-    return make(now, f"if it falls to {px(p0)} before {clock(o['expires_at'])}" if o["kind"] == "limit" else f"at once, near {px(p0)}", order_why(o["strategy"], o.get("note")),
-                f"at {px(stop / k)} ({(stop / k / p0 - 1) * 100:+.0f}%), an emergency stop" if stop else "no stop, only the clock",
+    unit = f" per-token display (/1000); raw {o['sym']} reference {(p0 * k):.12g}" if k == 1000 else " paper reference"
+    return make(now, f"if it reaches {px(p0)}{unit} before {clock(o['expires_at'])}" if o["kind"] == "limit" else f"near {px(p0)}{unit}", order_why(o["strategy"], o.get("note")),
+                f"at {px(stop / k)}{' per-token display (/1000)' if k == 1000 else ''} ({(stop / k / p0 - 1) * 100:+.0f}%), an emergency stop" if stop and p0 else "no stop, only the clock",
                 f"no target: sells after {hours:.0f} hours" if hours < 72 else f"no target: sells after {hours / 24:.0f} days", f"{size:.2f} dollars of pretend money in it", res, "price should be higher when the time is up")
 
 

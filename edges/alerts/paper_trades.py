@@ -57,7 +57,7 @@ def recent_event(row, field, now):
 
 
 def price(p):
-    if p is None:
+    if not isinstance(p, (int, float)) or isinstance(p, bool) or not math.isfinite(p) or p < 0:
         return "?"
     if p >= 1000:
         return f"{p:,.0f}"
@@ -80,12 +80,39 @@ def coin(sym):
     return s[4:] if s.startswith("1000") else s
 
 
+def instrument_context(t):
+    """Paper display unit is not an executable contract quote or certified venue ID."""
+    sym = t.get("sym")
+    if not sym:
+        return "  Instrument/venue not independently verified; paper reference only.\n"
+    source = t.get("fill_source") or "unknown source"
+    scale = t.get("scale", 1)
+    if scale == 1000:
+        raw = t.get("raw_entry")
+        raw_text = f"{raw:.12g}" if type(raw) in (int, float) and math.isfinite(raw) else "unknown"
+        exit_px = t.get("raw_exit")
+        raw_exit = f"; raw recorded exit {exit_px:.12g}" if type(exit_px) in (int, float) and math.isfinite(exit_px) else ""
+        return (f"  Recorded symbol: {sym} ({source}); prices below are normalized per-token references (/1000). "
+                f"Raw ledger entry {raw_text}{raw_exit}; not an executable quote.\n")
+    return f"  Recorded symbol: {sym} ({source}); paper reference only, not an executable quote.\n"
+
+
+def order_reference(o):
+    sym, raw = o["sym"], o["price"]
+    k = 1000 if sym.startswith("1000") else 1
+    if k == 1000:
+        return f"{sym} raw ledger quote {raw:.12g} (per-token display {price(raw / k)})"
+    return f"{sym} paper reference {price(raw)}"
+
+
 # ---------------------------------------------------------------- the paper books
 def bot_book(root):
     f = Path(root) / "home" / "state.json"
     if not f.exists():
         return [], []
     d = json.loads(f.read_text(encoding="utf-8"))
+    if d.get("mode") not in (None, "paper"):
+        return [], []
     g = f.with_name("entry_audit.json")
     late = json.loads(g.read_text(encoding="utf-8"))["trades"] if g.exists() else {}      # what the older trades cost when they were really found
 
@@ -98,14 +125,28 @@ def bot_book(root):
         return dict(id=p["id"], rule=p["strategy"], market=coin(p["sym"]), sym=p["sym"], side=p["side"], entry=p["entry"] / x1000,
                     stop=p["stop_price"] / x1000 if p.get("stop_price") else None,
                     stop_far=bool(p.get("stop_price")) and abs(p["stop_price"] / p["entry"] - 1) > .3,
-                    target=p.get("target_price"), due=p.get("exit_due"), opened=p.get("entry_acted_at") or p.get("entry_time"),
+                    target=p["target_price"] / x1000 if p.get("target_price") is not None else None, due=p.get("exit_due"), opened=p.get("entry_acted_at") or p.get("entry_time"),
                     closed=p.get("exit_acted_at") or p.get("exit_time"), result=res, why=p.get("exit_reason"), plan=p.get("plan"),
                     exit=p["exit"] / x1000 if p.get("exit") else None,
+                    raw_entry=p["entry"], raw_exit=p.get("exit"), scale=x1000,
+                    raw_quote=p.get("entry_now_price"), settlement_pending=p.get("settlement_pending"),
+                    # Original reported fill/bar and detection are independent clocks. Keep the
+                    # original display clock for historical summaries, not for fresh classification.
+                    fill_at=p.get("entry_time"), detected_at=p.get("entry_acted_at"),
+                    fill_bar=p.get("entry_bar"), fill_tf=p.get("tf"),
+                    fill_source=p.get("entry_source"), paper_record=(isinstance(p.get("exchange_ids"), dict) and p["exchange_ids"].get("paper") is True),
+                    # Do not use the legacy audit's fallback quote for timing eligibility.
+                    quote_price=(p["entry_now_price"] / x1000 if type(p.get("entry_now_price")) in (int, float) else None),
+                    quote_source=p.get("entry_now_source"), quote_received_at=p.get("entry_quote_received_at"),
+                    entry_kind=p.get("entry_kind"),
                     entry_late_min=p.get("entry_late_min"), exit_late_min=p.get("exit_late_min"),
                     entry_reach=p["entry_reach_price"] / x1000 if p.get("entry_reach_price") else None,
                     order=p.get("entry_kind") == "limit", order_at=p.get("order_written_at"), fill_until=p.get("fill_until"),
                     now_price=near / x1000 if near else None, venue=VENUE.get(p.get("entry_now_source") or p.get("entry_source")), follow=got)
-    return [row(p) for p in d["positions"].values()], [row(p) for p in d["closed"]]
+    def is_paper(p):
+        ids = p.get("exchange_ids")
+        return ids is None or (isinstance(ids, dict) and ids.get("paper") is True)
+    return [row(p) for p in d["positions"].values() if is_paper(p)], [row(p) for p in d["closed"] if is_paper(p)]
 
 
 def metals_book(root):
@@ -171,11 +212,10 @@ def waiting_for(root, now):
             L.append(f"{d['title']}: " + ("; or ".join(w["list"]) if w.get("list") else w["none"]) + (f"; and {w['more']} more further away" if w.get("more") else ""))
     if (root / "books" / "fifty_trend.json").exists() and not (root / "books" / "fifty_crash.json").exists():       # its own job saves its first look a minute later
         L.insert(0, "Crash buy, HIGH RISK pretend 50: at least 6 of 29 coins fall about 7% or more within an hour")
-    d = load("home/state.json")
     by = {}
-    for o in (d.get("orders") or {}).values():
+    for o in waiting_orders(root):
         if o["strategy"] not in QUIET["rules"] and o.get("price") and when(o.get("expires_at")) and when(o["expires_at"]) > now:
-            by.setdefault(o["strategy"], []).append(f"{coin(o['sym'])} falls to {price(o['price'] / (1000 if o['sym'].startswith('1000') else 1))} before {clock(when(o['expires_at']), now)}")
+            by.setdefault(o["strategy"], []).append(f"{order_reference(o)} before {clock(when(o['expires_at']), now)}")
     L += [f"{name(r)}: {'; or '.join(x[:3])}" for r, x in sorted(by.items())]
     looks = sorted((root / "alarm" / "looks").glob("*.json"))
     if looks:
@@ -226,8 +266,8 @@ def offer(t, at):
     if t.get("order"):
         set_at = f" set {at(t['order_at'])}" if t.get("order_at") else ""
         done = f", filled some time before {at(t['fill_until'])}" if t.get("fill_until") else ", already filled"
-        return f"  That entry is a waiting order{set_at}{done}{on}. " + (f"Price when this was written: {gap}." if gap else "The price now may be different.") + "\n"
-    return f"  Price when this was written{on}: {gap}.\n" if gap else ""
+        return f"  That entry is a waiting order{set_at}{done}{on}. " + (f"Recorded comparison price (not live): {gap}." if gap else "The price now may be different.") + "\n"
+    return f"  Recorded comparison price{on} (not live): {gap}.\n" if gap else ""
 
 
 def name(rule):
@@ -238,6 +278,11 @@ def opened_line(t, now, short=False, lv=None, move=None):
     """Entry, levels and the plan as written before the entry; expose the age of the paper fill."""
     p, at = t.get("plan"), lambda x: clock(when(x), now)
     stamp = f"  Paper event: {at(t['opened'])} Trinidad"
+    if t.get("fill_at") and t.get("detected_at"):
+        try:
+            stamp = f"  Recorded paper fill: {at(t['fill_at'])}; discovered: {at(t['detected_at'])} Trinidad"
+        except (TypeError, ValueError, OverflowError):
+            pass
     late = t.get("entry_late_min")
     if isinstance(late, (int, float)) and late > 15:
         stamp += f"; recorded price was {late:.0f} min old"
@@ -246,10 +291,10 @@ def opened_line(t, now, short=False, lv=None, move=None):
     stamp = offer(t, at) + stamp
     if short:
         at_move = f"  {moves.words(move, t.get('side', 'long'))}.\n" if move else ""
-        return f"• {t['market']} {levels.short(t, lv, at)}\n{at_move}{stamp}.\n  {name(t['rule'])}" + (f": {p['why']}." if p else ".")
-    block = f"• {t['market']} {t['side']}\n{levels.lines(t, lv, at, move=move)}\n{stamp}.\n  Rule: {name(t['rule'])}."
+        return f"• {t['market']} {levels.short(t, lv, at)}\n{instrument_context(t)}{at_move}{stamp}.\n  {name(t['rule'])}" + (f": {p['why']}." if p else ".")
+    block = f"• {t['market']} {t['side']}\n{instrument_context(t)}{levels.lines(t, lv, at, move=move)}\n{stamp}.\n  Rule: {name(t['rule'])}."
     if p:
-        block += f" Planned entry: {p['enters']}.\n  Why: {p['why']}.\n  At risk: {p['risk']}.\n  Rule so far: {p['record']}."
+        block += f" Original paper plan (not an order instruction): {p['enters']}.\n  Why: {p['why']}.\n  At risk: {p['risk']}.\n  Rule so far: {p['record']}."
     return block
 
 
@@ -263,7 +308,7 @@ def closed_line(t, shut, sofar=True, lv=None):
         way += f"  Estimated from bot detection price: {t['follow']:+.2f}%.\n"
     if lv and lv.get("thirds") is not None:
         held += f"  Sold in thirds at TP1, TP2 and TP3 it would have made {lv['thirds']:+.2f}% (a side record, not the rule).\n"
-    line = f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n{way}{held}"
+    line = f"• {t['market']} {t['side']} {res} ({WHY.get(t.get('why'), t.get('why') or 'closed')})\n{instrument_context(t)}{way}{held}"
     return line + f"  {name(t['rule'])} so far: {said(r) if r else 'no finished trades'}.{reachable(shut, t['rule'])}" if sofar else line.rstrip("\n")
 
 
@@ -285,9 +330,12 @@ def stalled_line(t, r, now):
     pct, top = lambda x: f"{100 * (x / L['entry'] - 1) * d:+.2f}%", L["entry"] + d * r["best"] * L["risk"]
     wait = moves.patience(t, levels.lasts(t))
     long = f"{wait / dt.timedelta(days=1):.0f} days" if wait >= dt.timedelta(days=2) else f"{wait / dt.timedelta(hours=1):.0f} hour{'s' if wait > dt.timedelta(hours=1) else ''}"
-    return (f"• {t['market']} {t['side']}: no new best close for {long}.\n  Entry {price(L['entry'])}, best price {price(top)} ({pct(top)}), now {price(r['last_close'])} ({pct(r['last_close'])}).\n"
-            f"  Stop loss: {price(L.get('emergency') or L['stop'])}{'' if L['stop_own'] else ' (guide)'}. TP1 {price(L['tp'][0])}, TP2 {price(L['tp'][1])}, TP3 {price(L['tp'][2])}.\n"
-            f"  Rule: {name(t['rule'])}. It stays in until: {levels.closes(t, L)}.")
+    stop_line = (f"Actual emergency stop: {price(L['emergency'])}; guide stop: {price(L['stop'])}"
+                 if L.get("emergency") else f"Stop: {price(L['stop'])} ({'actual' if L['stop_own'] else 'guide only'})")
+    tps = ", ".join(f"TP{i+1} {price(v)} ({'actual target' if i==2 and L['goal_own'] else 'guide only'})" for i,v in enumerate(L["tp"]))
+    return (f"• {t['market']} {t['side']}: no new best close for {long}.\n{instrument_context(t)}"
+            f"  Entry {price(L['entry'])}, best price {price(top)} ({pct(top)}), recorded comparison {price(r['last_close'])} ({pct(r['last_close'])}).\n"
+            f"  {stop_line}. {tps}.\n  Rule: {name(t['rule'])}. It stays in until: {levels.closes(t, L)}.")
 
 
 def stalled_text(rows, now):
@@ -350,8 +398,11 @@ def evening_text(out, shut, now, waiting=(), unread=()):
                  + (f"\nBest {best['market']} {best['result']:+.1f}%, worst {worst['market']} {worst['result']:+.1f}%." if len(c) > 1 else ""))
     coins = sorted({t["market"] for t in out})
     B.append(f"Open now: {len(out)}" + (f" ({', '.join(coins[:12])}{f' and {len(coins) - 12} more' if len(coins) > 12 else ''})" if out else ""))
+    pending = sum(bool(t.get("settlement_pending")) for t in out)
+    if pending:
+        B.append(f"{pending} paper positions awaiting settlement evidence; not an executable open-trade count.")
     if waiting:
-        B.append("\nWaiting for, before the next buy:")
+        B.append("\nPaper observations being watched (not entry instructions):")
         B += [f"• {x}" for x in waiting]
     B.append("\nEach rule since the bot runs on time (Dec 23):")
     rules = sorted({t["rule"] for t in out + shut if not off(t)}, key=name)
@@ -370,19 +421,45 @@ def waiting_orders(root):
     """the bot's buy orders that wait for a lower price (quiet rules left out)"""
     f = Path(root) / "home" / "state.json"
     d = json.loads(f.read_text(encoding="utf-8")) if f.exists() else {}
-    return [o for o in (d.get("orders") or {}).values() if o.get("kind") == "limit" and o.get("price") and o["strategy"] not in QUIET["rules"]]
+    if d.get("mode") not in (None, "paper"):
+        return []
+    return [o for o in (d.get("orders") or {}).values() if (o.get("exchange_ids") is None or (isinstance(o.get("exchange_ids"), dict) and o["exchange_ids"].get("paper") is True)) and o.get("kind") == "limit" and o.get("price") and o["strategy"] not in QUIET["rules"]]
 
 
 def orders_text(rows, now):
     """sent when an order is set, because the message that it filled comes too late to get its price"""
     def one(o):
         k = 1000 if o["sym"].startswith("1000") else 1
-        ref = f" Now {price(o['ref_price'] / k)} ({100 * (o['price'] / o['ref_price'] - 1):+.1f}% to go)." if o.get("ref_price") else ""
-        return f"• {coin(o['sym'])}: {'BUY' if o['side'] == 'long' else 'SELL'} at {price(o['price'] / k)}, good until {clock(when(o['expires_at']), now)}.{ref}\n  Rule: {name(o['strategy'])}." + (f" Why: {o['plan']['why']}." if o.get("plan") else "")
-    return pieces(f"{MARK} order{'s' if len(rows) > 1 else ''} waiting, not bought yet", [one(o) for o in rows], "No real money.")
+        ref = f" Recorded reference {price(o['ref_price'] / k)} ({100 * (o['price'] / o['ref_price'] - 1):+.1f}% to level)." if o.get("ref_price") else ""
+        return f"• {o['side']} observation: {order_reference(o)}, expires {clock(when(o['expires_at']), now)}.{ref}\n  Rule: {name(o['strategy'])}." + (f" Why: {o['plan']['why']}." if o.get("plan") else "")
+    return pieces(f"{MARK} waiting observation{'s' if len(rows) > 1 else ''}, not an order instruction", [one(o) for o in rows], "No real money.")
 
 
 # ---------------------------------------------------------------- one run
+def paper_entry_timing(new, done):
+    """Retain each paper row's independent clocks, never invent missing evidence.
+    
+    Legacy receivers must always treat these new-format batches as history: they
+    only know the acted clock. V3 receivers inspect original clocks and the recorded quote receipt.
+    The metadata proves timing consistency of a paper record, not an executable fill.
+    """
+    if not new:
+        return {}
+    entries = [dict(id=t.get("id"), rule=t.get("rule"), instrument=t.get("sym"),
+                    source=t.get("fill_source"), paper=t.get("paper_record"),
+                    fill_at=t.get("fill_at"), detected_at=t.get("detected_at"),
+                    bar_at=t.get("fill_bar"), tf=t.get("fill_tf"),
+                    late_min=t.get("entry_late_min"), closed=bool(t.get("closed")),
+                    entry_kind=t.get("entry_kind"), order_written_at=t.get("order_at"),
+                    paper_price=t.get("raw_entry", t.get("entry")), quote_price=t.get("raw_quote", t.get("quote_price")),
+                    price_unit="raw_recorded_quote", display_multiplier=t.get("scale", 1),
+                    quote_source=t.get("quote_source"), quote_received_at=t.get("quote_received_at")) for t in new]
+    return dict(timing_version=3, entry_clocks=entries, has_close=bool(done),
+                first_open=min(when(t["opened"]) for t in new).isoformat(),
+                last_open=max(when(t["opened"]) for t in new).isoformat(),
+                recovered=True)  # old receiver is deliberately fail-closed
+
+
 def run(root, now=None, get=None):
     now = now or dt.datetime.now(UTC)
     f = Path(root) / "alerts" / "paper.json"
@@ -415,14 +492,9 @@ def run(root, now=None, get=None):
             lv = {}
         new, done = [t for t in new if not hushed(t)], [t for t in done if not hushed(t)]
         if new or done:
-            # A batch shares the oldest entry deadline. Keep close notifications audible.
-            timing = {}
-            if new:
-                timing = dict(first_open=min(when(t["opened"]) for t in new).isoformat(),
-                              last_open=max(when(t["opened"]) for t in new).isoformat(),
-                              has_close=bool(done), recovered=any(t.get("closed") or
-                                  t.get("entry_late_min") not in (None, 0) for t in new))
-            add("trades", trades_text(new, done, shut, now, lv), **timing)
+            # Every chunk shares all entry metadata, so a single stale entry makes
+            # the whole batch historical. Close notifications remain audible.
+            add("trades", trades_text(new, done, shut, now, lv), **paper_entry_timing(new, done))
         try:
             wait_o = waiting_orders(root)
             fresh_o = [o for o in wait_o if o["id"] not in m["orders"] and when(o["expires_at"]) > now] if "orders" in m else []

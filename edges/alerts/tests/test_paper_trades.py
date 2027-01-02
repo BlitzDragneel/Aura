@@ -52,7 +52,7 @@ def test_each_trade_is_told_once_and_one_run_is_one_message(tmp_path):
     m = P.run(tmp_path, T0 + dt.timedelta(minutes=15))
     assert len(m["messages"]) == 2
     t = m["messages"][-1]["text"]
-    assert t.startswith(P.MARK) and "2 opened, 1 closed" in t and "• SOL long\n  BUY, entry: 100.00" in t and "• PEPE long\n  BUY, entry: 0.000003900" in t
+    assert t.startswith(P.MARK) and "2 opened, 1 closed" in t and "Recorded symbol: SOLUSDT" in t and "Raw ledger entry 0.0039" in t and "Paper long, entry: 0.000003900" in t
     assert "SOL long -4.00% (time was up)" in t and "2 trades, -1.00% average, 50% won" in t and "No real money" in t
     assert len(P.run(tmp_path, T0 + dt.timedelta(minutes=30))["messages"]) == 2
 
@@ -105,7 +105,7 @@ def test_a_long_list_is_split_and_nothing_is_dropped(tmp_path):
     book(tmp_path, [], []); P.run(tmp_path, T0)
     book(tmp_path, [pos(f"p{i}", f"C{i:03d}USDT") for i in range(90)], [])
     x = [t for t in new(P.run(tmp_path, T0 + dt.timedelta(minutes=15))) if "TEST" not in t]
-    assert len(x) > 1 and all(len(t) < 4000 and t.startswith(P.MARK) and t.endswith("No real money.") for t in x) and all(f"• C{i:03d} BUY" in "".join(x) for i in range(90))
+    assert len(x) > 1 and all(len(t) < 4000 and t.startswith(P.MARK) and t.endswith("No real money.") for t in x) and all(f"• C{i:03d} Paper long" in "".join(x) for i in range(90))
 
 
 def test_metal_trades_are_told_too(tmp_path):
@@ -114,7 +114,7 @@ def test_metal_trades_are_told_too(tmp_path):
     o = dict(bar=1, dir=-1, entry=3640.0, entry_t=int(T0.timestamp() * 1000), stop=3650.0, target=3620.0)
     (tmp_path / "watch" / "oi_move_okx_XAU.json").write_text(json.dumps(dict(open=o, closed=[])))
     t = P.run(tmp_path, T0 + dt.timedelta(minutes=15))["messages"][-1]["text"]
-    assert "• Gold short\n  SELL, entry: 3,640\n  Stop loss: 3,650 (the rule's own)" in t and "TP3: 3,620 (the rule's own target)" in t and "TP1: 3,633 (guide)" in t
+    assert "Paper short, entry: 3,640\n  Stop loss: 3,650 (the rule's own)" in t and "TP3: 3,620 (the rule's own target)" in t and "TP1: 3,633 (guide)" in t
 
 
 def test_the_test_message_waits_and_old_trades_do_not(tmp_path):
@@ -228,7 +228,7 @@ def test_a_waiting_orders_price_is_never_shown_as_one_you_can_get(tmp_path, monk
              order_written_at=(now - dt.timedelta(hours=3)).isoformat(), fill_until=now.isoformat())
     book(tmp_path, [a], [])
     t = new(P.run(tmp_path, now))[-1]
-    assert "That entry is a waiting order set" in t and "on OKX. Price when this was written: 0.8203 (+2.8%)." in t
+    assert "That entry is a waiting order set" in t and "on OKX. Recorded comparison price (not live): 0.8203 (+2.8%)." in t
 
 
 def test_a_closed_trade_and_its_rule_say_what_the_message_would_have_earned(tmp_path, monkeypatch):
@@ -261,7 +261,7 @@ def test_an_order_is_told_when_it_is_set_and_only_once(tmp_path, monkeypatch):
     monkeypatch.setitem(P.QUIET, "rules", {})
     put([]); P.run(tmp_path, T0); P.run(tmp_path, T0 + dt.timedelta(minutes=1))
     put([o]); t = new(P.run(tmp_path, now))[-1]
-    assert "order waiting, not bought yet" in t and "BTW: BUY at 0.7983" in t and "Now 0.8915 (-10.5% to go)" in t
+    assert "waiting observation, not an order instruction" in t and "BTWUSDT paper reference 0.7983" in t and "Recorded reference 0.8915 (-10.5% to level)" in t
     n = len(P.run(tmp_path, now + dt.timedelta(minutes=1))["messages"])
     assert n == len(P.run(tmp_path, now + dt.timedelta(minutes=2))["messages"])
     monkeypatch.setitem(P.QUIET, "rules", {"panic_h1": "x"})
