@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 06:31 UTC
+Updated 2027-01-02 06:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2027-01-02 06:31 UTC
 
 ## Latest signals
 
+- 02 Jan 06:45 AVAXUSD sell S1 @ 5.32 SL 5.3866 → open
 - 02 Jan 06:30 DOGEUSD sell S1 @ 0.0438 SL 0.044381 → open
 - 02 Jan 06:15 LINKUSD sell S4 @ 7.114 SL 7.2063 → open
 - 02 Jan 06:15 ETHUSD sell S4 @ 1529.28 SL 1547.37 → open
@@ -171,4 +172,3 @@ Updated 2027-01-02 06:31 UTC
 - 01 Jan 09:15 BTCUSD buy S2 @ 49473.4 SL 49234.28 → closed SL -1.04R. Stopped out after 313 min. Price never reached TP1 (best was 0.7R in favour, TP1 needed 0.9R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 276 closed, avg -0.10R, 63% won.
 - 01 Jan 08:45 SOLUSD buy S2 @ 60.29 SL 59.876 → closed TP2+BE +0.58R. Reached TP2 then came back to the entry (best 2.1R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 277 closed, avg -0.10R, 63% won.
 - 01 Jan 08:45 XAGUSD sell S2 @ 42.34 SL 42.52 → open
-- 01 Jan 07:30 SUIUSD sell S5 @ 0.5516 SL 0.556621 → closed SL -1.07R. Stopped out after 138 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 231 closed, avg +0.03R, 67% won.
