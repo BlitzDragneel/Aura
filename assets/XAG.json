@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2027-01-02T11:01:17.644522+00:00",
+ "asof": "2027-01-02T11:15:50.293082+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 41.92,
-  "bar": "2027-01-02T10:45:00+00:00",
+  "price": 41.94,
+  "bar": "2027-01-02T11:00:00+00:00",
   "trend": {
    "15m": {
-    "state": "down",
-    "close": 41.92,
-    "ma20": 41.932,
-    "ma50": 42.0312,
-    "slope_atr": -0.5,
-    "bar": "2027-01-02T10:45:00+00:00"
+    "state": "flat",
+    "close": 41.94,
+    "ma20": 41.928,
+    "ma50": 42.025,
+    "slope_atr": -0.42,
+    "bar": "2027-01-02T11:00:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -98,7 +98,7 @@
    "bid": 42.2412,
    "ask": 42.2998,
    "spread": 0.0586,
-   "age_s": 46877,
+   "age_s": 47750,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -126,7 +126,7 @@
      "n": 108,
      "like": true,
      "all": 0.136,
-     "all_n": 1141
+     "all_n": 1142
     }
    },
    "swing": {
@@ -142,11 +142,11 @@
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.53/0.50 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.304,
-     "n": 378,
+     "rate": 0.306,
+     "n": 379,
      "like": true,
-     "all": 0.286,
-     "all_n": 1121
+     "all": 0.287,
+     "all_n": 1122
     }
    }
   }
@@ -270,7 +270,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 41.92; volatility regime normal (hourly ATR 0.29% of price, 32.3th percentile).",
+    "Price 41.94; volatility regime normal (hourly ATR 0.29% of price, 32.3th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
     "Spot XAGUSD 42.27 (stale: market closed)."
    ]
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4704,
+ "runs": 4705,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
