@@ -5647,3 +5647,10 @@ Market now: trend up, volatility low, late session
 ⚡ Silver: BIG MOVE under way right now (moved -0.08 in the last hour, twice its normal hourly range), price ~42.26
 Market now: trend up, volatility low, late session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.44R). Logged and scored anyway.
+
+## 2027-01-02 00:01:09 UTC
+📣 Bitcoin hold: TRIGGERED long at 47,355.00. rule btc_gold_invvol (grade B) called long at 2027-01-01T23:00 UTC
+
+✅ Bitcoin CALL (btc_gold_invvol, grade B, paper): LONG entry 47355.0 stop None target None
+
+✅ Bitcoin CALL (btc_gold_invvol, grade B, paper): LONG entry 3553.41 stop None target None
