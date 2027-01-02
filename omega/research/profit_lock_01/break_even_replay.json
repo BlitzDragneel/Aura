@@ -1,0 +1,2099 @@
+{
+  "definition": "Same fixed panic proxy entry as PROFIT-LOCK-01. BTC/ETH/SOL April and November 2022\u201326, prior month warmup. Spot 1x, no funding. Initial guide stop; once 1R hit, stop raised to entry + 20bp effective next candle; BE-only leaves upside uncapped, BE-ladder after 2R/3R protects 1R/2R. Gaps may lose. Old stop first. Same entry/24h schedule all modes. Additional 100bp stress uses unchanged 20bp stop. No tuning.",
+  "sources": {
+    "('BTCUSDT', 2022, 3)": {
+      "sha256": "e980799352cf0447752d97a20704ffdcce18544525743a4d3ec9dc076cc25765",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2022-03.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2022, 4)": {
+      "sha256": "a738199ee22e198fd9e51a7ecbcbd656c11603a530750ba26efa4c13d891ecd6",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2022-04.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2022, 10)": {
+      "sha256": "b94e591ff353f2001d801ffcd2d7e2e2649f9efed49ac636f19a241ead90e19e",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2022-10.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2022, 11)": {
+      "sha256": "928433fc8313bc1616a2c5ca79b78525bb09ea2ca84a81c66500cdfb6bcccc40",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2022-11.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2023, 3)": {
+      "sha256": "840da3f1dba73d44c483b2c600528ee845366a8f2dec3db1d0be9e128741ec19",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-03.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2023, 4)": {
+      "sha256": "0ce744f9e9712a818b0090572d5541b83c2acec7d67de808ee5a66ff4299b008",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-04.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2023, 10)": {
+      "sha256": "6a14d2b75ad5020d56c12cd17e90e6661023f34a12fa4173364fd26a9879ae56",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-10.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2023, 11)": {
+      "sha256": "dcf1c619885ca4fc351b4c990afe850141563f09e61b386a8d9151ea402575e2",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2023-11.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2024, 3)": {
+      "sha256": "fd3670210b38640ee9562b7761879fae8cfed3beec7d7313b868cf618ca4c72a",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-03.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2024, 4)": {
+      "sha256": "b41c6d2703ee9e4c8167de082dcd363fac39ed176ebe9eacf7f0109e284a5948",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-04.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2024, 10)": {
+      "sha256": "5cd2d0dcc2dc193fc7b31be69166021fca41b9fce61ab6a0771ce00db864c327",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-10.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2024, 11)": {
+      "sha256": "72851d323b0d43f7c8cdf177ca85ded66ec511ed3b1a53e63cca0d2501c75bc0",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2024-11.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2025, 3)": {
+      "sha256": "1eb1fb0c76a0e8302abdec42d54b844bd3c3d6d7e6e69ae434aaa1dea445d54d",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-03.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2025, 4)": {
+      "sha256": "3ba9f1fd519bad5f190dfe0acda0dd57f904ad5eb848378be329b43cf69b5041",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-04.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2025, 10)": {
+      "sha256": "079e33529c01dfd219ce79428d3c5ff5ef9814005be6ccd091ffe73580607fd2",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-10.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2025, 11)": {
+      "sha256": "470e5eecf5c2fb18390f5234897f71d9cec61e2bf31d0152948ce985e0ae583d",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2025-11.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2026, 3)": {
+      "sha256": "e4a615e1558cd80acff53593a4659d3addc933bdbed1149ed252b8588aaccb3c",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-03.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2026, 4)": {
+      "sha256": "396a694802d5ce56b78e770d534182ba2b0931932fdd0ced5d5ebbf18fa6398a",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-04.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2026, 10)": {
+      "sha256": "c7f1aaa8f8b709eab248d447c8f54e60dfc2134909db6fe9ec31408fd8d63490",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-10.zip",
+      "status": "verified"
+    },
+    "('BTCUSDT', 2026, 11)": {
+      "sha256": "f7ac48c7b863c431e25e80ff51eb0683138bb3ae2afdbc8d7f5c2c69a803033b",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/BTCUSDT/5m/BTCUSDT-5m-2026-11.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2022, 3)": {
+      "sha256": "d9ce96e52990ca65357b56577ab044ff9b3667ec8880e21a18ae4cb0452ec394",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2022-03.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2022, 4)": {
+      "sha256": "89bef0dddc196eed5daf8fa10f76911a73c3b193cc34be50e69dcf00dd2a0164",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2022-04.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2022, 10)": {
+      "sha256": "d28bfb55b8f995bdd04818c57c5b2160a3a8f3cffd0b942271cb54c7ac37697a",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2022-10.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2022, 11)": {
+      "sha256": "cf149e49a8b0152c9a13635cef7b61bfafa9180a38e47911f6c73e46e096d19d",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2022-11.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2023, 3)": {
+      "sha256": "048244294ce3d656c9d29a376cfd244df6f6c604bfe0d070888fa87a528ff0d4",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-03.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2023, 4)": {
+      "sha256": "a7d6f75934374f8b2e60724a84c9818e0ce05cc21aef4369bf8b1e54539a42f1",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-04.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2023, 10)": {
+      "sha256": "cb38c060ae4611abc6c0310a5b54ce43c04a1dee0f29cff796ca3d6f3c7a1ced",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-10.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2023, 11)": {
+      "sha256": "3e228a58bd4eae3e3f8dcca5c3abb05d96bf4b0353593748e5c28ba725f1ea50",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2023-11.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2024, 3)": {
+      "sha256": "60effd672bfd20e90a660e669ab910a73e1efe15e8da3f03025f886c1311a397",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-03.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2024, 4)": {
+      "sha256": "3a1dbd4846d83c1d2c41ad79959aaba7f3ff2eb955d554ec0160b427ba7c29f0",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-04.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2024, 10)": {
+      "sha256": "fdc52e4f80900ae74a000d36ea13cb4b43e30851d33a24de8a261c2ed7eae036",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-10.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2024, 11)": {
+      "sha256": "f8108737e97a93373c9bf0a4e159222ebf7ba6b6f2d6e04c562563d61a3dcb41",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2024-11.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2025, 3)": {
+      "sha256": "21d758ceba0dbb473adfa418dbd5e02b4b9a4acce9979e8b1d210a3d79866989",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-03.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2025, 4)": {
+      "sha256": "ed08375d54de44373626013aaaaab1de6bdb808591eef827ec82cd7b27dd6f73",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-04.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2025, 10)": {
+      "sha256": "0b2985915871b2917ba3049b336949dc64f585f0eb85cab388aba8125187f739",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-10.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2025, 11)": {
+      "sha256": "4cb8b830731e3baff6d671e328953af4143ae91ea0cc9a6e79592fe101d3c897",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2025-11.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2026, 3)": {
+      "sha256": "e6576396f0d01b93142b60cd0a2eecc226c78af0ab8cdadaa322b0653354dd13",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2026-03.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2026, 4)": {
+      "sha256": "0f46e600fe25093063277f570bce8839eaf8fb0adbc0c852aaa90b8b523e7cbc",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2026-04.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2026, 10)": {
+      "sha256": "d41c17e9464974ad210de911edc273ae95c3c9fe45104bb0dedd8d2e358040e8",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2026-10.zip",
+      "status": "verified"
+    },
+    "('ETHUSDT', 2026, 11)": {
+      "sha256": "16f10fc75c5690f89927db59a95a2c3904046fc97fdb1ea299c880656accbafc",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/ETHUSDT/5m/ETHUSDT-5m-2026-11.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2022, 3)": {
+      "sha256": "1ac483607c9fe0dd56b19c41a89ce6018219e4b9011ed3e838d6be26e641567f",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2022-03.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2022, 4)": {
+      "sha256": "764e96599a79189dc81a9217a0adb8242bcc19a0a8e50030f606fbbe09ddaed8",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2022-04.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2022, 10)": {
+      "sha256": "9e17849c108d4e93213dddda57908610eea02c06420020593b56800202ab71f2",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2022-10.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2022, 11)": {
+      "sha256": "163f186486de4d2a38d0d76b07f8d2beb9105adc4ea7d91ede9207379fba5cba",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2022-11.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2023, 3)": {
+      "sha256": "7e10cf774dac075972595f086c11ce6dd70ed4a9ef6fcab964d28ce7858f0f02",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2023-03.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2023, 4)": {
+      "sha256": "9d682cf2804e4d8105240935ad51b9d07255c6b10286e15eeca9c12a5a26e058",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2023-04.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2023, 10)": {
+      "sha256": "c7cac86a69d3d711725ccaf09bc1a3e7721dccda17b80c63c43953ef30507b57",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2023-10.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2023, 11)": {
+      "sha256": "f974ec9098658a650dce94e1c6a16bc032c401f40f7df0d681268df2f2945471",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2023-11.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2024, 3)": {
+      "sha256": "e1e923e24ec3582573fd37cbd2bb4d5bab4718d0e9ea4ad909847d6efd826a49",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2024-03.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2024, 4)": {
+      "sha256": "0ac688c671950175283e91c893a0d2a1e49a634ee27d57abbe1a1076d222fc19",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2024-04.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2024, 10)": {
+      "sha256": "92ffadb0b694de76b9ee216a7d3a414a7054c87f9b6e0679691b2f60218d41fe",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2024-10.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2024, 11)": {
+      "sha256": "c2fc9a65984778e9be2b6ea26a094c6a7bf6a7e2004aa0a732a54f1cba534d20",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2024-11.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2025, 3)": {
+      "sha256": "141acebb46fd7a30c6d47f1b251e5da88e37e54facc2b028ac5d5cfff4525cd3",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-03.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2025, 4)": {
+      "sha256": "ceb0d4ce30778bacbb7047ea7ae94e434971842d1caa9594400109557da6ef28",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-04.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2025, 10)": {
+      "sha256": "be42870ce88ec9cca5f3b9a4a5c4fc21389f8631f50d42b93a4b81149f13fd89",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-10.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2025, 11)": {
+      "sha256": "093706d10c8bbe0a2bab54ffeb95c5b52e350aa9cbc9947736197871c625779e",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2025-11.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2026, 3)": {
+      "sha256": "0ee1dbc2a6796135aa909170449a22175efa966f1dc86032a05126b3c78a97b4",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2026-03.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2026, 4)": {
+      "sha256": "cf20c1273d19f3260b1a92d106cecee3a476e0c68f8ca5e934c5d2d641767eea",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2026-04.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2026, 10)": {
+      "sha256": "7d7eb524d95ba05cffd8715cecc93bdf6216cb80478720c896fbfda3f87d2e00",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2026-10.zip",
+      "status": "verified"
+    },
+    "('SOLUSDT', 2026, 11)": {
+      "sha256": "17f1badda6092282a426823b083bef621914d2e482568993d3a5923920708092",
+      "url": "https://data.binance.vision/data/spot/monthly/klines/SOLUSDT/5m/SOLUSDT-5m-2026-11.zip",
+      "status": "verified"
+    }
+  },
+  "cells": {
+    "BTCUSDT/2022-04": {
+      "time": {
+        "n": 10,
+        "net20_pct": 0.3508389953341397,
+        "net100_pct": -0.4491610046658603,
+        "wins20": 6,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -4.891786939839848,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 10,
+        "net20_pct": -0.21014414232744844,
+        "net100_pct": -1.0101441423274484,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -2.03563051009249,
+        "armed": 4,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 10,
+        "net20_pct": 0.36148852396823433,
+        "net100_pct": -0.43851147603176566,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -2.03563051009249,
+        "armed": 4,
+        "reached_tp2": 2,
+        "reached_tp3": 1
+      },
+      "be_ladder": {
+        "n": 10,
+        "net20_pct": 0.36148852396823433,
+        "net100_pct": -0.43851147603176566,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -2.03563051009249,
+        "armed": 4,
+        "reached_tp2": 2,
+        "reached_tp3": 1
+      }
+    },
+    "BTCUSDT/2022-11": {
+      "time": {
+        "n": 8,
+        "net20_pct": -1.9462345785516808,
+        "net100_pct": -2.7462345785516806,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -11.446242716556153,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 8,
+        "net20_pct": -1.208850634998451,
+        "net100_pct": -2.008850634998451,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 6,
+        "worst_net20_pct": -3.183183842987092,
+        "armed": 1,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 8,
+        "net20_pct": -1.4484813874815536,
+        "net100_pct": -2.2484813874815535,
+        "wins20": 1,
+        "flat20": 1,
+        "loss20": 6,
+        "worst_net20_pct": -3.183183842987092,
+        "armed": 1,
+        "reached_tp2": 1,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 8,
+        "net20_pct": -1.208850634998451,
+        "net100_pct": -2.008850634998451,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 6,
+        "worst_net20_pct": -3.183183842987092,
+        "armed": 1,
+        "reached_tp2": 1,
+        "reached_tp3": 0
+      }
+    },
+    "BTCUSDT/2023-04": {
+      "status": "unavailable",
+      "reason": "gap/duplicate: missing 16; extra 0; dup 0"
+    },
+    "BTCUSDT/2023-11": {
+      "time": {
+        "n": 10,
+        "net20_pct": 0.29935294406991514,
+        "net100_pct": -0.5006470559300848,
+        "wins20": 7,
+        "flat20": 0,
+        "loss20": 3,
+        "worst_net20_pct": -1.0874430038119274,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 10,
+        "net20_pct": -0.22833876629109945,
+        "net100_pct": -1.0283387662910994,
+        "wins20": 6,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -2.020179721023474,
+        "armed": 3,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 10,
+        "net20_pct": -0.23988909926230134,
+        "net100_pct": -1.0398890992623013,
+        "wins20": 5,
+        "flat20": 1,
+        "loss20": 4,
+        "worst_net20_pct": -2.020179721023474,
+        "armed": 3,
+        "reached_tp2": 2,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 10,
+        "net20_pct": -0.24422744136993174,
+        "net100_pct": -1.0442274413699317,
+        "wins20": 5,
+        "flat20": 1,
+        "loss20": 4,
+        "worst_net20_pct": -2.020179721023474,
+        "armed": 3,
+        "reached_tp2": 2,
+        "reached_tp3": 0
+      }
+    },
+    "BTCUSDT/2024-04": {
+      "time": {
+        "n": 6,
+        "net20_pct": 0.8085756841487215,
+        "net100_pct": 0.008575684148721452,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 1,
+        "worst_net20_pct": -1.8262461003274553,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 6,
+        "net20_pct": 0.6372426373197406,
+        "net100_pct": -0.16275736268025942,
+        "wins20": 4,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -2.496125129832283,
+        "armed": 3,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 6,
+        "net20_pct": 0.0005724881938305171,
+        "net100_pct": -0.7994275118061694,
+        "wins20": 3,
+        "flat20": 1,
+        "loss20": 2,
+        "worst_net20_pct": -2.496125129832283,
+        "armed": 3,
+        "reached_tp2": 1,
+        "reached_tp3": 1
+      },
+      "be_ladder": {
+        "n": 6,
+        "net20_pct": 0.12341423540251012,
+        "net100_pct": -0.6765857645974899,
+        "wins20": 3,
+        "flat20": 1,
+        "loss20": 2,
+        "worst_net20_pct": -2.496125129832283,
+        "armed": 3,
+        "reached_tp2": 1,
+        "reached_tp3": 1
+      }
+    },
+    "BTCUSDT/2024-11": {
+      "time": {
+        "n": 10,
+        "net20_pct": 0.8514269121692843,
+        "net100_pct": 0.0514269121692843,
+        "wins20": 6,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -3.353708760869001,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 10,
+        "net20_pct": 0.2517284306390412,
+        "net100_pct": -0.5482715693609588,
+        "wins20": 6,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -2.448926361903603,
+        "armed": 6,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 10,
+        "net20_pct": 0.6794343374140079,
+        "net100_pct": -0.120565662585992,
+        "wins20": 5,
+        "flat20": 1,
+        "loss20": 4,
+        "worst_net20_pct": -2.448926361903603,
+        "armed": 6,
+        "reached_tp2": 3,
+        "reached_tp3": 2
+      },
+      "be_ladder": {
+        "n": 10,
+        "net20_pct": 0.6744996916789683,
+        "net100_pct": -0.12550030832103176,
+        "wins20": 5,
+        "flat20": 1,
+        "loss20": 4,
+        "worst_net20_pct": -2.448926361903603,
+        "armed": 6,
+        "reached_tp2": 3,
+        "reached_tp3": 2
+      }
+    },
+    "BTCUSDT/2025-04": {
+      "time": {
+        "n": 5,
+        "net20_pct": 2.9923856111557194,
+        "net100_pct": 2.1923856111557196,
+        "wins20": 4,
+        "flat20": 0,
+        "loss20": 1,
+        "worst_net20_pct": -0.9867542928091553,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 5,
+        "net20_pct": 0.26894141151192275,
+        "net100_pct": -0.5310585884880772,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -2.141782891906141,
+        "armed": 3,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 5,
+        "net20_pct": 0.3265588333391835,
+        "net100_pct": -0.4734411666608165,
+        "wins20": 1,
+        "flat20": 2,
+        "loss20": 2,
+        "worst_net20_pct": -2.141782891906141,
+        "armed": 3,
+        "reached_tp2": 2,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 5,
+        "net20_pct": 0.5815905450143102,
+        "net100_pct": -0.21840945498568987,
+        "wins20": 2,
+        "flat20": 1,
+        "loss20": 2,
+        "worst_net20_pct": -2.141782891906141,
+        "armed": 3,
+        "reached_tp2": 2,
+        "reached_tp3": 0
+      }
+    },
+    "BTCUSDT/2025-11": {
+      "time": {
+        "n": 9,
+        "net20_pct": -1.5125131593937367,
+        "net100_pct": -2.3125131593937365,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 6,
+        "worst_net20_pct": -3.766473797308456,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 9,
+        "net20_pct": 0.3387806913994184,
+        "net100_pct": -0.4612193086005816,
+        "wins20": 6,
+        "flat20": 0,
+        "loss20": 3,
+        "worst_net20_pct": -2.16865331131183,
+        "armed": 5,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 9,
+        "net20_pct": -0.44058771276587794,
+        "net100_pct": -1.240587712765878,
+        "wins20": 2,
+        "flat20": 4,
+        "loss20": 3,
+        "worst_net20_pct": -2.16865331131183,
+        "armed": 5,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 9,
+        "net20_pct": -0.44058771276587794,
+        "net100_pct": -1.240587712765878,
+        "wins20": 2,
+        "flat20": 4,
+        "loss20": 3,
+        "worst_net20_pct": -2.16865331131183,
+        "armed": 5,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      }
+    },
+    "BTCUSDT/2026-04": {
+      "time": {
+        "n": 3,
+        "net20_pct": 0.20402260263330269,
+        "net100_pct": -0.5959773973666973,
+        "wins20": 1,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -0.9703225327833296,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 3,
+        "net20_pct": -0.11302707852690222,
+        "net100_pct": -0.9130270785269022,
+        "wins20": 1,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -1.6128423624061303,
+        "armed": 1,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 3,
+        "net20_pct": -0.010150673907630914,
+        "net100_pct": -0.810150673907631,
+        "wins20": 1,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -1.6128423624061303,
+        "armed": 1,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 3,
+        "net20_pct": -0.010150673907630914,
+        "net100_pct": -0.810150673907631,
+        "wins20": 1,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -1.6128423624061303,
+        "armed": 1,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      }
+    },
+    "BTCUSDT/2026-11": {
+      "time": {
+        "n": 8,
+        "net20_pct": -1.4716090671362172,
+        "net100_pct": -2.2716090671362172,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -4.6905822227954035,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 8,
+        "net20_pct": -0.7994903195019316,
+        "net100_pct": -1.5994903195019317,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -2.5572264185219296,
+        "armed": 3,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 8,
+        "net20_pct": -0.9374571491666468,
+        "net100_pct": -1.7374571491666468,
+        "wins20": 2,
+        "flat20": 1,
+        "loss20": 5,
+        "worst_net20_pct": -2.5572264185219296,
+        "armed": 3,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 8,
+        "net20_pct": -0.9374571491666468,
+        "net100_pct": -1.7374571491666468,
+        "wins20": 2,
+        "flat20": 1,
+        "loss20": 5,
+        "worst_net20_pct": -2.5572264185219296,
+        "armed": 3,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      }
+    },
+    "ETHUSDT/2022-04": {
+      "time": {
+        "n": 11,
+        "net20_pct": 0.5166378128128308,
+        "net100_pct": -0.2833621871871691,
+        "wins20": 7,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -7.199999999999995,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 11,
+        "net20_pct": 0.378231390947568,
+        "net100_pct": -0.42176860905243196,
+        "wins20": 6,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -2.534440083298284,
+        "armed": 6,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 11,
+        "net20_pct": 0.6874027981337174,
+        "net100_pct": -0.11259720186628253,
+        "wins20": 4,
+        "flat20": 2,
+        "loss20": 5,
+        "worst_net20_pct": -2.534440083298284,
+        "armed": 6,
+        "reached_tp2": 3,
+        "reached_tp3": 2
+      },
+      "be_ladder": {
+        "n": 11,
+        "net20_pct": 0.6874027981337174,
+        "net100_pct": -0.11259720186628253,
+        "wins20": 4,
+        "flat20": 2,
+        "loss20": 5,
+        "worst_net20_pct": -2.534440083298284,
+        "armed": 6,
+        "reached_tp2": 3,
+        "reached_tp3": 2
+      }
+    },
+    "ETHUSDT/2022-11": {
+      "time": {
+        "n": 10,
+        "net20_pct": -2.853863181656777,
+        "net100_pct": -3.653863181656777,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 7,
+        "worst_net20_pct": -13.049207150792862,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 10,
+        "net20_pct": -1.6223302531640325,
+        "net100_pct": -2.4223302531640325,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 7,
+        "worst_net20_pct": -4.362496893472801,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 10,
+        "net20_pct": -2.1598118622370466,
+        "net100_pct": -2.9598118622370464,
+        "wins20": 1,
+        "flat20": 2,
+        "loss20": 7,
+        "worst_net20_pct": -4.362496893472801,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 10,
+        "net20_pct": -2.1598118622370466,
+        "net100_pct": -2.9598118622370464,
+        "wins20": 1,
+        "flat20": 2,
+        "loss20": 7,
+        "worst_net20_pct": -4.362496893472801,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      }
+    },
+    "ETHUSDT/2023-04": {
+      "status": "unavailable",
+      "reason": "gap/duplicate: missing 16; extra 0; dup 0"
+    },
+    "ETHUSDT/2023-11": {
+      "time": {
+        "n": 9,
+        "net20_pct": -0.030877766247261296,
+        "net100_pct": -0.8308777662472613,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -2.012171982236566,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 9,
+        "net20_pct": -0.8146287402966781,
+        "net100_pct": -1.6146287402966781,
+        "wins20": 4,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -2.188487967086028,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 9,
+        "net20_pct": -0.8146287402966781,
+        "net100_pct": -1.6146287402966781,
+        "wins20": 4,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -2.188487967086028,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 9,
+        "net20_pct": -0.8146287402966781,
+        "net100_pct": -1.6146287402966781,
+        "wins20": 4,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -2.188487967086028,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      }
+    },
+    "ETHUSDT/2024-04": {
+      "time": {
+        "n": 8,
+        "net20_pct": -0.7078647618876344,
+        "net100_pct": -1.5078647618876344,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 3,
+        "worst_net20_pct": -6.120662942358391,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 8,
+        "net20_pct": 0.25424894800698555,
+        "net100_pct": -0.5457510519930144,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 3,
+        "worst_net20_pct": -2.9686432849659994,
+        "armed": 4,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 8,
+        "net20_pct": -0.5005270680986578,
+        "net100_pct": -1.3005270680986576,
+        "wins20": 3,
+        "flat20": 2,
+        "loss20": 3,
+        "worst_net20_pct": -2.9686432849659994,
+        "armed": 4,
+        "reached_tp2": 1,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 8,
+        "net20_pct": -0.2188874685967233,
+        "net100_pct": -1.0188874685967233,
+        "wins20": 4,
+        "flat20": 1,
+        "loss20": 3,
+        "worst_net20_pct": -2.9686432849659994,
+        "armed": 4,
+        "reached_tp2": 1,
+        "reached_tp3": 0
+      }
+    },
+    "ETHUSDT/2024-11": {
+      "time": {
+        "n": 9,
+        "net20_pct": 0.6025358923005524,
+        "net100_pct": -0.19746410769944756,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -2.032043833583974,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 9,
+        "net20_pct": -0.30141190406575746,
+        "net100_pct": -1.1014119040657575,
+        "wins20": 4,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -3.2592903621156633,
+        "armed": 4,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 9,
+        "net20_pct": -0.3262829806193016,
+        "net100_pct": -1.1262829806193015,
+        "wins20": 4,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -3.2592903621156633,
+        "armed": 4,
+        "reached_tp2": 2,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 9,
+        "net20_pct": -0.3950251456440924,
+        "net100_pct": -1.1950251456440923,
+        "wins20": 4,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -3.2592903621156633,
+        "armed": 4,
+        "reached_tp2": 2,
+        "reached_tp3": 0
+      }
+    },
+    "ETHUSDT/2025-04": {
+      "time": {
+        "n": 5,
+        "net20_pct": 0.9886166468927262,
+        "net100_pct": 0.18861664689272617,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -7.2407236596093165,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 5,
+        "net20_pct": 0.3382858486192843,
+        "net100_pct": -0.4617141513807157,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -3.2152630677398153,
+        "armed": 3,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 5,
+        "net20_pct": -0.2988246785981639,
+        "net100_pct": -1.098824678598164,
+        "wins20": 1,
+        "flat20": 2,
+        "loss20": 2,
+        "worst_net20_pct": -3.2152630677398153,
+        "armed": 3,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 5,
+        "net20_pct": -0.2988246785981639,
+        "net100_pct": -1.098824678598164,
+        "wins20": 1,
+        "flat20": 2,
+        "loss20": 2,
+        "worst_net20_pct": -3.2152630677398153,
+        "armed": 3,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      }
+    },
+    "ETHUSDT/2025-11": {
+      "time": {
+        "n": 8,
+        "net20_pct": -1.5958099582682972,
+        "net100_pct": -2.3958099582682975,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -5.742288557213937,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 8,
+        "net20_pct": -0.1220141091813216,
+        "net100_pct": -0.9220141091813217,
+        "wins20": 4,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -3.422034111420036,
+        "armed": 4,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 8,
+        "net20_pct": -0.5963884348556282,
+        "net100_pct": -1.3963884348556281,
+        "wins20": 2,
+        "flat20": 2,
+        "loss20": 4,
+        "worst_net20_pct": -3.422034111420036,
+        "armed": 4,
+        "reached_tp2": 1,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 8,
+        "net20_pct": -0.6161100498169465,
+        "net100_pct": -1.4161100498169465,
+        "wins20": 2,
+        "flat20": 2,
+        "loss20": 4,
+        "worst_net20_pct": -3.422034111420036,
+        "armed": 4,
+        "reached_tp2": 1,
+        "reached_tp3": 0
+      }
+    },
+    "ETHUSDT/2026-04": {
+      "time": {
+        "n": 7,
+        "net20_pct": 0.997002443131745,
+        "net100_pct": 0.19700244313174498,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -2.283139195039108,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 7,
+        "net20_pct": 0.3191440649486686,
+        "net100_pct": -0.4808559350513314,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -2.1992663833499737,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 7,
+        "net20_pct": 1.0089842733730499,
+        "net100_pct": 0.2089842733730498,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -2.1992663833499737,
+        "armed": 2,
+        "reached_tp2": 1,
+        "reached_tp3": 1
+      },
+      "be_ladder": {
+        "n": 7,
+        "net20_pct": 1.0089842733730499,
+        "net100_pct": 0.2089842733730498,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -2.1992663833499737,
+        "armed": 2,
+        "reached_tp2": 1,
+        "reached_tp3": 1
+      }
+    },
+    "ETHUSDT/2026-11": {
+      "time": {
+        "n": 7,
+        "net20_pct": -0.9303396080399919,
+        "net100_pct": -1.730339608039992,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -3.601968501606867,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 7,
+        "net20_pct": -1.2728397265477331,
+        "net100_pct": -2.072839726547733,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -3.03522728300597,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 7,
+        "net20_pct": -1.3670139199223408,
+        "net100_pct": -2.167013919922341,
+        "wins20": 1,
+        "flat20": 1,
+        "loss20": 5,
+        "worst_net20_pct": -3.03522728300597,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 7,
+        "net20_pct": -1.3670139199223408,
+        "net100_pct": -2.167013919922341,
+        "wins20": 1,
+        "flat20": 1,
+        "loss20": 5,
+        "worst_net20_pct": -3.03522728300597,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      }
+    },
+    "SOLUSDT/2022-04": {
+      "time": {
+        "n": 10,
+        "net20_pct": 0.9225667064814826,
+        "net100_pct": 0.1225667064814826,
+        "wins20": 6,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -11.17887767969734,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 10,
+        "net20_pct": -0.15427288552547586,
+        "net100_pct": -0.9542728855254758,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -4.789668011255621,
+        "armed": 4,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 10,
+        "net20_pct": 0.11571199558344863,
+        "net100_pct": -0.6842880044165514,
+        "wins20": 4,
+        "flat20": 1,
+        "loss20": 5,
+        "worst_net20_pct": -4.789668011255621,
+        "armed": 4,
+        "reached_tp2": 2,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 10,
+        "net20_pct": 0.11571199558344863,
+        "net100_pct": -0.6842880044165514,
+        "wins20": 4,
+        "flat20": 1,
+        "loss20": 5,
+        "worst_net20_pct": -4.789668011255621,
+        "armed": 4,
+        "reached_tp2": 2,
+        "reached_tp3": 0
+      }
+    },
+    "SOLUSDT/2022-11": {
+      "time": {
+        "n": 8,
+        "net20_pct": -7.193211530135677,
+        "net100_pct": -7.993211530135677,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 6,
+        "worst_net20_pct": -42.2064958498737,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 8,
+        "net20_pct": 0.39787716959436853,
+        "net100_pct": -0.40212283040563146,
+        "wins20": 4,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -8.28172846069467,
+        "armed": 4,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 8,
+        "net20_pct": -1.0007420522295722,
+        "net100_pct": -1.8007420522295723,
+        "wins20": 1,
+        "flat20": 3,
+        "loss20": 4,
+        "worst_net20_pct": -8.28172846069467,
+        "armed": 4,
+        "reached_tp2": 2,
+        "reached_tp3": 1
+      },
+      "be_ladder": {
+        "n": 8,
+        "net20_pct": -0.38252710101900605,
+        "net100_pct": -1.182527101019006,
+        "wins20": 2,
+        "flat20": 2,
+        "loss20": 4,
+        "worst_net20_pct": -8.28172846069467,
+        "armed": 4,
+        "reached_tp2": 2,
+        "reached_tp3": 1
+      }
+    },
+    "SOLUSDT/2023-04": {
+      "status": "unavailable",
+      "reason": "gap/duplicate: missing 16; extra 0; dup 0"
+    },
+    "SOLUSDT/2023-11": {
+      "time": {
+        "n": 11,
+        "net20_pct": 0.9521677792232577,
+        "net100_pct": 0.15216777922325764,
+        "wins20": 7,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -7.8355470003208305,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 11,
+        "net20_pct": 0.46706799497051704,
+        "net100_pct": -0.33293200502948295,
+        "wins20": 6,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -6.517066616511557,
+        "armed": 4,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 11,
+        "net20_pct": 0.3127540773399588,
+        "net100_pct": -0.4872459226600412,
+        "wins20": 5,
+        "flat20": 1,
+        "loss20": 5,
+        "worst_net20_pct": -6.517066616511557,
+        "armed": 4,
+        "reached_tp2": 1,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 11,
+        "net20_pct": 0.3127540773399588,
+        "net100_pct": -0.4872459226600412,
+        "wins20": 5,
+        "flat20": 1,
+        "loss20": 5,
+        "worst_net20_pct": -6.517066616511557,
+        "armed": 4,
+        "reached_tp2": 1,
+        "reached_tp3": 0
+      }
+    },
+    "SOLUSDT/2024-04": {
+      "time": {
+        "n": 7,
+        "net20_pct": -3.008407449753262,
+        "net100_pct": -3.8084074497532616,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -14.934136939362428,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 7,
+        "net20_pct": -1.7090804750539412,
+        "net100_pct": -2.509080475053941,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -4.595712254287798,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 7,
+        "net20_pct": -2.033439807922805,
+        "net100_pct": -2.833439807922805,
+        "wins20": 1,
+        "flat20": 1,
+        "loss20": 5,
+        "worst_net20_pct": -4.595712254287798,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 7,
+        "net20_pct": -2.033439807922805,
+        "net100_pct": -2.833439807922805,
+        "wins20": 1,
+        "flat20": 1,
+        "loss20": 5,
+        "worst_net20_pct": -4.595712254287798,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      }
+    },
+    "SOLUSDT/2024-11": {
+      "time": {
+        "n": 10,
+        "net20_pct": 0.8252080705548683,
+        "net100_pct": 0.02520807055486829,
+        "wins20": 5,
+        "flat20": 0,
+        "loss20": 5,
+        "worst_net20_pct": -4.259517359229781,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 10,
+        "net20_pct": 1.1732161347869576,
+        "net100_pct": 0.3732161347869576,
+        "wins20": 7,
+        "flat20": 0,
+        "loss20": 3,
+        "worst_net20_pct": -4.1971699713784005,
+        "armed": 7,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 10,
+        "net20_pct": 0.8722442870026716,
+        "net100_pct": 0.0722442870026716,
+        "wins20": 5,
+        "flat20": 2,
+        "loss20": 3,
+        "worst_net20_pct": -4.1971699713784005,
+        "armed": 7,
+        "reached_tp2": 1,
+        "reached_tp3": 1
+      },
+      "be_ladder": {
+        "n": 10,
+        "net20_pct": 0.7692338689101721,
+        "net100_pct": -0.030766131089827953,
+        "wins20": 5,
+        "flat20": 2,
+        "loss20": 3,
+        "worst_net20_pct": -4.1971699713784005,
+        "armed": 7,
+        "reached_tp2": 1,
+        "reached_tp3": 1
+      }
+    },
+    "SOLUSDT/2025-04": {
+      "time": {
+        "n": 5,
+        "net20_pct": 4.87361347826651,
+        "net100_pct": 4.07361347826651,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -3.6371354213407647,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 5,
+        "net20_pct": 0.8562585170545647,
+        "net100_pct": 0.05625851705456464,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -3.298470887300331,
+        "armed": 3,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 5,
+        "net20_pct": 2.117999298962474,
+        "net100_pct": 1.3179992989624743,
+        "wins20": 2,
+        "flat20": 1,
+        "loss20": 2,
+        "worst_net20_pct": -3.298470887300331,
+        "armed": 3,
+        "reached_tp2": 2,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 5,
+        "net20_pct": 2.117999298962474,
+        "net100_pct": 1.3179992989624743,
+        "wins20": 2,
+        "flat20": 1,
+        "loss20": 2,
+        "worst_net20_pct": -3.298470887300331,
+        "armed": 3,
+        "reached_tp2": 2,
+        "reached_tp3": 0
+      }
+    },
+    "SOLUSDT/2025-11": {
+      "time": {
+        "n": 6,
+        "net20_pct": -2.7450872478683292,
+        "net100_pct": -3.545087247868329,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -11.0189118877955,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 6,
+        "net20_pct": -0.7630374158612172,
+        "net100_pct": -1.5630374158612172,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -3.731796353406125,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 6,
+        "net20_pct": -2.2471566812472106,
+        "net100_pct": -3.0471566812472104,
+        "wins20": 0,
+        "flat20": 2,
+        "loss20": 4,
+        "worst_net20_pct": -3.731796353406125,
+        "armed": 2,
+        "reached_tp2": 1,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 6,
+        "net20_pct": -1.703258113868102,
+        "net100_pct": -2.5032581138681023,
+        "wins20": 1,
+        "flat20": 1,
+        "loss20": 4,
+        "worst_net20_pct": -3.731796353406125,
+        "armed": 2,
+        "reached_tp2": 1,
+        "reached_tp3": 0
+      }
+    },
+    "SOLUSDT/2026-04": {
+      "time": {
+        "n": 5,
+        "net20_pct": 1.268197867158283,
+        "net100_pct": 0.46819786715828293,
+        "wins20": 3,
+        "flat20": 0,
+        "loss20": 2,
+        "worst_net20_pct": -1.1574345368554615,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 5,
+        "net20_pct": -0.4218622655803304,
+        "net100_pct": -1.2218622655803304,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 3,
+        "worst_net20_pct": -2.557113084983842,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 5,
+        "net20_pct": 0.4564854710479273,
+        "net100_pct": -0.3435145289520727,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 3,
+        "worst_net20_pct": -2.557113084983842,
+        "armed": 2,
+        "reached_tp2": 1,
+        "reached_tp3": 1
+      },
+      "be_ladder": {
+        "n": 5,
+        "net20_pct": 0.4564854710479273,
+        "net100_pct": -0.3435145289520727,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 3,
+        "worst_net20_pct": -2.557113084983842,
+        "armed": 2,
+        "reached_tp2": 1,
+        "reached_tp3": 1
+      }
+    },
+    "SOLUSDT/2026-11": {
+      "time": {
+        "n": 8,
+        "net20_pct": -1.2704969959571208,
+        "net100_pct": -2.0704969959571207,
+        "wins20": 4,
+        "flat20": 0,
+        "loss20": 4,
+        "worst_net20_pct": -11.183775431367504,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 8,
+        "net20_pct": -1.5428317001072955,
+        "net100_pct": -2.3428317001072956,
+        "wins20": 2,
+        "flat20": 0,
+        "loss20": 6,
+        "worst_net20_pct": -3.3147279078719616,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 8,
+        "net20_pct": -1.643706619668371,
+        "net100_pct": -2.443706619668371,
+        "wins20": 1,
+        "flat20": 1,
+        "loss20": 6,
+        "worst_net20_pct": -3.3147279078719616,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 8,
+        "net20_pct": -1.643706619668371,
+        "net100_pct": -2.443706619668371,
+        "wins20": 1,
+        "flat20": 1,
+        "loss20": 6,
+        "worst_net20_pct": -3.3147279078719616,
+        "armed": 2,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      }
+    }
+  },
+  "by_year": {
+    "2022": {
+      "time": {
+        "n": 57,
+        "net20_pct": -1.4603004864380575,
+        "net100_pct": -2.260300486438058,
+        "wins20": 27,
+        "flat20": 0,
+        "loss20": 30,
+        "worst_net20_pct": -42.2064958498737,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 57,
+        "net20_pct": -0.38938096899963126,
+        "net100_pct": -1.1893809689996313,
+        "wins20": 25,
+        "flat20": 0,
+        "loss20": 32,
+        "worst_net20_pct": -8.28172846069467,
+        "armed": 21,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 57,
+        "net20_pct": -0.5062889502644167,
+        "net100_pct": -1.3062889502644166,
+        "wins20": 16,
+        "flat20": 9,
+        "loss20": 32,
+        "worst_net20_pct": -8.28172846069467,
+        "armed": 21,
+        "reached_tp2": 10,
+        "reached_tp3": 4
+      },
+      "be_ladder": {
+        "n": 57,
+        "net20_pct": -0.3858895532547789,
+        "net100_pct": -1.1858895532547788,
+        "wins20": 18,
+        "flat20": 7,
+        "loss20": 32,
+        "worst_net20_pct": -8.28172846069467,
+        "armed": 21,
+        "reached_tp2": 10,
+        "reached_tp3": 4
+      }
+    },
+    "2023": {
+      "time": {
+        "n": 30,
+        "net20_pct": 0.4396491705309878,
+        "net100_pct": -0.3603508294690122,
+        "wins20": 19,
+        "flat20": 0,
+        "loss20": 11,
+        "worst_net20_pct": -7.8355470003208305,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 30,
+        "net20_pct": -0.14924327936351367,
+        "net100_pct": -0.9492432793635136,
+        "wins20": 16,
+        "flat20": 0,
+        "loss20": 14,
+        "worst_net20_pct": -6.517066616511557,
+        "armed": 7,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 30,
+        "net20_pct": -0.20967516015178564,
+        "net100_pct": -1.0096751601517857,
+        "wins20": 14,
+        "flat20": 2,
+        "loss20": 14,
+        "worst_net20_pct": -6.517066616511557,
+        "armed": 7,
+        "reached_tp2": 3,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 30,
+        "net20_pct": -0.21112127418766244,
+        "net100_pct": -1.0111212741876625,
+        "wins20": 14,
+        "flat20": 2,
+        "loss20": 14,
+        "worst_net20_pct": -6.517066616511557,
+        "armed": 7,
+        "reached_tp2": 3,
+        "reached_tp3": 0
+      }
+    },
+    "2024": {
+      "time": {
+        "n": 50,
+        "net20_pct": 0.006377134389298378,
+        "net100_pct": -0.7936228656107016,
+        "wins20": 28,
+        "flat20": 0,
+        "loss20": 22,
+        "worst_net20_pct": -14.934136939362428,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 50,
+        "net20_pct": 0.10861245200529818,
+        "net100_pct": -0.6913875479947018,
+        "wins20": 28,
+        "flat20": 0,
+        "loss20": 22,
+        "worst_net20_pct": -4.595712254287798,
+        "armed": 26,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 50,
+        "net20_pct": -0.11309241704985667,
+        "net100_pct": -0.9130924170498567,
+        "wins20": 21,
+        "flat20": 7,
+        "loss20": 22,
+        "worst_net20_pct": -4.595712254287798,
+        "armed": 26,
+        "reached_tp2": 8,
+        "reached_tp3": 4
+      },
+      "be_ladder": {
+        "n": 50,
+        "net20_pct": -0.0872516739344758,
+        "net100_pct": -0.8872516739344758,
+        "wins20": 22,
+        "flat20": 6,
+        "loss20": 22,
+        "worst_net20_pct": -4.595712254287798,
+        "armed": 26,
+        "reached_tp2": 8,
+        "reached_tp3": 4
+      }
+    },
+    "2025": {
+      "time": {
+        "n": 38,
+        "net20_pct": 0.0374593972019682,
+        "net100_pct": -0.7625406027980318,
+        "wins20": 18,
+        "flat20": 0,
+        "loss20": 20,
+        "worst_net20_pct": -11.0189118877955,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 38,
+        "net20_pct": 0.1266346773659407,
+        "net100_pct": -0.6733653226340592,
+        "wins20": 21,
+        "flat20": 0,
+        "loss20": 17,
+        "worst_net20_pct": -3.731796353406125,
+        "armed": 20,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 38,
+        "net20_pct": -0.3023860450711505,
+        "net100_pct": -1.1023860450711505,
+        "wins20": 8,
+        "flat20": 13,
+        "loss20": 17,
+        "worst_net20_pct": -3.731796353406125,
+        "armed": 20,
+        "reached_tp2": 6,
+        "reached_tp3": 0
+      },
+      "be_ladder": {
+        "n": 38,
+        "net20_pct": -0.18710243867747323,
+        "net100_pct": -0.9871024386774733,
+        "wins20": 10,
+        "flat20": 11,
+        "loss20": 17,
+        "worst_net20_pct": -3.731796353406125,
+        "armed": 20,
+        "reached_tp2": 6,
+        "reached_tp3": 0
+      }
+    },
+    "2026": {
+      "time": {
+        "n": 38,
+        "net20_pct": -0.38203030303718716,
+        "net100_pct": -1.182030303037187,
+        "wins20": 18,
+        "flat20": 0,
+        "loss20": 20,
+        "worst_net20_pct": -11.183775431367504,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 38,
+        "net20_pct": -0.7332325881986743,
+        "net100_pct": -1.5332325881986744,
+        "wins20": 15,
+        "flat20": 0,
+        "loss20": 23,
+        "worst_net20_pct": -3.3147279078719616,
+        "armed": 12,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 38,
+        "net20_pct": -0.5500932195528535,
+        "net100_pct": -1.3500932195528534,
+        "wins20": 12,
+        "flat20": 3,
+        "loss20": 23,
+        "worst_net20_pct": -3.3147279078719616,
+        "armed": 12,
+        "reached_tp2": 2,
+        "reached_tp3": 2
+      },
+      "be_ladder": {
+        "n": 38,
+        "net20_pct": -0.5500932195528535,
+        "net100_pct": -1.3500932195528534,
+        "wins20": 12,
+        "flat20": 3,
+        "loss20": 23,
+        "worst_net20_pct": -3.3147279078719616,
+        "armed": 12,
+        "reached_tp2": 2,
+        "reached_tp3": 2
+      }
+    }
+  },
+  "by_month": {
+    "4": {
+      "time": {
+        "n": 82,
+        "net20_pct": 0.6677062164366354,
+        "net100_pct": -0.13229378356336463,
+        "wins20": 50,
+        "flat20": 0,
+        "loss20": 32,
+        "worst_net20_pct": -14.934136939362428,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 82,
+        "net20_pct": 0.018454925385096632,
+        "net100_pct": -0.7815450746149033,
+        "wins20": 44,
+        "flat20": 0,
+        "loss20": 38,
+        "worst_net20_pct": -4.789668011255621,
+        "armed": 37,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 82,
+        "net20_pct": 0.17246473438472404,
+        "net100_pct": -0.627535265615276,
+        "wins20": 32,
+        "flat20": 12,
+        "loss20": 38,
+        "worst_net20_pct": -4.789668011255621,
+        "armed": 37,
+        "reached_tp2": 15,
+        "reached_tp3": 6
+      },
+      "be_ladder": {
+        "n": 82,
+        "net20_pct": 0.22448090313647018,
+        "net100_pct": -0.5755190968635298,
+        "wins20": 34,
+        "flat20": 10,
+        "loss20": 38,
+        "worst_net20_pct": -4.789668011255621,
+        "armed": 37,
+        "reached_tp2": 15,
+        "reached_tp3": 6
+      }
+    },
+    "11": {
+      "time": {
+        "n": 131,
+        "net20_pct": -1.0501862600085277,
+        "net100_pct": -1.8501862600085277,
+        "wins20": 60,
+        "flat20": 0,
+        "loss20": 71,
+        "worst_net20_pct": -42.2064958498737,
+        "armed": 0,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "ratchet": {
+        "n": 131,
+        "net20_pct": -0.34965966035756707,
+        "net100_pct": -1.149659660357567,
+        "wins20": 61,
+        "flat20": 0,
+        "loss20": 70,
+        "worst_net20_pct": -8.28172846069467,
+        "armed": 49,
+        "reached_tp2": 0,
+        "reached_tp3": 0
+      },
+      "be_only": {
+        "n": 131,
+        "net20_pct": -0.6667150083769289,
+        "net100_pct": -1.466715008376929,
+        "wins20": 39,
+        "flat20": 22,
+        "loss20": 70,
+        "worst_net20_pct": -8.28172846069467,
+        "armed": 49,
+        "reached_tp2": 14,
+        "reached_tp3": 4
+      },
+      "be_ladder": {
+        "n": 131,
+        "net20_pct": -0.6039144696780079,
+        "net100_pct": -1.403914469678008,
+        "wins20": 42,
+        "flat20": 19,
+        "loss20": 70,
+        "worst_net20_pct": -8.28172846069467,
+        "armed": 49,
+        "reached_tp2": 14,
+        "reached_tp3": 4
+      }
+    }
+  },
+  "all": {
+    "time": {
+      "n": 213,
+      "net20_pct": -0.3888379826916105,
+      "net100_pct": -1.1888379826916105,
+      "wins20": 110,
+      "flat20": 0,
+      "loss20": 103,
+      "worst_net20_pct": -42.2064958498737,
+      "armed": 0,
+      "reached_tp2": 0,
+      "reached_tp3": 0
+    },
+    "ratchet": {
+      "n": 213,
+      "net20_pct": -0.20794418603410028,
+      "net100_pct": -1.0079441860341003,
+      "wins20": 105,
+      "flat20": 0,
+      "loss20": 108,
+      "worst_net20_pct": -8.28172846069467,
+      "armed": 86,
+      "reached_tp2": 0,
+      "reached_tp3": 0
+    },
+    "be_only": {
+      "n": 213,
+      "net20_pct": -0.3436505064686869,
+      "net100_pct": -1.1436505064686868,
+      "wins20": 71,
+      "flat20": 34,
+      "loss20": 108,
+      "worst_net20_pct": -8.28172846069467,
+      "armed": 86,
+      "reached_tp2": 29,
+      "reached_tp3": 10
+    },
+    "be_ladder": {
+      "n": 213,
+      "net20_pct": -0.2850016970452041,
+      "net100_pct": -1.085001697045204,
+      "wins20": 76,
+      "flat20": 29,
+      "loss20": 108,
+      "worst_net20_pct": -8.28172846069467,
+      "armed": 86,
+      "reached_tp2": 29,
+      "reached_tp3": 10
+    }
+  },
+  "paired": {
+    "ratchet": {
+      "delta_pct": 0.1808937966575103,
+      "date_cluster_95_pct": [
+        -0.5523882017672627,
+        1.0419492433505495
+      ],
+      "dates": 102
+    },
+    "be_only": {
+      "delta_pct": 0.04518747622292358,
+      "date_cluster_95_pct": [
+        -0.6367039123168386,
+        0.8429902596095188
+      ],
+      "dates": 102
+    },
+    "be_ladder": {
+      "delta_pct": 0.10383628564640637,
+      "date_cluster_95_pct": [
+        -0.6048965456972833,
+        0.9898881329330692
+      ],
+      "dates": 102
+    }
+  }
+}
