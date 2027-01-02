@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 05:45 UTC
+Updated 2027-01-02 06:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2027-01-02 05:45 UTC
 
 ## Latest signals
 
+- 02 Jan 06:00 LTCUSD sell S4 @ 38.22 SL 38.725 → open
 - 02 Jan 05:30 SUIUSD buy S3 @ 0.5202 SL 0.512721 → open
 - 02 Jan 05:30 LTCUSD sell S2 @ 38.12 SL 38.583 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 366 closed, avg +0.10R, 75% won.
 - 02 Jan 05:30 LINKUSD buy S3 @ 7.071 SL 6.9808 → open
@@ -171,4 +172,3 @@ Updated 2027-01-02 05:45 UTC
 - 01 Jan 07:30 LTCUSD sell S5 @ 39.68 SL 39.966 → closed SL -1.09R. Stopped out after 200 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 232 closed, avg +0.02R, 66% won.
 - 01 Jan 07:30 LINKUSD sell S5 @ 7.421 SL 7.4825 → closed SL -1.07R. Stopped out after 117 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 229 closed, avg +0.04R, 67% won.
 - 01 Jan 07:30 DOGEUSD sell S5 @ 0.0464 SL 0.046732 → closed SL -1.09R. Stopped out after 355 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 233 closed, avg +0.02R, 66% won.
-- 01 Jan 07:30 XRPUSD sell S5 @ 0.7414 SL 0.745279 → closed SL -1.11R. Stopped out after 99 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 225 closed, avg +0.06R, 68% won.
