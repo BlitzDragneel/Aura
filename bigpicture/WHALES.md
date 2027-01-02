@@ -1,6 +1,6 @@
 # Whale watch
 
-Updated 2027-01-02 01:01 UTC. A burst means a big player or news just hit the market. It does not say which way price goes next.
+Updated 2027-01-02 01:16 UTC. A burst means a big player or news just hit the market. It does not say which way price goes next.
 
 Tested on Bitcoin: after a burst the next 4 hours were big 36-40% of the time (21% normally), but price went further the same way only 46% of the time.
 
@@ -8,7 +8,7 @@ Tested on Bitcoin: after a burst the next 4 hours were big 36-40% of the time (2
 |---|---|---|---|---|
 | 01-02 00:54 | Silver | DOWN 0.14% | 32x ($0.2M) | waiting |
 | 01-02 00:53 | Gold | DOWN 0.12% | 50x ($2.1M) | waiting |
-| 01-01 21:07 | Bitcoin | DOWN 0.71% | 18x ($156.9M) | waiting |
+| 01-01 21:07 | Bitcoin | DOWN 0.71% | 18x ($156.9M) | BIG (4.31%), went further |
 | 01-01 20:53 | Silver | DOWN 0.12% | 41x ($0.2M) | normal (0.52%), went further |
 | 01-01 20:53 | Gold | DOWN 0.06% | 21x ($0.8M) | normal (0.39%), went further |
 | 01-01 14:33 | Bitcoin | DOWN 0.5% | 12x ($120.6M) | normal (1.14%), did not go further |
@@ -32,7 +32,7 @@ Tested on Bitcoin: after a burst the next 4 hours were big 36-40% of the time (2
 | 12-29 10:32 | Gold | DOWN 0.2% | 11x ($4.5M) | normal (0.67%), went further |
 | 12-29 08:42 | Silver | UP 0.4% | 10x ($0.9M) | normal (1.56%), did not go further |
 
-Bitcoin live record: 20 scored, 10% big, 40% went further.
+Bitcoin live record: 21 scored, 14% big, 43% went further.
 
 Gold live record: 22 scored, 18% big, 41% went further.
 

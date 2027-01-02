@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 01:01 UTC
+Updated 2027-01-02 01:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -68,7 +68,7 @@ Updated 2027-01-02 01:01 UTC
 | NAS100 S6 | 13 | 0.354 | 1.25 | 0.769 | PAPER |
 | NAS100 S7 | 10 | -0.166 | -0.47 | 0.4 | PAPER |
 | SOLUSD S1 | 47 | -0.097 | -0.8 | 0.617 | PAPER |
-| SOLUSD S2 | 47 | -0.007 | -0.06 | 0.681 | PAPER |
+| SOLUSD S2 | 48 | 0.0 | 0.0 | 0.688 | PAPER |
 | SOLUSD S3 | 41 | -0.041 | -0.32 | 0.659 | PAPER |
 | SOLUSD S4 | 47 | 0.026 | 0.25 | 0.745 | PROMISING |
 | SOLUSD S5 | 31 | -0.045 | -0.33 | 0.677 | PAPER |
@@ -123,7 +123,7 @@ Updated 2027-01-02 01:01 UTC
 - 02 Jan 00:15 BNBUSD buy S3 @ 444.3 SL 440.9 → closed SL -1.08R. Stopped out after 10 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 336 closed, avg -0.07R, 65% won.
 - 02 Jan 00:15 BNBUSD sell S2 @ 444.3 SL 447.7 → closed TP2+BE +0.41R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 363 closed, avg +0.10R, 74% won.
 - 02 Jan 00:15 SOLUSD buy S3 @ 57.85 SL 57.196 → closed SL -1.05R. Stopped out after 10 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 336 closed, avg -0.07R, 65% won.
-- 02 Jan 00:15 SOLUSD sell S2 @ 57.85 SL 58.504 → open
+- 02 Jan 00:15 SOLUSD sell S2 @ 57.85 SL 58.504 → closed TP2+BE +0.34R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 365 closed, avg +0.10R, 74% won.
 - 02 Jan 00:15 ETHUSD sell S2 @ 1535.52 SL 1551.78 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 360 closed, avg +0.10R, 74% won.
 - 02 Jan 00:15 BTCUSD sell S2 @ 46893.6 SL 47365.07 → closed TP2+BE +0.36R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 363 closed, avg +0.10R, 74% won.
 - 02 Jan 00:15 XAGUSD sell S2 @ 42.14 SL 42.32 → open
