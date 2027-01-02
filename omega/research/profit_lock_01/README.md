@@ -1,0 +1,7 @@
+# PROFIT-LOCK-01 (paper-only)
+
+See coordination issue #3 comment 8296349296. Do not promote or connect to trading. `replay.py` and `replay_september.py` reconstruct unchanged fixed tests from public Binance spot archives; check SHA256 against provider checksums. Run independently with Python/pandas/numpy. Downloaded raw price archives and per-trade result rows are not committed; JSON files here are aggregate summaries and source manifests. No funding, leverage, exchange fills, or account returns are represented.
+
+122 setups on 67 entry dates. At assumed 20bp round-trip costs: original time +0.455%; TP1-only +0.116%; guide bracket −0.037%; TP ratchet +0.004%. Ratchet worst net −5.08% versus original −13.30%, but paired mean difference −0.451 percentage points, date-block bootstrap interval [−1.365,+0.389]. All four lose under 100bp stress. Sep 2021 excluded due to 78 missing five-minute bars per asset, not outcome screening. Spot proxy uses market next-hour entry and is not equivalent to actual Omega limit-order perpetuals. Original 55 eligible stored guide records are a separate hypothetical touch diagnostic; do not mix these with the simulated 122.
+
+Review only, no deployment. Test fixtures include gap stops and old-stop priority on an ambiguous candle. A trailing stop activates the next candle, never retroactively. The result is risk reduction, not proof of profitability. No exit tuning or new leverage assumption from these results.
