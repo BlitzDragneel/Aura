@@ -7327,6 +7327,12 @@
      "LINK": -1.5,
      "BTC": -1.35,
      "ETH": -1.27
+    },
+    "4h": {
+     "INJ": -2.46,
+     "LINK": -0.46,
+     "BTC": 0.01,
+     "ETH": -0.31
     }
    }
   }
@@ -9203,6 +9209,11 @@
      "XAU": 0.08,
      "BTC": -0.25,
      "ETH": -0.2
+    },
+    "1h": {
+     "XAU": 0.1,
+     "BTC": 0.07,
+     "ETH": -0.04
     }
    }
   }
@@ -9452,6 +9463,115 @@
      "ETH": -0.02
     }
    }
+  }
+ },
+ {
+  "id": "20270102T0357Z-OIL",
+  "utc": "2027-01-02T03:57:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 47.9,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-02T04:01:38.365632+00:00",
+   "minutes_after_alarm": 4.6,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": 0.0,
+     "m15": -0.09,
+     "h1": 0.13,
+     "h4": -0.18,
+     "h24": -3.93,
+     "volume_times_usual": 0.5
+    },
+    "ETH": {
+     "m5": 0.04,
+     "m15": -0.07,
+     "h1": -0.0,
+     "h4": -0.36,
+     "h24": -3.03,
+     "volume_times_usual": 0.5
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.181,
+     "NEAR": 0.126,
+     "ARB": 0.114,
+     "XRP": 0.108,
+     "XLM": 0.105
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on SEI, APT, WIF",
+   "trades": [
+    {
+     "key": "panic5m_watch|SEIUSDT|2027-01-02T03:45:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "SEIUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.02810555,
+     "signal_bar": "2027-01-02T03:45:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T04:01:38.365632+00:00",
+     "price_then": 0.02841,
+     "exit_due": "2027-01-03T04:05:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T04:05:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|APTUSDT|2027-01-02T03:55:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "APTUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.30005999,
+     "signal_bar": "2027-01-02T03:55:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T04:01:38.365632+00:00",
+     "price_then": 0.3042,
+     "exit_due": "2027-01-03T04:15:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T04:15:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|WIFUSDT|2027-01-02T03:55:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "WIFUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.10695127,
+     "signal_bar": "2027-01-02T03:55:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T04:01:38.365632+00:00",
+     "price_then": 0.1086,
+     "exit_due": "2027-01-03T04:15:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T04:15:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 47268.2,
+    "ETH": 1543.92
+   },
+   "after": {}
   }
  }
 ]
