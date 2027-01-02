@@ -1,0 +1,128 @@
+{
+  "tree": "98be4c8be89cb543443d5e622c36e7394dc794f2",
+  "files": [
+    {
+      "path": "alerts/levels.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "298b66af726968a227f64686536a3584ffd58ca6",
+      "size": 94236,
+      "url": "https://api.github.com/repos/BlitzDragneel/Aura/git/blobs/298b66af726968a227f64686536a3584ffd58ca6"
+    },
+    {
+      "path": "home/state.json",
+      "mode": "100644",
+      "type": "blob",
+      "sha": "68fe9d3396f8e2397638cf95a5acbce87d0aa8fe",
+      "size": 1057605,
+      "url": "https://api.github.com/repos/BlitzDragneel/Aura/git/blobs/68fe9d3396f8e2397638cf95a5acbce87d0aa8fe"
+    }
+  ],
+  "closed": 983,
+  "joined": 81,
+  "eligible": 55,
+  "excluded": {
+    "late levels": 5,
+    "limit chronology unknown/during/after": 16,
+    "late/unknown receipt": 10,
+    "touch overlapping opening or after exit": 1
+  },
+  "summary": {
+    "n": 55,
+    "days": 8,
+    "tp": 33,
+    "lossAfterTP": 10,
+    "means": {
+      "book": -0.18892690909090887,
+      "tpOnly": 0.47521850688346634,
+      "tpStop": 0.6952345643736687
+    },
+    "wins": {
+      "book": 24,
+      "tpOnly": 34,
+      "tpStop": 31
+    }
+  },
+  "rules": {
+    "upscout_watch": {
+      "n": 22,
+      "days": 5,
+      "tp": 7,
+      "lossAfterTP": 2,
+      "means": {
+        "book": -1.3873063636363636,
+        "tpOnly": -1.4671158106392364,
+        "tpStop": -1.3043349334083278
+      },
+      "wins": {
+        "book": 5,
+        "tpOnly": 7,
+        "tpStop": 4
+      }
+    },
+    "breadth15m_watch": {
+      "n": 14,
+      "days": 3,
+      "tp": 11,
+      "lossAfterTP": 6,
+      "means": {
+        "book": -0.7197728571428571,
+        "tpOnly": 1.6124277013445776,
+        "tpStop": 1.964949848532537
+      },
+      "wins": {
+        "book": 6,
+        "tpOnly": 12,
+        "tpStop": 12
+      }
+    },
+    "panic15m_watch": {
+      "n": 13,
+      "days": 1,
+      "tp": 11,
+      "lossAfterTP": 2,
+      "means": {
+        "book": 1.365483076923077,
+        "tpOnly": 2.1507460644593204,
+        "tpStop": 2.079316761030048
+      },
+      "wins": {
+        "book": 9,
+        "tpOnly": 11,
+        "tpStop": 11
+      }
+    },
+    "panic5m_watch": {
+      "n": 2,
+      "days": 1,
+      "tp": 2,
+      "lossAfterTP": 0,
+      "means": {
+        "book": 2.90222,
+        "tpOnly": 3.3726771865744576,
+        "tpStop": 3.3726771865744576
+      },
+      "wins": {
+        "book": 2,
+        "tpOnly": 2,
+        "tpStop": 2
+      }
+    },
+    "panic_h1": {
+      "n": 4,
+      "days": 2,
+      "tp": 2,
+      "lossAfterTP": 0,
+      "means": {
+        "book": 1.662715,
+        "tpOnly": 0.2836311706774217,
+        "tpStop": 1.411874857384987
+      },
+      "wins": {
+        "book": 2,
+        "tpOnly": 2,
+        "tpStop": 2
+      }
+    }
+  }
+}
