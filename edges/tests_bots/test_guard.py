@@ -118,3 +118,41 @@ def test_keys_from_env_only_never_files(monkeypatch, bots_home):
     monkeypatch.setenv("OMEGA_BINANCE_TESTNET_SECRET", "s")
     assert keys.binance("testnet") == ("k", "s")
     assert keys.binance("live") == (None, None)       # a testnet key never serves live
+
+
+@pytest.mark.parametrize("value", [float("nan"), float("inf"), -float("inf"), True, "1", None])
+@pytest.mark.parametrize("field", ["leverage", "margin_usdt", "notional"])
+def test_malformed_order_numbers_fail_closed(field, value):
+    o = dict(OK_ORDER, **{field: value})
+    assert any(field in x for x in G.order_refusals(C.load(), "testnet", RULE, o, OK_BOOK))
+
+
+@pytest.mark.parametrize("value", [float("nan"), float("inf"), -float("inf"), True, "0", None])
+@pytest.mark.parametrize("field", ["open_count", "day_pnl_usdt"])
+def test_malformed_book_numbers_fail_closed(field, value):
+    book = dict(OK_BOOK, **{field: value})
+    assert any(field in x for x in G.order_refusals(C.load(), "testnet", RULE, OK_ORDER, book))
+
+
+@pytest.mark.parametrize("field,value", [("leverage", 0), ("leverage", 1.5), ("margin_usdt", 0),
+                                        ("notional", -1), ("stop_pct", float("nan")), ("stop_pct", float("inf")),
+                                        ("stop_pct", 0), ("stop_pct", True), ("stop_pct", "-1")])
+def test_nonpositive_fractional_or_nonfinite_risk_input(field, value):
+    o = dict(OK_ORDER, **{field: value})
+    assert G.order_refusals(C.load(), "testnet", RULE, o, OK_BOOK)
+
+
+@pytest.mark.parametrize("field", ["hard_max_leverage", "max_margin_usdt", "max_open_positions",
+                                   "daily_loss_limit_usdt", "max_risk_usdt", "liq_buffer"])
+def test_nonfinite_policy_cannot_bypass_comparisons(field):
+    cfg = C.load()
+    cfg["guard"][field] = float("nan")
+    assert any(field in x for x in G.order_refusals(cfg, "testnet", RULE, OK_ORDER, OK_BOOK))
+
+
+def test_unknown_exposure_or_truthy_nonboolean_reduce_only_cannot_bypass_guard():
+    cfg = C.load()
+    assert G.order_refusals(cfg, "testnet", RULE, OK_ORDER, dict(OK_BOOK, open_symbols=None))
+    assert G.order_refusals(cfg, "testnet", RULE, dict(OK_ORDER, reduce_only="false"), OK_BOOK)
+    assert G.order_refusals(cfg, "testnet", RULE, dict(OK_ORDER, reduce_only=1), OK_BOOK)
+    assert G.order_refusals(cfg, "testnet", RULE, dict(OK_ORDER, reduce_only=True), OK_BOOK) == []
