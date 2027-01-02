@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2027-01-02T12:01:09.442653+00:00",
+ "asof": "2027-01-02T12:15:55.325993+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 42.05,
-  "bar": "2027-01-02T11:45:00+00:00",
+  "price": 42.03,
+  "bar": "2027-01-02T12:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 42.05,
-    "ma20": 41.933,
-    "ma50": 42.0116,
-    "slope_atr": -0.03,
-    "bar": "2027-01-02T11:45:00+00:00"
+    "close": 42.03,
+    "ma20": 41.9375,
+    "ma50": 42.0066,
+    "slope_atr": 0.12,
+    "bar": "2027-01-02T12:00:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -94,11 +94,11 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.24,
   "spot": {
-   "price": 42.27055,
-   "bid": 42.2415,
-   "ask": 42.2996,
-   "spread": 0.0581,
-   "age_s": 50469,
+   "price": 42.2705,
+   "bid": 42.2412,
+   "ask": 42.2998,
+   "spread": 0.0586,
+   "age_s": 51355,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -126,7 +126,7 @@
      "n": 140,
      "like": true,
      "all": 0.136,
-     "all_n": 1142
+     "all_n": 1143
     }
    },
    "swing": {
@@ -142,11 +142,11 @@
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.53/0.50 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.281,
-     "n": 360,
+     "rate": 0.28,
+     "n": 361,
      "like": true,
      "all": 0.287,
-     "all_n": 1122
+     "all_n": 1123
     }
    }
   }
@@ -270,7 +270,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 42.05; volatility regime normal (hourly ATR 0.29% of price, 32.3th percentile).",
+    "Price 42.03; volatility regime normal (hourly ATR 0.29% of price, 32.3th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
     "Spot XAGUSD 42.27 (stale: market closed)."
    ]
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4708,
+ "runs": 4709,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
