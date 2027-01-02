@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 06:45 UTC
+Updated 2027-01-02 07:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -93,7 +93,7 @@ Updated 2027-01-02 06:45 UTC
 | XAGUSD S3 | 45 | 0.056 | 0.55 | 0.644 | PROMISING |
 | XAGUSD S4 | 48 | -0.233 | -2.51 | 0.5 | PAPER |
 | XAGUSD S5 | 30 | -0.033 | -0.29 | 0.633 | PAPER |
-| XAGUSD S6 | 34 | -0.289 | -2.53 | 0.618 | PAPER |
+| XAGUSD S6 | 35 | -0.242 | -2.02 | 0.629 | PAPER |
 | XAGUSD S7 | 25 | -0.251 | -1.61 | 0.52 | PAPER |
 | XAUUSD S1 | 47 | 0.096 | 0.97 | 0.745 | PROMISING |
 | XAUUSD S2 | 48 | -0.144 | -1.42 | 0.604 | PAPER |
@@ -112,6 +112,7 @@ Updated 2027-01-02 06:45 UTC
 
 ## Latest signals
 
+- 02 Jan 07:00 XAUUSD sell S1 @ 3563.8 SL 3570.93 → open
 - 02 Jan 06:45 AVAXUSD sell S1 @ 5.32 SL 5.3866 → open
 - 02 Jan 06:30 DOGEUSD sell S1 @ 0.0438 SL 0.044381 → open
 - 02 Jan 06:15 LINKUSD sell S4 @ 7.114 SL 7.2063 → open
@@ -171,4 +172,3 @@ Updated 2027-01-02 06:45 UTC
 - 01 Jan 09:15 XRPUSD buy S2 @ 0.7444 SL 0.740843 → closed TP3 +0.97R. TP3 after 102 min (best 1.7R, worst -0.2R). Lesson so far: breakout against the trend: 273 closed, avg -0.11R, 63% won.
 - 01 Jan 09:15 BTCUSD buy S2 @ 49473.4 SL 49234.28 → closed SL -1.04R. Stopped out after 313 min. Price never reached TP1 (best was 0.7R in favour, TP1 needed 0.9R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 276 closed, avg -0.10R, 63% won.
 - 01 Jan 08:45 SOLUSD buy S2 @ 60.29 SL 59.876 → closed TP2+BE +0.58R. Reached TP2 then came back to the entry (best 2.1R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 277 closed, avg -0.10R, 63% won.
-- 01 Jan 08:45 XAGUSD sell S2 @ 42.34 SL 42.52 → open
