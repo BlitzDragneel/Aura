@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 02:46 UTC
+Updated 2027-01-02 03:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -96,12 +96,12 @@ Updated 2027-01-02 02:46 UTC
 | XAGUSD S6 | 34 | -0.289 | -2.53 | 0.618 | PAPER |
 | XAGUSD S7 | 25 | -0.251 | -1.61 | 0.52 | PAPER |
 | XAUUSD S1 | 47 | 0.096 | 0.97 | 0.745 | PROMISING |
-| XAUUSD S2 | 47 | -0.17 | -1.69 | 0.596 | PAPER |
+| XAUUSD S2 | 48 | -0.144 | -1.42 | 0.604 | PAPER |
 | XAUUSD S3 | 47 | -0.062 | -0.71 | 0.723 | PAPER |
 | XAUUSD S4 | 47 | 0.073 | 0.71 | 0.702 | PROMISING |
 | XAUUSD S5 | 32 | 0.079 | 0.62 | 0.75 | PROMISING |
 | XAUUSD S6 | 35 | 0.039 | 0.3 | 0.714 | PROMISING |
-| XAUUSD S7 | 27 | 0.025 | 0.21 | 0.778 | PROMISING |
+| XAUUSD S7 | 28 | 0.062 | 0.51 | 0.786 | PROMISING |
 | XRPUSD S1 | 47 | 0.164 | 1.38 | 0.745 | PROMISING |
 | XRPUSD S2 | 47 | 0.133 | 1.19 | 0.766 | PROMISING |
 | XRPUSD S3 | 43 | -0.193 | -1.56 | 0.581 | PAPER |
@@ -123,7 +123,7 @@ Updated 2027-01-02 02:46 UTC
 - 02 Jan 01:00 XAGUSD sell S4 @ 42.17 SL 42.35 → open
 - 02 Jan 01:00 XAUUSD buy S3 @ 3571.0 SL 3563.86 → closed SL -1.03R. Stopped out after 104 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Lesson so far: stretch fade with the trend: 261 closed, avg -0.07R, 61% won.
 - 02 Jan 00:45 XAGUSD sell S7 @ 42.14 SL 42.32 → open
-- 02 Jan 00:45 XAUUSD sell S7 @ 3575.1 SL 3582.25 → open
+- 02 Jan 00:45 XAUUSD sell S7 @ 3575.1 SL 3582.25 → closed TP3 +1.06R. TP3 after 120 min (best 2.3R, worst -0.0R). Lesson so far: big move against the trend: 127 closed, avg -0.13R, 62% won.
 - 02 Jan 00:30 AVAXUSD buy S3 @ 5.31 SL 5.248 → open
 - 02 Jan 00:15 SUIUSD sell S2 @ 0.5287 SL 0.535979 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 360 closed, avg +0.10R, 74% won.
 - 02 Jan 00:15 LINKUSD sell S2 @ 7.121 SL 7.2111 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 360 closed, avg +0.10R, 74% won.
@@ -135,7 +135,7 @@ Updated 2027-01-02 02:46 UTC
 - 02 Jan 00:15 ETHUSD sell S2 @ 1535.52 SL 1551.78 → closed TP2+BE +0.27R. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 360 closed, avg +0.10R, 74% won.
 - 02 Jan 00:15 BTCUSD sell S2 @ 46893.6 SL 47365.07 → closed TP2+BE +0.36R. Reached TP2 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 363 closed, avg +0.10R, 74% won.
 - 02 Jan 00:15 XAGUSD sell S2 @ 42.14 SL 42.32 → open
-- 02 Jan 00:15 XAUUSD sell S2 @ 3575.0 SL 3582.15 → open
+- 02 Jan 00:15 XAUUSD sell S2 @ 3575.0 SL 3582.15 → closed TP3 +1.07R. TP3 after 150 min (best 2.3R, worst -0.4R). Lesson so far: breakout against the trend: 279 closed, avg -0.10R, 63% won.
 - 01 Jan 21:45 LTCUSD sell S7 @ 39.73 SL 40.037 → closed TP3 +0.91R. TP3 after 57 min (best 1.9R, worst -0.4R). Lesson so far: big move against the trend: 125 closed, avg -0.14R, 62% won.
 - 01 Jan 21:30 SUIUSD sell S7 @ 0.5438 SL 0.54915 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 123 closed, avg -0.14R, 61% won.
 - 01 Jan 21:30 LINKUSD sell S7 @ 7.321 SL 7.3879 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 200 closed, avg +0.13R, 72% won.
