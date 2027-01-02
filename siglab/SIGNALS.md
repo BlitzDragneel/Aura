@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 03:31 UTC
+Updated 2027-01-02 03:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -70,7 +70,7 @@ Updated 2027-01-02 03:31 UTC
 | SOLUSD S1 | 47 | -0.097 | -0.8 | 0.617 | PAPER |
 | SOLUSD S2 | 48 | 0.0 | 0.0 | 0.688 | PAPER |
 | SOLUSD S3 | 41 | -0.041 | -0.32 | 0.659 | PAPER |
-| SOLUSD S4 | 47 | 0.026 | 0.25 | 0.745 | PROMISING |
+| SOLUSD S4 | 48 | 0.027 | 0.27 | 0.75 | PROMISING |
 | SOLUSD S5 | 31 | -0.045 | -0.33 | 0.677 | PAPER |
 | SOLUSD S6 | 35 | -0.042 | -0.26 | 0.571 | PAPER |
 | SOLUSD S7 | 22 | 0.059 | 0.37 | 0.727 | PROMISING |
@@ -116,7 +116,7 @@ Updated 2027-01-02 03:31 UTC
 - 02 Jan 02:15 ADAUSD sell S4 @ 0.1207 SL 0.1226 → open
 - 02 Jan 02:15 XRPUSD sell S4 @ 0.7227 SL 0.730107 → open
 - 02 Jan 01:45 SUIUSD sell S4 @ 0.5313 SL 0.539386 → open
-- 02 Jan 01:45 SOLUSD sell S4 @ 58.14 SL 58.863 → open
+- 02 Jan 01:45 SOLUSD sell S4 @ 58.14 SL 58.863 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 357 closed, avg -0.01R, 66% won.
 - 02 Jan 01:30 DOGEUSD sell S4 @ 0.04374 SL 0.044351 → open
 - 02 Jan 01:30 BNBUSD sell S4 @ 447.34 SL 451.29 → open
 - 02 Jan 01:30 BTCUSD sell S4 @ 47110.0 SL 47641.99 → open
