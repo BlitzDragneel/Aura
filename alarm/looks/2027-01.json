@@ -1832,7 +1832,8 @@
      "good_until": "2027-01-01T05:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|HBARUSDT|2027-01-01T04:40:00+00:00",
@@ -1850,7 +1851,8 @@
      "good_until": "2027-01-01T05:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|LINKUSDT|2027-01-01T04:40:00+00:00",
@@ -1868,7 +1870,8 @@
      "good_until": "2027-01-01T05:00:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -8900,6 +8903,12 @@
      "NEAR": -0.19,
      "BTC": 0.79,
      "ETH": 0.88
+    },
+    "4h": {
+     "ETC": 0.45,
+     "NEAR": -2.18,
+     "BTC": 0.37,
+     "ETH": -0.26
     }
    }
   }
@@ -9683,6 +9692,10 @@
     "15m": {
      "BTC": -0.3,
      "ETH": -0.37
+    },
+    "1h": {
+     "BTC": -0.62,
+     "ETH": -0.88
     }
    }
   }
@@ -9754,7 +9767,7 @@
      "exit_due": "2027-01-03T04:50:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T04:50:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -9772,7 +9785,7 @@
      "exit_due": "2027-01-03T04:50:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T04:50:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -9790,7 +9803,7 @@
      "exit_due": "2027-01-03T05:00:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T05:00:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     }
@@ -9800,6 +9813,85 @@
     "TRX": 0.283,
     "BTC": 47013.5,
     "ETH": 1536.2
+   },
+   "after": {
+    "15m": {
+     "TRX": -0.04,
+     "BTC": -0.08,
+     "ETH": -0.38
+    }
+   }
+  }
+ },
+ {
+  "id": "20270102T0509Z-USDJPY",
+  "utc": "2027-01-02T05:09:00+00:00",
+  "market": "USDJPY",
+  "markets": [
+   "USDJPY"
+  ],
+  "cause": "one_market",
+  "size": "very_strong",
+  "times_usual": 23.5,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-02T05:09:16.992064+00:00",
+   "minutes_after_alarm": 0.3,
+   "saw": {
+    "USDJPY": "no candles here for this market",
+    "BTC": {
+     "m5": 0.02,
+     "m15": -0.06,
+     "h1": -0.44,
+     "h4": 0.17,
+     "h24": -4.31,
+     "volume_times_usual": 1.5
+    },
+    "ETH": {
+     "m5": 0.09,
+     "m15": -0.16,
+     "h1": -0.62,
+     "h4": -0.5,
+     "h24": -3.6,
+     "volume_times_usual": 2.1
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "TRX": 0.221,
+     "NEAR": 0.181,
+     "ARB": 0.158,
+     "ETH": 0.141,
+     "BNB": 0.141
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on ARB",
+   "trades": [
+    {
+     "key": "panic5m_watch|ARBUSDT|2027-01-02T05:00:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "ARBUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.0865,
+     "signal_bar": "2027-01-02T05:00:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T05:09:16.992064+00:00",
+     "price_then": 0.08769,
+     "exit_due": "2027-01-03T05:20:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T05:20:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 46984.1,
+    "ETH": 1531.81
    },
    "after": {}
   }
