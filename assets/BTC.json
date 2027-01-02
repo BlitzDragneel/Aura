@@ -3,20 +3,20 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2027-01-02T00:01:02.653875+00:00",
+ "asof": "2027-01-02T00:15:53.148582+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 47355.0,
-  "bar": "2027-01-01T23:45:00+00:00",
+  "price": 46893.6,
+  "bar": "2027-01-02T00:00:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 47355.0,
-    "ma20": 48166.955,
-    "ma50": 48801.042,
-    "slope_atr": -1.11,
-    "bar": "2027-01-01T23:45:00+00:00"
+    "close": 46893.6,
+    "ma20": 48062.134999999995,
+    "ma50": 48748.912000000004,
+    "slope_atr": -1.05,
+    "bar": "2027-01-02T00:00:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -4.05,
   "funding": {
-   "rate": -3.9676941904e-05,
+   "rate": -4.43478695606e-05,
    "next_time": 1798876800000,
    "source": "okx-swap"
   },
@@ -100,21 +100,21 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.236,
+    "p_big_move": 0.272,
     "flag": false,
     "detail": {
-     "p_up_move": 0.116,
-     "p_down_move": 0.12
+     "p_up_move": 0.15,
+     "p_down_move": 0.122
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.107,
-     "n": 439,
+     "rate": 0.143,
+     "n": 335,
      "like": true,
      "all": 0.135,
-     "all_n": 1130
+     "all_n": 1131
     }
    },
    "swing": {
@@ -130,11 +130,11 @@
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.249,
-     "n": 477,
+     "rate": 0.251,
+     "n": 478,
      "like": true,
-     "all": 0.215,
-     "all_n": 1110
+     "all": 0.216,
+     "all_n": 1111
     }
    }
   }
@@ -165,7 +165,7 @@
   "hold": {
    "state": "TRIGGERED",
    "since": "2027-01-02T00:01:02.653875+00:00",
-   "previous": "CONFIRMED",
+   "previous": "TRIGGERED",
    "reasons": [
     "rule btc_gold_invvol (grade B) called long at 2027-01-01T23:00 UTC"
    ],
@@ -445,7 +445,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 47355.0; volatility regime normal (hourly ATR 0.996% of price, 66.0th percentile).",
+    "Price 46893.6; volatility regime normal (hourly ATR 0.996% of price, 66.0th percentile).",
     "Bitcoin trades 24/7; weekend liquidity is thinner."
    ]
   },
@@ -456,6 +456,6 @@
    ]
   }
  ],
- "runs": 4657,
+ "runs": 4658,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

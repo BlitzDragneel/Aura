@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 00:01 UTC
+Updated 2027-01-02 00:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -88,10 +88,10 @@ Updated 2027-01-02 00:01 UTC
 | US30 S5 | 15 | 0.39 | 1.37 | 0.733 | PROMISING |
 | US30 S6 | 14 | 0.226 | 0.71 | 0.714 | PAPER |
 | US30 S7 | 14 | 0.254 | 0.54 | 0.429 | PAPER |
-| XAGUSD S1 | 46 | -0.007 | -0.06 | 0.609 | PAPER |
+| XAGUSD S1 | 47 | -0.03 | -0.27 | 0.596 | PAPER |
 | XAGUSD S2 | 46 | -0.267 | -2.58 | 0.5 | PAPER |
 | XAGUSD S3 | 44 | 0.03 | 0.3 | 0.636 | PROMISING |
-| XAGUSD S4 | 47 | -0.214 | -2.31 | 0.511 | PAPER |
+| XAGUSD S4 | 48 | -0.233 | -2.51 | 0.5 | PAPER |
 | XAGUSD S5 | 30 | -0.033 | -0.29 | 0.633 | PAPER |
 | XAGUSD S6 | 34 | -0.289 | -2.53 | 0.618 | PAPER |
 | XAGUSD S7 | 25 | -0.251 | -1.61 | 0.52 | PAPER |
@@ -112,6 +112,17 @@ Updated 2027-01-02 00:01 UTC
 
 ## Latest signals
 
+- 02 Jan 00:15 SUIUSD sell S2 @ 0.5287 SL 0.535979 → open
+- 02 Jan 00:15 LINKUSD sell S2 @ 7.121 SL 7.2111 → open
+- 02 Jan 00:15 ADAUSD sell S2 @ 0.1203 SL 0.122229 → open
+- 02 Jan 00:15 BNBUSD buy S3 @ 444.3 SL 440.9 → open
+- 02 Jan 00:15 BNBUSD sell S2 @ 444.3 SL 447.7 → open
+- 02 Jan 00:15 SOLUSD buy S3 @ 57.85 SL 57.196 → open
+- 02 Jan 00:15 SOLUSD sell S2 @ 57.85 SL 58.504 → open
+- 02 Jan 00:15 ETHUSD sell S2 @ 1535.52 SL 1551.78 → open
+- 02 Jan 00:15 BTCUSD sell S2 @ 46893.6 SL 47365.07 → open
+- 02 Jan 00:15 XAGUSD sell S2 @ 42.14 SL 42.32 → open
+- 02 Jan 00:15 XAUUSD sell S2 @ 3575.0 SL 3582.15 → open
 - 01 Jan 21:45 LTCUSD sell S7 @ 39.73 SL 40.037 → closed TP3 +0.91R. TP3 after 57 min (best 1.9R, worst -0.4R). Lesson so far: big move against the trend: 125 closed, avg -0.14R, 62% won.
 - 01 Jan 21:30 SUIUSD sell S7 @ 0.5438 SL 0.54915 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 123 closed, avg -0.14R, 61% won.
 - 01 Jan 21:30 LINKUSD sell S7 @ 7.321 SL 7.3879 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: big move with the trend: 200 closed, avg +0.13R, 72% won.
@@ -161,14 +172,3 @@ Updated 2027-01-02 00:01 UTC
 - 01 Jan 07:00 XRPUSD sell S6 @ 0.7429 SL 0.746779 → closed SL -1.11R. Stopped out after 159 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 343 closed, avg -0.03R, 67% won.
 - 01 Jan 07:00 BNBUSD sell S6 @ 463.58 SL 465.95 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 341 closed, avg -0.03R, 67% won.
 - 01 Jan 07:00 SOLUSD buy S6 @ 60.17 SL 59.741 → closed TP3 +1.30R. TP3 after 404 min (best 2.2R, worst -0.4R). Lesson so far: daily bias against the trend: 131 closed, avg -0.13R, 55% won.
-- 01 Jan 07:00 ETHUSD buy S6 @ 1601.98 SL 1591.64 → closed TP3 +1.33R. TP3 after 383 min (best 2.1R, worst -0.6R). Lesson so far: daily bias against the trend: 130 closed, avg -0.14R, 55% won.
-- 01 Jan 07:00 BTCUSD buy S6 @ 49366.0 SL 49109.39 → closed TP1+BE +0.25R. Reached TP1 then came back to the entry (best 1.1R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias against the trend: 129 closed, avg -0.14R, 54% won.
-- 01 Jan 07:00 XAGUSD sell S6 @ 42.38 SL 42.56 → open
-- 01 Jan 07:00 XAUUSD sell S6 @ 3585.8 SL 3592.97 → open
-- 01 Jan 06:45 DOGEUSD buy S2 @ 0.04639 SL 0.046047 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 271 closed, avg -0.12R, 63% won.
-- 01 Jan 06:30 AVAXUSD sell S3 @ 5.53 SL 5.5709 → closed SL -1.08R. Stopped out after 159 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 253 closed, avg -0.03R, 63% won.
-- 01 Jan 06:30 ADAUSD buy S2 @ 0.1247 SL 0.123464 → closed TP3 +0.99R. TP3 after 220 min (best 1.6R, worst -0.0R). Lesson so far: breakout against the trend: 272 closed, avg -0.12R, 63% won.
-- 01 Jan 06:30 ETHUSD buy S2 @ 1600.27 SL 1588.36 → closed TP3 +1.20R. TP3 after 413 min (best 2.0R, worst -0.4R). Lesson so far: breakout against the trend: 275 closed, avg -0.10R, 63% won.
-- 01 Jan 05:45 XAGUSD buy S4 @ 42.36 SL 42.161 → open
-- 01 Jan 05:15 XAGUSD sell S3 @ 42.4 SL 42.599 → open
-- 01 Jan 04:45 LTCUSD buy S3 @ 39.47 SL 39.084 → closed TP3 +0.87R. TP3 after 372 min (best 1.5R, worst -0.1R). Lesson so far: stretch fade against the trend: 332 closed, avg -0.07R, 65% won.

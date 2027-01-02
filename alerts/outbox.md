@@ -5654,3 +5654,16 @@ Market now: trend up, volatility low, late session
 ✅ Bitcoin CALL (btc_gold_invvol, grade B, paper): LONG entry 47355.0 stop None target None
 
 ✅ Bitcoin CALL (btc_gold_invvol, grade B, paper): LONG entry 3553.41 stop None target None
+
+## 2027-01-02 00:16:10 UTC
+⚡ Gold: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~3575.0
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.21R). Logged and scored anyway.
+
+⚡ Silver: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~42.14
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on its live record, trading this kind of move against the trend lost money (avg -0.21R). Logged and scored anyway.
+
+⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~46893.6
+Market now: trend down, volatility high, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
