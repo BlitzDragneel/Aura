@@ -6387,6 +6387,12 @@
      "SOL": -0.27,
      "BTC": 0.12,
      "ETH": -0.06
+    },
+    "1h": {
+     "XRP": -0.18,
+     "SOL": -0.78,
+     "BTC": -0.39,
+     "ETH": -0.86
     }
    }
   }
@@ -6715,7 +6721,7 @@
      "exit_due": "2027-01-02T23:45:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-01T23:45:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     }
@@ -6736,7 +6742,23 @@
     "SUI": 0.5349,
     "ETH": 1545.23
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "NEAR": 0.7,
+     "BTC": 0.45,
+     "BNB": 0.4,
+     "DOGE": 0.34,
+     "ADA": 0.41,
+     "AVAX": 0.43,
+     "BCH": 0.31,
+     "ATOM": -0.04,
+     "ETC": 0.13,
+     "APT": 0.49,
+     "OP": 0.49,
+     "SUI": 0.54,
+     "ETH": 0.3
+    }
+   }
   }
  },
  {
@@ -6905,7 +6927,23 @@
     "SUI": 0.5349,
     "ETH": 1545.23
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "BTC": 0.45,
+     "NEAR": 0.7,
+     "BNB": 0.4,
+     "DOGE": 0.34,
+     "ADA": 0.41,
+     "AVAX": 0.43,
+     "BCH": 0.31,
+     "ATOM": -0.04,
+     "ETC": 0.13,
+     "APT": 0.49,
+     "OP": 0.49,
+     "SUI": 0.54,
+     "ETH": 0.3
+    }
+   }
   }
  },
  {
@@ -6976,6 +7014,119 @@
     "LINK": 7.198,
     "BTC": 47309.9,
     "ETH": 1549.8
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270102T0001Z-day-ATOM",
+  "utc": "2027-01-02T00:01:00+00:00",
+  "market": "ATOM",
+  "markets": [
+   "ATOM",
+   "PEPE"
+  ],
+  "cause": "big_day",
+  "size": "strong",
+  "times_usual": null,
+  "source": "candles",
+  "moves": {
+   "ATOM": -5.54,
+   "PEPE": -6.18
+  },
+  "look": {
+   "looked_at": "2027-01-02T00:01:42.099924+00:00",
+   "minutes_after_alarm": 0.7,
+   "saw": {
+    "ATOM": {
+     "m5": -0.02,
+     "m15": 0.18,
+     "h1": -1.05,
+     "h4": -5.32,
+     "h24": -5.57,
+     "volume_times_usual": 3.2
+    },
+    "PEPE": {
+     "m5": -0.07,
+     "m15": -0.04,
+     "h1": -0.36,
+     "h4": -4.73,
+     "h24": -6.18,
+     "volume_times_usual": 1.3
+    },
+    "BTC": {
+     "m5": -0.01,
+     "m15": 0.1,
+     "h1": -0.41,
+     "h4": -3.5,
+     "h24": -4.05,
+     "volume_times_usual": 1.7
+    },
+    "ETH": {
+     "m5": 0.02,
+     "m15": -0.02,
+     "h1": -0.81,
+     "h4": -3.78,
+     "h24": -3.08,
+     "volume_times_usual": 1.7
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "NEAR": 0.168,
+     "TRX": 0.151,
+     "BCH": 0.128,
+     "DOGE": 0.113,
+     "ARB": 0.112
+    },
+    "firing": []
+   },
+   "did": "btc_gold_invvol fired on BTC, PAXG",
+   "trades": [
+    {
+     "key": "btc_gold_invvol|BTCUSDT|2027-01-01T23:00:00+00:00",
+     "rule": "btc_gold_invvol",
+     "sym": "BTCUSDT",
+     "side": "long",
+     "kind": "market",
+     "limit": null,
+     "signal_bar": "2027-01-01T23:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2027-01-02T00:01:42.099924+00:00",
+     "price_then": 47355.0,
+     "exit_due": "2027-02-02T00:00:00+00:00",
+     "hold_bars": 744,
+     "good_until": "2027-01-02T01:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "btc_gold_invvol|PAXGUSDT|2027-01-01T23:00:00+00:00",
+     "rule": "btc_gold_invvol",
+     "sym": "PAXGUSDT",
+     "side": "long",
+     "kind": "market",
+     "limit": null,
+     "signal_bar": "2027-01-01T23:00:00+00:00",
+     "tf": "1h",
+     "seen_at": "2027-01-02T00:01:42.099924+00:00",
+     "price_then": 3553.41,
+     "exit_due": "2027-02-02T00:00:00+00:00",
+     "hold_bars": 744,
+     "good_until": "2027-01-02T01:00:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "ATOM": 0.899,
+    "PEPE": 0.003489,
+    "BTC": 47355.0,
+    "ETH": 1549.55
    },
    "after": {}
   }
