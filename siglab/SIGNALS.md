@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 09:29 UTC
+Updated 2027-01-02 09:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -21,7 +21,7 @@ Updated 2027-01-02 09:29 UTC
 | BNBUSD S1 | 47 | -0.157 | -1.18 | 0.553 | PAPER |
 | BNBUSD S2 | 48 | 0.161 | 1.59 | 0.812 | PROMISING |
 | BNBUSD S3 | 45 | -0.251 | -2.02 | 0.511 | PAPER |
-| BNBUSD S4 | 48 | -0.238 | -2.13 | 0.583 | PAPER |
+| BNBUSD S4 | 49 | -0.226 | -2.06 | 0.592 | PAPER |
 | BNBUSD S5 | 28 | -0.041 | -0.27 | 0.679 | PAPER |
 | BNBUSD S6 | 35 | -0.004 | -0.03 | 0.686 | PAPER |
 | BNBUSD S7 | 24 | -0.116 | -0.67 | 0.625 | PAPER |
@@ -129,7 +129,7 @@ Updated 2027-01-02 09:29 UTC
 - 02 Jan 01:45 SUIUSD sell S4 @ 0.5313 SL 0.539386 → closed TP3 +0.91R. TP3 after 222 min (best 1.7R, worst -0.2R). Lesson so far: fib pullback with the trend: 358 closed, avg -0.01R, 66% won.
 - 02 Jan 01:45 SOLUSD sell S4 @ 58.14 SL 58.863 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 357 closed, avg -0.01R, 66% won.
 - 02 Jan 01:30 DOGEUSD sell S4 @ 0.04374 SL 0.044351 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 359 closed, avg -0.00R, 66% won.
-- 02 Jan 01:30 BNBUSD sell S4 @ 447.34 SL 451.29 → open
+- 02 Jan 01:30 BNBUSD sell S4 @ 447.34 SL 451.29 → closed TP2+BE +0.34R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 364 closed, avg +0.00R, 66% won.
 - 02 Jan 01:30 BTCUSD sell S4 @ 47110.0 SL 47641.99 → open
 - 02 Jan 01:00 XAGUSD sell S4 @ 42.17 SL 42.35 → open
 - 02 Jan 01:00 XAUUSD buy S3 @ 3571.0 SL 3563.86 → closed SL -1.03R. Stopped out after 104 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Lesson so far: stretch fade with the trend: 261 closed, avg -0.07R, 61% won.
