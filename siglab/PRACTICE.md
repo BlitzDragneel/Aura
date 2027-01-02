@@ -1,9 +1,9 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2027-01-02 00:46 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2027-01-02 01:01 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 936.26 USD** · today +0.00 USD from 0 closed trades · 3 open
-All trades: 71, 56% won, average -0.04R, t -0.45
+**Balance 925.51 USD** · today -10.75 USD from 1 closed trades · 3 open
+All trades: 72, 56% won, average -0.05R, t -0.61
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
@@ -12,8 +12,8 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 ## Open now
 
 - US30 BUY 0.09 lot, stretch fade, placed 30 Dec 16:01, entry 50223.5515625, SL 50097.21, targets [50234.85, 50252.62, 50296.99]
-- XAUUSD BUY 0.01 lot, stretch fade, placed 01 Jan 02:01, entry 3583.0, SL 3572.45, targets [3588.0, 3592.3, 3600.05]
 - XAGUSD SELL 0.01 lot, big move, placed 01 Jan 21:31, entry 42.25, SL 42.44, targets [42.17, 42.068, 41.706]
+- XAUUSD BUY 0.01 lot, stretch fade, placed 02 Jan 01:01, entry filling, SL 3563.86, targets [3572.79, 3575.56, 3584.62]
 
 ## What it has learned
 
@@ -22,7 +22,7 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 | trend pullback, with the trend | 12 | 67% | +0.04 | normal |
 | breakout, with the trend | 8 | 50% | -0.11 | half |
 | stretch fade, against the trend | 4 | 75% | +0.17 | normal |
-| stretch fade, with the trend | 7 | 57% | +0.24 | normal |
+| stretch fade, with the trend | 8 | 50% | +0.09 | normal |
 | fib pullback, against the trend | 4 | 50% | +0.02 | normal |
 | fib pullback, with the trend | 12 | 58% | -0.05 | half |
 | session drive, against the trend | 3 | 33% | -0.50 | normal |
@@ -36,6 +36,7 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 
 ## Closed trades, newest first
 
+- 02 Jan 00:53 XAUUSD BUY 0.01 lot: SL, -108 pips, -10.75 USD. In because: stretched far below its 4-hour average. Stopped out after 1371 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 261 closed, avg -0.07R, 61% won.
 - 01 Jan 15:59 XAGUSD SELL 0.01 lot: TP1+BE, +0 pips, +0.17 USD. In because: New York open drive. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 170 closed, avg -0.08R, 65% won.
 - 01 Jan 12:47 BTCUSD BUY 0.01 lot: TP1+BE, +81 pips, +0.81 USD. In because: pulled back half of a strong up-leg. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 355 closed, avg -0.01R, 66% won.
 - 31 Dec 09:19 BTCUSD BUY 0.01 lot: TP1+BE, +113 pips, +1.13 USD. In because: with the 3-day drift. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 338 closed, avg -0.03R, 67% won.
@@ -95,10 +96,10 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 - 23 Dec 07:42 XAUUSD SELL 0.01 lot: SL, -79 pips, -7.91 USD. In because: with the 3-day drift. Stopped out after 40 min. Lesson so far: daily bias with the trend: 267 closed, avg -0.06R, 66% won.
 - 23 Dec 07:24 XAGUSD SELL 0.01 lot: TP2+BE, +9 pips, +4.67 USD. In because: closed below the last 4 hours' low on a wide bar. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 291 closed, avg +0.08R, 73% won.
 - 23 Dec 05:53 XAUUSD BUY 0.01 lot: TP3, +66 pips, +6.65 USD. In because: stretched far below its 4-hour average. TP3 after 51 min (best 1.2R, worst -0.1R). Lesson so far: stretch fade against the trend: 284 closed, avg -0.05R, 66% won.
-- 23 Dec 03:25 BTCUSD BUY 0.01 lot: TP2+BE, +126 pips, +1.26 USD. In because: stretched far below its 4-hour average. Reached TP2 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade with the trend: 197 closed, avg +0.03R, 65% won.
 
 ## Not taken, newest first
 
+- 02 Jan 01:01 XAGUSD-S4: already in a trade on this market
 - 02 Jan 00:46 XAGUSD-S7: already in a trade on this market
 - 02 Jan 00:46 XAUUSD-S7: already in a trade on this market
 - 02 Jan 00:16 BTCUSD-S2: three trades already open
@@ -128,4 +129,3 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 - 31 Dec 07:31 BTCUSD-S1: already in a trade on this market
 - 31 Dec 07:31 XAUUSD-S5: already in a trade on this market
 - 31 Dec 07:01 XAGUSD-S6: stop too wide for this account: 0.01 lot would risk 18.90 USD
-- 31 Dec 03:01 XAGUSD-S7: benched: big move against the trend keeps losing

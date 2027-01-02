@@ -5676,3 +5676,11 @@ Market now: trend up, volatility low, Asia session
 ⚡ Silver: BIG MOVE under way right now (moved -0.14 in the last hour, twice its normal hourly range), price ~42.14
 Market now: trend up, volatility low, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.44R). Logged and scored anyway.
+
+## 2027-01-02 01:01:06 UTC
+📣 Bitcoin hold: CONFIRMED long at 46,800.20. rule btc_gold_invvol (grade B) called long at 2027-01-01T23:00 UTC
+
+## 2027-01-02 01:01:16 UTC
+⚡ Silver: PULLBACK in a strong move right now (bounced back half of a strong down-leg), price ~42.17
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).

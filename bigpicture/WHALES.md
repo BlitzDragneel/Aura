@@ -1,14 +1,16 @@
 # Whale watch
 
-Updated 2027-01-02 00:46 UTC. A burst means a big player or news just hit the market. It does not say which way price goes next.
+Updated 2027-01-02 01:01 UTC. A burst means a big player or news just hit the market. It does not say which way price goes next.
 
 Tested on Bitcoin: after a burst the next 4 hours were big 36-40% of the time (21% normally), but price went further the same way only 46% of the time.
 
 | When (UTC) | Market | Move in 5 min | Volume vs normal | Next 4h |
 |---|---|---|---|---|
+| 01-02 00:54 | Silver | DOWN 0.14% | 32x ($0.2M) | waiting |
+| 01-02 00:53 | Gold | DOWN 0.12% | 50x ($2.1M) | waiting |
 | 01-01 21:07 | Bitcoin | DOWN 0.71% | 18x ($156.9M) | waiting |
-| 01-01 20:53 | Silver | DOWN 0.12% | 41x ($0.2M) | waiting |
-| 01-01 20:53 | Gold | DOWN 0.06% | 21x ($0.8M) | waiting |
+| 01-01 20:53 | Silver | DOWN 0.12% | 41x ($0.2M) | normal (0.52%), went further |
+| 01-01 20:53 | Gold | DOWN 0.06% | 21x ($0.8M) | normal (0.39%), went further |
 | 01-01 14:33 | Bitcoin | DOWN 0.5% | 12x ($120.6M) | normal (1.14%), did not go further |
 | 12-31 14:53 | Bitcoin | DOWN 0.66% | 8x ($150.9M) | BIG (3.93%), went further |
 | 12-31 14:12 | Silver | UP 0.54% | 9x ($2.1M) | BIG (2.47%), did not go further |
@@ -29,11 +31,9 @@ Tested on Bitcoin: after a burst the next 4 hours were big 36-40% of the time (2
 | 12-29 13:02 | Silver | DOWN 0.42% | 18x ($2.0M) | BIG (2.79%), went further |
 | 12-29 10:32 | Gold | DOWN 0.2% | 11x ($4.5M) | normal (0.67%), went further |
 | 12-29 08:42 | Silver | UP 0.4% | 10x ($0.9M) | normal (1.56%), did not go further |
-| 12-29 01:04 | Silver | UP 0.57% | 10x ($1.1M) | normal (1.53%), went further |
-| 12-28 23:32 | Bitcoin | UP 0.55% | 9x ($128.9M) | normal (1.27%), went further |
 
 Bitcoin live record: 20 scored, 10% big, 40% went further.
 
-Gold live record: 21 scored, 19% big, 38% went further.
+Gold live record: 22 scored, 18% big, 41% went further.
 
-Silver live record: 19 scored, 32% big, 37% went further.
+Silver live record: 20 scored, 30% big, 40% went further.
