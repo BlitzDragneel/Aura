@@ -5711,3 +5711,8 @@ Calls come only from tested rules. WATCH = something to watch, direction unknown
 ⚡ Gold: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~3566.1
 Market now: trend down, volatility low, London session
 ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
+
+## 2027-01-02 12:31:09 UTC
+⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~42.12
+Market now: trend down, volatility normal, London session
+ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
