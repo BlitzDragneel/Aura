@@ -1,4 +1,4 @@
-Updated 2027-01-02 01:45 UTC - paper only, no keys, no real orders
+Updated 2027-01-02 02:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2027-01-02 01:45 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2027-01-02T00:00:00+00:00",
+ "last_bar": "2027-01-02T01:00:00+00:00",
  "resting_orders": [
   {
    "id": "2bb7f05b52684879",
@@ -140,6 +140,44 @@ Updated 2027-01-02 01:45 UTC - paper only, no keys, no real orders
     "gain": "no target: sells after 24 hours",
     "risk": "5.00 dollars of pretend money in it",
     "record": "114 won, 176 lost, -1.48% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   }
+  },
+  {
+   "id": "18dd9b2b23bd4fe6",
+   "strategy": "panic5m_watch",
+   "sym": "APTUSDT",
+   "side": "long",
+   "kind": "limit",
+   "qty": 16.688491,
+   "price": 0.29960768,
+   "placed_at": "2027-01-02T01:50:00+00:00",
+   "expires_at": "2027-01-02T02:05:00+00:00",
+   "hold_bars": 288,
+   "stop_price": 0.14980384,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "signal_bar": "2027-01-02T01:45:00+00:00",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "pending",
+   "note": "r288 -5.20% <= own q10 -4.82%; sigma 0.339%",
+   "valid_for_bars": 3,
+   "ref_price": 0.3037,
+   "tf": "5m",
+   "src_tf": "5m",
+   "written_at": "2027-01-02T02:01:25.058800+00:00",
+   "plan": {
+    "written": "2027-01-02T02:01:25.058816+00:00",
+    "enters": "if it falls to 0.2996 before Jan 1, 10:05 PM",
+    "why": "fell 5.2% in 24 hours, among its own worst tenth of days (4.8% or more). Such falls often overshoot",
+    "out": "at 0.1498 (-50%), an emergency stop",
+    "gain": "no target: sells after 24 hours",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "77 won, 152 lost, -2.01% average",
     "holds": "price should be higher when the time is up",
     "level": null
    }
@@ -1216,71 +1254,76 @@ Updated 2027-01-02 01:45 UTC - paper only, no keys, no real orders
  "today_pnl_paper": -2.23392,
  "recent_log": [
   {
-   "t": "2027-01-02T01:45:50Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "ATOMUSDT",
-   "note": "the rule already holds this coin (as in the research)"
+   "t": "2027-01-02T02:01:26Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h3",
+   "sym": "MERLUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
   },
   {
-   "t": "2027-01-02T01:45:50Z",
-   "event": "ignored_busy",
-   "rule": "panic5m_watch",
-   "sym": "DOGEUSDT",
-   "note": "the rule already holds this coin (as in the research)"
+   "t": "2027-01-02T02:01:26Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h3",
+   "sym": "IMXUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
   },
   {
-   "t": "2027-01-02T01:45:50Z",
-   "event": "expired",
-   "order": "537c49ec53d0477d",
-   "sym": "APTUSDT",
-   "strategy": "panic5m_watch",
-   "price": 0.29862754
-  },
-  {
-   "t": "2027-01-02T01:45:50Z",
+   "t": "2027-01-02T02:01:27Z",
    "event": "ignored_busy",
    "rule": "panic15m_watch",
    "sym": "1000PEPEUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-02T01:45:50Z",
+   "t": "2027-01-02T02:01:27Z",
    "event": "ignored_busy",
    "rule": "panic15m_watch",
    "sym": "APTUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-02T01:45:50Z",
+   "t": "2027-01-02T02:01:27Z",
    "event": "ignored_busy",
    "rule": "panic15m_watch",
    "sym": "ATOMUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-02T01:45:50Z",
+   "t": "2027-01-02T02:01:27Z",
    "event": "ignored_busy",
    "rule": "panic15m_watch",
    "sym": "DOGEUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-02T01:45:50Z",
+   "t": "2027-01-02T02:01:27Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "1000PEPEUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-02T01:45:50Z",
+   "t": "2027-01-02T02:01:27Z",
+   "event": "ignored_busy",
+   "rule": "panic5m_watch",
+   "sym": "APTUSDT",
+   "note": "the rule already holds this coin (as in the research)"
+  },
+  {
+   "t": "2027-01-02T02:01:27Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "ATOMUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-02T01:45:50Z",
+   "t": "2027-01-02T02:01:27Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "DOGEUSDT",
