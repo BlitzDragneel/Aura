@@ -31,4 +31,32 @@ def test_bad_input():
     assert c.post("/auditor/parse", json=dict(text="hello")).status_code == 422
     r = c.post("/auditor/score", json=dict(signals=[dict(symbol="XAUUSD", side="up", logged_ms=1)])).json()
     assert r["scored"][0]["status"] == "error"
-    assert c.post("/auditor/risk", json=dict(balance=500, positions=[dict(symbol="XAUUSD", lots=0.1)])).json()["by_symbol"][0]["usd_per_1_move"] == 10
+    assert c.post("/auditor/risk", json=dict(balance=500, positions=[dict(symbol="XAUUSD", side="buy", lots=0.1)])).json()["by_symbol"][0]["usd_per_1_move"] == 10
+
+
+def test_risk_invalid_requests_fail_closed_before_market_data():
+    class ForbiddenPrices:
+        def bars(self, *args):
+            raise AssertionError("invalid request attempted market-data read")
+    app = FastAPI()
+    app.include_router(router(None, ForbiddenPrices()))
+    c = TestClient(app)
+    valid = dict(symbol="XAUUSD", side="buy", lots=0.1)
+    for sym in ("USDJPY", "GBPJPY", "DOGEUSDT"):
+        r = c.post("/auditor/risk", json=dict(balance=500, positions=[dict(valid, symbol=sym)]))
+        assert r.status_code == 422 and "unavailable" in r.json()["detail"]
+    for p in (dict(valid, side="up"), dict(valid, lots=-1), dict(valid, lots=True),
+              dict(valid, lots=0), dict(symbol="XAUUSD", lots=0.1), None):
+        assert c.post("/auditor/risk", json=dict(balance=500, positions=[p])).status_code == 422
+    assert c.post("/auditor/risk", json=dict(balance=-500, positions=[valid])).status_code == 422
+    for invalid in ("NaN", "Infinity", "-Infinity"):
+        raw = '{"balance":500,"positions":[{"symbol":"XAUUSD","side":"buy","lots":' + invalid + '}]}'
+        assert c.post("/auditor/risk", content=raw, headers={"content-type":"application/json"}).status_code == 422
+    assert c.post("/auditor/risk", json=dict(balance=500, positions=[valid] * 101)).status_code == 422
+
+
+def test_risk_valid_per_symbol_is_estimate_and_not_liquidation():
+    c = client()
+    r = c.post("/auditor/risk", json=dict(balance=500, positions=[dict(symbol="XAUUSD", side="sell", lots=0.1)])).json()
+    assert r["estimate_only"] is True and r["balance_currency"] == "USD"
+    assert "Not a liquidation" in r["note"] and r["by_symbol"][0]["move_to_lose_balance"] == 50

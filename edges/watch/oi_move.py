@@ -58,11 +58,23 @@ def candles(c, okx):
 
 def signal(oi: pd.Series, k: pd.DataFrame):
     """Returns dict for the last closed bar, or None when history is too short."""
+    if oi.empty or len(k) < 17 or not k.index.is_unique or not oi.index.is_unique:
+        return None
+    t = int(k.index[-1])
+    if tuple(k.index[-17:]) != tuple(range(t-16*M15,t+M15,M15)):
+        return None
+    if not np.isfinite(k.iloc[-17:][["o","h","l","c"]].to_numpy()).all() or (k.iloc[-17:][["o","h","l","c"]] <= 0).any().any():
+        return None
+    # Publication lag is modelled at 5m. For the current bar require an actual
+    # observation available by its close, not a stale forward-filled OI value.
+    known = oi.index + 300_000
+    if not any((known >= t) & (known < t + M15)):
+        return None
     g = oi.copy()
     g.index = (g.index + 300_000) // M15 * M15            # known 5 min after its stamp; bar that contains that moment
     g = np.log(g.groupby(level=0).last())
     grid = pd.RangeIndex(int(g.index[0]), int(k.index[-1]) + M15, M15)
-    g = g.reindex(grid).ffill()
+    g = g.reindex(grid).ffill(limit=1)
     doi = g - g.shift(16)
     if doi.notna().sum() < 336:
         return None
@@ -89,25 +101,51 @@ def step(asset, root: Path, c):
     o = st.get("open")
     if o:  # manage the paper trade on closed bars after its entry
         if o.get("entry") is None:
-            nb = k[k.index > o["bar"]]
-            if len(nb):
+            nb = k[k.index == o["bar"] + M15]
+            if len(nb) == 1 and np.isfinite(nb.o.iloc[0]) and nb.o.iloc[0] > 0:
+                o.pop("settlement_pending", None)
                 o["entry"], o["entry_t"] = float(nb.o.iloc[0]), int(nb.index[0])
                 o["stop"], o["target"] = o["entry"] - o["dir"] * 1.5 * o["atr"], o["entry"] + o["dir"] * 3 * o["atr"]
+            elif len(k) and int(k.index[-1]) >= o["bar"] + M15:
+                o["settlement_pending"] = "missing_exact_next_bar"
         if o.get("entry") is not None:
-            for t, b in k[k.index >= o["entry_t"]].iterrows():
+            due = o["entry_t"] + 16 * M15
+            last = min(due, int(k.index[-1])) if len(k) else o["entry_t"] - 1
+            for t in range(o["entry_t"], last + 1, M15):
+                if t not in k.index:
+                    o["settlement_pending"] = "missing_exact_deadline_bar" if t == due else "missing_stop_path"
+                    break
+                b = k.loc[t]
+                if not isinstance(b, pd.Series) or any(not np.isfinite(b.get(v, np.nan)) or b[v] <= 0 for v in ("o","h","l","c")):
+                    o["settlement_pending"] = "missing_stop_path"
+                    break
                 ex = None
-                if (o["dir"] == 1 and b.l <= o["stop"]) or (o["dir"] == -1 and b.h >= o["stop"]):
+                # The scheduled exit occurs at the opening of this bar, before
+                # that bar's subsequent extremes. Never fabricate a late fill.
+                if t > due:
+                    o["settlement_pending"] = "missing_exact_deadline_bar"
+                    break
+                if t == due:
+                    ex, why = b.o, "time"
+                elif (o["dir"] == 1 and b.l <= o["stop"]) or (o["dir"] == -1 and b.h >= o["stop"]):
                     ex, why = o["stop"], "stop"
                 elif t > o["entry_t"] and ((o["dir"] == 1 and b.h >= o["target"]) or (o["dir"] == -1 and b.l <= o["target"])):
                     ex, why = o["target"], "target"
-                elif t >= o["entry_t"] + 16 * M15:
-                    ex, why = b.o, "time"
-                if ex is not None:
-                    o.update(exit=float(ex), exit_t=int(t), why=why, net_pct=round((o["dir"] * (ex - o["entry"]) / o["entry"] - 2 * cost) * 100, 3))
+                if ex is not None and np.isfinite(ex) and ex > 0:
+                    o.pop("settlement_pending", None)
+                    o.update(exit=float(ex), exit_t=int(t), why=why, net_pct=round(float((o["dir"] * (ex - o["entry"]) / o["entry"] - 2 * cost) * 100), 3))
                     st["closed"].append(o)
                     msgs.append(f"🧪 {name} watch-list paper trade closed ({why}): {o['net_pct']:+.2f}% after costs")
                     st["open"] = None
                     break
+    o = st.get("open")
+    if o and o.get("settlement_pending"):
+        deadline = (o["entry_t"] + 16*M15) if o.get("entry") is not None else (o["bar"] + M15)
+        if int(time.time()*1000) >= deadline + 86_400_000:
+            # An unfilled or unobservable path is not a win/loss. Preserve the
+            # original evidence and terminal unknown status without a price.
+            st.setdefault("unverified", []).append(dict(o,unverified_at=int(time.time()*1000)))
+            st["open"] = None
     sg = signal(oi, k)
     st["last"] = dict(sg or {}, oi_source=src, checked=int(time.time() * 1000))
     if sg and sg["dir"] and st.get("open") is None and sg["bar"] > st.get("last_bar", 0):
@@ -116,15 +154,19 @@ def step(asset, root: Path, c):
         st["open"]["plan"] = plans.make(pd.Timestamp.now(tz="UTC").isoformat(), f"at the next 15-minute candle's first price, near {at:,.2f}",
                                         f"open bets jumped to {sg['z_oi']} times their usual change while price moved {sg['r4_pct']:+.2f}% in 4 hours. New money may keep pushing the same way", f"at {at - up * 1.5 * sg['atr']:,.2f}",
                                         f"at {at + up * 3 * sg['atr']:,.2f}, or after 4 hours", "half of what it hopes to gain, no size set", [x.get("net_pct") for x in st["closed"]], "price should go further the same way")
-        side = "BUY" if sg["dir"] == 1 else "SELL"
-        msgs.append(f"🧪 {name} WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z {sg['z_oi']}) while price moved "
-                    f"{sg['r4_pct']:+.2f}% in 4h → {side} near {sg['close']:,.2f}, stop {sg['close'] - sg['dir'] * 1.5 * sg['atr']:,.2f}, "
-                    f"target {sg['close'] + sg['dir'] * 3 * sg['atr']:,.2f}, 4h max.")
+        way = "up" if sg["dir"] == 1 else "down"
+        opened = pd.Timestamp(sg["bar"], unit="ms", tz="UTC")
+        seen = opened.strftime("%d %b %H:%M UTC")
+        closed = (opened + pd.Timedelta(minutes=15)).strftime("%d %b %H:%M UTC")
+        observed = pd.Timestamp.now(tz="UTC").strftime("%d %b %H:%M:%S UTC")
+        msgs.append(f"🧪 {name} research observation, not an entry; fill pending. Grade C, paper only, not a passed rule (it failed on other markets). "
+                    f"Open interest jumped (z {sg['z_oi']}) while price moved {sg['r4_pct']:+.2f}% in 4h; the rule leans {way}. "
+                    f"15m candle opened {seen}, closed {closed}; recorded observation {observed}. Reference close {sg['close']:,.2f}, source {src}, instrument {okx}. Paper-only next-bar simulation, not a live quote.")
     if sg:
         st["last_bar"] = sg["bar"]
     cl = st["closed"]
     st["record"] = dict(n=len(cl), mean_pct=round(float(np.mean([x["net_pct"] for x in cl])), 3) if cl else None,
-                        wins=sum(x["net_pct"] > 0 for x in cl), note="grade C watch list (E143/E144); ~50 closed trades needed for a verdict")
+                        wins=sum(int(x["net_pct"] > 0) for x in cl), note="grade C watch list (E143/E144); ~50 closed trades needed for a verdict")
     sf.write_text(json.dumps(st, indent=1))
     return msgs, st
 

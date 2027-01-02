@@ -1,5 +1,6 @@
 """Paper honesty fields: a run that wakes up late must say so and note the price it could really have got."""
 import pandas as pd
+import pytest
 
 from edges.bots import live
 from edges.bots.core import Signal
@@ -9,8 +10,10 @@ from edges.tests_bots.test_runner_tf import Clock, config, rule
 H = pd.Timedelta(hours=1)
 
 
-def test_late_run_records_when_it_acted_and_the_reachable_price(monkeypatch, bots_home):
+@pytest.mark.parametrize("source",["synthetic",None])
+def test_late_run_records_when_it_acted_and_the_reachable_price(monkeypatch, bots_home,source):
     fr = F.bars("1h")
+    if source: fr.attrs["source"] = source
     at = fr.index[300]
     fr.loc[fr.index[300], "c"] = 100.0
     fr.loc[fr.index[306], "c"] = 104.0                      # what the coin costs when the run finally wakes, 6 hours on
@@ -31,4 +34,8 @@ def test_late_run_records_when_it_acted_and_the_reachable_price(monkeypatch, bot
     r.cycle()
     c = r.state.d["closed"][-1]
     assert c["exit"] == 110.0 and c["exit_reach_price"] == 101.0 and 300 <= c["exit_late_min"] < 301
-    assert c["pnl_usdt"] > 0 > c["pnl_reach_usdt"]          # a paper win that nobody could have had
+    assert c["pnl_usdt"] > 0
+    if source:
+        assert c["pnl_reach_usdt"] < 0
+    else:
+        assert "pnl_reach_usdt" not in c  # unverified cross-source or unknown-source comparisons cannot be scored

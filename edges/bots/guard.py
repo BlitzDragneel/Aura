@@ -3,7 +3,9 @@
 Mode ladder: paper (default, no exchange orders) -> testnet (needs testnet keys; rule status testnet|live) -> live
 (rule status "live" in approved.json AND config live:true AND env OMEGA_LIVE=I_UNDERSTAND_REAL_MONEY AND a key that
 cannot withdraw)."""
+import math
 import os
+from numbers import Real
 from edges.bots.config import path
 from edges.bots.core import liquidation_distance, stop_inside_liquidation
 
@@ -84,6 +86,58 @@ def protective_stop(cfg, rule_stop, leverage, mode=None):
     return None if s is None else min(float(s), cap)
 
 
+def _number(value, low=None, high=None, whole=False, strict_low=False):
+    """Finite real scalar, not a boolean or an implicitly coerced string."""
+    if isinstance(value, bool) or not isinstance(value, Real):
+        return False
+    try:
+        if not math.isfinite(value):
+            return False
+        if whole and value != int(value):
+            return False
+        if low is not None and (value <= low if strict_low else value < low):
+            return False
+        if high is not None and value >= high:
+            return False
+    except (TypeError, ValueError, OverflowError):
+        return False
+    return True
+
+
+def _numeric_refusals(g, mode, rule, order, book):
+    """Reject malformed risk evidence before any comparisons or division."""
+    why = []
+    fields = ((order, "leverage", 1, None, True, False),
+              (order, "margin_usdt", 0, None, False, True),
+              (order, "notional", 0, None, False, True),
+              (book, "open_count", 0, None, True, False),
+              (book, "day_pnl_usdt", None, None, False, False),
+              (g, "hard_max_leverage", 1, None, True, False),
+              (g, "max_margin_usdt", 0, None, False, False),
+              (g, "max_open_positions", 0, None, True, False),
+              (g, "daily_loss_limit_usdt", 0, None, False, False),
+              (g, "liq_buffer", 0, 1, False, False))
+    for data, name, low, high, whole, strict_low in fields:
+        if not _number(data.get(name), low, high, whole, strict_low):
+            why.append(f"invalid or missing numeric {name}; finite, valid value required")
+    if not _number((rule or {}).get("max_leverage", 1), 1, whole=True):
+        why.append("invalid rule max_leverage")
+    if g.get("max_risk_usdt") is not None and not _number(g["max_risk_usdt"], 0):
+        why.append("invalid max_risk_usdt")
+    if mode == "live" and not _number(g.get("live_liq_buffer", 0.02), 0, 1):
+        why.append("invalid live_liq_buffer")
+    sp = order.get("stop_pct")
+    if sp is not None and not _number(sp, 0, strict_low=True):
+        why.append("invalid stop_pct; finite positive stop required")
+    if not isinstance(order.get("sym"), str) or not order["sym"].strip():
+        why.append("invalid or missing symbol")
+    symbols = book.get("open_symbols")
+    if not isinstance(symbols, (set, frozenset, list, tuple)) or any(
+            not isinstance(x, str) or not x.strip() for x in symbols):
+        why.append("invalid or missing open_symbols")
+    return why
+
+
 def order_refusals(cfg, mode, rule, order, book):
     """order: dict(sym, leverage, margin_usdt, notional, stop_pct, reduce_only)
     book:  dict(open_count, open_symbols, day_pnl_usdt)"""
@@ -92,8 +146,13 @@ def order_refusals(cfg, mode, rule, order, book):
     if killed():
         why.append("the kill switch is on")
     why += rule_refusals(cfg, mode, rule)
-    if order.get("reduce_only"):
-        return []                       # closing a position is always allowed (even with the kill switch on)
+    if order.get("reduce_only") is True:
+        return []                       # a genuine reduce-only close remains allowed; broker must enforce it
+    if "reduce_only" in order and type(order["reduce_only"]) is not bool:
+        why.append("invalid reduce_only flag")
+    invalid = _numeric_refusals(g, mode, rule, order, book)
+    if invalid:
+        return why + invalid
     L = order["leverage"]
     lmax = min(int(g["hard_max_leverage"]), int((rule or {}).get("max_leverage", 1)))
     if L < 1 or L > lmax:

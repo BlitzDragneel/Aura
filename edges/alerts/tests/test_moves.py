@@ -142,7 +142,7 @@ def test_a_stall_is_told_once_and_only_after_the_trade_was_ahead(tmp_path, monke
     assert len(m) == told
     if told:
         x = m[0]["text"]
-        assert "SOL long: no new best close for 6 hours" in x and "best price 106.10 (+6.10%), now 100.20 (+0.20%)" in x and "TP1" in x and "Stop loss" in x and "Information only" in x
+        assert "SOL long: no new best close for 6 hours" in x and "best price 106.10 (+6.10%), recorded comparison 100.20 (+0.20%)" in x and "TP1" in x and "Actual emergency stop" in x and "Information only" in x
     assert len(s(P.run(tmp_path, T0 + dt.timedelta(hours=8)))) == told
 
 

@@ -110,7 +110,7 @@ def closes(t, L):
 
 def lines(t, L, clock, indent="  ", move=None):
     """the block under a new trade"""
-    side = "BUY" if t.get("side", "long") == "long" else "SELL"
+    side = "Paper long" if t.get("side", "long") == "long" else "Paper short"
     out = [f"{side}, entry: {px(t['entry'])}"]
     if L is None:
         stop, kind, _ = own(t)
@@ -128,12 +128,13 @@ def lines(t, L, clock, indent="  ", move=None):
 
 def short(t, L, clock):
     """one trade in two lines, for a run that opened many"""
-    side = "BUY" if t.get("side", "long") == "long" else "SELL"
+    side = "Paper long" if t.get("side", "long") == "long" else "Paper short"
     if L is None:
         return f"{side} {px(t['entry'])}, stop loss {px(own(t)[0]) if own(t)[0] else 'not measured'}, TP1 to TP3 not measured, time out {ends(t, clock)}"
-    g = lambda mine: "" if mine else " (guide)"
-    return (f"{side} {px(t['entry'])}, stop loss {px(L['stop'])}{g(L['stop_own'] and L['stop_kind'] != 'emergency')}, TP1 {px(L['tp'][0])}, TP2 {px(L['tp'][1])}, TP3 {px(L['tp'][2])}"
-            f"{g(L['goal_own'])}, time out {ends(t, clock)}")
+    stop = (f"actual emergency stop {px(L['emergency'])}, guide stop {px(L['stop'])}" if L.get("emergency")
+            else f"stop {px(L['stop'])} ({'actual' if L['stop_own'] else 'guide only'})")
+    tps = ", ".join(f"TP{i+1} {px(v)} ({'actual target' if i==2 and L['goal_own'] else 'guide only'})" for i,v in enumerate(L["tp"]))
+    return f"{side} {px(t['entry'])}, {stop}, {tps}, time out {ends(t, clock)}"
 
 
 # ---------------------------------------------------------------- what price touched
@@ -179,7 +180,7 @@ def reached(r):
     if not r["order"]:
         return "On the way it touched none of the levels" + (" in the prices there were." if holes else ".") + holes
     L = r["levels"]
-    names = {"stop": "the stop loss" if L.get("stop_own") and L.get("stop_kind") != "emergency" else "the guide stop", "tp1": "TP1", "tp2": "TP2", "tp3": "TP3"}
+    names = {"stop": "the stop loss" if L.get("stop_own") and L.get("stop_kind") != "emergency" else "the guide stop", "tp1": "guide TP1", "tp2": "guide TP2", "tp3": "actual TP3 target" if L.get("goal_own") else "guide TP3"}
     o = [names[x] for x in r["order"]]
     s = "On the way it touched " + (o[0] if len(o) == 1 else f"{o[0]} first, then {', '.join(o[1:])}") + "."
     return s + (f" Two came within {'an hour' if r.get('unclear_bar', r.get('bar')) == '1h' else '5 minutes'}, so the stop is counted first." if r.get("unclear") else "") + holes

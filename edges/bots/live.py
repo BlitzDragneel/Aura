@@ -83,12 +83,39 @@ class PaperBroker:
         step = tf_delta(o.get("tf", "1h"))
         d = self.frame(o["sym"], o.get("tf", "1h"))
         sb = ts(o["signal_bar"])
+        expires = ts(o["expires_at"])
+        unfilled = dict(state="expired" if now >= expires else "open")
+        # In paper catch-up, placed_at is the simulated signal time. It is not
+        # evidence the order existed then. A complete candle can establish a
+        # crossing only if the order was already written at its open.
+        try:
+            wrote = ts(o.get("written_at"))
+        except (ValueError, TypeError, OverflowError):
+            return dict(unfilled, reason="unknown_order_write_clock")
+        if pd.isna(wrote) or wrote.tzinfo is None:
+            return dict(unfilled, reason="unknown_order_write_clock")
+        if wrote >= expires:
+            return dict(unfilled, reason="order_written_at_or_after_expiry")
+        if wrote > now:
+            return dict(unfilled, reason="not_yet_written")
         if d is not None:
-            seg = d[(d.index > sb) & (d.index <= sb + o["valid_for_bars"] * step) & (d.index + step <= now)]
-            hit = seg[seg.l < o["price"]] if o["side"] == "long" else seg[seg.h > o["price"]]
-            if len(hit):
-                return dict(state="filled", price=o["price"], qty=o["qty"], fill_bar=iso(hit.index[0]))
-        return dict(state="expired" if now >= ts(o["expires_at"]) else "open")
+            first = sb + step
+            # A limit written during a candle begins at the next whole candle.
+            if wrote > first:
+                first += ((wrote - first + step - pd.Timedelta(nanoseconds=1)) // step) * step
+            last = min(sb + o["valid_for_bars"] * step, min(now, expires) - step)
+            # A missing earlier eligible candle makes first fill unknowable.
+            # Never jump over the missing interval and credit a later crossing.
+            field = "l" if o["side"] == "long" else "h"
+            for at in pd.date_range(first, last, freq=step):
+                if at not in d.index:
+                    return dict(unfilled, reason="missing_entry_path")
+                v = d.loc[at, field]
+                if not np.isscalar(v) or not np.isfinite(v) or v <= 0:
+                    return dict(unfilled, reason="invalid_entry_path")
+                if (o["side"] == "long" and v < o["price"]) or (o["side"] == "short" and v > o["price"]):
+                    return dict(state="filled", price=o["price"], qty=o["qty"], fill_bar=iso(at))
+        return unfilled if d is not None else dict(unfilled, reason="missing_entry_path")
 
     def cancel_entry(self, o):
         return {"paper": "cancelled"}
@@ -97,12 +124,22 @@ class PaperBroker:
         """(alive, exit_price, reason) — the stop judged on intrabar extremes, as in the backtest."""
         step = tf_delta(p.get("tf", "1h"))
         d = self.frame(p["sym"], p.get("tf", "1h"))
-        if d is None or p.get("stop_price") is None:
+        if p.get("stop_price") is None:
             return True, None, ""
         first = ts(p["entry_bar"]) if p["entry_kind"] == "limit" else ts(p["entry_bar"]) + step
-        seg = d[(d.index >= first) & (d.index + step <= now)]
+        # No stop occurring after the scheduled time exit can override it on catch-up.
+        cutoff = min(now, ts(p["exit_due"]))
         sp = p["stop_price"]
-        for t, r in seg.iterrows():
+        if d is not None and d.attrs.get("source") and p.get("entry_source") and d.attrs["source"] != p["entry_source"]:
+            return True, None, "source_mismatch"
+        for t in pd.date_range(first, cutoff - step, freq=step):
+            if d is None or t not in d.index:
+                return True, None, "missing_stop_path"
+            r = d.loc[t]
+            if not isinstance(r, pd.Series) or any(not np.isfinite(r.get(k, np.nan)) or r[k] <= 0 for k in ("o", "h", "l", "c")):
+                return True, None, "missing_stop_path"
+            if r.l > r.h:
+                return True, None, "invalid_stop_path"
             if (p["side"] == "long" and r.l <= sp) or (p["side"] == "short" and r.h >= sp):
                 gap = t > first and ((p["side"] == "long" and r.o < sp) or (p["side"] == "short" and r.o > sp))
                 return False, float(r.o if gap else sp), "stop"
@@ -112,11 +149,30 @@ class PaperBroker:
         tf = p.get("tf", "1h")
         d = self.frame(p["sym"], tf)
         xb = ts(p["exit_due"]) - tf_delta(tf)
-        if d is not None:
-            c = d.c[(d.index <= xb)].dropna()
-            if len(c):
-                return float(c.iloc[-1])
-        return self.price(p["sym"], tf)
+        # A timeout must use the exact completed deadline bar. Never substitute an
+        # earlier/stale or later candle and book it as the scheduled execution.
+        if d is not None and now >= ts(p["exit_due"]) and xb in d.index:
+            if d.attrs.get("source") and p.get("entry_source") and d.attrs["source"] != p["entry_source"]:
+                return None
+            c = d.loc[xb, "c"]
+            if np.isscalar(c) and np.isfinite(c) and c > 0:
+                return float(c)
+        return None
+
+    def kill_price(self, p, now):
+        tf = p.get("tf", "1h")
+        d = self.frame(p["sym"], tf)
+        step = tf_delta(tf)
+        if d is None:
+            return None
+        source = d.attrs.get("source")
+        if source and p.get("entry_source") and source != p["entry_source"]:
+            return None
+        c = d.c[(d.index + step <= now)].dropna()
+        if not len(c) or now - (c.index[-1] + step) > step:
+            return None
+        px = float(c.iloc[-1])
+        return px if np.isfinite(px) and px > 0 else None
 
     def kill_all(self, state):
         return [dict(sym=s, ok=True) for s in state.open_symbols()]
@@ -249,16 +305,30 @@ class ExchangeBroker:
         return self.api.day_pnl()
 
 
+def assert_state_mode(state, mode):
+    """Do not send broker operations for an active ledger from another mode."""
+    if state.orders or state.positions:
+        recorded_mode = state.d.get("mode")
+        if recorded_mode != mode and (recorded_mode is not None or mode != "paper"):
+            raise SystemExit("refused to start: active state belongs to another or unknown execution mode")
+        if mode != "paper" and any((not isinstance(x.get("exchange_ids"), dict) or x["exchange_ids"].get("paper") is True)
+                                       for x in list(state.orders.values()) + list(state.positions.values())):
+            raise SystemExit("refused to start: active rows are not a verified nonpaper ledger")
+        if mode == "paper" and any(isinstance(x.get("exchange_ids"), dict) and x["exchange_ids"].get("paper") is not True
+                                       for x in list(state.orders.values()) + list(state.positions.values()) if x.get("exchange_ids") is not None):
+            raise SystemExit("refused to start: explicit nonpaper rows in paper state")
+
 # ---------------------------------------------------------------- runner
 class Runner:
     def __init__(self, cfg=None, mode=None, broker=None, market=None, state=None, now_fn=None):
         self.cfg = cfg or C.load()
         self.mode = mode or self.cfg.get("mode", "paper")
-        self.market = market or MarketData(self.cfg["binance"]["data_url"], spacing=self.cfg["binance"]["request_spacing_s"],
-                                           alt_gap_s=self.cfg["binance"].get("fallback_gap_s"))
         self.now_fn = now_fn or (lambda: pd.Timestamp.now(tz="UTC"))
         from edges.bots.state import State
         self.state = state or State()
+        assert_state_mode(self.state, self.mode)
+        self.market = market or MarketData(self.cfg["binance"]["data_url"], spacing=self.cfg["binance"]["request_spacing_s"],
+                                           alt_gap_s=self.cfg["binance"].get("fallback_gap_s"))
         self.cache = {}                # {fetch tf: {sym: dense frame}}
         self.frames = {}               # cache + derived tfs (15m from 5m)
         self.meta = {}
@@ -555,7 +625,10 @@ class Runner:
                     self.broker.cancel_entry(o)
                 except Exception as e:
                     C.log("cancel_error", order=oid, error=str(e))
-                C.log("expired", order=oid, sym=o["sym"], strategy=o["strategy"], price=o["price"])
+                    if self.mode != "paper":
+                        continue
+                C.log("expired", order=oid, sym=o["sym"], strategy=o["strategy"], price=o["price"],
+                      evidence=r.get("reason", "no_crossing_observed"))
                 del st.orders[oid]
         for pid, p in list(st.positions.items()):
             try:
@@ -563,8 +636,25 @@ class Runner:
                 if not alive:
                     self._close(pid, px, why, now)
                     continue
+                if self.mode == "paper" and why in ("missing_stop_path", "invalid_stop_path", "source_mismatch"):
+                    p["settlement_pending"] = why
+                    if now >= ts(p["exit_due"]) + pd.Timedelta(hours=24):
+                        self._close(pid, None, "unverified_" + why, now)
+                    else:
+                        C.log("paper_settlement_pending", position=pid, sym=p["sym"], due=p["exit_due"], note=why)
+                    continue
+                p.pop("settlement_pending", None)
                 if now >= ts(p["exit_due"]):
                     px = self.broker.exit(p, now)
+                    if self.mode == "paper" and (px is None or not np.isfinite(px) or px <= 0):
+                        p["settlement_pending"] = "missing_exact_deadline_bar"
+                        if now >= ts(p["exit_due"]) + pd.Timedelta(hours=24):
+                            self._close(pid, None, "unverified_missing_exact_deadline_bar", now)
+                        else:
+                            C.log("paper_settlement_pending", position=pid, sym=p["sym"], due=p["exit_due"],
+                                  note="no exact deadline price; no fabricated paper P&L")
+                        continue
+                    p.pop("settlement_pending", None)
                     self._close(pid, px, "time", now)
             except Exception as e:
                 C.log("exit_error", position=pid, sym=p["sym"], error=f"{type(e).__name__}: {e}")
@@ -606,6 +696,8 @@ class Runner:
             q = self.market.quote(sym)
             px = q["ask" if (side == "entry") == (way == "long") else "bid"]
             out[f"{side}_now_price"], out[f"{side}_now_source"] = (px if px > 0 else None), q["source"]
+            # Local receipt clock only, not provider market-event time.
+            out[f"{side}_quote_received_at"] = iso(self.now_fn())
         except Exception as e:                                       # a missing quote never stops a paper trade
             out[f"{side}_now_price"] = None
             C.log("no_quote", sym=sym, error=f"{type(e).__name__}: {e}")
@@ -613,17 +705,17 @@ class Runner:
 
     def _close(self, pid, px, reason, now):
         p = self.state.positions.pop(pid)
-        if self.mode == "paper":
+        if self.mode == "paper" and px is not None:
             p.update(self._reach(p["sym"], p["exit_due"] if reason == "time" else now, "exit", p["side"], p.get("src_tf") or "1h"))
         sgn = 1 if p["side"] == "long" else -1
         pnl = None
         if px:
             fee = (FEES["limit"] if p["entry_kind"] == "limit" else FEES["market"]) + FEES["market"]
             pnl = round(sgn * (px / p["entry"] - 1) * p["qty"] * p["entry"] - fee * p["qty"] * p["entry"], 6)
-        if self.mode == "paper" and p.get("entry_reach_price") and p.get("exit_reach_price"):
+        if self.mode == "paper" and px is not None and p.get("entry_reach_price") and p.get("exit_reach_price") and p.get("entry_source") and p.get("entry_source") == p.get("exit_source"):
             a, b = p["entry_reach_price"], p["exit_reach_price"]
             p["pnl_reach_usdt"] = round((sgn * (b / a - 1) - 2 * FEES["market"]) * p["qty"] * p["entry"], 6)
-        if self.mode == "paper" and p.get("entry_now_price") and p.get("exit_now_price"):
+        if self.mode == "paper" and px is not None and p.get("entry_now_price") and p.get("exit_now_price") and p.get("entry_now_source") and p.get("entry_now_source") == p.get("exit_now_source"):
             p["pnl_now_usdt"] = round((sgn * (p["exit_now_price"] / p["entry_now_price"] - 1) - 2 * FEES["market"]) * p["qty"] * p["entry"], 6)
         p.update(status="closed", exit=px, exit_time=iso(now), exit_reason=reason, pnl_usdt=pnl)
         self.state.d["closed"].append(p)
@@ -791,10 +883,10 @@ class Runner:
             r = done.get(p["sym"])
             if self.mode == "paper" or (r and r.get("ok")):
                 try:
-                    px = self.broker.exit(p, now) if self.mode == "paper" else r.get("price")
+                    px = self.broker.kill_price(p, now) if self.mode == "paper" else r.get("price")
                 except Exception:
                     px = None
-                self._close(pid, px, "kill", now)
+                self._close(pid, px, "unverified_kill_reference" if self.mode == "paper" and px is None else "kill", now)
                 out["closed"].append(p["sym"])
             else:
                 p["status"] = "KILL_PENDING"
@@ -829,10 +921,11 @@ class Runner:
 def standalone_kill(cfg=None, mode=None):
     """Kill without building strategies (works even if a rule file is broken)."""
     cfg = cfg or C.load()
-    G.set_kill(True)
     from edges.bots.state import State
     st = State()
     mode = mode or st.d.get("mode") or cfg.get("mode", "paper")
+    assert_state_mode(st, mode)
+    G.set_kill(True)
     r = Runner.__new__(Runner)
     r.cfg, r.mode, r.state, r.now_fn, r.cache = cfg, mode, st, (lambda: pd.Timestamp.now(tz="UTC")), {}
     r.market = None
