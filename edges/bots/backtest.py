@@ -75,7 +75,18 @@ def simulate(sym, df, sigs, tf="1h", stop_pct=None, gap_policy="next", funding=T
         return []
     idx = df.index
     o, h, l, c = (df[k].values for k in ("o", "h", "l", "c"))
-    qv24 = df.qv.rolling(24, min_periods=1).sum().values
+    # Time windows, not 24 rows: 288 x 5m / 96 x 15m / 24 x 1h.
+    # Missing/invalid volume is not zero liquidity evidence. Use observed sum
+    # as a conservative lower bound for modeled slippage, and expose coverage.
+    if (not isinstance(df.index, pd.DatetimeIndex) or not df.index.is_unique
+            or not df.index.is_monotonic_increasing or df.index.tz is None
+            or not (df.index.tz_convert("UTC") == df.index.tz_convert("UTC").floor(tf_delta(tf))).all()):
+        raise ValueError("quote-volume clock must be timezone-aware, unique, ordered and aligned to the timeframe")
+    volume = df.qv.where(np.isfinite(df.qv) & (df.qv >= 0))
+    qv_window = volume.rolling(pd.Timedelta(days=1), min_periods=1, closed="right")
+    qv24 = qv_window.sum().fillna(0.0).values
+    qv_bars = qv_window.count().fillna(0).values
+    expected_qv_bars = int(pd.Timedelta(days=1) / tf_delta(tf))
     n = len(c)
     pos_of = {t: i for i, t in enumerate(idx)}
     step = tf_delta(tf)
@@ -89,7 +100,10 @@ def simulate(sym, df, sigs, tf="1h", stop_pct=None, gap_policy="next", funding=T
             continue
         sgn = 1.0 if sg.side == "long" else -1.0
         rec = dict(strategy=strategy or sg.strategy, sym=sym, signal_time=t, side=sg.side, kind=sg.entry,
-                   qv24=float(qv24[i]), valid_until=idx[min(n - 1, i + sg.valid_for_bars)] + step)
+                   qv24=float(qv24[i]), qv24_observed_bars=int(qv_bars[i]),
+                   qv24_expected_bars=expected_qv_bars,
+                   qv24_complete=bool(qv_bars[i] == expected_qv_bars),
+                   valid_until=idx[min(n - 1, i + sg.valid_for_bars)] + step)
         if sg.entry == "limit":
             f = None
             for j in range(i + 1, min(n, i + 1 + sg.valid_for_bars)):

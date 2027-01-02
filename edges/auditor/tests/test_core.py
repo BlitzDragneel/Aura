@@ -54,3 +54,44 @@ def test_summary_and_risk():
 def test_shorthand_zone():
     s = parse("PAIR: gold (xau usd) DIRECTION: BUY ENTRY: 4118-14 SL:4108 TP: 4123 TP2: 4128 Tp3: 4133", 0)
     assert (s.entry, s.entry_hi, s.stop, s.targets) == (4114, 4118, 4108, [4123, 4128, 4133])
+
+
+def test_usd_risk_only_and_explicit_side():
+    import pytest
+    for symbol in ("USDJPY", "GBPJPY", "EURGBP"):
+        with pytest.raises(ValueError, match="verified .* conversion"):
+            risk_check(500, [dict(symbol=symbol, side="buy", lots=0.1)])
+    with pytest.raises(ValueError, match="broker contract multiplier"):
+        risk_check(500, [dict(symbol="DOGEUSDT", side="buy", lots=0.1)])
+    with pytest.raises(ValueError, match="unknown instrument"):
+        risk_check(500, [dict(symbol="NOT_AN_INSTRUMENT", side="buy", lots=0.1)])
+    for side in (None, "up", "long", "", True):
+        with pytest.raises(ValueError, match="side must be"):
+            risk_check(500, [dict(symbol="XAUUSD", side=side, lots=0.1)])
+    assert risk_check(500, [dict(symbol="EURUSD", side="sell", lots=0.1)])["by_symbol"][0]["usd_per_pip"] == 1
+    r = risk_check(500, [dict(symbol="XAUUSD", side="buy", lots=0.1)])
+    assert r["balance_currency"] == "USD" and r["estimate_only"] is True
+    assert r["by_symbol"][0]["usd_per_1_move"] == 10
+    assert r["by_symbol"][0]["move_to_lose_balance"] == 50
+    assert "Not a liquidation" in r["note"]
+
+
+def test_risk_refuses_nonfinite_signed_or_invalid_inputs():
+    import pytest
+    valid = dict(symbol="XAUUSD", side="buy", lots=0.1)
+    for value in (0, -1, float("nan"), float("inf"), -float("inf"), True, "1.0", None):
+        with pytest.raises(ValueError, match="finite positive"):
+            risk_check(500, [dict(valid, lots=value)])
+        with pytest.raises(ValueError, match="finite positive"):
+            risk_check(value, [valid])
+    with pytest.raises(ValueError, match="finite range"):
+        risk_check(500, [dict(valid, lots=1e308)])
+    for positions in ([], {}, [None], [valid] * 101):
+        with pytest.raises(ValueError):
+            risk_check(500, positions)
+    r = risk_check(500, [valid, dict(valid, side="sell")])
+    assert r["by_symbol"][0]["net_direction"] == "flat"
+    assert r["by_symbol"][0]["move_to_lose_balance"] is None
+    assert r["by_symbol"][0]["usd_per_pip"] == 0
+    with pytest.raises(ValueError, match="base and quote"):
+        risk_check(500, [dict(valid, symbol="USDUSD")])

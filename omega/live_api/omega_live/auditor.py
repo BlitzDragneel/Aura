@@ -97,11 +97,8 @@ def router(auth=None, prices: Prices | None = None) -> APIRouter:
     @r.post("/risk")
     def risk(body: dict = Body(...)):
         try:
-            bal = float(body["balance"])
-            pos = [dict(symbol=str(p["symbol"]), side=str(p.get("side", "buy")), lots=float(p["lots"]))
-                   for p in (body.get("positions") or [])][:100]
-            if bal <= 0 or not pos:
-                raise ValueError("balance must be > 0 and at least one position is needed")
+            # Validate all rows and refuse unsupported USD conversion before requesting price data.
+            bal, pos = core.validate_risk_inputs(body.get("balance"), body.get("positions"))
             moves = {}
             for name in {core.instrument(p["symbol"])[0] for p in pos}:
                 try:
