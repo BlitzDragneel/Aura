@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 02 Jan 5:45 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 02 Jan 6:00 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -24,13 +24,13 @@ Last 30 days: 427 alarms, 109 with a rule firing, 524 early paper trades, averag
 | 02 Jan 3:50 AM | OIL: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on ARB, BCH, ETC, LINK, OP, SEI, SUI, TIA, UNI, ADA, ETH, SOL, WIF, DOT, HBAR; breadth15m_watch fired on SEI, SUI; panic15m_watch fired on BTC, SOL | BTC +0.35% |  |  |
 | 02 Jan 3:43 AM | PEPE: one market, cause unknown | alarm | 3 min later | panic5m_watch fired on ARB, BCH, LINK, OP, SEI, SUI, TIA, UNI, ADA, ETH, WIF, DOT, HBAR | +0.10% |  |  |
 | 02 Jan 1:56 AM | SEI: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.32% |  |  |
-| 02 Jan 1:52 AM | TRX, NEAR: several coins together, cause unknown | very strong | 3 min later | panic5m_watch fired on WIF | +0.44% |  |  |
+| 02 Jan 1:52 AM | TRX, NEAR: several coins together, cause unknown | very strong | 3 min later | panic5m_watch fired on WIF | +0.44% | +0.31% |  |
 | 02 Jan 1:50 AM | TRX: one market, cause unknown | strong | 12 min later | panic5m_watch fired on ARB, UNI, WIF, DOT, OP, SUI, TIA | +0.22% |  |  |
-| 02 Jan 1:50 AM | NEAR, TRX: several coins together, cause unknown | strong | 0 min later | panic5m_watch fired on ADA, ARB | +0.90% |  |  |
-| 02 Jan 1:45 AM | TRX: one market, cause unknown | strong | 0 min later | panic5m_watch fired on WIF, DOT, OP, SEI, SUI, TIA, TRX; panic15m_watch fired on TRX | +0.09% |  |  |
+| 02 Jan 1:50 AM | NEAR, TRX: several coins together, cause unknown | strong | 0 min later | panic5m_watch fired on ADA, ARB | +0.90% | -0.90% |  |
+| 02 Jan 1:45 AM | TRX: one market, cause unknown | strong | 0 min later | panic5m_watch fired on WIF, DOT, OP, SEI, SUI, TIA, TRX; panic15m_watch fired on TRX | +0.09% | -0.01% |  |
 | 02 Jan 1:39 AM | OIL: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on ADA | BTC +0.17% | BTC +0.39% |  |
-| 02 Jan 1:35 AM | ADA, LTC, DOT: several coins together, cause unknown | strong | 11 min later | looked, no rule fired | +0.42% |  |  |
-| 02 Jan 1:34 AM | AVAX: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on ARB, UNI, TRX, WIF, DOT, ETH, OP, SEI, SUI, TIA; panic15m_watch fired on TRX | +0.21% |  |  |
+| 02 Jan 1:35 AM | ADA, LTC, DOT: several coins together, cause unknown | strong | 11 min later | looked, no rule fired | +0.42% | -0.76% |  |
+| 02 Jan 1:34 AM | AVAX: one market, cause unknown | alarm | 12 min later | panic5m_watch fired on ARB, UNI, TRX, WIF, DOT, ETH, OP, SEI, SUI, TIA; panic15m_watch fired on TRX | +0.21% | -0.08% |  |
 | 02 Jan 1:30 AM | ETH, ADA, DOT, NEAR and 21 more: traders being forced out | strong | 1 min later | panic5m_watch fired on ARB, UNI, WIF, DOT, ETH, OP, SEI, SUI, TIA; panic15m_watch fired on DOT, ETH, OP, SUI, TIA | +0.45% | +0.33% |  |
 | 02 Jan 1:29 AM | ADA, DOT, NEAR, ETH and 21 more: several coins together, cause unknown | strong | 0 min later | panic5m_watch fired on ARB, WIF | -0.33% | -1.50% |  |
 | 02 Jan 1:09 AM | USDJPY: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on ARB | BTC -0.28% | BTC -0.02% |  |
