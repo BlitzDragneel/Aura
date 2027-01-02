@@ -3,20 +3,20 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2027-01-02T07:01:04.628936+00:00",
+ "asof": "2027-01-02T07:16:02.536401+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
   "price": 41.94,
-  "bar": "2027-01-02T06:45:00+00:00",
+  "bar": "2027-01-02T07:00:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
     "close": 41.94,
-    "ma20": 42.016000000000005,
-    "ma50": 42.1602,
-    "slope_atr": -0.5,
-    "bar": "2027-01-02T06:45:00+00:00"
+    "ma20": 42.011,
+    "ma50": 42.151399999999995,
+    "slope_atr": -0.43,
+    "bar": "2027-01-02T07:00:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -94,11 +94,11 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.24,
   "spot": {
-   "price": 42.27055,
-   "bid": 42.2415,
-   "ask": 42.2996,
-   "spread": 0.0581,
-   "age_s": 32464,
+   "price": 42.2705,
+   "bid": 42.2412,
+   "ask": 42.2998,
+   "spread": 0.0586,
+   "age_s": 33362,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -122,11 +122,11 @@
     "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.57/0.61 (up/down); UNTESTED as a trading signal",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.162,
-     "n": 321,
+     "rate": 0.161,
+     "n": 322,
      "like": true,
      "all": 0.136,
-     "all_n": 1137
+     "all_n": 1138
     }
    },
    "swing": {
@@ -145,8 +145,8 @@
      "rate": 0.283,
      "n": 396,
      "like": true,
-     "all": 0.285,
-     "all_n": 1117
+     "all": 0.284,
+     "all_n": 1118
     }
    }
   }
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4686,
+ "runs": 4687,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
