@@ -59,11 +59,10 @@ def test_a_waiting_order_says_when_it_was_set_and_what_could_be_had(monkeypatch,
     assert c["pnl_now_usdt"] == pytest.approx((105 / 103 - 1 - .001) * c["qty"] * 98, abs=1e-6)
 
 
-def test_an_order_written_after_its_candle_ended_is_called_that(monkeypatch, bots_home):
+def test_an_order_written_after_its_candle_ended_does_not_fill(monkeypatch, bots_home):
     fr, clock, r = limit_run(monkeypatch, bots_home)
     clock.at_close(fr.index[307], H); r.cycle()                                    # the run comes 7 hours late: order and fill are both in the past
-    (p,) = r.state.positions.values()
-    assert p["entry"] == 98.0 and p["order_written"] == "after"
+    assert not r.state.orders and not r.state.positions and not r.state.d["closed"]
 
 
 def test_no_quote_never_stops_a_trade(monkeypatch, bots_home):
