@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 10:31 UTC
+Updated 2027-01-02 10:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2027-01-02 10:31 UTC
 
 ## Latest signals
 
+- 02 Jan 10:45 ETHUSD sell S1 @ 1525.65 SL 1543.59 → open
 - 02 Jan 10:00 LTCUSD sell S1 @ 38.29 SL 38.778 → open
 - 02 Jan 10:00 BTCUSD sell S1 @ 46910.2 SL 47420.87 → open
 - 02 Jan 09:45 SUIUSD sell S1 @ 0.5206 SL 0.528236 → open
@@ -171,4 +172,3 @@ Updated 2027-01-02 10:31 UTC
 - 01 Jan 13:30 AVAXUSD buy S7 @ 5.684 SL 5.6509 → closed SL -1.10R. Stopped out after 61 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 121 closed, avg -0.14R, 61% won.
 - 01 Jan 11:00 ADAUSD buy S7 @ 0.1288 SL 0.127571 → closed TP3 +1.28R. TP3 after 180 min (best 1.8R, worst -0.6R). Lesson so far: big move against the trend: 120 closed, avg -0.15R, 61% won.
 - 01 Jan 10:15 ETHUSD sell S3 @ 1614.91 SL 1625.14 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 333 closed, avg -0.06R, 65% won.
-- 01 Jan 10:00 SOLUSD sell S3 @ 60.63 SL 61.05 → closed SL -1.09R. Stopped out after 221 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 258 closed, avg -0.05R, 62% won.
