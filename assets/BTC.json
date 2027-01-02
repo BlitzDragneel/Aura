@@ -3,7 +3,7 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2027-01-02T10:46:01.169102+00:00",
+ "asof": "2027-01-02T10:56:11.826504+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
@@ -92,7 +92,7 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -4.05,
   "funding": {
-   "rate": 2.46427134969e-05,
+   "rate": 2.10205392224e-05,
    "next_time": 1798905600000,
    "source": "okx-swap"
   },
@@ -120,18 +120,18 @@
    "swing": {
     "horizon": "24 h",
     "skill_ok": true,
-    "p_big_move": 0.194,
+    "p_big_move": 0.196,
     "flag": false,
     "detail": {
-     "p_up_move": 0.063,
-     "p_down_move": 0.131
+     "p_up_move": 0.071,
+     "p_down_move": 0.125
     },
-    "trained_to": "2026-12-01",
+    "trained_to": "2026-12-31",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.178,
-     "n": 342,
+     "rate": 0.18,
+     "n": 345,
      "like": true,
      "all": 0.223,
      "all_n": 1121
@@ -456,6 +456,6 @@
    ]
   }
  ],
- "runs": 4702,
+ "runs": 4703,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

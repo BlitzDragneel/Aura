@@ -3,7 +3,7 @@
  "name": "Silver",
  "perp": "XAGUSDT",
  "spot_symbol": "XAGUSD",
- "asof": "2027-01-02T10:46:07.821509+00:00",
+ "asof": "2027-01-02T10:56:18.179320+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
@@ -94,11 +94,11 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.24,
   "spot": {
-   "price": 42.2705,
-   "bid": 42.2412,
-   "ask": 42.2998,
-   "spread": 0.0586,
-   "age_s": 45968,
+   "price": 42.27055,
+   "bid": 42.2415,
+   "ask": 42.2996,
+   "spread": 0.0581,
+   "age_s": 46578,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -112,18 +112,18 @@
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.322,
+    "p_big_move": 0.303,
     "flag": false,
     "detail": {
-     "p_up_move": 0.142,
-     "p_down_move": 0.18
+     "p_up_move": 0.141,
+     "p_down_move": 0.161
     },
     "trained_to": "2025-12-31",
-    "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.57/0.61 (up/down); UNTESTED as a trading signal",
+    "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.56/0.61 (up/down); UNTESTED as a trading signal",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.157,
-     "n": 223,
+     "rate": 0.167,
+     "n": 251,
      "like": true,
      "all": 0.136,
      "all_n": 1141
@@ -132,18 +132,18 @@
    "swing": {
     "horizon": "24 h",
     "skill_ok": false,
-    "p_big_move": 0.26,
+    "p_big_move": 0.224,
     "flag": false,
     "detail": {
-     "p_up_move": 0.212,
-     "p_down_move": 0.048
+     "p_up_move": 0.171,
+     "p_down_move": 0.054
     },
     "trained_to": "2025-12-31",
-    "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.55/0.47 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
+    "label": "own scout on SI=F silver futures hourly (CME hours); validation AUC 0.53/0.50 (up/down); UNTESTED as a trading signal; NO SKILL on validation (AUC < 0.55): not used for WATCH",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.295,
-     "n": 370,
+     "rate": 0.29,
+     "n": 383,
      "like": true,
      "all": 0.286,
      "all_n": 1121
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4702,
+ "runs": 4703,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
