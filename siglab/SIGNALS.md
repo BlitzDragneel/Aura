@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 09:01 UTC
+Updated 2027-01-02 09:15 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -11,7 +11,7 @@ Updated 2027-01-02 09:01 UTC
 | ADAUSD S5 | 24 | 0.06 | 0.34 | 0.667 | PROMISING |
 | ADAUSD S6 | 35 | -0.202 | -1.59 | 0.6 | PAPER |
 | ADAUSD S7 | 20 | 0.202 | 1.09 | 0.75 | PROMISING |
-| AVAXUSD S1 | 47 | 0.011 | 0.08 | 0.66 | PROMISING |
+| AVAXUSD S1 | 48 | 0.017 | 0.14 | 0.667 | PROMISING |
 | AVAXUSD S2 | 47 | 0.123 | 1.05 | 0.745 | PROMISING |
 | AVAXUSD S3 | 48 | 0.008 | 0.07 | 0.688 | PROMISING |
 | AVAXUSD S4 | 48 | 0.083 | 0.75 | 0.729 | PROMISING |
@@ -113,7 +113,7 @@ Updated 2027-01-02 09:01 UTC
 ## Latest signals
 
 - 02 Jan 07:00 XAUUSD sell S1 @ 3563.8 SL 3570.93 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 641 closed, avg -0.00R, 66% won.
-- 02 Jan 06:45 AVAXUSD sell S1 @ 5.32 SL 5.3866 → open
+- 02 Jan 06:45 AVAXUSD sell S1 @ 5.32 SL 5.3866 → closed TP2+BE +0.33R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 643 closed, avg -0.00R, 66% won.
 - 02 Jan 06:30 DOGEUSD sell S1 @ 0.0438 SL 0.044381 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 642 closed, avg -0.00R, 66% won.
 - 02 Jan 06:15 LINKUSD sell S4 @ 7.114 SL 7.2063 → open
 - 02 Jan 06:15 ETHUSD sell S4 @ 1529.28 SL 1547.37 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 361 closed, avg -0.00R, 66% won.
