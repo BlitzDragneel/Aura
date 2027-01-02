@@ -3,53 +3,53 @@
  "name": "Bitcoin",
  "perp": "BTCUSDT",
  "spot_symbol": null,
- "asof": "2027-01-02T06:01:00.569986+00:00",
- "data_source": "okx-swap",
+ "asof": "2027-01-02T06:15:50.967676+00:00",
+ "data_source": "binance-futures",
  "errors": [],
  "read": {
-  "price": 46859.1,
-  "bar": "2027-01-02T05:45:00+00:00",
+  "price": 46996.5,
+  "bar": "2027-01-02T06:00:00+00:00",
   "trend": {
    "15m": {
     "state": "flat",
-    "close": 46859.1,
-    "ma20": 47113.545,
-    "ma50": 47744.568,
-    "slope_atr": 0.05,
-    "bar": "2027-01-02T05:45:00+00:00"
+    "close": 46996.5,
+    "ma20": 47117.175,
+    "ma50": 47701.044,
+    "slope_atr": 0.15,
+    "bar": "2027-01-02T06:00:00+00:00"
    },
    "1h": {
     "state": "down",
-    "close": 46859.1,
-    "ma20": 48304.82,
-    "ma50": 49282.25,
-    "slope_atr": -1.12,
+    "close": 46859.3,
+    "ma20": 48304.744999999995,
+    "ma50": 49284.546,
+    "slope_atr": -1.14,
     "bar": "2027-01-02T05:00:00+00:00"
    },
    "4h": {
     "state": "flat",
-    "close": 47268.2,
-    "ma20": 49145.205,
-    "ma50": 49137.68600000001,
+    "close": 47269.7,
+    "ma20": 49146.975,
+    "ma50": 49138.265999999996,
     "slope_atr": 0.01,
     "bar": "2027-01-02T00:00:00+00:00"
    },
    "1d": {
     "state": "flat",
-    "close": 47355.0,
-    "ma20": 47354.159999999996,
-    "ma50": 53071.61,
+    "close": 47354.0,
+    "ma20": 47353.745,
+    "ma50": 53072.302,
     "slope_atr": 0.1,
     "bar": "2027-01-01T00:00:00+00:00"
    }
   },
   "volatility": {
-   "atr1h_pct": 1.078,
-   "atr1h_pctile": 71.2,
-   "atr1h": 504.9785714285707,
-   "rv20d_ann_pct": 55.4,
+   "atr1h_pct": 1.056,
+   "atr1h_pctile": 70.8,
+   "atr1h": 494.9499999999997,
+   "rv20d_ann_pct": 55.5,
    "rv20d_pctile": 84.7,
-   "day_range_pct_median": 4.68,
+   "day_range_pct_median": 4.66,
    "regime": "normal",
    "regime_daily": "active"
   },
@@ -62,79 +62,79 @@
   },
   "ranges": {
    "24h": {
-    "high": 49643.5,
-    "low": 46367.0,
-    "to_high_pct": 5.94,
-    "to_low_pct": 1.06,
-    "to_high_atr": 5.5,
+    "high": 49639.3,
+    "low": 46375.3,
+    "to_high_pct": 5.93,
+    "to_low_pct": 1.04,
+    "to_high_atr": 5.6,
     "to_low_atr": 1.0,
     "position": 0.15
    },
    "7d": {
-    "high": 51724.4,
-    "low": 46367.0,
-    "to_high_pct": 10.38,
-    "to_low_pct": 1.06,
-    "to_high_atr": 9.6,
+    "high": 51740.0,
+    "low": 46375.3,
+    "to_high_pct": 10.42,
+    "to_low_pct": 1.04,
+    "to_high_atr": 9.9,
     "to_low_atr": 1.0,
     "position": 0.09
    },
    "30d": {
-    "high": 59619.0,
-    "low": 40762.0,
+    "high": 59618.1,
+    "low": 40797.1,
     "to_high_pct": 27.23,
-    "to_low_pct": 14.96,
-    "to_high_atr": 25.3,
-    "to_low_atr": 12.1,
+    "to_low_pct": 14.86,
+    "to_high_atr": 25.8,
+    "to_low_atr": 12.2,
     "position": 0.32
    }
   },
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
-  "change_24h_pct": -4.05,
+  "change_24h_pct": -4.06,
   "funding": {
-   "rate": 9.9670702248e-06,
+   "rate": -5.245e-05,
    "next_time": 1798876800000,
-   "source": "okx-swap"
+   "source": "binance-futures"
   },
   "scouts": {
    "day": {
     "horizon": "4 h",
     "skill_ok": true,
-    "p_big_move": 0.203,
+    "p_big_move": 0.153,
     "flag": false,
     "detail": {
-     "p_up_move": 0.076,
-     "p_down_move": 0.128
+     "p_up_move": 0.066,
+     "p_down_move": 0.087
     },
     "trained_to": "2026-11-03",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.087,
-     "n": 504,
+     "rate": 0.092,
+     "n": 425,
      "like": true,
-     "all": 0.136,
-     "all_n": 1136
+     "all": 0.135,
+     "all_n": 1137
     }
    },
    "swing": {
     "horizon": "24 h",
     "skill_ok": true,
-    "p_big_move": 0.271,
+    "p_big_move": 0.269,
     "flag": false,
     "detail": {
-     "p_up_move": 0.113,
-     "p_down_move": 0.158
+     "p_up_move": 0.112,
+     "p_down_move": 0.157
     },
     "trained_to": "2026-12-01",
     "label": "OMEGA scouts (30 coins); tested E81/E82: rank big moves better than chance, trading the flags lost money after costs",
     "direction": "none: big-move risk only",
     "measured": {
      "rate": 0.258,
-     "n": 480,
+     "n": 485,
      "like": true,
      "all": 0.22,
-     "all_n": 1116
+     "all_n": 1117
     }
    }
   }
@@ -437,7 +437,7 @@
   {
    "title": "Habits I measure myself",
    "lines": [
-    "Over the last 20 days the busiest session was late US (average hourly move 0.58%) and the quietest London (0.36%).",
+    "Over the last 20 days the busiest session was late US (average hourly move 0.57%) and the quietest London (0.36%).",
     "A typical day ranges 4.7% from low to high (last 60 days); 43% of those days closed higher.",
     "Over the last 30 days the price moved -19.6% (a fact, not a forecast)."
    ]
@@ -445,7 +445,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 46859.1; volatility regime normal (hourly ATR 1.078% of price, 71.2th percentile).",
+    "Price 46996.5; volatility regime normal (hourly ATR 1.056% of price, 70.8th percentile).",
     "Bitcoin trades 24/7; weekend liquidity is thinner."
    ]
   },
@@ -456,6 +456,6 @@
    ]
   }
  ],
- "runs": 4682,
+ "runs": 4683,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }

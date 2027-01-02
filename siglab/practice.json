@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 918.07,
+ "balance": 917.9,
  "open": [
   {
    "signal": {
@@ -31,36 +31,6 @@
    "lots": 0.09,
    "cell": "S3 against",
    "fill": 50223.5515625
-  },
-  {
-   "signal": {
-    "id": "XAGUSD-S7-1798839000000",
-    "symbol": "XAGUSD",
-    "setup": "S7",
-    "side": "sell",
-    "why": "moved -0.08 in the last hour, twice its normal hourly range",
-    "state": {
-     "trend": "up",
-     "vol": "low",
-     "shape": "expanding",
-     "session": "late",
-     "with_trend": false
-    },
-    "logged_ms": 1798839000000,
-    "ref_price": 42.26,
-    "stop": 42.44,
-    "targets": [
-     42.17,
-     42.068,
-     41.706
-    ],
-    "R": 0.18,
-    "basis": null
-   },
-   "placed_ms": 1798839073056,
-   "lots": 0.01,
-   "cell": "S7 against",
-   "fill": 42.25
   }
  ],
  "closed": [
@@ -1450,6 +1420,25 @@
    "R": -1.042,
    "why_in": "stretched far below its 4-hour average",
    "why_out": "Stopped out after 102 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Lesson so far: stretch fade with the trend: 262 closed, avg -0.07R, 61% won."
+  },
+  {
+   "id": "XAGUSD-S7-1798839000000",
+   "symbol": "XAGUSD",
+   "side": "sell",
+   "setup": "S7",
+   "cell": "S7 against",
+   "lots": 0.01,
+   "placed_ms": 1798839073056,
+   "fill": 42.25,
+   "stop": 42.44,
+   "outcome": "TP1+BE",
+   "closed_ms": 1798851780000,
+   "pips": -0.3,
+   "usd": -0.17,
+   "balance": 917.9,
+   "R": -0.017,
+   "why_in": "moved -0.08 in the last hour, twice its normal hourly range",
+   "why_out": "Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 128 closed, avg -0.12R, 62% won."
   }
  ],
  "skipped": [

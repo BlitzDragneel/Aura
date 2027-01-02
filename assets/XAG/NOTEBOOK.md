@@ -29,14 +29,14 @@ Built automatically from the research findings, the approved rules and my own fo
 
 ## Habits I measure myself
 
-- Over the last 20 days the busiest session was New York (average hourly move 0.28%) and the quietest late US (0.18%).
-- At weekends, while spot is closed, the perpetual moves 22% as much per hour as on weekdays: weekend prices are thin and less reliable.
-- A typical day ranges 3.9% from low to high (last 60 days); 52% of those days closed higher.
+- Over the last 20 days the busiest session was New York (average hourly move 0.28%) and the quietest late US (0.17%).
+- At weekends, while spot is closed, the perpetual moves 21% as much per hour as on weekdays: weekend prices are thin and less reliable.
+- A typical day ranges 3.9% from low to high (last 60 days); 50% of those days closed higher.
 - Over the last 30 days the price moved -4.6% (a fact, not a forecast).
 
 ## Right now
 
-- Price 41.97; volatility regime normal (hourly ATR 0.245% of price, 31.5th percentile).
+- Price 42.02; volatility regime normal (hourly ATR 0.248% of price, 31.3th percentile).
 - spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.
 - Spot XAGUSD 42.27 (stale: market closed).
 

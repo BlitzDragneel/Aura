@@ -149039,14 +149039,22 @@
     5.2542
    ],
    "R": 0.069,
-   "status": "open",
+   "status": "closed",
    "target_odds": [
     60,
     40,
     20
    ],
    "day": "2027-01-02",
-   "grade_at_issue": "PROMISING"
+   "grade_at_issue": "PROMISING",
+   "fill": 5.349,
+   "outcome": "TP2+BE",
+   "R_ladder": 0.279,
+   "R_tp1": 0.298,
+   "pips": 37.0,
+   "closed_ms": 1798870260000,
+   "source": "binance-perp-1m",
+   "review": "Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 360 closed, avg -0.00R, 66% won."
   },
   {
    "id": "ETHUSD-S3-1798867800000",
@@ -149241,6 +149249,68 @@
    ],
    "day": "2027-01-02",
    "grade_at_issue": "PROMISING"
+  },
+  {
+   "id": "ETHUSD-S4-1798870500000",
+   "symbol": "ETHUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798870500000,
+   "ref_price": 1529.28,
+   "stop": 1547.37,
+   "targets": [
+    1523.02,
+    1517.11,
+    1503.72
+   ],
+   "R": 18.089,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2027-01-02",
+   "grade_at_issue": "PAPER"
+  },
+  {
+   "id": "LINKUSD-S4-1798870500000",
+   "symbol": "LINKUSD",
+   "setup": "S4",
+   "side": "sell",
+   "why": "bounced back half of a strong down-leg",
+   "state": {
+    "trend": "down",
+    "vol": "normal",
+    "shape": "compressed",
+    "session": "Asia",
+    "with_trend": true
+   },
+   "logged_ms": 1798870500000,
+   "ref_price": 7.114,
+   "stop": 7.2063,
+   "targets": [
+    7.0746,
+    7.0224,
+    6.961
+   ],
+   "R": 0.09229,
+   "status": "open",
+   "target_odds": [
+    60,
+    40,
+    20
+   ],
+   "day": "2027-01-02",
+   "grade_at_issue": "PAPER"
   }
  ],
  "sent_day": {},
@@ -149328,11 +149398,11 @@
     "grade": "PROMISING"
    },
    "AVAXUSD S4": {
-    "n": 47,
-    "avg_R": 0.079,
-    "t": 0.7,
-    "win": 0.723,
-    "total_R": 3.7,
+    "n": 48,
+    "avg_R": 0.083,
+    "t": 0.75,
+    "win": 0.729,
+    "total_R": 3.98,
     "grade": "PROMISING"
    },
    "AVAXUSD S5": {
@@ -150111,11 +150181,11 @@
     "total_R": -42.48
    },
    "S4": {
-    "n": 655,
+    "n": 656,
     "avg_R": -0.043,
-    "t": -1.45,
-    "win": 0.661,
-    "total_R": -28.18
+    "t": -1.43,
+    "win": 0.662,
+    "total_R": -27.9
    },
    "S5": {
     "n": 406,
@@ -150140,13 +150210,13 @@
    }
   },
   "all": {
-   "n": 3762,
+   "n": 3763,
    "avg_R": -0.024,
-   "t": -1.81,
+   "t": -1.8,
    "win": 0.66,
-   "total_R": -89.11
+   "total_R": -88.83
   },
-  "open": 19
+  "open": 20
  },
  "record_by_context": {
   "S1 | Asia": {
@@ -150395,11 +150465,11 @@
    "total_R": -18.2
   },
   "S4 | Asia": {
-   "n": 500,
-   "avg_R": -0.08,
-   "t": -2.34,
-   "win": 0.642,
-   "total_R": -39.97
+   "n": 501,
+   "avg_R": -0.079,
+   "t": -2.32,
+   "win": 0.643,
+   "total_R": -39.7
   },
   "S4 | London": {
    "n": 51,
@@ -150444,18 +150514,18 @@
    "total_R": 4.1
   },
   "S4 | normal": {
-   "n": 346,
-   "avg_R": -0.044,
-   "t": -1.06,
-   "win": 0.662,
-   "total_R": -15.17
+   "n": 347,
+   "avg_R": -0.043,
+   "t": -1.04,
+   "win": 0.663,
+   "total_R": -14.89
   },
   "S4 | vol high": {
-   "n": 143,
-   "avg_R": 0.217,
-   "t": 4.51,
-   "win": 0.86,
-   "total_R": 31.1
+   "n": 144,
+   "avg_R": 0.218,
+   "t": 4.55,
+   "win": 0.861,
+   "total_R": 31.38
   },
   "S4 | vol low": {
    "n": 121,
@@ -150472,11 +150542,11 @@
    "total_R": -40.15
   },
   "S4 | with trend": {
-   "n": 360,
-   "avg_R": -0.003,
-   "t": -0.07,
-   "win": 0.661,
-   "total_R": -1.0
+   "n": 361,
+   "avg_R": -0.002,
+   "t": -0.05,
+   "win": 0.662,
+   "total_R": -0.72
   },
   "S5 | London": {
    "n": 299,
