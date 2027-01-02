@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 03:15 UTC
+Updated 2027-01-02 03:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -13,7 +13,7 @@ Updated 2027-01-02 03:15 UTC
 | ADAUSD S7 | 20 | 0.202 | 1.09 | 0.75 | PROMISING |
 | AVAXUSD S1 | 47 | 0.011 | 0.08 | 0.66 | PROMISING |
 | AVAXUSD S2 | 47 | 0.123 | 1.05 | 0.745 | PROMISING |
-| AVAXUSD S3 | 47 | 0.005 | 0.04 | 0.681 | PROMISING |
+| AVAXUSD S3 | 48 | 0.008 | 0.07 | 0.688 | PROMISING |
 | AVAXUSD S4 | 47 | 0.079 | 0.7 | 0.723 | PROMISING |
 | AVAXUSD S5 | 30 | -0.181 | -1.38 | 0.633 | PAPER |
 | AVAXUSD S6 | 35 | -0.126 | -0.83 | 0.571 | PAPER |
@@ -124,7 +124,7 @@ Updated 2027-01-02 03:15 UTC
 - 02 Jan 01:00 XAUUSD buy S3 @ 3571.0 SL 3563.86 → closed SL -1.03R. Stopped out after 104 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Lesson so far: stretch fade with the trend: 261 closed, avg -0.07R, 61% won.
 - 02 Jan 00:45 XAGUSD sell S7 @ 42.14 SL 42.32 → open
 - 02 Jan 00:45 XAUUSD sell S7 @ 3575.1 SL 3582.25 → closed TP3 +1.06R. TP3 after 120 min (best 2.3R, worst -0.0R). Lesson so far: big move against the trend: 127 closed, avg -0.13R, 62% won.
-- 02 Jan 00:30 AVAXUSD buy S3 @ 5.31 SL 5.248 → open
+- 02 Jan 00:30 AVAXUSD buy S3 @ 5.31 SL 5.248 → closed TP1+BE +0.15R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 338 closed, avg -0.08R, 64% won.
 - 02 Jan 00:15 SUIUSD sell S2 @ 0.5287 SL 0.535979 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 360 closed, avg +0.10R, 74% won.
 - 02 Jan 00:15 LINKUSD sell S2 @ 7.121 SL 7.2111 → closed TP1+BE +0.10R. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 360 closed, avg +0.10R, 74% won.
 - 02 Jan 00:15 ADAUSD sell S2 @ 0.1203 SL 0.122229 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 359 closed, avg +0.10R, 74% won.
