@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 02:01 UTC
+Updated 2027-01-02 02:16 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -96,7 +96,7 @@ Updated 2027-01-02 02:01 UTC
 | XAGUSD S6 | 34 | -0.289 | -2.53 | 0.618 | PAPER |
 | XAGUSD S7 | 25 | -0.251 | -1.61 | 0.52 | PAPER |
 | XAUUSD S1 | 47 | 0.096 | 0.97 | 0.745 | PROMISING |
-| XAUUSD S2 | 46 | -0.2 | -2.04 | 0.587 | PAPER |
+| XAUUSD S2 | 47 | -0.17 | -1.69 | 0.596 | PAPER |
 | XAUUSD S3 | 46 | -0.041 | -0.47 | 0.739 | PAPER |
 | XAUUSD S4 | 46 | 0.043 | 0.43 | 0.696 | PROMISING |
 | XAUUSD S5 | 32 | 0.079 | 0.62 | 0.75 | PROMISING |
@@ -112,6 +112,9 @@ Updated 2027-01-02 02:01 UTC
 
 ## Latest signals
 
+- 02 Jan 02:15 AVAXUSD sell S4 @ 5.351 SL 5.42 → open
+- 02 Jan 02:15 ADAUSD sell S4 @ 0.1207 SL 0.1226 → open
+- 02 Jan 02:15 XRPUSD sell S4 @ 0.7227 SL 0.730107 → open
 - 02 Jan 01:45 SUIUSD sell S4 @ 0.5313 SL 0.539386 → open
 - 02 Jan 01:45 SOLUSD sell S4 @ 58.14 SL 58.863 → open
 - 02 Jan 01:30 DOGEUSD sell S4 @ 0.04374 SL 0.044351 → open
@@ -169,6 +172,3 @@ Updated 2027-01-02 02:01 UTC
 - 01 Jan 07:30 ETHUSD sell S5 @ 1597.63 SL 1607.97 → closed SL -1.10R. Stopped out after 99 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 225 closed, avg +0.06R, 68% won.
 - 01 Jan 07:30 BTCUSD sell S5 @ 49294.6 SL 49551.21 → closed SL -1.04R. Stopped out after 99 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: session drive with the trend: 225 closed, avg +0.06R, 68% won.
 - 01 Jan 07:30 XAUUSD sell S5 @ 3585.5 SL 3592.67 → closed TP3 +1.60R. TP3 after 1102 min (best 2.9R, worst -0.0R). Lesson so far: session drive against the trend: 170 closed, avg -0.08R, 65% won.
-- 01 Jan 07:00 SUIUSD sell S6 @ 0.5536 SL 0.558621 → closed SL -1.07R. Stopped out after 198 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 346 closed, avg -0.04R, 66% won.
-- 01 Jan 07:00 SUIUSD sell S3 @ 0.5536 SL 0.558621 → closed SL -1.07R. Stopped out after 198 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 255 closed, avg -0.04R, 63% won.
-- 01 Jan 07:00 SUIUSD buy S2 @ 0.5536 SL 0.548579 → closed TP3 +1.08R. TP3 after 373 min (best 1.8R, worst -0.5R). Lesson so far: breakout against the trend: 274 closed, avg -0.11R, 63% won.

@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2027-01-02T02:00:58.134774+00:00",
+ "asof": "2027-01-02T02:15:56.602219+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3566.2,
-  "bar": "2027-01-02T01:45:00+00:00",
+  "price": 3566.1,
+  "bar": "2027-01-02T02:00:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 3566.2,
-    "ma20": 3576.2599999999998,
-    "ma50": 3580.6440000000002,
-    "slope_atr": -1.13,
-    "bar": "2027-01-02T01:45:00+00:00"
+    "close": 3566.1,
+    "ma20": 3575.4800000000005,
+    "ma50": 3580.288,
+    "slope_atr": -1.16,
+    "bar": "2027-01-02T02:00:00+00:00"
    },
    "1h": {
     "state": "flat",
@@ -94,11 +94,11 @@
   "note": "descriptive only: trend words say where price sits against its averages, they are not a call",
   "change_24h_pct": -0.17,
   "spot": {
-   "price": 3575.7105,
-   "bid": 3575.393,
-   "ask": 3576.028,
-   "spread": 0.635,
-   "age_s": 14458,
+   "price": 3575.71,
+   "bid": 3575.391,
+   "ask": 3576.029,
+   "spread": 0.638,
+   "age_s": 15356,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -122,11 +122,11 @@
     "label": "own scout on PAXG/USDT spot hourly (24/7 gold-backed token, a proxy); validation AUC 0.67/0.71 (up/down); UNTESTED as a trading signal",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.091,
-     "n": 453,
+     "rate": 0.09,
+     "n": 454,
      "like": true,
      "all": 0.129,
-     "all_n": 1132
+     "all_n": 1133
     }
    },
    "swing": {
@@ -146,7 +146,7 @@
      "n": 503,
      "like": true,
      "all": 0.228,
-     "all_n": 1112
+     "all_n": 1113
     }
    }
   }
@@ -270,7 +270,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3566.2; volatility regime normal (hourly ATR 0.085% of price, 30.2th percentile).",
+    "Price 3566.1; volatility regime normal (hourly ATR 0.085% of price, 30.2th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
     "Spot XAUUSD 3575.71 (stale: market closed)."
    ]
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4665,
+ "runs": 4666,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
