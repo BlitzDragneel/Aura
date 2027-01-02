@@ -3,20 +3,20 @@
  "name": "Gold",
  "perp": "XAUUSDT",
  "spot_symbol": "XAUUSD",
- "asof": "2027-01-02T05:01:00.955190+00:00",
+ "asof": "2027-01-02T05:15:55.233733+00:00",
  "data_source": "okx-swap",
  "errors": [],
  "read": {
-  "price": 3565.4,
-  "bar": "2027-01-02T04:45:00+00:00",
+  "price": 3563.0,
+  "bar": "2027-01-02T05:00:00+00:00",
   "trend": {
    "15m": {
     "state": "down",
-    "close": 3565.4,
-    "ma20": 3566.3900000000003,
-    "ma50": 3575.732,
-    "slope_atr": -1.1,
-    "bar": "2027-01-02T04:45:00+00:00"
+    "close": 3563.0,
+    "ma20": 3565.79,
+    "ma50": 3575.322,
+    "slope_atr": -1.0,
+    "bar": "2027-01-02T05:00:00+00:00"
    },
    "1h": {
     "state": "down",
@@ -98,7 +98,7 @@
    "bid": 3575.391,
    "ask": 3576.029,
    "spread": 0.638,
-   "age_s": 25261,
+   "age_s": 26155,
    "stale": true,
    "note": "market closed or feed paused",
    "source": "swissquote"
@@ -122,11 +122,11 @@
     "label": "own scout on PAXG/USDT spot hourly (24/7 gold-backed token, a proxy); validation AUC 0.67/0.71 (up/down); UNTESTED as a trading signal",
     "direction": "none: big-move risk only",
     "measured": {
-     "rate": 0.081,
-     "n": 472,
+     "rate": 0.08,
+     "n": 473,
      "like": true,
      "all": 0.13,
-     "all_n": 1135
+     "all_n": 1136
     }
    },
    "swing": {
@@ -146,7 +146,7 @@
      "n": 463,
      "like": true,
      "all": 0.228,
-     "all_n": 1115
+     "all_n": 1116
     }
    }
   }
@@ -270,7 +270,7 @@
   {
    "title": "Right now",
    "lines": [
-    "Price 3565.4; volatility regime normal (hourly ATR 0.133% of price, 32.5th percentile).",
+    "Price 3563.0; volatility regime normal (hourly ATR 0.133% of price, 32.5th percentile).",
     "spot gold/silver closed for the weekend; the perpetual still trades but thinly - moves are less reliable.",
     "Spot XAUUSD 3575.71 (stale: market closed)."
    ]
@@ -282,6 +282,6 @@
    ]
   }
  ],
- "runs": 4678,
+ "runs": 4679,
  "honesty": "Calls come only from rules that passed a pre-registered test (edges/approved.json, status paper or higher). With no such rule the bot only WAITs or WATCHes. Paper records, never an order; execution_allowed is true only for testnet/live rules."
 }
