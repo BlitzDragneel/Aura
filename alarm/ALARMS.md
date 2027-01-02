@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 02 Jan 12:15 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 02 Jan 12:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -19,9 +19,9 @@ Last 30 days: 400 alarms, 91 with a rule firing, 371 early paper trades, average
 | 01 Jan 8:52 PM | NEAR, XRP: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | -0.43% |  |  |
 | 01 Jan 8:30 PM | WIF, BNB, ARB, ADA and 10 more: several coins together, cause unknown | strong | 1 min later | panic5m_watch fired on BTC, ETH, SUI, WIF, APT, ARB; panic15m_watch fired on BTC, ETH, WIF | +0.97% |  |  |
 | 01 Jan 8:28 PM | TIA: one market, cause unknown | strong | 0 min later | panic5m_watch fired on SUI, WIF | -1.27% |  |  |
-| 01 Jan 8:16 PM | BTC, ETH, BNB, DOGE and 18 more: traders being forced out | strong | 1 min later | looked, no rule fired | +0.14% |  |  |
-| 01 Jan 8:10 PM | ATOM: one market, cause unknown | strong | 6 min later | panic5m_watch fired on FIL, APT, ARB, BNB; breadth15m_watch fired on ATOM; panic15m_watch fired on APT, BNB | +0.28% |  |  |
-| 01 Jan 8:08 PM | US500, ATOM, US100: several coins together, cause unknown | very strong | 4 min later | looked, no rule fired | BTC -0.41% |  |  |
+| 01 Jan 8:16 PM | BTC, ETH, BNB, DOGE and 18 more: traders being forced out | strong | 1 min later | looked, no rule fired | +0.14% | +0.49% |  |
+| 01 Jan 8:10 PM | ATOM: one market, cause unknown | strong | 6 min later | panic5m_watch fired on FIL, APT, ARB, BNB; breadth15m_watch fired on ATOM; panic15m_watch fired on APT, BNB | +0.28% | -0.25% |  |
+| 01 Jan 8:08 PM | US500, ATOM, US100: several coins together, cause unknown | very strong | 4 min later | looked, no rule fired | BTC -0.41% | BTC -0.02% |  |
 | 01 Jan 8:07 PM | ATOM, US500, US100: several coins together, cause unknown | strong | 0 min later | panic5m_watch fired on FIL | -0.51% | -0.97% |  |
 | 01 Jan 8:01 PM | ATOM, PEPE: a big day under way | strong | 1 min later | btc_gold_invvol fired on BTC, PAXG | -1.95% | -1.71% |  |
 | 01 Jan 7:32 PM | INJ, LINK: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | -2.30% | -2.46% |  |
