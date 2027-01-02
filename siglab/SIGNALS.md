@@ -1,11 +1,11 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 00:16 UTC
+Updated 2027-01-02 00:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 47 | 0.018 | 0.15 | 0.702 | PROMISING |
-| ADAUSD S2 | 46 | -0.002 | -0.02 | 0.696 | PAPER |
+| ADAUSD S2 | 47 | -0.0 | -0.0 | 0.702 | PAPER |
 | ADAUSD S3 | 40 | 0.005 | 0.04 | 0.675 | PROMISING |
 | ADAUSD S4 | 48 | -0.186 | -1.76 | 0.625 | PAPER |
 | ADAUSD S5 | 24 | 0.06 | 0.34 | 0.667 | PROMISING |
@@ -20,7 +20,7 @@ Updated 2027-01-02 00:16 UTC
 | AVAXUSD S7 | 23 | -0.02 | -0.11 | 0.652 | PAPER |
 | BNBUSD S1 | 47 | -0.157 | -1.18 | 0.553 | PAPER |
 | BNBUSD S2 | 47 | 0.156 | 1.51 | 0.809 | PROMISING |
-| BNBUSD S3 | 44 | -0.232 | -1.85 | 0.523 | PAPER |
+| BNBUSD S3 | 45 | -0.251 | -2.02 | 0.511 | PAPER |
 | BNBUSD S4 | 48 | -0.238 | -2.13 | 0.583 | PAPER |
 | BNBUSD S5 | 28 | -0.041 | -0.27 | 0.679 | PAPER |
 | BNBUSD S6 | 35 | -0.004 | -0.03 | 0.686 | PAPER |
@@ -69,7 +69,7 @@ Updated 2027-01-02 00:16 UTC
 | NAS100 S7 | 10 | -0.166 | -0.47 | 0.4 | PAPER |
 | SOLUSD S1 | 47 | -0.097 | -0.8 | 0.617 | PAPER |
 | SOLUSD S2 | 47 | -0.007 | -0.06 | 0.681 | PAPER |
-| SOLUSD S3 | 40 | -0.016 | -0.12 | 0.675 | PAPER |
+| SOLUSD S3 | 41 | -0.041 | -0.32 | 0.659 | PAPER |
 | SOLUSD S4 | 47 | 0.026 | 0.25 | 0.745 | PROMISING |
 | SOLUSD S5 | 31 | -0.045 | -0.33 | 0.677 | PAPER |
 | SOLUSD S6 | 35 | -0.042 | -0.26 | 0.571 | PAPER |
@@ -112,12 +112,13 @@ Updated 2027-01-02 00:16 UTC
 
 ## Latest signals
 
+- 02 Jan 00:30 AVAXUSD buy S3 @ 5.31 SL 5.248 → open
 - 02 Jan 00:15 SUIUSD sell S2 @ 0.5287 SL 0.535979 → open
 - 02 Jan 00:15 LINKUSD sell S2 @ 7.121 SL 7.2111 → open
-- 02 Jan 00:15 ADAUSD sell S2 @ 0.1203 SL 0.122229 → open
-- 02 Jan 00:15 BNBUSD buy S3 @ 444.3 SL 440.9 → open
+- 02 Jan 00:15 ADAUSD sell S2 @ 0.1203 SL 0.122229 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 359 closed, avg +0.10R, 74% won.
+- 02 Jan 00:15 BNBUSD buy S3 @ 444.3 SL 440.9 → closed SL -1.08R. Stopped out after 10 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 336 closed, avg -0.07R, 65% won.
 - 02 Jan 00:15 BNBUSD sell S2 @ 444.3 SL 447.7 → open
-- 02 Jan 00:15 SOLUSD buy S3 @ 57.85 SL 57.196 → open
+- 02 Jan 00:15 SOLUSD buy S3 @ 57.85 SL 57.196 → closed SL -1.05R. Stopped out after 10 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.6R). The signal was against the 15-minute trend. Volatility was high, so a 1R stop was easy to hit. Lesson so far: stretch fade against the trend: 336 closed, avg -0.07R, 65% won.
 - 02 Jan 00:15 SOLUSD sell S2 @ 57.85 SL 58.504 → open
 - 02 Jan 00:15 ETHUSD sell S2 @ 1535.52 SL 1551.78 → open
 - 02 Jan 00:15 BTCUSD sell S2 @ 46893.6 SL 47365.07 → open
@@ -171,4 +172,3 @@ Updated 2027-01-02 00:16 UTC
 - 01 Jan 07:00 DOGEUSD sell S3 @ 0.04648 SL 0.046812 → closed SL -1.08R. Stopped out after 405 min. Price never reached TP1 (best was 0.7R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 258 closed, avg -0.05R, 62% won.
 - 01 Jan 07:00 XRPUSD sell S6 @ 0.7429 SL 0.746779 → closed SL -1.11R. Stopped out after 159 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.8R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 343 closed, avg -0.03R, 67% won.
 - 01 Jan 07:00 BNBUSD sell S6 @ 463.58 SL 465.95 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 341 closed, avg -0.03R, 67% won.
-- 01 Jan 07:00 SOLUSD buy S6 @ 60.17 SL 59.741 → closed TP3 +1.30R. TP3 after 404 min (best 2.2R, worst -0.4R). Lesson so far: daily bias against the trend: 131 closed, avg -0.13R, 55% won.
