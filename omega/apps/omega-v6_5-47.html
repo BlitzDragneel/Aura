@@ -9413,8 +9413,10 @@ navigator.serviceWorker.register('./service-worker.js').catch(function(){ /* fin
   var NO_RESTORE = { omega_journal_v2_sum:1, omega_journal_archive_meta:1, omega_ls_quota_v1:1 };
   function isSecretKey(k){ return !!SECRET_KEYS[k] || /(^|_)(key|token|secret|apikey|password|pass)$/i.test(k); }
   // v6.5.107: personal stores that never go into a backup file and are never taken from one
-  var PERSONAL_KEYS = { omega_alert_url:1 }, HOOK_RE = /https?:\/\/(?:[a-z0-9-]+\.)?(?:discord(?:app)?\.com\/api\/webhooks|hooks\.slack\.com\/services)\/[^\s"'\\<>]+/gi;
+  var PERSONAL_KEYS = { omega_alert_url:1, omega_academy_server:1, omega_live_token_server:1 }, HOOK_RE = /https?:\/\/(?:[a-z0-9-]+\.)?(?:discord(?:app)?\.com\/api\/webhooks|hooks\.slack\.com\/services)\/[^\s"'\\<>]+/gi;
   function noNumber(v){ try{ var o = JSON.parse(v); if(o && typeof o === 'object' && o.number){ delete o.number; return JSON.stringify(o); } }catch(e){} return v; }
+  // Academy progress is portable; its entitlement is bound to this device's configured server.
+  function academyProgressOnly(v, cur){ try{ var o = JSON.parse(v); if(!o || typeof o !== 'object' || Array.isArray(o)) return '{}'; delete o.token; delete o.tokenServer; delete o.unlockedAt; if(cur){ var c = JSON.parse(cur); if(c && typeof c.token === 'string' && typeof c.tokenServer === 'string'){ o.token = c.token; o.tokenServer = c.tokenServer; o.unlockedAt = c.unlockedAt; } } return JSON.stringify(o); }catch(e){ return '{}'; } }
   function kept(inc){ return Promise.all([['omega_live','obs'],['omega_deriv','series']].map(function(d){ return new Promise(function(ok){ try{ var r = indexedDB.open(d[0], 1);
     r.onupgradeneeded = function(){ r.result.createObjectStore(d[1], { keyPath:'sym' }); }; r.onerror = function(){ ok([]); };
     r.onsuccess = function(){ var c = r.result; function end(x){ c.close(); ok(x); } try{ var t = c.transaction(d[1], inc ? 'readwrite' : 'readonly'), o = t.objectStore(d[1]), q; if(inc) (inc[d[0]] || []).forEach(function(x){ if(x && x.sym) o.put(x); }); else q = o.getAll(); t.oncomplete = function(){ end(q ? q.result : []); }; t.onerror = t.onabort = function(){ end([]); }; }catch(e){ end([]); } }; }catch(e){ ok([]); } }); })).then(function(a){ return { omega_live:a[0], omega_deriv:a[1] }; }); }
@@ -9430,9 +9432,11 @@ navigator.serviceWorker.register('./service-worker.js').catch(function(){ /* fin
     for(var si=0; si<localStorage.length; si++){ var sk = localStorage.key(si); if(sk && isSecretKey(sk)){ var sv = localStorage.getItem(sk); if(sv && sv.length >= 12) secrets.push(sv.replace(/^"|"$/g,'')); } }
     try{ var cr = JSON.parse(localStorage.getItem('creed_rule_v1')||'{}'); if(cr && typeof cr.key === 'string' && cr.key.length >= 12) secrets.push(cr.key); }catch(e){}
     ['apikey','creedKey'].forEach(function(id){ var e = el(id); if(e && e.value && e.value.trim().length >= 12) secrets.push(e.value.trim()); });
+    try{ var ap = JSON.parse(localStorage.getItem('omega_academy_v1') || '{}'); if(ap && typeof ap.token === 'string' && ap.token.length >= 12) secrets.push(ap.token); }catch(e){}
     secrets = secrets.filter(function(x, i){ return x && secrets.indexOf(x) === i; });
     Object.keys(keys).forEach(function(k){ var v=localStorage.getItem(k); if(v==null) return; if(isSecretKey(k) || PERSONAL_KEYS[k]){ bundle.excluded.push(k); return; }
       if(k === 'creed_alert_v1'){ var v2 = noNumber(v); if(v2 !== v){ v = v2; bundle.excluded.push('creed_alert_v1 (WhatsApp number)'); } }
+      if(k === 'omega_academy_v1') v = academyProgressOnly(v);
       v = v.replace(HOOK_RE, '');
       secrets.forEach(function(x){ if(v.indexOf(x) > -1) v = v.split(x).join(''); }); bundle.data[k]=v; });
     var J = window.OMEGA_JOURNAL;
@@ -9450,7 +9454,7 @@ navigator.serviceWorker.register('./service-worker.js').catch(function(){ /* fin
       document.body.appendChild(a); a.click(); document.body.removeChild(a); setTimeout(function(){ URL.revokeObjectURL(url); }, 1000);
       try{ var jl = (function(x){ return Array.isArray(x) ? x : []; })(JSON.parse(localStorage.getItem('omega_journal_v2')||'[]')); localStorage.setItem('omega_last_backup_n', String(jl.length)); }catch(e){}
       if(s) s.textContent='✓ Backed up '+Object.keys(bundle.data).length+' data stores'+(bundle.archive.length?' and '+bundle.archive.length+' archived journal rows':'')+'. '+
-        (bundle.excluded.length ? 'Keys, the alert webhook and your WhatsApp number were NOT included ('+bundle.excluded.join(', ')+') — re-enter them after restoring on another device. ' : '')+
+        (bundle.excluded.length ? 'Keys, the server address, the alert webhook and your WhatsApp number were NOT included ('+bundle.excluded.join(', ')+') — re-enter them after restoring on another device. ' : '')+
         (bundle.archiveError ? '⚠ '+bundle.archiveError+' — the archived rows are not in this file. ' : '')+'Keep this file safe.';
       return bundle;
     });
@@ -9491,6 +9495,7 @@ navigator.serviceWorker.register('./service-worker.js').catch(function(){ /* fin
     var J = window.OMEGA_JOURNAL, data = {}, skipped = Object.keys(bundle.data).filter(function(k){ return isSecretKey(k) || PERSONAL_KEYS[k]; }),
         keys = Object.keys(bundle.data).filter(function(k){ return !NO_RESTORE[k] && !isSecretKey(k) && !PERSONAL_KEYS[k]; });   // v6.5.107: never take keys or a webhook from a file
     keys.forEach(function(k){ data[k] = bundle.data[k]; });
+    if(data.omega_academy_v1 != null) data.omega_academy_v1 = academyProgressOnly(data.omega_academy_v1, localStorage.getItem('omega_academy_v1'));
     // backups carry CREED's rules without the key: keep the key this browser already has
     if(data.creed_rule_v1){ try{ var inc = JSON.parse(data.creed_rule_v1), cur = JSON.parse(localStorage.getItem('creed_rule_v1')||'{}'); if(inc && cur && cur.key && !inc.key){ inc.key = cur.key; data.creed_rule_v1 = JSON.stringify(inc); } }catch(e){} }
     if(data.creed_alert_v1 != null){ try{ var ia = JSON.parse(data.creed_alert_v1), ca = JSON.parse(localStorage.getItem('creed_alert_v1') || '{}'); if(ia && typeof ia === 'object'){ delete ia.number; if(ca && ca.number) ia.number = ca.number; data.creed_alert_v1 = JSON.stringify(ia); } }catch(e){} }
@@ -15465,7 +15470,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     var pnl = pnlR!=null ? pnlR*riskCash : 0;
     bot.equity = Math.max(0, bot.equity + pnl);
     var entry = {
-      ts: Date.now(), source:'creed-bot'+(N===1?'':'-'+N), symbol:p.symbol,
+      ts: Date.now(), source:'creed-bot'+(N===1?'':'-'+N), symbol:p.symbol, issuedAt:p.issuedAt || null, filledAt:p.filledAt || null, fillBarOpenAt:p.fillBarOpenAt || null, fillTimePrecision:p.fillTimePrecision || 'legacy or mark-based paper estimate', orderExpiresAt:p.orderExpiresAt || null,
       direction: p.dir==='long'?'LONG':'SHORT', strategy:'creed', tf:'15m bot',
       entry:p.entry, stop:p.origStop, target:p.target, exit:exitPrice,
       rr:p.rr, plannedRR:p.rr, achievedRR:pnlR, pnlR:pnlR, pnl:pnl,
@@ -15528,10 +15533,11 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     return run().then(function(){
       if(S.err){ botLog('Data fetch failed: ' + S.err); return; }
       if(bot.pending){ var pd = bot.pending, P = pd.pos, isL = P.dir === 'long';   // v6.5.43: a waiting limit order
-        if(P.symbol === symbolNow() && S.m15 && S.m15.length){ var bars = S.m15.filter(function(b){ return b.time > pd.placedBar; }), done = null;
+        if(P.symbol === symbolNow() && S.m15 && S.m15.length){ var now = Date.now(), bars = creedEligiblePaperBars(S.m15, pd.placedAt, pd.expires, now), done = null;
+          if(!Number.isFinite(pd.placedAt) || !Number.isFinite(pd.expires) || pd.placedAt <= 0 || pd.expires <= pd.placedAt) done = 'cancelled: order timing missing or invalid';
           for(var qi=0; qi<bars.length; qi++){ var bq = bars[qi];
             if(isL ? bq.h >= P.target : bq.l <= P.target){ done = 'cancelled: price reached the target before coming back to ' + px(P.entry); break; }
-            if(isL ? bq.l < P.entry : bq.h > P.entry){ P.openedAt = Date.now(); P.openedBarTime = bq.time - 1; P.filledAt = bq.time*1000; bot.pos = P; bot.pending = null; bot.dayCount++; lsSet(BOT_KEY, bot);
+            if(isL ? bq.l < P.entry : bq.h > P.entry){ P.openedAt = Date.now(); P.openedBarTime = bq.time - 1; P.issuedAt = pd.placedAt; P.orderExpiresAt = pd.expires; P.fillBarOpenAt = bq.time*1000; P.filledAt = (bq.time+900)*1000; P.fillTimePrecision = '15m bar-close bound, not exact fill'; bot.pos = P; bot.pending = null; bot.dayCount++; lsSet(BOT_KEY, bot);
               botLog('FILLED ' + P.dir.toUpperCase() + ' ' + P.symbol + ' @ ' + px(P.entry) + ' \u2014 price came back to the level.'); botStatus('Running \u2014 position open.'); renderBotOpen(); return; } }
           if(!done && Date.now() > pd.expires) done = 'cancelled: price did not come back to ' + px(P.entry) + ' within 24 hours';
           if(done){ bot.pending = null; bot.missed = (bot.missed || 0) + 1; lsSet(BOT_KEY, bot); botLog('Setup ' + done + '. Counted as missed, not as a trade.'); botStatus('Running \u2014 last setup ' + done + '.'); return; }
@@ -15913,6 +15919,18 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(at != null && S.m15 && S.m15[at]) return S.m15[at].time;
     return (S.m15&&S.m15.length)?S.m15[S.m15.length-1].time:null; }
   function pendingFits(p){ return priceFits(+p.entry); }
+  // Paper fills are only inferable from a complete candle wholly after order creation
+  // and wholly before the order deadline. No clock means no fill claim.
+  function creedEligiblePaperBars(rows, placedAt, expiresAt, now){
+    if(!Array.isArray(rows) || !Number.isFinite(placedAt) || !Number.isFinite(expiresAt) ||
+       !Number.isFinite(now) || placedAt <= 0 || expiresAt <= placedAt) return [];
+    var end = Math.min(expiresAt, now);
+    return rows.filter(function(b){
+      if(!b || b.partial || !Number.isFinite(b.time) || b.time <= 0) return false;
+      var open = b.time*1000;
+      return open >= placedAt && open + 900000 <= end;
+    }).sort(function(a,b){ return a.time-b.time; });
+  }
   function trackSignal(a){
     if(!a || a.verdict !== 'ready' || !a.levels || !a.sweep) return;
     var t = el('creedTrackSignals'); if(t && !t.checked) return;
@@ -15958,17 +15976,18 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       if(p.origStop == null) p.origStop = p.stop;
       // v6.5.37: only what happened after CREED SHOWED the setup counts, and the level must actually be reached again
       // (a limit order at CREED's entry). Before this, the walk started at the acceptance candle, often hours earlier.
-      var shownB = barsSince(p).filter(function(b){ return b.time*1000 >= p.ts; });
+      var now = Date.now(), shownB = creedEligiblePaperBars(barsSince(p), p.ts, now, now);
       if(p.fillAt == null){ var sgF = p.dir === 'long' ? 1 : -1, fq = -1, ranAway = false;
-        for(var qf=0; qf<shownB.length; qf++){ var bq = shownB[qf]; if(sgF > 0 ? bq.h >= p.target : bq.l <= p.target){ ranAway = true; break; } if(sgF > 0 ? bq.l < p.entry : bq.h > p.entry){ fq = qf; break; } }
+        var fillBars = creedEligiblePaperBars(shownB, p.ts, p.ts + 24*3600e3, now);
+        for(var qf=0; qf<fillBars.length; qf++){ var bq = fillBars[qf]; if(sgF > 0 ? bq.h >= p.target : bq.l <= p.target){ ranAway = true; break; } if(sgF > 0 ? bq.l < p.entry : bq.h > p.entry){ fq = qf; break; } }
         if(ranAway || (fq < 0 && Date.now() - p.ts > 24*3600e3)){ try{ var mm = JSON.parse(localStorage.getItem('creed_missed_v1') || 'null') || { n:0, ranAway:0, noFill:0 }; mm.n++; if(ranAway) mm.ranAway++; else mm.noFill++; mm.last = { sym:p.symbol, dir:p.dir, at:Date.now(), why: ranAway ? 'ran to the target without coming back to the level' : 'never came back to the level within a day' }; localStorage.setItem('creed_missed_v1', JSON.stringify(mm)); }catch(eM){} return; }
         if(fq < 0){ still.push(p); return; }
-        p.fillAt = shownB[fq].time*1000; }
-      var done = walkExit(p, shownB.filter(function(b){ return b.time*1000 >= p.fillAt; }), { beAtR: methodBeAtR() });
+        p.fillAt = (fillBars[fq].time+900)*1000; p.fillBarOpenAt = fillBars[fq].time*1000; p.fillTimePrecision = '15m bar-close bound, not exact fill'; }
+      var done = walkExit(p, shownB.filter(function(b){ return b.time*1000 >= (p.fillBarOpenAt == null ? p.fillAt : p.fillBarOpenAt); }), { beAtR: methodBeAtR() });
       if(!done){ still.push(p); return; }
       var pnlR = tieredR(p, done.px), tr3 = tierRec(p, done.px);
       var entry = {
-        ts: Date.now(), issuedAt: p.ts, filledAt: p.fillAt || null, acceptedAt: p.confirmAt || null, source:'creed-signal', symbol:p.symbol,
+        ts: Date.now(), issuedAt: p.ts, filledAt: p.fillAt || null, fillBarOpenAt: p.fillBarOpenAt || null, fillTimePrecision: p.fillTimePrecision || 'legacy unverified', acceptedAt: p.confirmAt || null, source:'creed-signal', symbol:p.symbol,
         direction: p.dir==='long'?'LONG':'SHORT', strategy:'creed', tf:'15m signal',
         entry:p.entry, stop:p.origStop, target:p.target, exit:done.px,
         rr:p.rr, plannedRR:p.rr, achievedRR:pnlR, pnlR:pnlR,
@@ -16750,17 +16769,18 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       if(p.origStop == null) p.origStop = p.stop;
       // v6.5.37: only what happened after CREED SHOWED the setup counts, and the level must actually be reached again
       // (a limit order at CREED's entry). Before this, the walk started at the acceptance candle, often hours earlier.
-      var shownB = barsSince(p).filter(function(b){ return b.time*1000 >= p.ts; });
+      var now = Date.now(), shownB = creedEligiblePaperBars(barsSince(p), p.ts, now, now);
       if(p.fillAt == null){ var sgF = p.dir === 'long' ? 1 : -1, fq = -1, ranAway = false;
-        for(var qf=0; qf<shownB.length; qf++){ var bq = shownB[qf]; if(sgF > 0 ? bq.h >= p.target : bq.l <= p.target){ ranAway = true; break; } if(sgF > 0 ? bq.l < p.entry : bq.h > p.entry){ fq = qf; break; } }
+        var fillBars = creedEligiblePaperBars(shownB, p.ts, p.ts + 24*3600e3, now);
+        for(var qf=0; qf<fillBars.length; qf++){ var bq = fillBars[qf]; if(sgF > 0 ? bq.h >= p.target : bq.l <= p.target){ ranAway = true; break; } if(sgF > 0 ? bq.l < p.entry : bq.h > p.entry){ fq = qf; break; } }
         if(ranAway || (fq < 0 && Date.now() - p.ts > 24*3600e3)){ try{ var mm = JSON.parse(localStorage.getItem('creed_missed_rej_v1') || 'null') || { n:0, ranAway:0, noFill:0 }; mm.n++; if(ranAway) mm.ranAway++; else mm.noFill++; mm.last = { sym:p.symbol, dir:p.dir, at:Date.now(), why: ranAway ? 'ran to the target without coming back to the level' : 'never came back to the level within a day' }; localStorage.setItem('creed_missed_rej_v1', JSON.stringify(mm)); }catch(eM){} return; }
         if(fq < 0){ still.push(p); return; }
-        p.fillAt = shownB[fq].time*1000; }
-      var done = walkExit(p, shownB.filter(function(b){ return b.time*1000 >= p.fillAt; }), { beAtR: methodBeAtR() });
+        p.fillAt = (fillBars[fq].time+900)*1000; p.fillBarOpenAt = fillBars[fq].time*1000; p.fillTimePrecision = '15m bar-close bound, not exact fill'; }
+      var done = walkExit(p, shownB.filter(function(b){ return b.time*1000 >= (p.fillBarOpenAt == null ? p.fillAt : p.fillBarOpenAt); }), { beAtR: methodBeAtR() });
       if(!done){ still.push(p); return; }
       var pnlR = tieredR(p, done.px), tr3 = tierRec(p, done.px);
       var row = {
-        ts:Date.now(), issuedAt: p.ts, filledAt: p.fillAt || null, acceptedAt: p.confirmAt || null, source:'creed-rejected', symbol:p.symbol,
+        ts:Date.now(), issuedAt: p.ts, filledAt: p.fillAt || null, fillBarOpenAt: p.fillBarOpenAt || null, fillTimePrecision: p.fillTimePrecision || 'legacy unverified', acceptedAt: p.confirmAt || null, source:'creed-rejected', symbol:p.symbol,
         direction:p.dir==='long'?'LONG':'SHORT', strategy:'creed', tf:'15m rejected',
         entry:p.entry, stop:p.origStop, target:p.target, exit:done.px,
         rr:p.rr, plannedRR:p.rr, achievedRR:pnlR, pnlR:pnlR,
@@ -17957,7 +17977,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
         bots.forEach(function(b){ if(b.pos.symbol === sl.symbol) stage = 'OPEN (bot #'+b.n+')'; });
       }
       row.stage = stage;
-      row.permission = row.verdict==='ready' ? 'yes' : (row.verdict==='over'||row.verdict==='counter-trend'||row.verdict==='void') ? 'no' : (row.verdict==='armed' ? 'pending' : '\u2014');
+      row.permission = row.verdict==='ready' ? 'paper only' : (row.verdict==='over'||row.verdict==='counter-trend'||row.verdict==='void') ? 'no' : (row.verdict==='armed' ? 'pending' : '\u2014');
       out.push(row);
     });
     return out;
@@ -18647,7 +18667,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     alerted.push(id); if(alerted.length > 400) alerted = alerted.slice(-400); lsSet(ALERT_KEY, alerted);
     var title = 'CREED SCANNER \u2014 ' + st.symbol + ' ' + st.level;
     var body = st.level === 'TRIGGERED'
-      ? String(st.creed.direction).toUpperCase()+' \u00b7 entry '+px(st.creed.levels&&st.creed.levels.entry)+' \u00b7 stop '+px(st.creed.levels&&st.creed.levels.stop)+' \u00b7 '+(st.alignment?st.alignment.tag:'')+'. No trade has been placed.'
+      ? String(st.creed.direction).toUpperCase()+' pattern observed; research only, not an entry instruction. No validated net edge (E29/E31). Chart levels are guides only; no trade has been placed.'
       : 'Sweep seen, waiting for acceptance. '+(st.alignment?st.alignment.tag:'');
     toasts.unshift({ t:Date.now(), title:title, body:body, level:st.level }); if(toasts.length>20) toasts.length=20;
     try{ if(typeof Notification!=='undefined' && Notification.permission==='granted') new Notification(title, { body:body }); }catch(e){}
@@ -22267,22 +22287,22 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       if(lq) ev.push({ src:'Positioning (liquidations)', product:'omega', dir:null, w:0, text:'Sampled liquidations, last 4h: $'+Math.round(lq.longUsd/1000)+'k of longs, $'+Math.round(lq.shortUsd/1000)+'k of shorts (a live sample that undercounts).' });
       if(!fp && !oc) unknown.push('Positioning (funding, open interest) not collected for '+sym+' yet.');
     }
-    // CREED Scanner + CREED's own desk
+    // CREED Scanner + CREED's own desk are research observations only: E29/E31 failed after costs.
     var R = window.OMEGA_RADAR, rst = R && safe(function(){ return R.states()[sym]; });
     if(rst && rst.creed){
       var cd = rst.creed.direction;
-      if(rst.level === 'TRIGGERED'){ ev.push({ src:'CREED Scanner', product:'creed', dir:cd, w:2, text:'CREED\u2019s method confirmed a '+String(cd).toUpperCase()+' setup'+(rst.alignment ? ' ('+rst.alignment.tag+')' : '')+'.' }); if(rst.creed.levels) levels = levels || { from:'CREED', stop:rst.creed.levels.stop, entry:rst.creed.levels.entry }; }
-      else if(rst.level === 'DEVELOPING') ev.push({ src:'CREED Scanner', product:'creed', dir:cd, w:1, text:'CREED saw a sweep and is waiting for acceptance ('+String(cd).toUpperCase()+').' });
+      if(rst.level === 'TRIGGERED'){ ev.push({ src:'CREED Scanner', product:'creed', dir:null, w:0, text:'CREED\u2019s method confirmed a '+String(cd).toUpperCase()+' pattern'+(rst.alignment ? ' ('+rst.alignment.tag+')' : '')+'. Research only; no validated net edge (E29/E31), no directional vote.' }); }
+      else if(rst.level === 'DEVELOPING') ev.push({ src:'CREED Scanner', product:'creed', dir:null, w:0, text:'CREED saw a sweep and is waiting for acceptance ('+String(cd).toUpperCase()+'). Research observation only.' });
       else if(rst.level === 'REJECTED') ev.push({ src:'CREED Scanner', product:'creed', dir:null, w:0, risk:true, text:'CREED turned a setup down: '+(rst.creed.gate||'a gate failed')+'.' });
       if(rst.alignment && /against/.test(rst.alignment.tag)) ev.push({ src:'CREED Scanner', product:'creed', dir:null, w:0, risk:true, text:'The CREED setup runs against the macro trend.' });
       var an = R.analogues ? safe(function(){ return R.analogues(rst); }) : null;
-      if(an && an.n >= 10) ev.push({ src:'Past similar CREED setups', product:'creed', dir: an.R >= 0 ? cd : null, w: an.R > 0 ? 1 : 0, risk: an.R < 0, text: an.n+' similar setups ('+an.level+'): '+Math.round(100*an.wins/an.n)+'% won, '+sgn(an.R)+' in total \u2014 '+an.tier+'.' });
+      if(an && an.n >= 10) ev.push({ src:'Past similar CREED setups', product:'creed', dir:null, w:0, risk: an.R < 0, text: an.n+' similar setups ('+an.level+'): '+Math.round(100*an.wins/an.n)+'% won, '+sgn(an.R)+' in total \u2014 '+an.tier+'.' });
     } else unknown.push('The CREED Scanner has no reading for '+sym+'.');
     var C = window.OMEGA_CREED;
     safe(function(){ C.slots().forEach(function(sl, i){ if(norm(sl.symbol) !== N) return; var snap = C.snapshot(i), a = snap && snap.a; if(!a) return;
       if(a.verdict === 'ready' && window.OMEGA_OVER(a.direction, a.levels, snap.m15, a.acceptance && a.acceptance.at)) return;
-      if(a.verdict === 'ready'){ ev.push({ src:'CREED desk', product:'creed', dir:a.direction, w:2, text:'Your CREED desk shows a ready '+String(a.direction).toUpperCase()+' setup.' }); if(a.levels) levels = { from:'CREED desk', stop:a.levels.stop, entry:a.levels.entry }; }
-      else if(a.verdict === 'armed') ev.push({ src:'CREED desk', product:'creed', dir:a.direction, w:1, text:'Your CREED desk is armed (sweep, waiting for acceptance).' }); }); });
+      if(a.verdict === 'ready'){ ev.push({ src:'CREED desk', product:'creed', dir:null, w:0, text:'Your CREED desk shows a ready '+String(a.direction).toUpperCase()+' pattern. Research only; no validated net edge (E29/E31), no directional vote.' }); }
+      else if(a.verdict === 'armed') ev.push({ src:'CREED desk', product:'creed', dir:null, w:0, text:'Your CREED desk is armed (sweep, waiting for acceptance). Research observation only.' }); }); });
     // OMEGA's own live signal, and what the Lab says about today's conditions
     var S = window.OMEGA_SIGNALS, sig = S && safe(function(){ return (S.active()||[]).filter(function(x){ return norm(x.sym) === N; })[0]; });
     if(sig){
@@ -22317,7 +22337,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     var conflict = L >= 2 && Sh >= 2, net = L - Sh;
     if(conflict || Math.abs(net) < 1){
       return { context:ctx, sym:sym, thesis:null, decision:'Stand aside', why:'The evidence pulls both ways (long '+L.toFixed(1)+' vs short '+Sh.toFixed(1)+'). When serious views disagree, the honest position is no position.',
-        forE:votes.filter(function(e){ return e.dir==='long'; }), against:votes.filter(function(e){ return e.dir==='short'; }).concat(ev.filter(function(e){ return e.risk; })), unknown:g.unknown, confidence:'none', change:'Wait until one side clearly wins: a confirmed setup from CREED or a signal from OMEGA without the other contradicting it.', devil:null, conflict:true };
+        forE:votes.filter(function(e){ return e.dir==='long'; }), against:votes.filter(function(e){ return e.dir==='short'; }).concat(ev.filter(function(e){ return e.risk; })), unknown:g.unknown, confidence:'none', change:'Wait until independent, validated evidence points clearly to one side.', devil:null, conflict:true };
     }
     var dir = net > 0 ? 'long' : 'short';
     var forE = votes.filter(function(e){ return e.dir === dir; }), oppE = votes.filter(function(e){ return e.dir !== dir; }), risks = ev.filter(function(e){ return e.risk; });
@@ -22328,7 +22348,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     // serious risk and for its own record of overconfidence.
     var score = Math.min(3, independent) + (Math.abs(net) >= 3 ? 1 : 0) - risks.length*0.75 - (oppE.length ? 1 : 0) - (risks.some(function(e){ return e.discount; }) ? 1 : 0);
     var confidence = score >= 3 ? 'moderate' : score >= 1.5 ? 'low' : 'very low';      // never "high": nothing here has earned it yet
-    var trig = forE.some(function(e){ return (e.src === 'CREED Scanner' || e.src === 'CREED desk') && e.w >= 2; }) || forE.some(function(e){ return e.src === 'OMEGA signal'; });
+    var trig = forE.some(function(e){ return e.src === 'OMEGA signal'; });
     var decision = (trig ? 'Lean ' : 'Watch for a ') + dir.toUpperCase() + (trig ? ' \u2014 a product has a live setup; act only on its own rules' : ' \u2014 no product has a confirmed setup yet');
     var change = g.levels ? 'A move through '+String(Number(Number(g.levels.stop).toPrecision(6)))+' (the '+g.levels.from+' stop) proves the '+dir+' case wrong.' : 'A regime change against it on the 4H, or a confirmed setup the other way, would end the '+dir+' case.';
     var devil = oppE.length ? 'Strongest objection: '+oppE.sort(function(a,b){ return b.w-a.w; })[0].text : risks.length ? 'Strongest objection: '+risks[0].text : 'No evidence against was found \u2014 which more often means missing information than certainty.';
@@ -22387,7 +22407,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function outcome(sym, r, g, au){
     var ist = safe(function(){ return window.OMEGA_INTEL.states()[sym]; }), nov = ist && ist.nov ? ist.nov.score : 0;
     var hasBase = r.forE.concat(r.against).some(function(e){ return classify(e) === 'FORECAST'; });
-    if(!r.forE.length && !r.against.length && !r.thesis) return { code:'INSUFFICIENT DATA', why:'No part of the app has a reading to reason from.' };
+    if(!r.forE.length && !r.against.length && !r.thesis) return (r.context && r.context.length) ? { code:'WAIT', why:'Observations are available, but none provides a validated directional reason.' } : { code:'INSUFFICIENT DATA', why:'No part of the app has a reading to reason from.' };
     if(au.freshFacts === 0) return { code:'DATA QUALITY FAILURE', why:'Every reading is stale; reasoning on old data would be guessing.' };
     if(r.conflict) return { code:'CONFLICT', why:'Serious views disagree; the honest position is no position.' };
     if(nov >= 75 && !hasBase) return { code:'NOVEL STATE', why:'This market is behaving unusually (novelty '+nov+') and there is no history of similar situations to lean on. Watch and learn; do not act.' };
@@ -29109,10 +29129,10 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function esc(t){ return String(t == null ? '' : t).replace(/[&<>"']/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]; }); }
   function lsGet(k, d){ try{ var v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); }catch(e){ return d; } }
   function lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
-  function prog(){ var p = lsGet(KEY, null); if(!p || typeof p !== 'object') p = {}; p.done = p.done || {}; p.quiz = p.quiz || {}; return p; }
+  function prog(){ var p = lsGet(KEY, null); if(!p || typeof p !== 'object') p = {}; p.done = p.done || {}; p.quiz = p.quiz || {}; if(p.token && p.tokenServer !== server()){ delete p.token; delete p.tokenServer; delete p.unlockedAt; } return p; }
   function saveProg(p){ lsSet(KEY, p); }
-  function okServer(u){ return /^https:\/\/[a-z0-9.-]+(:\d+)?(\/[^\s"'<>]*)?$/i.test(u) || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?(\/[^\s"'<>]*)?$/i.test(u); }
-  function server(){ var u = ''; try{ u = localStorage.getItem(SKEY) || ''; }catch(e){} u = String(u).trim().replace(/\/+$/, ''); return okServer(u) && !/omega-live-api\.onrender\.com$/i.test(u) ? u : DEF; }
+  function okServer(u){ try{ var p = new URL(u); return !p.username && !p.password && !p.search && !p.hash && !/[\\\s"'<>]/.test(u) && (p.protocol === 'https:' || (p.protocol === 'http:' && (p.hostname === 'localhost' || p.hostname === '127.0.0.1'))); }catch(e){ return false; } }
+  function server(){ var u = ''; try{ u = localStorage.getItem(SKEY) || ''; }catch(e){} u = String(u).trim().replace(/\/+$/, ''); return okServer(u) && new URL(u).hostname !== 'omega-live-api.onrender.com' ? new URL(u).href.replace(/\/+$/, '') : DEF; }
   var bundled = null; try{ bundled = JSON.parse(el('omegaAcademyData').textContent); }catch(e){ bundled = { modules:[], pricing:{} }; }
   var st = { cat:bundled, src:'bundled', fetching:false, tried:0, open:null, lesson:null, err:'', msg:'', premium:{}, keyBox:false };
 
@@ -29157,18 +29177,21 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function find(id){ var mods = st.cat.modules || []; for(var a=0;a<mods.length;a++) for(var b=0;b<(mods[a].lessons||[]).length;b++) if(mods[a].lessons[b].id === id) return { mo:mods[a], le:mods[a].lessons[b], mi:a, li:b }; return null; }
   function bundledLesson(id){ var mods = bundled.modules || []; for(var a=0;a<mods.length;a++) for(var b=0;b<(mods[a].lessons||[]).length;b++) if(mods[a].lessons[b].id === id) return mods[a].lessons[b]; return null; }
   async function loadPremium(id){ var p = prog(); if(!p.token) return; st.premium[id] = { loading:true }; render();
-    try{ var r = await fetchT(server() + '/academy/lesson/' + encodeURIComponent(id), { headers:{ 'X-Academy-Token':p.token, 'Accept':'application/json' } }, 25000);
+    var base = p.tokenServer;
+    try{ var r = await fetchT(base + '/academy/lesson/' + encodeURIComponent(id), { redirect:'error', headers:{ 'X-Academy-Token':p.token, 'Accept':'application/json' } }, 25000);
+      if(server() !== base) return;
       if(r.status === 402 || r.status === 401){ st.premium[id] = { err:'Your unlock is no longer valid (' + await detail(r) + '). Enter your license key again.' }; }
       else if(!r.ok) st.premium[id] = { err:await detail(r) };
       else { var j = await r.json(); st.premium[id] = { lesson:j }; } }
     catch(e){ st.premium[id] = { err:'Could not reach the server: ' + (e && e.message || e) }; }
     render(); }
   async function unlock(key){ key = String(key || '').trim(); if(!key){ st.msg = 'Enter the license key from your purchase email.'; render(); return; }
-    st.msg = 'Checking your key…'; render();
-    try{ var r = await fetchT(server() + '/academy/unlock', { method:'POST', headers:{ 'Content-Type':'application/json', 'Accept':'application/json' }, body:JSON.stringify({ license_key:key }) }, 30000);
+    st.msg = 'Checking your key…'; render(); var base = server();
+    try{ var r = await fetchT(base + '/academy/unlock', { redirect:'error', method:'POST', headers:{ 'Content-Type':'application/json', 'Accept':'application/json' }, body:JSON.stringify({ license_key:key }) }, 30000);
       if(!r.ok){ st.msg = 'Not unlocked: ' + await detail(r); render(); return; }
       var j = await r.json(); if(!j || !j.ok || !j.token){ st.msg = 'Not unlocked: the server gave no token.'; render(); return; }
-      var p = prog(); p.token = String(j.token).slice(0, 2000); p.unlockedAt = Date.now(); saveProg(p); st.premium = {}; st.keyBox = false; st.msg = 'Unlocked — the full course is open on this device. Thank you!'; }
+      if(server() !== base){ st.msg = 'Server changed. Check your settings and re-enter your license key.'; render(); return; }
+      var p = prog(); p.token = String(j.token).slice(0, 2000); p.tokenServer = base; p.unlockedAt = Date.now(); saveProg(p); st.premium = {}; st.keyBox = false; st.msg = 'Unlocked — the full course is open on this device. Thank you!'; }
     catch(e){ st.msg = 'Could not reach the server: ' + (e && e.message || e); }
     render(); }
 
@@ -29290,9 +29313,17 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function wireSettings(){ var inp = el('acadServerInput'), sv = el('acadServerSave'), to = el('acadTourOpen'), msg = el('acadServerMsg'); if(!inp) return;
     var cur = ''; try{ cur = localStorage.getItem(SKEY) || ''; }catch(e){} inp.value = cur || DEF;
     if(sv) sv.onclick = function(){ var u = String(inp.value || '').trim().replace(/\/+$/, '');
-      if(!u || u === DEF){ try{ localStorage.removeItem(SKEY); }catch(e){} inp.value = DEF; if(msg) msg.textContent = 'Using the default server: ' + DEF; }
-      else if(!okServer(u)){ if(msg) msg.textContent = 'Not saved: the address must start with https:// (or http://localhost for testing).'; return; }
-      else { try{ localStorage.setItem(SKEY, u); }catch(e){} if(msg) msg.textContent = 'Saved. The Academy now uses ' + u; }
+      if(!u) u = DEF;
+      if(!okServer(u) || new URL(u).hostname === 'omega-live-api.onrender.com'){ if(msg) msg.textContent = 'Not saved: use a valid HTTPS server address without credentials, query or fragment (or HTTP localhost for testing).'; return; }
+      u = new URL(u).href.replace(/\/+$/, ''); var changed = u !== server();
+      if(changed && !confirm('Change API server to ' + u + '? Existing API and Academy credentials will be removed; enter credentials for the new server only.')) return;
+      try{
+        if(changed){ localStorage.removeItem('omega_live_token'); localStorage.removeItem('omega_live_token_server'); var p = prog(); delete p.token; delete p.tokenServer; delete p.unlockedAt; localStorage.setItem(KEY, JSON.stringify(p)); }
+        if(u === DEF) localStorage.removeItem(SKEY); else localStorage.setItem(SKEY, u);
+      }catch(e){ if(msg) msg.textContent = 'Could not save the server setting. Check browser storage and re-enter credentials if needed.'; return; }
+      inp.value = server();
+      if(changed){ var ti = el('liveTokenInput'); if(ti){ ti.value = ''; ti.removeAttribute('data-masked'); } var tm = el('liveTokenMsg'); if(tm) tm.textContent = 'Server changed. Re-enter the Live API token for this address.'; }
+      if(msg) msg.textContent = 'Using ' + server() + (changed ? '. Re-enter credentials for this server.' : '.');
       st.src = 'bundled'; st.cat = bundled; st.tried = 0; st.premium = {}; };
     if(to) to.onclick = function(){ window.navigate('command'); TOUR.open(true); }; }
 
@@ -29346,9 +29377,9 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   var SKEY = 'omega_academy_server', TOK = 'omega_live_token', DEF = 'https://omega-production-819457be.up.railway.app/live', KEY = 'omega-live-api';
   function el(id){ return document.getElementById(id); }
   function esc(t){ return String(t == null ? '' : t).replace(/[&<>"']/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]; }); }
-  function okServer(u){ return /^https:\/\/[a-z0-9.-]+(:\d+)?(\/[^\s"'<>]*)?$/i.test(u) || /^http:\/\/(localhost|127\.0\.0\.1)(:\d+)?(\/[^\s"'<>]*)?$/i.test(u); }
-  function server(){ var u = ''; try{ u = localStorage.getItem(SKEY) || ''; }catch(e){} u = String(u).trim().replace(/\/+$/, ''); return okServer(u) && !/omega-live-api\.onrender\.com$/i.test(u) ? u : DEF; }
-  function token(){ try{ return String(localStorage.getItem(TOK) || '').trim(); }catch(e){ return ''; } }
+  function okServer(u){ try{ var p = new URL(u); return !p.username && !p.password && !p.search && !p.hash && !/[\\\s"'<>]/.test(u) && (p.protocol === 'https:' || (p.protocol === 'http:' && (p.hostname === 'localhost' || p.hostname === '127.0.0.1'))); }catch(e){ return false; } }
+  function server(){ var u = ''; try{ u = localStorage.getItem(SKEY) || ''; }catch(e){} u = String(u).trim().replace(/\/+$/, ''); return okServer(u) && new URL(u).hostname !== 'omega-live-api.onrender.com' ? new URL(u).href.replace(/\/+$/, '') : DEF; }
+  function token(){ try{ return localStorage.getItem('omega_live_token_server') === server() ? String(localStorage.getItem(TOK) || '').trim() : ''; }catch(e){ return ''; } }
   function on(){ return true; }   // v6.5.126: the open price pages answer everyone; a token adds the private ones
   var OPENC = { EURUSD:1, GBPUSD:1, USDJPY:1, XAUUSD:1, XAGUSD:1, XPTUSD:1, XPDUSD:1 }, NOFREE = 'Daily rate only: no free source may show candles for this pair. Its live chart is on Charts.';
   function candlesFor(sym){ return !!token() || !!OPENC[plain(sym)]; }
@@ -29360,7 +29391,7 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
   function clean(m){ return String(m || '').replace(/symbol/gi, 'pair').replace(/api key/gi, 'token').replace(/not found/gi, 'missing').replace(/limit/gi, 'cap').slice(0, 160); }
   async function get(path, ms){
     var h = { 'Accept':'application/json' }, t = token(); if(t) h.Authorization = 'Bearer ' + t; else path = openPath(path);
-    var r; try{ r = await fetchT(server() + path, { headers:h }, ms || 30000); }
+    var r; try{ r = await fetchT(server() + path, { headers:h, redirect:'error' }, ms || 30000); }
     catch(e){ throw new Error(e && e.name === 'AbortError' ? 'the server did not answer in time (a sleeping server takes about a minute to wake)' : 'the server could not be reached'); }
     var j = null; try{ j = await r.json(); }catch(e){}
     if(r.status === 401 && t && openPath(path) !== path){ r = await fetchT(server() + openPath(path), {}, ms || 30000); j = null; try{ j = await r.json(); }catch(e){} }   // a refused token still gets the open prices
@@ -29538,8 +29569,8 @@ button:focus-visible, select:focus-visible, input:focus-visible{ outline:2px sol
     function say(t, bad){ if(msg){ msg.textContent = t; msg.style.color = bad ? 'var(--bear)' : ''; } }
     if(sv) sv.onclick = function(){ var v = String(inp.value || '').trim(); if(inp.getAttribute('data-masked')){ say('The saved token is unchanged.'); return; }
       if(!v){ say('Paste the token first.', true); return; } if(v.length < 8 || /\s/.test(v)){ say('That does not look like a token (no spaces, at least 8 characters).', true); return; }
-      try{ localStorage.setItem(TOK, v); }catch(e){} inp.value = '\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022'; inp.setAttribute('data-masked', '1'); say('Saved on this device. Forex now has live quotes for every pair, and the Signal Auditor can score.'); FX.at = {}; BF.at = 0; kc = {}; };
-    if(cl) cl.onclick = function(){ try{ localStorage.removeItem(TOK); }catch(e){} inp.value = ''; inp.setAttribute('data-masked', ''); say('Token removed from this device.'); renderFx(); renderFeeds(); };
+      try{ localStorage.removeItem('omega_live_token_server'); localStorage.setItem(TOK, v); localStorage.setItem('omega_live_token_server', server()); }catch(e){ say('Could not save the token securely. Re-enter it after checking browser storage.', true); return; } inp.value = '\u2022\u2022\u2022\u2022\u2022\u2022\u2022\u2022'; inp.setAttribute('data-masked', '1'); say('Saved for this server on this device. Test the connection before using private features.'); FX.at = {}; BF.at = 0; kc = {}; };
+    if(cl) cl.onclick = function(){ try{ localStorage.removeItem(TOK); localStorage.removeItem('omega_live_token_server'); }catch(e){} inp.value = ''; inp.setAttribute('data-masked', ''); say('Token removed from this device.'); renderFx(); renderFeeds(); };
     if(ts) ts.onclick = async function(){ say('Testing ' + server() + '\u2026 (a sleeping server takes about a minute to wake)');
       try{ var h = await get('/health', 70000); var extra = '';
         if(token()){ try{ var q = await get('/fx/quote?symbol=EURUSD', 30000); extra = q.state ? ' The token was refused, so the pages use the free prices.' : ' Token accepted: EUR/USD ' + (+q.price).toFixed(5) + (q.stale ? ' (market closed)' : '') + '.'; }catch(e){ extra = ' ' + e.message.charAt(0).toUpperCase() + e.message.slice(1) + '.'; } }
@@ -30034,9 +30065,9 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
   function when(t){ var d = new Date(+t); return isFinite(d) ? d.toLocaleString([], { month:'short', day:'numeric', hour:'2-digit', minute:'2-digit' }) : '—'; }
   function n(x, d){ x = +x; return isFinite(x) ? x.toFixed(d == null ? 1 : d) : '—'; }
   function sg(x, d, u){ x = +x; return isFinite(x) ? '<span class="' + (x > 0 ? 'sa-win' : x < 0 ? 'sa-loss' : '') + '">' + (x > 0 ? '+' : '') + x.toFixed(d) + (u || '') + '</span>' : '—'; }
-  async function post(path, body){ var t = ''; try{ t = String(localStorage.getItem(TOK) || '').trim(); }catch(e){} if(!t) throw new Error('the Live API token is missing (Settings > Data & Keys)');
+  async function post(path, body){ var t = ''; try{ if(L() && L().token()) t = String(localStorage.getItem(TOK) || '').trim(); }catch(e){} if(!t) throw new Error('the Live API token is missing (Settings > Data & Keys)');
     var c = typeof AbortController !== 'undefined' ? new AbortController() : null, tm = setTimeout(function(){ try{ c && c.abort(); }catch(e){} }, 90000), r;
-    try{ r = await fetch(L().server() + path, { method:'POST', headers:{ 'Content-Type':'application/json', 'Accept':'application/json', 'Authorization':'Bearer ' + t }, body:JSON.stringify(body), signal:c ? c.signal : undefined }); }
+    try{ r = await fetch(L().server() + path, { method:'POST', redirect:'error', headers:{ 'Content-Type':'application/json', 'Accept':'application/json', 'Authorization':'Bearer ' + t }, body:JSON.stringify(body), signal:c ? c.signal : undefined }); }
     catch(e){ throw new Error(e && e.name === 'AbortError' ? 'the server did not answer in time (a sleeping server takes about a minute to wake)' : 'the server could not be reached'); }
     finally{ clearTimeout(tm); }
     var j = null; try{ j = await r.json(); }catch(e){}
@@ -30066,6 +30097,7 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
   function del(id){ keep(); if(!canDelete(id)){ say('Only a signal still waiting for its entry can be deleted: once it fills, it stays in the score.', true); return draw(); }
     S.signals = S.signals.filter(function(x){ return x.id !== id; }); delete S.results[id]; save(); say('Deleted (it had not filled).'); draw(); }
   async function risk(){ keep(); var bal = +UI.rb, lots = +UI.rl; if(!(bal > 0) || !(lots > 0)){ UI.riskMsg = 'Enter the balance and the lot size.'; UI.risk = null; return draw(); }
+    if(!isFinite(bal) || !isFinite(lots) || !/^(XAUUSD|XAGUSD|EURUSD|GBPUSD|US30|NAS100|BTCUSD)$/.test(UI.rs)){ UI.riskMsg = 'Unsupported or invalid risk inputs. A verified USD conversion and contract size are required.'; UI.risk = null; return draw(); }
     UI.riskMsg = 'Checking…'; draw();
     try{ UI.risk = await post('/auditor/risk', { balance:bal, positions:[{ symbol:UI.rs, side:UI.rd, lots:lots }] }); UI.riskMsg = ''; }
     catch(e){ UI.risk = null; UI.riskMsg = 'No answer: ' + (e && e.message || e); }
@@ -30091,10 +30123,340 @@ html[data-theme="heaven"] .ost-td{font-size:11px}
       '<div><b>' + sg(t.pips_scored, 1, '') + '</b><span>pips, all at TP1</span></div><div><b>' + sg(l.pips_scored, 1, '') + '</b><span>pips, ladder' + (l.avg_R != null ? ' (' + (l.avg_R > 0 ? '+' : '') + n(l.avg_R, 2) + 'R avg)' : '') + '</span></div></div>' +
       '<p class="sa-msg">' + esc(m.not_filled) + ' never filled · ' + esc(m.running) + ' still open or waiting · ' + esc(m.no_stop) + ' without a stop' + (t.max_losing_streak != null ? ' · longest losing run ' + esc(t.max_losing_streak) + (t.max_drawdown_pct != null ? ' · worst drawdown ' + n(t.max_drawdown_pct) + '% at ' + esc(t.risk_pct) + '% risk a trade' : '') : '') +
       (m.claimed_vs_scored ? ' · claimed ' + n(m.claimed_vs_scored.claimed_pips) + ' pips vs scored ' + n(m.claimed_vs_scored.scored_pips_tp1) : '') + '.</p></div>'; }
-  function riskHtml(){ var R = UI.risk, out = ''; if(R && R.by_symbol) out = R.by_symbol.map(function(x){ return '<p class="sa-res"><b>' + esc(x.symbol) + ' ' + esc(x.net_direction) + ':</b> every 1.00 the price moves against you costs $' + n(x.usd_per_1_move, 2) + ' ($' + n(x.usd_per_pip, 2) + ' a pip). A move of <b>' + esc(x.move_to_lose_balance) + '</b> (' + esc(x.pips_to_lose_balance) + ' pips) against you equals the whole balance of $' + n(R.balance, 2) + '.' + (x.plain ? '<br><span class="sa-sub">For scale: ' + esc(x.plain) + '.</span>' : '') + '</p>'; }).join('');
-    return '<div class="om-card"><div class="om-ch"><h3>Risk check</h3><span class="om-tag">before you copy a signal</span></div><p class="sa-msg" style="margin:0 0 8px">How far can price move against a position before the whole balance is gone?</p>' +
+  function riskHtml(){ var R = UI.risk, out = ''; if(R && R.by_symbol) out = R.by_symbol.map(function(x){ return '<p class="sa-res"><b>' + esc(x.symbol) + ' ' + esc(x.net_direction) + ':</b> every 1.00 the price moves against you costs $' + n(x.usd_per_1_move, 2) + ' ($' + n(x.usd_per_pip, 2) + ' a pip). ' + (x.move_to_lose_balance != null ? 'Estimated adverse move with a modeled loss equal to the  <b>' + esc(x.move_to_lose_balance) + '</b> (' + esc(x.pips_to_lose_balance) + ' pips).' : 'No balance-equivalent move estimated.') + (x.plain ? '<br><span class="sa-sub">For scale: ' + esc(x.plain) + '.</span>' : '') + '</p>'; }).join('');
+    if(R) out += '<p class="sa-msg">' + esc((R.note ? R.note + ' ' : '') + 'Estimate only; actual contract size, costs, gaps and margin/liquidation rules may differ. This is not a liquidation-price estimate.') + '</p>';
+    return '<div class="om-card"><div class="om-ch"><h3>Risk check</h3><span class="om-tag">before you copy a signal</span></div><p class="sa-msg" style="margin:0 0 8px">Estimate price exposure for supported instruments; no liquidation-price calculation.</p>' +
       '<div class="sa-form"><div class="sa-row"><input id="saBal" type="number" inputmode="decimal" min="0" step="any" placeholder="Balance, USD" aria-label="Balance in US dollars" value="' + esc(UI.rb) + '">' +
-      '<select id="saSym" aria-label="Market">' + ['XAUUSD', 'XAGUSD', 'EURUSD', 'GBPUSD', 'USDJPY', 'US30', 'NAS100', 'BTCUSD'].map(function(q){ return '<option' + (q === UI.rs ? ' selected' : '') + '>' + q + '</option>'; }).join('') + '</select>' +
+      '<select id="saSym" aria-label="Market">' + ['XAUUSD', 'XAGUSD', 'EURUSD', 'GBPUSD', 'US30', 'NAS100', 'BTCUSD'].map(function(q){ return '<option' + (q === UI.rs ? ' selected' : '') + '>' + q + '</option>'; }).join('') + '</select>' +
+      '<select id="saSide" aria-label="Side"><option value="buy"' + (UI.rd === 'buy' ? ' selected' : '') + '>Buy</option><option value="sell"' + (UI.rd === 'sell' ? ' selected' : '') + '>Sell</option></select>' +
+      '<input id="saLots" type="number" inputmode="decimal" min="0" step="any" placeholder="Lots (e.g. 0.05)" aria-label="Lots" value="' + esc(UI.rl) + '"><button class="btn-outline" type="button" data-sarisk="1">Check</button></div></div>' +
+      (UI.riskMsg ? '<p class="sa-msg' + (/No answer|Enter/.test(UI.riskMsg) ? ' bad' : '') + '">' + esc(UI.riskMsg) + '</p>' : '') + out + '</div>'; }
+  function draw(){ var host = el('auditorBody'); if(host){ var out = '';
+      if(!on()) out += '<div class="om-card om-empty"><b style="color:var(--text)">This page checks a signal seller against real prices.</b><br>Logging and scoring use your own private server, so this one page needs your token once (Settings &rsaquo; Data &amp; Keys). Everything else in OMEGA works without it.<br><button class="btn-outline" type="button" data-saset="1">Open Settings</button></div>';
+      out += '<div class="om-card"><div class="om-ch"><h3>Log a signal</h3><span class="om-tag">' + S.signals.length + ' logged</span></div><div class="sa-form">' +
+        '<textarea id="saText" placeholder="Paste the message exactly as it arrived, e.g. XAUUSD BUY NOW 4105 SL 4095 TP1 4110 TP2 4120" aria-label="Signal message">' + esc(UI.draft) + '</textarea>' +
+        '<div class="sa-row"><input id="saProv" type="text" maxlength="60" placeholder="Who sent it (provider or channel)" aria-label="Provider" value="' + esc(S.provider) + '"><button class="btn" type="button" data-saadd="1"' + (UI.busy || !on() ? ' disabled' : '') + '>Log it now</button>' +
+        '<button class="btn-outline" type="button" data-sascore="1"' + (UI.busy || !on() || !S.signals.length ? ' disabled' : '') + '>Score all</button></div></div>' +
+        (UI.msg ? '<p class="sa-msg ' + (UI.bad ? 'bad' : 'good') + '" id="saMsg">' + esc(UI.msg) + '</p>' : '') + '<p class="sa-msg">Log each signal when it arrives: it is scored from the logged time, so a signal typed in after the move proves nothing.</p></div>';
+      if(S.summary){ out += sumCard('All signals', S.summary); var ks = Object.keys(S.by || {}); if(ks.length > 1 || (ks.length === 1 && ks[0] !== 'unnamed')) out += '<details class="dk-fold"' + (ks.length <= 3 ? ' open' : '') + '><summary>By provider <span>' + ks.length + '</span></summary><div>' + ks.map(function(k){ return sumCard(k, S.by[k]); }).join('') + '</div></details>'; }
+      out += '<div class="om-card"><div class="om-ch"><h3>The log</h3><span class="om-tag">' + (S.scoredAt ? 'scored ' + esc(when(S.scoredAt)) : 'not scored yet') + '</span></div>' + (S.signals.length ? S.signals.map(sigRow).join('') : '<p class="sa-msg" style="margin:0">No signals logged yet.</p>') +
+        '<p class="sa-msg">A signal can be deleted only while it is waiting for its entry. Once it fills, it stays: losses count too.</p></div>';
+      out += riskHtml(); host.innerHTML = out; }
+    home(); }
+  function home(){ var h = el('homeAuditor'); if(!h) return; var m = S.summary;
+    h.innerHTML = '<div class="sa-home"><span><b>Signal Auditor</b> · ' + (S.signals.length ? S.signals.length + ' signal(s) logged' + (m ? ', ' + m.closed + ' closed' + (m.tp1 && m.tp1.n ? ', average ' + (m.tp1.avg_R > 0 ? '+' : '') + n(m.tp1.avg_R, 2) + 'R' : '') : ', not scored yet') : 'check a signal provider against real prices') + '</span><button class="btn-outline" type="button" data-sago="1">Open</button></div>'; }
+  document.addEventListener('click', function(e){ var t = e.target && e.target.closest ? e.target.closest('[data-saadd],[data-sascore],[data-sadel],[data-sarisk],[data-saset],[data-sago]') : null; if(!t) return;
+    if(t.hasAttribute('data-saadd')) add(); else if(t.hasAttribute('data-sascore')) scoreAll(); else if(t.hasAttribute('data-sadel')) del(t.getAttribute('data-sadel')); else if(t.hasAttribute('data-sarisk')) risk();
+    else if(t.hasAttribute('data-sago')) window.navigate('auditor'); else { window.navigate('settings'); try{ window.switchSettings && window.switchSettings('data'); }catch(x){} } });
+  function onShow(){ draw(); }
+  var prevAfter = window.__omegaAfterNav;
+  window.__omegaAfterNav = function(p){ try{ if(typeof prevAfter === 'function') prevAfter(p); }catch(e){} if(p === 'command') setTimeout(home, 30); };
+  function boot(){ home(); if(el('page-auditor') && el('page-auditor').classList.contains('active')) draw(); }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ setTimeout(boot, 0); }); else setTimeout(boot, 0);
+  window.OMEGA_AUDITOR = { onShow:onShow, draw:draw, add:add, scoreAll:scoreAll, del:del, canDelete:canDelete, risk:risk, state:function(){ return S; } };
+})();
+</script>
+<style id="homeNowCss">
+.hn-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:10px;margin:0 0 12px}@media(max-width:900px){.hn-grid{grid-template-columns:1fr}}
+.hn-say{margin:0 0 8px;font-size:15px;line-height:1.45;color:var(--text)}.hn-row{display:flex;justify-content:space-between;gap:10px;padding:6px 0;border-top:1px solid var(--border);font-size:13px;color:var(--text)}.hn-row span{color:var(--text-dim);text-align:right}
+</style>
+<script>/* ═══ HOME, WHAT MATTERS FIRST; PAGES THAT START THEMSELVES (v6.5.126) ═══
+   Moving now, next hour and what is next come from OMEGA's own server (/watch/now.json, /watch/next.json: percentages and
+   official dates, no key). It says what and how far, never which way. Information only. */
+(function(){
+  'use strict';
+  var N = null, R = null, PX = {}, err = false, busy = false, at = 0, tried = {};
+  function el(id){ return document.getElementById(id); }
+  function esc(t){ return String(t == null ? '' : t).replace(/[&<>"']/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;', "'":'&#39;' }[c]; }); }
+  function on(p){ var e = el('page-' + p); return !!(e && e.classList.contains('active')); }
+  function pc(x){ return '<b style="color:var(--' + (x >= 0 ? 'bull' : 'bear') + ')">' + (x > 0 ? '+' : '') + (+x).toFixed(2) + '%</b>'; }
+  function when(e){ if(!e.utc) return new Date(e.day + 'T12:00:00Z').toLocaleDateString([], { weekday:'short', month:'short', day:'numeric' }); var d = new Date(e.utc), days = Math.round((new Date(d).setHours(0,0,0,0) - new Date().setHours(0,0,0,0)) / 864e5);
+    return (days === 0 ? 'Today' : days === 1 ? 'Tomorrow' : d.toLocaleDateString([], { weekday:'short', month:'short', day:'numeric' })) + ' ' + d.toLocaleTimeString([], { hour:'numeric', minute:'2-digit' }); }
+  function card(t, tag, body){ return '<div class="om-card"><div class="om-ch"><h3>' + t + '</h3><span class="om-tag">' + tag + '</span></div>' + body + '</div>'; }
+  function wait(){ return '<p class="om-meta" style="margin:0">' + (err ? 'OMEGA\u2019s server did not answer. It is asked again every minute.' : 'Loading\u2026') + '</p>'; }
+  function moving(){ if(!N) return wait(); var L = (N.moving || []).filter(function(m){ return m.times_usual != null; }), t = L[0], h = N.health || {}, say;
+    if(h.checked_seconds_ago == null || h.checked_seconds_ago > 300) return '<p class="hn-say">The alarm can\u2019t see the market right now. That is not the same as a quiet market.</p>';
+    if(N.happening) say = '<b>' + esc(N.happening.title) + '.</b> ' + esc(N.happening.body);
+    else if(!t) return '<p class="hn-say">No alarm has rung in the last hours.</p>';
+    else if(t.times_usual < 1.5) say = 'Quiet: no market is moving much more than usual.';
+    else say = '<b>' + esc(t.name) + '</b> is moving most: ' + pc(t.hour_pct) + ' in the last hour, ' + t.times_usual + ' times its usual hour.';
+    var show = L.filter(function(m, i){ return m.main || i < 3; }).slice(0, 5);
+    return '<p class="hn-say">' + say + '</p>' + show.map(function(m){ return '<div class="hn-row"><b>' + esc(m.name) + '</b><span>' + pc(m.hour_pct) + ' in an hour \u00b7 ' + m.times_usual + '\u00d7 usual' + (m.day_pct != null ? '<br>' + pc(m.day_pct) + ' in 24 hours' : '') + '</span></div>'; }).join(''); }
+  function hour(){ if(!R) return wait(); var S = R.markets.filter(function(m){ return m.range && m.range.show; }), W = R.markets.filter(function(m){ return m.range && !m.range.show && m.range.live; });
+    return (S.length ? S.map(function(m){ var g = m.range, p = PX[m.id]; return '<p class="hn-say"><b>' + esc(m.market) + ':</b> within ' + g.b80.toFixed(2) + '%' + (p ? ' (about $' + (p * g.b80 / 100).toLocaleString('en-US', { maximumFractionDigits:p > 5000 ? 0 : 1 }) + ')' : '') + ' of where the hour began, in 8 hours out of 10.' + (g.state ? ' A ' + g.state.replace('busier than usual', 'busier') + ' hour.' : '') + '</p>'; }).join('') : '<p class="hn-say">No range for this hour yet.</p>') +
+      '<p class="om-meta" style="margin:0">It says how far, never which way.' + (W.length ? ' ' + W.map(function(m){ return esc(m.market); }).join(', ') + ' are still being checked on live prices.' : '') + '</p>'; }
+  function due(){ if(!R) return wait(); var K = {}, L = []; R.markets.forEach(function(m){ [m.next, m.big].forEach(function(e){ if(!e) return; var k = e.what + (e.utc || e.day), x = K[k]; if(!x){ x = K[k] = Object.assign({ m:[] }, e); L.push(x); } if(e.size && !x.size) x.size = e.size; x.big = x.big || e.big; x.m.push(m.market); }); });
+    L.sort(function(a, b){ return Date.parse(a.utc || a.day) - Date.parse(b.utc || b.day); }); if(!L.length) return '<p class="hn-say">Nothing on the official calendar.</p>';
+    return L.slice(0, 4).map(function(e){ return '<div class="hn-row"' + (e === L[0] ? ' style="border-top:0"' : '') + '><div><b>' + esc(e.what) + '</b><br><small class="om-meta">' + (e.m.length > 5 ? 'Every market' : esc(e.m.join(', '))) + (e.big ? ' \u00b7 can move them a lot' : '') + '</small></div><span>' + esc(when(e)) + (e.expected ? '<br>expected' : '') + '</span></div>'; }).join(''); }
+  function draw(){ var h = el('homeNow'); if(!h) return; var x = card('Moving now', 'all day and night', moving()) + card('The next hour', 'a range', hour()) + card('What\u2019s next', 'official dates', due()); if(h.__h !== x){ h.__h = x; h.innerHTML = x; } }
+  async function j(u){ var r = await fetch(u, { cache:'no-store' }); if(!r.ok) throw 0; return r.json(); }
+  async function pull(){ if(busy || document.hidden || !window.OMEGA_LAPI) return; busy = true; var b = window.OMEGA_LAPI.root(), ok = 0;
+    await Promise.all([j(b + '/watch/now.json').then(function(x){ if(!x || !x.health) return; N = x; ok++; }, function(){}), j(b + '/watch/next.json').then(function(x){ if(!Array.isArray(x.markets)) return; R = x; ok++; }, function(){})].concat(['BTCUSDT', 'ETHUSDT'].map(function(s){ return j('https://data-api.binance.vision/api/v3/ticker/price?symbol=' + s).then(function(x){ if(+x.price > 0) PX[s] = +x.price; }, function(){}); })));
+    err = !ok; if(ok) at = Date.now(); else if(Date.now() - at > 5*60e3){ N = R = null; } busy = false; draw(); }
+  // ── pages that used to wait for a button ──
+  function again(k, min){ var t = Date.now(); if(tried[k] && t - tried[k] < min*60e3) return false; tried[k] = t; return true; }
+  function start(p){ if(!on(p) || document.hidden) return; var b;
+    if(p === 'analysis'){ var A = window.__getLastAnalysis && window.__getLastAnalysis(), s = (el('symbol') || {}).value, st = (el('statusText') || {}).textContent || ''; b = el('runBtn'); if(!b || b.disabled || /TradingView/.test(st) || (A && A.symbol === s && !again('an', 10))) return;
+      if(localStorage.getItem('omega_claude_key') && el('statusText')){ if(!A) el('statusText').textContent = 'Press Run analysis. It does not start by itself here because it uses your Claude key.'; return; } tried.an = Date.now(); window.runAnalysis(); }
+    if(p === 'creed'){ var w = (el('creedVWord') || {}).textContent || ''; b = el('creedRunBtn'); if(b && !b.disabled && /Not run|Could not/.test(w) && again('creed', 2)) b.click(); }
+    if(p === 'flow'){ var F = window.OMEGA_FLOW, r = F && F.runs() || {}; b = el('flowRead'); if(b && !b.disabled && Date.now() - (r.book || 0) > 15*60e3 && again('flow', 5)) b.click(); } }
+  var prevAfter = window.__omegaAfterNav;
+  window.__omegaAfterNav = function(p){ try{ if(typeof prevAfter === 'function') prevAfter(p); }catch(e){} if(p === 'command'){ draw(); if(Date.now() - at > 50e3) pull(); } if(p === 'analysis' || p === 'creed' || p === 'flow') setTimeout(function(){ try{ start(p); }catch(e){} }, 1200); };
+  function boot(){ draw(); pull(); setInterval(function(){ if(on('command')) pull(); }, 60e3); document.addEventListener('visibilitychange', function(){ if(!document.hidden && on('command') && Date.now() - at > 50e3) pull(); });
+    setTimeout(function(){ ['analysis', 'creed', 'flow'].forEach(function(p){ try{ start(p); }catch(e){} }); if(window.OMEGA_EVENTS && !window.OMEGA_EVENTS.events()) window.OMEGA_EVENTS.refresh(); }, 5000); setInterval(function(){ if(!document.hidden && window.OMEGA_EVENTS && !window.OMEGA_EVENTS.events()) window.OMEGA_EVENTS.refresh(); }, 10*60e3); }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', function(){ setTimeout(boot, 0); }); else setTimeout(boot, 0);
+  window.OMEGA_HOMENOW = { pull:pull, draw:draw, start:start, state:function(){ return { now:N, next:R, px:PX, err:err }; }, __set:function(n, x){ N = n; R = x; draw(); } };
+})();
+</script>
+<script>/* ═══ SIGNAL LAB (v6.5.121) ═══ reads the public record of the cloud Signal Lab; information only */
+(function(){
+  var RAW = 'https://raw.githubusercontent.com/BlitzDragneel/Aura/bot-state/siglab/signals.json';
+  var NM = {S1:'trend pullback', S2:'breakout', S3:'stretch fade', S4:'fib pullback', S5:'session drive', S6:'daily bias', S7:'big move'};
+  var last = 0;
+  function esc(x){ return String(x == null ? '' : x).replace(/[&<>"']/g, function(c){ return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]; }); }
+  function sg(v){ return (v >= 0 ? '+' : '') + v; }
+  function draw(L){
+    var box = document.getElementById('sigLabBody'); if(!box) return;
+    if(!L){ box.innerHTML = '<div class="card"><h3>Signal Lab</h3><p class="sa-msg">The Signal Lab record could not be loaded right now. It is written by the cloud bots every 15 minutes.</p></div>'; return; }
+    var rec = L.record || {}, all = rec.all || {}, T = rec.by_setup_market || {}, C = L.record_by_context || {};
+    var rows = Object.keys(T).filter(function(k){ return T[k].n > 0; }).sort(function(a, b){ return (T[b].avg_R || 0) - (T[a].avg_R || 0); });
+    var sigs = (L.signals || []).slice(-40).reverse();
+    var h = '<div class="card"><h3>Signal Lab</h3><p class="sa-msg">Alerts fire when a breakout, big move, pullback or session drive happens on 15 markets. Every signal is scored in money and gets a written reason when it closes. PAPER = untested, do not trade. A setup earns PROMISING after 15 closed signals with a positive average and CONFIDENT after 30 clearly positive ones. Setups that lost on past data are sent without a trade plan.</p>'
+      + '<div class="sa-stats"><div><b>' + (all.n || 0) + '</b><span>closed</span></div><div><b>' + (all.avg_R != null ? sg(all.avg_R) + 'R' : '—') + '</b><span>average</span></div><div><b>' + (all.win != null ? Math.round(all.win * 100) + '%' : '—') + '</b><span>won</span></div><div><b>' + (rec.open || 0) + '</b><span>open now</span></div></div>';
+    if(rows.length) h += '<details><summary>Scoreboard by setup and market</summary>' + rows.map(function(k){ var v = T[k], q = k.split(' '); return '<div class="sa-sub">' + esc(NM[q[1]] || q[1]) + ' · ' + esc(q[0]) + ': ' + v.n + ' closed, ' + sg(v.avg_R) + 'R, ' + Math.round((v.win || 0) * 100) + '% won · <b>' + esc(v.grade) + '</b></div>'; }).join('') + '</details>';
+    var ck = Object.keys(C).filter(function(k){ return C[k].n >= 3; });
+    if(ck.length) h += '<details><summary>What it has learned (by market state)</summary>' + ck.map(function(k){ var q = k.split(' | '); return '<div class="sa-sub">' + esc(NM[q[0]] || q[0]) + ', ' + esc(q[1]) + ': ' + C[k].n + ' closed, ' + sg(C[k].avg_R) + 'R</div>'; }).join('') + '</details>';
+    h += sigs.map(function(x){ var d = new Date(x.logged_ms), st = x.state || {}, cls = x.status === 'closed' ? 'closed' : 'running';
+      return '<div class="sa-sig"><div class="sa-top"><b>' + esc(x.symbol) + ' ' + esc(String(x.side).toUpperCase()) + ' · ' + esc(NM[x.setup] || x.setup) + '</b><span class="sa-st ' + cls + '">' + esc(x.status) + '</span></div>'
+        + '<div class="sa-sub">' + d.toLocaleString([], {month:'short', day:'numeric', hour:'2-digit', minute:'2-digit'}) + ' · entry ~' + esc(x.ref_price) + ' · stop ' + esc(x.stop) + ' · TP1 ' + esc((x.targets || [])[0]) + ' · TP5 ' + esc((x.targets || [])[4])
+        + (st.trend ? '<br>Market then: trend ' + esc(st.trend) + ', volatility ' + esc(st.vol) + ', ' + esc(st.session) + ' session' : '') + ' · ' + esc(x.grade_at_issue || 'PAPER') + (x.sent ? '' : ' · logged only') + '</div>'
+        + (x.status === 'closed' ? '<div class="sa-res"><span class="' + (x.R_ladder > 0 ? 'sa-win' : (x.R_ladder < 0 ? 'sa-loss' : '')) + '">' + esc(x.outcome) + ' ' + sg(x.R_ladder) + 'R</span>' + (x.review ? ' — ' + esc(x.review) : '') + '</div>' : '') + '</div>'; }).join('')
+      + (sigs.length ? '' : '<p class="sa-msg">No signals yet.</p>') + '</div>';
+    box.innerHTML = h;
+  }
+  function load(){ last = Date.now();
+    fetch(RAW + '?t=' + Math.floor(Date.now() / 60000)).then(function(r){ if(!r.ok) throw new Error('HTTP ' + r.status); return r.json(); }).then(draw).catch(function(){ draw(null); }); }
+  function onShow(){ if(Date.now() - last > 60000) load(); }
+  window.OMEGA_SIGLAB = { onShow:onShow, draw:draw, load:load };
+})();
+</script>
+<style>
+.tp-row{border-top:1px solid var(--border);padding:9px 0;cursor:pointer}.tp-row:first-child{border-top:0}
+.tp-top{display:flex;justify-content:space-between;gap:8px;flex-wrap:wrap;font-size:13px;color:var(--text)}.tp-sub{font-size:12px;color:var(--text-dim);line-height:1.55;margin-top:2px}
+.tp-row.on .tp-top b{text-decoration:underline;text-underline-offset:3px}
+.tp-up{color:var(--bull);font-weight:600}.tp-dn{color:var(--bear);font-weight:600}
+.tp-opts{display:flex;flex-wrap:wrap;gap:6px 14px;margin:8px 0;font-size:12.5px;color:var(--text)}.tp-opts label{display:inline-flex;align-items:center;gap:6px;min-height:32px}
+.tp-chart{width:100%;height:auto;display:block;touch-action:pan-y}.tp-ax{font:9px 'IBM Plex Mono',monospace;fill:var(--text-dim)}
+.tp-body{padding:4px 2px 8px}
+.tp-read{font-size:12px;color:var(--text-dim);min-height:34px;margin:4px 0 0;line-height:1.45}
+</style>
+<script>/* ═══ TRADE RECORDER (v6.5.122) ═══ one row per minute: price, dollars bought and sold at market, large orders. Source and notes: omega/kits/original/tape122.js */
+(function(){
+'use strict';
+var M = 60e3, DAY = 864e5, H = 3600e3, FAPI = 'https://fapi.binance.com/fapi/v1/', OKX = 'https://www.okx.com/api/v5/';
+var F = ['o','h','l','c','buy','sell','n','bigB','bigS','bigN','maxB','maxS','liqL','liqS','cov','src'], NF = F.length, X = {}; F.forEach(function(k, i){ X[k] = i; });
+var SRC = { 1:'binance_trades', 2:'okx_trades', 3:'binance_candle', 4:'price_only_candle', 5:'none_at_exchange' }, FULL = 58, BIG_MAX = 4000;
+var MARKETS = { BTCUSDT:'Bitcoin', ETHUSDT:'Ethereum', SOLUSDT:'Solana', XRPUSDT:'XRP', BNBUSDT:'BNB', DOGEUSDT:'Dogecoin', XAUUSDT:'Gold', XAGUSDT:'Silver' };
+var CFG_KEY = 'omega_tape_cfg_v1', ST_KEY = 'omega_tape_stats_v1', DBN = 'omega_tape';
+function lsGet(k, d){ try{ var x = JSON.parse(localStorage.getItem(k) || 'null'); return x && typeof x === 'object' && !Array.isArray(x) ? x : d; }catch(e){ return d; } }
+function lsSet(k, v){ try{ localStorage.setItem(k, JSON.stringify(v)); }catch(e){} }
+var cfg = lsGet(CFG_KEY, {}); (function(){ var d = { on:false, syms:['BTCUSDT','XAUUSDT','XAGUSDT'], wifi:true, back:7, keep:90 }; for(var k in d) if(!(k in cfg)) cfg[k] = d[k]; if(!Array.isArray(cfg.syms)) cfg.syms = d.syms; cfg.syms = cfg.syms.filter(function(s){ return MARKETS[s]; }); })();
+function saveCfg(){ lsSet(CFG_KEY, cfg); }
+function el(id){ return document.getElementById(id); }
+function esc(t){ return String(t == null ? '' : t).replace(/[&<>"]/g, function(c){ return { '&':'&amp;', '<':'&lt;', '>':'&gt;', '"':'&quot;' }[c]; }); }
+function sleep(ms){ return new Promise(function(r){ setTimeout(r, ms); }); }
+function nan(x){ return x !== x; }
+function dayStr(d){ return new Date(d*DAY).toISOString().slice(0, 10); }
+var DB = null, dbErr = '', ready = new Promise(function(res){ try{ if(typeof indexedDB === 'undefined' || !indexedDB){ dbErr = 'this browser has no database'; return res(null); }
+var r = indexedDB.open(DBN, 1); r.onupgradeneeded = function(){ var d = r.result; ['min', 'big'].forEach(function(n){ if(!d.objectStoreNames.contains(n)) d.createObjectStore(n, { keyPath:'k' }); }); };
+r.onsuccess = function(){ DB = r.result; res(DB); }; r.onerror = function(){ dbErr = 'the browser refused its database'; res(null); }; r.onblocked = function(){ dbErr = 'another open copy of the app blocks the database'; res(null); }; }catch(e){ dbErr = String(e && e.message || e); res(null); } });
+function idb(name, mode, fn){ return ready.then(function(){ if(!DB) return undefined; return new Promise(function(res, rej){ var t = DB.transaction(name, mode), q = fn(t.objectStore(name)); t.oncomplete = function(){ res(q ? q.result : undefined); }; t.onerror = t.onabort = function(){ rej(t.error || new Error('storage failed')); }; }); }); }
+var recs = {}, bigs = {}, loading = {}, loaded = {}, failedLoad = {}, dirty = {};
+function key(sym, day){ return sym + '|' + day; }
+function blank(sym, day){ var a = new Float32Array(1440*NF); a.fill(NaN); return { k:key(sym, day), sym:sym, day:day, thr:null, a:a }; }
+function mergeRec(into, from){ if(!from || !from.a || from.a.length !== into.a.length) return; if(into.thr == null) into.thr = from.thr;
+for(var m=0; m<1440; m++){ var i = m*NF, A = into.a, B = from.a, sa = A[i + X.src], sb = B[i + X.src]; if(nan(sb)) continue;
+if(nan(sa)){ for(var j=0; j<NF; j++) A[i + j] = B[i + j]; continue; }
+if(sa !== sb || sa > 2) continue;
+if(!nan(B[i])) A[i] = B[i]; if(nan(A[i + X.c])) A[i + X.c] = B[i + X.c];
+if(nan(A[i + 1]) || B[i + 1] > A[i + 1]) A[i + 1] = B[i + 1]; if(nan(A[i + 2]) || B[i + 2] < A[i + 2]) A[i + 2] = B[i + 2];
+['buy','sell','n','bigB','bigS','bigN','liqL','liqS'].forEach(function(f){ if(!nan(B[i + X[f]])) A[i + X[f]] = (nan(A[i + X[f]]) ? 0 : A[i + X[f]]) + B[i + X[f]]; });
+['maxB','maxS'].forEach(function(f){ if(!nan(B[i + X[f]]) && !(A[i + X[f]] >= B[i + X[f]])) A[i + X[f]] = B[i + X[f]]; });
+A[i + X.cov] = Math.min(60, (nan(A[i + X.cov]) ? 0 : A[i + X.cov]) + (nan(B[i + X.cov]) ? 0 : B[i + X.cov])); } }
+function rec(sym, day){ var k = key(sym, day), r = recs[k]; if(r) return r; r = recs[k] = blank(sym, day); bigs[k] = { k:k, rows:[] };
+loading[k] = Promise.all([idb('min', 'readonly', function(s){ return s.get(k); }), idb('big', 'readonly', function(s){ return s.get(k); })]).then(function(v){ mergeRec(r, v[0]); if(v[1] && v[1].rows) bigs[k].rows = v[1].rows.concat(bigs[k].rows); loaded[k] = true; }, function(e){ dbErr = String(e && e.message || e); failedLoad[k] = true; });
+return r; }
+function recA(sym, day){ rec(sym, day); return loading[key(sym, day)].then(function(){ return recs[key(sym, day)] || rec(sym, day); }); }
+async function flush(){ settle(); var ks = Object.keys(dirty).filter(function(k){ return loaded[k] && !failedLoad[k]; }); if(!ks.length) return; var d = {}; ks.forEach(function(k){ d[k] = 1; delete dirty[k]; });
+try{ await idb('min', 'readwrite', function(s){ ks.forEach(function(k){ s.put(recs[k]); }); return null; }); await idb('big', 'readwrite', function(s){ ks.forEach(function(k){ s.put(bigs[k]); }); return null; }); if(DB) dbErr = ''; }
+catch(e){ dbErr = 'not saved: ' + String(e && e.message || e); ks.forEach(function(k){ dirty[k] = 1; }); }
+var old = Math.floor(now()/DAY) - 1; Object.keys(recs).forEach(function(k){ if(recs[k].day < old && !dirty[k] && loaded[k] && !busy){ delete recs[k]; delete bigs[k]; delete loading[k]; delete loaded[k]; } }); }
+async function prune(){ var cut = Math.floor(now()/DAY) - cfg.keep; for(var n of ['min', 'big']){ var ks = (await idb(n, 'readonly', function(s){ return s.getAllKeys(); })) || [], del = ks.filter(function(k){ return +k.split('|')[1] < cut; }); if(del.length) await idb(n, 'readwrite', function(s){ del.forEach(function(k){ s.delete(k); }); return null; }); } }
+var skew = 0, skewN = 0; function tick(T){ var d = Date.now() - T; if(Math.abs(d) > 864e5) return; if(!skewN++) skew = d; else if(Math.abs(d - skew) < 300e3) skew += (d - skew)*0.02; }
+function now(){ return Date.now() - skew; }
+var thr = {}, pend = {}, lastPx = {};
+function slot(sym, T, src){ var day = Math.floor(T/DAY), r = rec(sym, day), i = Math.floor((T - day*DAY)/M)*NF, a = r.a, s = a[i + X.src];
+if(nan(s)){ a[i + X.src] = src; a[i + X.buy] = a[i + X.sell] = a[i + X.n] = 0; a[i + X.cov] = 0; if(src === 1) a[i + X.liqL] = a[i + X.liqS] = 0; if(r.thr == null && thr[sym] > 0) r.thr = thr[sym]; if(r.thr > 0) a[i + X.bigB] = a[i + X.bigS] = a[i + X.bigN] = a[i + X.maxB] = a[i + X.maxS] = 0; }
+else if(s !== src) return -1;
+dirty[r.k] = 1; return i; }
+function onTrade(sym, p, usd, T, sell, n, src){ if(!(p > 0) || !(usd > 0) || !(T > 0)) return; var i = slot(sym, T, src); lastPx[sym] = p; if(i < 0) return;
+var a = recs[key(sym, Math.floor(T/DAY))].a; if(nan(a[i])){ a[i] = a[i + 1] = a[i + 2] = p; } if(p > a[i + 1]) a[i + 1] = p; if(p < a[i + 2]) a[i + 2] = p; a[i + X.c] = p;
+a[i + (sell ? X.sell : X.buy)] += usd; a[i + X.n] += n;
+var q = pend[sym]; if(q && q.T === T && q.sell === sell){ q.usd += usd; q.p = p; } else { if(q) order(sym, q); pend[sym] = { T:T, sell:sell, usd:usd, p:p, src:src }; } }
+function order(sym, q){ var day = Math.floor(q.T/DAY), k = key(sym, day), r = recs[k]; if(!r || !(r.thr > 0)) return; var i = Math.floor((q.T - day*DAY)/M)*NF, a = r.a; if(a[i + X.src] !== q.src || nan(a[i + X.maxB])) return;
+var mx = i + (q.sell ? X.maxS : X.maxB); if(q.usd > a[mx]) a[mx] = q.usd; if(q.usd < r.thr) return;
+a[i + (q.sell ? X.bigS : X.bigB)] += q.usd; a[i + X.bigN]++; var L = bigs[k].rows; L.push([q.T, q.p, Math.round(q.usd), q.sell ? -1 : 1, q.src]);
+if(L.length > BIG_MAX){ L.sort(function(x, y){ return y[2] - x[2]; }); L.length = Math.floor(BIG_MAX*0.75); L.sort(function(x, y){ return x[0] - y[0]; }); r.capped = true; } }
+function onLiq(o){ var sym = o && o.s; if(!sym || cfg.syms.indexOf(sym) < 0) return; var usd = (+o.ap || +o.p)*(+o.z || +o.q), T = +o.T; if(!(usd > 0) || !(T > 0)) return; var i = slot(sym, T, 1); if(i < 0) return; recs[key(sym, Math.floor(T/DAY))].a[i + (o.S === 'SELL' ? X.liqL : X.liqS)] += usd; }
+var covMs = {};
+function heard(T){ conn.got = Date.now(); if(mute[1] || mute[2]) mute = {}; if(conn.src === 1) okxFor = 15*M; if(conn.T && T > conn.T && T - conn.T <= 10e3){ var a = conn.T; while(a < T){ var m = Math.floor(a/M), e = Math.min(T, (m + 1)*M); covMs[m] = (covMs[m] || 0) + e - a; a = e; } } if(!conn.T || T > conn.T) conn.T = T; }
+function settle(){ var cur = Math.floor(now()/M); Object.keys(covMs).forEach(function(k){ var m = +k, t = m*M; (conn.syms || cfg.syms).forEach(function(s){ var i = slot(s, t, conn.src); if(i >= 0){ var a = recs[key(s, Math.floor(t/DAY))].a, b = conn.done || (conn.done = {}), id = s + m; a[i + X.cov] = Math.min(60, a[i + X.cov] + (covMs[k] - (b[id] || 0))/1000); b[id] = covMs[k]; if(m < cur - 2) delete b[id]; } }); if(m < cur - 2) delete covMs[k]; }); }
+var conn = { ws:null, src:0, state:'off', wall:0, T:0, at:0 }, fails = 0, okxUntil = 0, okxFor = 15*M, mute = {}, retryT = null, wait = 2000, why = '', ctv = null, stats = lsGet(ST_KEY, {});
+function stDay(){ var d = dayStr(Math.floor(now()/DAY)); if(stats.day !== d) stats = { day:d, bytes:0, live:0, off:0, chkN:0, fixed:0, to:stats.to }; return stats; }
+function mobile(){ var c = typeof navigator !== 'undefined' && navigator.connection; return !!(c && c.type === 'cellular'); }
+function leader(){ return !window.OMEGA_TAB || window.OMEGA_TAB.leader(); }
+function allowed(){ if(!cfg.on){ why = ''; return false; } if(!cfg.syms.length){ why = 'choose at least one market'; return false; } if(!leader()){ why = 'another open tab of OMEGA is recording'; return false; }
+if(cfg.wifi && mobile()){ why = 'on mobile data: trades wait for Wi-Fi, minutes are filled from candles'; return false; } if(typeof WebSocket === 'undefined'){ why = 'this browser has no live streams'; return false; } why = ''; return true; }
+function close(){ if(retryT){ clearTimeout(retryT); retryT = null; } var w = conn.ws; if(w){ w.onopen = w.onmessage = w.onclose = w.onerror = null; try{ w.close(); }catch(e){} } settle(); for(var s in pend) order(s, pend[s]); pend = {}; covMs = {}; conn = { ws:null, src:0, state:'off', wall:0, T:0, at:0 }; }
+function loud(){ return (conn.syms || cfg.syms).some(function(s){ return s === 'BTCUSDT' || s === 'ETHUSDT'; }); }
+function dropped(silent){ var got = conn.T > 0, src = conn.src; close(); if(got){ fails = 0; wait = 2000; } else { mute[src] = 1; if(src === 1 && (silent === true || ++fails >= 2)){ okxUntil = Date.now() + okxFor; okxFor = Math.min(okxFor*2, 240*M); fails = 0; if(!mute[2]) wait = 2000; } else if(src === 2){ okxUntil = 0; okxFor = 15*M; } }
+if(!allowed()) return; conn.state = 'reconnecting'; retryT = setTimeout(function(){ retryT = null; connect(); }, wait); wait = Math.min(wait*2, 60e3); }
+async function thresholds(){ await Promise.all(cfg.syms.map(async function(s){ if(thr[s] && thr[s + '@'] === stDay().day) return; try{ var j = await getJSON(FAPI + 'ticker/24hr?symbol=' + s, 8000), v = +j.quoteVolume; if(v > 0){ thr[s] = Math.max(10000, +(v*2e-5).toPrecision(1)); thr[s + '@'] = stDay().day; var r = recs[key(s, Math.floor(now()/DAY))]; if(r && r.thr == null) r.thr = thr[s]; } }catch(e){} })); }
+async function getJSON(u, ms){ var c = typeof AbortController !== 'undefined' ? new AbortController() : null, t = c && setTimeout(function(){ c.abort(); }, ms || 15000); try{ var r = await fetch(u, c ? { signal:c.signal } : {}); if(!r.ok) throw new Error('HTTP ' + r.status); return await r.json(); }finally{ if(t) clearTimeout(t); } }
+async function okxSizes(){ if(ctv) return ctv; var out = {}; for(var i=0; i<cfg.syms.length; i++){ var id = cfg.syms[i].replace(/USDT$/, '-USDT-SWAP'), j = await getJSON(OKX + 'public/instruments?instType=SWAP&instId=' + id), d = j && j.data && j.data[0]; if(d && +d.ctVal > 0) out[id] = { sym:cfg.syms[i], ct:+d.ctVal*(+d.ctMult || 1) }; } if(!Object.keys(out).length) throw new Error('OKX gave no contract sizes'); return (ctv = out); }
+function okxThr(){ cfg.syms.forEach(async function(s){ if(thr[s]) return; try{ var j = await getJSON(OKX + 'market/ticker?instId=' + s.replace(/USDT$/, '-USDT-SWAP')), d = j.data[0], v = +d.volCcy24h*+d.last; if(v > 0 && !thr[s]){ thr[s] = Math.max(10000, +(v*2e-5).toPrecision(1)); var r = recs[key(s, Math.floor(now()/DAY))]; if(r && r.thr == null) r.thr = thr[s]; } }catch(e){} }); }
+var opening = false;
+async function connect(){ if(opening || conn.ws || !allowed()) { draw(); return; } opening = true; try{
+var src = Date.now() < okxUntil ? 2 : 1, syms = cfg.syms.slice(), sizes = null; conn.state = 'connecting'; draw();
+if(src === 1) await Promise.race([thresholds(), sleep(9000)]);
+if(src === 2){ try{ sizes = await okxSizes(); }catch(e){ okxUntil = 0; conn.state = 'reconnecting'; mute[2] = 1; okxFor = 15*M; retryT = setTimeout(function(){ retryT = null; connect(); }, wait); wait = Math.min(wait*2, 60e3); return; } okxThr(); }
+if(!allowed() || syms.join() !== cfg.syms.join()){ conn.state = 'off'; retryT = setTimeout(function(){ retryT = null; connect(); }, 200); return; }
+var w = new WebSocket(src === 1 ? 'wss://fstream.binance.com/market/stream?streams=' + syms.map(function(s){ s = s.toLowerCase(); return s + '@aggTrade/' + s + '@forceOrder'; }).join('/') : 'wss://ws.okx.com:8443/ws/v5/public');
+conn = { ws:w, src:src, state:'connecting', wall:Date.now(), T:0, at:Date.now(), syms:src === 1 ? syms : Object.keys(sizes).map(function(k){ return sizes[k].sym; }), ping:0 };
+setTimeout(function(){ if(conn.ws === w && !conn.T && (w.readyState !== 1 || loud())) dropped(true); }, 15e3);
+w.onopen = function(){ if(src === 2) w.send(JSON.stringify({ op:'subscribe', args:Object.keys(sizes).map(function(k){ return { channel:'trades', instId:k }; }) })); };
+w.onclose = function(){ dropped(); }; w.onerror = function(){ try{ w.close(); }catch(e){} };
+w.onmessage = function(ev){ var s = ev.data, m; if(typeof s !== 'string') return; conn.wall = Date.now(); stDay().bytes += s.length; if(s === 'pong') return; try{ m = JSON.parse(s); }catch(e){ return; }
+if(src === 1){ var d = m.data; if(!d) return; if(d.e === 'aggTrade'){ var T = +d.T; if(!conn.T){ tick(T); conn.state = 'live'; why = ''; draw(); } else tick(T); heard(T); var p = +d.p; onTrade(d.s, p, p*d.q, T, d.m === true, d.l >= d.f ? d.l - d.f + 1 : 1, 1); } else if(d.e === 'forceOrder') onLiq(d.o); }
+else if(m.arg && m.arg.channel === 'trades' && Array.isArray(m.data)) m.data.forEach(function(d){ var z = sizes[d.instId]; if(!z) return; var T = +d.ts, p = +d.px; tick(T); if(!conn.T){ conn.state = 'live'; draw(); } heard(T); onTrade(z.sym, p, p*d.sz*z.ct, T, d.side === 'sell', +d.count || 1, 2); }); };
+}catch(e){ conn.state = 'reconnecting'; retryT = setTimeout(function(){ retryT = null; connect(); }, wait); wait = Math.min(wait*2, 60e3); }finally{ opening = false; } }
+var busy = false, lastFill = 0, fillMsg = '';
+function need(a, m){ var i = m*NF, s = a[i + X.src]; return nan(s) || s === 4 || (s <= 2 && (!(a[i + X.cov] >= FULL) || nan(a[i]))); }
+function applyCandle(r, m, k, st){ var a = r.a, i = m*NF, s = a[i + X.src], tb = k[10] == null || k[10] === '' ? NaN : +k[10], q = +k[7], split = isFinite(tb) && isFinite(q);
+if(s === 1 && !need(a, m)){ if(!split || !(q > 0)) return false; var live = a[i + X.buy] + a[i + X.sell], abs = r.day*1440 + m, to = st.to || (st.to = {}); if(!(abs <= to[r.sym])){ to[r.sym] = abs; st.chkN++; st.live += live; st.off += q; } if(Math.abs(live/q - 1) <= 0.02 && Math.abs(a[i + X.buy] - tb) <= 0.02*q) return false; st.fixed++; }
+else if(!need(a, m)) return false;
+if(!split && s <= 2 && !nan(a[i])) return false;
+if(s === 4 && !split) return false;
+if(nan(s) || s === 4) a[i + X.cov] = 0;
+a[i] = +k[1]; a[i + 1] = +k[2]; a[i + 2] = +k[3]; a[i + 3] = +k[4]; a[i + X.buy] = split ? tb : NaN; a[i + X.sell] = split ? Math.max(0, q - tb) : NaN; a[i + X.n] = split ? +k[8] : NaN; a[i + X.src] = split ? 3 : 4; return true; }
+async function fill(back){ if(busy) return 'Already filling.'; if(!leader()) return 'Another open tab of OMEGA keeps the record.'; busy = true; var got = 0, err = '', split = true;
+try{ await ready; settle(); var to = Math.floor(now()/M) - 2, from = to - (back || cfg.back)*1440, syms = cfg.syms.slice();
+for(var si=0; si<syms.length; si++){ var sym = syms[si], days = {}, runs = [], cur = null;
+for(var d = Math.floor(from/1440); d <= Math.floor(to/1440); d++) days[d] = await recA(sym, d);
+for(var m = from; m <= to; m++){ var day = Math.floor(m/1440), want = need(days[day].a, m - day*1440) || m > to - 120; if(!want) continue; if(cur && m - cur[1] <= 200 && m - cur[0] < 1000) cur[1] = m; else runs.push(cur = [m, m]); }
+for(var ri=0; ri<runs.length; ri++){ var u = FAPI + 'klines?symbol=' + sym + '&interval=1m&startTime=' + runs[ri][0]*M + '&endTime=' + (runs[ri][1]*M + M - 1) + '&limit=1000', K;
+try{ K = await getJSON(u); if(!Array.isArray(K)) throw new Error('no candles'); }catch(e){ err = MARKETS[sym] + ': ' + (e && e.name === 'AbortError' ? 'no answer' : (e && e.message) || e); break; }
+var seen = {}, real = false; K.forEach(function(k){ var mm = Math.floor(+k[0]/M); if(mm < runs[ri][0] || mm > runs[ri][1] || !(+k[4] > 0)) return; seen[mm] = 1; if(isFinite(+k[10]) && k[10] != null) real = true; else split = false; var dd = Math.floor(mm/1440); if(applyCandle(days[dd], mm - dd*1440, k, stDay())){ got++; dirty[days[dd].k] = 1; } });
+if(real) for(var x = runs[ri][0]; x <= runs[ri][1] - 10; x++){ var xd = Math.floor(x/1440), xi = (x - xd*1440)*NF; if(!seen[x] && nan(days[xd].a[xi + X.src])){ days[xd].a[xi + X.src] = 5; days[xd].a[xi + X.cov] = 0; dirty[days[xd].k] = 1; } }
+await sleep(PACE); } draw(); }
+lastFill = Date.now(); }catch(e){ err = String(e && e.message || e); }finally{ busy = false; }
+lsSet(ST_KEY, stDay()); await flush();
+fillMsg = (err ? 'Not all filled. ' + err + '. ' : '') + (got ? got.toLocaleString() + (got === 1 ? ' minute' : ' minutes') + ' filled or corrected' : 'No minutes were missing') + (split ? '.' : '; Binance did not answer for some, so those have prices without the buy and sell split.'); draw(); return fillMsg; }
+var PACE = 250;
+function start(){ cfg.on = true; saveCfg(); try{ navigator.storage && navigator.storage.persist && navigator.storage.persist(); }catch(e){} wait = 2000; connect(); setTimeout(fill, 1500); draw(); }
+function stop(){ cfg.on = false; saveCfg(); close(); flush(); draw(); }
+function watchdog(){ if(!cfg.on) return; if(!allowed()){ if(conn.ws || retryT) close(); }
+else if(conn.ws){ var idle = Date.now() - conn.wall; if(conn.T && loud()) idle = Math.max(idle, Date.now() - conn.got); if(conn.src === 2 && idle > 20e3 && Date.now() - conn.ping > 15e3){ conn.ping = Date.now(); try{ conn.ws.send('ping'); }catch(e){} } if(idle > 45e3 || (conn.src === 2 && !(Date.now() < okxUntil))){ if(conn.src === 2 && idle <= 45e3) close(), connect(); else dropped(); } }
+else if(!retryT && !opening) connect();
+if(Date.now() - lastFill > 45*M && !busy) fill(); draw(); }
+function visible(){ if(document.hidden){ flush(); return; } if(cfg.on && conn.ws && Date.now() - conn.wall > 15e3) dropped(); if(cfg.on) watchdog(); }
+function rowsOf(sym, n){ var end = Math.floor(now()/M), out = []; for(var m = end - n + 1; m <= end; m++){ var d = Math.floor(m/1440), r = recs[key(sym, d)], i = (m - d*1440)*NF; out.push(r ? Array.prototype.slice.call(r.a, i, i + NF) : null); } return out; }
+function sumLast(sym, n){ var R = rowsOf(sym, n), b = 0, s = 0, k = 0; R.forEach(function(x){ if(x && !nan(x[X.buy])){ b += x[X.buy]; s += x[X.sell]; k++; } }); return k ? { buy:b, sell:s, n:k } : null; }
+function usual(sym){ var R = rowsOf(sym, 1445).slice(0, 1440), v = []; for(var i=0; i<1440; i+=5){ var s = 0, k = 0; for(var j=0; j<5; j++){ var x = R[i + j]; if(x && !nan(x[X.buy])){ s += x[X.buy] + x[X.sell]; k++; } } if(k === 5) v.push(s); } if(v.length < 60) return null; v.sort(function(a, b){ return a - b; }); return v[Math.floor(v.length/2)]; }
+function usd(v){ var a = Math.abs(v); return '$' + (a >= 1e9 ? (a/1e9).toFixed(2) + 'B' : a >= 1e6 ? (a/1e6).toFixed(a >= 1e7 ? 1 : 2) + 'M' : a >= 1e3 ? (a/1e3).toFixed(0) + 'k' : a.toFixed(0)); }
+function price(p){ return p >= 1000 ? p.toLocaleString('en-US', { maximumFractionDigits:1 }) : p >= 10 ? p.toFixed(2) : p >= 1 ? p.toFixed(3) : p.toPrecision(4); }
+function hhmm(t){ return new Date(t).toLocaleTimeString([], { hour:'2-digit', minute:'2-digit' }); }
+var ui = { sym:null, days:7, big:false, msg:'' };
+function pick(){ return ui.sym && cfg.syms.indexOf(ui.sym) > -1 ? ui.sym : cfg.syms[0]; }
+function chart(sym){ var N = 120, R = rowsOf(sym, N), P = R.map(function(x){ return x && x[X.c] > 0 ? x[X.c] : null; }), have = P.filter(function(p){ return p != null; }); if(have.length < 3) return '<p class="hint">The chart starts after three recorded minutes.</p>';
+var W = 380, XR = 330, T0 = 8, B0 = 108, T1 = 124, B1 = 184, lo = Math.min.apply(null, have), hi = Math.max.apply(null, have), pad = (hi - lo)*0.06 || hi*1e-4; lo -= pad; hi += pad; var cw = XR/N;
+var net = R.map(function(x){ return x && !nan(x[X.buy]) ? x[X.buy] - x[X.sell] : null; }), mx = Math.max.apply(null, net.map(function(v){ return Math.abs(v || 0); }).concat([1])), mid = (T1 + B1)/2, s = '', pen = false, path = '';
+P.forEach(function(p, i){ if(p == null){ pen = false; return; } path += (pen ? 'L' : 'M') + ((i + 0.5)*cw).toFixed(1) + ' ' + (T0 + (hi - p)/(hi - lo)*(B0 - T0)).toFixed(1); pen = true; });
+s += '<path d="' + path + '" fill="none" stroke="var(--gold)" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"/><line x1="0" x2="' + XR + '" y1="' + mid + '" y2="' + mid + '" stroke="var(--border)"/>';
+net.forEach(function(v, i){ if(!v) return; var h = Math.max(0.8, Math.abs(v)/mx*(B1 - T1)/2); s += '<rect data-net="1" x="' + (i*cw + 0.4).toFixed(1) + '" y="' + (v > 0 ? mid - h : mid).toFixed(1) + '" width="' + (cw - 0.8).toFixed(1) + '" height="' + h.toFixed(1) + '" fill="var(--' + (v > 0 ? 'bull' : 'bear') + ')"/>'; });
+var end = Math.floor(now()/M)*M; for(var g=0; g<N; g+=30) s += '<text class="tp-ax" x="' + (g*cw).toFixed(0) + '" y="198">' + hhmm(end - (N - 1 - g)*M) + '</text>';
+s += '<text class="tp-ax" x="' + (XR + 4) + '" y="' + (T0 + 7) + '">' + price(hi - pad) + '</text><text class="tp-ax" x="' + (XR + 4) + '" y="' + B0 + '">' + price(lo + pad) + '</text><text class="tp-ax" x="' + (XR + 4) + '" y="' + (T1 + 7) + '">+' + usd(mx) + '</text><text class="tp-ax" x="' + (XR + 4) + '" y="' + B1 + '">-' + usd(mx) + '</text>';
+return '<svg class="tp-chart" id="tapeSvg" viewBox="0 0 ' + W + ' 202" role="img" aria-label="' + esc(MARKETS[sym]) + ': price, and net dollars bought or sold at market, per minute for two hours">' + s + '<line id="tapeCross" x1="-9" x2="-9" y1="' + T0 + '" y2="' + B1 + '" stroke="var(--text-dim)" stroke-width="0.8"/></svg>'; }
+function readAt(sym, i){ var x = rowsOf(sym, 120)[i], t = (Math.floor(now()/M) - 119 + i)*M; if(!x || nan(x[X.src])) return hhmm(t) + ': nothing recorded.'; return hhmm(t) + ': price ' + (x[X.c] > 0 ? price(x[X.c]) : 'no trades') + (nan(x[X.buy]) ? '; buy and sell split not available' : ', bought ' + usd(x[X.buy]) + ', sold ' + usd(x[X.sell]) + ', ' + Math.round(x[X.n]).toLocaleString() + ' trades') + (x[X.src] === 3 ? ' (from the candle)' : '') + '.'; }
+function row(sym){ var L = sumLast(sym, 5), u = usual(sym), R = rowsOf(sym, 60), p = lastPx[sym], big = 0, bs = 0, liq = 0, kept = 0; for(var q = R.length - 1; q >= 0 && !p; q--) if(R[q] && R[q][X.c] > 0) p = R[q][X.c];
+R.forEach(function(x){ if(!x) return; if(x[X.maxB] > big){ big = x[X.maxB]; bs = 1; } if(x[X.maxS] > big){ big = x[X.maxS]; bs = -1; } if(!nan(x[X.liqL])) liq += x[X.liqL] + x[X.liqS]; }); rowsOf(sym, 1440).forEach(function(x){ if(x && !nan(x[X.src]) && x[X.src] !== 5) kept++; });
+var d = L ? L.buy - L.sell : 0;
+return '<div class="tp-row' + (sym === pick() ? ' on' : '') + '" data-tpsym="' + sym + '" role="button" tabindex="0"><div class="tp-top"><span><b>' + esc(MARKETS[sym]) + '</b> ' + (p ? price(p) : '—') + '</span><span>' + (L ? '<span class="' + (d >= 0 ? 'tp-up">▲ ' : 'tp-dn">▼ ') + usd(d) + (d >= 0 ? ' more bought' : ' more sold') + '</span>' : '—') + '</span></div>' +
+'<div class="tp-sub">' + (L ? 'Last ' + L.n + ' min: bought ' + usd(L.buy) + ', sold ' + usd(L.sell) + (u && L.n === 5 ? ', ' + ((L.buy + L.sell)/u).toFixed(1) + '× the usual volume' : '') + '. ' : 'No buy and sell volume yet. ') + (big ? 'Largest order this hour: ' + usd(big) + (bs > 0 ? ' bought' : ' sold') + '. ' : '') + (liq ? 'Forced closes this hour: at least ' + usd(liq) + '. ' : '') + 'Kept: ' + Math.round(kept/14.4) + '% of the last 24 hours.</div></div>'; }
+function status(){ var st = stDay(), s = conn.state === 'live' ? '<span class="tp-up">● Recording</span> from ' + (conn.src === 1 ? 'Binance futures.' : 'OKX (Binance is not answering).') : !cfg.on ? 'Showing buying and selling from Binance\u2019s minute candles. Start recording to add every live trade.' : why ? 'Waiting: ' + esc(why) + '.' : mute[1] && mute[2] ? '<span class="tp-dn">Neither Binance nor OKX is sending live trades here.</span> Still trying; minutes are filled from candles when one answers.' : mute[1] ? 'Binance is not answering. Connecting to OKX…' : 'Connecting…';
+if(cfg.on || st.bytes) s += ' Data used today: ' + (st.bytes/1048576).toFixed(st.bytes > 1e7 ? 0 : 1) + ' MB.';
+if(st.chkN) s += '<br>Checked against Binance’s own candles today: ' + (100*Math.min(st.live, st.off)/Math.max(st.live, st.off)).toFixed(1) + '% match over ' + st.chkN.toLocaleString() + ' minutes' + (st.fixed ? ', ' + st.fixed + ' corrected' : '') + '.';
+if(dbErr) s += '<br><span class="tp-dn">Storage problem: ' + esc(dbErr) + '.</span>'; return s; }
+function bigList(sym){ var t = Math.floor(now()/DAY), L = []; [t - 1, t].forEach(function(d){ var b = bigs[key(sym, d)]; if(b) L = L.concat(b.rows); }); var r = recs[key(sym, t)], lim = r && r.thr; L = L.filter(function(x){ return x[0] > now() - DAY; });
+return '<p class="tp-sub">' + (lim ? 'Single market orders of ' + usd(lim) + ' or more in ' + esc(MARKETS[sym]) + ', heard live in the last 24 hours: ' + L.length.toLocaleString() + '.' : 'The size that counts as large is not known yet.') + '</p>' + L.slice(-12).reverse().map(function(x){ return '<div class="tp-sub"><span class="' + (x[3] > 0 ? 'tp-up">▲ bought ' : 'tp-dn">▼ sold ') + usd(x[2]) + '</span> at ' + price(x[1]) + ' · ' + hhmm(x[0]) + '</div>'; }).join(''); }
+function active(){ var p = el('page-flow'); return !!(p && p.classList.contains('active')) && !document.hidden; }
+function draw(){ var h = el('tapePanel'); if(!h || !active()) return; if(!ui.auto && !cfg.on){ ui.auto = 1; setTimeout(function(){ fill(1); draw(); }, 400); } if(!el('tapeLive')){
+h.innerHTML = '<p class="hint" style="margin-top:0">Every trade has a buyer and a seller. This records which side was in a hurry: the dollars bought and sold <b>at market</b>, minute by minute, and keeps them on this device.</p>' +
+'<div class="journal-actions" style="margin:0 0 6px"><button class="btn-primary" type="button" id="tapeOn"></button><button class="btn-outline" type="button" id="tapeFill">Fill missing minutes</button></div><p class="tp-sub" id="tapeStat" role="status"></p><div id="tapeLive"></div><div id="tapeChart"></div><p class="tp-read" id="tapeRead"></p>' +
+'<details class="dk-fold"><summary>Large orders</summary><div class="tp-body" id="tapeBig"></div></details>' +
+'<details class="dk-fold"><summary>Markets and data use</summary><div class="tp-body"><div class="tp-opts" id="tapeSyms">' + Object.keys(MARKETS).map(function(s){ return '<label><input type="checkbox" data-tpmk="' + s + '"' + (cfg.syms.indexOf(s) > -1 ? ' checked' : '') + '> ' + MARKETS[s] + '</label>'; }).join('') + '</div><div class="tp-opts"><label><input type="checkbox" id="tapeWifi"' + (cfg.wifi ? ' checked' : '') + '> Listen to live trades on Wi-Fi only</label></div><p class="tp-sub">More markets use more data and battery. Forex pairs are not here because no exchange sees all forex trades, so nobody publishes this for free.</p></div></details>' +
+'<details class="dk-fold"><summary>Save the data</summary><div class="tp-body"><div class="tp-opts"><label>Days <select id="tapeDays" aria-label="Days to save"><option value="1">1</option><option value="7" selected>7</option><option value="30">30</option><option value="90">90</option></select></label></div><div class="journal-actions" style="margin:0"><button class="btn-outline" type="button" id="tapeCsv">Save minutes (CSV)</button><button class="btn-outline" type="button" id="tapeBigCsv">Save large orders (CSV)</button></div><p class="tp-sub" id="tapeMsg" role="status"></p></div></details>' +
+'<p class="hint">Information only. OMEGA’s own tests (E189 to E191) found that this data does not call direction after costs. Blank cells mean not recorded; nothing is estimated.</p>'; wirePanel(); }
+var sym = pick(); el('tapeOn').textContent = cfg.on ? 'Stop recording' : 'Start recording'; el('tapeStat').innerHTML = status() + (busy ? '<br>Filling missing minutes…' : fillMsg ? '<br>' + esc(fillMsg) : ''); el('tapeLive').innerHTML = cfg.syms.map(row).join('');
+el('tapeChart').innerHTML = sym ? '<p class="tp-sub" style="margin-top:8px"><b>' + esc(MARKETS[sym]) + '</b>, last two hours. Line: price. Bars: net bought at market (up) or sold (down), each minute.</p>' + chart(sym) : ''; el('tapeBig').innerHTML = sym ? bigList(sym) : '';
+if(ui.at != null) cross(ui.at); else if(sym) el('tapeRead').textContent = 'Touch the chart to read a minute.'; if(el('tapeMsg')) el('tapeMsg').textContent = ui.msg; }
+function cross(i){ ui.at = i; var c = el('tapeCross'); if(c){ var x = (i + 0.5)*330/120; c.setAttribute('x1', x); c.setAttribute('x2', x); } el('tapeRead').textContent = readAt(pick(), i); }
+function setMarkets(list){ cfg.syms = list.filter(function(s, i){ return MARKETS[s] && list.indexOf(s) === i; }); ctv = null; saveCfg(); close(); wait = 2000; Promise.all(cfg.syms.map(function(s){ var d = Math.floor(now()/DAY); return Promise.all([recA(s, d - 1), recA(s, d)]); })).then(draw); if(cfg.on){ connect(); setTimeout(fill, 1500); } draw(); }
+function wirePanel(){ el('tapeOn').addEventListener('click', function(){ cfg.on ? stop() : start(); }); el('tapeFill').addEventListener('click', function(){ fill(); draw(); });
+function sel(e){ var t = e.target && e.target.closest ? e.target.closest('[data-tpsym]') : null; if(t){ ui.sym = t.getAttribute('data-tpsym'); ui.at = null; draw(); } } el('tapeLive').addEventListener('click', sel); el('tapeLive').addEventListener('keydown', function(e){ if(e.key === 'Enter' || e.key === ' '){ e.preventDefault(); sel(e); } });
+el('tapeSyms').addEventListener('change', function(){ setMarkets(Object.keys(MARKETS).filter(function(s){ var c = document.querySelector('[data-tpmk="' + s + '"]'); return c && c.checked; })); }); el('tapeWifi').addEventListener('change', function(e){ cfg.wifi = !!e.target.checked; saveCfg(); watchdog(); });
+function mv(e){ var g = el('tapeSvg'); if(!g) return; var b = g.getBoundingClientRect(), i = Math.floor((e.clientX - b.left)/b.width*380/330*120); if(i >= 0 && i < 120) cross(i); } el('tapeChart').addEventListener('pointermove', mv); el('tapeChart').addEventListener('pointerdown', mv);
+el('tapeDays').addEventListener('change', function(e){ ui.days = +e.target.value || 7; }); el('tapeCsv').addEventListener('click', function(){ save(false); }); el('tapeBigCsv').addEventListener('click', function(){ save(true); }); }
+var HEAD = ['utc','market','open','high','low','close','bought_usd','sold_usd','trades','large_bought_usd','large_sold_usd','large_orders','largest_buy_usd','largest_sell_usd','longs_liquidated_usd_min','shorts_liquidated_usd_min','live_seconds','large_order_size_usd','source'].join(',');
+function cell(v, d){ return nan(v) || v == null ? '' : String(d == null ? +v.toPrecision(7) : +v.toFixed(d)); }
+function csvDay(r){ var out = []; for(var m=0; m<1440; m++){ var i = m*NF, a = r.a; if(nan(a[i + X.src])) continue; var x = [new Date(r.day*DAY + m*M).toISOString().slice(0, 16).replace('T', ' '), r.sym]; for(var j=0; j<4; j++) x.push(cell(a[i + j])); for(j=4; j<14; j++) x.push(cell(a[i + j], 0)); x.push(cell(a[i + X.cov], 0), r.thr || '', SRC[a[i + X.src]] || ''); out.push(x.join(',')); } return out.join('\n'); }
+async function build(days, big){ await flush(); var t = Math.floor(now()/DAY), parts = [big ? 'utc,market,side,price,usd,source\n' : HEAD + '\n'], n = 0; for(var s=0; s<cfg.syms.length; s++) for(var d = t - days + 1; d <= t; d++){ var k = key(cfg.syms[s], d), r = recs[k] && loaded[k] ? recs[k] : await idb('min', 'readonly', function(o){ return o.get(k); });
+if(big){ var b = recs[k] && loaded[k] ? bigs[k] : await idb('big', 'readonly', function(o){ return o.get(k); }); if(b && b.rows.length){ parts.push(b.rows.map(function(x){ return [new Date(x[0]).toISOString(), cfg.syms[s], x[3] > 0 ? 'buy' : 'sell', x[1], x[2], SRC[x[4]]].join(','); }).join('\n') + '\n'); n += b.rows.length; } }
+else if(r){ var c = csvDay(r); if(c){ parts.push(c + '\n'); n += c.split('\n').length; } } } return { parts:parts, n:n }; }
+async function save(big){ ui.msg = 'Preparing…'; draw(); try{ var x = await build(ui.days, big); if(!x.n){ ui.msg = 'Nothing recorded for those days yet.'; draw(); return; } var url = URL.createObjectURL(new Blob(x.parts, { type:'text/csv' })), a = document.createElement('a'); a.href = url; a.download = 'omega-' + (big ? 'large-orders' : 'trade-minutes') + '-' + dayStr(Math.floor(now()/DAY)) + '-' + ui.days + 'd.csv'; document.body.appendChild(a); a.click(); a.remove(); setTimeout(function(){ URL.revokeObjectURL(url); }, 60e3); ui.msg = x.n.toLocaleString() + ' rows saved to your downloads.'; }catch(e){ ui.msg = 'Not saved: ' + (e && e.message || e); } draw(); }
+var JOB = { id:'tape', lane:'live', prio:3, label:'Trade recorder', what:'Every half hour: fills the minutes the trade recorder missed and checks the recorded ones against Binance’s own candles. Off until you press Start recording on Live market data.', every:30*M,
+run:async function(){ if(!cfg.on) return { skip:true, text:'off: press Start recording on Live market data', retryIn:30*M }; if(busy) return { skip:true, text:'already filling', retryIn:2*M }; return await fill(); } };
+function register(){ var O = window.OMEGA_OPERATOR; if(!O || !O.jobs) return false; var J = O.jobs(); if(!J.some(function(j){ return j.id === JOB.id; })) J.push(JOB); return true; }
+if(!register()){ var tries = 0, iv = setInterval(function(){ if(register() || ++tries > 20) clearInterval(iv); }, 3000); }
+function boot(){ var d = Math.floor(now()/DAY); cfg.syms.forEach(function(s){ recA(s, d - 1).then(draw); recA(s, d).then(draw); }); ready.then(prune).catch(function(){}); if(cfg.on) setTimeout(function(){ watchdog(); }, 4000);
+setInterval(watchdog, 10e3); setInterval(function(){ if(cfg.on){ flush(); lsSet(ST_KEY, stDay()); } }, M); setInterval(function(){ if(cfg.on) draw(); }, 5e3);
+document.addEventListener('visibilitychange', visible); window.addEventListener('pagehide', flush); window.addEventListener('online', function(){ if(cfg.on && !conn.ws){ wait = 2000; watchdog(); } }); try{ navigator.connection && navigator.connection.addEventListener && navigator.connection.addEventListener('change', watchdog); }catch(e){} }
+if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', boot); else boot();
+window.OMEGA_TAPE = { start:start, stop:stop, fill:fill, flush:flush, draw:draw, setMarkets:setMarkets, build:build, csvDay:csvDay, rows:rowsOf, sumLast:sumLast, F:F, X:X, SRC:SRC, HEAD:HEAD, JOB:JOB, cfg:function(){ return cfg; }, conn:function(){ return conn; }, stats:stDay, watchdog:watchdog,
+_:{ applyCandle:applyCandle, need:need, blank:blank, mergeRec:mergeRec, recA:recA, recs:recs, bigs:bigs, thr:thr, setPace:function(n){ PACE = n; }, dropped:dropped } };
+})();
+</script>
+<script>
+/* v6.5.125: the move from the old address (Render) to the new one (Railway). Uses the app's own backup and restore. */
+(function(){ 'use strict'; var NEW = 'https://omega-production-819457be.up.railway.app/omega-v6_5-47.html#bring', h = location.hostname, old = h === 'omega-board.onrender.com', bring = location.hash === '#bring' && !old; if(!old && !bring) return;
+  function go(){ var page = document.querySelector('main') || document.body, d = document.createElement('div'); d.className = 'card'; d.id = 'moveCard'; d.style.marginBottom = '14px';
+    d.innerHTML = old ? '<h2 style="color:var(--gold);">OMEGA has moved. Bring your journal with you</h2><p class="hint" style="margin:0 0 10px;">Do both steps in this browser, on each phone or computer that you use.</p>' +
+      '<div class="journal-actions"><button class="btn" type="button" id="mvSave">1. Save my backup file</button> <a class="btn-ghost" id="mvGo" href="' + NEW + '" target="_blank" rel="noopener">2. Open the new address</a></div><p class="hint" id="mvMsg" style="margin:10px 0 0;">Nothing is deleted here. Keys and tokens are left out of the file for safety, so you type those again.</p>'
+      : '<h2 style="color:var(--gold);">Bring your journal and settings</h2><p class="hint" style="margin:0 0 10px;">Choose the file named omega-backup that you saved at the old address. It replaces what is in this browser on this address.</p>' +
+      '<div class="journal-actions"><label class="btn" for="restoreAllInput" style="cursor:pointer;">Choose my backup file</label> <button class="btn-ghost" type="button" id="mvSkip">I have nothing to bring</button></div><p class="hint" id="mvMsg" style="margin:10px 0 0;"></p>';
+    page.insertBefore(d, page.firstChild); var m = document.getElementById('mvMsg'), st = document.getElementById('backupStatus');
+    if(old) document.getElementById('mvSave').onclick = function(){ m.textContent = 'Saving…'; window.backupAllData().then(function(b){ var j = []; try{ j = JSON.parse(b.data.omega_journal_v2 || '[]'); }catch(e){} m.textContent = '✓ Saved with ' + (j.length + b.archive.length) + ' journal rows. Now press 2.' + (b.archiveError ? ' ⚠ ' + b.archiveError : ''); }, function(e){ m.textContent = 'Not saved: ' + (e && e.message || e); }); };
+    else { document.getElementById('mvSkip').onclick = function(){ history.replaceState(null, '', location.pathname); d.remove(); };
+      if(st && window.MutationObserver) new MutationObserver(function(){ m.textContent = st.textContent; if(/^✓ Restored/.test(st.textContent)) history.replaceState(null, '', location.pathname); }).observe(st, { childList:true, characterData:true, subtree:true }); } }
+  if(document.readyState === 'loading') document.addEventListener('DOMContentLoaded', go); else go();
+})();
+</script>
+</body>
+</html> + n(R.balance, 2) + ' balance: <b>' + esc(x.move_to_lose_balance) + '</b> (' + esc(x.pips_to_lose_balance) + ' pips).' : 'No balance-equivalent move estimated.') + (x.plain ? '<br><span class="sa-sub">For scale: ' + esc(x.plain) + '.</span>' : '') + '</p>'; }).join('');
+    if(R) out += '<p class="sa-msg">' + esc((R.note ? R.note + ' ' : '') + 'Estimate only; actual contract size, costs, gaps and margin/liquidation rules may differ. This is not a liquidation-price estimate.') + '</p>';
+    return '<div class="om-card"><div class="om-ch"><h3>Risk check</h3><span class="om-tag">before you copy a signal</span></div><p class="sa-msg" style="margin:0 0 8px">Estimate price exposure for supported instruments; no liquidation-price calculation.</p>' +
+      '<div class="sa-form"><div class="sa-row"><input id="saBal" type="number" inputmode="decimal" min="0" step="any" placeholder="Balance, USD" aria-label="Balance in US dollars" value="' + esc(UI.rb) + '">' +
+      '<select id="saSym" aria-label="Market">' + ['XAUUSD', 'XAGUSD', 'EURUSD', 'GBPUSD', 'US30', 'NAS100', 'BTCUSD'].map(function(q){ return '<option' + (q === UI.rs ? ' selected' : '') + '>' + q + '</option>'; }).join('') + '</select>' +
       '<select id="saSide" aria-label="Side"><option value="buy"' + (UI.rd === 'buy' ? ' selected' : '') + '>Buy</option><option value="sell"' + (UI.rd === 'sell' ? ' selected' : '') + '>Sell</option></select>' +
       '<input id="saLots" type="number" inputmode="decimal" min="0" step="any" placeholder="Lots (e.g. 0.05)" aria-label="Lots" value="' + esc(UI.rl) + '"><button class="btn-outline" type="button" data-sarisk="1">Check</button></div></div>' +
       (UI.riskMsg ? '<p class="sa-msg' + (/No answer|Enter/.test(UI.riskMsg) ? ' bad' : '') + '">' + esc(UI.riskMsg) + '</p>' : '') + out + '</div>'; }
