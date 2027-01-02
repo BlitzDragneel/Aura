@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 11:31 UTC
+Updated 2027-01-02 11:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,7 @@ Updated 2027-01-02 11:31 UTC
 
 ## Latest signals
 
+- 02 Jan 11:45 XAUUSD buy S4 @ 3566.1 SL 3558.97 → open
 - 02 Jan 11:00 LINKUSD sell S1 @ 7.092 SL 7.1784 → open
 - 02 Jan 10:45 ETHUSD sell S1 @ 1525.65 SL 1543.59 → open
 - 02 Jan 10:00 LTCUSD sell S1 @ 38.29 SL 38.778 → open
@@ -171,4 +172,3 @@ Updated 2027-01-02 11:31 UTC
 - 01 Jan 14:00 ADAUSD buy S5 @ 0.1305 SL 0.129229 → closed SL -1.06R. Stopped out after 29 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.7R). Volatility was high, so a 1R stop was easy to hit. Lesson so far: session drive with the trend: 234 closed, avg +0.01R, 66% won.
 - 01 Jan 14:00 XAGUSD sell S5 @ 42.39 SL 42.57 → closed TP1+BE +0.02R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 169 closed, avg -0.08R, 65% won.
 - 01 Jan 13:30 AVAXUSD buy S7 @ 5.684 SL 5.6509 → closed SL -1.10R. Stopped out after 61 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.8R). The signal was against the 15-minute trend. Lesson so far: big move against the trend: 121 closed, avg -0.14R, 61% won.
-- 01 Jan 11:00 ADAUSD buy S7 @ 0.1288 SL 0.127571 → closed TP3 +1.28R. TP3 after 180 min (best 1.8R, worst -0.6R). Lesson so far: big move against the trend: 120 closed, avg -0.15R, 61% won.

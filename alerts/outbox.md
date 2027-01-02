@@ -5706,3 +5706,8 @@ Bitcoin 47,152.30 | 1h trend down | vol normal | typical day range 4.68% | a big
 Gold 3,564.90 | 1h trend down | vol normal | typical day range 2.08% | a big move in 4 h followed 8% of 467 readings like this, 13% of all | day WAIT · swing WAIT · hold WAIT
 Silver 41.92 | 1h trend down | vol normal | typical day range 3.89% | a big move in 4 h followed 17% of 108 readings like this, 14% of all | day WAIT · swing WAIT · hold WAIT
 Calls come only from tested rules. WATCH = something to watch, direction unknown.
+
+## 2027-01-02 11:46:12 UTC
+⚡ Gold: PULLBACK in a strong move right now (pulled back half of a strong up-leg), price ~3566.1
+Market now: trend down, volatility low, London session
+ℹ️ No trade plan: this setup has no positive evidence yet (logged and scored; it gets plans once it earns them).
