@@ -5667,3 +5667,12 @@ Market now: trend up, volatility low, Asia session
 ⚡ Bitcoin: BREAKOUT right now (closed below the last 4 hours' low on a wide bar), price ~46893.6
 Market now: trend down, volatility high, Asia session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.13R). Logged and scored anyway.
+
+## 2027-01-02 00:46:08 UTC
+⚡ Gold: BIG MOVE under way right now (moved -5.90 in the last hour, twice its normal hourly range), price ~3575.1
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.21R). Logged and scored anyway.
+
+⚡ Silver: BIG MOVE under way right now (moved -0.14 in the last hour, twice its normal hourly range), price ~42.14
+Market now: trend up, volatility low, Asia session
+ℹ️ No trade plan: on past data, trading this kind of move against the trend lost money (avg -0.44R). Logged and scored anyway.
