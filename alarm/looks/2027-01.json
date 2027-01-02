@@ -238,7 +238,8 @@
      "good_until": "2027-01-01T00:20:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|OPUSDT|2027-01-01T00:00:00+00:00",
@@ -256,7 +257,8 @@
      "good_until": "2027-01-01T00:20:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     }
    ],
    "candle_errors": 0,
@@ -276,9 +278,14 @@
     "4h": {
      "BTC": -0.4,
      "ETH": -0.7
+    },
+    "24h": {
+     "BTC": -5.08,
+     "ETH": -4.19
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20270101T0013Z-OIL",
@@ -343,9 +350,14 @@
     "4h": {
      "BTC": -0.4,
      "ETH": -0.7
+    },
+    "24h": {
+     "BTC": -5.08,
+     "ETH": -4.19
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20270101T0024Z-FIL",
@@ -6548,6 +6560,12 @@
      "DOGE": 0.32,
      "BTC": -0.38,
      "ETH": -0.44
+    },
+    "1h": {
+     "ATOM": -2.29,
+     "DOGE": -0.18,
+     "BTC": -0.81,
+     "ETH": -1.06
     }
    }
   }
@@ -6716,9 +6734,13 @@
      "exit_due": "2027-01-03T02:30:00+00:00",
      "hold_bars": 96,
      "good_until": "2027-01-02T02:30:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "cb0534daf5e74719",
+     "regular_price": 0.42294146,
+     "regular_acted_at": "2027-01-02T00:16:14.024853+00:00",
+     "regular_price_then": 0.4217
     },
     {
      "key": "panic5m_watch|FILUSDT|2027-01-01T23:25:00+00:00",
@@ -7156,7 +7178,14 @@
     "BTC": 47355.0,
     "ETH": 1549.55
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "ATOM": -1.94,
+     "PEPE": -1.52,
+     "BTC": -0.97,
+     "ETH": -0.91
+    }
+   }
   }
  },
  {
@@ -7230,9 +7259,13 @@
      "exit_due": "2027-01-03T00:20:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:20:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "b1936dcdcb904648",
+     "regular_price": 0.42163401,
+     "regular_acted_at": "2027-01-02T00:16:14.160105+00:00",
+     "regular_price_then": 0.4217
     }
    ],
    "candle_errors": 0,
@@ -7241,7 +7274,13 @@
     "BTC": 47268.9,
     "ETH": 1545.83
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "ATOM": -0.59,
+     "BTC": -0.79,
+     "ETH": -0.56
+    }
+   }
   }
  },
  {
@@ -7380,9 +7419,13 @@
      "exit_due": "2027-01-03T00:20:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:20:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "b1936dcdcb904648",
+     "regular_price": 0.42163401,
+     "regular_acted_at": "2027-01-02T00:16:14.160105+00:00",
+     "regular_price_then": 0.4217
     },
     {
      "key": "breadth15m_watch|ATOMUSDT|2027-01-02T00:00:00+00:00",
@@ -7398,9 +7441,13 @@
      "exit_due": "2027-01-03T00:15:00+00:00",
      "hold_bars": 96,
      "good_until": "2027-01-02T00:30:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "29230b00be0d4b03",
+     "regular_price": 0.8816,
+     "regular_acted_at": "2027-01-02T00:16:14.320898+00:00",
+     "regular_price_then": 0.8816
     },
     {
      "key": "panic15m_watch|APTUSDT|2027-01-02T00:00:00+00:00",
@@ -7416,7 +7463,7 @@
      "exit_due": "2027-01-03T03:15:00+00:00",
      "hold_bars": 96,
      "good_until": "2027-01-02T03:15:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -7434,7 +7481,7 @@
      "exit_due": "2027-01-03T03:15:00+00:00",
      "hold_bars": 96,
      "good_until": "2027-01-02T03:15:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -7452,7 +7499,7 @@
      "exit_due": "2027-01-03T00:30:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:30:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -7470,7 +7517,7 @@
      "exit_due": "2027-01-03T00:30:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:30:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -7488,7 +7535,7 @@
      "exit_due": "2027-01-03T00:30:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:30:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -7498,6 +7545,613 @@
     "ATOM": 0.8816,
     "BTC": 46893.6,
     "ETH": 1535.52
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270102T0016Z-BTC",
+  "utc": "2027-01-02T00:16:00+00:00",
+  "market": "BTC",
+  "markets": [
+   "BTC",
+   "ETH",
+   "BNB",
+   "DOGE",
+   "ADA",
+   "AVAX",
+   "LINK",
+   "LTC",
+   "DOT",
+   "TRX",
+   "ETC",
+   "FIL",
+   "APT",
+   "ARB",
+   "OP",
+   "SUI",
+   "INJ",
+   "UNI",
+   "PEPE",
+   "WIF",
+   "SEI",
+   "HBAR"
+  ],
+  "cause": "forced_closes",
+  "size": "strong",
+  "times_usual": 12.3,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-02T00:17:16.120936+00:00",
+   "minutes_after_alarm": 1.3,
+   "saw": {
+    "BTC": {
+     "m5": -0.59,
+     "m15": -0.97,
+     "h1": -0.82,
+     "h4": -4.37,
+     "h24": -5.1,
+     "volume_times_usual": 5.3
+    },
+    "ETH": {
+     "m5": -0.46,
+     "m15": -0.89,
+     "h1": -1.06,
+     "h4": -4.65,
+     "h24": -4.18,
+     "volume_times_usual": 6.4
+    },
+    "BNB": {
+     "m5": -0.66,
+     "m15": -1.1,
+     "h1": -0.99,
+     "h4": -4.09,
+     "h24": -4.23,
+     "volume_times_usual": 8.6
+    },
+    "DOGE": {
+     "m5": -0.84,
+     "m15": -1.09,
+     "h1": -0.18,
+     "h4": -5.56,
+     "h24": -5.86,
+     "volume_times_usual": 7.6
+    },
+    "ADA": {
+     "m5": -1.07,
+     "m15": -1.63,
+     "h1": -1.23,
+     "h4": -5.42,
+     "h24": -3.6,
+     "volume_times_usual": 9.5
+    },
+    "AVAX": {
+     "m5": -0.63,
+     "m15": -1.16,
+     "h1": -0.85,
+     "h4": -5.16,
+     "h24": -3.22,
+     "volume_times_usual": 9.2
+    },
+    "LINK": {
+     "m5": -0.72,
+     "m15": -1.22,
+     "h1": -0.97,
+     "h4": -5.17,
+     "h24": -4.16,
+     "volume_times_usual": 6.4
+    },
+    "LTC": {
+     "m5": -0.84,
+     "m15": -1.12,
+     "h1": -0.39,
+     "h4": -4.3,
+     "h24": -3.07,
+     "volume_times_usual": 4.5
+    },
+    "DOT": {
+     "m5": -1.32,
+     "m15": -1.68,
+     "h1": -1.18,
+     "h4": -5.81,
+     "h24": -3.79,
+     "volume_times_usual": 13.6
+    },
+    "TRX": {
+     "m5": -0.18,
+     "m15": -0.08,
+     "h1": -0.13,
+     "h4": -0.79,
+     "h24": -0.48,
+     "volume_times_usual": 6
+    },
+    "ETC": {
+     "m5": -0.9,
+     "m15": -1.27,
+     "h1": -0.99,
+     "h4": -4.97,
+     "h24": -3.38,
+     "volume_times_usual": 8.3
+    },
+    "FIL": {
+     "m5": -1.13,
+     "m15": -1.84,
+     "h1": -1.47,
+     "h4": -5.85,
+     "h24": -7.44,
+     "volume_times_usual": 6.7
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "NEAR": 0.167,
+     "TRX": 0.151,
+     "ARB": 0.131,
+     "DOGE": 0.117,
+     "BCH": 0.115
+    },
+    "firing": []
+   },
+   "did": "looked, no rule fired",
+   "trades": [],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 46895.3,
+    "ETH": 1535.6,
+    "BNB": 444.82,
+    "DOGE": 0.0435,
+    "ADA": 0.1204,
+    "AVAX": 5.347,
+    "LINK": 7.121,
+    "LTC": 38.77,
+    "DOT": 0.5027,
+    "TRX": 0.28468,
+    "ETC": 4.492,
+    "FIL": 0.4217
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270102T0028Z-TIA",
+  "utc": "2027-01-02T00:28:00+00:00",
+  "market": "TIA",
+  "markets": [
+   "TIA"
+  ],
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 16.8,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-02T00:28:13.671227+00:00",
+   "minutes_after_alarm": 0.2,
+   "saw": {
+    "TIA": {
+     "m5": -0.76,
+     "m15": -1.91,
+     "h1": -2.15,
+     "h4": -6.37,
+     "h24": -2.91,
+     "volume_times_usual": 8.4
+    },
+    "BTC": {
+     "m5": -0.76,
+     "m15": -1.34,
+     "h1": -1.74,
+     "h4": -4.88,
+     "h24": -5.79,
+     "volume_times_usual": 6.8
+    },
+    "ETH": {
+     "m5": -0.51,
+     "m15": -0.85,
+     "h1": -1.51,
+     "h4": -4.82,
+     "h24": -4.44,
+     "volume_times_usual": 7.3
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "NEAR": 0.167,
+     "TRX": 0.151,
+     "ARB": 0.131,
+     "DOGE": 0.117,
+     "BCH": 0.115
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on SUI, WIF",
+   "trades": [
+    {
+     "key": "panic5m_watch|SUIUSDT|2027-01-02T00:20:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "SUIUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.5199,
+     "signal_bar": "2027-01-02T00:20:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T00:28:13.671227+00:00",
+     "price_then": 0.5261,
+     "exit_due": "2027-01-03T00:40:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T00:40:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|WIFUSDT|2027-01-02T00:20:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "WIFUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.1064,
+     "signal_bar": "2027-01-02T00:20:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T00:28:13.671227+00:00",
+     "price_then": 0.108,
+     "exit_due": "2027-01-03T00:40:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T00:40:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "TIA": 0.2366,
+    "BTC": 46539.7,
+    "ETH": 1529.48
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270102T0030Z-own-BTC",
+  "utc": "2027-01-02T00:30:00+00:00",
+  "market": "BTC",
+  "markets": [
+   "WIF",
+   "BNB",
+   "ARB",
+   "ADA",
+   "SUI",
+   "OP",
+   "TIA",
+   "INJ",
+   "BTC",
+   "DOT",
+   "FIL",
+   "APT",
+   "SEI",
+   "XLM"
+  ],
+  "source": "candles",
+  "cause": "one_market",
+  "size": "strong",
+  "times_usual": 19.3,
+  "moves": {
+   "BNB": -0.65,
+   "ADA": -1.07,
+   "DOT": -1.32,
+   "FIL": -1.17,
+   "APT": -1.17,
+   "ARB": -1.24,
+   "OP": -1.16,
+   "SUI": -1.14,
+   "INJ": -1.13,
+   "WIF": -1.71,
+   "TIA": -1.45,
+   "SEI": -1.04,
+   "XLM": -0.78,
+   "BTC": -0.77
+  },
+  "look": {
+   "looked_at": "2027-01-02T00:31:13.857087+00:00",
+   "minutes_after_alarm": 1.2,
+   "saw": {
+    "WIF": {
+     "m5": 0.28,
+     "m15": -0.73,
+     "h1": -3.05,
+     "h4": -7.84,
+     "h24": -6.24,
+     "volume_times_usual": 6.0
+    },
+    "BNB": {
+     "m5": 0.12,
+     "m15": -0.32,
+     "h1": -1.03,
+     "h4": -4.25,
+     "h24": -4.64,
+     "volume_times_usual": 4.3
+    },
+    "ARB": {
+     "m5": 0.15,
+     "m15": -0.46,
+     "h1": -1.77,
+     "h4": -6.25,
+     "h24": -7.22,
+     "volume_times_usual": 7.9
+    },
+    "ADA": {
+     "m5": 0.25,
+     "m15": 0.0,
+     "h1": -1.15,
+     "h4": -5.13,
+     "h24": -3.45,
+     "volume_times_usual": 7.7
+    },
+    "SUI": {
+     "m5": 0.13,
+     "m15": -0.38,
+     "h1": -1.53,
+     "h4": -5.41,
+     "h24": -4.76,
+     "volume_times_usual": 6.3
+    },
+    "OP": {
+     "m5": -0.32,
+     "m15": -0.74,
+     "h1": -1.99,
+     "h4": -5.92,
+     "h24": -3.14,
+     "volume_times_usual": 9.3
+    },
+    "TIA": {
+     "m5": -1.23,
+     "m15": -1.72,
+     "h1": -2.75,
+     "h4": -7.45,
+     "h24": -4.07,
+     "volume_times_usual": 15.9
+    },
+    "INJ": {
+     "m5": -0.02,
+     "m15": -0.21,
+     "h1": -1.18,
+     "h4": -6.53,
+     "h24": -5.69,
+     "volume_times_usual": 8.4
+    },
+    "BTC": {
+     "m5": 0.27,
+     "m15": -0.5,
+     "h1": -0.94,
+     "h4": -4.58,
+     "h24": -5.59,
+     "volume_times_usual": 6.9
+    },
+    "DOT": {
+     "m5": 0.26,
+     "m15": 0.0,
+     "h1": -0.83,
+     "h4": -5.47,
+     "h24": -3.7,
+     "volume_times_usual": 8.3
+    },
+    "FIL": {
+     "m5": 0.38,
+     "m15": 0.17,
+     "h1": -0.89,
+     "h4": -4.97,
+     "h24": -6.75,
+     "volume_times_usual": 4.7
+    },
+    "APT": {
+     "m5": -0.1,
+     "m15": -0.36,
+     "h1": -1.75,
+     "h4": -5.64,
+     "h24": -5.46,
+     "volume_times_usual": 6.0
+    },
+    "ETH": {
+     "m5": 0.24,
+     "m15": -0.16,
+     "h1": -0.78,
+     "h4": -4.52,
+     "h24": -4.22,
+     "volume_times_usual": 4.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "NEAR": 0.168,
+     "TRX": 0.151,
+     "BCH": 0.128,
+     "DOGE": 0.113,
+     "ARB": 0.112
+    },
+    "firing": []
+   },
+   "did": "panic5m_watch fired on BTC, ETH, SUI, WIF, APT, ARB; panic15m_watch fired on BTC, ETH, WIF",
+   "trades": [
+    {
+     "key": "panic5m_watch|BTCUSDT|2027-01-02T00:15:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "BTCUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 46531.3621715,
+     "signal_bar": "2027-01-02T00:15:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T00:31:13.857087+00:00",
+     "price_then": 46658.6,
+     "exit_due": "2027-01-03T00:35:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T00:35:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|ETHUSDT|2027-01-02T00:20:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "ETHUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 1517.03782098,
+     "signal_bar": "2027-01-02T00:20:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T00:31:13.857087+00:00",
+     "price_then": 1533.1,
+     "exit_due": "2027-01-03T00:40:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T00:40:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|SUIUSDT|2027-01-02T00:20:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "SUIUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.5198504,
+     "signal_bar": "2027-01-02T00:20:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T00:31:13.857087+00:00",
+     "price_then": 0.5267,
+     "exit_due": "2027-01-03T00:40:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T00:40:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|WIFUSDT|2027-01-02T00:20:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "WIFUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.10629695,
+     "signal_bar": "2027-01-02T00:20:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T00:31:13.857087+00:00",
+     "price_then": 0.1082,
+     "exit_due": "2027-01-03T00:40:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T00:40:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic15m_watch|BTCUSDT|2027-01-02T00:15:00+00:00",
+     "rule": "panic15m_watch",
+     "sym": "BTCUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 46404.1909256,
+     "signal_bar": "2027-01-02T00:15:00+00:00",
+     "tf": "15m",
+     "seen_at": "2027-01-02T00:31:13.857087+00:00",
+     "price_then": 46658.6,
+     "exit_due": "2027-01-03T03:30:00+00:00",
+     "hold_bars": 96,
+     "good_until": "2027-01-02T03:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic15m_watch|ETHUSDT|2027-01-02T00:15:00+00:00",
+     "rule": "panic15m_watch",
+     "sym": "ETHUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 1524.44702908,
+     "signal_bar": "2027-01-02T00:15:00+00:00",
+     "tf": "15m",
+     "seen_at": "2027-01-02T00:31:13.857087+00:00",
+     "price_then": 1533.1,
+     "exit_due": "2027-01-03T03:30:00+00:00",
+     "hold_bars": 96,
+     "good_until": "2027-01-02T03:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic15m_watch|WIFUSDT|2027-01-02T00:15:00+00:00",
+     "rule": "panic15m_watch",
+     "sym": "WIFUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.10709167,
+     "signal_bar": "2027-01-02T00:15:00+00:00",
+     "tf": "15m",
+     "seen_at": "2027-01-02T00:31:13.857087+00:00",
+     "price_then": 0.1082,
+     "exit_due": "2027-01-03T03:30:00+00:00",
+     "hold_bars": 96,
+     "good_until": "2027-01-02T03:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|APTUSDT|2027-01-02T00:25:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "APTUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.29900298,
+     "signal_bar": "2027-01-02T00:25:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T00:31:13.857087+00:00",
+     "price_then": 0.3031,
+     "exit_due": "2027-01-03T00:45:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T00:45:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|ARBUSDT|2027-01-02T00:25:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "ARBUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.08685452,
+     "signal_bar": "2027-01-02T00:25:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T00:31:13.857087+00:00",
+     "price_then": 0.08809,
+     "exit_due": "2027-01-03T00:45:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T00:45:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "WIF": 0.1082,
+    "BNB": 442.88,
+    "ARB": 0.08809,
+    "ADA": 0.1203,
+    "SUI": 0.5267,
+    "OP": 0.06007,
+    "TIA": 0.2336,
+    "INJ": 4.709,
+    "BTC": 46658.6,
+    "DOT": 0.5026,
+    "FIL": 0.4224,
+    "APT": 0.3031,
+    "ETH": 1533.1
    },
    "after": {}
   }
