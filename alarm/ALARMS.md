@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 02 Jan 7:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 02 Jan 7:45 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -10,7 +10,7 @@ Last 30 days: 432 alarms, 113 with a rule firing, 586 early paper trades, averag
 |---|---|---|---|---|---|---|---|
 | 02 Jan 7:28 AM | OIL: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on ARB, OP, SEI, SUI, TIA, ADA, SOL, WIF |  |  |  |
 | 02 Jan 7:10 AM | OIL: one market, cause unknown | alarm | 6 min later | panic5m_watch fired on AAVE, ARB, ETC, LINK, OP, SEI, SUI, TIA, ADA, ETH, SOL, WIF, AVAX, BCH, DOT, HBAR, INJ, NEAR; panic15m_watch fired on AVAX |  |  |  |
-| 02 Jan 6:20 AM | BTC, NEAR: several coins together, cause unknown | alarm | 11 min later | panic5m_watch fired on AAVE, ARB, ETC, LINK, OP, SEI, SUI, TIA, ADA, ETH, SOL, WIF, AVAX, DOT, HBAR, INJ, NEAR |  |  |  |
+| 02 Jan 6:20 AM | BTC, NEAR: several coins together, cause unknown | alarm | 11 min later | panic5m_watch fired on AAVE, ARB, ETC, LINK, OP, SEI, SUI, TIA, ADA, ETH, SOL, WIF, AVAX, DOT, HBAR, INJ, NEAR | -0.04% |  |  |
 | 02 Jan 6:18 AM | NEAR, BTC: several coins together, cause unknown | strong | 0 min later | looked, no rule fired | +0.08% |  |  |
 | 02 Jan 6:06 AM | TRX: one market, cause unknown | alarm | 10 min later | panic5m_watch fired on AAVE, ARB, ETC, LINK, OP, SEI, SUI, TIA, ADA, BCH, ETH, SOL, WIF, AVAX, DOT, HBAR, INJ, NEAR | +0.15% |  |  |
 | 02 Jan 5:29 AM | AAVE: one market, cause unknown | alarm | 0 min later | panic5m_watch fired on ARB, LINK, OP, SEI, SUI, TIA, ADA, ETH, WIF | -0.56% |  |  |
