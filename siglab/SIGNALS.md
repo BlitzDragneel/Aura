@@ -1,12 +1,12 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 07:30 UTC
+Updated 2027-01-02 07:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 47 | 0.018 | 0.15 | 0.702 | PROMISING |
 | ADAUSD S2 | 47 | -0.0 | -0.0 | 0.702 | PAPER |
-| ADAUSD S3 | 40 | 0.005 | 0.04 | 0.675 | PROMISING |
+| ADAUSD S3 | 41 | 0.008 | 0.07 | 0.683 | PROMISING |
 | ADAUSD S4 | 48 | -0.186 | -1.76 | 0.625 | PAPER |
 | ADAUSD S5 | 24 | 0.06 | 0.34 | 0.667 | PROMISING |
 | ADAUSD S6 | 35 | -0.202 | -1.59 | 0.6 | PAPER |
@@ -48,7 +48,7 @@ Updated 2027-01-02 07:30 UTC
 | ETHUSD S7 | 25 | 0.367 | 2.49 | 0.84 | PROMISING |
 | LINKUSD S1 | 46 | -0.257 | -2.09 | 0.522 | PAPER |
 | LINKUSD S2 | 48 | 0.189 | 1.84 | 0.812 | PROMISING |
-| LINKUSD S3 | 41 | -0.272 | -2.09 | 0.512 | PAPER |
+| LINKUSD S3 | 42 | -0.262 | -2.06 | 0.524 | PAPER |
 | LINKUSD S4 | 47 | -0.027 | -0.23 | 0.66 | PAPER |
 | LINKUSD S5 | 31 | 0.106 | 0.7 | 0.71 | PROMISING |
 | LINKUSD S6 | 35 | -0.19 | -1.46 | 0.6 | PAPER |
@@ -120,8 +120,8 @@ Updated 2027-01-02 07:30 UTC
 - 02 Jan 06:00 LTCUSD sell S4 @ 38.22 SL 38.725 → open
 - 02 Jan 05:30 SUIUSD buy S3 @ 0.5202 SL 0.512721 → open
 - 02 Jan 05:30 LTCUSD sell S2 @ 38.12 SL 38.583 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 366 closed, avg +0.10R, 75% won.
-- 02 Jan 05:30 LINKUSD buy S3 @ 7.071 SL 6.9808 → open
-- 02 Jan 05:30 ADAUSD buy S3 @ 0.1184 SL 0.116743 → open
+- 02 Jan 05:30 LINKUSD buy S3 @ 7.071 SL 6.9808 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 340 closed, avg -0.07R, 65% won.
+- 02 Jan 05:30 ADAUSD buy S3 @ 0.1184 SL 0.116743 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 340 closed, avg -0.07R, 65% won.
 - 02 Jan 05:30 ETHUSD buy S3 @ 1521.36 SL 1503.94 → open
 - 02 Jan 02:15 AVAXUSD sell S4 @ 5.351 SL 5.42 → closed TP2+BE +0.28R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 360 closed, avg -0.00R, 66% won.
 - 02 Jan 02:15 ADAUSD sell S4 @ 0.1207 SL 0.1226 → open
