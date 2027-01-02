@@ -1,9 +1,9 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2027-01-02 02:31 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2027-01-02 02:46 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 925.51 USD** · today -10.75 USD from 1 closed trades · 3 open
-All trades: 72, 56% won, average -0.05R, t -0.61
+**Balance 918.07 USD** · today -18.19 USD from 2 closed trades · 2 open
+All trades: 73, 55% won, average -0.07R, t -0.77
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
@@ -13,7 +13,6 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 
 - US30 BUY 0.09 lot, stretch fade, placed 30 Dec 16:01, entry 50223.5515625, SL 50097.21, targets [50234.85, 50252.62, 50296.99]
 - XAGUSD SELL 0.01 lot, big move, placed 01 Jan 21:31, entry 42.25, SL 42.44, targets [42.17, 42.068, 41.706]
-- XAUUSD BUY 0.01 lot, stretch fade, placed 02 Jan 01:01, entry 3571.1, SL 3563.86, targets [3572.79, 3575.56, 3584.62]
 
 ## What it has learned
 
@@ -22,7 +21,7 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 | trend pullback, with the trend | 12 | 67% | +0.04 | normal |
 | breakout, with the trend | 8 | 50% | -0.11 | half |
 | stretch fade, against the trend | 4 | 75% | +0.17 | normal |
-| stretch fade, with the trend | 8 | 50% | +0.09 | normal |
+| stretch fade, with the trend | 9 | 44% | -0.04 | half |
 | fib pullback, against the trend | 4 | 50% | +0.02 | normal |
 | fib pullback, with the trend | 12 | 58% | -0.05 | half |
 | session drive, against the trend | 3 | 33% | -0.50 | normal |
@@ -36,6 +35,7 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 
 ## Closed trades, newest first
 
+- 02 Jan 02:44 XAUUSD BUY 0.01 lot: SL, -74 pips, -7.44 USD. In because: stretched far below its 4-hour average. Stopped out after 102 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Lesson so far: stretch fade with the trend: 262 closed, avg -0.07R, 61% won.
 - 02 Jan 00:53 XAUUSD BUY 0.01 lot: SL, -108 pips, -10.75 USD. In because: stretched far below its 4-hour average. Stopped out after 1371 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 261 closed, avg -0.07R, 61% won.
 - 01 Jan 15:59 XAGUSD SELL 0.01 lot: TP1+BE, +0 pips, +0.17 USD. In because: New York open drive. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 170 closed, avg -0.08R, 65% won.
 - 01 Jan 12:47 BTCUSD BUY 0.01 lot: TP1+BE, +81 pips, +0.81 USD. In because: pulled back half of a strong up-leg. Reached TP1 then came back to the entry (best 0.7R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 355 closed, avg -0.01R, 66% won.
@@ -95,7 +95,6 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 - 23 Dec 07:33 XAGUSD BUY 0.01 lot: TP1+BE, -2 pips, -1.17 USD. In because: London open drive. Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 143 closed, avg -0.01R, 69% won.
 - 23 Dec 07:42 XAUUSD SELL 0.01 lot: SL, -79 pips, -7.91 USD. In because: with the 3-day drift. Stopped out after 40 min. Lesson so far: daily bias with the trend: 267 closed, avg -0.06R, 66% won.
 - 23 Dec 07:24 XAGUSD SELL 0.01 lot: TP2+BE, +9 pips, +4.67 USD. In because: closed below the last 4 hours' low on a wide bar. Reached TP2 then came back to the entry (best 1.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 291 closed, avg +0.08R, 73% won.
-- 23 Dec 05:53 XAUUSD BUY 0.01 lot: TP3, +66 pips, +6.65 USD. In because: stretched far below its 4-hour average. TP3 after 51 min (best 1.2R, worst -0.1R). Lesson so far: stretch fade against the trend: 284 closed, avg -0.05R, 66% won.
 
 ## Not taken, newest first
 

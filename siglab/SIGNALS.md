@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 02:31 UTC
+Updated 2027-01-02 02:46 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -97,8 +97,8 @@ Updated 2027-01-02 02:31 UTC
 | XAGUSD S7 | 25 | -0.251 | -1.61 | 0.52 | PAPER |
 | XAUUSD S1 | 47 | 0.096 | 0.97 | 0.745 | PROMISING |
 | XAUUSD S2 | 47 | -0.17 | -1.69 | 0.596 | PAPER |
-| XAUUSD S3 | 46 | -0.041 | -0.47 | 0.739 | PAPER |
-| XAUUSD S4 | 46 | 0.043 | 0.43 | 0.696 | PROMISING |
+| XAUUSD S3 | 47 | -0.062 | -0.71 | 0.723 | PAPER |
+| XAUUSD S4 | 47 | 0.073 | 0.71 | 0.702 | PROMISING |
 | XAUUSD S5 | 32 | 0.079 | 0.62 | 0.75 | PROMISING |
 | XAUUSD S6 | 35 | 0.039 | 0.3 | 0.714 | PROMISING |
 | XAUUSD S7 | 27 | 0.025 | 0.21 | 0.778 | PROMISING |
@@ -121,7 +121,7 @@ Updated 2027-01-02 02:31 UTC
 - 02 Jan 01:30 BNBUSD sell S4 @ 447.34 SL 451.29 → open
 - 02 Jan 01:30 BTCUSD sell S4 @ 47110.0 SL 47641.99 → open
 - 02 Jan 01:00 XAGUSD sell S4 @ 42.17 SL 42.35 → open
-- 02 Jan 01:00 XAUUSD buy S3 @ 3571.0 SL 3563.86 → open
+- 02 Jan 01:00 XAUUSD buy S3 @ 3571.0 SL 3563.86 → closed SL -1.03R. Stopped out after 104 min. Price never reached TP1 (best was 0.1R in favour, TP1 needed 0.3R). Lesson so far: stretch fade with the trend: 261 closed, avg -0.07R, 61% won.
 - 02 Jan 00:45 XAGUSD sell S7 @ 42.14 SL 42.32 → open
 - 02 Jan 00:45 XAUUSD sell S7 @ 3575.1 SL 3582.25 → open
 - 02 Jan 00:30 AVAXUSD buy S3 @ 5.31 SL 5.248 → open
