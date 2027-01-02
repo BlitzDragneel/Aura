@@ -7,20 +7,20 @@
 "0e351aa1b9a14ba7",
 "15f9733329344f8c",
 "48a4431499a4424c",
-"51892f0bfac24d65",
 "5fddb98f33574393",
 "7a7d978d9f274571",
 "7f145c03adb643dc",
+"8408d00167904af5",
 "87abc9828e0e4f87",
+"8ee5347404824323",
 "969e64b94c0e4681",
 "98e988f0c3684037",
 "bb172724a7834974",
 "c7890ea5cd354c9c",
 "d8977729cae248b1",
-"ee40012ac5e0457f",
 "f29ece447a164517",
 "f56ccaa3b5dd46e1",
-"fifty_trend-BNB-202612250001-1",
+"fifty_trend-NEAR-202701020001-1",
 "fifty_trend-OP-202612310001-1",
 "fifty_trend-UNI-202612290002-1",
 "weak-US30-2026-12-30"
@@ -1013,7 +1013,10 @@
 "f6540cf476484082",
 "09715dfdfeca4835",
 "7272547297a845cb",
-"2c78747daadd4037"
+"2c78747daadd4037",
+"51892f0bfac24d65",
+"ee40012ac5e0457f",
+"fifty_trend-BNB-202612250001-1"
 ],
 "messages": [
 {
@@ -1739,9 +1742,27 @@
 "quiet": true,
 "text": "📄 Paper trade closed\n• SEI long -3.29% (time was up)\n  Entry 0.03107, closed at 0.03008.\n  Estimated from bot detection price: -3.75%.\n  The reason didn't hold: price went the other way.\n  On the way it touched the guide stop.\n  UpScout so far: 141 trades, +0.48% average, 50% won. Estimated from bot detection price: +0.44%.\n\nNo real money.",
 "tries": 1
+},
+{
+"id": "trades-20270102T000206-0",
+"at": "2027-01-02T00:02:06.804621+00:00",
+"state": "new",
+"quiet": false,
+"text": "📄 Paper trades: 3 opened, 3 closed\n\nOpened\n• BTC long\n  BUY, entry: 47,355\n  Stop loss: 23,678 (the rule's own, for emergencies only). Guide stop: 41,821\n  TP1: 52,889 (guide)\n  TP2: 58,424 (guide)\n  TP3: 63,958 (guide)\n  Time out: Feb 1, 8:00 PM\n  What really closes it: at 23,678 (-50%), an emergency stop; no target: sells after 31 days\n  Price when this was written on OKX: 47,283 (-0.2%).\n  Paper event: 8:01 PM Trinidad.\n  Rule: Bitcoin and gold mix. Planned entry: at once, near 47,355.\n  Why: monthly mix of bitcoin and gold, the calmer one gets more: 28% in this one.\n  At risk: 5.02 dollars of pretend money in it.\n  Rule so far: 0 won, 2 lost, -11.56% average.\n• PAXG long\n  BUY, entry: 3,553\n  Stop loss: 1,777 (the rule's own, for emergencies only). Guide stop: 3,449\n  TP1: 3,658 (guide)\n  TP2: 3,763 (guide)\n  TP3: 3,867 (guide)\n  Time out: Feb 1, 8:00 PM\n  What really closes it: at 1,777 (-50%), an emergency stop; no target: sells after 31 days\n  Paper event: 8:01 PM Trinidad.\n  Rule: Bitcoin and gold mix. Planned entry: at once, near 3,553.\n  Why: monthly mix of bitcoin and gold, the calmer one gets more: 72% in this one.\n  At risk: 5.00 dollars of pretend money in it.\n  Rule so far: 0 won, 2 lost, -11.56% average.\n• NEAR long\n  BUY, entry: 2.588\n  Stop loss: 2.197 (the rule's own)\n  TP1: 2.979 (guide)\n  TP2: 3.370 (guide)\n  TP3: 3.761 (guide)\n  Time out: none, only price ends it\n  What really closes it: a day closing below the stop loss, which moves up with the price\n  Where in the move: about 50% of a usual rise had already run, middle (guide)\n  Paper event: 8:01 PM Trinidad.\n  Rule: Trend riding, HIGH RISK pretend 50. Planned entry: at the first price after the day closed at 8 PM, near 2.588.\n  Why: closed at 2.588, above its 20-day high of 2.549. A few coins make huge runs and this gets on early.\n  At risk: 11.51 dollars of coins, 25% of the 46.05 it has.\n  Rule so far: 0 won, 4 lost, -5.95% average.\n\nClosed\n• BTC long -20.35% (time was up)\n  Entry 59,382, closed at 47,355.\n  On the way it touched the guide stop.\n• PAXG long -2.76% (time was up)\n  Entry 3,651, closed at 3,553.\n  On the way it touched none of the levels.\n  Bitcoin and gold mix so far: 2 trades, -11.56% average, 0% won. Estimated from bot detection price: -20.34% (1 of 2 priced).\n• BNB long -3.60% (its rule for getting out)\n  Entry 463.32, closed at 448.58.\n  The reason didn't hold: it never reached 481.97.\n  On the way it touched none of the levels.\n  Trend riding, HIGH RISK pretend 50 so far: 4 trades, -5.95% average, 0% won.\n\nLines marked guide are only a yardstick, not a signal: the rule does not trade by them.\nNo real money.",
+"first_open": "2027-01-02T00:01:22.140295+00:00",
+"last_open": "2027-01-02T00:01:26.547789+00:00",
+"has_close": true,
+"recovered": true
+},
+{
+"id": "evening-20270102T000206-0",
+"at": "2027-01-02T00:02:06.804621+00:00",
+"state": "new",
+"quiet": false,
+"text": "📄 Paper day, Fri Jan 1: 0 opened, 9 closed\nToday's closed trades: -4.26% average, 0 of 9 won.\nBest ATOM -0.5%, worst PEPE -8.2%.\nOpen now: 6 (BTC, NEAR, OP, PAXG, UNI, US30)\n\nWaiting for, before the next buy:\n• Explosion day, HIGH RISK pretend 50: NEAR closes a day above 2.976, up 15%, on heavy volume; or LDO closes a day above 0.2466, up 15%, on heavy volume; and 72 more further away\n• Crash buy, HIGH RISK pretend 50: at least 6 of 29 coins fall about 7% or more within an hour (now the worst is 1.3% down)\n• First dip, HIGH RISK pretend 50: a coin that rises 60% in a week. None has now\n• Trend riding, HIGH RISK pretend 50: TRX closes a day above 0.2888, for unit 2 of a trend that is already running (now 0.2849, 1.4% away); or BCH closes a day above 187.60 (now 180.37, 4.0% away); and 25 more further away\n• UpScout: a coin's score reaches 28% (closest 7:46 PM: TRX, 17%)\n• Weak close: US500 closes in the lowest fifth of its day; US30 is held until it closes above the day before's high\n• Month-end bonds, both sets: buys at the close of Jan 22, sells Jan 29\n\nEach rule since the bot runs on time (Dec 23):\n• Gold and silver, open interest: 9 trades, +0.09% average, 44% won.\n• Trend riding, HIGH RISK pretend 50: 4 trades, -5.95% average, 0% won.\n• UpScout: 24 trades, -1.48% average, 21% won. Estimated from bot detection price: -1.62%.\n\nBefore that, written down hours late, so nobody could have had these prices:\n• Bitcoin and gold mix: 2 trades, -11.56% average, 0% won. Estimated from bot detection price: -20.34% (1 of 2 priced).\n• Climax reversal: 1 trade, -5.07% average, 0% won. Estimated from bot detection price: -2.93%.\n• UpScout: 117 trades, +0.88% average, 56% won. Estimated from bot detection price: +0.87%.\n\nKept quiet, still recorded: Market panic, 15-minute, Panic bounce, 1-hour, Panic bounce, 15-minute, Panic bounce, 5-minute.\nBefore they went quiet: 793 trades, -1.94% average.\nSince then: 41 trades, +0.81% average (2 closed today, 17 open).\n\nNo real money. No rule here has passed for real trading."
 }
 ],
-"evening": "2026-12-31",
+"evening": "2027-01-01",
 "last_answer": {
 "at": "2027-01-01T08:01:52.061021+00:00",
 "said": "the person who created the bot's channel"

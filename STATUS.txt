@@ -1,4 +1,4 @@
-Updated 2027-01-01 23:45 UTC - paper only, no keys, no real orders
+Updated 2027-01-02 00:01 UTC - paper only, no keys, no real orders
 
 {
  "home": "/home/runner/work/Aura/Aura/state/home",
@@ -28,7 +28,7 @@ Updated 2027-01-01 23:45 UTC - paper only, no keys, no real orders
   "upscout_watch": "paper",
   "btc_gold_invvol": "paper"
  },
- "last_bar": "2027-01-01T22:00:00+00:00",
+ "last_bar": "2027-01-01T23:00:00+00:00",
  "resting_orders": [
   {
    "id": "cb0534daf5e74719",
@@ -70,60 +70,6 @@ Updated 2027-01-01 23:45 UTC - paper only, no keys, no real orders
   }
  ],
  "open_positions": [
-  {
-   "id": "51892f0bfac24d65",
-   "strategy": "btc_gold_invvol",
-   "sym": "BTCUSDT",
-   "side": "long",
-   "qty": 8.5e-05,
-   "entry": 59382.1,
-   "entry_time": "2026-12-02T00:00:00+00:00",
-   "exit_due": "2027-01-02T00:00:00+00:00",
-   "stop_price": 29691.05,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "market",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "w=0.3958156689 BTC leg",
-   "entry_bar": "2026-12-01T23:00:00+00:00",
-   "tf": "1h",
-   "src_tf": "1h"
-  },
-  {
-   "id": "ee40012ac5e0457f",
-   "strategy": "btc_gold_invvol",
-   "sym": "PAXGUSDT",
-   "side": "long",
-   "qty": 0.00137,
-   "entry": 3650.6,
-   "entry_time": "2026-12-02T00:00:00+00:00",
-   "exit_due": "2027-01-02T00:00:00+00:00",
-   "stop_price": 1825.3,
-   "target_price": null,
-   "leverage": 1,
-   "margin_usdt": 5.0,
-   "entry_kind": "market",
-   "exchange_ids": {
-    "paper": true
-   },
-   "status": "open",
-   "exit": null,
-   "exit_time": null,
-   "exit_reason": "",
-   "pnl_usdt": null,
-   "note": "w=0.6041843311 gold leg",
-   "entry_bar": "2026-12-01T23:00:00+00:00",
-   "tf": "1h",
-   "src_tf": "1h"
-  },
   {
    "id": "d8977729cae248b1",
    "strategy": "breadth15m_watch",
@@ -907,77 +853,175 @@ Updated 2027-01-01 23:45 UTC - paper only, no keys, no real orders
    "order_written_at": "2027-01-01T22:46:07.454239+00:00",
    "fill_until": "2027-01-01T23:30:00+00:00",
    "order_written": "before"
+  },
+  {
+   "id": "8ee5347404824323",
+   "strategy": "btc_gold_invvol",
+   "sym": "BTCUSDT",
+   "side": "long",
+   "qty": 0.000106,
+   "entry": 47355.0,
+   "entry_time": "2027-01-02T00:00:00+00:00",
+   "exit_due": "2027-02-02T00:00:00+00:00",
+   "stop_price": 23677.5,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "market",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "open",
+   "exit": null,
+   "exit_time": null,
+   "exit_reason": "",
+   "pnl_usdt": null,
+   "note": "w=0.2760436582 BTC leg",
+   "entry_bar": "2027-01-01T23:00:00+00:00",
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2027-01-02T00:01:22.139868+00:00",
+    "enters": "at once, near 47,355",
+    "why": "monthly mix of bitcoin and gold, the calmer one gets more: 28% in this one",
+    "out": "at 23,678 (-50%), an emergency stop",
+    "gain": "no target: sells after 31 days",
+    "risk": "5.02 dollars of pretend money in it",
+    "record": "0 won, 2 lost, -11.56% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   },
+   "entry_acted_at": "2027-01-02T00:01:22.140295+00:00",
+   "entry_late_min": 1.4,
+   "entry_reach_price": 47355.0,
+   "entry_source": "okx-swap",
+   "entry_now_price": 47282.8,
+   "entry_now_source": "okx-swap"
+  },
+  {
+   "id": "8408d00167904af5",
+   "strategy": "btc_gold_invvol",
+   "sym": "PAXGUSDT",
+   "side": "long",
+   "qty": 0.001408,
+   "entry": 3553.41,
+   "entry_time": "2027-01-02T00:00:00+00:00",
+   "exit_due": "2027-02-02T00:00:00+00:00",
+   "stop_price": 1776.705,
+   "target_price": null,
+   "leverage": 1,
+   "margin_usdt": 5.0,
+   "entry_kind": "market",
+   "exchange_ids": {
+    "paper": true
+   },
+   "status": "open",
+   "exit": null,
+   "exit_time": null,
+   "exit_reason": "",
+   "pnl_usdt": null,
+   "note": "w=0.7239563418 gold leg",
+   "entry_bar": "2027-01-01T23:00:00+00:00",
+   "tf": "1h",
+   "src_tf": "1h",
+   "plan": {
+    "written": "2027-01-02T00:01:22.335054+00:00",
+    "enters": "at once, near 3,553",
+    "why": "monthly mix of bitcoin and gold, the calmer one gets more: 72% in this one",
+    "out": "at 1,777 (-50%), an emergency stop",
+    "gain": "no target: sells after 31 days",
+    "risk": "5.00 dollars of pretend money in it",
+    "record": "0 won, 2 lost, -11.56% average",
+    "holds": "price should be higher when the time is up",
+    "level": null
+   },
+   "entry_acted_at": "2027-01-02T00:01:22.335377+00:00",
+   "entry_late_min": 1.4,
+   "entry_reach_price": 3553.41,
+   "entry_source": "gate-futures",
+   "entry_now_price": null
   }
  ],
- "closed_trades": 976,
- "today_pnl_paper": -2.319268,
+ "closed_trades": 978,
+ "today_pnl_paper": -1.165503,
  "recent_log": [
   {
-   "t": "2027-01-01T23:45:56Z",
+   "t": "2027-01-02T00:01:22Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "KSMUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2027-01-02T00:01:22Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "UMAUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2027-01-02T00:01:22Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "OLUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2027-01-02T00:01:22Z",
+   "event": "refused",
+   "mode": "paper",
+   "rule": "panic_h1",
+   "sym": "BLURUSDT",
+   "reasons": [
+    "3 positions/orders already open (max 3)"
+   ]
+  },
+  {
+   "t": "2027-01-02T00:01:24Z",
    "event": "ignored_busy",
-   "rule": "panic5m_watch",
+   "rule": "panic15m_watch",
    "sym": "1000PEPEUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-01T23:45:56Z",
+   "t": "2027-01-02T00:01:24Z",
    "event": "ignored_busy",
-   "rule": "panic5m_watch",
+   "rule": "panic15m_watch",
    "sym": "ATOMUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-01T23:45:56Z",
+   "t": "2027-01-02T00:01:24Z",
    "event": "ignored_busy",
-   "rule": "panic5m_watch",
+   "rule": "panic15m_watch",
    "sym": "DOGEUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-01T23:45:56Z",
-   "event": "expired",
-   "order": "0aa23605d8344135",
-   "sym": "FILUSDT",
-   "strategy": "panic5m_watch",
-   "price": 0.42130295
-  },
-  {
-   "t": "2027-01-01T23:45:56Z",
-   "event": "ignored_busy",
-   "rule": "panic15m_watch",
-   "sym": "1000PEPEUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2027-01-01T23:45:56Z",
-   "event": "ignored_busy",
-   "rule": "panic15m_watch",
-   "sym": "ATOMUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2027-01-01T23:45:56Z",
-   "event": "ignored_busy",
-   "rule": "panic15m_watch",
-   "sym": "DOGEUSDT",
-   "note": "the rule already holds this coin (as in the research)"
-  },
-  {
-   "t": "2027-01-01T23:45:57Z",
+   "t": "2027-01-02T00:01:24Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "1000PEPEUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-01T23:45:57Z",
+   "t": "2027-01-02T00:01:24Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "ATOMUSDT",
    "note": "the rule already holds this coin (as in the research)"
   },
   {
-   "t": "2027-01-01T23:45:57Z",
+   "t": "2027-01-02T00:01:24Z",
    "event": "ignored_busy",
    "rule": "panic5m_watch",
    "sym": "DOGEUSDT",
