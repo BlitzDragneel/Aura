@@ -1,13 +1,17 @@
 # Alarms and what the paper bot did
-Updated 02 Jan 1:46 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 02 Jan 2:00 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 408 alarms, 98 with a rule firing, 411 early paper trades, average -0.12% after fees on 35 finished.
+Last 30 days: 412 alarms, 101 with a rule firing, 421 early paper trades, average -0.12% after fees on 35 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 02 Jan 1:56 AM | SEI: one market, cause unknown | alarm | 6 min later | looked, no rule fired |  |  |  |
+| 02 Jan 1:52 AM | TRX, NEAR: several coins together, cause unknown | very strong | 3 min later | panic5m_watch fired on WIF |  |  |  |
+| 02 Jan 1:50 AM | TRX: one market, cause unknown | strong | 12 min later | panic5m_watch fired on ARB, UNI, WIF, DOT, OP, SUI, TIA |  |  |  |
+| 02 Jan 1:50 AM | NEAR, TRX: several coins together, cause unknown | strong | 0 min later | panic5m_watch fired on ADA, ARB |  |  |  |
 | 02 Jan 1:45 AM | TRX: one market, cause unknown | strong | 0 min later | panic5m_watch fired on WIF, DOT, OP, SEI, SUI, TIA, TRX; panic15m_watch fired on TRX |  |  |  |
 | 02 Jan 1:39 AM | OIL: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on ADA |  |  |  |
 | 02 Jan 1:35 AM | ADA, LTC, DOT: several coins together, cause unknown | strong | 11 min later | looked, no rule fired |  |  |  |
@@ -15,7 +19,7 @@ Last 30 days: 408 alarms, 98 with a rule firing, 411 early paper trades, average
 | 02 Jan 1:30 AM | ETH, ADA, DOT, NEAR and 21 more: traders being forced out | strong | 1 min later | panic5m_watch fired on ARB, UNI, WIF, DOT, ETH, OP, SEI, SUI, TIA; panic15m_watch fired on DOT, ETH, OP, SUI, TIA |  |  |  |
 | 02 Jan 1:29 AM | ADA, DOT, NEAR, ETH and 21 more: several coins together, cause unknown | strong | 0 min later | panic5m_watch fired on ARB, WIF |  |  |  |
 | 02 Jan 1:09 AM | USDJPY: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on ARB |  |  |  |
-| 02 Jan 12:43 AM | TRX: one market, cause unknown | alarm | 3 min later | panic5m_watch fired on SEI, UNI, APT |  |  |  |
+| 02 Jan 12:43 AM | TRX: one market, cause unknown | alarm | 3 min later | panic5m_watch fired on SEI, UNI, APT | -0.35% |  |  |
 | 01 Jan 11:57 PM | OIL: one market, cause unknown | alarm | 5 min later | panic5m_watch fired on SEI, APT, WIF | BTC -0.62% |  |  |
 | 01 Jan 10:55 PM | NEAR: one market, cause unknown | alarm | 6 min later | looked, no rule fired | +1.10% |  |  |
 | 01 Jan 10:51 PM | US500, XAU: most markets at once | alarm | 10 min later | panic5m_watch fired on UNI, WIF, APT, ARB, SEI; panic15m_watch fired on UNI | BTC +0.13% |  |  |
@@ -44,7 +48,3 @@ Last 30 days: 408 alarms, 98 with a rule firing, 411 early paper trades, average
 | 01 Jan 5:25 PM | ADA, BNB, APT, INJ and 12 more: most markets at once | strong | 6 min later | looked, no rule fired | -0.10% | -1.63% |  |
 | 01 Jan 5:22 PM | UNI, ATOM, BTC, ETH and 19 more: most markets at once | strong | 3 min later | looked, no rule fired | +0.90% | -1.08% |  |
 | 01 Jan 5:21 PM | BTC, ATOM, ETH, BNB and 19 more: most markets at once | strong | 4 min later | looked, no rule fired | +0.32% | -1.63% |  |
-| 01 Jan 5:20 PM | ATOM, BTC, ETH, BNB and 19 more: most markets at once | strong | 0 min later | looked, no rule fired | -0.28% | -4.58% |  |
-| 01 Jan 5:15 PM | DOGE, PEPE, LINK: several coins together, cause unknown | strong | 1 min later | looked, no rule fired | -1.47% | -3.05% |  |
-| 01 Jan 5:13 PM | XLM, ADA, APT, ARB and 5 more: several coins together, cause unknown | alarm | 3 min later | looked, no rule fired | -1.21% | -3.91% |  |
-| 01 Jan 5:12 PM | BCH, BTC, ETH, SOL and 20 more: several coins together, cause unknown | alarm | 4 min later | looked, no rule fired | -0.89% | -2.59% |  |
