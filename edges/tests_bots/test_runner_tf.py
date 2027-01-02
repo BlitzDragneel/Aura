@@ -107,8 +107,9 @@ def test_15m_rule_from_5m_candles(monkeypatch, bots_home):
     fr = F.bars("5m")
     i0 = 288                                                  # 2026-11-02 00:00, a 15m boundary
     at = fr.index[i0]                                         # 15m bar 00:00-00:15 = 5m bars i0..i0+2
-    fr.loc[fr.index[i0 + 4], "l"] = 98.0                      # inside the next 15m bar (00:15) -> its low
-    fr.loc[fr.index[i0 + 3 + 3 * 2 + 2], "c"] = 105.0         # last 5m of 15m bar 00:15 + 2 bars = exit close
+    fr.loc[fr.index[i0 + 4], "l"] = 98.0                      # before the order was written; cannot use this 15m low
+    fr.loc[fr.index[i0 + 7], "l"] = 98.0                      # next full 15m bar (00:30) -> eligible low
+    fr.loc[fr.index[i0 + 6 + 3 * 2 + 2], "c"] = 105.0         # last 5m of 15m bar 00:30 + 2 bars = exit close
     sig = Signal(sym="ETHUSDT", entry="limit", price=98.5, valid_for_bars=2, hold_bars=2, ref_close=100.0)
     st = F.EveryBar("15m", [at], sig, source_tf="5m")
     monkeypatch.setattr(live.S, "load", lambda rid: st)
@@ -122,13 +123,15 @@ def test_15m_rule_from_5m_candles(monkeypatch, bots_home):
     assert r.frames["15m"]["ETHUSDT"].index[-1] == at
     (o,) = r.state.orders.values()
     assert pd.Timestamp(o["expires_at"]) == at + 3 * M15 and o["tf"] == "15m" and o["src_tf"] == "5m"
-    clock.at_close(at + M15, M15); r.cycle()                  # 15m bar 00:15 closed: its low 98 < 98.5
+    clock.at_close(at + M15, M15); r.cycle()                  # crossing during placement bar is ambiguous
+    assert r.state.orders and not r.state.positions
+    clock.at_close(at + 2 * M15, M15); r.cycle()              # next full bar crossed
     (p,) = r.state.positions.values()
-    assert pd.Timestamp(p["entry_bar"]) == at + M15 and pd.Timestamp(p["exit_due"]) == at + 4 * M15
-    clock.at_close(at + 3 * M15, M15); r.cycle()
+    assert pd.Timestamp(p["entry_bar"]) == at + 2 * M15 and pd.Timestamp(p["exit_due"]) == at + 5 * M15
+    clock.at_close(at + 4 * M15, M15); r.cycle()
     c = r.state.d["closed"][-1]
     assert c["exit"] == 105.0 and c["exit_reason"] == "time"
-    assert [t for t, _ in st.seen] == [at, at + M15, at + 2 * M15, at + 3 * M15]
+    assert [t for t, _ in st.seen] == [at + i * M15 for i in range(5)]
 
 
 def test_watch_rule_keeps_its_own_paper_book(monkeypatch, bots_home):
