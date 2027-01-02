@@ -1,0 +1,304 @@
+{
+  "audit_type": "retrospective integrity and risk audit, PAPER_ONLY",
+  "tree": "5bc4d2706caeeedf0ffe8be16c38462a82df531c",
+  "home_blob": "77486c11603495e8484e57da08e7e4067fefc308",
+  "levels_blob": "5f652c14d1c6ed9b332b246ffbd4c7141e1a3bc1",
+  "code_ref": "claude/trading-edge-research-bots-gpkvi1",
+  "code_commit": "30cb642d116e052795d79be234d70c423c5296dc",
+  "statistics": {
+    "agg": {
+      "n": 988,
+      "w": 386,
+      "l": 602,
+      "net": -76.20552999999988,
+      "maxOverlappingRows": 124,
+      "maxNotional": 620,
+      "all": 1034
+    },
+    "by": {
+      "panic_h1": {
+        "n": 107,
+        "w": 42,
+        "l": 65,
+        "z": 0,
+        "net": -16.440751,
+        "pos": 20.501345000000004,
+        "neg": -36.942096,
+        "meanRet": -3.0730375700934585,
+        "worst": -50.07002,
+        "best": 40.81174,
+        "pf": 0.554958901086717
+      },
+      "panic5m_watch": {
+        "n": 231,
+        "w": 77,
+        "l": 154,
+        "z": 0,
+        "net": -23.692072000000003,
+        "pos": 9.916297,
+        "neg": -33.608369,
+        "meanRet": -2.0512616450216448,
+        "worst": -18.57868,
+        "best": 12.50482,
+        "pf": 0.2950543955286851
+      },
+      "panic15m_watch": {
+        "n": 293,
+        "w": 114,
+        "l": 179,
+        "z": 0,
+        "net": -22.406446000000013,
+        "pos": 19.42177599999999,
+        "neg": -41.82822199999999,
+        "meanRet": -1.52945023890785,
+        "worst": -21.50916,
+        "best": 17.38422,
+        "pf": 0.46432229416779885
+      },
+      "upscout_watch": {
+        "n": 141,
+        "w": 70,
+        "l": 71,
+        "z": 0,
+        "net": 3.3914400000000033,
+        "pos": 15.134818000000006,
+        "neg": -11.743378000000002,
+        "meanRet": 0.48105531914893646,
+        "worst": -19.74076,
+        "best": 20.94524,
+        "pf": 1.288795949512994
+      },
+      "breadth15m_watch": {
+        "n": 213,
+        "w": 83,
+        "l": 130,
+        "z": 0,
+        "net": -15.638631999999998,
+        "pos": 16.48522,
+        "neg": -32.12385200000001,
+        "meanRet": -1.4684161502347417,
+        "worst": -21.289980000000003,
+        "best": 16.64208,
+        "pf": 0.5131769378093262
+      },
+      "climax_a": {
+        "n": 1,
+        "w": 0,
+        "l": 1,
+        "z": 0,
+        "net": -0.253566,
+        "pos": 0,
+        "neg": -0.253566,
+        "meanRet": -5.07132,
+        "worst": -5.07132,
+        "best": 0,
+        "pf": 0
+      },
+      "btc_gold_invvol": {
+        "n": 2,
+        "w": 0,
+        "l": 2,
+        "z": 0,
+        "net": -1.165503,
+        "pos": 0,
+        "neg": -1.165503,
+        "meanRet": -11.655029999999998,
+        "worst": -20.547019999999996,
+        "best": 0,
+        "pf": 0
+      }
+    },
+    "tally": {
+      "entry_clock_missing": {
+        "n": 904,
+        "w": 346,
+        "l": 558,
+        "net": -76.53180799999983,
+        "missingPnl": 0
+      },
+      "limit_clock_missing": {
+        "n": 593,
+        "w": 211,
+        "l": 382,
+        "net": -62.031261000000015,
+        "missingPnl": 0
+      },
+      "actual_stop_ge49pct_price_move": {
+        "n": 1034,
+        "w": 386,
+        "l": 602,
+        "net": -76.20552999999988,
+        "missingPnl": 46
+      },
+      "level_record_missing": {
+        "n": 902,
+        "w": 346,
+        "l": 556,
+        "net": -75.36630499999983,
+        "missingPnl": 0
+      },
+      "entry_delay_le3m": {
+        "n": 120,
+        "w": 33,
+        "l": 42,
+        "net": 0.01116899999999954,
+        "missingPnl": 45
+      },
+      "target_guide_not_actual": {
+        "n": 132,
+        "w": 40,
+        "l": 46,
+        "net": -0.8392250000000028,
+        "missingPnl": 46
+      },
+      "guide_stop_diff_actual": {
+        "n": 132,
+        "w": 40,
+        "l": 46,
+        "net": -0.8392250000000028,
+        "missingPnl": 46
+      },
+      "loss_after_guide_stop_touch": {
+        "n": 33,
+        "w": 0,
+        "l": 33,
+        "net": -8.99084,
+        "missingPnl": 0
+      },
+      "loss_after_guide_tp_touch": {
+        "n": 14,
+        "w": 0,
+        "l": 14,
+        "net": -1.869165,
+        "missingPnl": 0
+      },
+      "entry_delay_3to60m": {
+        "n": 10,
+        "w": 7,
+        "l": 2,
+        "net": 0.31510900000000003,
+        "missingPnl": 1
+      },
+      "limit_intrabar_ambiguous": {
+        "n": 11,
+        "w": 2,
+        "l": 5,
+        "net": -1.1829100000000001,
+        "missingPnl": 4
+      },
+      "limit_prebar": {
+        "n": 48,
+        "w": 19,
+        "l": 11,
+        "net": 0.47356399999999993,
+        "missingPnl": 18
+      },
+      "limit_impossible": {
+        "n": 6,
+        "w": 1,
+        "l": 0,
+        "net": 0.201338,
+        "missingPnl": 5
+      },
+      "same_symbol_overlap": {
+        "n": 615,
+        "w": 250,
+        "l": 343,
+        "net": -28.99542199999999,
+        "missingPnl": 22
+      },
+      "same_symbol_same_clock_overlap": {
+        "n": 69,
+        "w": 21,
+        "l": 44,
+        "net": -9.441403999999999,
+        "missingPnl": 4
+      }
+    },
+    "levelsKeys": {
+      "stop": 42,
+      "tp1": 54,
+      "tp2": 11,
+      "tp3": 3
+    }
+  },
+  "limit_impossible": [
+    {
+      "id": "1535d685e77f4416",
+      "symbol": "SEIUSDT",
+      "status": "closed",
+      "entry": "2026-12-28T07:15:00+00:00",
+      "bar": "2026-12-28T07:10:00+00:00",
+      "write": "2026-12-28T07:16:14.956366+00:00",
+      "expiry": "2026-12-28T07:15:00+00:00",
+      "pnl": 0.201338
+    },
+    {
+      "id": "0323acc2a5234108",
+      "symbol": "ATOMUSDT",
+      "status": "open",
+      "entry": "2027-01-01T22:45:00+00:00",
+      "bar": "2027-01-01T22:40:00+00:00",
+      "write": "2027-01-01T22:46:05.974590+00:00",
+      "expiry": "2027-01-01T22:45:00+00:00",
+      "pnl": null
+    },
+    {
+      "id": "b1936dcdcb904648",
+      "symbol": "FILUSDT",
+      "status": "open",
+      "entry": "2027-01-02T00:15:00+00:00",
+      "bar": "2027-01-02T00:10:00+00:00",
+      "write": "2027-01-02T00:16:13.933074+00:00",
+      "expiry": "2027-01-02T00:15:00+00:00",
+      "pnl": null
+    },
+    {
+      "id": "41f523d5a48a41c3",
+      "symbol": "BTCUSDT",
+      "status": "open",
+      "entry": "2027-01-02T00:25:00+00:00",
+      "bar": "2027-01-02T00:20:00+00:00",
+      "write": "2027-01-02T00:31:03.045634+00:00",
+      "expiry": "2027-01-02T00:25:00+00:00",
+      "pnl": null
+    },
+    {
+      "id": "d1b67cd43c1e433c",
+      "symbol": "TRXUSDT",
+      "status": "open",
+      "entry": "2027-01-02T05:45:00+00:00",
+      "bar": "2027-01-02T05:40:00+00:00",
+      "write": "2027-01-02T05:45:55.194467+00:00",
+      "expiry": "2027-01-02T05:45:00+00:00",
+      "pnl": null
+    },
+    {
+      "id": "b78eff6c9b76480f",
+      "symbol": "UNIUSDT",
+      "status": "open",
+      "entry": "2027-01-02T08:00:00+00:00",
+      "bar": "2027-01-02T07:55:00+00:00",
+      "write": "2027-01-02T08:01:28.738098+00:00",
+      "expiry": "2027-01-02T08:00:00+00:00",
+      "pnl": null
+    }
+  ],
+  "guide_tp_loss_count": 14,
+  "guide_tp_first_loss_count": 13,
+  "guide_records_missing": 902,
+  "contract_scaled_records": 31,
+  "contract_scaled_planned": 5,
+  "open_count": 46,
+  "pending_count": 28,
+  "fixture_tests": 13,
+  "live_authorized": false,
+  "eligible_trade_count": 0,
+  "limitations": [
+    "Recorded position rows and paper ledger net are not portfolio equity or broker balance.",
+    "Overlap sorted by recorded entry time and ID; ties are ambiguous; historical rows not all independently executable.",
+    "No quote-receipt proof, no fill certificates, no broker cost or account equity. Missing facts are not evidence of bad fills.",
+    "Guide touches are not trades at that price. No retrospective profit adjustment.",
+    "Unit conversion is deliberate, not evidence of arithmetic error; the missing contract unit label is the usability concern."
+  ]
+}

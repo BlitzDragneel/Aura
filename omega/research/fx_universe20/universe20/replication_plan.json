@@ -1,0 +1,7 @@
+{
+  "frozen_utc": "2027-01-02T03:33:25Z",
+  "suite_sha256": "9de546af2edc7a74f06bac3948c74ec437fbee9371f30f77eb6f38431e5b1b9e",
+  "base_sha256": "a99d79be678862ebbfe905848daabef8d306a5f6d357d22673c3c40cf8c3f7c6",
+  "periods": {"202206": ["202205","202206","2022-06-01","2022-07-01"],"202308":["202307","202308","2023-08-01","2023-09-01"],"202402":["202401","202402","2024-02-01","2024-03-01"],"202602":["202601","202602","2026-02-01","2026-03-01"]},
+  "policy": "Fresh, fixed separated years. All 20 rules, all five assets, all three leverages, both cost models. No parameter tuning. Source regressions / invalid quotes reject whole instrument period before scoring. No replacement this pass. Primary 1bp-per-side additional stress. Evaluate 14 originally screened asset-rule pairs separately from all 100; no selecting by new outcomes. Minimum all four fresh windows, 50 closed trades, every fresh window net positive, no missed orders or margin exhaustion, with 5x primary and 10/25x stress. Descriptive screen not proof; multiple-testing and cross-year robustness required. No live orders."
+}

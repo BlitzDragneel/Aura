@@ -1,0 +1,234 @@
+{
+  "plan": {
+    "frozen_utc": "2027-01-02T03:35:28Z",
+    "purpose": "Exploratory chronological selector comparison; month-level model choice from past data only, not a deployable trade signal.",
+    "windows": [
+      "202206",
+      "202308",
+      "202402",
+      "202506",
+      "202508",
+      "202602"
+    ],
+    "primary_leverage": 5,
+    "cost": "observed spread plus 1bp per side",
+    "training": "for each asset and each entry family, require all earlier listed windows have valid data, >=2 prior windows, >=20 total prior trades, each prior net monthly return positive, no missed entries/exits or margin exhaustion. Rank descending by worst prior month then prior mean, then lexicographic family name. At most one chosen family per asset; do not substitute after current data QC failure.",
+    "allocation": "five equal independent paper sleeves 20% each; unqualified asset or unavailable month stays cash. Compare to non-selective equal 100 independent sleeves (20 rules x5 assets), and cash; monthly rebalancing; do not infer intramonth cross-asset drawdown from monthly returns.",
+    "limits": "Previous June/August 2025 outcomes were already observed during prior research: this is an exploratory replay, not prospective holdout. No live trades, no re-tune, no statistical proof."
+  },
+  "rows": [
+    {
+      "period": "202402",
+      "prior": [
+        "202206",
+        "202308"
+      ],
+      "selected": [
+        {
+          "symbol": "EURUSD",
+          "family": "range_rejection_activity",
+          "prior_min": 0.7877799503218208,
+          "available": true,
+          "outcome": -0.24494162030790356,
+          "trades": 10
+        },
+        {
+          "symbol": "GBPUSD",
+          "family": "macd_cross",
+          "prior_min": 0.4028248803571888,
+          "available": true,
+          "outcome": -3.2015830633145614,
+          "trades": 14
+        },
+        {
+          "symbol": "USDJPY",
+          "family": "liquidity_sweep12",
+          "prior_min": 0.2592402761684154,
+          "available": true,
+          "outcome": 0.4258295750737773,
+          "trades": 12
+        },
+        {
+          "symbol": "XAUUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        },
+        {
+          "symbol": "XAGUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        }
+      ],
+      "selector_return": -0.6041390217097375,
+      "all_rule_equal_sleeve_return": -0.7753941132439663
+    },
+    {
+      "period": "202506",
+      "prior": [
+        "202206",
+        "202308",
+        "202402"
+      ],
+      "selected": [
+        {
+          "symbol": "EURUSD",
+          "family": "rsi14_recovery",
+          "prior_min": 0.21309156891233805,
+          "available": true,
+          "outcome": -1.2167660891812426,
+          "trades": 9
+        },
+        {
+          "symbol": "GBPUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        },
+        {
+          "symbol": "USDJPY",
+          "family": "range_rejection_activity",
+          "prior_min": 0.5673253080315188,
+          "available": true,
+          "outcome": 1.6598656493572728,
+          "trades": 5
+        },
+        {
+          "symbol": "XAUUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        },
+        {
+          "symbol": "XAGUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        }
+      ],
+      "selector_return": 0.08861991203520603,
+      "all_rule_equal_sleeve_return": 0.31819215163796566
+    },
+    {
+      "period": "202508",
+      "prior": [
+        "202206",
+        "202308",
+        "202402",
+        "202506"
+      ],
+      "selected": [
+        {
+          "symbol": "EURUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        },
+        {
+          "symbol": "GBPUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        },
+        {
+          "symbol": "USDJPY",
+          "family": "range_rejection_activity",
+          "prior_min": 0.5673253080315188,
+          "available": true,
+          "outcome": -0.11418385837147493,
+          "trades": 7
+        },
+        {
+          "symbol": "XAUUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        },
+        {
+          "symbol": "XAGUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        }
+      ],
+      "selector_return": -0.022836771674294987,
+      "all_rule_equal_sleeve_return": -0.1888162477876285
+    },
+    {
+      "period": "202602",
+      "prior": [
+        "202206",
+        "202308",
+        "202402",
+        "202506",
+        "202508"
+      ],
+      "selected": [
+        {
+          "symbol": "EURUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        },
+        {
+          "symbol": "GBPUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        },
+        {
+          "symbol": "USDJPY",
+          "family": "liquidity_sweep12",
+          "prior_min": 0.2592402761684154,
+          "available": true,
+          "outcome": 0.058971507108962484,
+          "trades": 9
+        },
+        {
+          "symbol": "XAUUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        },
+        {
+          "symbol": "XAGUSD",
+          "family": null,
+          "prior_min": null,
+          "available": false,
+          "outcome": 0.0,
+          "trades": 0
+        }
+      ],
+      "selector_return": 0.011794301421792497,
+      "all_rule_equal_sleeve_return": -1.5521039539408705
+    }
+  ],
+  "selector_compounded": -0.5270426617703716,
+  "baseline_compounded": -2.189669779229775,
+  "note": "Exploratory prior-window selection; no combined intramonth drawdown, no live orders."
+}
