@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 09:45 UTC
+Updated 2027-01-02 10:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,8 @@ Updated 2027-01-02 09:45 UTC
 
 ## Latest signals
 
+- 02 Jan 10:00 LTCUSD sell S1 @ 38.29 SL 38.778 → open
+- 02 Jan 10:00 BTCUSD sell S1 @ 46910.2 SL 47420.87 → open
 - 02 Jan 09:45 SUIUSD sell S1 @ 0.5206 SL 0.528236 → open
 - 02 Jan 09:45 XRPUSD sell S1 @ 0.7176 SL 0.724564 → open
 - 02 Jan 09:45 SOLUSD sell S1 @ 57.5 SL 58.2 → open
@@ -170,5 +172,3 @@ Updated 2027-01-02 09:45 UTC
 - 01 Jan 11:00 ADAUSD buy S7 @ 0.1288 SL 0.127571 → closed TP3 +1.28R. TP3 after 180 min (best 1.8R, worst -0.6R). Lesson so far: big move against the trend: 120 closed, avg -0.15R, 61% won.
 - 01 Jan 10:15 ETHUSD sell S3 @ 1614.91 SL 1625.14 → closed TP1+BE +0.07R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 333 closed, avg -0.06R, 65% won.
 - 01 Jan 10:00 SOLUSD sell S3 @ 60.63 SL 61.05 → closed SL -1.09R. Stopped out after 221 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 258 closed, avg -0.05R, 62% won.
-- 01 Jan 09:45 XRPUSD sell S3 @ 0.7467 SL 0.750257 → closed SL -1.13R. Stopped out after 72 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 257 closed, avg -0.05R, 62% won.
-- 01 Jan 09:30 LINKUSD sell S3 @ 7.489 SL 7.5449 → closed SL -1.08R. Stopped out after 75 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 256 closed, avg -0.05R, 62% won.
