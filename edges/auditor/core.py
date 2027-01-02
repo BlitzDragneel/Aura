@@ -285,27 +285,99 @@ def verdict(s: dict) -> str:
 
 
 # ---------------------------------------------------------------- risk check (lots vs balance)
+def positive_finite(value, field: str) -> float:
+    """Accept actual JSON numbers only; bool, strings, NaN and infinity are not amounts."""
+    if type(value) not in (int, float):
+        raise ValueError(f"{field} must be a finite positive number")
+    try:
+        x = float(value)
+    except (TypeError, ValueError, OverflowError):
+        raise ValueError(f"{field} must be a finite positive number") from None
+    if not math.isfinite(x) or x <= 0:
+        raise ValueError(f"{field} must be a finite positive number")
+    return x
+
+
+def validate_risk_inputs(balance, positions) -> tuple[float, list[dict]]:
+    """Fail closed before any market-data requests or misleading USD exposure estimate.
+
+    This bounded model only supports instruments with an assumed USD-per-price-unit
+    contract size and pip definition. Non-USD quote currencies need verified
+    quote-to-account-currency conversion (not yet available to this endpoint).
+    Generic crypto lots need a broker-specific contract definition and pip unit.
+    """
+    balance = positive_finite(balance, "USD balance")
+    if not isinstance(positions, list) or not 1 <= len(positions) <= 100:
+        raise ValueError("positions must be a list of 1 to 100 positions")
+    parsed = []
+    for p in positions:
+        if not isinstance(p, dict):
+            raise ValueError("each position must be an object")
+        sym = p.get("symbol")
+        if not isinstance(sym, str) or not sym.strip() or len(sym) > 32:
+            raise ValueError("each position needs an instrument symbol")
+        raw_side = p.get("side")
+        if not isinstance(raw_side, str) or raw_side.strip().lower() not in ("buy", "sell"):
+            raise ValueError("side must be buy or sell (explicit)")
+        side = raw_side.strip().lower()
+        lots = positive_finite(p.get("lots"), "lot size")
+        name, spec = instrument(sym)
+        if spec.get("quote") and spec["quote"] != "USD":
+            raise ValueError(f"{name}: USD risk unavailable; verified {spec['quote']}/USD conversion is required")
+        if spec.get("quote") and name[:3] == name[3:6]:
+            raise ValueError(f"{name}: base and quote currencies must differ")
+        if spec.get("pip") is None:
+            raise ValueError(f"{name}: USD risk unavailable; exact broker contract multiplier and pip definition are required")
+        per_move = lots * spec["usd_per_unit_per_lot"]
+        if not math.isfinite(per_move) or not math.isfinite(per_move * spec["pip"]):
+            raise ValueError("position exposure exceeds the supported finite range")
+        parsed.append(dict(symbol=name, side=side, lots=lots))
+    return balance, parsed
+
+
 def risk_check(balance: float, positions: list[dict], typical_moves: dict | None = None) -> dict:
-    """positions: [{symbol, side, lots}] -> how far price can move against the book before the equity is gone."""
-    per_unit, notional_note = {}, []
+    """Approximate adverse price move that consumes USD balance; NOT liquidation or portfolio stress.
+
+    Contract sizes are the assumed sizes in INSTR, not verified for the user's
+    broker. Only USD-quoted supported instruments are evaluated. Exposure nets
+    by symbol, and no separate cross-symbol portfolio risk is implied.
+    """
+    balance, positions = validate_risk_inputs(balance, positions)
+    per_unit = {}
     for p in positions:
         name, spec = instrument(p["symbol"])
-        d = 1 if str(p.get("side", "buy")).lower().startswith("b") else -1
-        per_unit[name] = per_unit.get(name, 0.0) + d * float(p["lots"]) * spec["usd_per_unit_per_lot"]
+        d = 1 if p["side"] == "buy" else -1
+        usd = per_unit.get(name, 0.0) + d * p["lots"] * spec["usd_per_unit_per_lot"]
+        if not math.isfinite(usd) or not math.isfinite(usd * spec["pip"]):
+            raise ValueError("net exposure exceeds the supported finite range")
+        per_unit[name] = usd
     out = []
     for name, usd in per_unit.items():
         spec = instrument(name)[1]
         wipe = balance / abs(usd) if usd else None
-        row = dict(symbol=name, net_direction="buy" if usd > 0 else "sell", usd_per_1_move=round(abs(usd), 2),
-                   usd_per_pip=round(abs(usd) * spec["pip"], 2),
-                   move_to_lose_balance=round(wipe, 3) if wipe else None,
-                   pips_to_lose_balance=round(wipe / spec["pip"], 1) if wipe else None)
+        pips = wipe / spec["pip"] if wipe is not None else None
+        if wipe is not None and (not math.isfinite(wipe) or not math.isfinite(pips)):
+            raise ValueError("estimated risk distance exceeds the supported finite range")
+        row = dict(symbol=name, net_direction="buy" if usd > 0 else "sell" if usd < 0 else "flat",
+                   usd_per_1_move=round(abs(usd), 2), usd_per_pip=round(abs(usd) * spec["pip"], 2),
+                   assumed_usd_per_1_move_per_lot=spec["usd_per_unit_per_lot"],
+                   move_to_lose_balance=round(wipe, 3) if wipe is not None else None,
+                   pips_to_lose_balance=round(pips, 1) if pips is not None else None)
         tm = (typical_moves or {}).get(name)
-        if tm and wipe:
-            row["typical_moves"] = tm
-            row["plain"] = "; ".join(f"a typical {k} move is {v:g} ({v / wipe * 100:.0f}% of the balance)" for k, v in tm.items())
+        if tm and wipe and isinstance(tm, dict):
+            examples = {}
+            for k, v in tm.items():
+                if type(v) not in (int, float) or not math.isfinite(v) or v < 0:
+                    continue
+                pct = v / wipe * 100
+                if math.isfinite(pct):
+                    examples[k] = (v, pct)
+            if examples:
+                row["typical_moves"] = {k: v[0] for k, v in examples.items()}
+                row["plain"] = "; ".join(f"a typical {k} move is {v:g} ({pct:.0f}% of the balance)" for k, (v, pct) in examples.items())
         out.append(row)
-    return dict(balance=balance, by_symbol=out)
+    return dict(balance=balance, balance_currency="USD", estimate_only=True, by_symbol=out,
+                note="Assumed contract sizes, per-symbol net exposure only. Not a liquidation price, executable risk limit or portfolio stress test. Confirm broker contract specifications.")
 
 
 def as_dict(sig: Signal) -> dict:
