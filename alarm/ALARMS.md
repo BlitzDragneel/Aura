@@ -1,13 +1,14 @@
 # Alarms and what the paper bot did
-Updated 02 Jan 3:31 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 02 Jan 3:45 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 412 alarms, 101 with a rule firing, 421 early paper trades, average -0.12% after fees on 35 finished.
+Last 30 days: 413 alarms, 102 with a rule firing, 434 early paper trades, average -0.12% after fees on 35 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 02 Jan 3:43 AM | PEPE: one market, cause unknown | alarm | 3 min later | panic5m_watch fired on ARB, BCH, LINK, OP, SEI, SUI, TIA, UNI, ADA, ETH, WIF, DOT, HBAR |  |  |  |
 | 02 Jan 1:56 AM | SEI: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.32% |  |  |
 | 02 Jan 1:52 AM | TRX, NEAR: several coins together, cause unknown | very strong | 3 min later | panic5m_watch fired on WIF | +0.44% |  |  |
 | 02 Jan 1:50 AM | TRX: one market, cause unknown | strong | 12 min later | panic5m_watch fired on ARB, UNI, WIF, DOT, OP, SUI, TIA | +0.22% |  |  |
@@ -47,4 +48,3 @@ Last 30 days: 412 alarms, 101 with a rule firing, 421 early paper trades, averag
 | 01 Jan 5:45 PM | TRX: one market, cause unknown | alarm | 1 min later | looked, no rule fired | -0.15% | -0.52% |  |
 | 01 Jan 5:25 PM | ADA, BNB, APT, INJ and 12 more: most markets at once | strong | 6 min later | looked, no rule fired | -0.10% | -1.63% |  |
 | 01 Jan 5:22 PM | UNI, ATOM, BTC, ETH and 19 more: most markets at once | strong | 3 min later | looked, no rule fired | +0.90% | -1.08% |  |
-| 01 Jan 5:21 PM | BTC, ATOM, ETH, BNB and 19 more: most markets at once | strong | 4 min later | looked, no rule fired | +0.32% | -1.63% |  |
