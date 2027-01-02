@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 09:31 UTC
+Updated 2027-01-02 09:45 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2027-01-02 09:31 UTC
 
 ## Latest signals
 
+- 02 Jan 09:45 SUIUSD sell S1 @ 0.5206 SL 0.528236 → open
+- 02 Jan 09:45 XRPUSD sell S1 @ 0.7176 SL 0.724564 → open
+- 02 Jan 09:45 SOLUSD sell S1 @ 57.5 SL 58.2 → open
 - 02 Jan 07:00 XAUUSD sell S1 @ 3563.8 SL 3570.93 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 641 closed, avg -0.00R, 66% won.
 - 02 Jan 06:45 AVAXUSD sell S1 @ 5.32 SL 5.3866 → closed TP2+BE +0.33R. Reached TP2 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 643 closed, avg -0.00R, 66% won.
 - 02 Jan 06:30 DOGEUSD sell S1 @ 0.0438 SL 0.044381 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 642 closed, avg -0.00R, 66% won.
@@ -169,6 +172,3 @@ Updated 2027-01-02 09:31 UTC
 - 01 Jan 10:00 SOLUSD sell S3 @ 60.63 SL 61.05 → closed SL -1.09R. Stopped out after 221 min. Price never reached TP1 (best was 0.5R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 258 closed, avg -0.05R, 62% won.
 - 01 Jan 09:45 XRPUSD sell S3 @ 0.7467 SL 0.750257 → closed SL -1.13R. Stopped out after 72 min. Price never reached TP1 (best was 0.0R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 257 closed, avg -0.05R, 62% won.
 - 01 Jan 09:30 LINKUSD sell S3 @ 7.489 SL 7.5449 → closed SL -1.08R. Stopped out after 75 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 256 closed, avg -0.05R, 62% won.
-- 01 Jan 09:15 XRPUSD buy S2 @ 0.7444 SL 0.740843 → closed TP3 +0.97R. TP3 after 102 min (best 1.7R, worst -0.2R). Lesson so far: breakout against the trend: 273 closed, avg -0.11R, 63% won.
-- 01 Jan 09:15 BTCUSD buy S2 @ 49473.4 SL 49234.28 → closed SL -1.04R. Stopped out after 313 min. Price never reached TP1 (best was 0.7R in favour, TP1 needed 0.9R). The signal was against the 15-minute trend. The range was compressed: breaks from tight ranges often fail first. Lesson so far: breakout against the trend: 276 closed, avg -0.10R, 63% won.
-- 01 Jan 08:45 SOLUSD buy S2 @ 60.29 SL 59.876 → closed TP2+BE +0.58R. Reached TP2 then came back to the entry (best 2.1R). Partial profit kept by moving the stop to entry. Lesson so far: breakout against the trend: 277 closed, avg -0.10R, 63% won.
