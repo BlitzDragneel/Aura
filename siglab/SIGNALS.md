@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 01:16 UTC
+Updated 2027-01-02 01:31 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -112,6 +112,9 @@ Updated 2027-01-02 01:16 UTC
 
 ## Latest signals
 
+- 02 Jan 01:30 DOGEUSD sell S4 @ 0.04374 SL 0.044351 → open
+- 02 Jan 01:30 BNBUSD sell S4 @ 447.34 SL 451.29 → open
+- 02 Jan 01:30 BTCUSD sell S4 @ 47110.0 SL 47641.99 → open
 - 02 Jan 01:00 XAGUSD sell S4 @ 42.17 SL 42.35 → open
 - 02 Jan 01:00 XAUUSD buy S3 @ 3571.0 SL 3563.86 → open
 - 02 Jan 00:45 XAGUSD sell S7 @ 42.14 SL 42.32 → open
@@ -169,6 +172,3 @@ Updated 2027-01-02 01:16 UTC
 - 01 Jan 07:00 SUIUSD buy S2 @ 0.5536 SL 0.548579 → closed TP3 +1.08R. TP3 after 373 min (best 1.8R, worst -0.5R). Lesson so far: breakout against the trend: 274 closed, avg -0.11R, 63% won.
 - 01 Jan 07:00 LTCUSD sell S6 @ 39.81 SL 40.096 → closed TP1+BE +0.14R. Reached TP1 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: daily bias with the trend: 341 closed, avg -0.03R, 67% won.
 - 01 Jan 07:00 LINKUSD sell S6 @ 7.439 SL 7.5005 → closed SL -1.07R. Stopped out after 165 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 343 closed, avg -0.03R, 67% won.
-- 01 Jan 07:00 AVAXUSD sell S6 @ 5.541 SL 5.5797 → closed SL -1.09R. Stopped out after 167 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.7R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: daily bias with the trend: 345 closed, avg -0.04R, 67% won.
-- 01 Jan 07:00 ADAUSD buy S6 @ 0.1254 SL 0.124186 → closed TP3 +0.86R. TP3 after 212 min (best 1.6R, worst -0.4R). Lesson so far: daily bias against the trend: 128 closed, avg -0.15R, 54% won.
-- 01 Jan 07:00 ADAUSD sell S3 @ 0.1254 SL 0.126614 → closed SL -1.07R. Stopped out after 190 min. Price never reached TP1 (best was 0.4R in favour, TP1 needed 0.6R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 254 closed, avg -0.04R, 63% won.
