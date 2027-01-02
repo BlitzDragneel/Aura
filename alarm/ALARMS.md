@@ -1,5 +1,5 @@
 # Alarms and what the paper bot did
-Updated 01 Jan 8:31 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 01 Jan 8:46 PM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
@@ -16,8 +16,8 @@ Last 30 days: 391 alarms, 85 with a rule firing, 351 early paper trades, average
 | 01 Jan 8:07 PM | ATOM, US500, US100: several coins together, cause unknown | strong | 0 min later | panic5m_watch fired on FIL |  |  |  |
 | 01 Jan 8:01 PM | ATOM, PEPE: a big day under way | strong | 1 min later | btc_gold_invvol fired on BTC, PAXG |  |  |  |
 | 01 Jan 7:32 PM | INJ, LINK: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired |  |  |  |
-| 01 Jan 7:24 PM | BTC, NEAR, BNB, DOGE and 14 more: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired |  |  |  |
-| 01 Jan 7:23 PM | NEAR, BTC, BNB, DOGE and 14 more: several coins together, cause unknown | alarm | 8 min later | panic15m_watch fired on FIL; panic5m_watch fired on FIL |  |  |  |
+| 01 Jan 7:24 PM | BTC, NEAR, BNB, DOGE and 14 more: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired | -0.94% |  |  |
+| 01 Jan 7:23 PM | NEAR, BTC, BNB, DOGE and 14 more: several coins together, cause unknown | alarm | 8 min later | panic15m_watch fired on FIL; panic5m_watch fired on FIL | -1.20% |  |  |
 | 01 Jan 7:16 PM | ATOM, DOGE: a big day under way | strong | 0 min later | looked, no rule fired | -2.29% |  |  |
 | 01 Jan 7:10 PM | OIL: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.34% |  |  |
 | 01 Jan 6:45 PM | XRP, SOL: traders being forced out | strong | 0 min later | panic15m_watch fired on ATOM; panic5m_watch fired on ATOM | -0.18% |  |  |
@@ -34,7 +34,7 @@ Last 30 days: 391 alarms, 85 with a rule firing, 351 early paper trades, average
 | 01 Jan 5:11 PM | INJ, BTC, ETH, SOL and 20 more: several coins together, cause unknown | alarm | 5 min later | looked, no rule fired | -1.91% |  |  |
 | 01 Jan 5:10 PM | ETH, BTC, SOL, BNB and 19 more: traders being forced out | strong | 0 min later | looked, no rule fired | -1.02% |  |  |
 | 01 Jan 4:55 PM | OIL: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -1.97% |  |  |
-| 01 Jan 4:34 PM | OIL: one market, cause unknown | strong | 0 min later | looked, no rule fired | BTC -2.05% |  |  |
+| 01 Jan 4:34 PM | OIL: one market, cause unknown | strong | 0 min later | looked, no rule fired | BTC -2.05% | BTC -4.57% |  |
 | 01 Jan 2:01 PM | OIL: one market, cause unknown | strong | 1 min later | looked, no rule fired | BTC -0.40% | BTC -2.80% |  |
 | 01 Jan 1:57 PM | OIL: one market, cause unknown | alarm | 5 min later | looked, no rule fired | BTC -0.40% | BTC -2.80% |  |
 | 01 Jan 1:10 PM | TRX: one market, cause unknown | alarm | 6 min later | looked, no rule fired | -0.07% | -0.09% |  |

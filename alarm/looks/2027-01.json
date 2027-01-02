@@ -428,7 +428,8 @@
      "good_until": "2027-01-01T00:35:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|OPUSDT|2027-01-01T00:15:00+00:00",
@@ -446,7 +447,8 @@
      "good_until": "2027-01-01T00:35:00+00:00",
      "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "result": "never filled"
     },
     {
      "key": "panic5m_watch|HBARUSDT|2027-01-01T00:25:00+00:00",
@@ -488,6 +490,11 @@
      "FIL": 0.57,
      "BTC": -0.43,
      "ETH": -0.56
+    },
+    "24h": {
+     "FIL": -6.75,
+     "BTC": -5.59,
+     "ETH": -4.22
     }
    }
   }
@@ -566,9 +573,15 @@
      "ATOM": 0.18,
      "BTC": -0.43,
      "ETH": -0.56
+    },
+    "24h": {
+     "ATOM": -7.0,
+     "BTC": -5.59,
+     "ETH": -4.22
     }
    }
-  }
+  },
+  "closed": true
  },
  {
   "id": "20270101T0106Z-SEI",
@@ -4369,6 +4382,10 @@
     "1h": {
      "BTC": -2.05,
      "ETH": -2.24
+    },
+    "4h": {
+     "BTC": -4.57,
+     "ETH": -4.53
     }
    }
   }
@@ -6792,6 +6809,21 @@
      "OP": 0.49,
      "SUI": 0.54,
      "ETH": 0.3
+    },
+    "1h": {
+     "NEAR": -1.2,
+     "BTC": -0.94,
+     "BNB": -1.03,
+     "DOGE": -0.69,
+     "ADA": -1.15,
+     "AVAX": -1.26,
+     "BCH": -0.9,
+     "ATOM": -1.82,
+     "ETC": -1.04,
+     "APT": -1.75,
+     "OP": -1.99,
+     "SUI": -1.53,
+     "ETH": -0.78
     }
    }
   }
@@ -6977,6 +7009,21 @@
      "OP": 0.49,
      "SUI": 0.54,
      "ETH": 0.3
+    },
+    "1h": {
+     "BTC": -0.94,
+     "NEAR": -1.2,
+     "BNB": -1.03,
+     "DOGE": -0.69,
+     "ADA": -1.15,
+     "AVAX": -1.26,
+     "BCH": -0.9,
+     "ATOM": -1.82,
+     "ETC": -1.04,
+     "APT": -1.75,
+     "OP": -1.99,
+     "SUI": -1.53,
+     "ETH": -0.78
     }
    }
   }
@@ -7346,7 +7393,13 @@
     "BTC": 47173.2,
     "ETH": 1542.66
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "ATOM": -0.98,
+     "BTC": -1.35,
+     "ETH": -0.86
+    }
+   }
   }
  },
  {
@@ -7463,9 +7516,13 @@
      "exit_due": "2027-01-03T03:15:00+00:00",
      "hold_bars": 96,
      "good_until": "2027-01-02T03:15:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "eda64dcb84424c68",
+     "regular_price": 0.30171359,
+     "regular_acted_at": "2027-01-02T00:31:03.320325+00:00",
+     "regular_price_then": 0.3031
     },
     {
      "key": "panic15m_watch|BNBUSDT|2027-01-02T00:00:00+00:00",
@@ -7481,9 +7538,13 @@
      "exit_due": "2027-01-03T03:15:00+00:00",
      "hold_bars": 96,
      "good_until": "2027-01-02T03:15:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "aea8a26fe573458e",
+     "regular_price": 442.31022935,
+     "regular_acted_at": "2027-01-02T00:31:03.510379+00:00",
+     "regular_price_then": 442.88
     },
     {
      "key": "panic5m_watch|APTUSDT|2027-01-02T00:10:00+00:00",
@@ -7499,7 +7560,7 @@
      "exit_due": "2027-01-03T00:30:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:30:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -7517,7 +7578,7 @@
      "exit_due": "2027-01-03T00:30:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:30:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "the regular run turned it down or its price was never reached",
      "counted": false,
      "result_pct": null
     },
@@ -7535,9 +7596,13 @@
      "exit_due": "2027-01-03T00:30:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:30:00+00:00",
-     "regular": "waiting for its price",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "e8059cf9994a4746",
+     "regular_price": 441.33983329,
+     "regular_acted_at": "2027-01-02T00:31:03.694934+00:00",
+     "regular_price_then": 442.88
     }
    ],
    "candle_errors": 0,
@@ -7546,7 +7611,13 @@
     "BTC": 46893.6,
     "ETH": 1535.52
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "ATOM": -0.01,
+     "BTC": -0.5,
+     "ETH": -0.16
+    }
+   }
   }
  },
  {
@@ -7710,7 +7781,22 @@
     "ETC": 4.492,
     "FIL": 0.4217
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "BTC": -0.5,
+     "ETH": -0.16,
+     "BNB": -0.44,
+     "DOGE": -0.21,
+     "ADA": -0.08,
+     "AVAX": -0.69,
+     "LINK": -0.17,
+     "LTC": -0.44,
+     "DOT": -0.02,
+     "TRX": 0.02,
+     "ETC": -0.2,
+     "FIL": 0.17
+    }
+   }
   }
  },
  {
@@ -7780,7 +7866,7 @@
      "exit_due": "2027-01-03T00:40:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:40:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -7798,7 +7884,7 @@
      "exit_due": "2027-01-03T00:40:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:40:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -7988,9 +8074,13 @@
      "exit_due": "2027-01-03T00:35:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:35:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "41f523d5a48a41c3",
+     "regular_price": 46531.3621715,
+     "regular_acted_at": "2027-01-02T00:31:03.054989+00:00",
+     "regular_price_then": 46658.6
     },
     {
      "key": "panic5m_watch|ETHUSDT|2027-01-02T00:20:00+00:00",
@@ -8006,7 +8096,7 @@
      "exit_due": "2027-01-03T00:40:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:40:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -8024,7 +8114,7 @@
      "exit_due": "2027-01-03T00:40:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:40:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -8042,7 +8132,7 @@
      "exit_due": "2027-01-03T00:40:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:40:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -8060,7 +8150,7 @@
      "exit_due": "2027-01-03T03:30:00+00:00",
      "hold_bars": 96,
      "good_until": "2027-01-02T03:30:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -8078,7 +8168,7 @@
      "exit_due": "2027-01-03T03:30:00+00:00",
      "hold_bars": 96,
      "good_until": "2027-01-02T03:30:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -8096,7 +8186,7 @@
      "exit_due": "2027-01-03T03:30:00+00:00",
      "hold_bars": 96,
      "good_until": "2027-01-02T03:30:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -8114,7 +8204,7 @@
      "exit_due": "2027-01-03T00:45:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:45:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -8132,7 +8222,7 @@
      "exit_due": "2027-01-03T00:45:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T00:45:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
