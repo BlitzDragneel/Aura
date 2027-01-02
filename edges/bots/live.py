@@ -83,12 +83,24 @@ class PaperBroker:
         step = tf_delta(o.get("tf", "1h"))
         d = self.frame(o["sym"], o.get("tf", "1h"))
         sb = ts(o["signal_bar"])
+        expires = ts(o["expires_at"])
+        unfilled = dict(state="expired" if now >= expires else "open")
+        # In paper catch-up, placed_at is the simulated signal time. It is not
+        # evidence the order existed then. A complete candle can establish a
+        # crossing only if the order was already written at its open.
+        try:
+            wrote = ts(o.get("written_at"))
+        except (ValueError, TypeError, OverflowError):
+            return unfilled
+        if pd.isna(wrote) or wrote.tzinfo is None or wrote >= expires or wrote > now:
+            return unfilled
         if d is not None:
-            seg = d[(d.index > sb) & (d.index <= sb + o["valid_for_bars"] * step) & (d.index + step <= now)]
+            seg = d[(d.index > sb) & (d.index <= sb + o["valid_for_bars"] * step)
+                    & (d.index >= wrote) & (d.index + step <= min(now, expires))]
             hit = seg[seg.l < o["price"]] if o["side"] == "long" else seg[seg.h > o["price"]]
             if len(hit):
                 return dict(state="filled", price=o["price"], qty=o["qty"], fill_bar=iso(hit.index[0]))
-        return dict(state="expired" if now >= ts(o["expires_at"]) else "open")
+        return unfilled
 
     def cancel_entry(self, o):
         return {"paper": "cancelled"}
