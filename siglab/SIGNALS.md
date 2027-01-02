@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 07:16 UTC
+Updated 2027-01-02 07:30 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -42,7 +42,7 @@ Updated 2027-01-02 07:16 UTC
 | ETHUSD S1 | 47 | -0.11 | -0.89 | 0.596 | PAPER |
 | ETHUSD S2 | 48 | 0.102 | 0.97 | 0.771 | PROMISING |
 | ETHUSD S3 | 46 | -0.012 | -0.09 | 0.63 | PAPER |
-| ETHUSD S4 | 48 | -0.077 | -0.69 | 0.667 | PAPER |
+| ETHUSD S4 | 49 | -0.074 | -0.68 | 0.673 | PAPER |
 | ETHUSD S5 | 30 | -0.01 | -0.06 | 0.633 | PAPER |
 | ETHUSD S6 | 35 | -0.004 | -0.03 | 0.629 | PAPER |
 | ETHUSD S7 | 25 | 0.367 | 2.49 | 0.84 | PROMISING |
@@ -116,7 +116,7 @@ Updated 2027-01-02 07:16 UTC
 - 02 Jan 06:45 AVAXUSD sell S1 @ 5.32 SL 5.3866 → open
 - 02 Jan 06:30 DOGEUSD sell S1 @ 0.0438 SL 0.044381 → open
 - 02 Jan 06:15 LINKUSD sell S4 @ 7.114 SL 7.2063 → open
-- 02 Jan 06:15 ETHUSD sell S4 @ 1529.28 SL 1547.37 → open
+- 02 Jan 06:15 ETHUSD sell S4 @ 1529.28 SL 1547.37 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 361 closed, avg -0.00R, 66% won.
 - 02 Jan 06:00 LTCUSD sell S4 @ 38.22 SL 38.725 → open
 - 02 Jan 05:30 SUIUSD buy S3 @ 0.5202 SL 0.512721 → open
 - 02 Jan 05:30 LTCUSD sell S2 @ 38.12 SL 38.583 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 366 closed, avg +0.10R, 75% won.
