@@ -1,0 +1,8 @@
+{
+ "frozen_utc":"2027-01-02T03:38:50Z",
+ "reason":"USDJPY liquidity_sweep12 was positive in all four fresh 2022/2023/2024/2026 windows, but only 42 independent trades; challenge it in two earlier unseen regimes.",
+ "windows":{"202005":["202004","202005","2020-05-01","2020-06-01"],"202108":["202107","202108","2021-08-01","2021-09-01"]},
+ "primary":"USDJPY liquidity_sweep12 at 5x, original frozen suite, 1bp additional per side; test 10x/25x and all 20 original entries as comparators without tuning.",
+ "pass":"Both extra windows must be positive after stress, no missed or liquidation, combined six independently chosen months >=60 closes, all positive. If not, reject qualification. Even descriptive pass requires weekly-block uncertainty and independent forward data; no live promotion.",
+ "no_replacement":"Do not replace an invalid or losing window. Source QC exact as original suite."
+}

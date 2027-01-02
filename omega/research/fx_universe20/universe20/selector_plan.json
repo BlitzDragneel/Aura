@@ -1,0 +1,10 @@
+{
+ "frozen_utc":"2027-01-02T03:35:28Z",
+ "purpose":"Exploratory chronological selector comparison; month-level model choice from past data only, not a deployable trade signal.",
+ "windows":["202206","202308","202402","202506","202508","202602"],
+ "primary_leverage":5,
+ "cost":"observed spread plus 1bp per side",
+ "training":"for each asset and each entry family, require all earlier listed windows have valid data, >=2 prior windows, >=20 total prior trades, each prior net monthly return positive, no missed entries/exits or margin exhaustion. Rank descending by worst prior month then prior mean, then lexicographic family name. At most one chosen family per asset; do not substitute after current data QC failure.",
+ "allocation":"five equal independent paper sleeves 20% each; unqualified asset or unavailable month stays cash. Compare to non-selective equal 100 independent sleeves (20 rules x5 assets), and cash; monthly rebalancing; do not infer intramonth cross-asset drawdown from monthly returns.",
+ "limits":"Previous June/August 2025 outcomes were already observed during prior research: this is an exploratory replay, not prospective holdout. No live trades, no re-tune, no statistical proof."
+}

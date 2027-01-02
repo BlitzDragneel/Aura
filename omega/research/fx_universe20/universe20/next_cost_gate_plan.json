@@ -1,0 +1,9 @@
+{
+ "status":"queued research, not tested",
+ "hypothesis":"A real-time observable spread/risk gate and account-risk cap may improve robustness by declining expensive quotes and reducing oversized margin exposure, without changing the original 20 entry/exit rules.",
+ "frozen_before_new_test":"2027-01-02T03:38:10Z",
+ "gate":"At first quote at or after decision+3s and at most 60s late, require (ask-bid + modeled round-trip incremental slippage)/frozen guide risk <=0.10. If passed, submit at the first subsequent quote at least 1s later; otherwise no trade. Do not search forward for a narrower spread.",
+ "sizing":"Nominal 1% equity at frozen guide-stop distance, capped by 1/3 equity isolated margin at each requested leverage. Recalculate units from actual delayed quote, JPY conversion and commission/spread assumptions. Stops may gap; do not claim actual loss capped.",
+ "comparison":"Same frozen original rule and raw quote replay on new non-overlapping calendar windows; baseline original delay and sizing vs gate-only, cap-only, gate+cap. Primary 5x, 10x/25x risk stress, preserve all 100 asset-rule results, no retrospective tuning, stratify by ordinary/high spread, report opportunity loss, drawdown, conservative cost sensitivity, and clustered uncertainty.",
+ "scope":"paper-only, no live orders/deployment/price fetch or paid data; reject unverified quote clocks."
+}

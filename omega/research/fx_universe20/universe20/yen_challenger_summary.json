@@ -1,0 +1,713 @@
+{
+  "plan": {
+    "frozen_utc": "2027-01-02T03:38:50Z",
+    "reason": "USDJPY liquidity_sweep12 was positive in all four fresh 2022/2023/2024/2026 windows, but only 42 independent trades; challenge it in two earlier unseen regimes.",
+    "windows": {
+      "202005": [
+        "202004",
+        "202005",
+        "2020-05-01",
+        "2020-06-01"
+      ],
+      "202108": [
+        "202107",
+        "202108",
+        "2021-08-01",
+        "2021-09-01"
+      ]
+    },
+    "primary": "USDJPY liquidity_sweep12 at 5x, original frozen suite, 1bp additional per side; test 10x/25x and all 20 original entries as comparators without tuning.",
+    "pass": "Both extra windows must be positive after stress, no missed or liquidation, combined six independently chosen months >=60 closes, all positive. If not, reject qualification. Even descriptive pass requires weekly-block uncertainty and independent forward data; no live promotion.",
+    "no_replacement": "Do not replace an invalid or losing window. Source QC exact as original suite."
+  },
+  "rows": [
+    {
+      "period": "202005",
+      "leverage": 5,
+      "cohort": "extra_challenge",
+      "row": {
+        "trades": 9,
+        "wins": 3,
+        "return_pct": -0.8378659592903182,
+        "max_drawdown_pct": 1.5557059679120826,
+        "liquidated": 0,
+        "best_day": 0.30673004629200307,
+        "worst_day": -0.4944201825576866,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 5,
+        "stress_bp_per_side": 1,
+        "slip": 0.0107728,
+        "candidates": 14,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202005",
+      "leverage": 10,
+      "cohort": "extra_challenge",
+      "row": {
+        "trades": 9,
+        "wins": 3,
+        "return_pct": -1.6750060489301721,
+        "max_drawdown_pct": 3.0932330539976443,
+        "liquidated": 0,
+        "best_day": 0.6134600925840061,
+        "worst_day": -0.988840365115351,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 10,
+        "stress_bp_per_side": 1,
+        "slip": 0.0107728,
+        "candidates": 14,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202005",
+      "leverage": 25,
+      "cohort": "extra_challenge",
+      "row": {
+        "trades": 9,
+        "wins": 3,
+        "return_pct": -4.181465916470007,
+        "max_drawdown_pct": 7.5981444688264785,
+        "liquidated": 0,
+        "best_day": 1.5336502314600153,
+        "worst_day": -2.4721009127883997,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 25,
+        "stress_bp_per_side": 1,
+        "slip": 0.0107728,
+        "candidates": 14,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202108",
+      "leverage": 5,
+      "cohort": "extra_challenge",
+      "row": {
+        "trades": 14,
+        "wins": 6,
+        "return_pct": -0.15340289511015515,
+        "max_drawdown_pct": 1.6122598406941704,
+        "liquidated": 0,
+        "best_day": 0.4415442816691151,
+        "worst_day": -0.40874951199278975,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 5,
+        "stress_bp_per_side": 1,
+        "slip": 0.011014250000000001,
+        "candidates": 21,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202108",
+      "leverage": 10,
+      "cohort": "extra_challenge",
+      "row": {
+        "trades": 14,
+        "wins": 6,
+        "return_pct": -0.3162927453442155,
+        "max_drawdown_pct": 3.2026067993416354,
+        "liquidated": 0,
+        "best_day": 0.8830885633382302,
+        "worst_day": -0.8174990239856017,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 10,
+        "stress_bp_per_side": 1,
+        "slip": 0.011014250000000001,
+        "candidates": 21,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202108",
+      "leverage": 25,
+      "cohort": "extra_challenge",
+      "row": {
+        "trades": 14,
+        "wins": 6,
+        "return_pct": -0.8614009392038269,
+        "max_drawdown_pct": 7.844669299310095,
+        "liquidated": 0,
+        "best_day": 2.207721408345531,
+        "worst_day": -2.043747559963993,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 25,
+        "stress_bp_per_side": 1,
+        "slip": 0.011014250000000001,
+        "candidates": 21,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202206",
+      "leverage": 5,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 7,
+        "wins": 4,
+        "return_pct": 1.4082358969968123,
+        "max_drawdown_pct": 1.112146066018615,
+        "liquidated": 0,
+        "best_day": 0.7374921805182844,
+        "worst_day": -0.6810924992778244,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 5,
+        "stress_bp_per_side": 1,
+        "slip": 0.01290865,
+        "candidates": 12,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202206",
+      "leverage": 10,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 7,
+        "wins": 4,
+        "return_pct": 2.8184039442264552,
+        "max_drawdown_pct": 2.221860354721721,
+        "liquidated": 0,
+        "best_day": 1.4749843610365687,
+        "worst_day": -1.3621849985556156,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 10,
+        "stress_bp_per_side": 1,
+        "slip": 0.01290865,
+        "candidates": 12,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202206",
+      "leverage": 25,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 7,
+        "wins": 4,
+        "return_pct": 7.056681313431534,
+        "max_drawdown_pct": 5.535428128159415,
+        "liquidated": 0,
+        "best_day": 3.687460902591466,
+        "worst_day": -3.4054624963890667,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 25,
+        "stress_bp_per_side": 1,
+        "slip": 0.01290865,
+        "candidates": 12,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202308",
+      "leverage": 5,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 14,
+        "wins": 6,
+        "return_pct": 0.2592402761684154,
+        "max_drawdown_pct": 1.8762265958602,
+        "liquidated": 0,
+        "best_day": 1.0570372724739485,
+        "worst_day": -0.5913985463741,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 5,
+        "stress_bp_per_side": 1,
+        "slip": 0.014054500000000003,
+        "candidates": 24,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202308",
+      "leverage": 10,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 14,
+        "wins": 6,
+        "return_pct": 0.4840876086147805,
+        "max_drawdown_pct": 3.7234112637119168,
+        "liquidated": 0,
+        "best_day": 2.1140745449479192,
+        "worst_day": -1.1827970927482223,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 10,
+        "stress_bp_per_side": 1,
+        "slip": 0.014054500000000003,
+        "candidates": 24,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202308",
+      "leverage": 25,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 14,
+        "wins": 6,
+        "return_pct": 0.95285758675141,
+        "max_drawdown_pct": 9.09508131511119,
+        "liquidated": 0,
+        "best_day": 5.285186362369743,
+        "worst_day": -2.956992731870567,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 25,
+        "stress_bp_per_side": 1,
+        "slip": 0.014054500000000003,
+        "candidates": 24,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202402",
+      "leverage": 5,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 12,
+        "wins": 9,
+        "return_pct": 0.4258295750737773,
+        "max_drawdown_pct": 2.446409912778547,
+        "liquidated": 0,
+        "best_day": 0.4160831814416177,
+        "worst_day": -1.0819685956795166,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 5,
+        "stress_bp_per_side": 1,
+        "slip": 0.01467035,
+        "candidates": 21,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202402",
+      "leverage": 10,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 12,
+        "wins": 9,
+        "return_pct": 0.8289294753679233,
+        "max_drawdown_pct": 4.850547969516839,
+        "liquidated": 0,
+        "best_day": 0.8321663628832576,
+        "worst_day": -2.163937191359022,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 10,
+        "stress_bp_per_side": 1,
+        "slip": 0.01467035,
+        "candidates": 21,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202402",
+      "leverage": 25,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 12,
+        "wins": 9,
+        "return_pct": 1.8961208643067495,
+        "max_drawdown_pct": 11.814270471297405,
+        "liquidated": 0,
+        "best_day": 2.0804159072081108,
+        "worst_day": -5.40984297839755,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 25,
+        "stress_bp_per_side": 1,
+        "slip": 0.01467035,
+        "candidates": 21,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202506",
+      "leverage": 5,
+      "cohort": "discovery",
+      "row": {
+        "trades": 14,
+        "wins": 9,
+        "return_pct": 2.3853834197512525,
+        "max_drawdown_pct": 1.5691634441257714,
+        "liquidated": 0,
+        "best_day": 1.6083092920664122,
+        "worst_day": -0.764250242626785,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 5,
+        "stress_bp_per_side": 1,
+        "slip": 0.014452050000000001,
+        "candidates": 25,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202506",
+      "leverage": 10,
+      "cohort": "discovery",
+      "row": {
+        "trades": 14,
+        "wins": 9,
+        "return_pct": 4.754157694870131,
+        "max_drawdown_pct": 3.1328055377249115,
+        "liquidated": 0,
+        "best_day": 3.2166185841328465,
+        "worst_day": -1.5285004852535589,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 10,
+        "stress_bp_per_side": 1,
+        "slip": 0.014452050000000001,
+        "candidates": 25,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202506",
+      "leverage": 25,
+      "cohort": "discovery",
+      "row": {
+        "trades": 14,
+        "wins": 9,
+        "return_pct": 11.738106652396652,
+        "max_drawdown_pct": 7.7876697012169425,
+        "liquidated": 0,
+        "best_day": 8.041546460332105,
+        "worst_day": -3.8212512131339027,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 25,
+        "stress_bp_per_side": 1,
+        "slip": 0.014452050000000001,
+        "candidates": 25,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202508",
+      "leverage": 5,
+      "cohort": "discovery",
+      "row": {
+        "trades": 13,
+        "wins": 6,
+        "return_pct": 0.6666316664614813,
+        "max_drawdown_pct": 1.9157239281412632,
+        "liquidated": 0,
+        "best_day": 2.0239769227451854,
+        "worst_day": -1.4499256301338748,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 5,
+        "stress_bp_per_side": 1,
+        "slip": 0.014721600000000001,
+        "candidates": 18,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202508",
+      "leverage": 10,
+      "cohort": "discovery",
+      "row": {
+        "trades": 13,
+        "wins": 6,
+        "return_pct": 1.255561601150168,
+        "max_drawdown_pct": 3.8169142429964857,
+        "liquidated": 0,
+        "best_day": 4.047953845490393,
+        "worst_day": -2.8998512602677495,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 10,
+        "stress_bp_per_side": 1,
+        "slip": 0.014721600000000001,
+        "candidates": 18,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202508",
+      "leverage": 25,
+      "cohort": "discovery",
+      "row": {
+        "trades": 13,
+        "wins": 6,
+        "return_pct": 2.5517905049290857,
+        "max_drawdown_pct": 9.433665570257784,
+        "liquidated": 0,
+        "best_day": 10.119884613725972,
+        "worst_day": -7.249628150669373,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 25,
+        "stress_bp_per_side": 1,
+        "slip": 0.014721600000000001,
+        "candidates": 18,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202602",
+      "leverage": 5,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 9,
+        "wins": 4,
+        "return_pct": 0.058971507108962484,
+        "max_drawdown_pct": 2.216800066133113,
+        "liquidated": 0,
+        "best_day": 0.5995146192324663,
+        "worst_day": -0.35032791317274325,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 5,
+        "stress_bp_per_side": 1,
+        "slip": 0.015680700000000002,
+        "candidates": 17,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202602",
+      "leverage": 10,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 9,
+        "wins": 4,
+        "return_pct": 0.11142818452865022,
+        "max_drawdown_pct": 4.3643506843611375,
+        "liquidated": 0,
+        "best_day": 1.1990292384649326,
+        "worst_day": -0.7006558263454976,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 10,
+        "stress_bp_per_side": 1,
+        "slip": 0.015680700000000002,
+        "candidates": 17,
+        "missed": 0
+      },
+      "qc_failed": null
+    },
+    {
+      "period": "202602",
+      "leverage": 25,
+      "cohort": "initial_independent",
+      "row": {
+        "trades": 9,
+        "wins": 4,
+        "return_pct": 0.22993018720680602,
+        "max_drawdown_pct": 10.421494207685377,
+        "liquidated": 0,
+        "best_day": 2.9975730961623093,
+        "worst_day": -1.7516395658637385,
+        "days_ge20": 0,
+        "family": "liquidity_sweep12",
+        "leverage": 25,
+        "stress_bp_per_side": 1,
+        "slip": 0.015680700000000002,
+        "candidates": 17,
+        "missed": 0
+      },
+      "qc_failed": null
+    }
+  ],
+  "stats": [
+    {
+      "leverage": 5,
+      "all_sample": {
+        "windows": 8,
+        "positive": 6,
+        "trades": 92,
+        "missed": 0,
+        "liquidations": 0,
+        "compounded_sample_return_pct": 4.256161380554846,
+        "largest_within_month_drawdown_pct": 2.446409912778547,
+        "best_day": 2.0239769227451854,
+        "worst_day": -1.4499256301338748
+      },
+      "independent_sample": {
+        "windows": 6,
+        "positive": 4,
+        "trades": 65,
+        "missed": 0,
+        "liquidations": 0,
+        "compounded_sample_return_pct": 1.1528753174659734,
+        "largest_within_month_drawdown_pct": 2.446409912778547,
+        "best_day": 1.0570372724739485,
+        "worst_day": -1.0819685956795166
+      },
+      "extra_challenge": {
+        "windows": 2,
+        "positive": 0,
+        "trades": 23,
+        "missed": 0,
+        "liquidations": 0,
+        "compounded_sample_return_pct": -0.9899835437617743,
+        "largest_within_month_drawdown_pct": 1.6122598406941704,
+        "best_day": 0.4415442816691151,
+        "worst_day": -0.4944201825576866
+      }
+    },
+    {
+      "leverage": 10,
+      "all_sample": {
+        "windows": 8,
+        "positive": 6,
+        "trades": 92,
+        "missed": 0,
+        "liquidations": 0,
+        "compounded_sample_return_pct": 8.42145474061773,
+        "largest_within_month_drawdown_pct": 4.850547969516839,
+        "best_day": 4.047953845490393,
+        "worst_day": -2.8998512602677495
+      },
+      "independent_sample": {
+        "windows": 6,
+        "positive": 4,
+        "trades": 65,
+        "missed": 0,
+        "liquidations": 0,
+        "compounded_sample_return_pct": 2.217457465979944,
+        "largest_within_month_drawdown_pct": 4.850547969516839,
+        "best_day": 2.1140745449479192,
+        "worst_day": -2.163937191359022
+      },
+      "extra_challenge": {
+        "windows": 2,
+        "positive": 0,
+        "trades": 23,
+        "missed": 0,
+        "liquidations": 0,
+        "compounded_sample_return_pct": -1.986000871657545,
+        "largest_within_month_drawdown_pct": 3.2026067993416354,
+        "best_day": 0.8830885633382302,
+        "worst_day": -0.988840365115351
+      }
+    },
+    {
+      "leverage": 25,
+      "all_sample": {
+        "windows": 8,
+        "positive": 6,
+        "trades": 92,
+        "missed": 0,
+        "liquidations": 0,
+        "compounded_sample_return_pct": 20.15015275685357,
+        "largest_within_month_drawdown_pct": 11.814270471297405,
+        "best_day": 10.119884613725972,
+        "worst_day": -7.249628150669373
+      },
+      "independent_sample": {
+        "windows": 6,
+        "positive": 4,
+        "trades": 65,
+        "missed": 0,
+        "liquidations": 0,
+        "compounded_sample_return_pct": 4.852737075919733,
+        "largest_within_month_drawdown_pct": 11.814270471297405,
+        "best_day": 5.285186362369743,
+        "worst_day": -5.40984297839755
+      },
+      "extra_challenge": {
+        "windows": 2,
+        "positive": 0,
+        "trades": 23,
+        "missed": 0,
+        "liquidations": 0,
+        "compounded_sample_return_pct": -5.006847668996873,
+        "largest_within_month_drawdown_pct": 7.844669299310095,
+        "best_day": 2.207721408345531,
+        "worst_day": -2.4721009127883997
+      }
+    }
+  ],
+  "descriptive_pass": false,
+  "weekly_familywise_daily_lower_pct_exploratory": -0.06969014879889641,
+  "qualified": false,
+  "limitation": "Candidate chosen after previous four independent outcomes, so combined interval is exploratory, not independent statistical proof. Extra challenge two untouched windows; nonconsecutive sample months, not annual performance; quote proxy, modeled not broker fills; no live promotion.",
+  "source_manifest": [
+    {
+      "symbol": "USDJPY",
+      "month": "202004",
+      "source_page": "https://www.histdata.com/download-free-forex-historical-data/?/ascii/tick-data-quotes/usdjpy/2020/4",
+      "bytes": 14707002,
+      "sha256": "929ee1459606a86f78e41c72f5c0b9ced9b7c9f7ed1f4a3985c11c83185f42e6",
+      "members": [
+        "DAT_ASCII_USDJPY_T_202004.csv",
+        "DAT_ASCII_USDJPY_T_202004.txt"
+      ]
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202005",
+      "source_page": "https://www.histdata.com/download-free-forex-historical-data/?/ascii/tick-data-quotes/usdjpy/2020/5",
+      "bytes": 8691447,
+      "sha256": "b227a08ead08c7488726d34883aafbc416ef11f7d9407023d8349a87aac2fef3",
+      "members": [
+        "DAT_ASCII_USDJPY_T_202005.csv",
+        "DAT_ASCII_USDJPY_T_202005.txt"
+      ]
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202107",
+      "source_page": "https://www.histdata.com/download-free-forex-historical-data/?/ascii/tick-data-quotes/usdjpy/2021/7",
+      "bytes": 7456603,
+      "sha256": "8998a4763f426a48776fe5eba5a65396b47d99ace46188c58d7c94d677961796",
+      "members": [
+        "DAT_ASCII_USDJPY_T_202107.csv",
+        "DAT_ASCII_USDJPY_T_202107.txt"
+      ]
+    },
+    {
+      "symbol": "USDJPY",
+      "month": "202108",
+      "source_page": "https://www.histdata.com/download-free-forex-historical-data/?/ascii/tick-data-quotes/usdjpy/2021/8",
+      "bytes": 6422406,
+      "sha256": "2a68b2a9610b6a23b6aa1d4ee890d16fb597c3564c3585c70e61915b97600c1c",
+      "members": [
+        "DAT_ASCII_USDJPY_T_202108.csv",
+        "DAT_ASCII_USDJPY_T_202108.txt"
+      ]
+    }
+  ]
+}
