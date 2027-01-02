@@ -138,6 +138,14 @@ def step(asset, root: Path, c):
                     msgs.append(f"🧪 {name} watch-list paper trade closed ({why}): {o['net_pct']:+.2f}% after costs")
                     st["open"] = None
                     break
+    o = st.get("open")
+    if o and o.get("settlement_pending"):
+        deadline = (o["entry_t"] + 16*M15) if o.get("entry") is not None else (o["bar"] + M15)
+        if int(time.time()*1000) >= deadline + 86_400_000:
+            # An unfilled or unobservable path is not a win/loss. Preserve the
+            # original evidence and terminal unknown status without a price.
+            st.setdefault("unverified", []).append(dict(o,unverified_at=int(time.time()*1000)))
+            st["open"] = None
     sg = signal(oi, k)
     st["last"] = dict(sg or {}, oi_source=src, checked=int(time.time() * 1000))
     if sg and sg["dir"] and st.get("open") is None and sg["bar"] > st.get("last_bar", 0):

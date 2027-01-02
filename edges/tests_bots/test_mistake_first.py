@@ -177,3 +177,10 @@ def test_waiting_summary_hides_nonpaper(tmp_path):
     j["orders"]={"o":dict(id="o",side="long",kind="limit",sym="1000PEPEUSDT",price=.003,strategy="upscout_watch",expires_at="2027-01-03T00:00:00Z")}
     f.write_text(json.dumps(j))
     assert not any("1000PEPEUSDT" in x for x in P.waiting_for(tmp_path,T.to_pydatetime()))
+
+def test_standalone_crossmode_kill_refused_before_broker(monkeypatch,bots_home):
+    from edges.bots.state import State
+    state=State();state.d["mode"]="paper";state.d["positions"]["p"]={"exchange_ids":{"paper":True}};state.save()
+    monkeypatch.setattr(live,"BinanceFutures",lambda *a,**k: (_ for _ in ()).throw(AssertionError("no broker allowed")))
+    with pytest.raises(SystemExit,match="execution mode"):
+        live.standalone_kill(mode="live")

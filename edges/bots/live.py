@@ -305,6 +305,19 @@ class ExchangeBroker:
         return self.api.day_pnl()
 
 
+def assert_state_mode(state, mode):
+    """Do not send broker operations for an active ledger from another mode."""
+    if state.orders or state.positions:
+        recorded_mode = state.d.get("mode")
+        if recorded_mode != mode and (recorded_mode is not None or mode != "paper"):
+            raise SystemExit("refused to start: active state belongs to another or unknown execution mode")
+        if mode != "paper" and any((not isinstance(x.get("exchange_ids"), dict) or x["exchange_ids"].get("paper") is True)
+                                       for x in list(state.orders.values()) + list(state.positions.values())):
+            raise SystemExit("refused to start: active rows are not a verified nonpaper ledger")
+        if mode == "paper" and any(isinstance(x.get("exchange_ids"), dict) and x["exchange_ids"].get("paper") is not True
+                                       for x in list(state.orders.values()) + list(state.positions.values()) if x.get("exchange_ids") is not None):
+            raise SystemExit("refused to start: explicit nonpaper rows in paper state")
+
 # ---------------------------------------------------------------- runner
 class Runner:
     def __init__(self, cfg=None, mode=None, broker=None, market=None, state=None, now_fn=None):
@@ -313,16 +326,7 @@ class Runner:
         self.now_fn = now_fn or (lambda: pd.Timestamp.now(tz="UTC"))
         from edges.bots.state import State
         self.state = state or State()
-        if self.state.orders or self.state.positions:
-            recorded_mode = self.state.d.get("mode")
-            if recorded_mode != self.mode and (recorded_mode is not None or self.mode != "paper"):
-                raise SystemExit("refused to start: active state belongs to another or unknown execution mode")
-            if self.mode != "paper" and any((not isinstance(x.get("exchange_ids"), dict) or x["exchange_ids"].get("paper") is True)
-                                           for x in list(self.state.orders.values()) + list(self.state.positions.values())):
-                raise SystemExit("refused to start: active rows are not a verified nonpaper ledger")
-            if self.mode == "paper" and any(isinstance(x.get("exchange_ids"), dict) and x["exchange_ids"].get("paper") is not True
-                                           for x in list(self.state.orders.values()) + list(self.state.positions.values()) if x.get("exchange_ids") is not None):
-                raise SystemExit("refused to start: explicit nonpaper rows in paper state")
+        assert_state_mode(self.state, self.mode)
         self.market = market or MarketData(self.cfg["binance"]["data_url"], spacing=self.cfg["binance"]["request_spacing_s"],
                                            alt_gap_s=self.cfg["binance"].get("fallback_gap_s"))
         self.cache = {}                # {fetch tf: {sym: dense frame}}
@@ -917,10 +921,11 @@ class Runner:
 def standalone_kill(cfg=None, mode=None):
     """Kill without building strategies (works even if a rule file is broken)."""
     cfg = cfg or C.load()
-    G.set_kill(True)
     from edges.bots.state import State
     st = State()
     mode = mode or st.d.get("mode") or cfg.get("mode", "paper")
+    assert_state_mode(st, mode)
+    G.set_kill(True)
     r = Runner.__new__(Runner)
     r.cfg, r.mode, r.state, r.now_fn, r.cache = cfg, mode, st, (lambda: pd.Timestamp.now(tz="UTC")), {}
     r.market = None
