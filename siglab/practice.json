@@ -1,6 +1,6 @@
 {
  "started_ms": 1797936363758,
- "balance": 918.53,
+ "balance": 920.02,
  "open": [
   {
    "signal": {
@@ -61,36 +61,6 @@
    "lots": 0.01,
    "cell": "S1 with",
    "fill": 46947.0
-  },
-  {
-   "signal": {
-    "id": "XAUUSD-S4-1798890300000",
-    "symbol": "XAUUSD",
-    "setup": "S4",
-    "side": "buy",
-    "why": "pulled back half of a strong up-leg",
-    "state": {
-     "trend": "down",
-     "vol": "low",
-     "shape": "compressed",
-     "session": "London",
-     "with_trend": false
-    },
-    "logged_ms": 1798890300000,
-    "ref_price": 3566.1,
-    "stop": 3558.97,
-    "targets": [
-     3567.88,
-     3569.4,
-     3575.82
-    ],
-    "R": 7.132,
-    "basis": null
-   },
-   "placed_ms": 1798890372857,
-   "lots": 0.01,
-   "cell": "S4 against",
-   "fill": 3566.1
   }
  ],
  "closed": [
@@ -1518,6 +1488,25 @@
    "R": 0.088,
    "why_in": "downtrend, price closed back below its short average after a bounce",
    "why_out": "Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 642 closed, avg -0.00R, 66% won."
+  },
+  {
+   "id": "XAUUSD-S4-1798890300000",
+   "symbol": "XAUUSD",
+   "side": "buy",
+   "setup": "S4",
+   "cell": "S4 against",
+   "lots": 0.01,
+   "placed_ms": 1798890372857,
+   "fill": 3566.1,
+   "stop": 3558.97,
+   "outcome": "TP2+BE",
+   "closed_ms": 1798893720000,
+   "pips": 14.9,
+   "usd": 1.49,
+   "balance": 920.02,
+   "R": 0.209,
+   "why_in": "pulled back half of a strong up-leg",
+   "why_out": "Reached TP2 then came back to the entry (best 0.9R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback against the trend: 296 closed, avg -0.09R, 67% won."
   }
  ],
  "skipped": [

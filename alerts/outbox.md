@@ -5716,3 +5716,6 @@ Market now: trend down, volatility low, London session
 ⚡ Silver: stretch fade right now (stretched far above its 4-hour average), price ~42.12
 Market now: trend down, volatility normal, London session
 ℹ️ No trade plan: on past data, trading this kind of move with the trend lost money (avg -0.28R). Logged and scored anyway.
+
+## 2027-01-02 12:46:16 UTC
+🧪 Silver WATCH-LIST signal (grade C, paper only, NOT a passed rule; failed on other markets): open interest jumped (z 2.22) while price moved +0.38% in 4h → BUY near 42.01, stop 41.92, target 42.19, 4h max.
