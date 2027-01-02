@@ -1,6 +1,6 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 08:45 UTC
+Updated 2027-01-02 09:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
@@ -32,7 +32,7 @@ Updated 2027-01-02 08:45 UTC
 | BTCUSD S5 | 29 | -0.045 | -0.29 | 0.621 | PAPER |
 | BTCUSD S6 | 35 | 0.095 | 0.7 | 0.714 | PROMISING |
 | BTCUSD S7 | 23 | 0.019 | 0.12 | 0.696 | PROMISING |
-| DOGEUSD S1 | 47 | 0.203 | 1.82 | 0.787 | PROMISING |
+| DOGEUSD S1 | 48 | 0.201 | 1.84 | 0.792 | PROMISING |
 | DOGEUSD S2 | 47 | 0.086 | 0.79 | 0.745 | PROMISING |
 | DOGEUSD S3 | 46 | -0.007 | -0.06 | 0.652 | PAPER |
 | DOGEUSD S4 | 48 | -0.07 | -0.61 | 0.646 | PAPER |
@@ -56,7 +56,7 @@ Updated 2027-01-02 08:45 UTC
 | LTCUSD S1 | 48 | 0.103 | 0.88 | 0.729 | PROMISING |
 | LTCUSD S2 | 48 | -0.256 | -2.25 | 0.542 | PAPER |
 | LTCUSD S3 | 42 | -0.003 | -0.02 | 0.667 | PAPER |
-| LTCUSD S4 | 48 | 0.006 | 0.05 | 0.667 | PROMISING |
+| LTCUSD S4 | 49 | 0.008 | 0.07 | 0.673 | PROMISING |
 | LTCUSD S5 | 30 | -0.303 | -2.36 | 0.567 | PAPER |
 | LTCUSD S6 | 35 | -0.055 | -0.41 | 0.657 | PAPER |
 | LTCUSD S7 | 20 | 0.437 | 2.94 | 0.9 | PROMISING |
@@ -89,7 +89,7 @@ Updated 2027-01-02 08:45 UTC
 | US30 S6 | 14 | 0.226 | 0.71 | 0.714 | PAPER |
 | US30 S7 | 14 | 0.254 | 0.54 | 0.429 | PAPER |
 | XAGUSD S1 | 47 | -0.03 | -0.27 | 0.596 | PAPER |
-| XAGUSD S2 | 46 | -0.267 | -2.58 | 0.5 | PAPER |
+| XAGUSD S2 | 47 | -0.228 | -2.09 | 0.511 | PAPER |
 | XAGUSD S3 | 45 | 0.056 | 0.55 | 0.644 | PROMISING |
 | XAGUSD S4 | 48 | -0.233 | -2.51 | 0.5 | PAPER |
 | XAGUSD S5 | 30 | -0.033 | -0.29 | 0.633 | PAPER |
@@ -114,10 +114,10 @@ Updated 2027-01-02 08:45 UTC
 
 - 02 Jan 07:00 XAUUSD sell S1 @ 3563.8 SL 3570.93 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 641 closed, avg -0.00R, 66% won.
 - 02 Jan 06:45 AVAXUSD sell S1 @ 5.32 SL 5.3866 → open
-- 02 Jan 06:30 DOGEUSD sell S1 @ 0.0438 SL 0.044381 → open
+- 02 Jan 06:30 DOGEUSD sell S1 @ 0.0438 SL 0.044381 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 642 closed, avg -0.00R, 66% won.
 - 02 Jan 06:15 LINKUSD sell S4 @ 7.114 SL 7.2063 → open
 - 02 Jan 06:15 ETHUSD sell S4 @ 1529.28 SL 1547.37 → closed TP1+BE +0.06R. Reached TP1 then came back to the entry (best 0.4R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 361 closed, avg -0.00R, 66% won.
-- 02 Jan 06:00 LTCUSD sell S4 @ 38.22 SL 38.725 → open
+- 02 Jan 06:00 LTCUSD sell S4 @ 38.22 SL 38.725 → closed TP1+BE +0.11R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 363 closed, avg +0.00R, 66% won.
 - 02 Jan 05:30 SUIUSD buy S3 @ 0.5202 SL 0.512721 → open
 - 02 Jan 05:30 LTCUSD sell S2 @ 38.12 SL 38.583 → closed TP1+BE +0.09R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 366 closed, avg +0.10R, 75% won.
 - 02 Jan 05:30 LINKUSD buy S3 @ 7.071 SL 6.9808 → closed TP1+BE +0.13R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 340 closed, avg -0.07R, 65% won.
