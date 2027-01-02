@@ -1,13 +1,17 @@
 # Alarms and what the paper bot did
-Updated 02 Jan 4:01 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
+Updated 02 Jan 4:16 AM Trinidad. Paper only. An alarm never says which way: up or down after one was a coin toss in tests.
 
 - **Server alarm feed:** ok
 - **Own check of the candles:** 30 of 30 coins read
 
-Last 30 days: 417 alarms, 104 with a rule firing, 458 early paper trades, average -0.12% after fees on 35 finished.
+Last 30 days: 421 alarms, 105 with a rule firing, 475 early paper trades, average -0.12% after fees on 35 finished.
 
 | When | What | Size | Bot looked | What it did | Main market 1 h later | 4 h | 24 h |
 |---|---|---|---|---|---|---|---|
+| 02 Jan 4:16 AM | NEAR, AVAX: several coins together, cause unknown | alarm | 0 min later | looked, no rule fired |  |  |  |
+| 02 Jan 4:11 AM | DOT: one market, cause unknown | alarm | 5 min later | looked, no rule fired |  |  |  |
+| 02 Jan 4:05 AM | ADA, TRX: several coins together, cause unknown | alarm | 11 min later | panic5m_watch fired on ARB, BCH, ETC, LINK, OP, SEI, SUI, TIA, ADA, ETH, WIF, AVAX, DOT, HBAR, SOL; breadth15m_watch fired on ADA; panic15m_watch fired on AVAX |  |  |  |
+| 02 Jan 4:04 AM | TRX, ADA: several coins together, cause unknown | strong | 0 min later | looked, no rule fired |  |  |  |
 | 02 Jan 4:01 AM | UNI: one market, cause unknown | alarm | 1 min later | looked, no rule fired |  |  |  |
 | 02 Jan 4:00 AM | INJ: one market, cause unknown | strong | 2 min later | looked, no rule fired |  |  |  |
 | 02 Jan 3:53 AM | INJ: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on ARB, OP, SEI, SUI, TIA |  |  |  |
@@ -25,7 +29,7 @@ Last 30 days: 417 alarms, 104 with a rule firing, 458 early paper trades, averag
 | 02 Jan 1:29 AM | ADA, DOT, NEAR, ETH and 21 more: several coins together, cause unknown | strong | 0 min later | panic5m_watch fired on ARB, WIF | -0.33% |  |  |
 | 02 Jan 1:09 AM | USDJPY: one market, cause unknown | very strong | 0 min later | panic5m_watch fired on ARB | BTC -0.28% |  |  |
 | 02 Jan 12:43 AM | TRX: one market, cause unknown | alarm | 3 min later | panic5m_watch fired on SEI, UNI, APT | -0.35% |  |  |
-| 01 Jan 11:57 PM | OIL: one market, cause unknown | alarm | 5 min later | panic5m_watch fired on SEI, APT, WIF | BTC -0.62% |  |  |
+| 01 Jan 11:57 PM | OIL: one market, cause unknown | alarm | 5 min later | panic5m_watch fired on SEI, APT, WIF | BTC -0.62% | BTC -1.06% |  |
 | 01 Jan 10:55 PM | NEAR: one market, cause unknown | alarm | 6 min later | looked, no rule fired | +1.10% | -2.49% |  |
 | 01 Jan 10:51 PM | US500, XAU: most markets at once | alarm | 10 min later | panic5m_watch fired on UNI, WIF, APT, ARB, SEI; panic15m_watch fired on UNI | BTC +0.13% | BTC -0.65% |  |
 | 01 Jan 10:50 PM | XAU, US500: most markets at once | very strong | 0 min later | looked, no rule fired | +0.10% | +0.23% |  |
@@ -44,7 +48,3 @@ Last 30 days: 417 alarms, 104 with a rule firing, 458 early paper trades, averag
 | 01 Jan 7:32 PM | INJ, LINK: several coins together, cause unknown | alarm | 14 min later | looked, no rule fired | -2.30% | -2.46% |  |
 | 01 Jan 7:24 PM | BTC, NEAR, BNB, DOGE and 14 more: several coins together, cause unknown | alarm | 7 min later | looked, no rule fired | -0.94% | +0.38% |  |
 | 01 Jan 7:23 PM | NEAR, BTC, BNB, DOGE and 14 more: several coins together, cause unknown | alarm | 8 min later | panic15m_watch fired on FIL; panic5m_watch fired on FIL | -1.20% | -0.74% |  |
-| 01 Jan 7:16 PM | ATOM, DOGE: a big day under way | strong | 0 min later | looked, no rule fired | -2.29% | -1.78% |  |
-| 01 Jan 7:10 PM | OIL: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.34% | BTC -0.07% |  |
-| 01 Jan 6:45 PM | XRP, SOL: traders being forced out | strong | 0 min later | panic15m_watch fired on ATOM; panic5m_watch fired on ATOM | -0.18% | -1.01% |  |
-| 01 Jan 6:11 PM | USDJPY: one market, cause unknown | very strong | 0 min later | looked, no rule fired | BTC -0.96% | BTC -1.02% |  |
