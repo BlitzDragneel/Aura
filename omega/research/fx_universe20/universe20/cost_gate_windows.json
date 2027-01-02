@@ -1,0 +1,45 @@
+{
+  "periods": {
+    "202104": [
+      "202103",
+      "202104",
+      "2021-04-01",
+      "2021-05-01"
+    ],
+    "202410": [
+      "202409",
+      "202410",
+      "2024-10-01",
+      "2024-11-01"
+    ]
+  },
+  "frozen_at": "2027-01-02T06:18Z",
+  "parent_plan_sha256": "9a33f941fc87a19895de20aa453c045d336126f8d0566542582d3e99076b6fc5",
+  "assets": [
+    "EURUSD",
+    "GBPUSD",
+    "USDJPY",
+    "XAUUSD",
+    "XAGUSD"
+  ],
+  "leverage": [
+    1,
+    5,
+    10,
+    25
+  ],
+  "stress_bp_each": [
+    0,
+    1
+  ],
+  "model_variants": [
+    "original",
+    "gate_only",
+    "cap_only",
+    "both"
+  ],
+  "gate": "frozen parent: first quote >=3s and at most +60s, spread+2slip <=0.10 times candidate adverse entry price × risk fraction, first subsequent quote >=1s later and <=decision+60s; no narrower quote search; no fill if none",
+  "cap": "units limited to nominal 1% starting-trade equity / (guide risk + observed entry spread + 2 extra slip), USDJPY conservative conversion at bid, and original one-third isolated margin; isolated margin assigned in proportion to actual notional, gap loss not capped",
+  "evaluation": "all variants, primary stress1bp 5x; 1x unscaled account-day returns; positive both months, >=30 closed, no margin exhaustion/missed, report weekly calendar block one-sided 99.95% on daily paired both-vs-original and both standalone; no promotion with two sampled months; QC entire asset-period invalid/backward or missing archive excludes all models, no replacement or retune; fresh universe fixed before outcomes",
+  "scope": "research only, no live, broker exact fill or data redistribution."
+}
