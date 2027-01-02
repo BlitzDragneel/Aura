@@ -90,3 +90,48 @@ def test_seat_account_liquidates_from_mae():
     table = [dict(leverage=L, liquidations=B.seat_account(tr, leverage=L)["liquidations"],
                   max_dd=B.seat_account(tr, leverage=L)["max_dd"]) for L in (1, 2, 3, 5, 10, 20)]
     assert B.max_safe_leverage(table) == 3            # 5x: -30% mae passes the -19.5% line
+
+
+@pytest.mark.parametrize("tf,freq,n", [("5m", "5min", 288), ("15m", "15min", 96), ("1h", "h", 24)])
+def test_24h_volume_is_same_physical_window_not_24_bars(tf, freq, n):
+    df = frame(n + 25)
+    df.index = pd.date_range("2024-03-01", periods=len(df), freq=freq, tz="UTC")
+    daily_quote = 240_000_000.0
+    df["qv"] = daily_quote / n
+    df.loc[df.index[0], "qv"] = 999_000_000.0  # just before measured window
+    df.loc[df.index[n+1], "qv"] = 999_000_000.0  # future after signal
+    s = Signal(sym="X", entry="market", hold_bars=1)
+    (r,) = run(df, s, at=n, tf=tf)
+    assert r["qv24"] == pytest.approx(daily_quote)
+    assert r["qv24_observed_bars"] == r["qv24_expected_bars"] == n
+    assert r["qv24_complete"] is True
+    assert r["cost"] == pytest.approx(bt.round_trip_cost(daily_quote))
+
+
+def test_partial_volume_is_labelled_and_not_extrapolated():
+    n = 96
+    df = frame(n + 5)
+    df.index = pd.date_range("2024-03-01", periods=len(df), freq="15min", tz="UTC")
+    df["qv"] = 1_000_000.0
+    df.loc[df.index[3], "qv"] = np.nan
+    df.loc[df.index[4], "qv"] = np.inf
+    df.loc[df.index[5], "qv"] = -1.0
+    (r,) = run(df, Signal(sym="X", entry="market", hold_bars=1), at=n, tf="15m")
+    assert r["qv24"] == 93_000_000.0
+    assert r["qv24_observed_bars"] == 93 and r["qv24_expected_bars"] == 96
+    assert r["qv24_complete"] is False
+
+
+@pytest.mark.parametrize("kind", ["off_grid", "duplicate", "naive"])
+def test_invalid_volume_clock_cannot_claim_complete_window(kind):
+    df = frame()
+    if kind == "off_grid":
+        df.index = df.index + pd.Timedelta(minutes=1)
+    elif kind == "duplicate":
+        idx=list(df.index)
+        idx[4]=idx[3]
+        df.index=pd.DatetimeIndex(idx)
+    else:
+        df.index=df.index.tz_localize(None)
+    with pytest.raises(ValueError, match="quote-volume clock"):
+        run(df, Signal(sym="X", entry="market", hold_bars=1))
