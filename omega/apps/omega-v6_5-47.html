@@ -15465,7 +15465,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     var pnl = pnlR!=null ? pnlR*riskCash : 0;
     bot.equity = Math.max(0, bot.equity + pnl);
     var entry = {
-      ts: Date.now(), source:'creed-bot'+(N===1?'':'-'+N), symbol:p.symbol,
+      ts: Date.now(), source:'creed-bot'+(N===1?'':'-'+N), symbol:p.symbol, issuedAt:p.issuedAt || null, filledAt:p.filledAt || null, fillBarOpenAt:p.fillBarOpenAt || null, fillTimePrecision:p.fillTimePrecision || 'legacy or mark-based paper estimate', orderExpiresAt:p.orderExpiresAt || null,
       direction: p.dir==='long'?'LONG':'SHORT', strategy:'creed', tf:'15m bot',
       entry:p.entry, stop:p.origStop, target:p.target, exit:exitPrice,
       rr:p.rr, plannedRR:p.rr, achievedRR:pnlR, pnlR:pnlR, pnl:pnl,
@@ -15528,10 +15528,11 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     return run().then(function(){
       if(S.err){ botLog('Data fetch failed: ' + S.err); return; }
       if(bot.pending){ var pd = bot.pending, P = pd.pos, isL = P.dir === 'long';   // v6.5.43: a waiting limit order
-        if(P.symbol === symbolNow() && S.m15 && S.m15.length){ var bars = S.m15.filter(function(b){ return b.time > pd.placedBar; }), done = null;
+        if(P.symbol === symbolNow() && S.m15 && S.m15.length){ var now = Date.now(), bars = creedEligiblePaperBars(S.m15, pd.placedAt, pd.expires, now), done = null;
+          if(!Number.isFinite(pd.placedAt) || !Number.isFinite(pd.expires) || pd.placedAt <= 0 || pd.expires <= pd.placedAt) done = 'cancelled: order timing missing or invalid';
           for(var qi=0; qi<bars.length; qi++){ var bq = bars[qi];
             if(isL ? bq.h >= P.target : bq.l <= P.target){ done = 'cancelled: price reached the target before coming back to ' + px(P.entry); break; }
-            if(isL ? bq.l < P.entry : bq.h > P.entry){ P.openedAt = Date.now(); P.openedBarTime = bq.time - 1; P.filledAt = bq.time*1000; bot.pos = P; bot.pending = null; bot.dayCount++; lsSet(BOT_KEY, bot);
+            if(isL ? bq.l < P.entry : bq.h > P.entry){ P.openedAt = Date.now(); P.openedBarTime = bq.time - 1; P.issuedAt = pd.placedAt; P.orderExpiresAt = pd.expires; P.fillBarOpenAt = bq.time*1000; P.filledAt = (bq.time+900)*1000; P.fillTimePrecision = '15m bar-close bound, not exact fill'; bot.pos = P; bot.pending = null; bot.dayCount++; lsSet(BOT_KEY, bot);
               botLog('FILLED ' + P.dir.toUpperCase() + ' ' + P.symbol + ' @ ' + px(P.entry) + ' \u2014 price came back to the level.'); botStatus('Running \u2014 position open.'); renderBotOpen(); return; } }
           if(!done && Date.now() > pd.expires) done = 'cancelled: price did not come back to ' + px(P.entry) + ' within 24 hours';
           if(done){ bot.pending = null; bot.missed = (bot.missed || 0) + 1; lsSet(BOT_KEY, bot); botLog('Setup ' + done + '. Counted as missed, not as a trade.'); botStatus('Running \u2014 last setup ' + done + '.'); return; }
@@ -15913,6 +15914,18 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     if(at != null && S.m15 && S.m15[at]) return S.m15[at].time;
     return (S.m15&&S.m15.length)?S.m15[S.m15.length-1].time:null; }
   function pendingFits(p){ return priceFits(+p.entry); }
+  // Paper fills are only inferable from a complete candle wholly after order creation
+  // and wholly before the order deadline. No clock means no fill claim.
+  function creedEligiblePaperBars(rows, placedAt, expiresAt, now){
+    if(!Array.isArray(rows) || !Number.isFinite(placedAt) || !Number.isFinite(expiresAt) ||
+       !Number.isFinite(now) || placedAt <= 0 || expiresAt <= placedAt) return [];
+    var end = Math.min(expiresAt, now);
+    return rows.filter(function(b){
+      if(!b || b.partial || !Number.isFinite(b.time) || b.time <= 0) return false;
+      var open = b.time*1000;
+      return open >= placedAt && open + 900000 <= end;
+    }).sort(function(a,b){ return a.time-b.time; });
+  }
   function trackSignal(a){
     if(!a || a.verdict !== 'ready' || !a.levels || !a.sweep) return;
     var t = el('creedTrackSignals'); if(t && !t.checked) return;
@@ -15958,17 +15971,18 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       if(p.origStop == null) p.origStop = p.stop;
       // v6.5.37: only what happened after CREED SHOWED the setup counts, and the level must actually be reached again
       // (a limit order at CREED's entry). Before this, the walk started at the acceptance candle, often hours earlier.
-      var shownB = barsSince(p).filter(function(b){ return b.time*1000 >= p.ts; });
+      var now = Date.now(), shownB = creedEligiblePaperBars(barsSince(p), p.ts, now, now);
       if(p.fillAt == null){ var sgF = p.dir === 'long' ? 1 : -1, fq = -1, ranAway = false;
-        for(var qf=0; qf<shownB.length; qf++){ var bq = shownB[qf]; if(sgF > 0 ? bq.h >= p.target : bq.l <= p.target){ ranAway = true; break; } if(sgF > 0 ? bq.l < p.entry : bq.h > p.entry){ fq = qf; break; } }
+        var fillBars = creedEligiblePaperBars(shownB, p.ts, p.ts + 24*3600e3, now);
+        for(var qf=0; qf<fillBars.length; qf++){ var bq = fillBars[qf]; if(sgF > 0 ? bq.h >= p.target : bq.l <= p.target){ ranAway = true; break; } if(sgF > 0 ? bq.l < p.entry : bq.h > p.entry){ fq = qf; break; } }
         if(ranAway || (fq < 0 && Date.now() - p.ts > 24*3600e3)){ try{ var mm = JSON.parse(localStorage.getItem('creed_missed_v1') || 'null') || { n:0, ranAway:0, noFill:0 }; mm.n++; if(ranAway) mm.ranAway++; else mm.noFill++; mm.last = { sym:p.symbol, dir:p.dir, at:Date.now(), why: ranAway ? 'ran to the target without coming back to the level' : 'never came back to the level within a day' }; localStorage.setItem('creed_missed_v1', JSON.stringify(mm)); }catch(eM){} return; }
         if(fq < 0){ still.push(p); return; }
-        p.fillAt = shownB[fq].time*1000; }
-      var done = walkExit(p, shownB.filter(function(b){ return b.time*1000 >= p.fillAt; }), { beAtR: methodBeAtR() });
+        p.fillAt = (fillBars[fq].time+900)*1000; p.fillBarOpenAt = fillBars[fq].time*1000; p.fillTimePrecision = '15m bar-close bound, not exact fill'; }
+      var done = walkExit(p, shownB.filter(function(b){ return b.time*1000 >= (p.fillBarOpenAt == null ? p.fillAt : p.fillBarOpenAt); }), { beAtR: methodBeAtR() });
       if(!done){ still.push(p); return; }
       var pnlR = tieredR(p, done.px), tr3 = tierRec(p, done.px);
       var entry = {
-        ts: Date.now(), issuedAt: p.ts, filledAt: p.fillAt || null, acceptedAt: p.confirmAt || null, source:'creed-signal', symbol:p.symbol,
+        ts: Date.now(), issuedAt: p.ts, filledAt: p.fillAt || null, fillBarOpenAt: p.fillBarOpenAt || null, fillTimePrecision: p.fillTimePrecision || 'legacy unverified', acceptedAt: p.confirmAt || null, source:'creed-signal', symbol:p.symbol,
         direction: p.dir==='long'?'LONG':'SHORT', strategy:'creed', tf:'15m signal',
         entry:p.entry, stop:p.origStop, target:p.target, exit:done.px,
         rr:p.rr, plannedRR:p.rr, achievedRR:pnlR, pnlR:pnlR,
@@ -16750,17 +16764,18 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       if(p.origStop == null) p.origStop = p.stop;
       // v6.5.37: only what happened after CREED SHOWED the setup counts, and the level must actually be reached again
       // (a limit order at CREED's entry). Before this, the walk started at the acceptance candle, often hours earlier.
-      var shownB = barsSince(p).filter(function(b){ return b.time*1000 >= p.ts; });
+      var now = Date.now(), shownB = creedEligiblePaperBars(barsSince(p), p.ts, now, now);
       if(p.fillAt == null){ var sgF = p.dir === 'long' ? 1 : -1, fq = -1, ranAway = false;
-        for(var qf=0; qf<shownB.length; qf++){ var bq = shownB[qf]; if(sgF > 0 ? bq.h >= p.target : bq.l <= p.target){ ranAway = true; break; } if(sgF > 0 ? bq.l < p.entry : bq.h > p.entry){ fq = qf; break; } }
+        var fillBars = creedEligiblePaperBars(shownB, p.ts, p.ts + 24*3600e3, now);
+        for(var qf=0; qf<fillBars.length; qf++){ var bq = fillBars[qf]; if(sgF > 0 ? bq.h >= p.target : bq.l <= p.target){ ranAway = true; break; } if(sgF > 0 ? bq.l < p.entry : bq.h > p.entry){ fq = qf; break; } }
         if(ranAway || (fq < 0 && Date.now() - p.ts > 24*3600e3)){ try{ var mm = JSON.parse(localStorage.getItem('creed_missed_rej_v1') || 'null') || { n:0, ranAway:0, noFill:0 }; mm.n++; if(ranAway) mm.ranAway++; else mm.noFill++; mm.last = { sym:p.symbol, dir:p.dir, at:Date.now(), why: ranAway ? 'ran to the target without coming back to the level' : 'never came back to the level within a day' }; localStorage.setItem('creed_missed_rej_v1', JSON.stringify(mm)); }catch(eM){} return; }
         if(fq < 0){ still.push(p); return; }
-        p.fillAt = shownB[fq].time*1000; }
-      var done = walkExit(p, shownB.filter(function(b){ return b.time*1000 >= p.fillAt; }), { beAtR: methodBeAtR() });
+        p.fillAt = (fillBars[fq].time+900)*1000; p.fillBarOpenAt = fillBars[fq].time*1000; p.fillTimePrecision = '15m bar-close bound, not exact fill'; }
+      var done = walkExit(p, shownB.filter(function(b){ return b.time*1000 >= (p.fillBarOpenAt == null ? p.fillAt : p.fillBarOpenAt); }), { beAtR: methodBeAtR() });
       if(!done){ still.push(p); return; }
       var pnlR = tieredR(p, done.px), tr3 = tierRec(p, done.px);
       var row = {
-        ts:Date.now(), issuedAt: p.ts, filledAt: p.fillAt || null, acceptedAt: p.confirmAt || null, source:'creed-rejected', symbol:p.symbol,
+        ts:Date.now(), issuedAt: p.ts, filledAt: p.fillAt || null, fillBarOpenAt: p.fillBarOpenAt || null, fillTimePrecision: p.fillTimePrecision || 'legacy unverified', acceptedAt: p.confirmAt || null, source:'creed-rejected', symbol:p.symbol,
         direction:p.dir==='long'?'LONG':'SHORT', strategy:'creed', tf:'15m rejected',
         entry:p.entry, stop:p.origStop, target:p.target, exit:done.px,
         rr:p.rr, plannedRR:p.rr, achievedRR:pnlR, pnlR:pnlR,
@@ -17957,7 +17972,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
         bots.forEach(function(b){ if(b.pos.symbol === sl.symbol) stage = 'OPEN (bot #'+b.n+')'; });
       }
       row.stage = stage;
-      row.permission = row.verdict==='ready' ? 'yes' : (row.verdict==='over'||row.verdict==='counter-trend'||row.verdict==='void') ? 'no' : (row.verdict==='armed' ? 'pending' : '\u2014');
+      row.permission = row.verdict==='ready' ? 'paper only' : (row.verdict==='over'||row.verdict==='counter-trend'||row.verdict==='void') ? 'no' : (row.verdict==='armed' ? 'pending' : '\u2014');
       out.push(row);
     });
     return out;
@@ -18647,7 +18662,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     alerted.push(id); if(alerted.length > 400) alerted = alerted.slice(-400); lsSet(ALERT_KEY, alerted);
     var title = 'CREED SCANNER \u2014 ' + st.symbol + ' ' + st.level;
     var body = st.level === 'TRIGGERED'
-      ? String(st.creed.direction).toUpperCase()+' \u00b7 entry '+px(st.creed.levels&&st.creed.levels.entry)+' \u00b7 stop '+px(st.creed.levels&&st.creed.levels.stop)+' \u00b7 '+(st.alignment?st.alignment.tag:'')+'. No trade has been placed.'
+      ? String(st.creed.direction).toUpperCase()+' pattern observed; research only, not an entry instruction. No validated net edge (E29/E31). Chart levels are guides only; no trade has been placed.'
       : 'Sweep seen, waiting for acceptance. '+(st.alignment?st.alignment.tag:'');
     toasts.unshift({ t:Date.now(), title:title, body:body, level:st.level }); if(toasts.length>20) toasts.length=20;
     try{ if(typeof Notification!=='undefined' && Notification.permission==='granted') new Notification(title, { body:body }); }catch(e){}
@@ -22267,22 +22282,22 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
       if(lq) ev.push({ src:'Positioning (liquidations)', product:'omega', dir:null, w:0, text:'Sampled liquidations, last 4h: $'+Math.round(lq.longUsd/1000)+'k of longs, $'+Math.round(lq.shortUsd/1000)+'k of shorts (a live sample that undercounts).' });
       if(!fp && !oc) unknown.push('Positioning (funding, open interest) not collected for '+sym+' yet.');
     }
-    // CREED Scanner + CREED's own desk
+    // CREED Scanner + CREED's own desk are research observations only: E29/E31 failed after costs.
     var R = window.OMEGA_RADAR, rst = R && safe(function(){ return R.states()[sym]; });
     if(rst && rst.creed){
       var cd = rst.creed.direction;
-      if(rst.level === 'TRIGGERED'){ ev.push({ src:'CREED Scanner', product:'creed', dir:cd, w:2, text:'CREED\u2019s method confirmed a '+String(cd).toUpperCase()+' setup'+(rst.alignment ? ' ('+rst.alignment.tag+')' : '')+'.' }); if(rst.creed.levels) levels = levels || { from:'CREED', stop:rst.creed.levels.stop, entry:rst.creed.levels.entry }; }
-      else if(rst.level === 'DEVELOPING') ev.push({ src:'CREED Scanner', product:'creed', dir:cd, w:1, text:'CREED saw a sweep and is waiting for acceptance ('+String(cd).toUpperCase()+').' });
+      if(rst.level === 'TRIGGERED'){ ev.push({ src:'CREED Scanner', product:'creed', dir:null, w:0, text:'CREED\u2019s method confirmed a '+String(cd).toUpperCase()+' pattern'+(rst.alignment ? ' ('+rst.alignment.tag+')' : '')+'. Research only; no validated net edge (E29/E31), no directional vote.' }); }
+      else if(rst.level === 'DEVELOPING') ev.push({ src:'CREED Scanner', product:'creed', dir:null, w:0, text:'CREED saw a sweep and is waiting for acceptance ('+String(cd).toUpperCase()+'). Research observation only.' });
       else if(rst.level === 'REJECTED') ev.push({ src:'CREED Scanner', product:'creed', dir:null, w:0, risk:true, text:'CREED turned a setup down: '+(rst.creed.gate||'a gate failed')+'.' });
       if(rst.alignment && /against/.test(rst.alignment.tag)) ev.push({ src:'CREED Scanner', product:'creed', dir:null, w:0, risk:true, text:'The CREED setup runs against the macro trend.' });
       var an = R.analogues ? safe(function(){ return R.analogues(rst); }) : null;
-      if(an && an.n >= 10) ev.push({ src:'Past similar CREED setups', product:'creed', dir: an.R >= 0 ? cd : null, w: an.R > 0 ? 1 : 0, risk: an.R < 0, text: an.n+' similar setups ('+an.level+'): '+Math.round(100*an.wins/an.n)+'% won, '+sgn(an.R)+' in total \u2014 '+an.tier+'.' });
+      if(an && an.n >= 10) ev.push({ src:'Past similar CREED setups', product:'creed', dir:null, w:0, risk: an.R < 0, text: an.n+' similar setups ('+an.level+'): '+Math.round(100*an.wins/an.n)+'% won, '+sgn(an.R)+' in total \u2014 '+an.tier+'.' });
     } else unknown.push('The CREED Scanner has no reading for '+sym+'.');
     var C = window.OMEGA_CREED;
     safe(function(){ C.slots().forEach(function(sl, i){ if(norm(sl.symbol) !== N) return; var snap = C.snapshot(i), a = snap && snap.a; if(!a) return;
       if(a.verdict === 'ready' && window.OMEGA_OVER(a.direction, a.levels, snap.m15, a.acceptance && a.acceptance.at)) return;
-      if(a.verdict === 'ready'){ ev.push({ src:'CREED desk', product:'creed', dir:a.direction, w:2, text:'Your CREED desk shows a ready '+String(a.direction).toUpperCase()+' setup.' }); if(a.levels) levels = { from:'CREED desk', stop:a.levels.stop, entry:a.levels.entry }; }
-      else if(a.verdict === 'armed') ev.push({ src:'CREED desk', product:'creed', dir:a.direction, w:1, text:'Your CREED desk is armed (sweep, waiting for acceptance).' }); }); });
+      if(a.verdict === 'ready'){ ev.push({ src:'CREED desk', product:'creed', dir:null, w:0, text:'Your CREED desk shows a ready '+String(a.direction).toUpperCase()+' pattern. Research only; no validated net edge (E29/E31), no directional vote.' }); }
+      else if(a.verdict === 'armed') ev.push({ src:'CREED desk', product:'creed', dir:null, w:0, text:'Your CREED desk is armed (sweep, waiting for acceptance). Research observation only.' }); }); });
     // OMEGA's own live signal, and what the Lab says about today's conditions
     var S = window.OMEGA_SIGNALS, sig = S && safe(function(){ return (S.active()||[]).filter(function(x){ return norm(x.sym) === N; })[0]; });
     if(sig){
@@ -22317,7 +22332,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     var conflict = L >= 2 && Sh >= 2, net = L - Sh;
     if(conflict || Math.abs(net) < 1){
       return { context:ctx, sym:sym, thesis:null, decision:'Stand aside', why:'The evidence pulls both ways (long '+L.toFixed(1)+' vs short '+Sh.toFixed(1)+'). When serious views disagree, the honest position is no position.',
-        forE:votes.filter(function(e){ return e.dir==='long'; }), against:votes.filter(function(e){ return e.dir==='short'; }).concat(ev.filter(function(e){ return e.risk; })), unknown:g.unknown, confidence:'none', change:'Wait until one side clearly wins: a confirmed setup from CREED or a signal from OMEGA without the other contradicting it.', devil:null, conflict:true };
+        forE:votes.filter(function(e){ return e.dir==='long'; }), against:votes.filter(function(e){ return e.dir==='short'; }).concat(ev.filter(function(e){ return e.risk; })), unknown:g.unknown, confidence:'none', change:'Wait until independent, validated evidence points clearly to one side.', devil:null, conflict:true };
     }
     var dir = net > 0 ? 'long' : 'short';
     var forE = votes.filter(function(e){ return e.dir === dir; }), oppE = votes.filter(function(e){ return e.dir !== dir; }), risks = ev.filter(function(e){ return e.risk; });
@@ -22328,7 +22343,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
     // serious risk and for its own record of overconfidence.
     var score = Math.min(3, independent) + (Math.abs(net) >= 3 ? 1 : 0) - risks.length*0.75 - (oppE.length ? 1 : 0) - (risks.some(function(e){ return e.discount; }) ? 1 : 0);
     var confidence = score >= 3 ? 'moderate' : score >= 1.5 ? 'low' : 'very low';      // never "high": nothing here has earned it yet
-    var trig = forE.some(function(e){ return (e.src === 'CREED Scanner' || e.src === 'CREED desk') && e.w >= 2; }) || forE.some(function(e){ return e.src === 'OMEGA signal'; });
+    var trig = forE.some(function(e){ return e.src === 'OMEGA signal'; });
     var decision = (trig ? 'Lean ' : 'Watch for a ') + dir.toUpperCase() + (trig ? ' \u2014 a product has a live setup; act only on its own rules' : ' \u2014 no product has a confirmed setup yet');
     var change = g.levels ? 'A move through '+String(Number(Number(g.levels.stop).toPrecision(6)))+' (the '+g.levels.from+' stop) proves the '+dir+' case wrong.' : 'A regime change against it on the 4H, or a confirmed setup the other way, would end the '+dir+' case.';
     var devil = oppE.length ? 'Strongest objection: '+oppE.sort(function(a,b){ return b.w-a.w; })[0].text : risks.length ? 'Strongest objection: '+risks[0].text : 'No evidence against was found \u2014 which more often means missing information than certainty.';
@@ -22387,7 +22402,7 @@ body.omega-noanim *, body.omega-noanim *::before, body.omega-noanim *::after{ an
   function outcome(sym, r, g, au){
     var ist = safe(function(){ return window.OMEGA_INTEL.states()[sym]; }), nov = ist && ist.nov ? ist.nov.score : 0;
     var hasBase = r.forE.concat(r.against).some(function(e){ return classify(e) === 'FORECAST'; });
-    if(!r.forE.length && !r.against.length && !r.thesis) return { code:'INSUFFICIENT DATA', why:'No part of the app has a reading to reason from.' };
+    if(!r.forE.length && !r.against.length && !r.thesis) return (r.context && r.context.length) ? { code:'WAIT', why:'Observations are available, but none provides a validated directional reason.' } : { code:'INSUFFICIENT DATA', why:'No part of the app has a reading to reason from.' };
     if(au.freshFacts === 0) return { code:'DATA QUALITY FAILURE', why:'Every reading is stale; reasoning on old data would be guessing.' };
     if(r.conflict) return { code:'CONFLICT', why:'Serious views disagree; the honest position is no position.' };
     if(nov >= 75 && !hasBase) return { code:'NOVEL STATE', why:'This market is behaving unusually (novelty '+nov+') and there is no history of similar situations to lean on. Watch and learn; do not act.' };
