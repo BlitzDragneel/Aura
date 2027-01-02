@@ -1,13 +1,13 @@
 # OMEGA Signal Lab (paper signals, every one scored)
 
-Updated 2027-01-02 07:46 UTC
+Updated 2027-01-02 08:01 UTC
 
 | setup · market | closed | avg R | t | won | grade |
 |---|---|---|---|---|---|
 | ADAUSD S1 | 47 | 0.018 | 0.15 | 0.702 | PROMISING |
 | ADAUSD S2 | 47 | -0.0 | -0.0 | 0.702 | PAPER |
 | ADAUSD S3 | 41 | 0.008 | 0.07 | 0.683 | PROMISING |
-| ADAUSD S4 | 48 | -0.186 | -1.76 | 0.625 | PAPER |
+| ADAUSD S4 | 49 | -0.168 | -1.6 | 0.633 | PAPER |
 | ADAUSD S5 | 24 | 0.06 | 0.34 | 0.667 | PROMISING |
 | ADAUSD S6 | 35 | -0.202 | -1.59 | 0.6 | PAPER |
 | ADAUSD S7 | 20 | 0.202 | 1.09 | 0.75 | PROMISING |
@@ -95,7 +95,7 @@ Updated 2027-01-02 07:46 UTC
 | XAGUSD S5 | 30 | -0.033 | -0.29 | 0.633 | PAPER |
 | XAGUSD S6 | 35 | -0.242 | -2.02 | 0.629 | PAPER |
 | XAGUSD S7 | 25 | -0.251 | -1.61 | 0.52 | PAPER |
-| XAUUSD S1 | 47 | 0.096 | 0.97 | 0.745 | PROMISING |
+| XAUUSD S1 | 48 | 0.096 | 0.99 | 0.75 | PROMISING |
 | XAUUSD S2 | 48 | -0.144 | -1.42 | 0.604 | PAPER |
 | XAUUSD S3 | 47 | -0.062 | -0.71 | 0.723 | PAPER |
 | XAUUSD S4 | 47 | 0.073 | 0.71 | 0.702 | PROMISING |
@@ -112,7 +112,7 @@ Updated 2027-01-02 07:46 UTC
 
 ## Latest signals
 
-- 02 Jan 07:00 XAUUSD sell S1 @ 3563.8 SL 3570.93 → open
+- 02 Jan 07:00 XAUUSD sell S1 @ 3563.8 SL 3570.93 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 641 closed, avg -0.00R, 66% won.
 - 02 Jan 06:45 AVAXUSD sell S1 @ 5.32 SL 5.3866 → open
 - 02 Jan 06:30 DOGEUSD sell S1 @ 0.0438 SL 0.044381 → open
 - 02 Jan 06:15 LINKUSD sell S4 @ 7.114 SL 7.2063 → open
@@ -124,7 +124,7 @@ Updated 2027-01-02 07:46 UTC
 - 02 Jan 05:30 ADAUSD buy S3 @ 0.1184 SL 0.116743 → closed TP1+BE +0.16R. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: stretch fade against the trend: 340 closed, avg -0.07R, 65% won.
 - 02 Jan 05:30 ETHUSD buy S3 @ 1521.36 SL 1503.94 → open
 - 02 Jan 02:15 AVAXUSD sell S4 @ 5.351 SL 5.42 → closed TP2+BE +0.28R. Reached TP2 then came back to the entry (best 1.2R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 360 closed, avg -0.00R, 66% won.
-- 02 Jan 02:15 ADAUSD sell S4 @ 0.1207 SL 0.1226 → open
+- 02 Jan 02:15 ADAUSD sell S4 @ 0.1207 SL 0.1226 → closed TP3 +0.66R. TP3 after 335 min (best 1.3R, worst -0.4R). Lesson so far: fib pullback with the trend: 362 closed, avg -0.00R, 66% won.
 - 02 Jan 02:15 XRPUSD sell S4 @ 0.7227 SL 0.730107 → open
 - 02 Jan 01:45 SUIUSD sell S4 @ 0.5313 SL 0.539386 → closed TP3 +0.91R. TP3 after 222 min (best 1.7R, worst -0.2R). Lesson so far: fib pullback with the trend: 358 closed, avg -0.01R, 66% won.
 - 02 Jan 01:45 SOLUSD sell S4 @ 58.14 SL 58.863 → closed TP1+BE +0.08R. Reached TP1 then came back to the entry (best 0.6R). Partial profit kept by moving the stop to entry. Lesson so far: fib pullback with the trend: 357 closed, avg -0.01R, 66% won.

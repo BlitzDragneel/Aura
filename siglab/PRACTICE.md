@@ -1,9 +1,9 @@
 # OMEGA practice account (virtual money, live prices)
 
-Updated 2027-01-02 07:46 UTC. Started 2026-12-22 with 1000 USD.
+Updated 2027-01-02 08:01 UTC. Started 2026-12-22 with 1000 USD.
 
-**Balance 917.90 USD** · today -18.36 USD from 3 closed trades · 2 open
-All trades: 74, 54% won, average -0.07R, t -0.77
+**Balance 918.53 USD** · today -17.73 USD from 4 closed trades · 1 open
+All trades: 75, 55% won, average -0.06R, t -0.76
 
 Practice for learning. These setups have no proven edge: do not copy them with real money.
 
@@ -12,13 +12,12 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 ## Open now
 
 - US30 BUY 0.09 lot, stretch fade, placed 30 Dec 16:01, entry 50223.5515625, SL 50097.21, targets [50234.85, 50252.62, 50296.99]
-- XAUUSD SELL 0.01 lot, trend pullback, placed 02 Jan 07:01, entry 3563.9, SL 3570.93, targets [3561.4, 3555.68, 3547.22]
 
 ## What it has learned
 
 | setup | trades | won | avg R | size now |
 |---|---|---|---|---|
-| trend pullback, with the trend | 12 | 67% | +0.04 | normal |
+| trend pullback, with the trend | 13 | 69% | +0.04 | normal |
 | breakout, with the trend | 8 | 50% | -0.11 | half |
 | stretch fade, against the trend | 4 | 75% | +0.17 | normal |
 | stretch fade, with the trend | 9 | 44% | -0.04 | half |
@@ -35,6 +34,7 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 
 ## Closed trades, newest first
 
+- 02 Jan 07:55 XAUUSD SELL 0.01 lot: TP1+BE, +6 pips, +0.63 USD. In because: downtrend, price closed back below its short average after a bounce. Reached TP1 then came back to the entry (best 0.5R). Partial profit kept by moving the stop to entry. Lesson so far: trend pullback with the trend: 642 closed, avg -0.00R, 66% won.
 - 02 Jan 01:03 XAGUSD SELL 0.01 lot: TP1+BE, -0 pips, -0.17 USD. In because: moved -0.08 in the last hour, twice its normal hourly range. Reached TP1 then came back to the entry (best 0.8R). Partial profit kept by moving the stop to entry. Lesson so far: big move against the trend: 128 closed, avg -0.12R, 62% won.
 - 02 Jan 02:44 XAUUSD BUY 0.01 lot: SL, -74 pips, -7.44 USD. In because: stretched far below its 4-hour average. Stopped out after 102 min. Price never reached TP1 (best was 0.2R in favour, TP1 needed 0.3R). Lesson so far: stretch fade with the trend: 262 closed, avg -0.07R, 61% won.
 - 02 Jan 00:53 XAUUSD BUY 0.01 lot: SL, -108 pips, -10.75 USD. In because: stretched far below its 4-hour average. Stopped out after 1371 min. Price never reached TP1 (best was 0.3R in favour, TP1 needed 0.5R). The range was compressed: breaks from tight ranges often fail first. Lesson so far: stretch fade with the trend: 261 closed, avg -0.07R, 61% won.
@@ -94,7 +94,6 @@ Gold volume-breakout test (E185): 6 of 100 trades closed, average +0.54R. Judged
 - 23 Dec 13:49 XAUUSD SELL 0.01 lot: TP1+BE, -2 pips, -0.15 USD. In because: closed below the last 4 hours' low on a wide bar. Reached TP1 then came back to the entry (best 0.2R). Partial profit kept by moving the stop to entry. Lesson so far: breakout with the trend: 292 closed, avg +0.08R, 73% won.
 - 23 Dec 09:00 US30 BUY 0.09 lot: TP3, +109 pips, +9.84 USD. In because: uptrend, price closed back above its short average after a dip. TP3 after 282 min (best 1.5R, worst -0.3R). Lesson so far: trend pullback with the trend: 512 closed, avg +0.02R, 66% won.
 - 23 Dec 07:33 XAGUSD BUY 0.01 lot: TP1+BE, -2 pips, -1.17 USD. In because: London open drive. Reached TP1 then came back to the entry (best 0.1R). Partial profit kept by moving the stop to entry. Lesson so far: session drive against the trend: 143 closed, avg -0.01R, 69% won.
-- 23 Dec 07:42 XAUUSD SELL 0.01 lot: SL, -79 pips, -7.91 USD. In because: with the 3-day drift. Stopped out after 40 min. Lesson so far: daily bias with the trend: 267 closed, avg -0.06R, 66% won.
 
 ## Not taken, newest first
 
