@@ -4649,6 +4649,20 @@
      "FIL": -0.75,
      "OP": -0.94,
      "AAVE": -0.81
+    },
+    "4h": {
+     "ETH": -2.8,
+     "BTC": -2.86,
+     "SOL": -3.41,
+     "BNB": -2.78,
+     "DOGE": -2.87,
+     "AVAX": -3.89,
+     "LINK": -3.1,
+     "DOT": -3.98,
+     "ETC": -4.81,
+     "FIL": -3.31,
+     "OP": -4.31,
+     "AAVE": -2.54
     }
    }
   }
@@ -7243,6 +7257,12 @@
      "PEPE": -1.52,
      "BTC": -0.97,
      "ETH": -0.91
+    },
+    "1h": {
+     "ATOM": -1.95,
+     "PEPE": -1.28,
+     "BTC": -1.17,
+     "ETH": -0.98
     }
    }
   }
@@ -7338,6 +7358,11 @@
      "ATOM": -0.59,
      "BTC": -0.79,
      "ETH": -0.56
+    },
+    "1h": {
+     "ATOM": -0.51,
+     "BTC": -0.76,
+     "ETH": -0.41
     }
    }
   }
@@ -8349,7 +8374,14 @@
     "BTC": 46885,
     "ETH": 1537.74
    },
-   "after": {}
+   "after": {
+    "15m": {
+     "NEAR": 0.27,
+     "XRP": -0.22,
+     "BTC": 0.05,
+     "ETH": 0.12
+    }
+   }
   }
  },
  {
@@ -8434,9 +8466,13 @@
      "exit_due": "2027-01-03T01:00:00+00:00",
      "hold_bars": 24,
      "good_until": "2027-01-02T02:00:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "d4a2bbd3d79d46d0",
+     "regular_price": 0.08814,
+     "regular_acted_at": "2027-01-02T01:01:35.154084+00:00",
+     "regular_price_then": 0.08814
     },
     {
      "key": "breadth15m_watch|1000PEPEUSDT|2027-01-02T00:45:00+00:00",
@@ -8452,9 +8488,13 @@
      "exit_due": "2027-01-03T01:00:00+00:00",
      "hold_bars": 96,
      "good_until": "2027-01-02T01:15:00+00:00",
-     "regular": "not there yet",
+     "regular": "same trade as the regular run",
      "counted": false,
-     "result_pct": null
+     "result_pct": null,
+     "regular_id": "a5ec7c8fb0654a1a",
+     "regular_price": 0.0034443000000000004,
+     "regular_acted_at": "2027-01-02T01:01:35.415808+00:00",
+     "regular_price_then": 0.0034443000000000004
     },
     {
      "key": "panic5m_watch|APTUSDT|2027-01-02T00:55:00+00:00",
@@ -8470,7 +8510,7 @@
      "exit_due": "2027-01-03T01:15:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T01:15:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     },
@@ -8488,7 +8528,7 @@
      "exit_due": "2027-01-03T01:15:00+00:00",
      "hold_bars": 288,
      "good_until": "2027-01-02T01:15:00+00:00",
-     "regular": "not there yet",
+     "regular": "waiting for its price",
      "counted": false,
      "result_pct": null
     }
@@ -8499,6 +8539,99 @@
     "NEAR": 2.573,
     "BTC": 46800.2,
     "ETH": 1534.39
+   },
+   "after": {}
+  }
+ },
+ {
+  "id": "20270102T0114Z-OIL",
+  "utc": "2027-01-02T01:14:00+00:00",
+  "market": "OIL",
+  "markets": [
+   "OIL"
+  ],
+  "cause": "one_market",
+  "size": "alarm",
+  "times_usual": 53.6,
+  "source": "server",
+  "look": {
+   "looked_at": "2027-01-02T01:16:08.819545+00:00",
+   "minutes_after_alarm": 2.1,
+   "saw": {
+    "OIL": "no candles here for this market",
+    "BTC": {
+     "m5": -0.03,
+     "m15": 0.35,
+     "h1": 0.15,
+     "h4": -2.98,
+     "h24": -4.62,
+     "volume_times_usual": 2.3
+    },
+    "ETH": {
+     "m5": -0.03,
+     "m15": 0.46,
+     "h1": 0.38,
+     "h4": -2.88,
+     "h24": -3.32,
+     "volume_times_usual": 2.8
+    }
+   },
+   "upscout": {
+    "needs": 0.284,
+    "best": {
+     "ARB": 0.32,
+     "DOGE": 0.26,
+     "XRP": 0.243,
+     "TRX": 0.224,
+     "APT": 0.223
+    },
+    "firing": [
+     "ARB"
+    ]
+   },
+   "did": "panic5m_watch fired on APT, ARB",
+   "trades": [
+    {
+     "key": "panic5m_watch|APTUSDT|2027-01-02T01:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "APTUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.29831029,
+     "signal_bar": "2027-01-02T01:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T01:16:08.819545+00:00",
+     "price_then": 0.3024,
+     "exit_due": "2027-01-03T01:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T01:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    },
+    {
+     "key": "panic5m_watch|ARBUSDT|2027-01-02T01:10:00+00:00",
+     "rule": "panic5m_watch",
+     "sym": "ARBUSDT",
+     "side": "long",
+     "kind": "limit",
+     "limit": 0.08719595,
+     "signal_bar": "2027-01-02T01:10:00+00:00",
+     "tf": "5m",
+     "seen_at": "2027-01-02T01:16:08.819545+00:00",
+     "price_then": 0.08844,
+     "exit_due": "2027-01-03T01:30:00+00:00",
+     "hold_bars": 288,
+     "good_until": "2027-01-02T01:30:00+00:00",
+     "regular": "not there yet",
+     "counted": false,
+     "result_pct": null
+    }
+   ],
+   "candle_errors": 0,
+   "start": {
+    "BTC": 46963.2,
+    "ETH": 1541.42
    },
    "after": {}
   }
